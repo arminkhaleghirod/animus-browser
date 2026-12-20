@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 93,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "hepzefa",
+      "title": "Hepzefa",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/he/hepzefa.wiki",
+      "source_chars": 6871,
+      "wikipedia": null,
+      "output": "data/entities/character/hepzefa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Bayek's friend in Siwa, killed by Metellus and Septimius."
+        }
+      ]
+    },
+    {
+      "id": "diego-vazquez",
+      "title": "Diego Vázquez",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/di/diego-vazquez.wiki",
+      "source_chars": 6787,
+      "wikipedia": null,
+      "output": "data/entities/character/diego-vazquez.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "antagonist",
+          "note": "Spanish officer seizing the bayou; assassinated at the governor's ball"
+        }
+      ]
+    },
+    {
+      "id": "ptolemy-xiii",
+      "title": "Ptolemy XIII",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pt/ptolemy-xiii.wiki",
+      "source_chars": 6307,
+      "wikipedia": null,
+      "output": "data/entities/character/ptolemy-xiii.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "Pharaoh manipulated by the Order; dies fleeing crocodiles."
+        }
+      ]
+    }
+  ]
+}

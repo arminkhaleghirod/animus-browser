@@ -1,0 +1,74 @@
+{
+  "id": "arctic-ocean",
+  "type": "location",
+  "wiki_title": "Arctic Ocean",
+  "name": "Arctic Ocean",
+  "aliases": [
+    "Arctic"
+  ],
+  "tagline": "Ice-covered ocean north of Europe, Asia and North America",
+  "summary": "The Arctic Ocean lies north of Europe, Asia and North America and is partly covered by sea ice all year. It is the smallest and shallowest of the world's five major ocean divisions.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1700,
+    "end": 1760,
+    "label": "Golden Age of Piracy and Seven Years' War"
+  },
+  "facts": {
+    "kind": "region",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Whales, war and a temple in the ice",
+      "media": [
+        "Assassin's Creed: Pirates",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "During the [[Golden Age of Piracy]] the French pirate [[Alonzo Batilla]] sailed to the Arctic to hunt a fabled white whale. The Inuit [[Yakone]] helped him, and Batilla killed it.\n\nThe ocean was also one of the waters where the [[Seven Years' War]] was fought between the British and French navies and their allies. In March 1760 the [[Templars]] [[Shay Cormac]] and ||@Assassin's Creed: Rogue: [[Haytham Kenway]]|| travelled there to stop the [[Assassins]] from finding and activating an [[Isu]] temple. The notable places in the region are the [[Arctic Temple]], the [[Ice Field]] and the [[Northwest Passage]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1760,
+      "month": 3,
+      "label": "March 1760",
+      "text": "Shay Cormac and ||Haytham Kenway|| travel to the Arctic to stop the Assassins from finding and activating an Isu temple.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Arctic Ocean",
+      "refs": [
+        "Shay Cormac",
+        "Haytham Kenway",
+        "Arctic Temple"
+      ]
+    }
+  ],
+  "relations": [],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "setting",
+      "note": "Alonzo Batilla hunts the white whale."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting",
+      "note": "Shay Cormac and Haytham Kenway go north to stop the Assassins reaching the Isu temple."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Arctic Ocean",
+      "url": "https://assassinscreed.fandom.com/wiki/Arctic_Ocean",
+      "site": "acwiki"
+    }
+  ]
+}

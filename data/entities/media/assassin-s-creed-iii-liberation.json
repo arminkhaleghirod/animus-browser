@@ -1,0 +1,634 @@
+{
+  "id": "assassin-s-creed-iii-liberation",
+  "type": "media",
+  "wiki_title": "Assassin's Creed III: Liberation",
+  "name": "Assassin's Creed III: Liberation",
+  "aliases": [
+    "Liberation",
+    "Assassin's Creed Liberation",
+    "Assassin's Creed: Liberation HD",
+    "Liberation HD",
+    "Liberation Remastered",
+    "Assassin's Creed III: Lady Liberty"
+  ],
+  "tagline": "Handheld spin-off set in 1760s and 1770s Louisiana with the Assassin Aveline de Grandpré",
+  "summary": "Assassin's Creed III: Liberation is a spin-off made by Ubisoft Sofia and released on the PlayStation Vita on 30 October 2012. Its protagonist is Aveline de Grandpré, the series' first female lead, an Assassin in New Orleans between 1765 and 1777. Within the fiction it is a game sold by Abstergo Entertainment, which hackers from Erudito try to correct.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": 1765,
+    "end": 2012,
+    "label": "Colonial Louisiana, with an Abstergo frame"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2012,
+      "month": 10,
+      "day": 30,
+      "label": "30 October 2012 (PlayStation Vita, North America)"
+    },
+    "developer": "Ubisoft Sofia",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation Vita",
+      "PlayStation 3",
+      "Xbox 360",
+      "Microsoft Windows",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "Stadia"
+    ],
+    "setting": {
+      "start": 1765,
+      "end": 1777,
+      "places": [
+        "New Orleans",
+        "Louisiana Bayou",
+        "Chichen Itza",
+        "New York"
+      ]
+    },
+    "protagonists": [
+      "Aveline de Grandpré"
+    ],
+    "antagonists": [
+      "Rafael Joaquín de Ferrer",
+      "Diego Vázquez",
+      "Antonio de Ulloa"
+    ],
+    "series_role": "spin-off",
+    "modern_day": {
+      "extent": "framing",
+      "playable": false,
+      "note": "The game is presented as an Abstergo Entertainment product, and the hacking group Erudito contacts the player during play. The player is an unknown individual and Desmond Miles does not appear."
+    },
+    "play": {
+      "style": "action-adventure",
+      "structure": "open world",
+      "standalone": "The story has its own cast and can be played without the other games. It runs alongside Assassin's Creed III and meets Connor briefly, but needs no earlier game.",
+      "known_for": [
+        "first female protagonist in the series",
+        "three personas with different strengths",
+        "New Orleans and the Louisiana bayou",
+        "touchscreen chain kills on the Vita"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation Vita",
+          "score": "70/100"
+        },
+        {
+          "source": "IGN",
+          "score": "7.2/10"
+        },
+        {
+          "source": "Game Informer",
+          "score": "7.75/10"
+        },
+        {
+          "source": "GameSpot",
+          "score": "6.5/10"
+        },
+        {
+          "source": "G4",
+          "score": "3.5/5"
+        }
+      ],
+      "awards": "Winifred Phillips and Winnie Waldron won a 2012 Hollywood Music in Media Award for the score. The score also won a Global Music Award and a GameFocus Award, and the main theme won a G.A.N.G. Award for best original vocal song (choral).",
+      "critics": "Metacritic lists mixed or average reviews. Critics praised the protagonist and the depiction of 18th-century New Orleans, but found the story aimless and hastily delivered and felt the game used its format poorly. IGN's Greg Miller said the story was cut down so it was easy to jump in and out of, which took away some excitement.",
+      "players": "A petition by fans on the Ubisoft forums in August 2013 asked for a PC port, and the HD release followed.",
+      "standing": "An AV Club retrospective for the tenth anniversary in 2022 calls the game a compass for approaching diverse representation in games, and says it is still relevant."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "Introduces Aveline de Grandpré, the first female protagonist of the series, and Louisiana as a setting, with the Isu ruins beneath Chichén Itzá."
+      },
+      {
+        "kind": "introduced",
+        "text": "Introduces the Prophecy Disk, whose recording ||shows the election of Eve as leader of the rebellion in the Human-Isu War||."
+      },
+      {
+        "kind": "introduced",
+        "text": "Introduces Abstergo Entertainment as the publisher of the game inside the fiction, and the hacking group Erudito, which restores censored memories."
+      },
+      {
+        "kind": "departure",
+        "text": "The player is an unknown person in an Abstergo product, Desmond Miles is absent, and the story told is an Abstergo-edited version of Aveline's memories."
+      },
+      {
+        "kind": "canon-status",
+        "text": "Abstergo's edit ||shows Aveline's false defection to the Templars as genuine||, and Erudito restores the original memories, so the in-fiction version and the uncensored version disagree.",
+        "certainty": "canon"
+      },
+      {
+        "kind": "canon-status",
+        "text": "Aveline returns in the Black Flag expansion in 1784, and Rogue's Helix menu refers to the New England activity, which ties the 2012 spin-off to the later main games.",
+        "certainty": "canon"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Setting and premise",
+      "body": "*Assassin's Creed III: Liberation* follows [[Aveline de Grandpré]], an Assassin born to a wealthy French father and an African mother, from 1765 to 1777. She is the series' first female protagonist, and her story runs beside *Assassin's Creed III*. It starts in [[New Orleans]] at the end of the [[French and Indian War]], when France's defeat hands the city to Spain. The action also reaches the [[Louisiana Bayou]], [[Chichen Itza]] in Mexico and the New York frontier.\n\nAveline lives among the city's elite with her father [[Philippe de Grandpré]] and stepmother [[Madeleine de L'Isle]], while secretly freeing slaves and fighting the Templars. Her mentor is [[Agaté]].",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "A game inside the game",
+      "body": "In the fiction, *Liberation* is a product of [[Abstergo Entertainment]], a subsidiary of [[Abstergo Industries]], built from the genetic memories of one of Aveline's descendants. The player is an unknown individual, and [[Desmond Miles]] does not appear. Abstergo's version is propaganda: it removes the Templars' misdeeds, shows the Assassins as misguided and disorganized, and ||presents Aveline's false defection to the Templars as real||.\n\nThe hacking group [[Erudito]] breaks in and offers the player the uncensored memories, including more of the Templars' misdeeds and ||the killing of Madeleine||.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "Aveline against de Ferrer and his allies",
+      "body": "In 1765 Aveline uncovers a plot by the Templar [[Rafael Joaquín de Ferrer]]. The French governor [[Jean-Jacques Blaise d'Abbadie]] has made a deal to keep his post, and ||Aveline assassinates him in the governor's mansion||. De Ferrer then deals with [[Baptiste]], an Assassin who wants to join the Templars and takes the name of the dead [[François Mackandal]]. His plan is to poison the nobles and seize the bayou's smuggling, but his real aim is to flush out Agaté. ||Aveline kills his followers and then Baptiste.||\n\nThe Templar [[Antonio de Ulloa]] becomes Spanish governor in 1766. By 1768 he has imposed trade restrictions and started a covert slave trade to a Templar worksite in Mexico. Agaté orders Aveline to kill him. ||She ambushes his carriage but spares him in return for a lens that decodes Templar documents and a map to Chichén Itzá, and Agaté loses his trust in her.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "Chichén Itzá and the Prophecy Disk",
+      "body": "Against Agaté's wishes Aveline reaches Chichén Itzá in 1769, disguised as a slave. De Ferrer runs the dig for a superior he calls the \"Company Man\". A slave mentions a woman named [[Jeanne]]; a diary page and a map lead Aveline to a cenote, [[Isu]] ruins and a fragment of the [[Prophecy Disk]]. ||She kills de Ferrer and finds her mother Jeanne, who vanished in her childhood. Jeanne fears Agaté sent her to kill her and warns her never to give him the Disk.||\n\nIn 1771 [[Gérald Blanc]] tells her that [[Diego Vázquez]] is bribing Spanish soldiers to take the bayou. Aveline poisons several with her blowpipe and the rest flee, believing they are cursed. In 1772 she returns to Chichén Itzá, ||makes peace with Jeanne and recovers the second half of the Disk. Jeanne stays to protect the community.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "The Company Man",
+      "body": "In 1776 Madeleine asks Aveline to help a slave named [[George Davidson]] escape north. Aveline guides him through the bayou with the smugglers [[Élise Lafleur]] and Roussillon. At the governor's ball ||she kills Vázquez, who tells her he is not the Company Man. She then learns that Philippe has died.||\n\nIn 1777 she travels north and meets [[Ratonhnhaké:ton]], a Kanien'kehá:ka Assassin, and they find a Loyalist, Officer Davidson, at a fort. ||He is George, and he names her stepmother. Madeleine is the Company Man and has been preparing Aveline for the Templars. Agaté attacks Aveline, believing she has turned, and dives to his death when beaten. Aveline poses as a convert and is inducted at the [[Saint Louis Cathedral]]. She hands over the Disk, kills Madeleine and the Templars, and joins her mother's locket to it. It plays a recording of the election of [[Eve]] to lead the rebellion in the [[Human-Isu War]].||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "How it plays",
+      "body": "The game uses the *Assassin's Creed III* engine. Aveline switches between three personas: the Assassin fights best but is spotted fast, the Slave blends in with other slaves, and the Lady charms or bribes guards but cannot free-run. A chain-kill move uses the Vita's touchscreen, and she also runs her father's trade network. The Vita multiplayer has players tapping map nodes to capture bases.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "Development and releases",
+      "body": "*Game Informer* announced *Liberation* in its June 2012 issue. [[Ubisoft]] Sofia developed it, and it came out on the PlayStation Vita on 30 October 2012, alongside *Assassin's Creed III*. Linking it to the PlayStation 3 game unlocked Connor's tomahawk.\n\nA fan petition on the Ubisoft forums asked for a PC port, and *Liberation HD* followed in January 2014. It added missions and dropped the multiplayer and some touch-screen missions. A remaster shipped with *Assassin's Creed III Remastered* in 2019, and Ubisoft pulled the HD version from Steam on 11 July 2022.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "Reception and music",
+      "body": "The Vita version holds 70 out of 100 on Metacritic. Reviewers liked the protagonist and setting but found the story hurried and the format underused; GameSpot called the plot \"largely aimless and hastily delivered\". [[Winifred Phillips]] won a Hollywood Music in Media Award for the score, with other prizes.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "Place in the wider saga",
+      "body": "In 1784 Connor asks Aveline to recruit the escaped slave Patience Gibbs in Newport. ||@Assassin's Creed IV: Black Flag: Aveline kills the Templar Edmund Judge.|| Later games mention the in-universe *Liberation*: *Black Flag* has an advertisement for it, *Unity* shows Aveline in its Helix menu, and *Rogue* sets the Helix activity in New England, matching the 1784 expansion.",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Rogue"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1765,
+      "label": "1765",
+      "text": "Aveline uncovers Rafael Joaquín de Ferrer's plot to control Louisiana. The governor Jean-Jacques Blaise d'Abbadie has agreed with him to stay in office.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Rafael Joaquín de Ferrer",
+        "Jean-Jacques Blaise d'Abbadie"
+      ],
+      "place": "New Orleans"
+    },
+    {
+      "year": 1765,
+      "label": "1765",
+      "text": "||Aveline infiltrates the governor's mansion and assassinates d'Abbadie. She later kills Baptiste, who impersonates the dead François Mackandal, and his followers.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Baptiste",
+        "François Mackandal"
+      ],
+      "place": "New Orleans",
+      "spoiler": "major"
+    },
+    {
+      "year": 1766,
+      "label": "1766",
+      "text": "The Templar Antonio de Ulloa arrives as Spanish governor and leaves French officials in charge.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Antonio de Ulloa"
+      ],
+      "place": "New Orleans"
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "Ulloa imposes strict trade restrictions and sets up a covert slave trade to a Templar worksite in Mexico, which provokes a rebellion.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Antonio de Ulloa"
+      ],
+      "place": "New Orleans"
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "||Agaté orders Aveline to kill Ulloa. She ambushes his carriage but spares him in exchange for a lens and a map to Chichén Itzá.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Agaté",
+        "Antonio de Ulloa"
+      ],
+      "place": "New Orleans",
+      "spoiler": "major"
+    },
+    {
+      "year": 1769,
+      "label": "1769",
+      "text": "Aveline travels to Chichén Itzá disguised as a slave and finds a fragment of the Prophecy Disk in Isu ruins beneath a cenote.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Chichen Itza",
+        "Prophecy Disk"
+      ],
+      "place": "Chichen Itza"
+    },
+    {
+      "year": 1769,
+      "label": "1769",
+      "text": "||Aveline kills de Ferrer at Chichén Itzá and finds her mother Jeanne.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Rafael Joaquín de Ferrer",
+        "Jeanne"
+      ],
+      "place": "Chichen Itza",
+      "spoiler": "major"
+    },
+    {
+      "year": 1771,
+      "label": "1771",
+      "text": "Gérald Blanc tells Aveline that Diego Vázquez is bribing Spanish soldiers to take control of the bayou. Aveline poisons soldiers with her blowpipe and the rest flee.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Gérald Blanc",
+        "Diego Vázquez"
+      ],
+      "place": "Louisiana Bayou"
+    },
+    {
+      "year": 1772,
+      "label": "1772",
+      "text": "||Aveline returns to Chichén Itzá, reconciles with Jeanne and recovers the second half of the Prophecy Disk.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Jeanne",
+        "Prophecy Disk"
+      ],
+      "place": "Chichen Itza",
+      "spoiler": "major"
+    },
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "Madeleine de L'Isle asks Aveline to help the slave George Davidson escape north. Aveline escorts him through the bayou.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "George Davidson",
+        "Madeleine de L'Isle"
+      ],
+      "place": "Louisiana Bayou"
+    },
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "||Aveline kills Diego Vázquez at the governor's ball, and he tells her he is not the Company Man. Her father Philippe dies.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Diego Vázquez",
+        "Philippe de Grandpré"
+      ],
+      "place": "New Orleans",
+      "spoiler": "major"
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Aveline travels to the New York frontier and meets Connor.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Ratonhnhaké:ton"
+      ],
+      "place": "New York"
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "||Officer Davidson, revealed to be George, names Madeleine as the Company Man. Agaté dives to his death after Aveline defeats him. In the Saint Louis Cathedral Aveline kills Madeleine and recovers the Prophecy Disk, which plays a recording of Eve's election.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "George Davidson",
+        "Madeleine de L'Isle",
+        "Agaté",
+        "Saint Louis Cathedral",
+        "Eve"
+      ],
+      "place": "New Orleans",
+      "spoiler": "major"
+    },
+    {
+      "year": 1784,
+      "label": "1784",
+      "text": "||@Assassin's Creed IV: Black Flag: Aveline kills the Templar Edmund Judge while helping Patience Gibbs recover her charm.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Patience Gibbs",
+        "Edmund Judge"
+      ],
+      "place": "Newport",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "year": 2012,
+      "label": "May 2012",
+      "text": "Online retailers list an Assassin's Creed III for the Vita.",
+      "month": 5,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "June 2012",
+      "text": "Game Informer announces Assassin's Creed III: Liberation in its June issue.",
+      "month": 6,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "30 October 2012",
+      "text": "The PlayStation Vita version is released in North America, on the day Assassin's Creed III is released.",
+      "month": 10,
+      "day": 30,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "31 October 2012",
+      "text": "The Vita version is released in PAL regions.",
+      "month": 10,
+      "day": 31,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "15 November 2012",
+      "text": "The Vita version is released in Japan.",
+      "month": 11,
+      "day": 15,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2013,
+      "label": "28 August 2013",
+      "text": "A petition on the Ubisoft forums asks for a PC port and an Aveline DLC for PC.",
+      "month": 8,
+      "day": 28,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2013,
+      "label": "10 September 2013",
+      "text": "Assassin's Creed: Liberation HD is announced for PlayStation 3, Xbox 360 and Windows.",
+      "month": 9,
+      "day": 10,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2014,
+      "label": "14 January 2014",
+      "text": "Liberation HD is released on PlayStation 3 in North America.",
+      "month": 1,
+      "day": 14,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2014,
+      "label": "15 January 2014",
+      "text": "Liberation HD is released in PAL regions on PlayStation 3 and worldwide on Windows and Xbox 360.",
+      "month": 1,
+      "day": 15,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2018,
+      "label": "13 September 2018",
+      "text": "Assassin's Creed III Remastered, with a remastered Liberation, is announced as part of the Assassin's Creed: Odyssey season pass.",
+      "month": 9,
+      "day": 13,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Assassin's Creed III Remastered"
+      ]
+    },
+    {
+      "year": 2019,
+      "label": "29 March 2019",
+      "text": "Liberation Remastered is released for PlayStation 4, Xbox One and Windows.",
+      "month": 3,
+      "day": 29,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2019,
+      "label": "21 May 2019",
+      "text": "Liberation Remastered is released on Nintendo Switch.",
+      "month": 5,
+      "day": 21,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2021,
+      "label": "14 December 2021",
+      "text": "The game is released on Stadia.",
+      "month": 12,
+      "day": 14,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2022,
+      "label": "11 July 2022",
+      "text": "Liberation HD is removed from sale on Steam.",
+      "month": 7,
+      "day": 11,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 2022,
+      "label": "1 September 2022",
+      "text": "DLC and online features for Liberation HD become inaccessible.",
+      "month": 9,
+      "day": 1,
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed III",
+      "kind": "related-to",
+      "label": "companion to the main game",
+      "note": "Released the same day and set in the same period; linking the two PlayStation versions unlocked bonus content."
+    },
+    {
+      "to": "Assassin's Creed III Remastered",
+      "kind": "part-of",
+      "label": "remastered edition",
+      "note": "Liberation Remastered shipped with it in 2019."
+    },
+    {
+      "to": "Assassin's Creed IV: Black Flag",
+      "kind": "related-to",
+      "label": "Aveline's 1784 return",
+      "note": "Aveline appears in the Black Flag expansion set in 1784, and an advertisement for the in-universe game appears in the main game."
+    },
+    {
+      "to": "Aveline (DLC)",
+      "kind": "related-to",
+      "label": "1784 sequel story",
+      "note": "The Black Flag expansion that returns Aveline to Newport."
+    },
+    {
+      "to": "Assassin's Creed: Unity",
+      "kind": "related-to",
+      "label": "later Helix menu reference",
+      "note": "The Helix menu shows Aveline in New Orleans."
+    },
+    {
+      "to": "Assassin's Creed: Rogue",
+      "kind": "related-to",
+      "label": "later Helix reference",
+      "note": "Rogue gives the Liberation of Lady Aveline activity as set in New England."
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "It was the first game in the series with a female main protagonist and ||a female main antagonist||.",
+      "kind": "development"
+    },
+    {
+      "text": "It is the first game in the series to be released exclusively on one platform and later ported to others.",
+      "kind": "development"
+    },
+    {
+      "text": "In Japan the game was released as Assassin's Creed III: Lady Liberty.",
+      "kind": "development"
+    },
+    {
+      "text": "The in-universe credits for Abstergo's Liberation list Alan Rikkin as CEO and consultant.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed III: Liberation (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed_III:_Liberation",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed III: Liberation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_III:_Liberation",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Aveline de Grandpré (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Aveline_de_Grandpré",
+      "site": "acwiki"
+    },
+    {
+      "title": "Liberation (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Liberation",
+      "site": "acwiki"
+    },
+    {
+      "title": "10 Years Later Assassin's Creed III: Liberation Remains a Compass for How to Approach Diverse Representation in Games (The A.V. Club)",
+      "url": "https://www.avclub.com/assassins-creed-iii-liberation-10th-anniversary",
+      "site": "press"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-syndicate",
+  "title": "Assassin's Creed: Syndicate",
+  "batch": 8,
+  "of": 15,
+  "group": "chain 3 of 10",
+  "output": "research/digests/assassin-s-creed-syndicate/08.md",
+  "pages": [
+    {
+      "title": "The Mother of All Crimes",
+      "slug": "the-mother-of-all-crimes",
+      "path": "research/cache/acwiki/text/th/the-mother-of-all-crimes.wiki",
+      "date": "9 November 1888",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 17149
+    },
+    {
+      "title": "Family Reunion",
+      "slug": "family-reunion",
+      "path": "research/cache/acwiki/text/fa/family-reunion.wiki",
+      "date": "November 1888",
+      "location": "London, United Kingdom",
+      "source": "Jack the Ripper",
+      "length": 3610
+    },
+    {
+      "title": "Live by the Creed, Die by the Creed",
+      "slug": "live-by-the-creed-die-by-the-creed",
+      "path": "research/cache/acwiki/text/li/live-by-the-creed-die-by-the-creed.wiki",
+      "date": "November 1888",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 7156
+    }
+  ]
+}

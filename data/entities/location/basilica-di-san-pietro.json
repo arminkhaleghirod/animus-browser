@@ -1,0 +1,138 @@
+{
+  "id": "basilica-di-san-pietro",
+  "type": "location",
+  "wiki_title": "Basilica di San Pietro",
+  "name": "Basilica di San Pietro",
+  "aliases": [
+    "St. Peter's Basilica"
+  ],
+  "tagline": "Roman basilica in the Vatican district, built over the Circus of Nero",
+  "summary": "The Basilica di San Pietro is the central place of worship of the Catholic Church, in the Vaticano District of Rome. A Renaissance church stands on the site of a much older one. It appears in *Assassin's Creed II* and *Assassin's Creed: Brotherhood*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 326,
+    "end": 1503,
+    "label": "Rome, from late antiquity to the Renaissance"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Vaticano District",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "An old church and its Renaissance replacement",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "The Basilica di San Pietro, St. Peter's Basilica in English, stands in the [[Vaticano District]] of [[Rome]]. It was built over the Circus of Nero to commemorate the [[crucifixion]] of [[Saint Peter]], and it is the central place of worship of the Catholic Church.\n\nThe first church on the site went up in 326, laid out as a Latin cross. An atrium called the Garden of Paradise stood at its entrance, and its facade was plain, unlike the decorated pagan temples. The building seen in the games is the Renaissance replacement. Work on it began in 1506 and took roughly 120 years."
+    },
+    {
+      "heading": "Rome under the Borgias",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "On 28 December 1499 the [[Assassins|Assassin]] [[Ezio Auditore da Firenze]] entered [[Castel Sant'Angelo]] to kill [[Rodrigo Borgia]]. The basilica was in view from the castle, but Ezio did not approach it.\n\nIn 1502 Rodrigo hid the [[Apple of Eden 6|Apple of Eden]] in the courtyard in front of the basilica, and it stayed there until Ezio recovered it. By 1503 a [[Lair of Romulus|Shrine of Romulus]] lay underneath the building. The leaders of the [[Followers of Romulus]] met [[Cardinals|cardinals]] there in secret to receive the Pope's instructions."
+    }
+  ],
+  "moments": [
+    {
+      "year": 326,
+      "label": "326",
+      "text": "The first Saint Peter's Basilica is built in the form of a Latin cross, with an atrium called the Garden of Paradise at its entrance.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome"
+    },
+    {
+      "year": 1499,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1499",
+      "text": "Ezio Auditore da Firenze enters Castel Sant'Angelo to kill Rodrigo Borgia. He can see the basilica from the castle but does not go near it.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Castel Sant'Angelo",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Rodrigo Borgia"
+      ]
+    },
+    {
+      "year": 1502,
+      "label": "1502",
+      "text": "Rodrigo Borgia hides the Apple of Eden in the courtyard in front of the basilica, where it remains until Ezio recovers it.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Basilica di San Pietro",
+      "refs": [
+        "Rodrigo Borgia",
+        "Apple of Eden 6"
+      ]
+    },
+    {
+      "year": 1503,
+      "label": "By 1503",
+      "text": "A Shrine of Romulus lies beneath the basilica. The leaders of the Followers of Romulus meet cardinals there in secret to pass on the Pope's orders.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Basilica di San Pietro",
+      "refs": [
+        "Followers of Romulus",
+        "Lair of Romulus"
+      ]
+    },
+    {
+      "year": 1506,
+      "label": "1506",
+      "text": "Construction of the Renaissance basilica begins. It is completed roughly 120 years later.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Vaticano District",
+      "kind": "located-in",
+      "label": "district"
+    },
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "setting",
+      "note": "Visible from Castel Sant'Angelo, but Ezio cannot reach it."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "setting",
+      "note": "Rodrigo Borgia hides the Apple of Eden in its courtyard, and the Followers of Romulus meet cardinals beneath it."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In *Assassin's Creed II* Ezio cannot climb the basilica's walls or its roof.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Basilica di San Pietro",
+      "url": "https://assassinscreed.fandom.com/wiki/Basilica_di_San_Pietro",
+      "site": "acwiki"
+    }
+  ]
+}

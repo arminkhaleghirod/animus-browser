@@ -1,0 +1,543 @@
+/*
+  The file: one sheet of memo stock on the lab ground.
+  Header is a form. Era tabs sit on the right edge. Notes in the left margin are tied to the text by leader lines.
+*/
+
+.file {
+  --tab-width: 7.5rem;
+  position: relative;
+  width: min(100% - var(--tab-width) * 2, var(--sheet-width));
+  margin-inline: auto;
+}
+
+.file__sheet {
+  position: relative;
+  z-index: 1;
+  background: var(--sheet);
+  border: 1px solid var(--sheet-edge);
+  border-radius: var(--radius-paper);
+  box-shadow: var(--shadow-sheet);
+}
+
+/* Synchronization: one scan passes down a file when it opens, then everything holds still. */
+.file__sheet::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: var(--cyan);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--cyan) 20%, transparent), 0 10px 28px 2px color-mix(in srgb, var(--cyan) 30%, transparent);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.file.is-syncing .file__sheet::after {
+  animation: sync-scan var(--t-sync) var(--ease-out) both;
+}
+
+.file.is-syncing .file__body {
+  animation: sync-settle var(--t-sync) var(--ease-out) both;
+}
+
+@keyframes sync-scan {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  70% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(70vh);
+  }
+}
+
+@keyframes sync-settle {
+  from {
+    filter: blur(3px);
+    letter-spacing: 0.02em;
+  }
+  to {
+    filter: blur(0);
+    letter-spacing: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .file.is-syncing .file__sheet::after,
+  .file.is-syncing .file__body {
+    animation: none;
+  }
+}
+
+/* ---------- Header form ---------- */
+
+.file__head {
+  display: grid;
+  grid-template-columns: var(--margin-col) minmax(0, 1fr) auto;
+  border-bottom: 1px solid var(--ink);
+}
+
+.cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 0;
+  padding: var(--s3) var(--s5) var(--s4);
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.cell:last-child {
+  border-right: 0;
+}
+
+.cell__value {
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  line-height: 1.35;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.cell--index .cell__value {
+  font-family: var(--font-machine);
+  font-size: 1.5rem;
+  line-height: 1.1;
+  letter-spacing: 0.04em;
+}
+
+.cell--index .cell__of {
+  display: block;
+  margin-top: 0.35rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  letter-spacing: 0.04em;
+  color: var(--ink-3);
+}
+
+.cell--title {
+  padding-bottom: var(--s5);
+}
+
+.cell--title .cell__value {
+  font-size: var(--text-title);
+  font-weight: 650;
+  line-height: var(--leading-tight);
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+
+.cell--title .cell__sub {
+  margin-top: 0.4rem;
+  font-family: var(--font-form);
+  font-size: var(--text-lead);
+  color: var(--ink-2);
+}
+
+.cell--control {
+  justify-content: flex-start;
+  gap: var(--s3);
+  align-items: flex-start;
+  min-width: 11.5rem;
+}
+
+.file__fields {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+
+.file__fields .cell {
+  border-bottom: 0;
+}
+
+.file__fields .cell:first-child {
+  flex: none;
+}
+
+/* ---------- Body ---------- */
+
+.file__body {
+  padding: var(--s7) 0 var(--s8);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: var(--margin-col) minmax(0, 1fr);
+  column-gap: var(--s6);
+  padding-right: var(--s7);
+}
+
+/* Running text keeps a reading measure; lists and plates may use the full column. */
+.text > h2,
+.text > p,
+.text > .prose {
+  max-width: var(--measure);
+}
+
+.row + .row {
+  margin-top: var(--s7);
+}
+
+.row--tight + .row--tight {
+  margin-top: var(--s5);
+}
+
+/* Margin note, tied to its text by a leader line ending in a live dot. */
+.note {
+  position: relative;
+  padding-left: var(--s5);
+  padding-top: 0.2rem;
+  text-align: right;
+  font-size: var(--text-small);
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+
+.note::after {
+  content: "";
+  position: absolute;
+  top: 0.62rem;
+  left: calc(100% + 0.45rem);
+  width: calc(var(--s6) - 0.45rem - 0.95rem);
+  height: 1px;
+  background: var(--steel);
+}
+
+.note::before {
+  content: "";
+  position: absolute;
+  top: calc(0.62rem - 2px);
+  left: calc(100% + var(--s6) - 0.95rem);
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--cyan);
+}
+
+.note--plain::after,
+.note--plain::before {
+  content: none;
+}
+
+.note__label {
+  display: block;
+}
+
+.note__date {
+  display: block;
+  margin-top: 0.3rem;
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  font-style: italic;
+  color: var(--ink);
+}
+
+.note__list {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  align-items: flex-end;
+}
+
+.note__check {
+  margin-top: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--text-label);
+  font-weight: 600;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.note__check::before {
+  content: "";
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 1px solid var(--ink-3);
+  border-radius: 1px;
+}
+
+.note__check.is-read {
+  color: var(--ink);
+}
+
+.note__check.is-read::before {
+  background: var(--ink);
+  border-color: var(--ink);
+  box-shadow: inset 0 0 0 2px var(--sheet);
+}
+
+.text h2 {
+  font-family: var(--font-text);
+  font-size: var(--text-h3);
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.005em;
+  margin-bottom: var(--s3);
+}
+
+.text h2 .stamp {
+  margin-left: var(--s3);
+}
+
+.text .onfile {
+  margin-bottom: var(--s4);
+  font-size: var(--text-small);
+  color: var(--ink-3);
+}
+
+.text .onfile .link {
+  margin-left: 0.15rem;
+}
+
+/* A hairline that closes one part of the file and opens the next */
+.file__rule {
+  margin: var(--s7) var(--s7) var(--s7) var(--s5);
+  border: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.file__foot {
+  display: grid;
+  grid-template-columns: var(--margin-col) minmax(0, 1fr);
+  column-gap: var(--s6);
+  padding: var(--s5) var(--s7) var(--s6) 0;
+  border-top: 1px solid var(--ink);
+}
+
+.sources {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: var(--text-small);
+  color: var(--ink-2);
+}
+
+.sources a {
+  color: var(--cyan-ink);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--cyan) 60%, transparent);
+  text-underline-offset: 0.2em;
+}
+
+.sources a:hover {
+  background: var(--cyan-wash);
+}
+
+/* Next and previous file */
+.file__turn {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s4);
+  margin-top: var(--s5);
+}
+
+.turn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: var(--s4) var(--s5);
+  background: var(--sheet);
+  border: 1px solid var(--sheet-edge);
+  border-radius: var(--radius-paper);
+  transition:
+    border-color var(--t-state) var(--ease-out),
+    transform var(--t-state) var(--ease-out);
+}
+
+.turn:hover {
+  border-color: var(--ink);
+}
+
+.turn--next {
+  text-align: right;
+  grid-column: 2;
+}
+
+.turn__title {
+  font-family: var(--font-text);
+  font-size: var(--text-lead);
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.turn__meta {
+  font-size: var(--text-small);
+  color: var(--ink-3);
+}
+
+/* ---------- Era index tabs on the right edge ---------- */
+
+.file__tabs {
+  position: absolute;
+  z-index: 0;
+  top: 5.5rem;
+  left: calc(100% - 1px);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.era-tab {
+  display: block;
+  width: var(--tab-width);
+  padding: 0.42rem 0.7rem 0.38rem 1.1rem;
+  margin-left: -0.7rem;
+  font-family: var(--font-form);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ink-3);
+  background: var(--sheet-sunk);
+  border: 1px solid var(--sheet-edge);
+  border-left: 0;
+  border-radius: 0 var(--radius-tab) var(--radius-tab) 0;
+  transition:
+    margin-left var(--t-state) var(--ease-out),
+    color var(--t-state) var(--ease-out),
+    background-color var(--t-state) var(--ease-out);
+}
+
+.era-tab:hover {
+  margin-left: -0.3rem;
+  color: var(--ink);
+  background: var(--sheet);
+}
+
+.era-tab.is-touched {
+  color: var(--ink);
+  background: var(--sheet);
+  border-color: var(--steel);
+}
+
+.era-tab.is-current {
+  margin-left: 0;
+  color: var(--on-ink);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.era-tab__short {
+  display: none;
+}
+
+@media (max-width: 1280px) {
+  .file {
+    --tab-width: 3.4rem;
+    width: min(100% - 6.8rem, var(--sheet-width));
+  }
+
+  .era-tab__full {
+    display: none;
+  }
+
+  .era-tab__short {
+    display: inline;
+  }
+
+  .row,
+  .file__foot {
+    padding-right: var(--s5);
+  }
+}
+
+/* ---------- Loading and failure: the same sheet, unfilled or unavailable ---------- */
+
+.file__blank {
+  display: grid;
+  grid-template-columns: var(--margin-col) minmax(0, var(--measure));
+  column-gap: var(--s6);
+  padding: var(--s7) var(--s7) var(--s8) 0;
+}
+
+.blank-line {
+  height: 0.7rem;
+  margin-bottom: 0.95rem;
+  border-radius: 1px;
+  background: var(--rule-soft);
+  animation: blank-pulse 1.4s ease-in-out infinite;
+}
+
+.blank-line:nth-child(3n) {
+  width: 82%;
+}
+
+.blank-line:nth-child(4n) {
+  width: 64%;
+}
+
+@keyframes blank-pulse {
+  50% {
+    background: var(--rule);
+  }
+}
+
+.file__notice {
+  padding: var(--s7) var(--s7) var(--s8);
+  max-width: 44rem;
+}
+
+.file__notice h2 {
+  font-family: var(--font-text);
+  font-size: var(--text-h2);
+  line-height: 1.2;
+  margin-bottom: var(--s3);
+}
+
+.file__notice p {
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: 1.6;
+  color: var(--ink-2);
+  margin-bottom: var(--s4);
+}
+
+.file__notice code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.875rem;
+  padding: 0.1em 0.35em;
+  background: var(--sheet-sunk);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-paper);
+}
+
+/* A header cell's second line may carry a stamp and a link to the sources at the foot. */
+.cell__line .stamp {
+  margin-left: 0;
+  margin-right: 0.5rem;
+  vertical-align: 0.08em;
+}
+
+/* Stamp first, then the link on a line of its own, so neither wraps in a narrow cell. */
+.cell__line--stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+  margin-top: 0.35rem;
+}
+
+.cell__line--stack .cell__sources {
+  white-space: nowrap;
+}
+
+/* A value and the button that acts on it, side by side with room between them. */
+.cell__pair {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2) var(--s4);
+}
+
+.cell__pair .btn--cell {
+  margin-top: 0;
+}

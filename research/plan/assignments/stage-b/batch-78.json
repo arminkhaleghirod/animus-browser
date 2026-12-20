@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-b",
+  "batch": 78,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "ravensthorpe",
+      "title": "Ravensthorpe",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ra/ravensthorpe.wiki",
+      "source_chars": 13688,
+      "wikipedia": null,
+      "output": "data/entities/location/ravensthorpe.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Eivor's settlement, built up across the game as the clan's home."
+        }
+      ]
+    },
+    {
+      "id": "damascus",
+      "title": "Damascus",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/da/damascus.wiki",
+      "source_chars": 13530,
+      "wikipedia": null,
+      "output": "data/entities/location/damascus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Syrian city and one of the three Hunt cities"
+        }
+      ]
+    },
+    {
+      "id": "norway",
+      "title": "Norway",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/no/norway.wiki",
+      "source_chars": 13501,
+      "wikipedia": null,
+      "output": "data/entities/location/norway.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Eivor's homeland, left behind after the clan's expulsion."
+        }
+      ]
+    },
+    {
+      "id": "acre",
+      "title": "Acre",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ac/acre.wiki",
+      "source_chars": 13245,
+      "wikipedia": null,
+      "output": "data/entities/location/acre.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Crusader port city and one of the three Hunt cities"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Altaïr's city, seen in Desmond's hallucination"
+        }
+      ]
+    }
+  ]
+}

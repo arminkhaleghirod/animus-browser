@@ -1,0 +1,116 @@
+{
+  "assignment": "lexicon",
+  "batch": 8,
+  "of": 16,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "piece-of-eden",
+      "title": "Piece of Eden",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pi/piece-of-eden.wiki",
+      "source_chars": 27531,
+      "wikipedia": null,
+      "output": "data/entities/artifact/piece-of-eden.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Relic Altaïr chases; its map marks the other Pieces worldwide"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Crystal sphere through which Juno contacts Connor"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Precursor relics Abstergo's project is built to locate"
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Relic Nehal researches and the Hidden Ones and Order both seek."
+        }
+      ]
+    },
+    {
+      "id": "apple-of-eden-2",
+      "title": "Apple of Eden 2",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ap/apple-of-eden-2.wiki",
+      "source_chars": 26076,
+      "wikipedia": null,
+      "output": "data/entities/artifact/apple-of-eden-2.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Altaïr's Apple, a near match to the Apple"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Masyaf Apple of Eden used in Altaïr's and Ezio's memories"
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Golden orb that opens the vault and enthralls Cyrene."
+        }
+      ]
+    },
+    {
+      "id": "staves-of-eden",
+      "title": "Staves of Eden",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/st/staves-of-eden.wiki",
+      "source_chars": 22792,
+      "wikipedia": null,
+      "output": "data/entities/artifact/staves-of-eden.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Staves of Eden, the Papal Staff's kind"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Staff Minerva touches; it sinks into the Vatican floor."
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Alexander's staff used with the orb to open the vault."
+        }
+      ]
+    },
+    {
+      "id": "staff-of-hermes-trismegistus",
+      "title": "Staff of Hermes Trismegistus",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/st/staff-of-hermes-trismegistus.wiki",
+      "source_chars": 22616,
+      "wikipedia": null,
+      "output": "data/entities/artifact/staff-of-hermes-trismegistus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Staff granting Kassandra immortality and Layla's quest"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Staff holding Aletheia; Basim takes it from Layla."
+        }
+      ]
+    }
+  ]
+}

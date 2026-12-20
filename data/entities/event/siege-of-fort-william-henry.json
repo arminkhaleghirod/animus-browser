@@ -1,0 +1,163 @@
+{
+  "id": "siege-of-fort-william-henry",
+  "type": "event",
+  "wiki_title": "Siege of Fort William Henry",
+  "name": "Siege of Fort William Henry",
+  "aliases": [],
+  "tagline": "French and Abenaki siege of a British fort in the French and Indian War, August 1757",
+  "summary": "The Siege of Fort William Henry was fought in August 1757 during the French and Indian War. French troops under Montcalm and Abenaki allies under the Assassin Kesegowaase besieged the fort until the British commander George Monro surrendered. It is a story mission setting in *Assassin's Creed: Rogue*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1757,
+    "end": 1757,
+    "label": "French and Indian War"
+  },
+  "facts": {
+    "start": {
+      "year": 1757,
+      "month": 8,
+      "day": 3,
+      "label": "3 August 1757",
+      "place": "Fort William Henry"
+    },
+    "end": {
+      "year": 1757,
+      "month": 8,
+      "day": 9,
+      "label": "9 August 1757",
+      "place": "Fort William Henry"
+    },
+    "place": "Fort William Henry",
+    "outcome": "Monro surrendered the fort to the French, who destroyed it soon afterwards.",
+    "part_of": "French and Indian War"
+  },
+  "sections": [
+    {
+      "heading": "The siege",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: A Walk Through History (1189-1868)"
+      ],
+      "body": "The siege took place in the [[French and Indian War]], from 3 to 9 August 1757. [[Louis-Joseph de Montcalm]] led the French troops, and the [[Assassins|Assassin]] [[Kesegowaase]] led their [[Abenaki]] allies, against [[Fort William Henry]]. About 2,500 British soldiers and colonial militia held the fort, with an unknown number of civilians among them. The attackers numbered 6,200 French soldiers and 1,800 American Indians. The British commander, [[George Monro]], surrendered after several days, and the French destroyed the fort shortly afterward."
+    },
+    {
+      "heading": "The attack on the retreat",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "Monro's force was permitted to withdraw. Kesegowaase and his allies defied Montcalm's orders and ambushed the withdrawing column. ||Kesegowaase wanted to kill Monro, a member of the [[Templars|Templar Order]] who was thought to hold the [[Voynich manuscript]].|| Dozens of British troops died in the attack.\n\n||[[Shay Cormac]], a former Assassin now allied with the Templars, stepped in, and Monro and the rest of his men lived. The Assassins learned that Shay was still alive.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1757,
+      "month": 8,
+      "day": 3,
+      "label": "3 August 1757",
+      "text": "The French under Montcalm and their Abenaki allies begin besieging Fort William Henry.",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: A Walk Through History (1189-1868)"
+      ],
+      "place": "Fort William Henry",
+      "refs": [
+        "Louis-Joseph de Montcalm",
+        "Kesegowaase",
+        "Fort William Henry"
+      ]
+    },
+    {
+      "year": 1757,
+      "month": 8,
+      "day": 9,
+      "label": "9 August 1757",
+      "text": "The siege ends. Monro has surrendered, and the French destroy the fort soon after.",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: A Walk Through History (1189-1868)"
+      ],
+      "place": "Fort William Henry",
+      "refs": [
+        "George Monro"
+      ]
+    },
+    {
+      "year": 1757,
+      "month": 8,
+      "label": "August 1757",
+      "text": "Kesegowaase and his allies disobey Montcalm and ambush the British column as it retreats, killing dozens.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Fort William Henry",
+      "refs": [
+        "Kesegowaase",
+        "Louis-Joseph de Montcalm"
+      ]
+    },
+    {
+      "year": 1757,
+      "month": 8,
+      "label": "August 1757",
+      "text": "||Shay Cormac intervenes in the ambush, and Monro and his remaining men survive. The Assassins find out that Shay is alive.||",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Fort William Henry",
+      "refs": [
+        "Shay Cormac",
+        "George Monro"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "relations": [
+    {
+      "to": "French and Indian War",
+      "kind": "part-of",
+      "label": "war"
+    },
+    {
+      "to": "Braddock Expedition",
+      "kind": "successor-of",
+      "label": "preceding event"
+    },
+    {
+      "to": "Siege of Louisbourg",
+      "kind": "predecessor-of",
+      "label": "following event"
+    },
+    {
+      "to": "Fort William Henry",
+      "kind": "occurred-at",
+      "label": "besieged fort"
+    },
+    {
+      "to": "River Valley",
+      "kind": "occurred-at",
+      "label": "region"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "major",
+      "note": "Kesegowaase attacks Monro's retreating column and Shay Cormac steps in."
+    },
+    {
+      "media": "Assassin's Creed: A Walk Through History (1189-1868)",
+      "role": "mentioned",
+      "note": "Gives the force sizes."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Siege of Fort William Henry",
+      "url": "https://assassinscreed.fandom.com/wiki/Siege_of_Fort_William_Henry",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": "port-au-prince",
+  "type": "location",
+  "wiki_title": "Port-au-Prince",
+  "name": "Port-au-Prince",
+  "aliases": [
+    "L'Hôpital"
+  ],
+  "tagline": "French colonial port and sugar-trade hub on the western coast of Hispaniola",
+  "summary": "Port-au-Prince is the capital and largest city of Haiti, on the Gulf of Gonâve. In the 18th century it was a French colony and the centre of the Caribbean slave trade. It is the setting of *Freedom Cry* in 1735 and of the earthquake of 1751 told in *Assassin's Creed: Rogue*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1697,
+    "end": 1770,
+    "label": "French colonial Haiti"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Haiti",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A French sugar colony",
+      "media": [
+        "Freedom Cry",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "The territory was a remote corner of the [[Spanish Empire]] until 1697, when the [[Spain|Spaniards]] gave it up to [[France]] under the Treaty of Ryswick. The French had been settling the island before the handover was official, and the colony grew into the centre of the Caribbean [[Slavery|slave trade]].\n\nIn 1735 the Assassin [[Adéwalé]] washed ashore outside the town after a storm sank his ship, the [[Victoire]]. Three large [[sugar]] [[plantation|plantations]] surrounded the settlement and fed its trade. Over the next two years he backed the growing [[Maroon rebellion]] on the island. ||@Freedom Cry: He ended his stay by assassinating the corrupt governor, [[Pierre, Marquis de Fayet|Pierre de Fayet]], before he rejoined the [[West Indies Brotherhood of Assassins|Brotherhood]]||."
+    },
+    {
+      "heading": "The earthquake of 1751",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "The city was developed heavily after 1749. On 21 November 1751 a great earthquake struck it, set off by the defence mechanism of a nearby [[Isu]] site, the [[Port-au-Prince Temple]]. The Assassin [[Vendredi]] triggered it by accident while carrying out orders from his [[Mentor]], [[François Mackandal]]. As he tried to flee, the Templar [[Lawrence Washington]] found him with his legs crushed under debris and offered to save him in return for Mackandal's location. ||@Assassin's Creed: Rogue: Vendredi gave up his Mentor's hideout and Washington killed him anyway||. Washington then took two [[Piece of Eden|Pieces of Eden]] from that hideout, a [[Precursor box]] and the [[Voynich manuscript]].\n\nThousands lost their homes. Adéwalé brought supplies from the [[American Brotherhood of Assassins|Colonial Assassins]], and while helping he met his son [[Babatunde Josèphe]] and recruited him into the Brotherhood."
+    },
+    {
+      "heading": "Later years",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "In the late 18th century the [[de Grandpré company]], run by [[Aveline de Grandpré]], imported and exported goods through the city. A second earthquake in 1770 destroyed large parts of it, yet the city still replaced [[Cap Français]] as the capital of Saint-Domingue."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1697,
+      "label": "1697",
+      "text": "Spain hands the territory to France through the Treaty of Ryswick.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "France",
+        "Spain"
+      ]
+    },
+    {
+      "year": 1735,
+      "label": "1735",
+      "text": "Adéwalé washes ashore outside the town after losing the Victoire in a storm, and spends two years aiding the Maroon rebellion.",
+      "media": [
+        "Freedom Cry"
+      ],
+      "refs": [
+        "Adéwalé",
+        "Victoire",
+        "Maroon rebellion"
+      ]
+    },
+    {
+      "year": 1737,
+      "circa": true,
+      "label": "c. 1737",
+      "text": "After about two years of backing the rebellion, Adéwalé assassinates the governor, Pierre de Fayet, and leaves to return to his Brotherhood.",
+      "media": [
+        "Freedom Cry"
+      ],
+      "refs": [
+        "Adéwalé",
+        "Pierre, Marquis de Fayet"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Freedom Cry"
+    },
+    {
+      "year": 1751,
+      "month": 11,
+      "day": 21,
+      "label": "21 November 1751",
+      "text": "An earthquake caused by the defence mechanism of a nearby Isu site devastates the city. Vendredi sets it off by accident.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "1751 Port-au-Prince earthquake",
+        "Vendredi",
+        "Port-au-Prince Temple"
+      ]
+    },
+    {
+      "year": 1751,
+      "month": 11,
+      "day": 21,
+      "label": "21 November 1751",
+      "text": "Lawrence Washington kills the trapped Vendredi after learning where François Mackandal is hiding, and takes a Precursor box and the Voynich manuscript from the hideout.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Lawrence Washington",
+        "Vendredi",
+        "François Mackandal",
+        "Precursor box",
+        "Voynich manuscript"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "year": 1751,
+      "label": "After the earthquake",
+      "text": "Adéwalé brings relief supplies from the Colonial Assassins, meets his son Babatunde Josèphe and recruits him.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Adéwalé",
+        "Babatunde Josèphe",
+        "American Brotherhood of Assassins"
+      ]
+    },
+    {
+      "year": 1770,
+      "label": "1770",
+      "text": "A second earthquake destroys large parts of the city, which then replaces Cap Français as the capital of Saint-Domingue.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Cap Français"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Haiti",
+      "kind": "located-in",
+      "label": "country",
+      "note": "It is the capital and largest city."
+    },
+    {
+      "to": "France",
+      "kind": "owned-by",
+      "label": "colonial power",
+      "note": "Spain handed the territory over in 1697.",
+      "from": 1697
+    },
+    {
+      "to": "Spanish Empire",
+      "kind": "owned-by",
+      "label": "previous sovereign",
+      "until": 1697
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Freedom Cry",
+      "role": "main-setting",
+      "note": "Adéwalé arrives in 1735, supports the Maroon rebellion and ||kills the governor Pierre de Fayet||."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting",
+      "note": "War letters tell of the 1751 earthquake and its aftermath."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "mentioned",
+      "note": "The de Grandpré company trades through the city."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned",
+      "note": "Database entries give the colony's history from 1697 to 1770."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Calling the settlement Port-au-Prince in *Freedom Cry* is an anachronism. The French colony existed in the 1730s, but the town was named L'Hôpital until 1749.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Port-au-Prince",
+      "url": "https://assassinscreed.fandom.com/wiki/Port-au-Prince",
+      "site": "acwiki"
+    }
+  ]
+}

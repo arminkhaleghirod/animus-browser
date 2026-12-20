@@ -1,0 +1,227 @@
+{
+  "id": "xerxes-i-of-persia",
+  "type": "character",
+  "wiki_title": "Xerxes I of Persia",
+  "name": "Xerxes I of Persia",
+  "aliases": [
+    "Xerxes the Great"
+  ],
+  "tagline": "Achaemenid king who led the second Persian invasion of Greece in 480 BCE",
+  "summary": "Xerxes I was a king of the Achaemenid Empire during the Greco-Persian Wars and, like his father Darius I, an ally of the Order of the Ancients. He led the second invasion of Greece in 480 BCE. He appears in *Legacy of the First Blade: Hunted* and is mentioned in several other games.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -519,
+    "end": -465,
+    "label": "Achaemenid Persia"
+  },
+  "facts": {
+    "born": {
+      "year": -519,
+      "circa": true,
+      "label": "c. 519 BCE",
+      "place": "Persia"
+    },
+    "died": {
+      "year": -465,
+      "month": 8,
+      "label": "August 465 BCE",
+      "place": "Persia",
+      "cause": "assassinated",
+      "killer": "Darius"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Persian",
+    "occupations": [
+      "king of the Achaemenid Empire"
+    ],
+    "affiliations": [
+      {
+        "group": "Achaemenid Empire",
+        "role": "king"
+      },
+      {
+        "group": "Order of the Ancients",
+        "role": "ally"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed II"
+  },
+  "sections": [
+    {
+      "heading": "King and ally of the Ancients",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Revelations",
+        "Legacy of the First Blade: Hunted"
+      ],
+      "body": "Xerxes was a strong ally of the [[Order of the Ancients]], as his father [[Darius I]] had been. The [[Cult of Kosmos]] also backed his attempt to conquer [[Greece]]. Through its puppet, the Oracle of [[Sanctuary of Delphi|Delphi]], the Cult tried and failed to persuade King [[Leonidas I of Sparta|Leonidas I]] to let Xerxes take the land.\n\nIn *Legacy of the First Blade: Hunted* he is cruel and dictatorial, obsessed with conquering Greece to avenge his father, and he treats resistance to his army as useless."
+    },
+    {
+      "heading": "The second invasion of Greece",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Xerxes led the second Persian invasion of Greece in 480 BCE. Before crossing the river [[Strymon]] he had white horses sacrificed and nine young men and women buried alive. His army then marched on Leonidas' forces at the [[Hot Gates of Thermopylai]] in [[Malis]], the [[Battle of Thermopylae|battle of Thermopylae]].\n\nThe place of the sacrifice became known as [[Xerxes' Sacrifice of the Nine]]. The [[Followers of Ares]] later camped there and were killed by the *misthios* [[Kassandra]]."
+    },
+    {
+      "heading": "The Protectors of Persia",
+      "media": [
+        "Legacy of the First Blade: Hunted",
+        "Assassin's Creed II"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Legacy of the First Blade: Hunted",
+      "body": "Against his tyranny, the Persian nobles [[Darius]], [[Amorges]] and [[Pactyas]] formed the [[Protectors of Persia]], a secret group of resisters. ||@Legacy of the First Blade: Hunted: In August 465 BCE the group attacked Xerxes' convoy, and Darius, disguised as one of the king's agents, used the distraction to come in from behind and assassinate him.|| ||@Assassin's Creed II: This was the first recorded use of the [[Hidden Blade]].|| ||@Legacy of the First Blade: Hunted: His son [[Artaxerxes I of Persia|Artaxerxes I]] succeeded him.||"
+    },
+    {
+      "heading": "Afterwards",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Origins",
+        "Assassin's Creed II"
+      ],
+      "body": "By the time of the [[Peloponnesian War]] a fort in [[Lokris]] bore Xerxes' name, the [[Xerxes Military Fort]]. In the 420s BCE a play by [[Thespis]] about Thermopylae cast an [[Xerxes actor|actor]] known for villain roles as the king.\n\n||@Assassin's Creed: Origins: In 48 BCE [[Amunet|Aya]] called the blade that killed Xerxes a weapon of justice when she gave Darius' Hidden Blade to Bayek.|| ||@Assassin's Creed II: By the Renaissance the Assassins, whom Aya and [[Bayek]] had co-founded, revered Darius for the killing.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -519,
+      "circa": true,
+      "label": "c. 519 BCE",
+      "text": "Born in Persia.",
+      "place": "Persia"
+    },
+    {
+      "year": -480,
+      "label": "480 BCE",
+      "text": "Leads the second Persian invasion of Greece, sacrificing horses and nine young men and women at the Strymon before the clash at Thermopylae.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Hot Gates of Thermopylai",
+      "refs": [
+        "Battle of Thermopylae",
+        "Leonidas I of Sparta"
+      ]
+    },
+    {
+      "year": -465,
+      "month": 8,
+      "label": "August 465 BCE",
+      "text": "Assassinated by Darius during an attack on his convoy by the Protectors of Persia.",
+      "media": [
+        "Legacy of the First Blade: Hunted"
+      ],
+      "place": "Persia",
+      "refs": [
+        "Darius",
+        "Protectors of Persia"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Aya describes the blade that killed Xerxes as a weapon of justice.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Amunet",
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Darius I",
+      "kind": "child-of",
+      "label": "father"
+    },
+    {
+      "to": "Artaxerxes I of Persia",
+      "kind": "parent-of",
+      "label": "son and successor"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "ally-of",
+      "note": "The Cult backed his conquest of Greece."
+    },
+    {
+      "to": "Leonidas I of Sparta",
+      "kind": "enemy-of",
+      "label": "Spartan king at Thermopylae"
+    },
+    {
+      "to": "Protectors of Persia",
+      "kind": "enemy-of",
+      "label": "secret resistance"
+    },
+    {
+      "to": "Darius",
+      "kind": "killed-by",
+      "label": "assassin",
+      "spoiler": "major",
+      "spoiler_media": "Legacy of the First Blade: Hunted"
+    },
+    {
+      "to": "Achaemenid Empire",
+      "kind": "ruled"
+    },
+    {
+      "to": "Battle of Thermopylae",
+      "kind": "participated-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "First mention."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned",
+      "note": "The invasion is planned and his sacrifice site and fort appear."
+    },
+    {
+      "media": "Legacy of the First Blade: Hunted",
+      "role": "antagonist",
+      "note": "First appearance."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Xerxes I of Persia",
+      "url": "https://assassinscreed.fandom.com/wiki/Xerxes_I_of_Persia",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 51,
+  "of": 93,
+  "group": "chain 17 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/51.md",
+  "pages": [
+    {
+      "title": "The Baker's Plaint",
+      "slug": "the-baker-s-plaint",
+      "path": "research/cache/acwiki/text/th/the-baker-s-plaint.wiki",
+      "date": "c. 873 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6786
+    },
+    {
+      "title": "Man of Mystery",
+      "slug": "man-of-mystery",
+      "path": "research/cache/acwiki/text/ma/man-of-mystery.wiki",
+      "date": "870s",
+      "location": "Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 18359
+    }
+  ]
+}

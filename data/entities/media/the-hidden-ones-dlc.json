@@ -1,0 +1,178 @@
+{
+  "id": "the-hidden-ones-dlc",
+  "type": "media",
+  "wiki_title": "The Hidden Ones (DLC)",
+  "name": "The Hidden Ones",
+  "aliases": [],
+  "tagline": "First Origins expansion, sending Bayek to the Sinai Peninsula in 38 BCE",
+  "summary": "*The Hidden Ones* is a downloadable expansion for *Assassin's Creed: Origins*, released on 23 January 2018 by Ubisoft Montreal. Set in 38 BCE, it follows [[Bayek]] to the Sinai Peninsula, where Roman occupiers and a rebel faction are at war, and it continues the story of the Hidden Ones after the Brotherhood's founding.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -38,
+    "end": -38,
+    "label": "Sinai, 38 BCE"
+  },
+  "facts": {
+    "kind": "dlc",
+    "released": {
+      "year": 2018,
+      "month": 1,
+      "day": 23,
+      "label": "23 January 2018"
+    },
+    "developer": "Ubisoft Montreal",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "Microsoft Windows",
+      "PlayStation 4",
+      "Xbox One"
+    ],
+    "setting": {
+      "start": -38,
+      "end": -38,
+      "places": [
+        "Sinai"
+      ]
+    },
+    "protagonists": [
+      "Bayek"
+    ],
+    "series_role": "expansion",
+    "expands": "Assassin's Creed: Origins",
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "Continues the story of the Hidden Ones after the Brotherhood's founding in *Assassin's Creed: Origins*. ||The expansion shows Bayek and Amunet agreeing a creed with the other Hidden Ones after Gamilat's death.||"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "A letter from the Sinai",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "body": "The expansion takes place in 38 BCE, over four years after the [[Hidden Ones]] were founded. A letter from [[Tahira]] reaches [[Bayek]]: the [[Sinai|Sinai Peninsula]] is at war with [[Rome]], and a massacre has cost the order two members. Bayek goes to the region and finds her. She brings him to [[Gamilat]], who commands the local rebels.\n\nThe plan is to lure out General [[Gaius Julius Rufio|Rufio]], the senior Roman in the area, by assassinating three of his officers: [[Tacito]], [[Ptahmose]] and [[Ampelius]]."
+    },
+    {
+      "heading": "The hideout falls",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "body": "The officers die, but the Romans then locate the hideout. Their attack ends with Bayek, Tahira and [[Kashta]] in captivity, and Bayek is crucified. ||[[Amunet]] cuts him down before he dies, and the two free Kashta and Tahira, though Tahira later succumbs to her wounds.||\n\nAmunet warns Bayek that the Sinai Hidden Ones have been too loud, so much that word of them reached her in Rome, and that one of them may be a traitor. Together they find Rufio's men setting a village on fire and put a stop to it. ||They then assassinate Rufio.||"
+    },
+    {
+      "heading": "The rebels and the creed",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "body": "||Amunet next reveals that Gamilat has been provoking Roman soldiers into fights and sheltering his rebels in villages, so that the Romans carry out massacres. Each massacre produces new rebels and swells his army. Bayek confronts him, and Gamilat maintains that he was right. Bayek kills him, and Gamilat regrets what he did as he dies.||\n\n||Amunet and Bayek then settle on a creed with the other Hidden Ones: a vow never to become like Gamilat and use innocents for their own cause. Amunet decides to return to Rome, and Bayek stays in Egypt.||\n\nThe expansion has eight main quests, eight side quests, four papyrus puzzles and two stone circles."
+    }
+  ],
+  "moments": [
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Bayek arrives in the Sinai after Tahira's letter and meets Gamilat.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "place": "Sinai",
+      "refs": [
+        "Bayek",
+        "Tahira",
+        "Gamilat"
+      ]
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Bayek, Tahira and Kashta are captured by the Romans and Bayek is crucified.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "place": "Sinai",
+      "refs": [
+        "Bayek",
+        "Tahira",
+        "Kashta"
+      ]
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Tahira dies of her injuries after Amunet and Bayek free her.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "refs": [
+        "Tahira",
+        "Amunet"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Bayek and Amunet assassinate Rufio.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "refs": [
+        "Gaius Julius Rufio",
+        "Bayek",
+        "Amunet"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Bayek kills Gamilat, and he and Amunet agree on a creed with the other Hidden Ones.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "refs": [
+        "Gamilat",
+        "Bayek",
+        "Amunet",
+        "Hidden Ones"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "day": 23,
+      "label": "23 January 2018",
+      "text": "Release on Microsoft Windows, PlayStation 4 and Xbox One.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Origins",
+      "kind": "related-to",
+      "label": "base game",
+      "note": "The expansion belongs to this game and is set after its events."
+    },
+    {
+      "to": "The Curse of the Pharaohs",
+      "kind": "related-to",
+      "label": "second expansion",
+      "note": "The other of the game's two expansion packs."
+    }
+  ],
+  "appearances": [],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "The Hidden Ones (DLC) (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Hidden_Ones_(DLC)",
+      "site": "acwiki"
+    }
+  ]
+}

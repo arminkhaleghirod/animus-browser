@@ -1,0 +1,240 @@
+{
+  "id": "kanien-keha-ka",
+  "type": "concept",
+  "wiki_title": "Kanien'kehá:ka",
+  "name": "Kanien'kehá:ka",
+  "aliases": [
+    "Mohawk",
+    "People of the Flint"
+  ],
+  "tagline": "The Mohawk nation of the Haudenosaunee, home of the Assassin Connor",
+  "summary": "The Kanien'kehá:ka, called the People of the Flint, are one of the five original nations of the Haudenosaunee or Iroquois Confederacy. In the series they live in villages in the northeast of North America, from a Viking-era settlement in Vinland to Kanatahséton in the 18th century, where Ratonhnhaké:ton grew up.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 875,
+    "end": 2012,
+    "label": "Viking Age to 2012"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The People of the Flint",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The Kanien'kehá:ka are one of the five original nations that make up the [[Iroquois|Haudenosaunee]], the Iroquois Confederacy. They come from the area that became upstate [[New York]] and Quebec. Within the confederacy they hold the titles of elder brothers and keepers of the eastern door of the [[longhouse]]."
+    },
+    {
+      "heading": "The name Mohawk",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "certainty": "disputed",
+      "body": "The nation strongly supported the [[British Army]] in the [[Seven Years' War]] and the American Revolutionary War, and for that reason it was slandered and nicknamed Mohawk. The word is an insult from an Algonquian language and is given as meaning flesh-eater, though that translation is disputed."
+    },
+    {
+      "heading": "Karonhiakèn:iate' in Vinland",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Around 875 CE [[Gorm Kjotvesson]] led an expedition to [[Vinland]] in search of [[Isu]] secrets, using a [[Crystal Balls|Crystal Ball]] as his guide. He was the [[Maegester]] of the [[Wardens of War]], a sect of the [[Order of the Ancients]]. His rival [[Eivor Varinsdottir]] followed him from [[England]] and, while she tracked him, stayed in the Kanien'kehá:ka village of [[Karonhiakèn:iate']], whose people she befriended.\n\n||Eivor assassinated Gorm outside the [[Grand Temple]] and took his Crystal Ball.|| She went back to Karonhiakèn:iate', where [[Karonhiaktátie']] asked her to tell the tribe a [[Norse people|Norse]] story. Before she left she gave the Crystal Ball to [[Konwahawíhshon]], the tribe's leader."
+    },
+    {
+      "heading": "Kanatahséton and the American Revolution",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "In the 18th century the Kanien'kehá:ka village of [[Kanatahséton]] stood beside a lake in the Diamond Basin region of the [[Frontier]]. [[Ratonhnhaké:ton]], a member of the nation, joined the [[Assassins]]. ||@Assassin's Creed III: His mother [[Kaniehtí:io]] raised him alone until she died under burning rubble when he was four.|| His childhood friend [[Kanen'tó:kon]] stayed close to him into adulthood. [[Oiá:ner]], the village's Clan Mother, showed him the village's Crystal Ball, and from it he learned of his destiny with the Assassins.\n\nDuring the American Revolutionary War the Mohawk, pressed by settlers moving into the Mohawk Valley and bound by treaty obligations to the [[British Empire|British Crown]], fought against the [[Continental Army]]. Ratonhnhaké:ton's village stayed neutral. ||@Assassin's Creed III: [[Juno]] had ordered it through the Crystal Ball to protect the Grand Temple.||"
+    },
+    {
+      "heading": "Atasá:ta and the Silent Shadow",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "[[Atasá:ta]] was born a Kanien'kehá:ka, but his Assassin father trained him separately. ||A [[Templars|Templar]] raid killed his father.|| Atasá:ta then roamed the cities in search of those responsible. In 2012 the entertainment branch of the Templar front company [[Abstergo Industries]], [[Abstergo Entertainment]], used his [[Genetic memory|genetic memories]] as the basis of the tertiary stage Animi Avatar called the [[Silent Shadow]], to influence the public through the [[Animus]] games console."
+    }
+  ],
+  "moments": [
+    {
+      "year": 875,
+      "circa": true,
+      "label": "c. 875",
+      "text": "Gorm Kjotvesson leads an expedition to Vinland. Eivor follows him and lives in the Kanien'kehá:ka village of Karonhiakèn:iate'.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Vinland",
+      "refs": [
+        "Gorm Kjotvesson",
+        "Eivor Varinsdottir",
+        "Karonhiakèn:iate'"
+      ]
+    },
+    {
+      "year": 875,
+      "circa": true,
+      "label": "c. 875",
+      "text": "Eivor leaves Gorm's Crystal Ball with Konwahawíhshon, leader of the Kanien'kehá:ka tribe at Karonhiakèn:iate'.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Vinland",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Konwahawíhshon",
+        "Crystal Balls"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Abstergo Entertainment uses Atasá:ta's genetic memories to build the Silent Shadow, a tertiary stage Animi Avatar.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Atasá:ta",
+        "Silent Shadow",
+        "Abstergo Entertainment"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Iroquois",
+      "kind": "part-of",
+      "label": "Haudenosaunee",
+      "note": "One of the five original nations of the confederacy."
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "served-by",
+      "label": "Assassin from Kanatahséton"
+    },
+    {
+      "to": "Kaniehtí:io",
+      "kind": "served-by",
+      "label": "Ratonhnhaké:ton's mother"
+    },
+    {
+      "to": "Kanen'tó:kon",
+      "kind": "served-by",
+      "label": "childhood friend of Ratonhnhaké:ton"
+    },
+    {
+      "to": "Oiá:ner",
+      "kind": "served-by",
+      "label": "Clan Mother of Kanatahséton"
+    },
+    {
+      "to": "Atasá:ta",
+      "kind": "served-by",
+      "label": "son of an Assassin",
+      "note": "Trained separately by his father."
+    },
+    {
+      "to": "Konwahawíhshon",
+      "kind": "commanded-by",
+      "label": "leader of the tribe at Karonhiakèn:iate'"
+    },
+    {
+      "to": "Karonhiaktátie'",
+      "kind": "served-by",
+      "label": "villager of Karonhiakèn:iate'"
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "ally-of",
+      "label": "Eivor",
+      "note": "She befriended the people of Karonhiakèn:iate' and left a Crystal Ball in their keeping."
+    },
+    {
+      "to": "Kanatahséton",
+      "kind": "based-in",
+      "label": "Kanatahséton",
+      "note": "The 18th-century village by a lake in the Diamond Basin."
+    },
+    {
+      "to": "Karonhiakèn:iate'",
+      "kind": "based-in",
+      "label": "Karonhiakèn:iate'",
+      "note": "The village in Vinland around 875."
+    },
+    {
+      "to": "British Army",
+      "kind": "ally-of",
+      "label": "British Army",
+      "note": "The nation backed it in the Seven Years' War and the American Revolutionary War."
+    },
+    {
+      "to": "Continental Army",
+      "kind": "enemy-of",
+      "label": "Continental Army",
+      "note": "The Mohawk fought against it in the American Revolutionary War."
+    },
+    {
+      "to": "Crystal Balls",
+      "kind": "owner-of",
+      "label": "Crystal Ball",
+      "note": "The village of Kanatahséton kept one, and a second came to Karonhiakèn:iate'."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "major",
+      "note": "First appearance. Ratonhnhaké:ton's people and village."
+    },
+    {
+      "media": "The Tyranny of King Washington",
+      "role": "supporting",
+      "note": "The Kanien'kehá:ka speak English throughout."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "supporting",
+      "note": "Karonhiakèn:iate' and its people in Vinland."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "No official reason was given for why the Kanien'kehá:ka speak English throughout The Tyranny of King Washington. A 2013 Q&A on Raptr suggested that the developers found the Kanien'kéha language too slow to translate and put on screen, and that the main game had already shown it authentically.",
+      "kind": "development"
+    },
+    {
+      "text": "Valhalla places the Kanien'kehá:ka across Vinland, which the game stretches from Lake Ontario to the Atlantic coast of Massachusetts Bay. Historically most of that region belonged to the Massachuseuck, an Algonquian people and not Iroquois.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kanien'kehá:ka",
+      "url": "https://assassinscreed.fandom.com/wiki/Kanien'kehá:ka",
+      "site": "acwiki"
+    },
+    {
+      "title": "Raptr Q&A: Assassin's Creed III and The Tyranny of King Washington",
+      "url": "http://raptr.com/UbiGabe/news/5125780515d40ed291/raptr-q-a-assassins-creed",
+      "site": "other"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 40,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-rebellion",
+      "title": "Assassin's Creed: Rebellion",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-rebellion.wiki",
+      "source_chars": 73237,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-rebellion.json",
+      "appears_in": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "batch": 4,
+  "of": 13,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-origins/04.md",
+  "pages": [
+    {
+      "title": "The Crocodile's Scales",
+      "slug": "the-crocodile-s-scales",
+      "path": "research/cache/acwiki/text/th/the-crocodile-s-scales.wiki",
+      "date": "48 BCE",
+      "location": "Faiyum, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 18241
+    },
+    {
+      "title": "The Crocodile's Jaws",
+      "slug": "the-crocodile-s-jaws",
+      "path": "research/cache/acwiki/text/th/the-crocodile-s-jaws.wiki",
+      "date": "48 BCE",
+      "location": "Faiyum Oasis, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 32470
+    }
+  ]
+}

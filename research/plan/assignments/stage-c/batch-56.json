@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 56,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "malcolm-millner",
+      "title": "Malcolm Millner",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ma/malcolm-millner.wiki",
+      "source_chars": 3694,
+      "wikipedia": null,
+      "output": "data/entities/character/malcolm-millner.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Omnibus rival whose company Jacob destroys"
+        }
+      ]
+    },
+    {
+      "id": "xenia",
+      "title": "Xenia",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/xe/xenia.wiki",
+      "source_chars": 3619,
+      "wikipedia": null,
+      "output": "data/entities/character/xenia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Pirate who tells Kassandra of Myrrine's alias Phoenix"
+        }
+      ]
+    },
+    {
+      "id": "brontes",
+      "title": "Brontes",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/br/brontes.wiki",
+      "source_chars": 3510,
+      "wikipedia": null,
+      "output": "data/entities/character/brontes.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Cyclops hybrid created by an artifact, hunted by Kassandra"
+        }
+      ]
+    }
+  ]
+}

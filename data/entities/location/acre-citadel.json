@@ -1,0 +1,143 @@
+{
+  "id": "acre-citadel",
+  "type": "location",
+  "wiki_title": "Acre Citadel",
+  "name": "Acre Citadel",
+  "aliases": [],
+  "tagline": "Fortified residence of Richard I in Acre during the Third Crusade",
+  "summary": "The Acre Citadel was a large fortress in the Rich District of Acre and the main residence of Richard I of England during the Third Crusade. It held the quarters of William of Montferrat, who governed the city while Richard was away fighting.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1191,
+    "end": 1197,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Acre",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "Richard's fortress",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "The citadel stood in the Rich District of [[Acre]], in the [[Kingdom of Jerusalem]]. With massive walls and battlements, it was close to a fortified town in itself, and it was the main residence of [[Richard I of England|Richard I]] during the [[Third Crusade]]. The [[Templars|Templar]] [[William of Montferrat]] had his quarters inside and governed Acre while Richard was away fighting the [[Saracens]]."
+    },
+    {
+      "heading": "Sealing William in, 1191",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "In 1191 [[Al Mualim]] sent a team of [[Assassins]] to keep William inside the citadel so that [[Altaïr Ibn-La'Ahad]] could reach him. The team killed Templar patrols, [[Crusaders]] and William's personal bodyguard, [[Isembart]], who gave away that William knew of Altaïr's [[Hunt for the Nine|mission]] and had set an ambush for him. The team disrupted it. Altaïr then entered the guarded fortress, took out the [[archer]]s along the perimeter and ||@Assassin's Creed: killed William||."
+    },
+    {
+      "heading": "The Templar departure and a later meeting",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Bloodlines",
+        "Assassin's Creed II"
+      ],
+      "body": "||@Assassin's Creed: After William's death the Templars took over the citadel, intending to move to [[Cyprus]] to escape further Assassin attacks.|| In October 1191 their fleet left Acre. Altaïr attacked the citadel but reached it too late to stop the ships. He did beat and capture [[Maria Thorpe]], whom the new Templar Grand Master, [[Armand Bouchart]], had left behind. Altaïr then decided to follow to Cyprus and look into the Templars' activities.\n\n||@Assassin's Creed II: In 1197 Altaïr and Maria, by then married, met at the top of the citadel's tower, and there conceived their son [[Sef Ibn-La'Ahad|Sef]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "A team of Assassins sent by Al Mualim holds William of Montferrat inside the citadel, and Altaïr Ibn-La'Ahad enters and kills him.",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Acre",
+      "refs": [
+        "William of Montferrat",
+        "Altaïr Ibn-La'Ahad",
+        "Al Mualim"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 1191,
+      "month": 10,
+      "label": "October 1191",
+      "text": "As the Templar fleet leaves Acre, Altaïr attacks the citadel too late to stop it, and captures Maria Thorpe.",
+      "media": [
+        "Assassin's Creed: Bloodlines"
+      ],
+      "place": "Acre",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Maria Thorpe",
+        "Armand Bouchart"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1197,
+      "label": "1197",
+      "text": "Altaïr and Maria, now married, meet at the top of the citadel's tower, and their son Sef is conceived.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Acre",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Maria Thorpe",
+        "Sef Ibn-La'Ahad"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Acre",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "setting",
+      "note": "Altaïr infiltrates the citadel to assassinate William of Montferrat."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "setting",
+      "note": "An Assassin team clears the way for Altaïr's strike on William."
+    },
+    {
+      "media": "Assassin's Creed: Bloodlines",
+      "role": "setting",
+      "note": "Altaïr attacks the citadel as the Templar fleet leaves and captures Maria Thorpe."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "A modern-day conversation places Altaïr and Maria at the top of its tower in 1197."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "setting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The citadel is based on a real Templar fortress and castle that stood in Acre.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Acre Citadel",
+      "url": "https://assassinscreed.fandom.com/wiki/Acre_Citadel",
+      "site": "acwiki"
+    }
+  ]
+}

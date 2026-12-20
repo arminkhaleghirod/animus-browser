@@ -1,0 +1,111 @@
+{
+  "id": "caravanserai-baghdad",
+  "type": "location",
+  "wiki_title": "Caravanserai, Baghdad",
+  "name": "Caravanserai, Baghdad",
+  "aliases": [
+    "Caravanserai"
+  ],
+  "tagline": "Merchants' halt on the western edge of Baghdad, used to recruit laborers for dig sites",
+  "summary": "The Caravanserai stood on the western outskirts of Baghdad, near the Water Mill and southwest of the 'Aqarquf Dunes. In the 860s it was the base of a soap mill owner who supplied workers to excavations for buried Isu technology.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Baghdad",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "Base of the mill owner",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The caravanserai housed merchants, livestock and caravans. [[Mas'ood Al-Ya'qoob]], a soap mill owner in [[Baghdad]], used it to procure laborers for dig sites. ||He was the [[Order of the Ancients]] member known as Al-Ghul, and the Order was searching those sites for buried [[Isu]] technology.||\n\nIn the 860s the [[Assassins|Hidden Ones]] traced Mas'ood to the site with help from the [[Zanj Rebellion|Zanj rebels]] [[Ali ibn Muhammad]] and [[Beshi]]. The Master Assassin [[Roshan]] and her apprentice [[Basim Ibn Ishaq]] went there so that Basim could carry out his first assassination of an Order target. [[Enkidu]] helped Basim find ways in: travelling merchants whose goods Mas'ood had detained, and workers waiting to be freed, drew the guards' attention. ||Basim reached a roof and hanged Mas'ood with a rope from above his balcony.||\n\nLater Basim came back to rescue a young informant of Ali's who had hidden in a jar of spices after his cover was blown. He slipped past the [[Abbasid Caliphate|Caliphate]] guards searching for the boy."
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "The Hidden Ones, helped by Ali ibn Muhammad and Beshi, uncover the caravanserai as Mas'ood's base.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Mas'ood Al-Ya'qoob",
+        "Ali ibn Muhammad",
+        "Beshi"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "||Basim kills Mas'ood by hanging him from a roof, in his first assassination of an Order target.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "spoiler": "major",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Roshan"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Basim returns to rescue a young informant of Ali's from Caliphate guards.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Ali ibn Muhammad"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Baghdad",
+      "kind": "located-in",
+      "label": "city",
+      "note": "It lay on the western outskirts, near the Water Mill."
+    },
+    {
+      "to": "Mas'ood Al-Ya'qoob",
+      "kind": "owned-by",
+      "label": "soap mill owner",
+      "note": "He used it as his base of operations."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "Basim assassinates Mas'ood during his first Order target, and later rescues an informant there."
+    },
+    {
+      "media": "Valley of Memory",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Caravanserai, Baghdad",
+      "url": "https://assassinscreed.fandom.com/wiki/Caravanserai,_Baghdad",
+      "site": "acwiki"
+    }
+  ]
+}

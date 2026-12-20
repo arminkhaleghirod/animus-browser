@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 32,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "nehal",
+      "title": "Nehal",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ne/nehal.wiki",
+      "source_chars": 18052,
+      "wikipedia": null,
+      "output": "data/entities/character/nehal.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "major",
+          "note": "Childhood friend revealed as a projection of the Isu consciousness."
+        }
+      ]
+    }
+  ]
+}

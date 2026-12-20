@@ -1,0 +1,137 @@
+{
+  "id": "oni-yuri",
+  "type": "character",
+  "wiki_title": "Oni-yuri",
+  "name": "Oni-yuri",
+  "aliases": [],
+  "tagline": "Pirate's daughter and poisoner who joins the Kakushiba ikki in Sengoku-period Japan",
+  "summary": "Oni-yuri (鬼百合) is the daughter of a Japanese pirate known as the Poisoner, and learned her father's craft as a child. In the late 16th century she crosses paths with Fujibayashi Naoe and Yasuke in the port town of Tsuruga, and later joins their league, the Kakushiba ikki, as its expert on poisons. She is a recruitable ally in *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1582,
+    "end": 1582,
+    "label": "Sengoku-period Japan"
+  },
+  "facts": {
+    "gender": "female",
+    "species": "human",
+    "nationality": "Japanese",
+    "occupations": [
+      "poisoner",
+      "Assassin"
+    ],
+    "affiliations": [
+      {
+        "group": "Japanese Brotherhood of Assassins",
+        "role": "member of the Kakushiba ikki"
+      }
+    ],
+    "historical": false,
+    "voice": "Momona Tamada",
+    "first_appearance": "Assassin's Creed: Shadows"
+  },
+  "sections": [
+    {
+      "heading": "Daughter of the Poisoner",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Oni-yuri's father was a pirate called [[The Poisoner]], and from him she learned how different poisons work. She understood that he had taken to piracy to keep her fed.\n\nWhen she fell ill while he was away, ||a local samurai from [[Amiko Estate]] went looking for him and killed him. The samurai then took advantage of her while she was sick||. Left alone, she held off the local bullies, who resented her father's crimes. ||She also had a private aim: vengeance.|| ||She began to poison the samurai slowly while he slept.||\n\nOni-yuri also claimed to have cursed the Fukui merchant family for disrespecting her father. The curse was an invention. The family believed in it anyway, and their own fear damaged their business."
+    },
+    {
+      "heading": "The thugs of Tsuruga",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "In [[Tsuruga]] Oni-yuri kept up an innocent manner. When local thugs spoke ill of her father, ||she slipped small doses of poison into their meals||. The men fell sick but still cornered her and came close to killing her. [[Fujibayashi Naoe]] and [[Yasuke]], two members of the [[Japanese Brotherhood of Assassins|Kakushiba ikki]], overheard the quarrel and stepped in.\n\nShe begged the pair to prove her innocence. They went to look for clues while she stayed behind with the thugs, who held her as a precaution. When they returned, they reported that aconite powder had turned up, but that the thugs' kitchen was filthy and spoiled food could just as easily have made them ill. The evidence settled nothing. The thugs' leader told his men to hurt her anyway, and they backed off only when Naoe stood in the way."
+    },
+    {
+      "heading": "Joining the Kakushiba ikki",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "At her hut in the [[Scorched Hamlet]], two men were harassing Oni-yuri when Naoe and Yasuke arrived. She told them her father had not been a pirate and that the men had stolen her bag, which she said had been taken to the [[Tsuruga Sea Port]]. They recovered it and found aconite flowers inside.\n\nBack at the hut they confronted her about the thugs. She admitted that the men had spread lies about her father and that she had wanted them to suffer. ||She also told them of her real mission against the man who had killed her father.|| Oni-yuri returned to Amiko Estate, where that man was at his lowest.\n\nShe berated him there, and he threatened to kill her. Naoe and Yasuke arrived and the samurai attacked them. ||After they defeated him, he called her pathetic and no better than her pirate father. She said good night and stabbed him in the throat, killing him.|| Naoe and Yasuke challenged her over her lies, and she told them the truth about her father and what the samurai had done to her.\n\nNaoe offered her another path. She said she knew what anger felt like, because [[Oda Nobunaga]] had invaded her home province of [[Iga]] and nearly wiped out her village in the [[Tenshō Iga War]]. Oni-yuri doubted that she could start over and asked what to do with her rage. Naoe promised that they would help and show her their way. She agreed to join the league, and promised to try to be honest with them, before heading to their hideout."
+    },
+    {
+      "heading": "At the homestead",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "At [[Tomiko's Homestead]] Oni-yuri turned out to be a slacker and a prankster. She dodged her chores by hiding from [[Tomiko]], who answered by withholding food or sweets. Her favorite target for pranks was [[Rokkaku Katsuhime]]. When she learned that the young [[Junjiro]] had a crush on her, she thought it was cute and nothing more.\n\nWithin the league she is the expert on poisons, a skill she first used against her enemies."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "The Poisoner",
+      "kind": "child-of",
+      "label": "father",
+      "note": "A pirate who taught her about poisons.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "ally-of",
+      "label": "fellow member of the Kakushiba ikki",
+      "note": "Intervened in her fight with the Tsuruga thugs and later offered her a place in the league."
+    },
+    {
+      "to": "Yasuke",
+      "kind": "ally-of",
+      "label": "fellow member of the Kakushiba ikki",
+      "note": "Helped Naoe investigate the poisoning and recover her bag."
+    },
+    {
+      "to": "Japanese Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "Kakushiba ikki"
+    },
+    {
+      "to": "Tomiko",
+      "kind": "ally-of",
+      "label": "keeper of the homestead",
+      "note": "Withholds food or sweets when Oni-yuri skips her chores."
+    },
+    {
+      "to": "Tomiko's Homestead",
+      "kind": "lived-in",
+      "label": "league headquarters"
+    },
+    {
+      "to": "Scorched Hamlet",
+      "kind": "lived-in",
+      "label": "hut",
+      "note": "Her hut stands in the hamlet."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "major",
+      "note": "Recruitable ally voiced by Momona Tamada; if she is not recruited she becomes an assassination target at the Scorched Hamlet."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Oni-yuri is voiced by the Canadian actress Momona Tamada.",
+      "kind": "development"
+    },
+    {
+      "text": "Outside Canon Mode, if Gennojo is also recruited, he and Oni-yuri prank each other around the homestead. If Naoe romanced Gennojo, Oni-yuri can tease her about her preferences without disapproving.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "Her name joins the Japanese words for demon (oni) and lily (yuri), and means the tiger lily. In the Japanese language of flowers the tiger lily stands for wealth, while the closely related orange lily symbolizes hatred or revenge, which may echo her quest.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oni-yuri",
+      "url": "https://assassinscreed.fandom.com/wiki/Oni-yuri",
+      "site": "acwiki"
+    }
+  ]
+}

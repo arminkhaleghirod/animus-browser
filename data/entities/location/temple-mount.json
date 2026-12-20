@@ -1,0 +1,78 @@
+{
+  "id": "temple-mount",
+  "type": "location",
+  "wiki_title": "Temple Mount",
+  "name": "Temple Mount",
+  "aliases": [],
+  "tagline": "Hill in Jerusalem crowned by the Dome of the Rock and the al-Aqsa Mosque",
+  "summary": "The Temple Mount is a hill in Jerusalem with an artificial plateau on top. The Dome of the Rock and the al-Aqsa Mosque stand there. During the Third Crusade it lay in the city's Rich District, and Altaïr visited it in *Assassin's Creed*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1191,
+    "end": 1191,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Jerusalem",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The hill in 1191",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "A large wall enclosed the hill, and only two heavily guarded entrances led in. The [[Dome of the Rock]] and the [[al-Aqsa Mosque]] stood on its plateau, and the ancient [[Solomon's Temple|Temple of Solomon]] lay beneath it.\n\nIn 1191 the [[Templars|Templar]] [[Majd Addin]] held a public execution near the western wall. ||The [[Assassins|Assassin]] [[Altaïr Ibn-La'Ahad]] killed him there.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Majd Addin holds a public execution near the western wall of the Temple Mount. ||Altaïr Ibn-La'Ahad assassinates him there.||",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Majd Addin",
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Jerusalem",
+      "kind": "located-in",
+      "label": "city",
+      "note": "The hill lay in the city's Rich District."
+    },
+    {
+      "to": "Majd Addin",
+      "kind": "occurred-at",
+      "label": "Majd Addin",
+      "note": "He held a public execution near the western wall.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "setting",
+      "note": "Altaïr visits the hill in Jerusalem's Rich District, where Majd Addin holds a public execution."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Temple Mount (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Temple_Mount",
+      "site": "acwiki"
+    }
+  ]
+}

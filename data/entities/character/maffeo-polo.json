@@ -1,0 +1,228 @@
+{
+  "id": "maffeo-polo",
+  "type": "character",
+  "wiki_title": "Maffeo Polo",
+  "name": "Maffeo Polo",
+  "aliases": [
+    "Matteo Polo"
+  ],
+  "tagline": "Venetian merchant and explorer, uncle of Marco Polo and honorary Assassin",
+  "summary": "Maffeo Polo was a Venetian merchant born around 1230, the brother of Niccolò Polo and uncle of Marco Polo. With Niccolò he set up trading posts in Constantinople, Sudak and the western Mongol Empire. In 1257 the brothers became honorary Assassins at Masyaf and took charge of Altaïr's Codex and his five keys.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1230,
+    "end": 1309,
+    "label": "13th-century Mediterranean"
+  },
+  "facts": {
+    "born": {
+      "year": 1230,
+      "circa": true,
+      "label": "c. 1230",
+      "place": "Venice"
+    },
+    "died": {
+      "year": 1309,
+      "circa": true,
+      "label": "c. 1309"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Venetian",
+    "occupations": [
+      "merchant",
+      "explorer",
+      "Assassin"
+    ],
+    "affiliations": [
+      {
+        "group": "Levantine Brotherhood of Assassins",
+        "role": "honorary member",
+        "from": 1257
+      },
+      {
+        "group": "Italian Brotherhood of Assassins"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: The Secret Crusade"
+  },
+  "sections": [
+    {
+      "heading": "Merchant brothers of Venice",
+      "body": "Maffeo was born in [[Venice]] around 1230, in the same year as his brother [[Niccolò Polo]]. In 1250 the two sailed for Constantinople, then held by the Latin Empire, hoping to profit from the occupation. They founded a trading outpost there, later adding posts at Sudak and in the western Mongol Empire, and spent the following years traveling between that city and [[Florence]]. During this time Niccolò's son [[Marco Polo]] was born, making Maffeo his uncle.\n\nIn 1255 the brothers befriended the Levantine Assassin [[Darim Ibn-La'Ahad]], whose father [[Altaïr Ibn-La'Ahad]] was Mentor of the Levantine Brotherhood. Darim invited them to [[Masyaf]], and they traveled south by way of [[Acre]].",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "heading": "Masyaf and the Codex",
+      "body": "The Polos reached Masyaf in 1257 and stayed six months. Niccolò was often at Altaïr's side. Maffeo longed to sail again, and Niccolò told him about the fortress's Assassin heritage to pass the time.\n\nWhen the first Mongol attacks reached the castle in the [[Fall of Masyaf]], Altaïr gave the brothers his [[Altaïr Ibn-La'Ahad's Codex|Codex]] and used an [[Apple of Eden 2|Apple of Eden]] to guide them out. At the foot of the fortress he gave Niccolò five keys to look after. Two days later a Mongol scouting party attacked them and the Codex was lost. The brothers kept the keys, returned to Constantinople as honorary members of the Assassin Order (Altaïr and Darim had inducted them in 1257), and began setting up a trading post and a guild there. Elsewhere they set up other [[Assassins Guilds|guilds]], among them one in Venice.\n\nBefore leaving for the Mongol Empire in 1259, they hid the keys across Constantinople and the surrounding area. Later, together with Marco, they reached the Mongol Empire, met [[Kublai Khan]] and recovered the Codex, which they carried back to Venice.\n\nGenerations afterward [[Sofia Sartor]] ran a bookshop from the Polos' old trading post in Constantinople. By translating the books they had hidden, she helped her future husband [[Ezio Auditore da Firenze]] find four of the five keys.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: The Secret Crusade"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1230,
+      "circa": true,
+      "label": "c. 1230",
+      "text": "Maffeo Polo is born in Venice, in the same year as his brother Niccolò.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Niccolò Polo"
+      ]
+    },
+    {
+      "year": 1250,
+      "label": "1250",
+      "text": "The brothers leave Venice for Constantinople under the Latin Empire and set up a trading outpost.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople"
+    },
+    {
+      "year": 1255,
+      "label": "1255",
+      "text": "The brothers befriend Darim Ibn-La'Ahad, who invites them to Masyaf, and they sail to Acre on the way.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Acre",
+      "refs": [
+        "Darim Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1257,
+      "label": "1257",
+      "text": "Maffeo and Niccolò arrive in Masyaf and spend six months there with Altaïr.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1257,
+      "label": "1257",
+      "text": "During the first Mongol attacks on Masyaf, Altaïr gives the brothers his Codex and leads them out of the fortress. He gives Niccolò five keys at its foot. A Mongol scouting party attacks them two days later and the Codex is lost.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Fall of Masyaf",
+        "Altaïr Ibn-La'Ahad's Codex"
+      ]
+    },
+    {
+      "year": 1259,
+      "label": "1259",
+      "text": "Before leaving for the Mongol Empire, the Polos hide the five keys across Constantinople and the surrounding area.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople"
+    },
+    {
+      "year": 1309,
+      "circa": true,
+      "label": "c. 1309",
+      "text": "Maffeo dies at about the age of 79.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Niccolò Polo",
+      "kind": "sibling-of",
+      "label": "brother",
+      "note": "They traded and traveled together for most of their lives."
+    },
+    {
+      "to": "Marco Polo",
+      "kind": "relative-of",
+      "label": "nephew"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "ally-of",
+      "label": "Mentor",
+      "note": "He entrusted the Codex to the Polos at Masyaf."
+    },
+    {
+      "to": "Darim Ibn-La'Ahad",
+      "kind": "friend-of",
+      "label": "friend",
+      "note": "Darim invited the brothers to Masyaf."
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "honorary member"
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "member-of"
+    },
+    {
+      "to": "Venice",
+      "kind": "born-in"
+    },
+    {
+      "to": "Fall of Masyaf",
+      "kind": "participated-in",
+      "note": "He and Niccolò were led out of the fortress during the first Mongol attacks."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "supporting",
+      "note": "Co-recipient of Altaïr's Codex and keys, and founder of the Constantinople guild."
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Italian version of *Assassin's Creed: Revelations* calls him Matteo Polo.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maffeo Polo",
+      "url": "https://assassinscreed.fandom.com/wiki/Maffeo_Polo",
+      "site": "acwiki"
+    }
+  ]
+}

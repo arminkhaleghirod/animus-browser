@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 46,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "julius-ii",
+      "title": "Julius II",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ju/julius-ii.wiki",
+      "source_chars": 5521,
+      "wikipedia": null,
+      "output": "data/entities/character/julius-ii.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "New Pope after Rodrigo who orders Cesare's arrest."
+        }
+      ]
+    },
+    {
+      "id": "khaliset",
+      "title": "Khaliset",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/kh/khaliset.wiki",
+      "source_chars": 5466,
+      "wikipedia": null,
+      "output": "data/entities/character/khaliset.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "The Hyena, abducting people for silica experiments."
+        }
+      ]
+    },
+    {
+      "id": "al-hasan-ibn-musa",
+      "title": "Al-Hasan ibn Musa",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/al/al-hasan-ibn-musa.wiki",
+      "source_chars": 5450,
+      "wikipedia": null,
+      "output": "data/entities/character/al-hasan-ibn-musa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Banu Musa inventor brother who upgrades Basim's tools."
+        }
+      ]
+    }
+  ]
+}

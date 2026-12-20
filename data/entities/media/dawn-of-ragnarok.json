@@ -1,0 +1,404 @@
+{
+  "id": "dawn-of-ragnarok",
+  "type": "media",
+  "wiki_title": "Dawn of Ragnarök",
+  "name": "Dawn of Ragnarök",
+  "aliases": [
+    "Assassin's Creed Valhalla: Dawn of Ragnarök"
+  ],
+  "tagline": "Third Valhalla expansion, set among the dwarves of Svartálfaheimr in Norse myth",
+  "summary": "Dawn of Ragnarök is the third and last story expansion for Assassin's Creed: Valhalla, released on 10 March 2022. Ubisoft Sofia made it, and it takes place in the dwarven kingdom of Svartálfaheimr, where invaders from Múspellsheimr have taken Odin's son prisoner. The player takes the role of Odin.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -75000,
+    "end": 2020,
+    "label": "Isu-era Svartálfaheimr, seen in 2020"
+  },
+  "facts": {
+    "kind": "dlc",
+    "released": {
+      "year": 2022,
+      "month": 3,
+      "day": 10,
+      "label": "10 March 2022"
+    },
+    "developer": "Ubisoft Sofia",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "Microsoft Windows",
+      "PlayStation 4",
+      "PlayStation 5",
+      "Xbox One",
+      "Xbox Series S",
+      "Xbox Series X",
+      "Google Stadia",
+      "Amazon Luna"
+    ],
+    "setting": {
+      "start": -75000,
+      "end": 2020,
+      "places": [
+        "Svartálfaheimr",
+        "Eitri",
+        "Ravensthorpe",
+        "Vangrinn"
+      ]
+    },
+    "protagonists": [
+      "Odin",
+      "Eivor Varinsdottir"
+    ],
+    "antagonists": [
+      "Surtr",
+      "Sinmara"
+    ],
+    "series_role": "expansion",
+    "expands": "Assassin's Creed: Valhalla",
+    "modern_day": {
+      "extent": "framing",
+      "playable": false,
+      "note": "The story is presented as Eivor's visions of Odin. ||@Assassin's Creed: Valhalla: Basim Ibn Ishaq relives them in 2020 through the Portable Animus HR-8.5.|| The player controls no one in the present day."
+    },
+    "play": {
+      "style": "action-rpg",
+      "structure": "open region of Svartálfaheimr entered through Eivor's dreams",
+      "standalone": "It needs Valhalla and is built for Power level 340, but it can be started from New Game with a pre-built character and plays apart from the base story.",
+      "known_for": [
+        "The Hugr-Rip bracer and its stolen powers",
+        "Playing as Odin",
+        "The dwarven realm of Svartálfaheimr",
+        "A Grammy-winning score"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "PC",
+          "score": "76/100 (12 critics)"
+        },
+        {
+          "source": "OpenCritic",
+          "score": "75 average, 43% recommend"
+        },
+        {
+          "source": "IGN",
+          "platform": "PlayStation 5",
+          "score": "6/10"
+        },
+        {
+          "source": "GameSpot",
+          "score": "6/10"
+        },
+        {
+          "source": "Metro GameCentral",
+          "score": "6/10"
+        },
+        {
+          "source": "Hardcore Gamer",
+          "score": "3.5/5"
+        },
+        {
+          "source": "Hobby Consolas",
+          "score": "81/100"
+        },
+        {
+          "source": "GamingTrend",
+          "platform": "PC",
+          "score": "8.5/10"
+        },
+        {
+          "source": "God is a Geek",
+          "platform": "PlayStation 5",
+          "score": "9/10"
+        },
+        {
+          "source": "Eurogamer",
+          "score": "Recommended"
+        },
+        {
+          "source": "Metacritic users",
+          "platform": "PC",
+          "score": "7.3/10 (109 ratings)"
+        }
+      ],
+      "awards": [
+        "65th Annual Grammy Awards: Best Score Soundtrack for Video Games and Other Interactive Media (Stephanie Economou), the first award in that category",
+        "4th Society of Composers & Lyricists Awards: Outstanding Original Score for Interactive Media"
+      ],
+      "critics": "Reviewers praised the new god-like Hugr powers, the scale of the map and the treatment of Norse myth. They found the structure repetitive and the story weak and separate from Eivor's own arc. IGN and GameSpot gave it 6/10, while God is a Geek gave 9/10.",
+      "players": "The Metacritic PC user score was 7.3 out of 10 from 109 ratings. A GamesRadar writer said the expansion made him tired of Valhalla after about 180 hours.",
+      "standing": "Retrospective coverage describes it as the largest and most ambitious of the three expansions, and opinion stays divided on whether the story and repeated structure hold it back."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "Added Svartálfaheimr and its dwarves as a played setting in Valhalla, with Surtr, Sinmara, Glöð and Eysa as new characters and the elven Salakar as a new Piece of Eden."
+      },
+      {
+        "kind": "introduced",
+        "text": "||The Salakar holds Baldr's spirit, and Odin's use of it against Surtr starts Ragnarök. Odin then sends Juno, who appears as Hyrrokin, to collect it.||"
+      },
+      {
+        "kind": "departure",
+        "text": "The player takes the role of Odin in Isu-era Norse settings, about 75,000 BCE, which steps outside the historical setting of the base game."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Release and place in the season",
+      "media": [
+        "Dawn of Ragnarök",
+        "Assassin's Creed: Valhalla",
+        "Wrath of the Druids",
+        "The Siege of Paris"
+      ],
+      "body": "*Dawn of Ragnarök* is the third and last story expansion for [[Assassin's Creed: Valhalla]], after [[Wrath of the Druids]] and [[The Siege of Paris]]. Ubisoft Sofia developed it on the AnvilNext 2.0 engine for [[Ubisoft]], and it was released on 10 March 2022 on Windows, PlayStation 4 and 5, Xbox One, Xbox Series S and X, Google Stadia and Amazon Luna. Its American rating is M (Mature).\n\nUbisoft's store text describes a Norse-myth setting in which invaders of frost and flame threaten the [[Nine Realms]]. The dwarven kingdom of [[Svartálfaheimr]] is crumbling, and [[Surtr]], an immortal fire giant, has taken [[Odin]]'s son [[Baldr]] prisoner. Buyers at launch also received a gear set, a mount skin and a raven skin called the Twilight Pack."
+    },
+    {
+      "heading": "Dreams of a god",
+      "media": [
+        "Dawn of Ragnarök",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The expansion opens in [[Ravensthorpe]]. [[Eivor Varinsdottir]] glimpses a vision of fire consuming the world, and after resting beneath the settlement's tree, which has become overgrown with mistletoe, sleeps and relives a rescue attempt in Svartálfaheimr. Later she burns mistletoe in braziers around a ritual circle in the settlement, and the visions return. They follow the god Odin, whom the dreamer calls Havi. ||@Assassin's Creed: Valhalla: Eivor is a reincarnation of Odin, and the visions are Odin's genetic memories.||\n\nOdin and his wife [[Frigg]] enter Svartálfaheimr to find Baldr, and their search starts in the ruined dwarven city of [[Eitri]]. The invaders are the [[Muspels]], led by Surtr and his wife [[Sinmara]]. ||@Dawn of Ragnarök: Sinmara kills Frigg, and Odin is left for dead.|| The dwarves [[Sigrun]] and [[Halstein]] rescue him from the ruins of Eitri and give him the bracer [[Hugr-Rip]]. Surtr's other children, [[Glöð]] and [[Eysa]], also appear in the war, and the dwarven smith [[Ivaldi]] leads a resistance network against the occupiers. ||@Dawn of Ragnarök: Odin frees the captured Ivaldi and kills Glöð, then fights Eysa, who escapes and later sides with him.||"
+    },
+    {
+      "heading": "The Salakar and the war with Surtr",
+      "media": [
+        "Dawn of Ragnarök",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Odin recovers the [[Salakar]], an elven vessel made to hold souls, and agrees to trade it to Sinmara for his son. ||@Dawn of Ragnarök: At the exchange the captive she hands over is a jötunn in disguise. Odin finds the bodies of Baldr and Frigg posed in the prison of [[Feigardr]], learns that Baldr's spirit is already inside the Salakar, and kills Sinmara, who has just killed Eysa for her betrayal.||\n\nOdin later returns to [[Maekinn]], the tower at the center of Eitri. ||@Dawn of Ragnarök: He lures Surtr there, weakens him and uses the Salakar, now charged with Baldr's light, to destroy him. The beam of light that rises from the tower splits the sky and marks the start of [[Ragnarök]].|| ||@Dawn of Ragnarök: A figure named Hyrrokin, who is the Isu [[Juno]], warns him of what follows. He tells her to take the Salakar from the ashes and empty it, hoping Baldr's spirit will be released.|| Odin swears that he will remember this life through Ragnarök.\n\nThe events belong to Isu history, about 75,000 BCE. ||@Assassin's Creed: Valhalla: Basim Ibn Ishaq relives these memories in 2020 through the Portable Animus HR-8.5.||"
+    },
+    {
+      "heading": "Play and structure",
+      "media": [
+        "Dawn of Ragnarök",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Odin's main tool is the Hugr-Rip, a bracer that draws the essence of fallen enemies and turns it into powers. With the power of [[Múspellsheimr]] he can pass through lava and take the guise of a Muspel, and the atgeir [[The Impaler]] is among his weapons. Yggdrasil shrines and Hugr blooms refill the bracer.\n\nThe expansion is built for Power level 340, the end of the base game. A player below that level who starts the first memory is offered a Boost that raises Power to 340, grants several skills at full strength and lends gear that is taken away on waking. The expansion can also be started from New Game with a pre-built character, and that save is confined to Svartálfaheimr. The rest of *Valhalla*, *Wrath of the Druids* and *The Siege of Paris* are then out of reach."
+    },
+    {
+      "heading": "Music",
+      "media": [
+        "Dawn of Ragnarök"
+      ],
+      "body": "[[Stephanie Economou]] wrote the score, with backing vocals from [[Einar Selvik]], the singer Ari Mason and the folk metal group Wilderun. The 24-track album came out digitally on 10 March 2022. At the 65th Annual Grammy Awards on 5 February 2023 it won the first Grammy for Best Score Soundtrack for Video Games and Other Interactive Media. It also won Outstanding Original Score for Interactive Media at the Society of Composers & Lyricists Awards on 15 February 2023."
+    },
+    {
+      "heading": "Critical response",
+      "media": [
+        "Dawn of Ragnarök"
+      ],
+      "body": "Reviews were mixed to favorable. Critics praised the new Hugr powers, the large map and the handling of Norse myth, and counted it the largest and most ambitious of the three expansions. They also called it repetitive, since it reuses the base game's mechanics, and several found the story weak and cut off from Eivor's own arc. Some doubted that its fantasy elements belong in the series."
+    }
+  ],
+  "moments": [
+    {
+      "year": -75000,
+      "circa": true,
+      "label": "c. 75,000 BCE",
+      "text": "Surtr's Muspels invade Svartálfaheimr and capture Baldr; Odin and Frigg go to rescue him. ||The events end with Surtr's destruction at Maekinn, which sets off Ragnarök.||",
+      "media": [
+        "Dawn of Ragnarök"
+      ],
+      "place": "Svartálfaheimr",
+      "refs": [
+        "Odin",
+        "Surtr",
+        "Baldr"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Dawn of Ragnarök"
+    },
+    {
+      "year": 2020,
+      "label": "2020",
+      "text": "Eivor's visions of Odin are relived through the Portable Animus HR-8.5. ||@Assassin's Creed: Valhalla: The person reliving them is Basim Ibn Ishaq.||",
+      "media": [
+        "Dawn of Ragnarök",
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 3,
+      "day": 10,
+      "label": "10 March 2022",
+      "text": "Dawn of Ragnarök and its soundtrack are released.",
+      "media": [
+        "Dawn of Ragnarök"
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 2,
+      "day": 5,
+      "label": "5 February 2023",
+      "text": "The soundtrack wins the first Grammy for Best Score Soundtrack for Video Games and Other Interactive Media.",
+      "media": [
+        "Dawn of Ragnarök"
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 2,
+      "day": 15,
+      "label": "15 February 2023",
+      "text": "The soundtrack wins Outstanding Original Score for Interactive Media at the Society of Composers & Lyricists Awards.",
+      "media": [
+        "Dawn of Ragnarök"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Valhalla",
+      "kind": "related-to",
+      "label": "base game",
+      "note": "The expansion adds to Valhalla and needs it, apart from the exclusive New Game start."
+    },
+    {
+      "to": "The Siege of Paris",
+      "kind": "successor-of",
+      "label": "previous expansion"
+    },
+    {
+      "to": "Wrath of the Druids",
+      "kind": "related-to",
+      "label": "first expansion"
+    },
+    {
+      "to": "The Forgotten Saga",
+      "kind": "related-to",
+      "label": "later free update",
+      "note": "It follows Odin's story after the loss of Baldr."
+    },
+    {
+      "to": "Assassin's Creed: Valhalla – Forgotten Myths",
+      "kind": "related-to",
+      "label": "comic",
+      "note": "The prequel comic follows Baldr, Eysa and Surtr from the mythic side."
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "In Norse myth, Glöð is the wife of Logi and the mother of Eysa. The expansion makes Glöð a son of Surtr and Eysa his daughter.",
+      "kind": "history"
+    },
+    {
+      "text": "In Norse myth, Sinmara is attested only in the poem Fjölsvinnsmál, as the keeper of the weapon Lævateinn and the wife of Mímir. The expansion makes her Surtr's wife.",
+      "kind": "history"
+    },
+    {
+      "text": "Eysa is voiced by the Canadian actor Amber Goldfarb.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dawn of Ragnarök (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Dawn_of_Ragnarök",
+      "site": "acwiki"
+    },
+    {
+      "title": "Baldr (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Baldr",
+      "site": "acwiki"
+    },
+    {
+      "title": "Surtr (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Surtr",
+      "site": "acwiki"
+    },
+    {
+      "title": "Sinmara (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Sinmara",
+      "site": "acwiki"
+    },
+    {
+      "title": "Glöð (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Glöð",
+      "site": "acwiki"
+    },
+    {
+      "title": "Eysa (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Eysa",
+      "site": "acwiki"
+    },
+    {
+      "title": "Salakar (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Salakar",
+      "site": "acwiki"
+    },
+    {
+      "title": "Ivaldi (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Ivaldi",
+      "site": "acwiki"
+    },
+    {
+      "title": "Svartálfaheimr (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Svartálfaheimr",
+      "site": "acwiki"
+    },
+    {
+      "title": "Restless Dreams (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Restless_Dreams",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Rescue (Valhalla) (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Rescue_(Valhalla)",
+      "site": "acwiki"
+    },
+    {
+      "title": "Gift to the God (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Gift_to_the_God",
+      "site": "acwiki"
+    },
+    {
+      "title": "Pride of the Aesir (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Pride_of_the_Aesir",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Reckoning (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Reckoning",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Valhalla: Dawn of Ragnarök soundtrack (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed_Valhalla:_Dawn_of_Ragnarök_soundtrack",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Valhalla (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Valhalla",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Dawn of Ragnarok critic reviews (Metacritic)",
+      "url": "https://legacy.prod.metacritic.com/game/pc/assassins-creed-valhalla-dawn-of-ragnarok/critic-reviews",
+      "site": "press"
+    },
+    {
+      "title": "Dawn of Ragnarok (OpenCritic)",
+      "url": "https://opencritic.com/game/12859/assassins-creed-valhalla-dawn-of-ragnarok",
+      "site": "press"
+    },
+    {
+      "title": "AC Valhalla: Dawn of Ragnarok Reviews (GamePressure)",
+      "url": "https://www.gamepressure.com/newsroom/ac-valhalla-dawn-of-ragnarok-reviews-more-of-the-same-with-extras/zb4142",
+      "site": "press"
+    },
+    {
+      "title": "I think I've finally had enough of Assassin's Creed Valhalla after Dawn of Ragnarok (GamesRadar)",
+      "url": "https://gamesradar.com/i-think-ive-finally-had-enough-of-assassins-creed-valhalla-after-dawn-of-ragnarok",
+      "site": "press"
+    }
+  ]
+}

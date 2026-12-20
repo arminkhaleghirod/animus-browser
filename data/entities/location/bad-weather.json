@@ -1,0 +1,164 @@
+{
+  "id": "bad-weather",
+  "type": "location",
+  "wiki_title": "Bad Weather",
+  "name": "Bad Weather",
+  "aliases": [],
+  "tagline": "Brooklyn nightclub where Desmond Miles worked as a bartender",
+  "summary": "Bad Weather is a nightclub in Brooklyn, New York City, open for at least nine years before 2012. Desmond Miles was hired there as a bartender in 2003, after he ran away from his family and the Assassins' compound.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 2003,
+    "end": 2012,
+    "label": "Modern-day New York"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Brooklyn",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "Desmond behind the bar",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed"
+      ],
+      "body": "In 2003 [[Desmond Miles]] had left his family and the Assassin compound at [[the Farm]] in the [[Black Hills]] of [[South Dakota]]. He applied at Bad Weather and the owner took him on as a bartender, which Desmond put down to his looks and smile. He became known for the \"Shirley Templar\", a Shirley Temple spiked with gin. One patron asked for four at once.\n\nHe worked there for nine years. On 1 September 2012 the [[Templars]] kidnapped him to be the 17th test subject of the [[Animus Project]] at [[Abstergo Industries]]. He fled Abstergo on 8 September with help from [[Lucy Stillman]], ||@Assassin's Creed: an undercover Assassin||, and rejoined the [[Assassins]] the next day. His friends at the bar knew nothing of this, and on 13 September, after two weeks without him, they put up missing posters around the city."
+    }
+  ],
+  "moments": [
+    {
+      "year": 2003,
+      "label": "2003",
+      "text": "Desmond Miles, having left his family and the Farm, is hired as a bartender at Bad Weather.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Desmond Miles"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 1,
+      "label": "1 September 2012",
+      "text": "The Templars kidnap Desmond to be the 17th test subject of Abstergo's Animus Project.",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Templars",
+        "Abstergo Industries",
+        "Animus Project"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 8,
+      "label": "8 September 2012",
+      "text": "Desmond escapes from Abstergo with help from Lucy Stillman.",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Lucy Stillman"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 9,
+      "label": "9 September 2012",
+      "text": "Desmond rejoins the Assassins.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Assassins"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 13,
+      "label": "13 September 2012",
+      "text": "Desmond's friends from the bar put up missing posters across New York City after two weeks without word from him.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "New York City"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Brooklyn",
+      "kind": "located-in",
+      "label": "borough"
+    },
+    {
+      "to": "New York City",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Desmond Miles",
+      "kind": "lived-in",
+      "label": "bartender",
+      "note": "He worked there for nine years."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Shown in Desmond's Journey, an Animus simulation of his time as a bartender."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In the non-canonical Les Deux Royaumes comic run *Assassin's Creed*, the first issue, \"Desmond\", has him work at a Parisian bar called L'Horizon instead.",
+      "kind": "continuity",
+      "certainty": "non-canon"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bad Weather",
+      "url": "https://assassinscreed.fandom.com/wiki/Bad_Weather",
+      "site": "acwiki"
+    }
+  ]
+}

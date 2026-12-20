@@ -1,0 +1,127 @@
+{
+  "id": "maharet",
+  "type": "character",
+  "wiki_title": "Maharet",
+  "name": "Maharet",
+  "aliases": [],
+  "tagline": "Egyptian wife of Taharqa and daughter of Ghupa, living in Sais in 48 BCE",
+  "summary": "Maharet was an Egyptian woman of Sais in the Ptolemaic Kingdom. She was the daughter of Ghupa, the wife of the grand planner Taharqa and the mother of Kawab. She appears in *Assassin's Creed: Origins*, where the Medjay Bayek meets her family.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "gender": "female",
+    "species": "human",
+    "nationality": "Egyptian",
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "Family in Sais",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Maharet was the daughter of [[Ghupa]] and the wife of [[Taharqa]], the grand planner of [[Sais]]. She bore Taharqa a son, [[Kawab]], and the family lived in a villa in Sais. Taharqa was also steward of [[Letopolis]] and spent much of his time working there, so the care of the family fell to her.\n\nShe did not know that her husband belonged to the [[Order of the Ancients]]. ||@Assassin's Creed: Origins: Taharqa was also the Scarab, the man who had Ghupa tortured.||"
+    },
+    {
+      "heading": "Bayek in her house",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 48 BCE the Medjay [[Bayek]] of [[Siwa]] brought a badly beaten Ghupa home to Sais, and Maharet treated his wounds. She asked Ghupa, \"Father, what have you done this time?\" When Bayek read a parchment from Ghupa that named Letopolis, she told him her husband worked in that city and could help him in his search for the Scarab.\n\nSome time later she, Kawab and Ghupa joined Taharqa and Bayek for a family dinner in Letopolis. Bayek was taken away after drinking his wine. ||@Assassin's Creed: Origins: Only Taharqa knew the cup had been poisoned.||\n\nThe next day the three travelled to the [[Temple of Horus]] and ||@Assassin's Creed: Origins: found Taharqa dead at Bayek's hands||. Maharet said the Medjay had brought blood and death to her house. ||@Assassin's Creed: Origins: Bayek answered that her husband was the Scarab and had tortured her father, and Ghupa nodded to confirm it.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Maharet tends the wounded Ghupa after Bayek brings him to her villa in Sais, and sends Bayek toward Taharqa at Letopolis.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Sais",
+      "refs": [
+        "Ghupa",
+        "Bayek",
+        "Taharqa"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "At the Temple of Horus she finds Taharqa dead and accuses Bayek, until Ghupa confirms that Taharqa was the Scarab.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Temple of Horus",
+      "refs": [
+        "Taharqa",
+        "Ghupa",
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Taharqa",
+      "kind": "spouse-of",
+      "label": "husband"
+    },
+    {
+      "to": "Taharqa",
+      "kind": "betrayed-by",
+      "label": "husband",
+      "note": "He hid his membership of the Order of the Ancients and his role as the Scarab from her.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Ghupa",
+      "kind": "child-of",
+      "label": "father"
+    },
+    {
+      "to": "Kawab",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Bayek",
+      "kind": "enemy-of",
+      "label": "Medjay",
+      "note": "She blames him for Taharqa's death until the truth is told.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Sais",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Letopolis",
+      "kind": "lived-in",
+      "note": "Visited while her husband worked there as steward."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Wife of Taharqa and daughter of Ghupa, met in the quests The Scarab's Sting and The Scarab's Lies."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Maharet",
+      "url": "https://assassinscreed.fandom.com/wiki/Maharet",
+      "site": "acwiki"
+    }
+  ]
+}

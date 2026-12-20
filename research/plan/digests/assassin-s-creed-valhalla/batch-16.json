@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 16,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/16.md",
+  "pages": [
+    {
+      "title": "Puppets and Prisoners",
+      "slug": "puppets-and-prisoners",
+      "path": "research/cache/acwiki/text/pu/puppets-and-prisoners.wiki",
+      "date": "c. 874",
+      "location": "Folcanstan, Cent, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 28809
+    },
+    {
+      "title": "The Man Behind the Man",
+      "slug": "the-man-behind-the-man",
+      "path": "research/cache/acwiki/text/th/the-man-behind-the-man.wiki",
+      "date": "c. 874",
+      "location": "Rouecistre Fortress, Cent, Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 14020
+    }
+  ]
+}

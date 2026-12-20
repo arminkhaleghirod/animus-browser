@@ -1,0 +1,142 @@
+{
+  "id": "miki-castle",
+  "type": "location",
+  "wiki_title": "Miki Castle",
+  "name": "Miki Castle",
+  "aliases": [
+    "三木城"
+  ],
+  "tagline": "Castle in Harima, seat of the Bessho clan during the Sengoku period",
+  "summary": "Miki Castle was a Japanese castle in Miki during the Sengoku period and the seat of the daimyo Bessho Nagaharu of the Bessho clan. Its ruins have been a National Historic Site since 2013. It is a setting in *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1576,
+    "end": 1582,
+    "label": "Sengoku period Japan"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Miki",
+    "real_world": true,
+    "status": "ruins protected as a National Historic Site since 2013"
+  },
+  "sections": [
+    {
+      "heading": "Seat of the Bessho clan",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Miki Castle stood in Miki, in [[Japan]], during the [[Sengoku period]]. Its builder, the daimyo [[Bessho Nagaharu]] of the Bessho clan, ruled from it.\n\nIn 1576 the Mōri clan openly opposed the [[Oda clan]], which was pushing its authority toward Harima. Nagaharu was an ally of [[Oda Nobunaga]] and went to [[Kyoto]] repeatedly to confirm the alliance. In 1578 Nobunaga's commander [[Toyotomi Hideyoshi]] attacked the Mōri in the Chūgoku provinces. Nagaharu chose to resist and to help the Mōri by shutting himself inside Miki Castle. Hideyoshi besieged it for two years, seized the forts around it and starved Nagaharu of provisions. ||The siege ended with Nagaharu's surrender. He, his wife and his younger brother Tomoyuki committed seppuku in exchange for the lives of the castle's soldiers, and Nagaharu died in 1580.||"
+    },
+    {
+      "heading": "Harumasa takes the castle",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "In 1582 [[Bessho Harumasa]], a retainer of the Bessho clan known as the Ox, set out to build a resistance against the Oda and to win back his clan's power through bloodshed. After ||Nobunaga's death at [[Honnō-ji]]||, Harumasa and his forces retook Miki Castle from the remnants of the Oda clan with little trouble and kept Hideyoshi's men away.\n\nThis drew the notice of [[Fujibayashi Naoe]] and [[Yasuke]] of the [[Japanese Brotherhood of Assassins|Kakushiba ikki]]. With [[Koshiro]], a former Bessho samurai, and other conscripts, they attacked the castle to assassinate Harumasa. ||Harumasa was a hidden member of the [[Shinbakufu]] and shared the blame for the death of Naoe's father, [[Fujibayashi Nagato]].||\n\nNaoe released the rest of Koshiro's fellow conscripts and shot down some gunmen, leaving Yasuke free to confront the Ox and his men. Yasuke challenged Harumasa to a duel, and Harumasa's right hand, known as [[Database: The Tsuno|The Tsuno]], offered to fight in his place. ||Yasuke killed the Tsuno in combat.|| Koshiro and the conscripts then left to meet Nakamura Tadashige at [[Kyokaiji Temple]], while Naoe and Yasuke went deeper into the castle to confront Harumasa.\n\n||They defeated him and questioned him about the box the Shinbakufu had stolen from [[Iga]], but he knew nothing of it.|| He told Naoe that it was his first time outside Harima and that he owed his loyalty to a figure called the Tatsu, [[Ashikaga Yoshiaki]], who had promised support in retaking the castle. When he asked what would happen to his men, Naoe told him they could choose their own path, and he scoffed at the idea. ||At Naoe's signal, Yasuke beheaded him, and Harumasa thanked him for granting a warrior's death.||\n\nSome time afterwards Naoe and Yasuke returned, defeated the castle's four samurai daisho and climbed to the top of the tenshu, from where they looked out over Himeji."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1576,
+      "label": "1576",
+      "text": "The Mōri clan openly opposes the Oda clan, which is expanding its authority toward Harima.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Oda clan"
+      ]
+    },
+    {
+      "year": 1578,
+      "label": "1578",
+      "text": "Toyotomi Hideyoshi attacks the Mōri in the Chūgoku provinces. Bessho Nagaharu resists and shuts himself in Miki Castle, and Hideyoshi begins a two-year siege.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Toyotomi Hideyoshi",
+        "Bessho Nagaharu",
+        "Oda Nobunaga"
+      ]
+    },
+    {
+      "year": 1580,
+      "label": "1580",
+      "text": "Nagaharu surrenders. He, his wife and his younger brother Tomoyuki commit seppuku in exchange for the lives of the castle's soldiers.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Bessho Nagaharu"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "After the death of Oda Nobunaga at Honnō-ji, Bessho Harumasa retakes Miki Castle from the remnants of the Oda clan.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Bessho Harumasa",
+        "Honnō-ji"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Fujibayashi Naoe, Yasuke and Koshiro assault the castle. Yasuke kills the Tsuno and beheads Harumasa.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Fujibayashi Naoe",
+        "Yasuke",
+        "Koshiro",
+        "Bessho Harumasa"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "year": 2013,
+      "label": "2013",
+      "text": "The castle's ruins are protected as a National Historic Site."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Miki",
+      "kind": "located-in",
+      "label": "town"
+    },
+    {
+      "to": "Bessho Nagaharu",
+      "kind": "created-by",
+      "label": "builder",
+      "note": "The daimyo built the castle and ruled from it."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "setting",
+      "note": "Naoe and Yasuke assault the castle to assassinate Bessho Harumasa."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Miki Castle",
+      "url": "https://assassinscreed.fandom.com/wiki/Miki_Castle",
+      "site": "acwiki"
+    }
+  ]
+}

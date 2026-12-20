@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-rogue",
+  "title": "Assassin's Creed: Rogue",
+  "batch": 2,
+  "of": 5,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-rogue/02.md",
+  "pages": [
+    {
+      "title": "We the People",
+      "slug": "we-the-people",
+      "path": "research/cache/acwiki/text/we/we-the-people.wiki",
+      "date": "July 1754",
+      "location": "Albany, New York, British America",
+      "source": "Shay Cormac",
+      "length": 11001
+    },
+    {
+      "title": "Fiat Lux",
+      "slug": "fiat-lux",
+      "path": "research/cache/acwiki/text/fi/fiat-lux.wiki",
+      "date": "July 1754",
+      "location": "Sleepy Hollow, New York, British America",
+      "source": "Shay Cormac",
+      "length": 7836
+    },
+    {
+      "title": "Kyrie Eleison",
+      "slug": "kyrie-eleison",
+      "path": "research/cache/acwiki/text/ky/kyrie-eleison.wiki",
+      "date": "1 November 1755",
+      "location": "Lisbon, Portugal",
+      "source": "Shay Cormac",
+      "length": 4567
+    },
+    {
+      "title": "Freewill",
+      "slug": "freewill",
+      "path": "research/cache/acwiki/text/fr/freewill.wiki",
+      "date": "Late 1755 - early 1756",
+      "location": "Davenport Homestead, Massachusetts Bay, British America",
+      "source": "Shay Cormac",
+      "length": 7233
+    },
+    {
+      "title": "The Color of Right",
+      "slug": "the-color-of-right",
+      "path": "research/cache/acwiki/text/th/the-color-of-right.wiki",
+      "date": "June 1756",
+      "location": "New York City, New York, British America",
+      "source": "Shay Cormac",
+      "length": 8967
+    },
+    {
+      "title": "A Long Walk and a Short Drop",
+      "slug": "a-long-walk-and-a-short-drop",
+      "path": "research/cache/acwiki/text/a-/a-long-walk-and-a-short-drop.wiki",
+      "date": "June 1756",
+      "location": "New York City, New York, British America",
+      "source": "Shay Cormac",
+      "length": 6679
+    },
+    {
+      "title": "Circumstances",
+      "slug": "circumstances",
+      "path": "research/cache/acwiki/text/ci/circumstances.wiki",
+      "date": "1756",
+      "location": "Albany, New York, British AmericaVallée Verte, British AmericaFort La Croix, British America",
+      "source": "Shay Cormac",
+      "length": 9296
+    }
+  ]
+}

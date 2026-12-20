@@ -1,0 +1,166 @@
+{
+  "id": "battle-of-amphipolis",
+  "type": "event",
+  "wiki_title": "Battle of Amphipolis",
+  "name": "Battle of Amphipolis",
+  "aliases": [],
+  "tagline": "Spartan and Athenian armies clash in Makedonia in 422 BCE",
+  "summary": "The Battle of Amphipolis was fought in 422 BCE at Amphipolis in Makedonia during the Peloponnesian War. The Spartan commander Brasidas faced an Athenian army under the strategist Kleon for control of a city Brasidas had taken two years earlier. It is the setting of a late quest in *Assassin's Creed: Odyssey*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -422,
+    "end": -422,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "start": {
+      "year": -422,
+      "label": "422 BCE",
+      "place": "Amphipolis"
+    },
+    "end": {
+      "year": -422,
+      "label": "422 BCE",
+      "place": "Amphipolis"
+    },
+    "place": "Amphipolis",
+    "outcome": "Sparta won the battle, and the losses on both sides pushed Athens and Sparta toward a fifty-year peace.",
+    "part_of": "Peloponnesian War"
+  },
+  "sections": [
+    {
+      "heading": "Brasidas takes the city",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "In the winter of 424 BCE the Spartan commander [[Brasidas]] approached [[Amphipolis]], an Athenian colony in [[Thrace]] on the [[Strymon]] river. He appealed to residents who chafed under Athenian rule and took the colony without bloodshed. Athens sent [[Thucydides]] to defend it, but he arrived too late: in the time he needed, Brasidas had already rallied allies from neighbouring city-states, who wanted to throw off what they called Athenian tyranny. Athens could not retake Amphipolis and blamed Thucydides for the loss, exiling him."
+    },
+    {
+      "heading": "The truce and its end",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "Sparta sent Brasidas no reinforcements, so in 423 BCE he agreed a truce with Athens to keep what he had won. The Athenian politician [[Nicias]] and Sparta both wanted a settlement. The statesman and general [[Kleon]] wanted to go on fighting. That indecision lasted until 422 BCE, when Kleon was elected one of Athens' strategists. He committed the city to the fight for Amphipolis, and the truce ended."
+    },
+    {
+      "heading": "The second battle",
+      "media": [
+        "Discovery Tour: Ancient Greece",
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Kleon sent for reinforcements from Thrace and Makedonia. While he waited, his soldiers began to waver. They called him soft and incompetent next to Brasidas, and the taunts made him impatient enough to attack before the reinforcements came. Scouting forward, he found the city seemingly undefended, though the emptiness was an illusion.\n\nBrasidas had placed his men in nearby woods with a view of the Athenian camp. Because the Athenians outnumbered him, he planned an attack in two prongs, and his forces reoccupied Amphipolis in the meantime. The Athenians pulled back to Eion Port before the plan could start. Kleon, watching the Spartans retake the city, then ordered a retreat to wait for his reinforcements once more. His men, confused by the contradictory orders, fell into disarray, and Brasidas attacked.\n\n||@Assassin's Creed: Odyssey: [[Alexios|Deimos]], an agent of the [[Cult of Kosmos]] who supported Kleon and the [[Delian League]], killed Brasidas in the battle. Soon afterwards [[Kassandra]] killed Kleon, who had shot an arrow into Deimos' back.|| Spartan forces numbered about 2,500 and Athenian forces about 2,000. The Spartans lost seven men and the Athenians about 600."
+    },
+    {
+      "heading": "Aftermath",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "Hostility between Sparta and Athens eased. The Athenian army went home to [[Port of Piraeus|Piraeus]], and Sparta recalled the reinforcements it had sent for Brasidas. ||The loss of two of their great leaders pushed both city-states toward peace.|| Nicias brought forward a treaty, the [[Peace of Nicias]], and the two sides set their quarrel aside. The treaty called for fifty years of peace, but it broke within a decade."
+    }
+  ],
+  "moments": [
+    {
+      "year": -424,
+      "label": "Winter 424 BCE",
+      "text": "Brasidas takes the Athenian colony of Amphipolis without bloodshed. Thucydides arrives too late to defend it and is later exiled.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Amphipolis",
+      "refs": [
+        "Brasidas",
+        "Thucydides"
+      ]
+    },
+    {
+      "year": -423,
+      "label": "423 BCE",
+      "text": "Brasidas, left without reinforcements by Sparta, agrees a truce with Athens to hold his gains.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "refs": [
+        "Brasidas"
+      ]
+    },
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "Kleon is elected strategist and ends the truce. Athens and Sparta fight the second battle at Amphipolis.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Amphipolis",
+      "refs": [
+        "Kleon",
+        "Brasidas"
+      ]
+    },
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "||@Assassin's Creed: Odyssey: Brasidas dies at the hands of Deimos, and Kassandra kills Kleon.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Amphipolis",
+      "refs": [
+        "Brasidas",
+        "Kleon",
+        "Kassandra",
+        "Alexios"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Peloponnesian War",
+      "kind": "part-of",
+      "label": "conflict"
+    },
+    {
+      "to": "Amphipolis",
+      "kind": "occurred-at",
+      "label": "site of the battle"
+    },
+    {
+      "to": "Battle of Sphakteria",
+      "kind": "successor-of",
+      "label": "preceding battle"
+    },
+    {
+      "to": "Peace of Nicias",
+      "kind": "predecessor-of",
+      "label": "peace treaty",
+      "note": "The treaty followed the battle and called for fifty years of peace."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "The battle is the setting of the quest We Will Rise."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "major",
+      "note": "A tour covers the capture of Amphipolis, the truce, the battle and the peace that followed."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "||@Discovery Tour: Ancient Greece: In the historical account, Kleon was killed by a Thracian soldier. Brasidas survived his mortal wound long enough to be carried back to Amphipolis and told of the victory.||",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Battle of Amphipolis",
+      "url": "https://assassinscreed.fandom.com/wiki/Battle_of_Amphipolis",
+      "site": "acwiki"
+    }
+  ]
+}

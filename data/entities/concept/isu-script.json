@@ -1,0 +1,197 @@
+{
+  "id": "isu-script",
+  "type": "concept",
+  "wiki_title": "Isu script",
+  "name": "Isu script",
+  "aliases": [],
+  "tagline": "Cuneiform-like writing of the Isu, carved into their temples and technology",
+  "summary": "The Isu script was the writing system of the Isu. It decorates their temples and machines and tells their history, and humans kept recognizing it as a symbol long after the Isu fell. Its characters turn up in vaults, tombs and ruins from the Renaissance Vatican to Viking-age England.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {},
+  "sections": [
+    {
+      "heading": "In the Isu ruins",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed III",
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The [[Isu]] used the script to decorate their [[Temple (Isu)|complexes]] and [[Piece of Eden|technologies]] and to tell their own history. It runs along the walls and floors of their sites, mixed with other symbols, and is seen in the [[Vatican Vault]] and in the Temple of Pythagoras in *The Da Vinci Disappearance*, in the Grand Temple of *Assassin's Creed III*, at Chichen Itza in *Assassin's Creed III: Liberation*, and in sites of *Origins* and *Odyssey*.\n\nIn 48 BCE the Messenger said that the walls had told of the coming of the person he was speaking to. He called the walls a tragic story that the Isu transcribed onto their structures and artifacts, by an author they never knew."
+    },
+    {
+      "heading": "After the Isu",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Brahman",
+        "Assassin's Creed: Last Descendants – Locus",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The script fell out of use after the [[Great Catastrophe]] and the near-extinction of the Isu, but some humans went on recognizing it as a symbol. In the 16th century [[Nostradamus]] used characters from it to hide his [[Nostradamus Enigmas|Enigmas]] across [[Paris]]. At least one document in the script, the [[Voynich manuscript]], survived to the 19th century at the least.\n\nBy 2020 more examples had been found around the world, and a few fragments had been translated, notably by the Assassin [[Antony Henry]]."
+    },
+    {
+      "heading": "How it was made",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Nobody knows whether the script is an alphabet, with a symbol for each letter or sound, or a logographic system with a symbol for each word. It looks like cuneiform, the earliest known script. [[Antoine Henry]], Associate Art Director at Ubisoft Singapore, built it from Latin, Greek and Sanskrit, as a possible ancestor of the Indo-European languages.\n\nIn January 2021 a Russian Twitter user, @venngar_0011, tried to transcribe the script as found in *Valhalla*. Henry approved of the attempt and congratulated the author.",
+      "certainty": "canon"
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "The Messenger says that the walls of the Isu spoke of a coming visitor and carry a story the Isu transcribed without knowing its author.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Isu"
+      ]
+    },
+    {
+      "year": 1500,
+      "circa": true,
+      "label": "16th century",
+      "text": "Nostradamus hides his Enigmas across Paris with characters taken from the Isu script.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Nostradamus",
+        "Nostradamus Enigmas"
+      ]
+    },
+    {
+      "year": 2020,
+      "label": "By 2020",
+      "text": "More examples of the script have been found around the world, and the Assassin Antony Henry has translated a few fragments.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Antony Henry"
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "label": "January 2021",
+      "text": "A Russian Twitter user, @venngar_0011, attempts a transcription of the Isu script seen in Valhalla. Antoine Henry congratulates the author.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Antoine Henry"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "writers",
+      "note": "The script was the Isu's own system of writing."
+    },
+    {
+      "to": "Antoine Henry",
+      "kind": "created-by",
+      "label": "designer",
+      "note": "The Ubisoft Singapore art director who made the script for the games."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "minor",
+      "note": "Script in the Vatican Vault."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "minor"
+    },
+    {
+      "media": "The Da Vinci Disappearance",
+      "role": "minor",
+      "note": "Script in the Temple of Pythagoras."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "cameo",
+      "note": "The Voynich manuscript."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "cameo",
+      "note": "The Voynich manuscript."
+    },
+    {
+      "media": "Assassin's Creed: Brahman",
+      "role": "cameo",
+      "note": "The Voynich manuscript."
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Locus",
+      "role": "cameo",
+      "note": "The Voynich manuscript."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "minor",
+      "note": "Nostradamus's Enigmas."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "minor"
+    },
+    {
+      "media": "The Fate of Atlantis",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor",
+      "note": "The Mask of the Ibis."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "supporting"
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Antoine Henry, Associate Art Director at Ubisoft Singapore, created the script from Latin, Greek and Sanskrit, designing it as a possible precursor to Indo-European languages.",
+      "kind": "development"
+    },
+    {
+      "text": "The script resembles cuneiform in look and style. Whether it is an alphabet or a logographic system is unknown.",
+      "kind": "development"
+    },
+    {
+      "text": "In January 2021 a fan, the Russian Twitter user @venngar_0011, tried to transcribe the script and posted an approximate alphabet guide. Antoine Henry praised the work.",
+      "kind": "reception"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Isu script",
+      "url": "https://assassinscreed.fandom.com/wiki/Isu_script",
+      "site": "acwiki"
+    }
+  ]
+}

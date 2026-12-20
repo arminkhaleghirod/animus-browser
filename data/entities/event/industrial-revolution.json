@@ -1,0 +1,117 @@
+{
+  "id": "industrial-revolution",
+  "type": "event",
+  "wiki_title": "Industrial Revolution",
+  "name": "Industrial Revolution",
+  "aliases": [],
+  "tagline": "Era of rapid industrial change from the late 18th to the mid-19th century",
+  "summary": "The Industrial Revolution was an era of rapid transition to new manufacturing processes, running from the late 18th to the mid-19th century. It brought machine production and more efficient steam and water power, and it took place in Western Europe and North America.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1780,
+    "end": 1850,
+    "label": "Late 18th to mid-19th century"
+  },
+  "facts": {
+    "place": "Europe"
+  },
+  "sections": [
+    {
+      "heading": "The era and its inventions",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ],
+      "body": "Manufacturing changed fast from the late 18th century to the middle of the 19th. Machine production arrived, and steam and water power became more efficient. It took place across Western Europe and North America, and it overlapped the [[Napoleonic Wars]], the [[First Anglo-Afghan War]], the [[Victorian era]] and the [[American Civil War]].\n\nIn the series, the [[Templars]] took a leading role over humanity during these years. They influenced and developed many of the era's industrial inventions, and the most notable result was the emergence of [[capitalism]]."
+    },
+    {
+      "heading": "Edison, Ford and Tesla",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "In the later phase of the era, placed mainly in the early 20th century, inventors such as [[Thomas Edison]], [[Henry Ford]] and [[Nikola Tesla]] made great advances in industry and technology. ||A great deal of their work was the result of an [[Apple of Eden 4|Apple of Eden]] that passed between the three of them.||"
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Napoleonic Wars",
+      "kind": "successor-of",
+      "label": "preceding event",
+      "note": "The era follows the Napoleonic Wars."
+    },
+    {
+      "to": "World War I",
+      "kind": "predecessor-of",
+      "label": "following event",
+      "note": "World War I follows the era."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "A glyph puzzle shows an Apple of Eden passing between Edison, Ford and Tesla."
+    },
+    {
+      "media": "Assassin's Creed: Revelations – Discover Your Legacy",
+      "role": "minor"
+    },
+    {
+      "media": "XIXth Century Search Engine",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "major"
+    },
+    {
+      "media": "The Dreadful Crimes",
+      "role": "minor"
+    },
+    {
+      "media": "Jack the Ripper (DLC)",
+      "role": "minor"
+    },
+    {
+      "media": "The Last Maharaja",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Templars",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Locus",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "minor"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Industrial Revolution",
+      "url": "https://assassinscreed.fandom.com/wiki/Industrial_Revolution",
+      "site": "acwiki"
+    }
+  ]
+}

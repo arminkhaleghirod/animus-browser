@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 98,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "river-thames",
+      "title": "River Thames",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ri/river-thames.wiki",
+      "source_chars": 5394,
+      "wikipedia": null,
+      "output": "data/entities/location/river-thames.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Waterway used for boats and river parkour"
+        }
+      ]
+    },
+    {
+      "id": "tower-of-london",
+      "title": "Tower of London",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/to/tower-of-london.wiki",
+      "source_chars": 5376,
+      "wikipedia": null,
+      "output": "data/entities/location/tower-of-london.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Where Evie hunts the Shroud and kills Thorne"
+        }
+      ]
+    },
+    {
+      "id": "ireland",
+      "title": "Ireland",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ir/ireland.wiki",
+      "source_chars": 5313,
+      "wikipedia": null,
+      "output": "data/entities/location/ireland.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Shay's Irish heritage and upbringing."
+        }
+      ]
+    },
+    {
+      "id": "miki-castle",
+      "title": "Miki Castle",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/mi/miki-castle.wiki",
+      "source_chars": 5293,
+      "wikipedia": null,
+      "output": "data/entities/location/miki-castle.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Bessho clan stronghold tied to Harumasa's rebellion."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "battle-of-chippenham",
+  "type": "event",
+  "wiki_title": "Battle of Chippenham",
+  "name": "Battle of Chippenham",
+  "aliases": [],
+  "tagline": "Night battle of January 878 between Guthrum's Viking army and King Alfred's Wessex",
+  "summary": "In January 878 the Viking leader Guthrum and the Raven Clan shieldmaiden Eivor Varinsdottir attacked the village of Chippenham, then in the hands of King Alfred of Wessex. The battle takes place at the end of the Viking invasions of England, and it is the setting of the quest Holy Day in *Assassin's Creed: Valhalla*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 878,
+    "end": 878,
+    "label": "Viking invasions of England"
+  },
+  "facts": {
+    "start": {
+      "year": 878,
+      "month": 1,
+      "label": "January 878",
+      "place": "Chippenham"
+    },
+    "end": {
+      "year": 878,
+      "month": 1,
+      "label": "January 878",
+      "place": "Chippenham"
+    },
+    "place": "Chippenham",
+    "outcome": "Guthrum and Eivor took the village and King Alfred retreated.",
+    "part_of": "Viking expansion"
+  },
+  "sections": [
+    {
+      "heading": "The road to Cippanhamm",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The [[Great Heathen Army]] under [[Guthrum]] had agreed a truce with King [[Alfred the Great|Alfred]] at [[Wareham|Werham]] in Wessex. [[Eivor Varinsdottir]] arrived as talks soured, and Alfred told both of them that his army had ||killed [[Ubba Ragnarsson]]||. Guthrum broke the truce, burned Werham and escaped Alfred's men.\n\nEivor then called on her allies, Norse and Saxon alike, while Guthrum asked her to help free his soldiers held at the [[Hamtun Blockade]]. Once they were rescued, the two met at a camp on the edge of Cippanhamm. Eivor met Guthrum and his commander [[Soma]] there and saw that the allies she had called had come. Eivor split the assault on the village into groups, each with its own task. She told her followers that \"Aelfred is mine.\""
+    },
+    {
+      "heading": "The night of the feast",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed Valhalla: Geirmund's Saga"
+      ],
+      "body": "The assault fell on the night of the Saxon feast. Eivor slipped into the village church with Soma and [[Ljufvina Bjarmarsdottir]] and found Reeve [[Goodwin]] waiting there as a decoy to cover Alfred's escape. At Eivor's request the two women left, and Eivor and Goodwin fought in single combat. ||@Assassin's Creed: Valhalla: Eivor killed Goodwin.|| Meanwhile a company of [[Hel-hides]] under [[Birna Gormsdóttir]] joined the Danes against the Saxons outside, and Alfred left the village with thirty men, heading for Somerton.\n\nIn the open Eivor found the village swamped with Saxon soldiers and ended up pinned down beside Soma. ||@Assassin's Creed: Valhalla: Soma was run through by a sword; she killed the man who struck her, gave a war cry and died as Eivor watched from a distance.|| Eivor fought on to reach her other allies and could not save [[Hunwald]], a friend from [[Lincolnshire|Lincolnscire]], who ||@Assassin's Creed: Valhalla: died of his wounds||. She and Guthrum cut down the Saxons in the village square until the survivors fled, and they held Chippenham."
+    },
+    {
+      "heading": "Pyres and doubts",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed Valhalla: Geirmund's Saga"
+      ],
+      "body": "Both sides lost many men. The Saxon army withdrew and Alfred went into hiding. Eivor built funeral pyres for her dead: ||@Assassin's Creed: Valhalla: Soma, Hunwald and [[Hjorr Halfsson]], the partner of Ljufvina||. Afterwards she and Guthrum spoke about the future of Wessex in the village church, where Guthrum vowed to protect his people and Wessex whatever it cost while he looked at a Christian cross.\n\nAfter the pyres [[Geirmund Hel-hide]] arrived to find his warriors unhurt and his mother in mourning, ||@Assassin's Creed Valhalla: Geirmund's Saga: he had lost his father, Hjorr||. Ljufvina gave him Hjorr's seax and warned him to be careful around Guthrum. Geirmund then spoke with Eivor about Guthrum, who seemed torn over Christianity, and distrusted him even more as an oath-breaker."
+    }
+  ],
+  "moments": [
+    {
+      "year": 878,
+      "month": 1,
+      "label": "January 878",
+      "text": "Guthrum's army and Eivor's allies take Chippenham from the Saxons on the night of their feast; Alfred escapes toward Somerton with thirty men.",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed Valhalla: Geirmund's Saga"
+      ],
+      "place": "Chippenham",
+      "refs": [
+        "Guthrum",
+        "Eivor Varinsdottir",
+        "Alfred the Great"
+      ]
+    },
+    {
+      "year": 878,
+      "month": 1,
+      "label": "January 878",
+      "text": "Eivor defeats Reeve Goodwin in single combat in the church.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Chippenham",
+      "refs": [
+        "Goodwin",
+        "Eivor Varinsdottir"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 878,
+      "month": 1,
+      "label": "January 878",
+      "text": "Soma is killed in the fighting, and Hunwald dies of his wounds.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Chippenham",
+      "refs": [
+        "Soma",
+        "Hunwald"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Chippenham",
+      "kind": "occurred-at",
+      "label": "village taken in the battle"
+    },
+    {
+      "to": "Wessex",
+      "kind": "occurred-at",
+      "label": "kingdom of Alfred"
+    },
+    {
+      "to": "Battle of Cynwit",
+      "kind": "successor-of",
+      "label": "preceding battle"
+    },
+    {
+      "to": "Battle of Edington",
+      "kind": "predecessor-of",
+      "label": "following battle"
+    },
+    {
+      "to": "Great Heathen Army",
+      "kind": "participated-in",
+      "label": "attacking Viking force"
+    },
+    {
+      "to": "Raven Clan",
+      "kind": "participated-in",
+      "label": "Eivor's clan, fighting beside Guthrum"
+    },
+    {
+      "to": "Guthrum",
+      "kind": "commanded-by",
+      "label": "Viking leader"
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "commanded-by",
+      "label": "Raven Clan shieldmaiden and commander"
+    },
+    {
+      "to": "Soma",
+      "kind": "commanded-by",
+      "label": "Viking commander",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Alfred the Great",
+      "kind": "enemy-of",
+      "label": "King of Wessex, who fled the village"
+    },
+    {
+      "to": "Goodwin",
+      "kind": "participated-in",
+      "label": "Saxon reeve and decoy",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Ljufvina Bjarmarsdottir",
+      "kind": "participated-in",
+      "label": "mother of Geirmund"
+    },
+    {
+      "to": "Hunwald",
+      "kind": "participated-in",
+      "label": "Eivor's friend from Lincolnshire",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Hjorr Halfsson",
+      "kind": "participated-in",
+      "label": "partner of Ljufvina",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Birna Gormsdóttir",
+      "kind": "participated-in",
+      "label": "leader of the Hel-hide company"
+    },
+    {
+      "to": "Geirmund Hel-hide",
+      "kind": "participated-in",
+      "label": "arrived after the battle"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major",
+      "note": "First appearance; the Holy Day quest."
+    },
+    {
+      "media": "Assassin's Creed Valhalla: Geirmund's Saga",
+      "role": "supporting"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "mentioned"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Battle of Chippenham",
+      "url": "https://assassinscreed.fandom.com/wiki/Battle_of_Chippenham",
+      "site": "acwiki"
+    }
+  ]
+}

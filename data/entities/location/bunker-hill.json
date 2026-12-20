@@ -1,0 +1,83 @@
+{
+  "wiki_title": "Bunker Hill",
+  "name": "Bunker Hill",
+  "tagline": "Largest hill on the Charlestown peninsula, north of Boston",
+  "summary": "Bunker Hill was the largest hill on the Charlestown peninsula in Boston and the hill closest to the mainland of the United States. It is the namesake of the Battle of Bunker Hill, which the Assassin Ratonhnhaké:ton fights through in *Assassin's Creed III*.",
+  "era": {
+    "start": 1775,
+    "end": 1775,
+    "label": "American Revolution"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Charlestown",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The hill and the battle",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Bunker Hill rose on the [[Charlestown]] peninsula in [[Boston]]. During the [[Battle of Bunker Hill]], on 17 June 1775, [[Continental Army]] reinforcements crossing onto the peninsula made for the hill, where [[Israel Putnam]] gave them their orders and tried to set up a defense. ||The [[Assassins|Assassin]] [[Ratonhnhaké:ton]] killed the British officer [[John Pitcairn]] during the fighting, but the Continental Army was defeated all the same.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1775,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1775",
+      "text": "Continental reinforcements gather on Bunker Hill under Israel Putnam during the Battle of Bunker Hill. Ratonhnhaké:ton kills John Pitcairn in the battle, and the Continental Army loses.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Charlestown",
+      "refs": [
+        "Battle of Bunker Hill",
+        "Israel Putnam",
+        "John Pitcairn",
+        "Ratonhnhaké:ton"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Charlestown",
+      "kind": "located-in",
+      "label": "peninsula"
+    },
+    {
+      "to": "Boston",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "setting",
+      "note": "The hill where the Continental reinforcements are organized during the Battle of Bunker Hill."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Bunker Hill",
+      "url": "https://assassinscreed.fandom.com/wiki/Bunker_Hill",
+      "site": "acwiki"
+    },
+    {
+      "title": "Battle of Bunker Hill",
+      "url": "https://assassinscreed.fandom.com/wiki/Battle_of_Bunker_Hill",
+      "site": "acwiki"
+    }
+  ],
+  "id": "bunker-hill",
+  "type": "location",
+  "canon": "canon",
+  "tier": "B",
+  "aliases": []
+}

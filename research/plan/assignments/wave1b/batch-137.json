@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 137,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "nassau",
+      "title": "Nassau",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/na/nassau.wiki",
+      "source_chars": 7490,
+      "wikipedia": null,
+      "output": "data/entities/location/nassau.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Pirate haven and Royal Navy blockade site"
+        }
+      ]
+    },
+    {
+      "id": "memphis",
+      "title": "Memphis",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/me/memphis.wiki",
+      "source_chars": 6879,
+      "wikipedia": null,
+      "output": "data/entities/location/memphis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Site of the Apis festival and Hetepi's curse."
+        }
+      ]
+    },
+    {
+      "id": "lisbon",
+      "title": "Lisbon",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/li/lisbon.wiki",
+      "source_chars": 6827,
+      "wikipedia": null,
+      "output": "data/entities/location/lisbon.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Site of the Piece of Eden and the 1755 earthquake."
+        }
+      ]
+    },
+    {
+      "id": "atlantis",
+      "title": "Atlantis",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/at/atlantis.wiki",
+      "source_chars": 6558,
+      "wikipedia": null,
+      "output": "data/entities/location/atlantis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Lost city sealed by Pythagoras and the Staff quest"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "cyclops-of-kephallonia",
+  "type": "character",
+  "wiki_title": "Cyclops of Kephallonia",
+  "name": "Cyclops of Kephallonia",
+  "aliases": [
+    "The Cyclops"
+  ],
+  "tagline": "One-eyed crime lord who ruled Kephallonia through racketeering on the eve of the Peloponnesian War",
+  "summary": "The Cyclops of Kephallonia was a bandit chief who settled on the Greek island of Kephallonia shortly before the [[Peloponnesian War]] and lived off the local population by extortion. He took his nickname from a missing left eye, which he covered with an obsidian replica. The exiled Spartan mercenary [[Kassandra]] crossed him while helping a friend with a vineyard debt.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -431,
+    "label": "Kephallonia, 431 BCE"
+  },
+  "facts": {
+    "died": {
+      "year": -431,
+      "label": "431 BCE",
+      "place": "Kleptous Bay",
+      "cause": "killed in combat",
+      "killer": "Kassandra"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Greek",
+    "occupations": [
+      "crime lord",
+      "bandit"
+    ],
+    "affiliations": [
+      {
+        "group": "Bandit",
+        "role": "crime lord on Kephallonia"
+      }
+    ],
+    "voice": "Marvin Kaye",
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Crime lord of the island",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The man later called the Cyclops was missing his left eye and wore an [[Obsidian Eye|obsidian replica]]. He wore it in shame and was touchy about the nickname it earned him. Before 431 BCE he settled on [[Kephallonia]] and built a [[Cyclops' Lair|residence]] in the [[Cursed Valley of Pali]]. His thugs squeezed the islanders for protection money, and in time he was its ruler in all but name.\n\nIn 431 BCE he lent [[drachma]]e to [[Markos]] so that Markos could buy a [[Markos' Vineyard|vineyard]]. Markos fell behind on the payments, and the Cyclops sent men to harass him and his associate, the [[mercenary|misthios]] [[Kassandra]]. Markos answered by sending Kassandra to steal the obsidian eye, which he meant to sell to clear the debt."
+    },
+    {
+      "heading": "The eye and the captain",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Some time later the Cyclops got hold of [[Barnabas]], captain of the [[Adrestia]]. Barnabas had told a story about a \"one-eyed monster\" he once met, and the Cyclops took it for an insult. He was drowning the captain in a vat when Kassandra arrived with the stolen eye. Instead of handing it over she shoved it up a [[goat]], which goaded him into attacking. ||The Cyclops and his men died at her hands, and his rule over the island ended there.||"
+    },
+    {
+      "heading": "Aletheia's simulation",
+      "media": [
+        "The Fate of Atlantis: Torment of Hades"
+      ],
+      "body": "The [[Isu]] [[Aletheia]] built a simulation of the [[Underworld]], and in it the Cyclops was recreated as one of [[The Fallen|the Fallen]]. He still resented the last thing he remembered of Kassandra. When Kassandra's young friend [[Phoibe]] came down from [[Elysium]] to look for her parents, he kidnapped her, took her toy [[eagle]] and made her drink the water of [[Lethe]].\n\nHe seized Phoibe a second time after she set out alone to find the [[Keres]], hoping to help a woman his men had attacked. He took her to a recreation of Kephallonia inside the simulation. ||Kassandra came to rescue her and killed him there for a second time.||",
+      "spoiler": "major",
+      "spoiler_media": "The Fate of Atlantis: Torment of Hades"
+    }
+  ],
+  "moments": [
+    {
+      "year": -431,
+      "circa": true,
+      "label": "Before 431 BCE",
+      "text": "Settles on Kephallonia and sets up his residence in the Cursed Valley of Pali.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Cursed Valley of Pali"
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Lends drachmae to Markos for a vineyard and sends men after Markos and Kassandra when the debt goes unpaid.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Kephallonia",
+      "refs": [
+        "Markos",
+        "Kassandra"
+      ]
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Kassandra kills him and his men, ending his hold on the island.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Kleptous Bay",
+      "refs": [
+        "Kassandra",
+        "Barnabas"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Kassandra",
+      "kind": "killed-by",
+      "label": "killer",
+      "note": "She killed him on Kephallonia, and again in Aletheia's simulation.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "enemy-of",
+      "label": "adversary",
+      "note": "His men harassed her after Markos missed his payments."
+    },
+    {
+      "to": "Markos",
+      "kind": "enemy-of",
+      "label": "debtor",
+      "note": "Markos owed him drachmae for a vineyard and tried to clear the debt by selling the Cyclops' obsidian eye."
+    },
+    {
+      "to": "Barnabas",
+      "kind": "enemy-of",
+      "label": "captive",
+      "note": "He tortured the captain of the Adrestia by drowning him in a vat."
+    },
+    {
+      "to": "Phoibe",
+      "kind": "enemy-of",
+      "label": "captive",
+      "note": "He kidnapped her twice in Aletheia's simulation.",
+      "spoiler": "major",
+      "spoiler_media": "The Fate of Atlantis: Torment of Hades"
+    },
+    {
+      "to": "Kephallonia",
+      "kind": "ruled",
+      "label": "island he controlled",
+      "note": "He held the island through racketeering enforced by his thugs."
+    },
+    {
+      "to": "Cursed Valley of Pali",
+      "kind": "lived-in",
+      "label": "home",
+      "note": "His residence stood here."
+    },
+    {
+      "to": "Kleptous Bay",
+      "kind": "died-in",
+      "label": "place of death"
+    },
+    {
+      "to": "The Fallen",
+      "kind": "member-of",
+      "label": "simulated denizen",
+      "note": "Recreated as one of the Fallen in Aletheia's simulation of the Underworld.",
+      "spoiler": "major",
+      "spoiler_media": "The Fate of Atlantis: Torment of Hades"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "antagonist",
+      "note": "First appearance. A Kephallonian crime lord whom Kassandra kills early on."
+    },
+    {
+      "media": "The Fate of Atlantis: Torment of Hades",
+      "role": "antagonist",
+      "note": "Appears only inside Aletheia's simulation of the Underworld."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Cyclops of Kephallonia",
+      "url": "https://assassinscreed.fandom.com/wiki/Cyclops_of_Kephallonia",
+      "site": "acwiki"
+    }
+  ]
+}

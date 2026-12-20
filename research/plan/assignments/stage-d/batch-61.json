@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 61,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-unity-novel",
+      "title": "Assassin's Creed: Unity (novel)",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-unity-novel.wiki",
+      "source_chars": 24294,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-unity-novel.json",
+      "appears_in": []
+    }
+  ]
+}

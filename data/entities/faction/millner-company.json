@@ -1,0 +1,154 @@
+{
+  "id": "millner-company",
+  "type": "faction",
+  "wiki_title": "Millner Company",
+  "name": "Millner Company",
+  "aliases": [],
+  "tagline": "London ferry and omnibus firm of Malcolm Millner, bought by the Templars in 1867",
+  "summary": "The Millner Company was a transport business in 19th-century London, founded by the Templar Malcolm Millner. It carried goods by ferry and omnibus. After the Templars bought it in 1867, Crawford Starrick used it against Attaway Transport.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1864,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "company",
+    "dissolved": {
+      "year": 1868,
+      "label": "1868"
+    },
+    "headquarters": "London",
+    "leaders": [
+      {
+        "who": "Malcolm Millner",
+        "to": 1868
+      }
+    ],
+    "creed": "To block Attaway Transport and give Crawford Starrick a monopoly on English transportation."
+  },
+  "sections": [
+    {
+      "heading": "A Templar-owned transport firm",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The Millner Company was one of [[London]]'s transport corporations, moving goods by ferry and by [[omnibus]]. Its founder and owner, [[Malcolm Millner]], was a [[Templars|Templar]], and he was known as its owner by 1864. He was investigated over his efforts to sabotage competitors, on suspicion of arson and assault as well as murder, and the Grand Master [[Crawford Starrick]] stopped those accusations. In 1867 the Templars bought the company, and Millner became Starrick's puppet.\n\nStarrick used it against [[Attaway Transport]], a rival omnibus business that [[Pearl Attaway]] was building. ||Pearl was Starrick's cousin and a fellow Templar.|| Millner regularly had his workers sabotage Attaway's omnibuses and kept her out of contracts."
+    },
+    {
+      "heading": "Jacob Frye and the omnibus war of 1868",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "||In 1868 the Assassin [[Jacob Frye]], unaware of Pearl's allegiance, helped her destroy the company. He burned Millner's omnibuses in his storage yard, where Millner had planned to blow up one of Pearl's depots, and stole the internal combustion engines due to be delivered to Millner. Millner fell back on his ferry on the [[River Thames]], the last business he had left, and Jacob killed him at the harbor on Pearl's order, ending the company for good.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1864,
+      "label": "By 1864",
+      "text": "Malcolm Millner is known as the owner of the Millner Company.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Malcolm Millner"
+      ]
+    },
+    {
+      "year": 1867,
+      "label": "1867",
+      "text": "The Templars buy the company, and Crawford Starrick turns it against Attaway Transport.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Crawford Starrick",
+        "Attaway Transport"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "||Jacob Frye wrecks Millner's omnibuses, steals his engines and kills Malcolm Millner, which ends the company.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Jacob Frye",
+        "Malcolm Millner"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Malcolm Millner",
+      "kind": "created-by",
+      "label": "founder and owner"
+    },
+    {
+      "to": "Crawford Starrick",
+      "kind": "owned-by",
+      "label": "Templar Grand Master",
+      "note": "The Templars bought the firm in 1867, and Starrick used it against Attaway Transport.",
+      "from": 1867
+    },
+    {
+      "to": "Attaway Transport",
+      "kind": "rival-of",
+      "label": "competitor",
+      "note": "Millner sabotaged Attaway's omnibuses."
+    },
+    {
+      "to": "Pearl Attaway",
+      "kind": "enemy-of",
+      "label": "rival owner"
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "enemy-of",
+      "label": "Assassin who destroyed it",
+      "note": "||His partnership with Pearl Attaway brought the company down.||",
+      "spoiler": "major"
+    },
+    {
+      "to": "London",
+      "kind": "based-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "supporting",
+      "note": "Malcolm Millner's firm, wrecked in the Friendly Competition, Research and Development and Survival of the Fittest memories."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Millner Company",
+      "url": "https://assassinscreed.fandom.com/wiki/Millner_Company",
+      "site": "acwiki"
+    },
+    {
+      "title": "Malcolm Millner",
+      "url": "https://assassinscreed.fandom.com/wiki/Malcolm_Millner",
+      "site": "acwiki"
+    },
+    {
+      "title": "Pearl Attaway",
+      "url": "https://assassinscreed.fandom.com/wiki/Pearl_Attaway",
+      "site": "acwiki"
+    },
+    {
+      "title": "Attaway Transport",
+      "url": "https://assassinscreed.fandom.com/wiki/Attaway_Transport",
+      "site": "acwiki"
+    }
+  ]
+}

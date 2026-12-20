@@ -1,0 +1,49 @@
+{
+  "id": "lambeth",
+  "type": "location",
+  "wiki_title": "Lambeth",
+  "name": "Lambeth",
+  "aliases": [],
+  "tagline": "London borough under Templar overseer Cletus Strain in the Industrial Revolution",
+  "summary": "Lambeth is one of the 32 boroughs of London. Once a sparsely populated wasteland, it became a rural area under reconstruction and then a busy centre of commerce during the Industrial Revolution.",
+  "canon": "canon",
+  "tier": "A",
+  "facts": {
+    "kind": "district",
+    "parent": "London",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A Templar borough",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Queen [[Victoria]] ruled Lambeth, but the [[Templars|Templar]] [[Cletus Strain]] oversaw it, with [[Martin Church]], the Lambeth Bullies ([[Ada Cobleigh]] and [[Clyde Cobleigh]]) and the Fletchers ([[Josephine Fletcher]] and [[Francis Fletcher]]) under him. Its strongholds were [[Battersea Bellows]] and [[Echostreet Alley]], and its factory was [[Strain & Boil]]. The [[Blighters]] [[Leopold Bacchus]], [[Mildred Graves]] and [[Jesse Butler]] were active there. Landmarks include [[Lambeth Palace]], [[Lambeth Asylum]], which the twin [[British Assassins]] [[Jacob Frye]] and [[Evie Frye]] visited, and [[Alexander Graham Bell]]'s house.\n\nTo take the borough, the twins first had to remove several threats. ||A [[Gang War (Lambeth)|Gang War]] was then arranged to break the Templars' hold on Lambeth.||"
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city",
+      "note": "One of its 32 boroughs."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Jacob and Evie remove the Templar threats in the borough and then a Gang War is arranged to end Templar control."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Lambeth",
+      "url": "https://assassinscreed.fandom.com/wiki/Lambeth",
+      "site": "acwiki"
+    }
+  ]
+}

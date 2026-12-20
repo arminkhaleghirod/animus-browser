@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "batch": 8,
+  "of": 13,
+  "group": "chain 2 of 3",
+  "output": "research/digests/assassin-s-creed-origins/08.md",
+  "pages": [
+    {
+      "title": "The Curse of the Pharaohs (memory)",
+      "slug": "the-curse-of-the-pharaohs-memory",
+      "path": "research/cache/acwiki/text/th/the-curse-of-the-pharaohs-memory.wiki",
+      "date": "34 BCE",
+      "location": ", Ptolemaic KingdomDuat",
+      "source": "Bayek",
+      "length": 22674
+    },
+    {
+      "title": "No Honor Amongst Thebes",
+      "slug": "no-honor-amongst-thebes",
+      "path": "research/cache/acwiki/text/no/no-honor-amongst-thebes.wiki",
+      "date": "34 BCE",
+      "location": "Thebes, Egypt",
+      "source": "Bayek",
+      "length": 11612
+    },
+    {
+      "title": "The Lady of Grace",
+      "slug": "the-lady-of-grace",
+      "path": "research/cache/acwiki/text/th/the-lady-of-grace.wiki",
+      "date": "34 BCE",
+      "location": "Thebes, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 14522
+    },
+    {
+      "title": "Cleansing Rite",
+      "slug": "cleansing-rite",
+      "path": "research/cache/acwiki/text/cl/cleansing-rite.wiki",
+      "date": "34 BCE",
+      "location": "Aaru",
+      "source": "Bayek",
+      "length": 1376
+    },
+    {
+      "title": "Something Rotten",
+      "slug": "something-rotten",
+      "path": "research/cache/acwiki/text/so/something-rotten.wiki",
+      "date": "34 BCE",
+      "location": "Aaru",
+      "source": "Bayek",
+      "length": 1625
+    },
+    {
+      "title": "Soured Libations",
+      "slug": "soured-libations",
+      "path": "research/cache/acwiki/text/so/soured-libations.wiki",
+      "date": "34 BCE",
+      "location": "Aaru",
+      "source": "Bayek",
+      "length": 1529
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "batch": 9,
+  "of": 13,
+  "group": "chain 2 of 3",
+  "output": "research/digests/assassin-s-creed-origins/09.md",
+  "pages": [
+    {
+      "title": "Aten Rising",
+      "slug": "aten-rising",
+      "path": "research/cache/acwiki/text/at/aten-rising.wiki",
+      "date": "34 BCE",
+      "location": "Thebes Nome, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 23863
+    },
+    {
+      "title": "The Heretic",
+      "slug": "the-heretic",
+      "path": "research/cache/acwiki/text/th/the-heretic.wiki",
+      "date": "34 BCE",
+      "location": "Thebes, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 9379
+    },
+    {
+      "title": "Blood in the Water (CotP)",
+      "slug": "blood-in-the-water-cotp",
+      "path": "research/cache/acwiki/text/bl/blood-in-the-water-cotp.wiki",
+      "date": "34 BCE",
+      "location": "Yebu Nome, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 14920
+    },
+    {
+      "title": "The King of Kings",
+      "slug": "the-king-of-kings",
+      "path": "research/cache/acwiki/text/th/the-king-of-kings.wiki",
+      "date": "34 BCE",
+      "location": ", Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 9041
+    },
+    {
+      "title": "A Pharaoh's Shadow",
+      "slug": "a-pharaoh-s-shadow",
+      "path": "research/cache/acwiki/text/a-/a-pharaoh-s-shadow.wiki",
+      "date": "34 BCE",
+      "location": "Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 1635
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 66,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "grand-master-of-the-templar-order",
+      "title": "Grand Master of the Templar Order",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gr/grand-master-of-the-templar-order.wiki",
+      "source_chars": 52549,
+      "wikipedia": null,
+      "output": "data/entities/concept/grand-master-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Rodrigo's role as the Templar leader"
+        }
+      ]
+    },
+    {
+      "id": "abstergo-files",
+      "title": "Abstergo Files",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ab/abstergo-files.wiki",
+      "source_chars": 32421,
+      "wikipedia": null,
+      "output": "data/entities/concept/abstergo-files.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Abstergo records underpinning the present-day Animus storyline"
+        }
+      ]
+    },
+    {
+      "id": "smuggling",
+      "title": "Smuggling",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sm/smuggling.wiki",
+      "source_chars": 20714,
+      "wikipedia": null,
+      "output": "data/entities/concept/smuggling.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Bayou smuggling networks that Vázquez and Lafleur contest"
+        }
+      ]
+    },
+    {
+      "id": "the-creed",
+      "title": "The Creed",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-creed.wiki",
+      "source_chars": 20566,
+      "wikipedia": null,
+      "output": "data/entities/concept/the-creed.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Arno's reflection on the Creed as a responsibility, not permission."
+        }
+      ]
+    }
+  ]
+}

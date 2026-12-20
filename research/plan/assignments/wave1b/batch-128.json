@@ -1,0 +1,91 @@
+{
+  "assignment": "wave1b",
+  "batch": 128,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "athens",
+      "title": "Athens",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/at/athens.wiki",
+      "source_chars": 42390,
+      "wikipedia": null,
+      "output": "data/entities/location/athens.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Athenian capital, Perikles' seat and the plague-struck city"
+        }
+      ]
+    },
+    {
+      "id": "egypt",
+      "title": "Egypt",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/eg/egypt.wiki",
+      "source_chars": 31443,
+      "wikipedia": null,
+      "output": "data/entities/location/egypt.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Ptolemaic Egypt, the whole main story setting."
+        }
+      ]
+    },
+    {
+      "id": "masyaf",
+      "title": "Masyaf",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/masyaf.wiki",
+      "source_chars": 26545,
+      "wikipedia": null,
+      "output": "data/entities/location/masyaf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Assassin fortress where Altaïr trains and confronts Al Mualim"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Altaïr's fortress and the library Ezio enters"
+        }
+      ]
+    },
+    {
+      "id": "new-york-city",
+      "title": "New York City",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ne/new-york-city.wiki",
+      "source_chars": 24325,
+      "wikipedia": null,
+      "output": "data/entities/location/new-york-city.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Present-day Desmond storyline and Abstergo base city"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Second major city; subway-style tunnels and fast travel"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Shay's base after the rescue; Monro's city and the rebuild."
+        }
+      ]
+    }
+  ]
+}

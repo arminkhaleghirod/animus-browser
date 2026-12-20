@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 78,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "battle-of-pylos",
+      "title": "Battle of Pylos",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ba/battle-of-pylos.wiki",
+      "source_chars": 3657,
+      "wikipedia": null,
+      "output": "data/entities/event/battle-of-pylos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Battle where Kassandra joins Brasidas and meets Deimos"
+        }
+      ]
+    },
+    {
+      "id": "great-fire-of-london",
+      "title": "Great Fire of London",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gr/great-fire-of-london.wiki",
+      "source_chars": 3427,
+      "wikipedia": null,
+      "output": "data/entities/event/great-fire-of-london.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Monument where Evie searches for the Shroud vault key"
+        }
+      ]
+    },
+    {
+      "id": "estates-general-of-1789",
+      "title": "Estates-General of 1789",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/es/estates-general-of-1789.wiki",
+      "source_chars": 2923,
+      "wikipedia": null,
+      "output": "data/entities/event/estates-general-of-1789.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Opening political event leading into the Revolution."
+        }
+      ]
+    },
+    {
+      "id": "siege-of-fort-william-henry",
+      "title": "Siege of Fort William Henry",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/si/siege-of-fort-william-henry.wiki",
+      "source_chars": 2480,
+      "wikipedia": null,
+      "output": "data/entities/event/siege-of-fort-william-henry.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Battle where Shay kills Kesegowaase and Monro dies."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "id": "thor",
+  "type": "character",
+  "wiki_title": "Thor",
+  "name": "Thor",
+  "aliases": [
+    "Thunor",
+    "Lord of Storms"
+  ],
+  "tagline": "Isu of the Norse pantheon, wielder of the hammer Mjölnir and worshipped as the god of thunder",
+  "summary": "Thor was an [[Isu]] of the [[Æsir]], the son of [[Odin]] and husband of [[Sif]]. Humans remembered him as the Norse god of lightning and thunder. His weapon was [[Mjölnir]], a [[Piece of Eden]] that threw bolts of electricity.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -75000,
+    "end": 790,
+    "label": "Isu Era and the Viking Age"
+  },
+  "facts": {
+    "died": {
+      "year": -75000,
+      "circa": true,
+      "label": "c. 75,000 BCE (2306 Isu Era)",
+      "place": "Hordaland",
+      "cause": "Great Catastrophe (physical body)"
+    },
+    "gender": "male",
+    "species": "isu",
+    "occupations": [
+      "warrior",
+      "god of thunder (in myth)"
+    ],
+    "affiliations": [
+      {
+        "group": "Æsir"
+      }
+    ],
+    "voice": "Jeppe Beck Laursen",
+    "first_appearance": "Assassin's Creed: Valhalla"
+  },
+  "sections": [
+    {
+      "heading": "The Isu behind the thunder god",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Thor belonged to the [[Æsir]], the group of Norse [[Isu]] who lived in [[Ásgarðr]] under [[Odin]], his father. His wife was [[Sif]]. He carried [[Mjölnir]], an Isu [[Piece of Eden]] shaped like a war hammer that could throw weaponized lightning, and used it with his own armor set.\n\nNorse myth made him the warrior god of lightning and thunder and gave him the title \"Lord of Storms\". The Anglo-Saxon pagans called him Thunor. In the myths his great enemy was [[Jörmungandr]], the serpent coiled around [[Midgard]]. The two were fated to kill each other at [[Ragnarök]], ||and the myth has Thor dying of the serpent's poisoned breath moments after he slays it||."
+    },
+    {
+      "heading": "The Great Catastrophe and the hammer",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla",
+      "body": "Before the [[Great Catastrophe]], Thor and the eight other Norse Isu uploaded their DNA data into [[Yggdrasil]], to be spread through the human gene pool later. He died with the rest of the Æsir in the disaster that humans came to remember as Ragnarök, in Hordafylke in [[Norway]]. His death is dated to 75,000 BCE, or 2306 in the [[Isu Era]].\n\nMjölnir stayed embedded in a mountainside there until the Viking [[Eivor Varinsdottir]] recovered it in the late ninth century and kept it. She first had to take Thor's armor piece by piece from powerful enemies in England."
+    },
+    {
+      "heading": "Rebirth in 790",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla",
+      "certainty": "inferred",
+      "body": "In 790 CE Thor was successfully [[Isu incarnation|incarnated]] as [[Halfdan Ragnarsson]]. The evidence is a chart of the Isu rebirths posted by a fan account on Twitter, to which Darby McDevitt replied that they had it right. Halfdan kept Thor's taste for conquest and for fighting with a hammer, and Thor's fear of poison made him suspicious of his adviser Faravid, who was Sif reborn."
+    },
+    {
+      "heading": "Worship in the Viking Age",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Last Descendants – Fate of the Gods"
+      ],
+      "body": "A statue of Thor stands in [[Ravensthorpe]] for the [[Sigrblot]] festival. In the dice game [[Orlog]], played in the ninth century, the totem called Thor's Might took a percentage off an opponent's life points, and every player owned one.\n\nThe night before [[Styrbjörn the Strong]] went into battle against [[Harald Bluetooth]], in the tenth century, one of his [[Jomsvikings]] made an offering to Thor and claimed a vision of Styrbjörn sailing home with Harald lashed to his mast."
+    }
+  ],
+  "moments": [
+    {
+      "year": -75000,
+      "circa": true,
+      "label": "c. 75,000 BCE",
+      "text": "Thor dies during the Great Catastrophe, after uploading his DNA data to Yggdrasil with the eight other Norse Isu.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Hordaland",
+      "refs": [
+        "Great Catastrophe",
+        "Yggdrasil"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 790,
+      "label": "790",
+      "text": "Incarnated as the human Halfdan Ragnarsson, on the strength of a fan chart that Darby McDevitt confirmed on Twitter.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Halfdan Ragnarsson"
+      ],
+      "certainty": "inferred",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 878,
+      "circa": true,
+      "label": "c. 878",
+      "text": "Eivor Varinsdottir takes Mjölnir for her own, having first collected Thor's armor from enemies in England.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Hordaland",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Mjölnir"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Odin",
+      "kind": "child-of",
+      "label": "father"
+    },
+    {
+      "to": "Sif",
+      "kind": "spouse-of",
+      "label": "wife",
+      "note": "Her later incarnation is Halfdan's adviser Faravid.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Jörmungandr",
+      "kind": "rival-of",
+      "label": "archrival",
+      "note": "The serpent that encircles Midgard in Norse mythology."
+    },
+    {
+      "to": "Mjölnir",
+      "kind": "wielded",
+      "label": "hammer",
+      "note": "An Isu Piece of Eden that produces weaponized electricity."
+    },
+    {
+      "to": "Æsir",
+      "kind": "member-of",
+      "label": "Norse Isu"
+    },
+    {
+      "to": "Ásgarðr",
+      "kind": "based-in",
+      "label": "home"
+    },
+    {
+      "to": "Great Catastrophe",
+      "kind": "participated-in",
+      "label": "event of his death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Last Descendants – Tomb of the Khan",
+      "role": "mentioned",
+      "note": "First mention."
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Fate of the Gods",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "supporting",
+      "note": "First appearance. The Isu and the god of the Norse plot."
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Forgotten Saga",
+      "role": "minor"
+    },
+    {
+      "media": "The Last Chapter",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Blood Brothers",
+      "role": "mentioned"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Forgotten Myths",
+      "role": "minor"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Jeppe Beck Laursen voices both Thor and Halfdan Ragnarsson in *Assassin's Creed: Valhalla*."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thor",
+      "url": "https://assassinscreed.fandom.com/wiki/Thor",
+      "site": "acwiki"
+    },
+    {
+      "title": "Mjölnir",
+      "url": "https://assassinscreed.fandom.com/wiki/Mjölnir",
+      "site": "acwiki"
+    },
+    {
+      "title": "Halfdan Ragnarsson",
+      "url": "https://assassinscreed.fandom.com/wiki/Halfdan_Ragnarsson",
+      "site": "acwiki"
+    },
+    {
+      "title": "Odin",
+      "url": "https://assassinscreed.fandom.com/wiki/Odin",
+      "site": "acwiki"
+    }
+  ]
+}

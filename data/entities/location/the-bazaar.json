@@ -1,0 +1,111 @@
+{
+  "id": "the-bazaar",
+  "type": "location",
+  "wiki_title": "The Bazaar",
+  "name": "The Bazaar",
+  "aliases": [
+    "Great Bazaar"
+  ],
+  "tagline": "Grand marketplace of Karkh in Baghdad, home of the yearly Grand Auction",
+  "summary": "The Bazaar, also called the Great Bazaar, was a grand marketplace in the Karkh district of Baghdad. Merchants from the Abbasid Caliphate and beyond came to trade there. It is a landmark of *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad, 860s"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Karkh"
+  },
+  "sections": [
+    {
+      "heading": "The market of Karkh",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The Bazaar stood in the [[Tabik]] sub-district of [[Karkh]], in [[Baghdad]]. Most of the [[merchant]]s of the [[Abbasid Caliphate]] did business there, along with traders from as far away as [[China]] and [[Constantinople]]. It was best known for the [[Da'irat Al-mal]], the yearly Grand Auction, where exotic and rare goods went under the hammer."
+    },
+    {
+      "heading": "Taxes and the harbor blockade",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage",
+      "body": "In the 9th century [[Ning]], a member of the [[Order of the Ancients]], made the Bazaar her seat of influence and controlled the movement of goods in and out of the city. Her skill won her the post of Treasurer to the [[Caliph]].\n\nIn the 860s she wanted an ancient Chinese hairpin. Her subordinate [[Javed]] blockaded Baghdad's harbor to intercept foreign merchandise, and a fellow Order member, [[Suhail]], raised taxes on the Bazaar's merchants, foreigners above all, to pay for it. Merchants who did not pay were often harassed or killed by the [[Soldier|guards]], and corruption in Karkh rose sharply."
+    },
+    {
+      "heading": "Basim in the Bazaar",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage",
+      "body": "The [[Assassins|Hidden One]] [[Basim Ibn Ishaq]] was investigating the Order's activity in Karkh when he identified Javed and Suhail as members and killed them.\n\nHis friend [[Kong]] later got him into the Da'irat Al-mal. There Basim recognized Ning as the Treasurer and attended the auction to try to acquire the hairpin she was after. He secured a meeting with her and assassinated her, which ended the Order's influence in Karkh."
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Ning has Javed blockade the harbor and Suhail raise the merchants' taxes to fund it.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Ning",
+        "Javed",
+        "Suhail"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Basim identifies and kills Javed and Suhail, then, after attending the Grand Auction, assassinates Ning.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Ning",
+        "Javed",
+        "Suhail"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Karkh",
+      "kind": "located-in",
+      "label": "district"
+    },
+    {
+      "to": "Tabik",
+      "kind": "located-in",
+      "label": "sub-district"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "Suhail's merchant taxes are raised here, and Basim attends the Grand Auction."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "The Bazaar",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Bazaar",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "id": "knights-templar",
+  "type": "faction",
+  "wiki_title": "Knights Templar",
+  "name": "Knights Templar",
+  "aliases": [
+    "Poor Fellow-Soldiers of Christ and the Temple of Solomon",
+    "Levantine Rite of the Templar Order"
+  ],
+  "tagline": "Public military order of the Templars in the Crusader Levant, active from 1119 to 1312",
+  "summary": "The Knights Templar was the public face of the Templar Order from its formal founding in 1119 until its dissolution in 1312, a military order of nominal Christian knights sworn to protect pilgrims in the Holy Land. In secret it was the Levantine Rite, which hunted Pieces of Eden during the Third Crusade and fought the Levantine Brotherhood of Assassins. Its Crusader story is told in *Assassin's Creed* and the handheld games set beside it.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1119,
+    "end": 1312,
+    "label": "Crusader Levant"
+  },
+  "facts": {
+    "kind": "order",
+    "founded": {
+      "year": 1119,
+      "label": "1119"
+    },
+    "dissolved": {
+      "year": 1312,
+      "label": "1312"
+    },
+    "headquarters": "Al-Aqsa Mosque",
+    "parent": "Templars",
+    "leaders": [
+      {
+        "who": "Hugues de Payens",
+        "from": 1119,
+        "to": 1136
+      },
+      {
+        "who": "Gerard de Ridefort",
+        "from": 1185,
+        "to": 1189
+      },
+      {
+        "who": "Basilisk",
+        "from": 1189,
+        "to": 1190
+      },
+      {
+        "who": "Robert de Sablé",
+        "from": 1190,
+        "to": 1191
+      },
+      {
+        "who": "Armand Bouchart",
+        "from": 1191,
+        "to": 1193
+      },
+      {
+        "who": "Philippe du Plessis",
+        "from": 1201,
+        "to": 1208
+      },
+      {
+        "who": "Jacques de Molay",
+        "from": 1292,
+        "to": 1312
+      }
+    ],
+    "creed": "Rule humanity through a New World Order built on the Pieces of Eden."
+  },
+  "sections": [
+    {
+      "heading": "Foundation",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed Encyclopedia"
+      ],
+      "body": "The [[Order of the Ancients]] is the order's precursor. In the 1st century its agents learned that [[Jesus of Nazareth]] owned a [[Shrouds of Eden|Shroud of Eden]] and used it to heal the sick, and ||@Assassin's Creed II: had him arrested and crucified to get the Shroud||. His disciples recovered it and tried to use it to resurrect him.\n\n[[Bernard de Clairvaux]] concluded that the Templars needed the Church on their side, and in 1119 he dispatched nine of his men, [[Hugues de Payens]] among them, to look for [[Solomon's Temple]] in [[Jerusalem]]. There de Payens asked King [[Baldwin II of Jerusalem|Baldwin II]] to approve an order that would guard pilgrims. Baldwin agreed and handed over the [[Al-Aqsa Mosque]] as its headquarters. Nine years later de Payens came back and, with Bernard, wrote the [[Latin Rule]], which made the Templars a public order of knights with the stated purpose of guarding pilgrims. The Church recognized it at the Council of Troyes in 1129.\n\nA few decades earlier the [[Assassins|Hidden Ones]] had reorganized as the [[Levantine Brotherhood of Assassins]]. Both orders were based in the [[Levant]] and fought often."
+    },
+    {
+      "heading": "Acre and Masyaf, 1189",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles",
+        "Assassin's Creed",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Escape Room Puzzle Book"
+      ],
+      "body": "In 1189 the Templars joined the [[Third Crusade]] beside the [[Knights Hospitalier]] and the [[Knights Teutonic|Teutonic Knights]]. Grand Master [[Gerard de Ridefort]] brought a large force to the [[Siege of Acre]], and when the Saracen army arrived to lift the siege ||@Assassin's Creed: Altaïr's Chronicles: [[Saladin]] executed him in person||. The order then went a year without a Grand Master, and [[Basilisk]] led it in practice.\n\nWhen the siege stalled for months, the Templars plotted to poison all of Acre's water and kill its population overnight. ||@Assassin's Creed: Altaïr's Chronicles: The Assassin [[Altaïr Ibn-La'Ahad]] infiltrated the camp, killed the commander and stopped the plan||. The Crusaders took Acre anyway after two years of siege.\n\nAt some point that year the Templars also besieged [[Masyaf]], the Levantine Assassins' headquarters, with help from [[Haras]], ||@Assassin's Creed: Revelations: a former Assassin who had betrayed his Brotherhood. Altaïr killed Haras and led the defense, and the Templars were routed||. The wounded Assassin [[Faisal]] rode to [[Damascus]]. A Templar there known as [[The Hideout]] took him for a defector and entrusted him with part of [[Vejovis' dagger]], which Faisal carried to [[Beirut]] and then [[Constantinople]]. ||@Assassin's Creed: Escape Room Puzzle Book: Faisal was secretly a Sage of the Isu [[Vejovis]]||."
+    },
+    {
+      "heading": "The Chalice, 1190",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles",
+        "Assassin's Creed II"
+      ],
+      "body": "Under Basilisk the Templars searched for the Chalice, an artifact rumored to lie in the [[Temple of Sand]]. Altaïr took the three keys and the map thought to open it, but the Templars broke in anyway and found the temple empty. ||@Assassin's Creed: Altaïr's Chronicles: The Chalice was a woman named [[Adha]], and they held her hostage in Jerusalem. They also bribed [[Harash]], the second most senior Levantine Assassin, to spy for them||.\n\nAltaïr rescued Adha, but the Templars recaptured her at [[Tyre]] while he was dealing with Harash in [[Alep]]. At Tyre's harbor he fought through their army and ||@Assassin's Creed: Altaïr's Chronicles: killed Basilisk in single combat||, yet the ships sailed with Adha. He chased them across the [[Mediterranean Sea]], and by the time he caught up ||@Assassin's Creed: Altaïr's Chronicles: the Templars had executed her. Altaïr later killed every Templar responsible for her capture||."
+    },
+    {
+      "heading": "The Apple of Eden, 1191",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "By 1191 [[Robert de Sablé]] was Grand Master. Men from both sides of the war answered to him: [[Garnier de Naplouse]], [[William of Montferrat]] and [[Sibrand]] among the Crusaders, and [[Tamir]], [[Talal]], [[Abu'l Nuqoud]], [[Majd Addin]] and [[Jubair al Hakim]] among the Saracens. They found the [[Apple of Eden 2|Apple of Eden]] inside the [[Ark of the Covenant]] in the [[Jerusalem Vault]] beneath Solomon's Temple. The Apple bends the minds of others, and their plans for a [[New World Order]] depended on it.\n\n||A tenth conspirator also knew of the find: [[Al Mualim]], Mentor of the Levantine Assassins, who would not share the artifact. He betrayed his allies and sent Altaïr and the brothers [[Malik Al-Sayf|Malik]] and [[Kadar Al-Sayf]] to seize it||. The Templars were already in the vault. De Sablé beat Altaïr and let him go, so that he could tell Al Mualim the Holy Land was lost to the Assassins. ||The Templars killed Kadar, and Malik escaped to Masyaf with the Apple, losing his arm||.\n\nDe Sablé followed with an attack on the village. ||[[Masun]], an Assassin who served the Templar cause, opened the gate at the request of his accomplice [[Jamal]]||. At the fortress de Sablé demanded the Apple and threatened to starve the garrison out. ||Altaïr then released a trap that sent logs onto the Templar army, killed most of it and drove de Sablé off||.\n\nThe conspirators kept working. Tamir made weapons, Abu'l Nuqoud diverted money Damascus had given Saladin's war effort, and Talal supplied Garnier with abducted people for tests of herbal mixtures meant to imitate the Apple. Jubair burned the books of Damascus, and Sibrand seized Acre's ships to blockade Europe's reinforcements."
+    },
+    {
+      "heading": "The nine",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "||Al Mualim, holding the Apple, wanted the nine Templars who knew of the find dead. He sent Altaïr, whom he had recently stripped of rank, and hid their allegiance at first. Tamir, Garnier, Talal, Abu'l Nuqoud, William, Majd Addin, Sibrand and Jubair fell one by one to Altaïr||.\n\nDe Sablé, expecting the Assassins to strike at Majd Addin's funeral in Jerusalem, sent [[Maria Thorpe]] in his place and rode for [[Arsuf]]. He meant to persuade King [[Richard I of England|Richard I]] and Saladin to unite against the Assassins. ||Altaïr, tipped off by Maria, followed him to Richard's camp and accused him of treachery. Richard left the matter to a duel, and Altaïr killed de Sablé, who named Al Mualim as the last conspirator before he died||. ||Al Mualim had meanwhile enthralled Masyaf with the Apple. Altaïr killed him and kept the Apple for the rest of his life||."
+    },
+    {
+      "heading": "Cyprus",
+      "media": [
+        "Assassin's Creed: Bloodlines"
+      ],
+      "body": "After de Sablé's death [[Armand Bouchart]] became Grand Master in practice. He bought [[Cyprus]] from King Richard, after the secret Templar [[Isaac Comnenus]] had ruled the island, and the Templars sailed from Acre in the fall of 1191. They meant to empty the [[Templar Archive]] beneath [[Limassol]]. They built strongholds in Limassol, took [[Kyrenia]] and ruled by force, and the islanders formed the [[Cypriot Resistance]].\n\nAltaïr followed them with Maria Thorpe, whom he had captured at Acre. ||Maria tried several times to escape and warn her fellow Templars, then lost faith in the order and sided with Altaïr||. ||Together they assassinated all of Bouchart's generals in Limassol and Kyrenia||. Bouchart still shipped the artifacts out of the archive, and ||fell to Altaïr when he confronted the pair there||. The Templars were driven from the island in 1193."
+    },
+    {
+      "heading": "After the Crusade",
+      "media": [
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "[[Philippe du Plessis]], a French crusader, was the 13th Grand Master from 1201 to 1208. In 1228 the Templars retook their Cypriot archive, because ||@Assassin's Creed: Revelations: [[Abbas Sofian]], who had usurped leadership of the Levantine Assassins, refused to send reinforcements||. The public order was dissolved in 1312 in the [[Persecution of the Templars]]. [[Jacques de Molay]] had been Grand Master since 1292.\n\nThe Levantine Rite reorganized in the shadows and by 1511 controlled Jerusalem and Damascus again, until the [[Ottoman Brotherhood of Assassins]], helped by [[Assassin apprentice|apprentices]] sent by the Italian Mentor [[Ezio Auditore da Firenze]], drove it out of the region. In the [[Seven Years' War]] the Colonial Templar [[Shay Cormac]] sent agents from his fleet to Crete to restore the order's hold."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1,
+      "circa": true,
+      "label": "1st century",
+      "text": "Agents of the Order of the Ancients arrest and crucify Jesus of Nazareth to obtain his Shroud of Eden; his disciples later recover it.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Order of the Ancients",
+        "Jesus of Nazareth"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1119,
+      "label": "1119",
+      "text": "Bernard de Clairvaux sends nine men, including Hugues de Payens, to the Holy Land. King Baldwin II approves the new order and cedes the Al-Aqsa Mosque to it as headquarters.",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Bernard de Clairvaux",
+        "Hugues de Payens",
+        "Baldwin II of Jerusalem"
+      ]
+    },
+    {
+      "year": 1129,
+      "label": "1129",
+      "text": "The Council of Troyes gives the Templars official recognition from the Church, after de Payens and Bernard have written the Latin Rule.",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ],
+      "refs": [
+        "Latin Rule"
+      ]
+    },
+    {
+      "year": 1189,
+      "label": "1189",
+      "text": "Gerard de Ridefort, Grand Master, leads the Templar force at the Siege of Acre. Saladin executes him when the Saracen army arrives, and Basilisk takes over in practice.",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles"
+      ],
+      "place": "Acre",
+      "refs": [
+        "Gerard de Ridefort",
+        "Saladin",
+        "Basilisk"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Altaïr's Chronicles"
+    },
+    {
+      "year": 1189,
+      "circa": true,
+      "label": "c. 1189",
+      "text": "The Templars plan to poison Acre's water supply. Altaïr stops the plan by killing the commander in their camp.",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles"
+      ],
+      "place": "Acre",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Siege of Acre"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Altaïr's Chronicles"
+    },
+    {
+      "year": 1189,
+      "label": "1189",
+      "text": "The Templars besiege Masyaf with the help of the traitor Haras. Altaïr kills Haras and the Templars are routed.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Haras",
+        "Altaïr Ibn-La'Ahad",
+        "Assault on Masyaf"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1190,
+      "label": "1190",
+      "text": "Under Basilisk the Templars search for the Chalice. They recapture Adha at Tyre, where Altaïr kills Basilisk, and later execute her.",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles",
+        "Assassin's Creed II"
+      ],
+      "place": "Tyre",
+      "refs": [
+        "Basilisk",
+        "Adha",
+        "Quest for the Chalice"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Altaïr's Chronicles"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Robert de Sablé is Grand Master when the Templars find the Apple of Eden in the Jerusalem Vault. Al Mualim, the tenth conspirator, betrays them and sends Assassins to take it.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Robert de Sablé",
+        "Al Mualim",
+        "Jerusalem Vault"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 1191,
+      "circa": true,
+      "label": "c. 1191",
+      "text": "The Hunt for the Nine ends with Altaïr killing Robert de Sablé in single combat at Arsuf, before King Richard.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Arsuf",
+      "refs": [
+        "Hunt for the Nine",
+        "Battle of Arsuf",
+        "Robert de Sablé"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 1191,
+      "month": 10,
+      "circa": true,
+      "label": "Fall 1191",
+      "text": "Armand Bouchart buys Cyprus from King Richard and the Templars sail from Acre to seize the artifacts in the Templar Archive below Limassol.",
+      "media": [
+        "Assassin's Creed: Bloodlines"
+      ],
+      "place": "Cyprus",
+      "refs": [
+        "Armand Bouchart",
+        "Templar Archive",
+        "Richard I of England"
+      ]
+    },
+    {
+      "year": 1193,
+      "label": "1193",
+      "text": "After Altaïr kills Bouchart in the archive, the Templars are driven from Cyprus.",
+      "media": [
+        "Assassin's Creed: Bloodlines"
+      ],
+      "place": "Cyprus",
+      "refs": [
+        "Armand Bouchart",
+        "Cypriot Resistance"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Bloodlines"
+    },
+    {
+      "year": 1201,
+      "label": "1201 to 1208",
+      "text": "Philippe du Plessis is the 13th Grand Master of the Knights Templar.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "refs": [
+        "Philippe du Plessis"
+      ]
+    },
+    {
+      "year": 1228,
+      "label": "1228",
+      "text": "The Templars retake their archive on Cyprus after Abbas Sofian refuses to send Assassin reinforcements to defend it.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Cyprus",
+      "refs": [
+        "Abbas Sofian",
+        "Templar Archive"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1312,
+      "label": "1312",
+      "text": "The Knights Templar are publicly dissolved in the Persecution of the Templars. Jacques de Molay has been Grand Master since 1292.",
+      "media": [
+        "Assassin's Creed: The Essential Guide"
+      ],
+      "refs": [
+        "Persecution of the Templars",
+        "Jacques de Molay"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "The Ottoman Brotherhood, aided by apprentices sent by Ezio Auditore, drives the Templars out of Jerusalem and Damascus.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Ottoman Brotherhood of Assassins",
+        "Ezio Auditore da Firenze"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "successor-of",
+      "label": "precursor",
+      "note": "The Ancients are named as the order's predecessor."
+    },
+    {
+      "to": "Templars",
+      "kind": "part-of",
+      "label": "parent order",
+      "note": "The Knights Templar was the Templars' public face until 1312."
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "mortal adversaries",
+      "note": "Both orders were based mainly in the Levant and clashed frequently."
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "enemy-of",
+      "label": "Assassin who broke the Levantine Rite",
+      "note": "Altaïr opposed the Templars from Acre to Cyprus.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Bernard de Clairvaux",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "He sent the first nine men to the Holy Land in 1119."
+    },
+    {
+      "to": "Hugues de Payens",
+      "kind": "created-by",
+      "label": "founder and first Grand Master",
+      "note": "He proposed the order to Baldwin II."
+    },
+    {
+      "to": "Hugues de Payens",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "from": 1119,
+      "until": 1136
+    },
+    {
+      "to": "Gerard de Ridefort",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "from": 1185,
+      "until": 1189
+    },
+    {
+      "to": "Basilisk",
+      "kind": "commanded-by",
+      "label": "de facto leader",
+      "from": 1189,
+      "until": 1190
+    },
+    {
+      "to": "Robert de Sablé",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "from": 1190,
+      "until": 1191
+    },
+    {
+      "to": "Armand Bouchart",
+      "kind": "commanded-by",
+      "label": "de facto Grand Master",
+      "from": 1191,
+      "until": 1193
+    },
+    {
+      "to": "Philippe du Plessis",
+      "kind": "commanded-by",
+      "label": "13th Grand Master",
+      "from": 1201,
+      "until": 1208
+    },
+    {
+      "to": "Jacques de Molay",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "from": 1292,
+      "until": 1312
+    },
+    {
+      "to": "Al Mualim",
+      "kind": "betrayed-by",
+      "label": "Assassin Mentor and secret ally",
+      "note": "He plotted with the Templars for the Apple, then took it for himself.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Maria Thorpe",
+      "kind": "betrayed-by",
+      "label": "Templar who defected",
+      "note": "She lost faith in the order on Cyprus and sided with Altaïr.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Bloodlines"
+    },
+    {
+      "to": "Adha",
+      "kind": "killed",
+      "label": "the Chalice",
+      "note": "The Templars executed her after the escape from Tyre.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Altaïr's Chronicles"
+    },
+    {
+      "to": "Kadar Al-Sayf",
+      "kind": "killed",
+      "label": "Assassin killed in the Jerusalem Vault",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Knights Hospitalier",
+      "kind": "ally-of",
+      "label": "fellow Crusader order",
+      "note": "They fought together in the Third Crusade."
+    },
+    {
+      "to": "Knights Teutonic",
+      "kind": "ally-of",
+      "label": "fellow Crusader order",
+      "note": "They fought together in the Third Crusade."
+    },
+    {
+      "to": "Ottoman Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "drove the Rite from the Levant in 1511"
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "ally-of",
+      "label": "Colonial Templar",
+      "note": "He sent agents to Crete during the Seven Years' War to restore the order's hold there."
+    },
+    {
+      "to": "Jerusalem",
+      "kind": "based-in",
+      "label": "first headquarters",
+      "note": "The Al-Aqsa Mosque was the order's seat."
+    },
+    {
+      "to": "Acre",
+      "kind": "based-in",
+      "label": "Acre Citadel, 1191"
+    },
+    {
+      "to": "Cyprus",
+      "kind": "based-in",
+      "label": "base from 1191 to 1193"
+    },
+    {
+      "to": "Third Crusade",
+      "kind": "participated-in",
+      "label": "principal Crusader force"
+    },
+    {
+      "to": "Siege of Acre",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Assault on Masyaf",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Quest for the Chalice",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Hunt for the Nine",
+      "kind": "participated-in",
+      "label": "the nine leaders of the Levantine Rite"
+    },
+    {
+      "to": "Battle of Arsuf",
+      "kind": "participated-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "antagonist",
+      "note": "Hunt the Apple of Eden for a New World Order; their nine leaders are the Assassin's targets."
+    },
+    {
+      "media": "Assassin's Creed: Altaïr's Chronicles",
+      "role": "antagonist",
+      "note": "Plot to poison Acre and hunt the Chalice under Basilisk."
+    },
+    {
+      "media": "Assassin's Creed: Bloodlines",
+      "role": "antagonist",
+      "note": "Rule Cyprus by force under Armand Bouchart."
+    },
+    {
+      "media": "Assassin's Creed 1: Desmond",
+      "role": "minor",
+      "note": "Listed as a non-canon appearance."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "mentioned",
+      "note": "Philippe du Plessis is named as the 13th Grand Master."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "minor",
+      "note": "Besiege Masyaf in 1189 and retake the Cypriot archive in 1228."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "cameo",
+      "note": "Appear in a video."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "cameo",
+      "note": "Appear in a painting."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor",
+      "note": "Appear in the event The Eagle's Shadow."
+    },
+    {
+      "media": "Assassin's Creed: Escape Room Puzzle Book",
+      "role": "minor",
+      "note": "Faisal and the Templar The Hideout trade the dagger in Damascus."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In *Assassin's Creed*, 60 Templar knights are hidden across Damascus, Acre, Jerusalem and the Kingdom, and killing them counts toward the achievement Personal Vendetta. They wear great helms like other Crusader commanders and are the hardest enemies in the game. Templars met in story scenes do not count among the sixty.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Knights Templar",
+      "url": "https://assassinscreed.fandom.com/wiki/Knights_Templar",
+      "site": "acwiki"
+    }
+  ]
+}

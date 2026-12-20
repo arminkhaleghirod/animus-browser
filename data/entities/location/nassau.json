@@ -1,0 +1,255 @@
+{
+  "id": "nassau",
+  "type": "location",
+  "wiki_title": "Nassau",
+  "name": "Nassau",
+  "aliases": [
+    "Charles-Towne"
+  ],
+  "tagline": "Bahamian port on New Providence and capital of the Republic of Pirates",
+  "summary": "Nassau is the capital, largest city and commercial center of the Bahamas, on the island of New Providence. It began as an English settlement called Charles-Towne and became a pirate haven in the 1690s. It is the base of the Republic of Pirates in *Assassin's Creed IV: Black Flag*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1648,
+    "end": 1732,
+    "label": "Golden Age of Piracy"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "The Bahamas",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "From Charles-Towne to pirate haven",
+      "media": [
+        "Assassin's Creed Encyclopedia",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: A Walk Through History (1189-1868)"
+      ],
+      "body": "English [[Puritans]] who had left Bermuda for religious reasons first settled New Providence around 1648. The town they founded in the northeast of the island was called Charles-Towne until 1695, when it was renamed Nassau for King [[William III of England|William III]] of the House of Orange-Nassau. Its appointed governor abandoned his post, and Nassau slipped out of the [[British Empire]]'s control over the Bahamas.\n\nIn 1696 the pirate Henry Avery sailed into the harbor with shiploads of stolen loot and bribed the governor into turning Nassau into a haven for privateers, which made it a shielded pirate base. In 1713, in the [[Golden Age of Piracy]], it became the capital of the self-declared [[Republic of Pirates]], run on anarchic lines. The republic's three founders were [[Benjamin Hornigold]], [[Mary Read|James Kidd]] and [[Edward Thatch]], and [[Edward Kenway]], [[Charles Vane]] and [[Jack Rackham]] were among the pirates who came and went."
+    },
+    {
+      "heading": "The Pirate Republic in want",
+      "media": [
+        "Assassin's Creed: Pirates",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In May 1717 the pirates [[Alonzo Batilla]] and [[Olivier Levasseur]] landed in Nassau, thinking it a good place to keep the [[Fragment of Eden]] they had taken from [[Samuel Bellamy]]. [[Christopher Condent]] met them and told them the town had run short of food and water, and of rum. Alonzo raided a merchant convoy for food, fetched rum from a shipwreck, and stopped Vane from attacking the [[Royal Navy]], which would have brought British retaliation on the town. After he escorted Vane into Nassau he found that Levasseur had gone, and he left to find his friend.\n\nBy early 1718 famine and sickness gripped the city. Kenway and Thatch went looking for medicine. Kenway eventually carried two crates back from [[Charleston|Charles-Towne]], along with materials to mix more doses."
+    },
+    {
+      "heading": "Woodes Rogers and the blockade",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In July 1718 the new Governor of Nassau, [[Woodes Rogers]], took control of the island. He worked from the [[Old Fort of Nassau|fort]] with the Royal Navy officer Commodore [[Peter Chamberlaine]] and set up a [[Blockade of Nassau|blockade]] of the harbor. It trapped every pirate in the port whether pardoned or not. The young republic was finished. ||Kenway killed Chamberlaine on his ship, then joined Vane and Rackham in destroying most of the blockade fleet and escaping the island.||\n\nBritain kept the island even so. Rogers stayed on as governor until King [[George I of Great Britain|George I]] recalled him in 1721, and he served a second term from 1728 until his death in 1732.\n\nNassau also had an [[Assassin bureau]] run by the brothers [[Upton Travers|Upton]] and [[Vance Travers]]. ||Vance meant to kill Upton and take over the bureau and Upton's half of the treasure map the two shared, with the help of the Templar [[Jing Lang]]. Kenway killed both Vance and Jing Lang.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1648,
+      "circa": true,
+      "label": "c. 1648",
+      "text": "English Puritans who fled Bermuda for religious reasons first settle New Providence.",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ],
+      "refs": [
+        "Puritans"
+      ]
+    },
+    {
+      "year": 1670,
+      "label": "1670",
+      "text": "British rule over Nassau begins.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "British Empire"
+      ]
+    },
+    {
+      "year": 1695,
+      "label": "1695",
+      "text": "Charles-Towne is renamed Nassau for William III of the House of Orange-Nassau.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "William III of England"
+      ]
+    },
+    {
+      "year": 1696,
+      "label": "1696",
+      "text": "The pirate Henry Avery brings his loot to Nassau and bribes the governor into making it a safe base for privateers.",
+      "media": [
+        "Assassin's Creed: A Walk Through History (1189-1868)"
+      ]
+    },
+    {
+      "year": 1713,
+      "label": "1713",
+      "text": "Nassau becomes the capital of the Republic of Pirates.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Republic of Pirates",
+        "Benjamin Hornigold",
+        "Edward Thatch"
+      ]
+    },
+    {
+      "year": 1717,
+      "month": 5,
+      "label": "May 1717",
+      "text": "Alonzo Batilla and Olivier Levasseur arrive with a Fragment of Eden taken from Samuel Bellamy and help feed the starving town.",
+      "media": [
+        "Assassin's Creed: Pirates"
+      ],
+      "refs": [
+        "Alonzo Batilla",
+        "Olivier Levasseur",
+        "Samuel Bellamy",
+        "Christopher Condent"
+      ]
+    },
+    {
+      "year": 1718,
+      "month": 1,
+      "circa": true,
+      "label": "Early 1718",
+      "text": "Famine and sickness grip Nassau. Kenway and Thatch go looking for medicine, and Kenway brings crates of it back from Charles-Towne.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "Edward Thatch"
+      ]
+    },
+    {
+      "year": 1718,
+      "month": 7,
+      "label": "July 1718",
+      "text": "Woodes Rogers takes control as governor and Commodore Peter Chamberlaine blockades the harbor, which ends the Republic of Pirates. ||Kenway kills Chamberlaine and breaks the blockade.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Woodes Rogers",
+        "Peter Chamberlaine",
+        "Blockade of Nassau"
+      ]
+    },
+    {
+      "year": 1721,
+      "label": "1721",
+      "text": "King George I recalls Woodes Rogers as governor of the Bahamas.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Woodes Rogers",
+        "George I of Great Britain"
+      ]
+    },
+    {
+      "year": 1728,
+      "label": "1728 to 1732",
+      "text": "Woodes Rogers serves a second term as governor, which lasts until his death in 1732.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Woodes Rogers"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "The Bahamas",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "New Providence",
+      "kind": "located-in",
+      "label": "island"
+    },
+    {
+      "to": "British Empire",
+      "kind": "owned-by",
+      "label": "British rule",
+      "note": "British rule ran from 1670 to 1713 and again from 1718 to 1973.",
+      "from": 1670
+    },
+    {
+      "to": "Republic of Pirates",
+      "kind": "owned-by",
+      "label": "capital of",
+      "from": 1713,
+      "until": 1718
+    },
+    {
+      "to": "Blockade of Nassau",
+      "kind": "participated-in",
+      "label": "blockaded in 1718"
+    },
+    {
+      "to": "Golden Age of Piracy",
+      "kind": "participated-in",
+      "label": "pirate capital"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "main-setting",
+      "note": "Pirate capital that Woodes Rogers retakes and blockades, and home of the Travers brothers' bureau."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "setting",
+      "note": "Alonzo Batilla and Olivier Levasseur arrive with a Fragment of Eden and help feed the starving town."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "In *Assassin's Creed IV: Black Flag* fast travel from or across Nassau is impossible during Sequence 7, because of the British blockade and occupation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nassau",
+      "url": "https://assassinscreed.fandom.com/wiki/Nassau",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Encyclopedia",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed_Encyclopedia",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: A Walk Through History (1189-1868)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_A_Walk_Through_History_(1189-1868)",
+      "site": "acwiki"
+    }
+  ]
+}

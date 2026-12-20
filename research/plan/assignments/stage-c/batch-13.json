@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 13,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "john-pitcairn",
+      "title": "John Pitcairn",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/jo/john-pitcairn.wiki",
+      "source_chars": 13369,
+      "wikipedia": null,
+      "output": "data/entities/character/john-pitcairn.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "British commander at Bunker Hill; Connor's target"
+        }
+      ]
+    },
+    {
+      "id": "medunamun",
+      "title": "Medunamun",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/me/medunamun.wiki",
+      "source_chars": 13201,
+      "wikipedia": null,
+      "output": "data/entities/character/medunamun.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "The Ibis, a Siwa priest who tortured villagers for the vault."
+        }
+      ]
+    },
+    {
+      "id": "majd-addin",
+      "title": "Majd Addin",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ma/majd-addin.wiki",
+      "source_chars": 13030,
+      "wikipedia": null,
+      "output": "data/entities/character/majd-addin.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Saracen regent of Jerusalem and Hunt for the Nine target"
+        }
+      ]
+    }
+  ]
+}

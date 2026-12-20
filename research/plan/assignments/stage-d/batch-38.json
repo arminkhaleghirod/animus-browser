@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 38,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-identity",
+      "title": "Assassin's Creed: Identity",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-identity.wiki",
+      "source_chars": 22468,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-identity.json",
+      "appears_in": []
+    }
+  ]
+}

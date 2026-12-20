@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 82,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "library-of-altair-ibn-la-ahad",
+      "title": "Library of Altaïr Ibn-La'Ahad",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/li/library-of-altair-ibn-la-ahad.wiki",
+      "source_chars": 8647,
+      "wikipedia": null,
+      "output": "data/entities/location/library-of-altair-ibn-la-ahad.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Hidden library behind the five Masyaf keys"
+        }
+      ]
+    },
+    {
+      "id": "cyrene",
+      "title": "Cyrene",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/cy/cyrene.wiki",
+      "source_chars": 8240,
+      "wikipedia": null,
+      "output": "data/entities/location/cyrene.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Flavius Metellus enthralls the city with the Apple."
+        }
+      ]
+    },
+    {
+      "id": "colosseum-vault",
+      "title": "Colosseum Vault",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/co/colosseum-vault.wiki",
+      "source_chars": 8193,
+      "wikipedia": null,
+      "output": "data/entities/location/colosseum-vault.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Vault under Santa Maria Aracoeli where Ezio seals the Apple."
+        }
+      ]
+    },
+    {
+      "id": "chichen-itza",
+      "title": "Chichen Itza",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ch/chichen-itza.wiki",
+      "source_chars": 8190,
+      "wikipedia": null,
+      "output": "data/entities/location/chichen-itza.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Templar worksite with First Civilization ruins under a cenote"
+        }
+      ]
+    }
+  ]
+}

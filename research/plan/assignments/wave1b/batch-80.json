@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 80,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "phoibe",
+      "title": "Phoibe",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ph/phoibe.wiki",
+      "source_chars": 12440,
+      "wikipedia": null,
+      "output": "data/entities/character/phoibe.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Kassandra's friend, later killed by the Cult in Athens"
+        }
+      ]
+    },
+    {
+      "id": "baptiste",
+      "title": "Baptiste",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ba/baptiste.wiki",
+      "source_chars": 12371,
+      "wikipedia": null,
+      "output": "data/entities/character/baptiste.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "antagonist",
+          "note": "Would-be Templar defector who poses as Mackandal"
+        }
+      ]
+    },
+    {
+      "id": "ashikaga-yoshiaki",
+      "title": "Ashikaga Yoshiaki",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/ashikaga-yoshiaki.wiki",
+      "source_chars": 12288,
+      "wikipedia": null,
+      "output": "data/entities/character/ashikaga-yoshiaki.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "major",
+          "note": "Last shogun whose rivalry with Nobunaga shapes the political conflict."
+        }
+      ]
+    }
+  ]
+}

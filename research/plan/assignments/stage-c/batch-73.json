@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-c",
+  "batch": 73,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "american-revolution",
+      "title": "American Revolution",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/am/american-revolution.wiki",
+      "source_chars": 35113,
+      "wikipedia": null,
+      "output": "data/entities/event/american-revolution.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Ending revolution that Cormac says ended Templar influence."
+        }
+      ]
+    },
+    {
+      "id": "liberation-of-london",
+      "title": "Liberation of London",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/li/liberation-of-london.wiki",
+      "source_chars": 31632,
+      "wikipedia": null,
+      "output": "data/entities/event/liberation-of-london.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Gang campaign by which the boroughs are freed"
+        }
+      ]
+    },
+    {
+      "id": "isu-era",
+      "title": "Isu Era",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/is/isu-era.wiki",
+      "source_chars": 19328,
+      "wikipedia": null,
+      "output": "data/entities/event/isu-era.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Minerva's ancient civilization, which the game reveals"
+        },
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Lore era from which the Isu artifacts originate"
+        }
+      ]
+    },
+    {
+      "id": "retaking-of-masyaf",
+      "title": "Retaking of Masyaf",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/re/retaking-of-masyaf.wiki",
+      "source_chars": 14252,
+      "wikipedia": null,
+      "output": "data/entities/event/retaking-of-masyaf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Altaïr's confrontation with Al Mualim inside Masyaf"
+        }
+      ]
+    }
+  ]
+}

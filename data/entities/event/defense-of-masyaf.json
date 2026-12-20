@@ -1,0 +1,167 @@
+{
+  "id": "defense-of-masyaf",
+  "type": "event",
+  "wiki_title": "Defense of Masyaf",
+  "name": "Defense of Masyaf",
+  "aliases": [],
+  "tagline": "Templar assault on the Assassin fortress of Masyaf during the Third Crusade",
+  "summary": "The Defense of Masyaf was the attack Robert de Sablé launched on the Assassin stronghold of Masyaf in Syria after the failed mission to Solomon's Temple. The Templar Grand Master wanted to destroy the Levantine Assassins and take back the Piece of Eden they held. It dates to around July 1191.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1191,
+    "end": 1191,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "start": {
+      "year": 1191,
+      "month": 7,
+      "circa": true,
+      "label": "c. July 1191",
+      "place": "Masyaf"
+    },
+    "end": {
+      "year": 1191,
+      "month": 7,
+      "circa": true,
+      "label": "c. July 1191",
+      "place": "Masyaf"
+    },
+    "place": "Masyaf",
+    "outcome": "The Assassins drove the Templar army off and kept the Apple of Eden.",
+    "part_of": "Third Crusade"
+  },
+  "sections": [
+    {
+      "heading": "The Templars reach Masyaf",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "Altaïr Ibn-La'Ahad came back to Masyaf from Solomon's Temple without the treasure he had been sent for, and told Al Mualim that Robert de Sablé had not been alone there. Al Mualim was furious. Malik Al-Sayf, who had gone to the temple with Altaïr, then arrived with a badly wounded left arm. He blamed Altaïr's arrogance and contempt for the Creed for the disaster, ||@Assassin's Creed: holding him responsible for the death of Malik's younger brother Kadar||, and handed Al Mualim the Piece of Eden he had recovered himself. He also warned that de Sablé's men had followed him and would soon arrive.\n\nAn informant confirmed it: the Templars were attacking the village below the fortress. Al Mualim sent the Assassins out to drive them off and put off his talk with Altaïr. Outside, Rauf asked Altaïr to help draw the Templars away while other Assassins brought the villagers inside the walls. Altaïr fought in the village until Templar reinforcements arrived in numbers, and Abbas Sofian ordered the Assassins back into the fortress."
+    },
+    {
+      "heading": "The siege",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "With the village emptied, de Sablé and his army stood before the fortress gates and demanded the return of what had been taken from him. He killed a hostage to frighten Al Mualim and said he would starve the Assassins out. Al Mualim answered that his men did not fear death, and to prove it ordered them to jump from the tower into the ravine. Altaïr and the others made a Leap of Faith and landed in haystacks, though one Assassin hurt his leg. Rauf stayed to tend him and told Altaïr to go on alone.\n\nAltaïr crossed the gorge on wooden beams and climbed a tower on the far side. There he cut away the bar holding back the tower's cargo of logs, which crashed down on the Templar troops below. Most of de Sablé's soldiers were killed, and the rest retreated from the village."
+    },
+    {
+      "heading": "Altaïr's punishment",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "The Assassins began repairing the village and gathering their dead. In the fortress Al Mualim thanked Altaïr for turning back the army, then rebuked him for having led it to Masyaf. He had two Assassins hold Altaïr and recited how he had broken each tenet of the Creed: he had killed an innocent old man, exposed himself to his enemies and endangered the Brotherhood by bringing de Sablé's army to its door. ||@Assassin's Creed: Calling him a traitor, Al Mualim stabbed Altaïr in the abdomen.||\n\n||@Assassin's Creed: Altaïr woke in front of Al Mualim's desk unhurt. Al Mualim told him he had seen and felt only what he was meant to, and that he could now be born again into the Order. Altaïr was demoted to novice and stripped of his weapons. His new task was to find the traitor who had opened Masyaf's gates to the Templars.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "month": 7,
+      "circa": true,
+      "label": "c. July 1191",
+      "text": "Robert de Sablé's army besieges Masyaf and its village. The Assassins withdraw into the fortress, then break the siege with a rockfall of logs from a tower.",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Robert de Sablé",
+        "Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1191,
+      "month": 7,
+      "circa": true,
+      "label": "After the siege",
+      "text": "||@Assassin's Creed: Al Mualim stabs Altaïr, then reveals he is alive and demotes him to novice with the task of finding the traitor within Masyaf.||",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Al Mualim",
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Third Crusade",
+      "kind": "part-of",
+      "label": "conflict"
+    },
+    {
+      "to": "Assassin-Templar War",
+      "kind": "part-of",
+      "label": "war"
+    },
+    {
+      "to": "Masyaf",
+      "kind": "occurred-at",
+      "label": "fortress and village"
+    },
+    {
+      "to": "Quest for the Chalice",
+      "kind": "successor-of",
+      "label": "previous event",
+      "note": "The failed mission to Solomon's Temple is what brings de Sablé to Masyaf."
+    },
+    {
+      "to": "Hunt for the Nine",
+      "kind": "predecessor-of",
+      "label": "next event",
+      "note": "Altaïr's new task begins from the end of the siege."
+    },
+    {
+      "to": "Al Mualim",
+      "kind": "commanded-by",
+      "label": "Assassin Mentor",
+      "note": "He led the defence from the fortress."
+    },
+    {
+      "to": "Rauf",
+      "kind": "commanded-by",
+      "label": "Assassin commander",
+      "note": "He organized the evacuation of the village."
+    },
+    {
+      "to": "Robert de Sablé",
+      "kind": "enemy-of",
+      "label": "Templar Grand Master",
+      "note": "He led the besieging army."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "major",
+      "note": "Altaïr takes part in the village fight, the tower trap and the confrontation afterward."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Defense of Masyaf",
+      "url": "https://assassinscreed.fandom.com/wiki/Defense_of_Masyaf",
+      "site": "acwiki"
+    }
+  ]
+}

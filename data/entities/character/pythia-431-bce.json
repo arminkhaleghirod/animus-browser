@@ -1,0 +1,133 @@
+{
+  "id": "pythia-431-bce",
+  "type": "character",
+  "wiki_title": "Pythia (431 BCE)",
+  "name": "The Pythia of 431 BCE",
+  "aliases": [
+    "The Pythia"
+  ],
+  "tagline": "Oracle of the Sanctuary of Delphi in 431 BCE",
+  "summary": "The Pythia of 431 BCE was one of the oracles who delivered prophecies to visitors at the Sanctuary of Delphi in Greece. She appears in *Assassin's Creed: Odyssey*, where she crosses paths with the mercenary Kassandra.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -431,
+    "label": "Classical Greece"
+  },
+  "facts": {
+    "gender": "female",
+    "species": "human",
+    "nationality": "Greek",
+    "occupations": [
+      "oracle"
+    ],
+    "affiliations": [
+      {
+        "group": "Sanctuary of Delphi",
+        "role": "Pythia"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Oracle under the Cult's control",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The Pythia of 431 BCE was one of the oracles who spoke from the [[Sanctuary of Delphi]]. ||The [[Cult of Kosmos]] had her under its thumb. It told her what to say to the visitors at the [[Temple of Apollo, Delphi|Temple of Apollo]], basing the prophecies on its reading of the [[Isu]] artifact in the [[Sanctuary of Kosmos]], and kept guards loyal to the Cult beside her at all times, even in her [[House of the Pythia|residence]] in the [[Chora of Delphi]].||"
+    },
+    {
+      "heading": "A bargain with a pirate",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "She had struck a deal with [[Gelon]], a sailor who pirated on the side. She told him which ports held the most pilgrims, and in return those pilgrims got passage on his ship, the [[Ketos Shipwreck|*Shark's Tooth*]]. Gelon and the Pythia split the profits. In 431 BCE he visited her at Delphi to deliver her the last of her share."
+    },
+    {
+      "heading": "Kassandra's visit and the flight to Argolis",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "||When the mercenary [[Kassandra]] confronted her at home, the Pythia told her what the Cult wanted, then fled [[Phokis]] and the Cult behind her. If anyone was killed during Kassandra's infiltration of the house, the Cult took the Pythia to its lair beneath the Sanctuary and interrogated her instead.||\n\n||Kassandra later learned that the Pythia had reached [[Argolis]] and was hiding there with a cousin. A neighbor had recognized her and was blackmailing the two women. Kassandra helped them deal with him.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Gelon visits the Pythia at Delphi to deliver the last share of their profits.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sanctuary of Delphi",
+      "refs": [
+        "Gelon"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sanctuary of Delphi",
+      "kind": "based-in",
+      "label": "seat of the oracle"
+    },
+    {
+      "to": "Chora of Delphi",
+      "kind": "lived-in",
+      "label": "home in the Chora"
+    },
+    {
+      "to": "Gelon",
+      "kind": "ally-of",
+      "label": "business partner",
+      "note": "He carried pilgrims she pointed him to and shared the profits with her."
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "served",
+      "label": "controlling cult",
+      "note": "She delivered prophecies on its orders and was watched by its guards.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "ally-of",
+      "label": "mercenary who helped her",
+      "note": "Kassandra later helped her and her cousin out of a blackmail threat in Argolis.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Argolis",
+      "kind": "lived-in",
+      "label": "place of exile",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting"
+    },
+    {
+      "media": "The Lost Tales of Greece",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (The Official Novelization)",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Pythia (431 BCE)",
+      "url": "https://assassinscreed.fandom.com/wiki/Pythia_(431_BCE)",
+      "site": "acwiki"
+    }
+  ]
+}

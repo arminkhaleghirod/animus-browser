@@ -1,0 +1,211 @@
+{
+  "id": "grand-temple-key",
+  "type": "artifact",
+  "wiki_title": "Grand Temple Key",
+  "name": "Grand Temple Key",
+  "aliases": [],
+  "tagline": "Isu amulet that opens the inner gateway of the Grand Temple",
+  "summary": "The Grand Temple Key is a circular Isu artifact with a hole through its centre, made as a second lock on the global aurora borealis device inside the Grand Temple. In *Assassin's Creed III* it passes from the British Assassin Miko to Haytham Kenway and on through several hands over three decades.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -75010,
+    "end": 2012,
+    "label": "Isu era to 2012"
+  },
+  "facts": {
+    "kind": "isu-technology",
+    "made_by": "Isu",
+    "powers": [
+      "opens the inner gateway of the Grand Temple"
+    ],
+    "status": "in the Grand Temple"
+  },
+  "sections": [
+    {
+      "heading": "Design and purpose",
+      "body": "The key is a disc with a hole in the middle, and most of its holders wore it as an amulet on a string. An ouroboros, a serpent biting its own tail, is worked into the metal, together with the twelve signs of the Western zodiac, the symbol of Venus and a few incomplete marks that probably stand for other classical planets.\n\nThe [[Isu]] made it before the [[Great Catastrophe]] as a second safeguard for the [[global aurora borealis device]] inside the [[Grand Temple]]. The Temple itself could only be entered with an [[Apple of Eden 6|Apple of Eden]].",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "heading": "From Miko to the colonies",
+      "body": "By 1754 the key belonged to the British Assassin [[Miko]]. ||On the orders of [[Reginald Birch]], Grand Master of the British Templars, [[Haytham Kenway]] killed Miko in the [[Theatre Royal]] in [[London]] and took the key.|| Back at Templar headquarters, Birch said the key probably fitted a storehouse the Isu had built in the British colonies, and he arranged Haytham's passage to [[Boston]] to find it, open it, and found a lasting Templar presence in colonial America.\n\nIn 1755 Haytham, helped by [[Kaniehtí:io]] of the [[Kanien'kehá:ka]], found the entrance to the Grand Temple. He could not go in, because he had no Apple to use with the key. Haytham held the key until 1781, then handed it to his second-in-command, [[Charles Lee]], not long before ||his own death at the hands of his son, [[Ratonhnhaké:ton]]||.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "heading": "Burial and recovery",
+      "body": "In 1782 [[Ratonhnhaké:ton]] ||@Assassin's Creed III: killed Lee at [[Monmouth]]|| and took the key. Back in his village, [[Kanatahséton]], he woke the [[Crystal Balls|Crystal Ball]] he had used years earlier to speak with [[Juno]]. She told him to hide the key where no one would find it. He carried it to the [[Davenport Homestead]] and buried it in the grave of [[Connor Davenport]], the dead son of his mentor [[Achilles Davenport]]. *Assassin's Creed: Forsaken* tells it differently: there he buries the key in a clearing in the forest.\n\nIn 2012 Ratonhnhaké:ton's descendant [[Desmond Miles]] relived those memories in the [[Animus]] to learn where the key lay. He retrieved the key and used it to open the inner gateway of the Grand Temple. ||@Assassin's Creed III: He died there when he activated the global aurora borealis device to protect the Earth from the coming solar flare.||",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Forsaken"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -75010,
+      "circa": true,
+      "label": "Before 75010 BCE",
+      "text": "The Isu make the key as a second safeguard for the global aurora borealis device in the Grand Temple.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Grand Temple"
+    },
+    {
+      "year": 1754,
+      "month": 4,
+      "day": 18,
+      "label": "18 April 1754",
+      "text": "Haytham Kenway kills the Assassin Miko in the Theatre Royal and takes the key on Reginald Birch's orders.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Theatre Royal",
+      "refs": [
+        "Haytham Kenway",
+        "Miko",
+        "Reginald Birch"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1755,
+      "label": "1755",
+      "text": "Haytham finds the Grand Temple's entrance with Kaniehtí:io but cannot open it without an Apple of Eden.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Haytham Kenway",
+        "Kaniehtí:io",
+        "Grand Temple"
+      ]
+    },
+    {
+      "year": 1781,
+      "month": 9,
+      "day": 16,
+      "label": "16 September 1781",
+      "text": "Haytham passes the key to his second-in-command, Charles Lee.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Haytham Kenway",
+        "Charles Lee"
+      ]
+    },
+    {
+      "year": 1782,
+      "month": 10,
+      "day": 2,
+      "label": "2 October 1782",
+      "text": "Ratonhnhaké:ton kills Lee at Monmouth and takes the key. Juno tells him to hide it, and he buries it at the Davenport Homestead.",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Forsaken"
+      ],
+      "place": "Monmouth",
+      "refs": [
+        "Ratonhnhaké:ton",
+        "Charles Lee",
+        "Juno",
+        "Davenport Homestead"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "label": "December 2012",
+      "text": "Desmond Miles recovers the key and opens the inner gateway of the Grand Temple.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Grand Temple",
+      "refs": [
+        "Desmond Miles"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "makers"
+    },
+    {
+      "to": "Grand Temple",
+      "kind": "located-in",
+      "label": "current location",
+      "note": "It is in the Grand Temple, whose inner gateway it opens."
+    },
+    {
+      "to": "Miko",
+      "kind": "owned-by",
+      "label": "Assassin owner in 1754"
+    },
+    {
+      "to": "Haytham Kenway",
+      "kind": "owned-by",
+      "label": "holder from 1754 to 1781"
+    },
+    {
+      "to": "Charles Lee",
+      "kind": "owned-by",
+      "label": "holder from 1781 to 1782"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "owned-by",
+      "label": "holder from 1782, who buried it"
+    },
+    {
+      "to": "Desmond Miles",
+      "kind": "owned-by",
+      "label": "holder in December 2012"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor",
+      "note": "Ratonhnhaké:ton buries it in a forest clearing."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "In *Assassin's Creed III* Ratonhnhaké:ton buries the key in Connor Davenport's grave, but *Assassin's Creed: Forsaken* shows him burying it in a forest clearing.",
+      "certainty": "disputed"
+    },
+    {
+      "kind": "continuity",
+      "text": "Although the key is canonically buried, it can still be collected in the basement of the Davenport Homestead alongside the mementos of Ratonhnhaké:ton's targets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grand Temple Key",
+      "url": "https://assassinscreed.fandom.com/wiki/Grand_Temple_Key",
+      "site": "acwiki"
+    }
+  ]
+}

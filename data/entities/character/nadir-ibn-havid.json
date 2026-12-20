@@ -1,0 +1,232 @@
+{
+  "id": "nadir-ibn-havid",
+  "type": "character",
+  "wiki_title": "Nadir ibn Havid",
+  "name": "Nadir ibn Havid",
+  "aliases": [
+    "Al-A'eshma",
+    "The Angel of Wrath"
+  ],
+  "tagline": "Abbasid admiral who built warships for the Turkic Army in 9th-century Baghdad",
+  "summary": "Nadir ibn Havid was an admiral in the Abbasid Turkic Army in the 860s. He built the caliphate's warships at Baghdad and served under the warlord Wasif al-Turki while the Zanj Rebellion was being fought. He appears in *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad, 860s"
+  },
+  "facts": {
+    "died": {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "place": "Southern Camp",
+      "cause": "assassinated",
+      "killer": "Basim Ibn Ishaq"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Abbasid",
+    "occupations": [
+      "admiral",
+      "shipbuilder"
+    ],
+    "affiliations": [
+      {
+        "group": "Turkic Army",
+        "role": "admiral"
+      },
+      {
+        "group": "Abbasid Caliphate"
+      },
+      {
+        "group": "Order of the Ancients",
+        "role": "cryptonym Al-A'eshma"
+      }
+    ],
+    "historical": false,
+    "voice": "Amir Sám Nakhjavani",
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "Admiral of the Turkic Army",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "By the 860s Nadir ibn Havid was an admiral in the [[Turkic Army]] of the [[Abbasid Caliphate]], based at [[Baghdad]] and responsible for building the caliphate's warships. [[Ali ibn Muhammad]], a former Abbasid dignitary, called him a boastful fool who cared more for his ships than for his men.\n\n||Around the same time Nadir was recruited into the [[Order of the Ancients]], where his cryptonym was Al-A'eshma, the Angel of Wrath. He answered to the warlord [[Wasif al-Turki]] alongside a fellow commander, [[Jasoor ibn Basil]], and his task was to carry the Order's equipment and materials hidden among his military shipments. He began stealing from those shipments for his own gain. Supplies went missing twice in two months, and Wasif, who had worked out the culprit, demanded a final account of the goods on his return to Baghdad.||"
+    },
+    {
+      "heading": "The Zanj rebels and the Officers' Club",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Nadir and Jasoor were ordered to end Ali's [[Zanj Rebellion]]. They worked with an Abbasid captain, [[Dogan bin Arslan]], who fought the rebels in Baghdad and in [[Jarjaraya]], and they met him from time to time at the [[Officers' Club]] to hear how the hunt in Jarjaraya was going.\n\nAt one meeting Dogan did not arrive. While they waited, Jasoor said he dreaded Wasif's anger if the warlord learned of ||the military career Jasoor had fabricated||. Nadir answered that Jasoor's loyalty and recent work should cover old lies, and that Wasif might have more reason to fear Jasoor, since carrying out the executions of rebels took more brutality than ordering them. Soldiers then came in and reported that ||Dogan had been found dead||. Suspecting an intruder, both men left at once. The intruder was [[Basim Ibn Ishaq]], a [[Assassins|Hidden One]], who had listened to their talk and ||had killed Dogan||."
+    },
+    {
+      "heading": "The southern camp",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "From the club Nadir went to the [[Southern Camp]], an outpost southeast of Baghdad where he was running the building and guarding of his newest warship prototype. His orders were that no fire go near the vessel, yet it burned: Basim, who had followed him there, had set it alight. With his guards busy at the blaze, Nadir went out to look over the ship and learn who had done it.\n\n||Out in the open ground of the camp, Basim [[Assassination|assassinated]] him and slipped away. Among Nadir's belongings he found Wasif's letter accusing the admiral of theft.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Admiral in the Turkic Army, building warships for the Abbasid Caliphate at Baghdad.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Turkic Army"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Recruited into the Order of the Ancients, where he served under Wasif al-Turki beside Jasoor ibn Basil.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Order of the Ancients",
+        "Wasif al-Turki",
+        "Jasoor ibn Basil"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Waits with Jasoor at the Officers' Club for Dogan bin Arslan, who is found dead before he arrives; both flee the club.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Officers' Club",
+      "refs": [
+        "Jasoor ibn Basil",
+        "Dogan bin Arslan"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Assassinated by Basim Ibn Ishaq at the Southern Camp after his warship prototype is set ablaze.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Southern Camp",
+      "refs": [
+        "Basim Ibn Ishaq"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Turkic Army",
+      "kind": "member-of",
+      "label": "admiral"
+    },
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "served",
+      "label": "employer"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "member",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Wasif al-Turki",
+      "kind": "commanded-by",
+      "label": "superior in the Order",
+      "note": "Wasif accused him of theft in a letter.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Jasoor ibn Basil",
+      "kind": "ally-of",
+      "label": "fellow commander of the Order",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Dogan bin Arslan",
+      "kind": "ally-of",
+      "label": "Abbasid captain",
+      "note": "Dogan reported to him and Jasoor on the hunt for rebels in Jarjaraya."
+    },
+    {
+      "to": "Ali ibn Muhammad",
+      "kind": "enemy-of",
+      "label": "rebel leader",
+      "note": "Nadir was sent against Ali's rebellion."
+    },
+    {
+      "to": "Zanj Rebellion",
+      "kind": "participated-in",
+      "note": "Fought it on the Abbasid side."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "killed-by",
+      "label": "assassin",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "betrayed",
+      "note": "He stole from the Order's shipments for personal gain.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Southern Camp",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "antagonist",
+      "note": "Ancient and admiral, killed by Basim."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "His cryptonym Al-A'eshma refers to Aeshma, a daeva of Persian mythology who represents wrath and was a messenger for Ahriman, the destructive spirit of Zoroastrianism."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nadir ibn Havid",
+      "url": "https://assassinscreed.fandom.com/wiki/Nadir_ibn_Havid",
+      "site": "acwiki"
+    }
+  ]
+}

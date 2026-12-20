@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 16,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "myrrine",
+      "title": "Myrrine",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/my/myrrine.wiki",
+      "source_chars": 21285,
+      "wikipedia": null,
+      "output": "data/entities/character/myrrine.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "major",
+          "note": "Kassandra's mother, sent to hunt for her missing son"
+        }
+      ]
+    },
+    {
+      "id": "edward-thatch",
+      "title": "Edward Thatch",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ed/edward-thatch.wiki",
+      "source_chars": 21009,
+      "wikipedia": null,
+      "output": "data/entities/character/edward-thatch.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "major",
+          "note": "Blackbeard, Edward's mentor; killed in a Royal Navy clash"
+        }
+      ]
+    },
+    {
+      "id": "agate",
+      "title": "Agaté",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ag/agate.wiki",
+      "source_chars": 20673,
+      "wikipedia": null,
+      "output": "data/entities/character/agate.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "major",
+          "note": "Aveline's mentor; his death drives the final act"
+        }
+      ]
+    }
+  ]
+}

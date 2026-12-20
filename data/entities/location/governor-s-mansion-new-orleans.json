@@ -1,0 +1,94 @@
+{
+  "id": "governor-s-mansion-new-orleans",
+  "type": "location",
+  "wiki_title": "Governor's Mansion (New Orleans)",
+  "name": "Governor's Mansion (New Orleans)",
+  "aliases": [],
+  "tagline": "Large estate of the French colonial governor of Louisiana, near the Place d'Armes",
+  "summary": "The governor's mansion was the New Orleans residence of Jean-Jacques Blaise d'Abbadie, French colonial governor of Louisiana in the 1760s. Its walled courtyard hosted frequent parties, and in 1765 one of them became the setting for a secret meeting with a Templar.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1765,
+    "end": 1765,
+    "label": "Colonial Louisiana"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "New Orleans",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "The governor's estate",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "The mansion stood in [[New Orleans]], close to the [[Place d'Armes]], and belonged to the colonial governor [[Jean-Jacques Blaise d'Abbadie]]. Its spacious courtyard was planted with greenery and had a gazebo at the center, and the governor often held parties there. Fence walls surrounded the grounds and [[guards]] watched the three entrances at all times, so a visitor without an invitation had trouble getting in.\n\nIn 1765 d'Abbadie gave a social event at the mansion and used it to meet the Templar [[Rafael Joaquín de Ferrer]] in his office. Their deal kept d'Abbadie in power in return for his help supplying [[Slavery|slaves]] and vagrants to a secret project in [[Mexico]]. The Assassin [[Aveline de Grandpré]] listened in on the talk. ||After de Ferrer left, she killed d'Abbadie and stopped the plan.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1765,
+      "label": "1765",
+      "text": "D'Abbadie hosts a party at the mansion and meets Rafael Joaquín de Ferrer privately. Aveline de Grandpré overhears their deal.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Jean-Jacques Blaise d'Abbadie",
+        "Rafael Joaquín de Ferrer",
+        "Aveline de Grandpré"
+      ]
+    },
+    {
+      "year": 1765,
+      "label": "1765",
+      "text": "||Aveline kills d'Abbadie in his office after de Ferrer leaves.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "spoiler": "major",
+      "refs": [
+        "Aveline de Grandpré",
+        "Jean-Jacques Blaise d'Abbadie"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "New Orleans",
+      "kind": "located-in",
+      "label": "city",
+      "note": "It stood near the Place d'Armes."
+    },
+    {
+      "to": "Jean-Jacques Blaise d'Abbadie",
+      "kind": "owned-by",
+      "label": "owner",
+      "note": "He was the French colonial governor of Louisiana."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "setting",
+      "note": "Aveline infiltrates a party held by the governor and listens to his private meeting with a Templar."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "A gentleman carrying a jeweled brooch can be found on one of the mansion's balconies.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Governor's Mansion (New Orleans)",
+      "url": "https://assassinscreed.fandom.com/wiki/Governor's_Mansion_(New_Orleans)",
+      "site": "acwiki"
+    }
+  ]
+}

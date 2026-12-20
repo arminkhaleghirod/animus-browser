@@ -1,0 +1,96 @@
+{
+  "assignment": "wave1b",
+  "batch": 110,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "sengoku-period",
+      "title": "Sengoku period",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/se/sengoku-period.wiki",
+      "source_chars": 8013,
+      "wikipedia": null,
+      "output": "data/entities/event/sengoku-period.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Civil-war era in which the whole story takes place."
+        }
+      ]
+    },
+    {
+      "id": "battle-of-thermopylae",
+      "title": "Battle of Thermopylae",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ba/battle-of-thermopylae.wiki",
+      "source_chars": 6518,
+      "wikipedia": null,
+      "output": "data/entities/event/battle-of-thermopylae.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Opening battle where Leonidas dies and Kurush falls"
+        }
+      ]
+    },
+    {
+      "id": "peloponnesian-war",
+      "title": "Peloponnesian War",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pe/peloponnesian-war.wiki",
+      "source_chars": 6416,
+      "wikipedia": null,
+      "output": "data/entities/event/peloponnesian-war.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "The war the story is set in, 431 to 422 BCE"
+        }
+      ]
+    },
+    {
+      "id": "human-isu-war",
+      "title": "Human-Isu War",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/hu/human-isu-war.wiki",
+      "source_chars": 5931,
+      "wikipedia": null,
+      "output": "data/entities/event/human-isu-war.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Humanity's revolt against its Isu creators"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Isu-human conflict Juno describes when she speaks to Desmond."
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Ancient war in which Juno was sealed away"
+        },
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "First Civilization war; Eve's election appears in the Disk message"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Ancient conflict behind the Isu schemes in the Grey."
+        }
+      ]
+    }
+  ]
+}

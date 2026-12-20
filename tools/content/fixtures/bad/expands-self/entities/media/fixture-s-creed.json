@@ -1,0 +1,108 @@
+{
+  "id": "fixture-s-creed",
+  "type": "media",
+  "wiki_title": "Fixture's Creed",
+  "name": "Fixture's Creed",
+  "aliases": [
+    "FC1"
+  ],
+  "tagline": "Invented flagship game of the fixture series",
+  "summary": "Fixture's Creed is an invented stealth game set in the Fixture Republic. It follows [[Testa Fixturo]] through the civil wars.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -49,
+    "end": 14,
+    "label": "Late Republic"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2009,
+      "month": 11,
+      "day": 17,
+      "label": "17 November 2009"
+    },
+    "developer": "Fixture Studios",
+    "publisher": "Fixture Publishing",
+    "platforms": [
+      "PC"
+    ],
+    "setting": {
+      "start": -49,
+      "end": 14,
+      "places": [
+        "Fixtureville"
+      ]
+    },
+    "protagonists": [
+      "Testa Fixturo"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "moderate",
+      "playable": true,
+      "lead": "Mario Mockito",
+      "note": "Present-day scenes frame the plot. The player controls a courier in a few short missions."
+    },
+    "play": {
+      "style": "stealth-action",
+      "structure": "Open city",
+      "hours": {
+        "story": 12,
+        "everything": 25
+      },
+      "standalone": "It starts a new story and needs no earlier game.",
+      "known_for": [
+        "Rooftop chases",
+        "Cipher puzzles"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Fixture Weekly",
+          "platform": "PC",
+          "score": "9/10"
+        }
+      ],
+      "sales": "One million in the first month",
+      "critics": "Reviewers praised the city and the writing. Several found the missions repetitive.",
+      "players": "Players liked the freedom of movement. Complaints centred on the ending.",
+      "standing": "Fans rank it near the top of the series."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "It adds the Apple of Mocking and the Order of Stubs. ||The Order turns out to be a front for the senate||."
+      },
+      {
+        "kind": "departure",
+        "text": "The tone is lighter than the series norm.",
+        "certainty": "inferred"
+      }
+    ],
+    "expands": "Fixture's Creed"
+  },
+  "sections": [
+    {
+      "heading": "Premise",
+      "body": "The game opens in [[Fixtureville]] and follows one senator over six decades."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Fixture's Creed: Brotherhood of Stubs",
+      "kind": "related-to",
+      "label": "expansion"
+    }
+  ],
+  "appearances": [],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

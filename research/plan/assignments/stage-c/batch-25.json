@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 25,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "dilara",
+      "title": "Dilara",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/di/dilara.wiki",
+      "source_chars": 9089,
+      "wikipedia": null,
+      "output": "data/entities/character/dilara.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Tarik's informant who aids Ezio in Cappadocia"
+        }
+      ]
+    },
+    {
+      "id": "el-tiburon",
+      "title": "El Tiburón",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/el/el-tiburon.wiki",
+      "source_chars": 9049,
+      "wikipedia": null,
+      "output": "data/entities/character/el-tiburon.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Decoy for Torres, killed by Edward in Havana"
+        }
+      ]
+    },
+    {
+      "id": "bessho-harumasa",
+      "title": "Bessho Harumasa",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/be/bessho-harumasa.wiki",
+      "source_chars": 9028,
+      "wikipedia": null,
+      "output": "data/entities/character/bessho-harumasa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "supporting",
+          "note": "Harima retainer who joins the Shinbakufu against Nobunaga."
+        }
+      ]
+    }
+  ]
+}

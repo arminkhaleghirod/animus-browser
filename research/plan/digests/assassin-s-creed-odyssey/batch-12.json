@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 12,
+  "of": 61,
+  "group": "chain 2 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/12.md",
+  "pages": [
+    {
+      "title": "No Good Deed",
+      "slug": "no-good-deed",
+      "path": "research/cache/acwiki/text/no/no-good-deed.wiki",
+      "date": "429 BCE–422 BCE",
+      "location": "Pheraia's Retreat, ElysiumAsphodel Fields, Elysium",
+      "source": "Kassandra",
+      "length": 15346
+    },
+    {
+      "title": "The Rebellion's Uprising",
+      "slug": "the-rebellion-s-uprising",
+      "path": "research/cache/acwiki/text/th/the-rebellion-s-uprising.wiki",
+      "date": "",
+      "location": "Shrine of Stallions, Asphodel Fields, ElysiumPersephone's Akropolis, Asphodel Fields, Elysium",
+      "source": "Kassandra",
+      "length": 18321
+    },
+    {
+      "title": "The Second Calling",
+      "slug": "the-second-calling",
+      "path": "research/cache/acwiki/text/th/the-second-calling.wiki",
+      "date": "c. 422 BCE",
+      "location": "Gateway to the Lost City, Thera, Greece",
+      "source": "Kassandra",
+      "length": 1609
+    },
+    {
+      "title": "Guardian of the Gates",
+      "slug": "guardian-of-the-gates",
+      "path": "research/cache/acwiki/text/gu/guardian-of-the-gates.wiki",
+      "date": "422 BCE",
+      "location": "Path to the Underworld, the Underworld",
+      "source": "Kassandra",
+      "length": 9201
+    },
+    {
+      "title": "Pay the Ferryman",
+      "slug": "pay-the-ferryman",
+      "path": "research/cache/acwiki/text/pa/pay-the-ferryman.wiki",
+      "date": "422 BCE",
+      "location": "The Scorched Lands, the underworld",
+      "source": "Kassandra",
+      "length": 7037
+    }
+  ]
+}

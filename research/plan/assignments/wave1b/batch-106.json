@@ -1,0 +1,96 @@
+{
+  "assignment": "wave1b",
+  "batch": 106,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "great-catastrophe",
+      "title": "Great Catastrophe",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gr/great-catastrophe.wiki",
+      "source_chars": 22942,
+      "wikipedia": null,
+      "output": "data/entities/event/great-catastrophe.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Celestial disaster Minerva says wiped out the Isu"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "The earlier catastrophe the Second Disaster is named after."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Isu-era calamity the temples tried to avert"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Ancient cataclysm Juno describes to Desmond"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Isu-era planetary disaster that the Yggdrasil anomalies echo."
+        }
+      ]
+    },
+    {
+      "id": "liberation-of-rome",
+      "title": "Liberation of Rome",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/li/liberation-of-rome.wiki",
+      "source_chars": 22758,
+      "wikipedia": null,
+      "output": "data/entities/event/liberation-of-rome.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "1500 to 1503 campaign that frees Rome from Borgia control."
+        }
+      ]
+    },
+    {
+      "id": "siege-of-monteriggioni",
+      "title": "Siege of Monteriggioni",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/si/siege-of-monteriggioni.wiki",
+      "source_chars": 19666,
+      "wikipedia": null,
+      "output": "data/entities/event/siege-of-monteriggioni.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Cesare's 1499 attack that ruins Ezio's home and kills Mario."
+        }
+      ]
+    },
+    {
+      "id": "boston-massacre",
+      "title": "Boston Massacre",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/bo/boston-massacre.wiki",
+      "source_chars": 14170,
+      "wikipedia": null,
+      "output": "data/entities/event/boston-massacre.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Haytham frames Connor, making him notorious in Boston"
+        }
+      ]
+    }
+  ]
+}

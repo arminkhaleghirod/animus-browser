@@ -1,0 +1,105 @@
+{
+  "assignment": "lexicon",
+  "batch": 7,
+  "of": 16,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "hidden-blade",
+      "title": "Hidden Blade",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/hi/hidden-blade.wiki",
+      "source_chars": 72542,
+      "wikipedia": null,
+      "output": "data/entities/artifact/hidden-blade.json",
+      "appears_in": []
+    },
+    {
+      "id": "apples-of-eden",
+      "title": "Apples of Eden",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ap/apples-of-eden.wiki",
+      "source_chars": 46698,
+      "wikipedia": null,
+      "output": "data/entities/artifact/apples-of-eden.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "The Apples of Eden as a whole class of artifact"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "The wider Apple series that Ezio's Apple belongs to."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "The Apples whose power drives Altaïr's downfall"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Pieces of Eden the Assassins seek and Shay believes are structures."
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "The Apple class of artifacts the Order hunts."
+        },
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Isu artifact family appearing in the wider game"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Isu artifacts that the game's present-day and Isu threads turn on."
+        }
+      ]
+    },
+    {
+      "id": "precursor-box",
+      "title": "Precursor box",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pr/precursor-box.wiki",
+      "source_chars": 31380,
+      "wikipedia": null,
+      "output": "data/entities/artifact/precursor-box.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Wooden box that reveals the locations of Pieces of Eden."
+        }
+      ]
+    },
+    {
+      "id": "calculations",
+      "title": "Calculations",
+      "type": "artifact",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ca/calculations.wiki",
+      "source_chars": 18101,
+      "wikipedia": null,
+      "output": "data/entities/artifact/calculations.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Minerva's visions show the future of a repopulated world"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Isu prediction system Layla and the Reader keep running in the Grey."
+        }
+      ]
+    }
+  ]
+}

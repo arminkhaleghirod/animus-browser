@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 31,
+  "of": 93,
+  "group": "chain 2 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/31.md",
+  "pages": [
+    {
+      "title": "Skal!",
+      "slug": "skal",
+      "path": "research/cache/acwiki/text/sk/skal.wiki",
+      "date": "c. 886",
+      "location": "Melun, Melunois, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 19466
+    },
+    {
+      "title": "Fire and Faith",
+      "slug": "fire-and-faith",
+      "path": "research/cache/acwiki/text/fi/fire-and-faith.wiki",
+      "date": "c. 887",
+      "location": "West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 23158
+    }
+  ]
+}

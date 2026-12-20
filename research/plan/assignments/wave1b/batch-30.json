@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 30,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "robert-de-sable",
+      "title": "Robert de Sablé",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ro/robert-de-sable.wiki",
+      "source_chars": 20116,
+      "wikipedia": null,
+      "output": "data/entities/character/robert-de-sable.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "antagonist",
+          "note": "Templar Grand Master who plots to unite Crusaders and Saracens"
+        }
+      ]
+    }
+  ]
+}

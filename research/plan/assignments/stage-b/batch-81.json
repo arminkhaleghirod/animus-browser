@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 81,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "tulum",
+      "title": "Tulum",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/tu/tulum.wiki",
+      "source_chars": 10205,
+      "wikipedia": null,
+      "output": "data/entities/location/tulum.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Assassin hideout where Ah Tabai rules and Edward is exiled"
+        }
+      ]
+    },
+    {
+      "id": "alamut",
+      "title": "Alamut",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/alamut.wiki",
+      "source_chars": 9852,
+      "wikipedia": null,
+      "output": "data/entities/location/alamut.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Hidden Ones fortress where Basim trains and confronts Roshan."
+        }
+      ]
+    },
+    {
+      "id": "house-of-wisdom",
+      "title": "House of Wisdom",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ho/house-of-wisdom.wiki",
+      "source_chars": 9727,
+      "wikipedia": null,
+      "output": "data/entities/location/house-of-wisdom.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Order infiltration site where the Alruh is built."
+        }
+      ]
+    },
+    {
+      "id": "train-hideout",
+      "title": "Train Hideout",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/tr/train-hideout.wiki",
+      "source_chars": 9489,
+      "wikipedia": null,
+      "output": "data/entities/location/train-hideout.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Mobile Assassin headquarters crossing the city"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 14,
+  "of": 14,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "bleeding-effect",
+      "title": "Bleeding Effect",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/bl/bleeding-effect.wiki",
+      "source_chars": 36596,
+      "wikipedia": null,
+      "output": "data/entities/concept/bleeding-effect.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Altaïr's memories leaking into Desmond's present-day life"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Lets Desmond absorb Ezio's abilities and glimpse memories"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Ancestral memory bleed that lets Desmond see an aged Ezio."
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Desmond and Cross suffer from over-long Animus memories"
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Animus-linked power Layla gains in the present day."
+        }
+      ]
+    }
+  ]
+}

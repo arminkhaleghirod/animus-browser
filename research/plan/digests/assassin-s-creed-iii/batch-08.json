@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "batch": 8,
+  "of": 12,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-iii/08.md",
+  "pages": [
+    {
+      "title": "Chasing Lee",
+      "slug": "chasing-lee",
+      "path": "research/cache/acwiki/text/ch/chasing-lee.wiki",
+      "date": "2 October 1782 – April 1783",
+      "location": "Boston, Massachusetts, United StatesFrontier, United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 6494
+    },
+    {
+      "title": "Davenport Homestead (memory)",
+      "slug": "davenport-homestead-memory",
+      "path": "research/cache/acwiki/text/da/davenport-homestead-memory.wiki",
+      "date": "1783",
+      "location": "Davenport Homestead, Massachusetts, United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 1336
+    },
+    {
+      "title": "Kanatahséton (memory)",
+      "slug": "kanatahseton-memory",
+      "path": "research/cache/acwiki/text/ka/kanatahseton-memory.wiki",
+      "date": "15 November 1783",
+      "location": "Kanatahséton, Mohawk Valley, United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 2484
+    },
+    {
+      "title": "Evacuation Day",
+      "slug": "evacuation-day",
+      "path": "research/cache/acwiki/text/ev/evacuation-day.wiki",
+      "date": "25 November 1783",
+      "location": "New York City, New York, United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 1299
+    }
+  ]
+}

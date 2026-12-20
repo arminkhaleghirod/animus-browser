@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 44,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-rogue",
+      "title": "Assassin's Creed: Rogue",
+      "type": "media",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-rogue.wiki",
+      "source_chars": 35847,
+      "wikipedia": "research/cache/wikipedia/text/as/assassin-s-creed-rogue.wiki",
+      "output": "data/entities/media/assassin-s-creed-rogue.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "the release itself"
+        }
+      ]
+    }
+  ]
+}

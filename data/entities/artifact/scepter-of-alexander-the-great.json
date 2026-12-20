@@ -1,0 +1,222 @@
+{
+  "id": "scepter-of-alexander-the-great",
+  "type": "artifact",
+  "wiki_title": "Scepter of Alexander the Great",
+  "name": "Scepter of Alexander the Great",
+  "aliases": [
+    "Alexander's Staff"
+  ],
+  "tagline": "Isu Staff of Eden carried by Alexander the Great and later used to open the Siwa Vault",
+  "summary": "The Scepter of Alexander the Great is one of the Staves of Eden, a Piece of Eden left by the Isu. The Order of the Ancients entrusted it to Alexander the Great, and in *Assassin's Creed: Origins* it is taken from his tomb in Alexandria and used to open the vault at Siwa.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -350,
+    "end": 1800,
+    "label": "4th century BCE to the 19th century"
+  },
+  "facts": {
+    "kind": "piece-of-eden",
+    "made_by": "Isu",
+    "powers": [
+      "illusion conjuration",
+      "human mind-control",
+      "invisibility",
+      "opening the Siwa Vault"
+    ],
+    "status": "unknown"
+  },
+  "sections": [
+    {
+      "heading": "Alexander's Staff",
+      "body": "By the 4th century BCE the Staff was in the hands of the [[Order of the Ancients]], who gave it to their ally, the Macedonian king [[Alexander the Great]]. He also held the [[Trident of Eden]]. With the two Pieces of Eden he became an undefeated commander and built one of the largest empires of the ancient world.\n\n||@Assassin's Creed II: In 323 BCE the proto-Assassin [[Iltani]] poisoned Alexander, and his empire collapsed.|| ||@Assassin's Creed: Origins: His body was buried with the Staff in a tomb in [[Alexandria]], the city he had founded in [[Egypt]], which became the capital of [[Ptolemy I Soter]]'s [[Ptolemaic Kingdom]].||",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Last Descendants"
+      ]
+    },
+    {
+      "heading": "Taken from the tomb",
+      "body": "In 47 BCE, after the [[Battle of the Nile]], [[Flavius Metellus]], the Order's leader in Egypt, took the Staff from Alexander's sarcophagus. The [[Medjay]] [[Bayek]] and his wife [[Amunet|Aya]] had earlier unlocked the entrance to the tomb. At her coronation as [[Pharaoh]], Flavius presented the Staff to [[Cleopatra]] to show the Order's alliance with the new ruler.\n\nHe then took it back and travelled to [[Siwa]] with [[Lucius Septimius]], another Order member. There they used the Staff together with an [[Apple of Eden 2|Apple of Eden]] to unseal the Isu vault under the village's [[Temple of Amun]], which set its holographic map running. After seeing what the vault held, Flavius took the Apple to [[Cyrene]], and Septimius left for [[Rome]] with the Staff.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "heading": "Rome and afterward",
+      "body": "[[Bayek]] went after [[Flavius Metellus|Flavius]] and recovered the Apple, while [[Amunet|Aya]] followed [[Lucius Septimius|Septimius]] to Rome. On 15 March 44 BCE she ||@Assassin's Creed: Origins: defeated Septimius at the [[Theatre of Pompey]]|| and demanded to know where the Staff was. ||@Assassin's Creed: Origins: He died after saying only that he had handed it to the Order in Rome.||\n\nIn the 19th century the Staff was rumoured to lie in [[Afghanistan]]. The British Templar [[Alexander Burnes]] searched for it and never found it.",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed Chronicles: India"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -350,
+      "circa": true,
+      "label": "4th century BCE",
+      "text": "The Order of the Ancients, which had acquired the Staff, entrusts it to Alexander the Great.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Order of the Ancients",
+        "Alexander the Great"
+      ]
+    },
+    {
+      "year": -323,
+      "label": "323 BCE",
+      "text": "Alexander is poisoned by Iltani. His body is later laid in a tomb in Alexandria with the Staff.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Alexander the Great",
+        "Iltani"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "After the Battle of the Nile, Flavius Metellus takes the Staff from Alexander's sarcophagus and presents it to Cleopatra at her coronation.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Flavius Metellus",
+        "Cleopatra",
+        "Battle of the Nile"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Flavius and Lucius Septimius use the Staff with an Apple of Eden to open the Siwa Vault. Flavius carries the Apple to Cyrene and Septimius takes the Staff to Rome.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Flavius Metellus",
+        "Lucius Septimius",
+        "Siwa Vault"
+      ]
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "text": "Aya confronts Septimius at the Theatre of Pompey in Rome. He dies after saying he gave the Staff to the Order in Rome.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Theatre of Pompey",
+      "refs": [
+        "Amunet",
+        "Lucius Septimius"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": 1800,
+      "circa": true,
+      "label": "19th century",
+      "text": "Rumours place the Staff in Afghanistan, and the Templar Alexander Burnes searches for it without success.",
+      "media": [
+        "Assassin's Creed Chronicles: India"
+      ],
+      "place": "Afghanistan",
+      "refs": [
+        "Alexander Burnes"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "makers"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "owned-by",
+      "label": "holders in the 4th century BCE and c. 44 BCE"
+    },
+    {
+      "to": "Alexander the Great",
+      "kind": "owned-by",
+      "label": "holder until 323 BCE"
+    },
+    {
+      "to": "Flavius Metellus",
+      "kind": "owned-by",
+      "label": "holder in 47 BCE",
+      "note": "He took it from the sarcophagus and used it to open the Siwa Vault."
+    },
+    {
+      "to": "Flavius Metellus",
+      "kind": "wielded-by",
+      "label": "user at the Siwa Vault"
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "owned-by",
+      "label": "recipient in 47 BCE",
+      "note": "Flavius presented it to her at her coronation."
+    },
+    {
+      "to": "Lucius Septimius",
+      "kind": "owned-by",
+      "label": "carrier to Rome in 47 BCE"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "Appears in glyph puzzles only."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: India",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Blade of Shao Jun",
+      "role": "cameo"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Scepter of Alexander the Great",
+      "url": "https://assassinscreed.fandom.com/wiki/Scepter_of_Alexander_the_Great",
+      "site": "acwiki"
+    }
+  ]
+}

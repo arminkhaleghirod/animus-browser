@@ -1,0 +1,238 @@
+{
+  "id": "tamir",
+  "type": "character",
+  "wiki_title": "Tamir",
+  "name": "Tamir",
+  "aliases": [
+    "Tamir bin Musa"
+  ],
+  "tagline": "Black arms dealer who ruled the Souk Al-Silaah of Damascus during the Third Crusade",
+  "summary": "Tamir was a merchant who rose from caravan trader to master of the largest market in Damascus. Publicly a supplier to Saladin's army, he privately sold weapons to the Crusaders as well, and was one of the nine leading men of the Levantine Templars. He appears in *Assassin's Creed* and its tie-in releases.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1147,
+    "end": 1191,
+    "label": "Third Crusade, Levant"
+  },
+  "facts": {
+    "born": {
+      "year": 1147,
+      "circa": true,
+      "label": "c. 1147"
+    },
+    "died": {
+      "year": 1191,
+      "month": 7,
+      "label": "July 1191",
+      "place": "Damascus",
+      "cause": "Hidden Blade",
+      "killer": "Altaïr Ibn-La'Ahad"
+    },
+    "gender": "male",
+    "species": "human",
+    "occupations": [
+      "arms dealer",
+      "merchant",
+      "ruler of the Souk Al-Silaah"
+    ],
+    "affiliations": [
+      {
+        "group": "Levantine Rite of the Templar Order",
+        "role": "weapons supplier"
+      },
+      {
+        "group": "Templars"
+      },
+      {
+        "group": "Saracens",
+        "role": "outward supplier"
+      }
+    ],
+    "historical": false,
+    "voice": "Ammar Daraiseh",
+    "first_appearance": "Assassin's Creed"
+  },
+  "sections": [
+    {
+      "heading": "Merchant of the Souk Al-Silaah",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "Tamir was born around 1147. A herald's propaganda gave him a humble start as a trader in fruit and vegetables who ran a caravan between [[Damascus]] and [[Jerusalem]]. When demand for produce fell before the [[Battle of Hattin]] in 1187, he drove his surplus north and found the starving army of [[Saladin]], the Sultan of Egypt and Syria. The fed army won at Hattin and Saladin rewarded him. The tale may be embellished.\n\nBy 1191 he owned the [[Souk Al-Silaah]], the largest market in Damascus, which sold food, perfumes, spices and weapons. His real business was the black market. Whatever the law said, he would find a client any item at a steep price, and he specialized in weapons and armor, which he sold to the [[Saracens]] and privately to their Crusader enemies.\n\nSaladin never knew that Tamir's loyalty lay with the [[Templars]]. As one of nine leading members of the [[Levantine Rite of the Templar Order|Levantine Templars]] during the [[Third Crusade]], he armed the Order, and the Merchant King [[Abu'l Nuqoud]], a fellow Templar, funded mass production. The merchant guild obeyed him from fear. He threatened his workers, often left them unpaid, and executed defiant merchants in public while the guards looked away."
+    },
+    {
+      "heading": "The summer order of 1191",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "In the summer of 1191 the Templars placed their largest order yet, enough weapons for at least a thousand men, to be delivered in a short time. The order strained his budget and made him depend on the guild and on Abu'l Nuqoud's donations. His workshops missed the date despite overtime, and he called the guild to a meeting in the souk.\n\n||@Assassin's Creed: [[Al Mualim]], the Assassin leader and a secret partner of the Templars in the search for the [[Apple of Eden 2|Apple of Eden]], had marked the Templar leaders for death. Tamir was the first target he gave to [[Altaïr Ibn-La'Ahad]].|| In the central courtyard Tamir stabbed an elderly merchant who told him the order could not be filled in time, then forbade his guards to remove the body. ||@Assassin's Creed: Altaïr watched the killing, waited until Tamir was berating another merchant, and struck from behind with the [[Hidden Blade]]. With his last words Tamir denied being a petty death dealer, said he served a nobler cause than profit, and called himself a small part of his brotherhood's larger plans. Altaïr then fled the guards.||"
+    },
+    {
+      "heading": "Temper and appearance",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "Tamir inspected stalls and workshops in person and faulted the quality of every one. His demands outran what his workers could supply, and he answered any warning about limits with savage tantrums. He took pride in how well his blades killed, and he saw his fellow Templars as brothers and himself as a pawn. Tall and of average build, with a prominent moustache, he was only in his forties, yet his face looked older."
+    },
+    {
+      "heading": "Mobile version",
+      "media": [
+        "Assassin's Creed (mobile game)"
+      ],
+      "certainty": "non-canon",
+      "body": "The mobile game *Assassin's Creed* names him Tamir bin Musa and puts him in full battle armor. He is Altaïr's fifth target, in 1190 at [[Masyaf]], which the game makes a secret Templar base. ||@Assassin's Creed (mobile game): Altaïr kills him by throwing one of Tamir's own bombs at him.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1147,
+      "circa": true,
+      "label": "c. 1147",
+      "text": "Born.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 1187,
+      "label": "1187",
+      "text": "According to a herald, Tamir meets Saladin's hungry army shortly before the Battle of Hattin and feeds it, earning the Sultan's favor.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "refs": [
+        "Saladin",
+        "Battle of Hattin"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "Summer 1191",
+      "text": "The Templars place their largest weapons order with Tamir, enough to arm at least a thousand men.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Damascus",
+      "refs": [
+        "Souk Al-Silaah",
+        "Abu'l Nuqoud"
+      ]
+    },
+    {
+      "year": 1191,
+      "month": 7,
+      "label": "July 1191",
+      "text": "||Killed by Altaïr Ibn-La'Ahad in the courtyard of the Souk Al-Silaah, the first of nine targets.||",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Souk Al-Silaah",
+      "refs": [
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 1190,
+      "label": "1190",
+      "text": "||In the mobile game, Altaïr's assassination of Tamir is set in Masyaf.||",
+      "media": [
+        "Assassin's Creed (mobile game)"
+      ],
+      "place": "Masyaf",
+      "certainty": "non-canon",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed (mobile game)"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Levantine Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "one of its nine leaders",
+      "note": "He produced and supplied the Rite's weapons."
+    },
+    {
+      "to": "Templars",
+      "kind": "member-of"
+    },
+    {
+      "to": "Abu'l Nuqoud",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "Abu'l Nuqoud provided the funds for Tamir's mass production."
+    },
+    {
+      "to": "Saladin",
+      "kind": "served",
+      "label": "Sultan",
+      "note": "Tamir won Saladin's favor and supplied his army while serving the Templars in secret."
+    },
+    {
+      "to": "Souk Al-Silaah",
+      "kind": "ruled",
+      "label": "his market"
+    },
+    {
+      "to": "Damascus",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "killed-by",
+      "label": "first target",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Al Mualim",
+      "kind": "betrayed-by",
+      "label": "Assassin leader",
+      "note": "Al Mualim ordered the purge of his secret Templar partners.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "First appearance; Altaïr's first target."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed 1: Desmond",
+      "role": "minor",
+      "note": "Listed as non-canon."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Tamir is a Hebrew name meaning stately or wealthy and resembles the female name Tamar, which means date palm."
+    },
+    {
+      "kind": "continuity",
+      "text": "He is one of five of the nine targets with personal bodyguards, along with Talal, Abu'l Nuqoud, Majd Addin and Jubair al Hakim."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tamir",
+      "url": "https://assassinscreed.fandom.com/wiki/Tamir",
+      "site": "acwiki"
+    }
+  ]
+}

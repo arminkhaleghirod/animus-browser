@@ -1,0 +1,276 @@
+{
+  "id": "royal-navy",
+  "type": "faction",
+  "wiki_title": "Royal Navy",
+  "name": "Royal Navy",
+  "aliases": [
+    "British Navy",
+    "British fleet"
+  ],
+  "tagline": "Britain's naval force, fought by pirates, Assassins and rival fleets from the Caribbean to Malacca",
+  "summary": "The Royal Navy is the maritime combat force of the United Kingdom, one of the largest navies in the world for much of the 18th, 19th and 20th centuries. It patrolled the waters of the British Empire from the West Indies to Southeast Asia. Edward Kenway, Adéwalé and Shay Cormac all cross its path in the Age of Sail.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1713,
+    "end": 1781,
+    "label": "Age of Sail"
+  },
+  "facts": {
+    "kind": "military",
+    "headquarters": "Whitehall",
+    "leaders": [
+      {
+        "who": "Monarch of the British Empire"
+      }
+    ],
+    "creed": "Patrol the waters of the British colonies and establish the Empire as a great power."
+  },
+  "sections": [
+    {
+      "heading": "Privateers and pirates in the West Indies",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Freedom Cry"
+      ],
+      "body": "The Royal Navy is a branch of the armed forces of the Kingdom of Great Britain, beside the [[British Army]]. For much of the 18th, 19th and 20th centuries it was one of the largest and most powerful navies in the [[Earth|world]], and it patrolled the colonial waters of the [[British Empire]].\n\nMany men who later took up [[piracy]] in the early 18th century, among them [[Benjamin Hornigold]], [[Edward Kenway]] and [[Edward Thatch]], had served in the Royal Navy as [[privateer]]s until the [[Peace of Utrecht]] ended hostilities between Britain and [[Spain]]. Once most privateers had turned pirate, they preyed on the vessels of the [[Spanish Navy]] across the [[Caribbean|West Indies]] and now and then on those of the Royal Navy.\n\nIn the 1730s Britain was at war with [[France]], and the two navies often clashed near [[Haiti|Saint Domingue]], a French colony. The Assassin [[Adéwalé]] sometimes attacked Royal Navy ships in those waters to stop them sinking French [[slave ship]]s."
+    },
+    {
+      "heading": "The 1725 fleet in the East",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "body": "The Royal Navy also patrolled Britain's other overseas territories, including those in East and [[Southeast Asia]]. In 1725 [[Alan Jacob]], a high-ranking [[East India Company]] executive and ||a secret [[Templars|Templar]] [[Grand Master of the Templar Order|Grand Master]]||, was given command of a sizeable British fleet. He used it to look for [[Piece of Eden|Pieces of Eden]] in the region.\n\nThe fleet ambushed the [[Fenghuang]], the flagship of the [[Zhawang Corporation|Zhang Wei Union]], in the [[Strait of Malacca]] ([[Battle of the Strait of Malacca]]). It had to retreat when a pirate fleet under Admiral [[Zheng]] and the [[Dutch East India Company]] both arrived. Later Alan's ships blockaded the coast of Indochina so that he could search for the [[Forgotten Temple (Isu)|Forgotten Temple]] undisturbed, while Zheng's fleet set up a blockade of its own on the orders of [[Lee Huiyin]], who also wanted the temple. When the Zhang Wei Union's armada arrived, the British fleet was the first to engage it and ||was ultimately defeated||."
+    },
+    {
+      "heading": "The Seven Years' War",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "In the [[Seven Years' War]] the Royal Navy fought the [[French Navy]] across the North Atlantic and European waters. It took heavy losses early on, most of all in a disastrous battle near [[St. John's]] where it lost a [[Man O' War]] and several [[brig]]s to the French. British naval strength fell while the French held a number of [[fort]]s and settlements in the North Atlantic. By 1756 a few Royal Navy ships still patrolled the seas but were vastly outnumbered.\n\n||After [[Shay Cormac]] defected from the Assassins to the Templars, the tide turned and the Royal Navy quickly regained its strength.|| ||Shay captured every fort and settlement the French held in the North Atlantic and the [[River Valley]], which gave the British a foothold in [[Canada]].|| Ships under Generals [[Jeffery Amherst, 1st Baron Amherst|Jeffery Amherst]], Charles Lawrence and Edward Whitmore and Colonel [[James Wolfe]] then [[Siege of Louisbourg|besieged]] the French fortress of [[Louisbourg]]. There the Royal Navy officer [[James Cook]] ||lent Shay the man-of-war [[HMS Pembroke|HMS ''Pembroke'']]||.\n\nThe Royal Navy won and took Louisbourg, a victory that changed the course of the war. Over the next few years it won more, among them the [[Battle of Quiberon Bay]], ||where Shay again helped with his sloop-of-war, the [[Morrigan]]||. When the war ended in 1763 the Navy dominated the North Atlantic and had also taken places such as [[Manila]] and [[Java]]. ||The Templars' interference through [[Shay Cormac's fleet|Shay's personal fleet]] lay behind that command of the seas.||"
+    },
+    {
+      "heading": "The American Revolution",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "During the [[American Revolutionary War]] the Royal Navy carried [[Loyalists|Loyalist]] troops to and from the theater of war and had a considerable part in the final outcome. At the [[Battle of the Chesapeake]] in 1781, a British fleet under Sir Thomas Graves was engaged and strategically defeated by a French fleet under Admiral [[François-Joseph Paul de Grasse|de Grasse]], which an Assassin vessel, the [[Aquila]], supported. The Aquila also took part in several smaller campaigns against the British along the colonial coast.\n\nNotable warships of the Navy across these wars include the [[Devil's Due]], the [[Leviathan]], the [[Morrigan]], [[HMS Prince|HMS ''Prince'']] and two ships named [[HMS Pembroke (1710)|HMS ''Pembroke'']], one from 1710 and one from 1757."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Alan Jacob receives command of a large British fleet and uses it in his search for Pieces of Eden in East and Southeast Asia.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Southeast Asia",
+      "refs": [
+        "Alan Jacob"
+      ]
+    },
+    {
+      "year": 1725,
+      "circa": true,
+      "label": "After 1725",
+      "text": "The fleet ambushes the Fenghuang in the Strait of Malacca and retreats when Zheng's pirate fleet and the Dutch East India Company arrive.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Strait of Malacca",
+      "refs": [
+        "Fenghuang",
+        "Zheng",
+        "Battle of the Strait of Malacca"
+      ]
+    },
+    {
+      "year": 1725,
+      "circa": true,
+      "label": "After 1725",
+      "text": "The British fleet engages the Zhang Wei Union's armada off Indochina and is defeated.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "refs": [
+        "Zhawang Corporation",
+        "Lee Huiyin"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Forgotten Temple"
+    },
+    {
+      "year": 1730,
+      "circa": true,
+      "label": "The 1730s",
+      "text": "Britain is at war with France, and the Royal Navy and French Navy clash near Saint Domingue. Adéwalé attacks Royal Navy ships to stop them sinking French slave ships.",
+      "media": [
+        "Freedom Cry"
+      ],
+      "place": "Haiti",
+      "refs": [
+        "Adéwalé"
+      ]
+    },
+    {
+      "year": 1756,
+      "label": "1756",
+      "text": "A few Royal Navy ships patrol the North Atlantic but are vastly outnumbered by the French.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Seven Years' War"
+      ]
+    },
+    {
+      "year": 1763,
+      "label": "1763",
+      "text": "The Seven Years' War ends with the Royal Navy dominant in the North Atlantic.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Seven Years' War",
+        "Shay Cormac"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "year": 1781,
+      "label": "1781",
+      "text": "A British fleet under Sir Thomas Graves is strategically defeated by Admiral de Grasse's French fleet at the Battle of the Chesapeake, with the Aquila's help.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Chesapeake Bay",
+      "refs": [
+        "Battle of the Chesapeake",
+        "Aquila",
+        "François-Joseph Paul de Grasse"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "United Kingdom",
+      "kind": "part-of",
+      "label": "naval branch of the armed forces"
+    },
+    {
+      "to": "British Army",
+      "kind": "ally-of",
+      "label": "fellow branch of the armed forces"
+    },
+    {
+      "to": "British Empire",
+      "kind": "served",
+      "label": "guardian of its colonial waters"
+    },
+    {
+      "to": "French Navy",
+      "kind": "enemy-of",
+      "label": "wartime opponent",
+      "note": "The two fought in the Seven Years' War and clashed near Saint Domingue in the 1730s."
+    },
+    {
+      "to": "Zhawang Corporation",
+      "kind": "enemy-of",
+      "label": "Zhang Wei Union",
+      "note": "The 1725 fleet ambushed its flagship and later fought its armada."
+    },
+    {
+      "to": "Alan Jacob",
+      "kind": "commanded-by",
+      "label": "commander of the 1725 fleet"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "served-by",
+      "label": "former privateer"
+    },
+    {
+      "to": "Benjamin Hornigold",
+      "kind": "served-by",
+      "label": "former privateer"
+    },
+    {
+      "to": "Edward Thatch",
+      "kind": "served-by",
+      "label": "former privateer"
+    },
+    {
+      "to": "James Cook",
+      "kind": "served-by",
+      "label": "officer who lent HMS Pembroke to Shay"
+    },
+    {
+      "to": "Adéwalé",
+      "kind": "enemy-of",
+      "label": "attacker of its ships"
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "ally-of",
+      "label": "Templar ally in the Seven Years' War",
+      "note": "His campaign restored British strength.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "Fights the Aquila in smaller campaigns and at the Battle of the Chesapeake."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major"
+    },
+    {
+      "media": "Freedom Cry",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "major",
+      "note": "Naval force whose strength frames the Seven Years' War."
+    },
+    {
+      "media": "Assassin's Creed: Conspiracies",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "major",
+      "note": "A British fleet under Alan Jacob hunts for the Forgotten Temple."
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Royal Navy",
+      "url": "https://assassinscreed.fandom.com/wiki/Royal_Navy",
+      "site": "acwiki"
+    }
+  ]
+}

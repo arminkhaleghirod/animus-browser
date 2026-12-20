@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 27,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "federico-auditore-da-firenze",
+      "title": "Federico Auditore da Firenze",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fe/federico-auditore-da-firenze.wiki",
+      "source_chars": 8971,
+      "wikipedia": null,
+      "output": "data/entities/character/federico-auditore-da-firenze.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Ezio's brother, hanged with their father"
+        }
+      ]
+    },
+    {
+      "id": "matsu",
+      "title": "Matsu",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ma/matsu.wiki",
+      "source_chars": 8937,
+      "wikipedia": null,
+      "output": "data/entities/character/matsu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "supporting",
+          "note": "Iga ikki scout and veteran shinobi who aids Naoe."
+        }
+      ]
+    },
+    {
+      "id": "frederic-rouille",
+      "title": "Frédéric Rouille",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fr/frederic-rouille.wiki",
+      "source_chars": 8911,
+      "wikipedia": null,
+      "output": "data/entities/character/frederic-rouille.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "antagonist",
+          "note": "Captain executing prisoners at the Grand Châtelet; Arno's target."
+        }
+      ]
+    }
+  ]
+}

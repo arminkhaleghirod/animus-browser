@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "batch": 3,
+  "of": 23,
+  "group": "chain 1 of 8",
+  "output": "research/digests/assassin-s-creed-shadows/03.md",
+  "pages": [
+    {
+      "title": "The Perfect Gift",
+      "slug": "the-perfect-gift",
+      "path": "research/cache/acwiki/text/th/the-perfect-gift.wiki",
+      "date": "Early 1582",
+      "location": "Sakai, Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 7218
+    },
+    {
+      "title": "The Tea Ceremony",
+      "slug": "the-tea-ceremony",
+      "path": "research/cache/acwiki/text/th/the-tea-ceremony.wiki",
+      "date": "Early 1582",
+      "location": "Sakai, Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 13307
+    },
+    {
+      "title": "Drive the Point Home",
+      "slug": "drive-the-point-home",
+      "path": "research/cache/acwiki/text/dr/drive-the-point-home.wiki",
+      "date": "Early 1582",
+      "location": "Sakai, Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 4429
+    },
+    {
+      "title": "Friend of My Enemy",
+      "slug": "friend-of-my-enemy",
+      "path": "research/cache/acwiki/text/fr/friend-of-my-enemy.wiki",
+      "date": "June 1582",
+      "location": "Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 7038
+    },
+    {
+      "title": "Belly of the Beast",
+      "slug": "belly-of-the-beast",
+      "path": "research/cache/acwiki/text/be/belly-of-the-beast.wiki",
+      "date": "June 1582",
+      "location": "Kyoto, Yamashiro, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 3529
+    },
+    {
+      "title": "Temple of the Horseman",
+      "slug": "temple-of-the-horseman",
+      "path": "research/cache/acwiki/text/te/temple-of-the-horseman.wiki",
+      "date": "21 June 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 9307
+    }
+  ]
+}

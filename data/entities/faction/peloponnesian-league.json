@@ -1,0 +1,171 @@
+{
+  "id": "peloponnesian-league",
+  "type": "faction",
+  "wiki_title": "Peloponnesian League",
+  "name": "Peloponnesian League",
+  "aliases": [],
+  "tagline": "Sparta-led alliance of Peloponnesian and central Greek city-states",
+  "summary": "The Peloponnesian League was a collective of Greek city-states aligned with Sparta before and during the Peloponnesian War. Centered on the Peloponnese, it opposed Athens' Delian League from 431 BCE.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -431,
+    "end": -431,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "kind": "military",
+    "headquarters": "Sparta",
+    "leaders": [
+      {
+        "who": "Sparta"
+      }
+    ],
+    "creed": "Keep Spartan leadership of the Peloponnese against Athens' rising power."
+  },
+  "sections": [
+    {
+      "heading": "Sparta's alliance",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The League gathered Greek city-states around [[Sparta]], which led it. Its base and sphere of control was the [[Peloponnese]]. Its rival was the [[Delian League]] under [[Athens]], whose rising power, heavy-handed rule over its own members and encroachment on Peloponnesian land led to the outbreak of the [[Peloponnesian War]] in 431 BCE.\n\nThe member states in 431 BCE were Lakonia (Sparta), Korinthia ([[Korinth]]), Messenia, Arkadia, Argolis, Achaia, Elis, Boeotia, Phokis, Lokris, the Obsidian Islands and Naxos.\n\n||@Assassin's Creed: Odyssey: Many of the League's more influential leaders were secretly members of the [[Cult of Kosmos]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Athenian encroachment on Peloponnesian territory and the rise of the Delian League lead to the outbreak of war with the Peloponnesian League.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Peloponnesian War",
+        "Delian League",
+        "Athens"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sparta",
+      "kind": "commanded-by",
+      "label": "leading city"
+    },
+    {
+      "to": "Peloponnese",
+      "kind": "based-in",
+      "label": "centre of the League"
+    },
+    {
+      "to": "Delian League",
+      "kind": "enemy-of",
+      "label": "Athenian rival",
+      "note": "War between the two leagues began in 431 BCE."
+    },
+    {
+      "to": "Athens",
+      "kind": "enemy-of",
+      "label": "rival leader of the Delian League"
+    },
+    {
+      "to": "Peloponnesian War",
+      "kind": "participated-in",
+      "label": "Spartan side"
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "served-by",
+      "label": "secret members among its leaders",
+      "note": "The Cult placed members among the League's leaders.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Lakonia",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Korinthia",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Messenia",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Arkadia",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Argolis",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Achaia",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Elis",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Boeotia",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Phokis",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Lokris",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Obsidian Islands",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Naxos Island",
+      "kind": "ally-of",
+      "label": "member state"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Spartan alliance in the Peloponnesian War."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned",
+      "note": "Appears in the Helix Rift events Spears for Hire and For Democracy!"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Peloponnesian League",
+      "url": "https://assassinscreed.fandom.com/wiki/Peloponnesian_League",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Odyssey - Attika",
+      "url": "https://assassinscreed.ubisoft.com/game/en-us/odyssey/map/attika-peninsula",
+      "site": "ubisoft"
+    }
+  ]
+}

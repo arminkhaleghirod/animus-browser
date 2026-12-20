@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 3,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/03.md",
+  "pages": [
+    {
+      "title": "Birthrights",
+      "slug": "birthrights",
+      "path": "research/cache/acwiki/text/bi/birthrights.wiki",
+      "date": "872 CE",
+      "location": "Alrekstad, Hordafylke, Norway",
+      "source": "Eivor Varinsdottir",
+      "length": 18077
+    },
+    {
+      "title": "The Seas of Fate",
+      "slug": "the-seas-of-fate",
+      "path": "research/cache/acwiki/text/th/the-seas-of-fate.wiki",
+      "date": "December 872 CE",
+      "location": "Fornburg, Rygjafylke, Norway",
+      "source": "Eivor Varinsdottir",
+      "length": 13329
+    },
+    {
+      "title": "The Swan-Road Home",
+      "slug": "the-swan-road-home",
+      "path": "research/cache/acwiki/text/th/the-swan-road-home.wiki",
+      "date": "January 873 CE",
+      "location": "Ledecestrescire, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 9595
+    },
+    {
+      "title": "Unwelcome",
+      "slug": "unwelcome",
+      "path": "research/cache/acwiki/text/un/unwelcome.wiki",
+      "date": "873 CE",
+      "location": "Ledecestrescire, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 7894
+    }
+  ]
+}

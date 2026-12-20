@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 20,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "streets-of-london-pack",
+      "title": "Streets of London Pack",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/st/streets-of-london-pack.wiki",
+      "source_chars": 2270,
+      "wikipedia": null,
+      "output": "data/entities/media/streets-of-london-pack.json",
+      "appears_in": []
+    }
+  ]
+}

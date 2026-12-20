@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 121,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "erudito",
+      "title": "Erudito",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/er/erudito.wiki",
+      "source_chars": 22807,
+      "wikipedia": null,
+      "output": "data/entities/faction/erudito.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Hacker collective that breached Liberation and exposed censored memories"
+        }
+      ]
+    },
+    {
+      "id": "byzantine-empire",
+      "title": "Byzantine Empire",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/by/byzantine-empire.wiki",
+      "source_chars": 14143,
+      "wikipedia": null,
+      "output": "data/entities/faction/byzantine-empire.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Remnant empire whose heir and Templars plot against Ezio"
+        }
+      ]
+    },
+    {
+      "id": "ottoman-empire",
+      "title": "Ottoman Empire",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ot/ottoman-empire.wiki",
+      "source_chars": 12947,
+      "wikipedia": null,
+      "output": "data/entities/faction/ottoman-empire.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Sultan's court and Janissaries shape Constantinople's politics"
+        }
+      ]
+    },
+    {
+      "id": "blighters",
+      "title": "Blighters",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/bl/blighters.wiki",
+      "source_chars": 12891,
+      "wikipedia": null,
+      "output": "data/entities/faction/blighters.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Templar-run gang the Rooks must overthrow"
+        }
+      ]
+    }
+  ]
+}

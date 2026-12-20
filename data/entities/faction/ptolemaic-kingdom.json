@@ -1,0 +1,159 @@
+{
+  "id": "ptolemaic-kingdom",
+  "type": "faction",
+  "wiki_title": "Ptolemaic Kingdom",
+  "name": "Ptolemaic Kingdom",
+  "aliases": [],
+  "tagline": "Hellenistic kingdom of Egypt ruled from Alexandria by the Ptolemaic dynasty",
+  "summary": "The Ptolemaic Kingdom was the Greek-ruled state of Egypt from 305 BCE to 30 BCE, governed from Alexandria by the Ptolemaic dynasty. It built the Great Library and the Lighthouse of Alexandria, then declined into an unstable state in the shadow of Rome. It is the setting of *Assassin's Creed: Origins*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -305,
+    "end": -30,
+    "label": "Hellenistic Egypt"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": -305,
+      "label": "305 BCE"
+    },
+    "dissolved": {
+      "year": -30,
+      "label": "30 BCE"
+    },
+    "headquarters": "Alexandria",
+    "leaders": [
+      {
+        "who": "Ptolemy I Soter",
+        "from": -305
+      },
+      {
+        "who": "Cleopatra",
+        "to": -30
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "A Greek kingdom on the Nile",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The Ptolemaic Kingdom was a Hellenistic state in [[Egypt]], named for the [[Ptolemaic dynasty]] that ruled it from [[Alexandria]]. [[Ptolemy I Soter]], a Macedonian general who had followed [[Alexander the Great]], founded it in 305 BCE after Alexander's empire broke apart. A pharaoh headed the government and the [[Ptolemaic army]] served it. Greek was the official language and Egyptian the common one, and the currency was the [[Drachma]]. Its major cities included [[Memphis]], [[Heliopolis]], [[Bubastis]], [[Hermopolis]], [[Krokodilopolis]] and [[Letopolis]].\n\nThe early decades brought cultural and intellectual prosperity, including the founding of the [[Library of Alexandria|Great Library]] and the building of the [[Lighthouse of Alexandria]]. From the late 3rd century BCE the kingdom lost stability and fortune. Native Egyptians and the Greek elite stayed in constant ethnic conflict, and by the 1st century BCE the kingdom had a name as a failed state that [[Rome]] was gradually absorbing."
+    },
+    {
+      "heading": "The last century",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The decline was worsened by the conspiracies of the [[Order of the Ancients]], a forerunner of the [[Templars|Templar Order]] founded by the pharaoh [[Smenkhkare]] of the Eighteenth Dynasty.\n\n||@Assassin's Creed: Origins: In 30 BCE the kingdom fell to the future Roman Empire when [[Augustus|Octavian]], leader of the Order of the Ancients, defeated his rival [[Marcus Antonius]] and Antonius's lover, [[Cleopatra]], the last ruler||. ||@Assassin's Creed: Origins: Out of the struggle against the Order came the [[Hidden Ones]], forerunners of the Assassin Brotherhood, formed by the last [[Medjay]], [[Bayek]] of Siwa, and [[Amunet|Aya of Alexandria]]||."
+    }
+  ],
+  "moments": [
+    {
+      "year": -305,
+      "label": "305 BCE",
+      "text": "Ptolemy I Soter founds the kingdom in Egypt after the fragmentation of Alexander the Great's empire.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "Ptolemy I Soter",
+        "Alexander the Great"
+      ]
+    },
+    {
+      "year": -30,
+      "label": "30 BCE",
+      "text": "The kingdom falls to the future Roman Empire after Octavian defeats Marcus Antonius and Cleopatra.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "Augustus",
+        "Marcus Antonius",
+        "Cleopatra"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ptolemy I Soter",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "A Macedonian general who followed Alexander the Great."
+    },
+    {
+      "to": "Alexandria",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Egypt",
+      "kind": "ruled",
+      "label": "Hellenistic Egypt"
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "commanded-by",
+      "label": "last ruler",
+      "note": "Cleopatra VII was the final ruler of the kingdom."
+    },
+    {
+      "to": "Augustus",
+      "kind": "enemy-of",
+      "label": "conqueror",
+      "note": "Octavian defeated Marcus Antonius and Cleopatra in 30 BCE.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of",
+      "label": "conspirators within the kingdom",
+      "note": "Their conspiracies deepened the kingdom's instability."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins – Desert Oath",
+      "role": "major",
+      "note": "First appearance."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "major",
+      "note": "Setting of the game."
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "major"
+    },
+    {
+      "media": "The Curse of the Pharaohs",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Ptolemaic Kingdom",
+      "url": "https://assassinscreed.fandom.com/wiki/Ptolemaic_Kingdom",
+      "site": "acwiki"
+    }
+  ]
+}

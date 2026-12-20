@@ -1,0 +1,145 @@
+{
+  "id": "harbor-of-theodosius",
+  "type": "location",
+  "wiki_title": "Harbor of Theodosius",
+  "name": "Harbor of Theodosius",
+  "aliases": [
+    "Arsenal",
+    "Harbor of Eleutherios"
+  ],
+  "tagline": "Largest port of Constantinople, shipyard and Ottoman arsenal on the Sea of Marmara",
+  "summary": "The Harbor of Theodosius, also called the Arsenal, was the largest port of Constantinople. It handled trade and shipbuilding, and in the 16th century it also became a military stronghold. Ezio Auditore came to it in 1511 and again in 1512.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 300,
+    "end": 1600,
+    "label": "Byzantine and Ottoman Constantinople"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Constantinople",
+    "real_world": true,
+    "status": "Silted up and built over by the 17th century; excavated in the 21st century"
+  },
+  "sections": [
+    {
+      "heading": "The port of Constantinople",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "The Harbor of Theodosius, also called the Arsenal, was the largest port of [[Constantinople]], the capital of the [[Byzantine Empire|Byzantine]] and [[Ottoman Empire|Ottoman]] Empires. It lay on the south side of the peninsula, facing the Sea of Marmara. It began as the Harbor of Eleutherios; Emperor [[Theodosius I]] enlarged it in the 4th century, and it took his name. Agricultural goods were traded there, and it was also a military outpost.\n\nIn the 16th century ships were built at the port. [[Manuel Palaiologos]] and [[Tarik Barleti]] used it as a meeting place, and the Ottoman prince [[Ahmet]] later held it as a stronghold."
+    },
+    {
+      "heading": "The riot of 1511",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1511 the Assassin [[Ezio Auditore da Firenze]] [[Riot at the Harbor of Theodosius|incited a riot]] in the harbor. [[Heralds]] he sent among the nearby [[civilians]] spoke of the [[Janissaries]]' abuse of power, and the crowd broke through the Arsenal gates, started fires and turned on the Janissaries. In the confusion Ezio hunted for the [[Templars|Templar]] Manuel Palaiologos.\n\nHe trailed Manuel and another Templar, [[Shahkulu]], to a small warehouse that had just taken delivery of [[firearms]]. He saw the two meet briefly with Tarik Barleti, then ran from the harbor to alert the other Assassins. ||At the Arsenal gates he found nearly all the rioters slaughtered,|| and he left."
+    },
+    {
+      "heading": "The Assassin assault of 1512",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "A year later, in 1512, ||Ezio discovered that the Assassin leader [[Yusuf Tazim]] had been murdered and [[Sofia Sartor]] kidnapped.|| He led the [[Ottoman Brotherhood of Assassins|Ottoman Assassins]] in a large assault on the harbor, where Prince Ahmet and his Byzantine forces were stationed. The Assassins fought through many soldiers and cornered their commander. ||Because Sofia was still a hostage, Ezio had to let the Templar escape.||"
+    },
+    {
+      "heading": "Silt and excavation",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Under later Ottoman rule in the 1500s, silt built up along the bank and forced the port to close. It was eventually built over, and by the 17th century the harbor had almost vanished. In the 21st century the site was excavated, and workers found the remains of dozens of ancient Byzantine galleys deep in the soil."
+    }
+  ],
+  "moments": [
+    {
+      "year": 300,
+      "circa": true,
+      "label": "4th century",
+      "text": "Emperor Theodosius I enlarges the Harbor of Eleutherios, which takes his name.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Theodosius I"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Ezio incites a riot at the harbor with the help of heralds. He tails Manuel Palaiologos and Shahkulu to a warehouse of firearms and sees them meet Tarik Barleti.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Harbor of Theodosius",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Manuel Palaiologos",
+        "Shahkulu",
+        "Tarik Barleti",
+        "Riot at the Harbor of Theodosius"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Ezio leads the Ottoman Assassins in an attack on Prince Ahmet's forces at the harbor and has to let the Templar commander escape.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Harbor of Theodosius",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Ahmet",
+        "Ottoman Brotherhood of Assassins"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1600,
+      "circa": true,
+      "label": "17th century",
+      "text": "After centuries of silting the harbor has almost disappeared.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Constantinople",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Riot at the Harbor of Theodosius",
+      "kind": "occurred-at",
+      "label": "riot of 1511"
+    },
+    {
+      "to": "Ahmet",
+      "kind": "owned-by",
+      "label": "stronghold of Prince Ahmet",
+      "note": "The prince used the harbor as a military stronghold, and his forces were stationed there in 1512."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Ezio incites a riot there in 1511 and leads the Assassins against Ahmet's forces in 1512."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Harbor of Theodosius",
+      "url": "https://assassinscreed.fandom.com/wiki/Harbor_of_Theodosius",
+      "site": "acwiki"
+    }
+  ]
+}

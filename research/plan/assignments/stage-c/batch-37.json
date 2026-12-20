@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 37,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "jabal",
+      "title": "Jabal",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/jabal.wiki",
+      "source_chars": 6891,
+      "wikipedia": null,
+      "output": "data/entities/character/jabal.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Acre bureau leader who briefs Altaïr on his targets"
+        }
+      ]
+    },
+    {
+      "id": "kensa",
+      "title": "Kensa",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ke/kensa.wiki",
+      "source_chars": 6874,
+      "wikipedia": null,
+      "output": "data/entities/character/kensa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Friend who fights alongside Bayek in the Krokodilopolis arena."
+        }
+      ]
+    },
+    {
+      "id": "testikles",
+      "title": "Testikles",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/te/testikles.wiki",
+      "source_chars": 6822,
+      "wikipedia": null,
+      "output": "data/entities/character/testikles.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Spartan champion whose death lets Kassandra win Olympia"
+        }
+      ]
+    }
+  ]
+}

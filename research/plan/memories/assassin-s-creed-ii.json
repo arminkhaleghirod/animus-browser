@@ -1,0 +1,811 @@
+{
+  "game": "assassin-s-creed-ii",
+  "title": "Assassin's Creed II",
+  "count": 89,
+  "chains": [
+    [
+      {
+        "title": "The Birth of an Assassin",
+        "slug": "the-birth-of-an-assassin",
+        "path": "research/cache/acwiki/text/th/the-birth-of-an-assassin.wiki",
+        "date": "24 June 1459",
+        "location": "Palazzo Auditore, Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2666
+      },
+      {
+        "title": "Boys Will Be Boys",
+        "slug": "boys-will-be-boys",
+        "path": "research/cache/acwiki/text/bo/boys-will-be-boys.wiki",
+        "date": "26 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4198
+      },
+      {
+        "title": "You Should See the Other Guy",
+        "slug": "you-should-see-the-other-guy",
+        "path": "research/cache/acwiki/text/yo/you-should-see-the-other-guy.wiki",
+        "date": "26 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2529
+      },
+      {
+        "title": "Sibling Rivalry",
+        "slug": "sibling-rivalry",
+        "path": "research/cache/acwiki/text/si/sibling-rivalry.wiki",
+        "date": "26 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3094
+      },
+      {
+        "title": "Nightcap",
+        "slug": "nightcap",
+        "path": "research/cache/acwiki/text/ni/nightcap.wiki",
+        "date": "26-27 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3597
+      },
+      {
+        "title": "Paperboy",
+        "slug": "paperboy",
+        "path": "research/cache/acwiki/text/pa/paperboy.wiki",
+        "date": "27 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4391
+      },
+      {
+        "title": "Beat a Cheat",
+        "slug": "beat-a-cheat",
+        "path": "research/cache/acwiki/text/be/beat-a-cheat.wiki",
+        "date": "28 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4137
+      },
+      {
+        "title": "Petruccio's Secret",
+        "slug": "petruccio-s-secret",
+        "path": "research/cache/acwiki/text/pe/petruccio-s-secret.wiki",
+        "date": "28 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2516
+      },
+      {
+        "title": "Friend of the Family",
+        "slug": "friend-of-the-family",
+        "path": "research/cache/acwiki/text/fr/friend-of-the-family.wiki",
+        "date": "28 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5611
+      },
+      {
+        "title": "Special Delivery",
+        "slug": "special-delivery",
+        "path": "research/cache/acwiki/text/sp/special-delivery.wiki",
+        "date": "28 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4276
+      },
+      {
+        "title": "Jailbird",
+        "slug": "jailbird",
+        "path": "research/cache/acwiki/text/ja/jailbird.wiki",
+        "date": "28 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4560
+      },
+      {
+        "title": "Family Heirloom",
+        "slug": "family-heirloom",
+        "path": "research/cache/acwiki/text/fa/family-heirloom.wiki",
+        "date": "28 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4432
+      },
+      {
+        "title": "Last Man Standing",
+        "slug": "last-man-standing",
+        "path": "research/cache/acwiki/text/la/last-man-standing.wiki",
+        "date": "29 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4999
+      },
+      {
+        "title": "Fitting In",
+        "slug": "fitting-in",
+        "path": "research/cache/acwiki/text/fi/fitting-in.wiki",
+        "date": "29 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4928
+      },
+      {
+        "title": "Ace Up My Sleeve",
+        "slug": "ace-up-my-sleeve",
+        "path": "research/cache/acwiki/text/ac/ace-up-my-sleeve.wiki",
+        "date": "30 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 8706
+      },
+      {
+        "title": "Judge, Jury, Executioner",
+        "slug": "judge-jury-executioner",
+        "path": "research/cache/acwiki/text/ju/judge-jury-executioner.wiki",
+        "date": "31 December 1476",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7687
+      },
+      {
+        "title": "Laying Low",
+        "slug": "laying-low",
+        "path": "research/cache/acwiki/text/la/laying-low.wiki",
+        "date": "January 1477",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2274
+      },
+      {
+        "title": "Arrivederci",
+        "slug": "arrivederci",
+        "path": "research/cache/acwiki/text/ar/arrivederci.wiki",
+        "date": "January 1477",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4353
+      },
+      {
+        "title": "Roadside Assistance",
+        "slug": "roadside-assistance",
+        "path": "research/cache/acwiki/text/ro/roadside-assistance.wiki",
+        "date": "January 1477",
+        "location": "Monteriggioni,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3985
+      },
+      {
+        "title": "Casa Dolce Casa",
+        "slug": "casa-dolce-casa",
+        "path": "research/cache/acwiki/text/ca/casa-dolce-casa.wiki",
+        "date": "January 1477",
+        "location": "Monteriggioni,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5174
+      },
+      {
+        "title": "Practice Makes Perfect",
+        "slug": "practice-makes-perfect",
+        "path": "research/cache/acwiki/text/pr/practice-makes-perfect.wiki",
+        "date": "January 1477 - April 1478",
+        "location": "Monteriggioni,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7744
+      },
+      {
+        "title": "What Goes Around",
+        "slug": "what-goes-around",
+        "path": "research/cache/acwiki/text/wh/what-goes-around.wiki",
+        "date": "14 April 1478",
+        "location": "San Gimignano, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 8943
+      },
+      {
+        "title": "A Change of Plans",
+        "slug": "a-change-of-plans",
+        "path": "research/cache/acwiki/text/a-/a-change-of-plans.wiki",
+        "date": "19 April 1478",
+        "location": "Monteriggioni, Republic of Siena",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6301
+      },
+      {
+        "title": "Practice What You Preach",
+        "slug": "practice-what-you-preach",
+        "path": "research/cache/acwiki/text/pr/practice-what-you-preach.wiki",
+        "date": "April 1478",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3862
+      },
+      {
+        "title": "Fox Hunt",
+        "slug": "fox-hunt",
+        "path": "research/cache/acwiki/text/fo/fox-hunt.wiki",
+        "date": "25 April 1478",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3378
+      },
+      {
+        "title": "See You There",
+        "slug": "see-you-there",
+        "path": "research/cache/acwiki/text/se/see-you-there.wiki",
+        "date": "25 April 1478",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2268
+      },
+      {
+        "title": "Novella's Secret",
+        "slug": "novella-s-secret",
+        "path": "research/cache/acwiki/text/no/novella-s-secret.wiki",
+        "date": "25 April 1478",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7672
+      },
+      {
+        "title": "Wolves in Sheep's Clothing",
+        "slug": "wolves-in-sheep-s-clothing",
+        "path": "research/cache/acwiki/text/wo/wolves-in-sheep-s-clothing.wiki",
+        "date": "26 April 1478",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6271
+      },
+      {
+        "title": "Farewell Francesco",
+        "slug": "farewell-francesco",
+        "path": "research/cache/acwiki/text/fa/farewell-francesco.wiki",
+        "date": "26 April 1478",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4462
+      },
+      {
+        "title": "Four to the Floor",
+        "slug": "four-to-the-floor",
+        "path": "research/cache/acwiki/text/fo/four-to-the-floor.wiki",
+        "date": "1478",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3416
+      },
+      {
+        "title": "A Blade With Bite",
+        "slug": "a-blade-with-bite",
+        "path": "research/cache/acwiki/text/a-/a-blade-with-bite.wiki",
+        "date": "1478",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2985
+      },
+      {
+        "title": "Evasive Maneuvers",
+        "slug": "evasive-maneuvers",
+        "path": "research/cache/acwiki/text/ev/evasive-maneuvers.wiki",
+        "date": "1478",
+        "location": "Monteriggioni,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3895
+      },
+      {
+        "title": "Town Crier",
+        "slug": "town-crier",
+        "path": "research/cache/acwiki/text/to/town-crier.wiki",
+        "date": "1478",
+        "location": "San Gimignano, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5014
+      },
+      {
+        "title": "Behind Closed Doors",
+        "slug": "behind-closed-doors",
+        "path": "research/cache/acwiki/text/be/behind-closed-doors.wiki",
+        "date": "12 April 1479",
+        "location": "Tuscany, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4200
+      },
+      {
+        "title": "Come Out and Play",
+        "slug": "come-out-and-play",
+        "path": "research/cache/acwiki/text/co/come-out-and-play.wiki",
+        "date": "3 May 1479",
+        "location": "San Gimignano, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4128
+      },
+      {
+        "title": "The Cowl Does Not Make the Monk",
+        "slug": "the-cowl-does-not-make-the-monk",
+        "path": "research/cache/acwiki/text/th/the-cowl-does-not-make-the-monk.wiki",
+        "date": "1479",
+        "location": "Tuscany, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4288
+      },
+      {
+        "title": "With Friends Like These",
+        "slug": "with-friends-like-these",
+        "path": "research/cache/acwiki/text/wi/with-friends-like-these.wiki",
+        "date": "3 January 1480",
+        "location": "San Gimignano, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5364
+      },
+      {
+        "title": "Road Trip",
+        "slug": "road-trip",
+        "path": "research/cache/acwiki/text/ro/road-trip.wiki",
+        "date": "1480",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3104
+      },
+      {
+        "title": "Romagna Holiday",
+        "slug": "romagna-holiday",
+        "path": "research/cache/acwiki/text/ro/romagna-holiday.wiki",
+        "date": "1480",
+        "location": "Apennine Mountains, Italy",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4936
+      },
+      {
+        "title": "Tutti a Bordo",
+        "slug": "tutti-a-bordo",
+        "path": "research/cache/acwiki/text/tu/tutti-a-bordo.wiki",
+        "date": "3 March 1481",
+        "location": "Romagna,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4885
+      },
+      {
+        "title": "Benvenuto",
+        "slug": "benvenuto",
+        "path": "research/cache/acwiki/text/be/benvenuto.wiki",
+        "date": "1481",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5847
+      },
+      {
+        "title": "That's Gonna Leave a Mark",
+        "slug": "that-s-gonna-leave-a-mark",
+        "path": "research/cache/acwiki/text/th/that-s-gonna-leave-a-mark.wiki",
+        "date": "1481",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7708
+      },
+      {
+        "title": "Building Blocks",
+        "slug": "building-blocks",
+        "path": "research/cache/acwiki/text/bu/building-blocks.wiki",
+        "date": "1481",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2812
+      },
+      {
+        "title": "Breakout",
+        "slug": "breakout",
+        "path": "research/cache/acwiki/text/br/breakout.wiki",
+        "date": "1481 – 1485",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2862
+      },
+      {
+        "title": "Clothes Make the Man",
+        "slug": "clothes-make-the-man",
+        "path": "research/cache/acwiki/text/cl/clothes-make-the-man.wiki",
+        "date": "1481 - 1485",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3071
+      },
+      {
+        "title": "Cleaning House",
+        "slug": "cleaning-house",
+        "path": "research/cache/acwiki/text/cl/cleaning-house.wiki",
+        "date": "1481 - 1485",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2072
+      },
+      {
+        "title": "Monkey See, Monkey Do",
+        "slug": "monkey-see-monkey-do",
+        "path": "research/cache/acwiki/text/mo/monkey-see-monkey-do.wiki",
+        "date": "1481 - 1485",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2797
+      },
+      {
+        "title": "By Leaps and Bounds",
+        "slug": "by-leaps-and-bounds",
+        "path": "research/cache/acwiki/text/by/by-leaps-and-bounds.wiki",
+        "date": "1481 – 1485",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 1878
+      },
+      {
+        "title": "Everything Must Go",
+        "slug": "everything-must-go",
+        "path": "research/cache/acwiki/text/ev/everything-must-go.wiki",
+        "date": "11 September 1485",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 8097
+      },
+      {
+        "title": "Birds of a Feather",
+        "slug": "birds-of-a-feather",
+        "path": "research/cache/acwiki/text/bi/birds-of-a-feather.wiki",
+        "date": "14 September 1485",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 9967
+      },
+      {
+        "title": "If At First You Don't Succeed...",
+        "slug": "if-at-first-you-don-t-succeed",
+        "path": "research/cache/acwiki/text/if/if-at-first-you-don-t-succeed.wiki",
+        "date": "14 September 1485",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5886
+      },
+      {
+        "title": "Nothing Ventured, Nothing Gained",
+        "slug": "nothing-ventured-nothing-gained",
+        "path": "research/cache/acwiki/text/no/nothing-ventured-nothing-gained.wiki",
+        "date": "14 September 1485",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4969
+      },
+      {
+        "title": "Well Begun Is Half Done",
+        "slug": "well-begun-is-half-done",
+        "path": "research/cache/acwiki/text/we/well-begun-is-half-done.wiki",
+        "date": "14 September 1485",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2602
+      },
+      {
+        "title": "Infrequent Flier",
+        "slug": "infrequent-flier",
+        "path": "research/cache/acwiki/text/in/infrequent-flier.wiki",
+        "date": "14 September 1485",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4585
+      },
+      {
+        "title": "Knowledge Is Power",
+        "slug": "knowledge-is-power",
+        "path": "research/cache/acwiki/text/kn/knowledge-is-power.wiki",
+        "date": "February 1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4130
+      },
+      {
+        "title": "Damsels in Distress",
+        "slug": "damsels-in-distress",
+        "path": "research/cache/acwiki/text/da/damsels-in-distress.wiki",
+        "date": "15 February 1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2513
+      },
+      {
+        "title": "Nun the Wiser",
+        "slug": "nun-the-wiser",
+        "path": "research/cache/acwiki/text/nu/nun-the-wiser.wiki",
+        "date": "15 February 1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4512
+      },
+      {
+        "title": "And They're Off",
+        "slug": "and-they-re-off",
+        "path": "research/cache/acwiki/text/an/and-they-re-off.wiki",
+        "date": "15 February 1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 1955
+      },
+      {
+        "title": "CTF",
+        "slug": "ctf",
+        "path": "research/cache/acwiki/text/ct/ctf.wiki",
+        "date": "15 February 1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2007
+      },
+      {
+        "title": "Ribbon Round-Up",
+        "slug": "ribbon-round-up",
+        "path": "research/cache/acwiki/text/ri/ribbon-round-up.wiki",
+        "date": "15 February 1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2189
+      },
+      {
+        "title": "Cheaters Never Prosper",
+        "slug": "cheaters-never-prosper",
+        "path": "research/cache/acwiki/text/ch/cheaters-never-prosper.wiki",
+        "date": "15 February 1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3639
+      },
+      {
+        "title": "Having a Blast",
+        "slug": "having-a-blast",
+        "path": "research/cache/acwiki/text/ha/having-a-blast.wiki",
+        "date": "15 February 1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 9218
+      },
+      {
+        "title": "An Unpleasant Turn of Events",
+        "slug": "an-unpleasant-turn-of-events",
+        "path": "research/cache/acwiki/text/an/an-unpleasant-turn-of-events.wiki",
+        "date": "1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3245
+      },
+      {
+        "title": "Caged Fighter",
+        "slug": "caged-fighter",
+        "path": "research/cache/acwiki/text/ca/caged-fighter.wiki",
+        "date": "1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5476
+      },
+      {
+        "title": "Leave No Man Behind",
+        "slug": "leave-no-man-behind",
+        "path": "research/cache/acwiki/text/le/leave-no-man-behind.wiki",
+        "date": "1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4006
+      },
+      {
+        "title": "Assume the Position",
+        "slug": "assume-the-position",
+        "path": "research/cache/acwiki/text/as/assume-the-position.wiki",
+        "date": "1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2630
+      },
+      {
+        "title": "Two Birds, One Blade",
+        "slug": "two-birds-one-blade",
+        "path": "research/cache/acwiki/text/tw/two-birds-one-blade.wiki",
+        "date": "11 July 1486",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7044
+      },
+      {
+        "title": "All Things Come to He Who Waits",
+        "slug": "all-things-come-to-he-who-waits",
+        "path": "research/cache/acwiki/text/al/all-things-come-to-he-who-waits.wiki",
+        "date": "24–25 June 1488",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5300
+      },
+      {
+        "title": "Play Along",
+        "slug": "play-along",
+        "path": "research/cache/acwiki/text/pl/play-along.wiki",
+        "date": "25 June 1488",
+        "location": "Venice, Republic of Venice",
+        "source": "Ezio Auditore da Firenze",
+        "length": 12479
+      },
+      {
+        "title": "A Warm Welcome",
+        "slug": "a-warm-welcome",
+        "path": "research/cache/acwiki/text/a-/a-warm-welcome.wiki",
+        "date": "7 July 1488",
+        "location": "Romagna,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6783
+      },
+      {
+        "title": "Bodyguard",
+        "slug": "bodyguard",
+        "path": "research/cache/acwiki/text/bo/bodyguard.wiki",
+        "date": "7 July 1488",
+        "location": "Forlì,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2030
+      },
+      {
+        "title": "Holding the Fort",
+        "slug": "holding-the-fort",
+        "path": "research/cache/acwiki/text/ho/holding-the-fort.wiki",
+        "date": "7 July 1488",
+        "location": "Forlì,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2406
+      },
+      {
+        "title": "Godfather",
+        "slug": "godfather",
+        "path": "research/cache/acwiki/text/go/godfather.wiki",
+        "date": "7 July 1488",
+        "location": "Romagna,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5670
+      },
+      {
+        "title": "Checcomate",
+        "slug": "checcomate",
+        "path": "research/cache/acwiki/text/ch/checcomate.wiki",
+        "date": "7–9 July 1488",
+        "location": "Romagna,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4689
+      },
+      {
+        "title": "Far From the Tree",
+        "slug": "far-from-the-tree",
+        "path": "research/cache/acwiki/text/fa/far-from-the-tree.wiki",
+        "date": "9 July 1488",
+        "location": "Romagna,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4041
+      },
+      {
+        "title": "Florentine Fiasco",
+        "slug": "florentine-fiasco",
+        "path": "research/cache/acwiki/text/fl/florentine-fiasco.wiki",
+        "date": "7 February 1497",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6144
+      },
+      {
+        "title": "Still Life",
+        "slug": "still-life",
+        "path": "research/cache/acwiki/text/st/still-life.wiki",
+        "date": "7 February 1497",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3652
+      },
+      {
+        "title": "Climbing the Ranks",
+        "slug": "climbing-the-ranks",
+        "path": "research/cache/acwiki/text/cl/climbing-the-ranks.wiki",
+        "date": "1497",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4095
+      },
+      {
+        "title": "Upward Mobility",
+        "slug": "upward-mobility",
+        "path": "research/cache/acwiki/text/up/upward-mobility.wiki",
+        "date": "1497",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2876
+      },
+      {
+        "title": "Last Rites (II)",
+        "slug": "last-rites-ii",
+        "path": "research/cache/acwiki/text/la/last-rites-ii.wiki",
+        "date": "1497",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4146
+      },
+      {
+        "title": "Port Authority",
+        "slug": "port-authority",
+        "path": "research/cache/acwiki/text/po/port-authority.wiki",
+        "date": "1497",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2721
+      },
+      {
+        "title": "Surgical Strike",
+        "slug": "surgical-strike",
+        "path": "research/cache/acwiki/text/su/surgical-strike.wiki",
+        "date": "1497",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3017
+      },
+      {
+        "title": "Hitting the Hay",
+        "slug": "hitting-the-hay",
+        "path": "research/cache/acwiki/text/hi/hitting-the-hay.wiki",
+        "date": "1497",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3122
+      },
+      {
+        "title": "Arch Nemesis",
+        "slug": "arch-nemesis",
+        "path": "research/cache/acwiki/text/ar/arch-nemesis.wiki",
+        "date": "1497",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3034
+      },
+      {
+        "title": "Doomsday",
+        "slug": "doomsday",
+        "path": "research/cache/acwiki/text/do/doomsday.wiki",
+        "date": "1497",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3772
+      },
+      {
+        "title": "Power to the People",
+        "slug": "power-to-the-people",
+        "path": "research/cache/acwiki/text/po/power-to-the-people.wiki",
+        "date": "8 April 1498",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3985
+      },
+      {
+        "title": "Mob Justice",
+        "slug": "mob-justice",
+        "path": "research/cache/acwiki/text/mo/mob-justice.wiki",
+        "date": "23 May 1498",
+        "location": "Florence, Republic of Florence",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4711
+      },
+      {
+        "title": "X Marks the Spot",
+        "slug": "x-marks-the-spot",
+        "path": "research/cache/acwiki/text/x-/x-marks-the-spot.wiki",
+        "date": "December 1499",
+        "location": "Monteriggioni, , Italy",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5432
+      },
+      {
+        "title": "In Bocca al Lupo",
+        "slug": "in-bocca-al-lupo",
+        "path": "research/cache/acwiki/text/in/in-bocca-al-lupo.wiki",
+        "date": "28 December 1499",
+        "location": "Rome, , Italy",
+        "source": "Ezio Auditore da Firenze",
+        "length": 20082
+      }
+    ]
+  ],
+  "loose": []
+}

@@ -1,0 +1,175 @@
+{
+  "id": "zanj-rebellion",
+  "type": "event",
+  "wiki_title": "Zanj Rebellion",
+  "name": "Zanj Rebellion",
+  "aliases": [],
+  "tagline": "Slave uprising against the Abbasid Caliphate in the ninth century",
+  "summary": "The Zanj Rebellion was a revolt against the Abbasid Caliphate that began in the early 860s and grew into a full-scale war from 869 to 883. Led by the former Abbasid official Ali ibn Muhammad, it set out to free the caliphate's enslaved people. In *Assassin's Creed: Mirage* the rebels work with the Hidden Ones of Alamut against the Order of the Ancients in Baghdad.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 860,
+    "end": 883,
+    "label": "Abbasid Iraq"
+  },
+  "facts": {
+    "start": {
+      "year": 869,
+      "label": "869",
+      "place": "Abbasid Caliphate"
+    },
+    "end": {
+      "year": 883,
+      "label": "883",
+      "place": "Abbasid Caliphate"
+    },
+    "place": "Abbasid Caliphate",
+    "outcome": "Abbasid victory."
+  },
+  "sections": [
+    {
+      "heading": "The rebels and their cause",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The revolt began in the early 860s under Ali ibn Muhammad, a former Abbasid official, and became open war between 869 and 883. At first only the Zanj took part, a Bantu people from Southeast Africa who had been brought into the caliphate as slaves. Arab tribes and other slaves joined later. In *Assassin's Creed: Mirage* the Hidden One [[Fuladh Al Haami]] tells [[Basim Ibn Ishaq]] that slaves were the first supporters, then tradesmen, wealthy men and even nobles. Ali held that the most qualified should rule, whatever their birth, and he counted himself the most qualified, claiming descent from the Prophet's family."
+    },
+    {
+      "heading": "Alliance with the Hidden Ones",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "From at least 861 the [[Hidden Ones of Alamut]] secretly backed the rebels. They had no permanent agents in [[Baghdad]], so Ali's men became their eyes and ears against the [[Order of the Ancients]], which held power at the Abbasid court, and the Brotherhood helped the rebels where it could. The alliance was uneasy because Ali's methods often broke the Creed. In late 861 Ali learned of a chest holding an artifact the Hidden Ones wanted, bound for Caliph [[al-Mutawakkil]], and wrote to the Mentor [[Rayhan]] to ask for assurance that it would not endanger the rebellion.\n\nIn 862 the Hidden Ones intercepted mercenaries searching for Alamut and sent the agent [[Nur]] to Baghdad to ask Ali for help. The Order of the Ancients noticed their inquiries, and Ali was captured with his rebels at the [[Upper Harbor]]. Ali's right-hand man [[Beshi]] took command of the rebellion, and Basim, who had been sent after Nur to carry on the inquiry, helped Beshi free the captives in exchange for information on \"Al-Ghul\", an Order member who ran dig sites in the desert outside Baghdad. Basim rescued Ali from the [[Damascus Gate Prison]]. At a watermill north of the city the rebels and the Hidden Ones, with Basim's mentor [[Roshan]], ||worked out that Al-Ghul was the soap mill owner [[Mas'ood Al-Ya'qoob]]. Basim and Roshan went to kill him and succeeded.||"
+    },
+    {
+      "heading": "War with the Turkic Army",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Soon after, the caliphate's [[Turkic Army]] under the warlord [[Wasif al-Turki]]||, himself a member of the Order,|| began executing rebels and anyone with ties to them. Fuladh sent Basim with Ali and Beshi to [[Jarjaraya]] to find who was ordering the executions. Ali brutally interrogated a soldier over Basim's and Beshi's protests and learned of a farm belonging to the Abbasid captain [[Dogan bin Arslan]], where captured rebels were being killed. Basim freed the prisoners, and Ali rallied them to attack Dogan's villa. ||They killed Dogan, and a note on his body showed that he answered to the Turkic commanders [[Jasoor ibn Basil]] and [[Nadir ibn Havid]], who were also Order members. Basim assassinated both and learned they served a third member, \"Al-Mardikhwar\", whom Basim, Ali and Fuladh deduced to be Wasif.||\n\nBeshi had been captured, and Ali and Basim broke into the [[The Great Garrison|Great Garrison]] to find him and Wasif. ||They watched Wasif execute Beshi. Freed rebels fought the guards as a distraction while Basim reached Wasif's quarters and assassinated him. Ali then made it look as if he had done it himself, to keep the Hidden Ones' part secret.||"
+    },
+    {
+      "heading": "The attack on the Green Dome",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "With Wasif gone, the Turkic Army stopped pressing the rebels for a time. The caliphate was in disarray as Caliph [[al-Musta'in]] fought his cousin Abu 'Abdallah, [[Al-Mu'tazz|al-Mu'tazz]], for the throne. Ali ended his direct work with the Hidden Ones, though the alliance held and he still took assassination contracts from them.\n\nAli judged that the time had come and planned an assault on the [[Palace of the Green Dome]] in Baghdad's [[Round City]]. ||The attack failed, but the chaos let Basim slip inside and find the royal concubine [[Qabiha]], who was secretly the Ra's Al-Af'a of the Order of the Ancients.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 861,
+      "label": "From 861",
+      "text": "The Hidden Ones of Alamut are secretly supporting Ali ibn Muhammad's rebels in Baghdad.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Ali ibn Muhammad",
+        "Hidden Ones of Alamut"
+      ]
+    },
+    {
+      "year": 861,
+      "label": "Late 861",
+      "text": "Ali learns of a chest holding an artifact bound for Caliph al-Mutawakkil and writes to the Mentor Rayhan to ask for assurance that it will not threaten the rebellion.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Ali ibn Muhammad",
+        "Rayhan",
+        "al-Mutawakkil"
+      ]
+    },
+    {
+      "year": 862,
+      "label": "862",
+      "text": "The Hidden Ones send Nur to Baghdad. Ali is captured with his rebels at the Upper Harbor, and Basim Ibn Ishaq later rescues him from the Damascus Gate Prison.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Nur",
+        "Ali ibn Muhammad",
+        "Basim Ibn Ishaq",
+        "Upper Harbor",
+        "Damascus Gate Prison"
+      ]
+    },
+    {
+      "year": 862,
+      "label": "862",
+      "text": "Basim and Roshan assassinate Mas'ood Al-Ya'qoob, the Order of the Ancients member known as Al-Ghul.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Roshan",
+        "Mas'ood Al-Ya'qoob"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 869,
+      "label": "869",
+      "text": "The revolt grows into a full-scale rebellion.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "year": 879,
+      "label": "879",
+      "text": "The Zanj take control of Jarjaraya, a city that appears on the map of Mirage, though the game places the rebellion there in the 860s.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Jarjaraya",
+      "certainty": "disputed"
+    },
+    {
+      "year": 883,
+      "label": "883",
+      "text": "The rebellion ends in an Abbasid victory.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "occurred-at",
+      "label": "state in revolt"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "major",
+      "note": "The rebels are Basim's allies in Baghdad."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In the game the rebellion is a focal conflict around Baghdad in the 860s. The real Zanj Rebellion did not begin until after the period the game covers and never reached as far north as Baghdad. The Zanj did take Jarjaraya, which is on the game map, but in 879.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zanj Rebellion",
+      "url": "https://assassinscreed.fandom.com/wiki/Zanj_Rebellion",
+      "site": "acwiki"
+    }
+  ]
+}

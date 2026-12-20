@@ -1,0 +1,288 @@
+{
+  "id": "pompey",
+  "type": "character",
+  "wiki_title": "Pompey",
+  "name": "Gnaeus Pompeius Magnus",
+  "aliases": [
+    "Pompey",
+    "Pompey the Great",
+    "Pompeius Magnus"
+  ],
+  "tagline": "Roman general and statesman, son-in-law of Julius Caesar and rival to him in civil war",
+  "summary": "Gnaeus Pompeius Magnus, called Pompey the Great, was a military and political leader of the late Roman Republic and the son-in-law of Gaius Julius Caesar. In *Assassin's Creed Origins* he is an ally of the Egyptian crown who, after losing to Caesar in Greece, is courted by Cleopatra.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -106,
+    "end": -48,
+    "label": "Late Roman Republic"
+  },
+  "facts": {
+    "born": {
+      "year": -106,
+      "month": 9,
+      "day": 29,
+      "label": "29 September 106 BCE",
+      "place": "Picenum"
+    },
+    "died": {
+      "year": -48,
+      "month": 9,
+      "day": 28,
+      "label": "28 September 48 BCE",
+      "place": "Herakleion Nome",
+      "cause": "beheaded",
+      "killer": "Lucius Septimius"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Roman",
+    "occupations": [
+      "general",
+      "statesman"
+    ],
+    "affiliations": [
+      {
+        "group": "Roman Republic"
+      },
+      {
+        "group": "Cleopatra",
+        "role": "ally",
+        "from": -48,
+        "to": -48
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "Roman general and friend of Egypt",
+      "body": "Pompey led armies and held office in the late [[Roman Republic]]. He married Julia, the daughter of [[Gaius Julius Caesar]], which made him Caesar's son-in-law.\n\nHe was a close ally of [[Ptolemy XII Auletes]] while the pharaoh was in exile from [[Egypt]], having been deposed in favour of his daughter Berenice IV. As a gift sealing the alliance, Pompey commissioned the [[shield]] [[Remission]]. In 55 BCE he sent General [[Aulus Gabinius]] with an army to restore Ptolemy to his throne. Those Roman soldiers later settled in [[Alexandria]] as the [[Gabiniani]] to guard the pharaoh.",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Echoes of History",
+        "Assassin's Creed Origins: Official Game Guide"
+      ]
+    },
+    {
+      "heading": "Defeat and flight",
+      "body": "In [[Caesar's civil war]], Caesar beat Pompey at the Battle of Pharsalus in [[Greece]], part of his wider campaign in [[Makedonia]], and Pompey fled. In 48 BCE, out on the [[Aegean Sea]], he was met by [[Amunet|Aya]] and [[Phoxidas]], whom [[Cleopatra]] had sent to propose an alliance. Pompey accepted and announced that his fleet would head for Egypt at once. The meeting is played in the memory [[Pompeius Magnus]].",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "heading": "Arrival in Egypt",
+      "body": "||@Assassin's Creed: Origins: Soon after he reached Egypt, Pompey was ambushed by [[Lucius Septimius]] and the Gabiniani, sent by Cleopatra's brother [[Ptolemy XIII]]. Septimius killed and beheaded him, although Septimius had served under him in the Mediterranean in 67 BCE. [[Bayek]] and Aya found the headless body. Cleopatra and [[Apollodorus]] came after them, too late to save him.|| ||@Assassin's Creed: Origins: The scene is played in the quest [[Way of the Gabiniani]], and the delivery of the head in [[Aya: Blade of the Goddess]].||\n\n||@Assassin's Creed: Origins: Septimius carried the head back to Alexandria. Ptolemy XIII wanted to use it to win favour with Caesar, who had followed Pompey to Egypt, but Caesar sided with Cleopatra against Ptolemy.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "moments": [
+    {
+      "year": -106,
+      "month": 9,
+      "day": 29,
+      "label": "29 September 106 BCE",
+      "text": "Born in Picenum, in Italia.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Picenum"
+    },
+    {
+      "year": -67,
+      "label": "67 BCE",
+      "text": "Lucius Septimius serves under Pompey in the Mediterranean.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Lucius Septimius"
+      ]
+    },
+    {
+      "year": -55,
+      "label": "55 BCE",
+      "text": "Sends General Aulus Gabinius with an army to help Ptolemy XII Auletes regain his throne; these soldiers become the Gabiniani of Alexandria.",
+      "media": [
+        "Echoes of History",
+        "Assassin's Creed Origins: Official Game Guide"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "Aulus Gabinius",
+        "Ptolemy XII Auletes",
+        "Gabiniani"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Defeated by Caesar at the Battle of Pharsalus in Greece and forced to flee.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Greece",
+      "refs": [
+        "Gaius Julius Caesar",
+        "Caesar's civil war"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Aya and Phoxidas reach his ship in the Aegean Sea with Cleopatra's offer of an alliance. He accepts and orders his fleet to Egypt.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Aegean Sea",
+      "refs": [
+        "Amunet",
+        "Phoxidas",
+        "Cleopatra"
+      ]
+    },
+    {
+      "year": -48,
+      "month": 9,
+      "day": 28,
+      "label": "28 September 48 BCE",
+      "text": "Ambushed and beheaded by Lucius Septimius and the Gabiniani soon after reaching Egypt. His head is taken to Alexandria.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Herakleion Nome",
+      "refs": [
+        "Lucius Septimius",
+        "Ptolemy XIII",
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Gaius Julius Caesar",
+      "kind": "relative-of",
+      "label": "father-in-law",
+      "note": "Pompey married Caesar's daughter Julia."
+    },
+    {
+      "to": "Gaius Julius Caesar",
+      "kind": "enemy-of",
+      "label": "civil war opponent",
+      "note": "Caesar defeated him at Pharsalus."
+    },
+    {
+      "to": "Ptolemy XII Auletes",
+      "kind": "ally-of",
+      "label": "pharaoh",
+      "note": "He backed Ptolemy's return from exile."
+    },
+    {
+      "to": "Aulus Gabinius",
+      "kind": "commanded",
+      "label": "general",
+      "note": "Sent him in 55 BCE to lead an army to Egypt."
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "ally-of",
+      "label": "Egyptian queen",
+      "note": "He accepted her offer of an alliance in 48 BCE."
+    },
+    {
+      "to": "Amunet",
+      "kind": "ally-of",
+      "label": "Cleopatra's envoy",
+      "note": "Aya and Phoxidas came to him in the Aegean."
+    },
+    {
+      "to": "Phoxidas",
+      "kind": "ally-of",
+      "label": "Cleopatra's envoy"
+    },
+    {
+      "to": "Lucius Septimius",
+      "kind": "killed-by",
+      "label": "killer",
+      "note": "Septimius had served under him in 67 BCE.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Ptolemy XIII",
+      "kind": "enemy-of",
+      "label": "sender of the ambush",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Remission",
+      "kind": "created",
+      "label": "commissioned shield",
+      "note": "He commissioned it as a gift to Ptolemy XII."
+    },
+    {
+      "to": "Roman Republic",
+      "kind": "member-of"
+    },
+    {
+      "to": "Caesar's civil war",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Herakleion Nome",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Gabiniani",
+      "kind": "enemy-of",
+      "label": "ambushers",
+      "note": "The Gabiniani were the Roman soldiers Gabinius had led to Egypt.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "First appearance."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Origins: Official Game Guide",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "||@Assassin's Creed: Origins: The historical Pompey died at Pelusium, at the eastern edge of the Nile Delta. The game puts his death in the Herakleion Nome.||",
+      "kind": "history",
+      "certainty": "disputed"
+    },
+    {
+      "text": "Caesar is said to have planned to pardon Pompey once he captured him or he surrendered, as a way of making an alliance.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pompey",
+      "url": "https://assassinscreed.fandom.com/wiki/Pompey",
+      "site": "acwiki"
+    }
+  ]
+}

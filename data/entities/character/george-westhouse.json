@@ -1,0 +1,294 @@
+{
+  "id": "george-westhouse",
+  "type": "character",
+  "wiki_title": "George Westhouse",
+  "name": "George Westhouse",
+  "aliases": [],
+  "tagline": "Crawley Assassin who planned missions for Jacob and Evie Frye",
+  "summary": "George Westhouse was a Victorian member of the British Brotherhood of Assassins, born in Crawley in 1820. A friend of Ethan Frye, he became the contact who planned the missions of Ethan's twin children, Jacob and Evie Frye, in 1868. He appears in *Assassin's Creed: Syndicate*, the novels *Underworld* and *The Resurrection Plot*, and is mentioned in the Roleplaying Game.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1820,
+    "end": 1882,
+    "label": "Victorian England"
+  },
+  "facts": {
+    "born": {
+      "year": 1820,
+      "month": 4,
+      "day": 30,
+      "label": "30 April 1820",
+      "place": "Crawley"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "British",
+    "occupations": [
+      "mill worker",
+      "Assassin"
+    ],
+    "affiliations": [
+      {
+        "group": "British Brotherhood of Assassins"
+      }
+    ],
+    "voice": "Peter Mikhail",
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "From the mill to the Brotherhood",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Underworld"
+      ],
+      "body": "George grew up in [[Crawley]], working in an old mill by a river. Robbers attacked him on the bank one day and the Assassin [[Ethan Frye]] rescued him. George left the mill and joined the Brotherhood, where Ethan and his wife [[Cecily Frye|Cecily]] taught him to fight.\n\n||@Assassin's Creed: Syndicate: In 1847 Cecily died giving birth to the twins [[Jacob Frye|Jacob]] and [[Evie Frye|Evie]], and Ethan left for [[India]] for six years.|| On his return he and George became good friends."
+    },
+    {
+      "heading": "Ethan's confidant",
+      "media": [
+        "Assassin's Creed: Underworld",
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "body": "In 1860 George received a letter meant for Ethan. It said that Ethan's student [[Jayadeep Mir]] was held in the Assassin prison called [[The Darkness]] by the [[Indian Brotherhood of Assassins|Indian Brotherhood]], awaiting execution. George passed it on, and Ethan traveled to India to free him.\n\nIn 1862 Ethan told George, at George's home in [[Croydon]], that he had killed the Templar [[Robert Waugh]]. George saw he was lying and warned him against carelessness. They planned a use for Waugh's body and for an Assassin called the Ghost, whose identity George was not told. ||@Assassin's Creed: Underworld: The Ghost was Jayadeep Mir. After the Templars took an [[Apple of Eden 7|Apple of Eden]], Jayadeep fell into depression over the death of his friend [[Maggie]]. George visited him in the [[Thames Tunnel]] and advised a new identity and a Brotherhood network in [[London]]. Months later he and Ethan went with Jayadeep's parents, [[Arbaaz Mir]] and [[Pyara Kaur]], to visit him, and he agreed to become Henry Green and rejoin the Brotherhood.||"
+    },
+    {
+      "heading": "Planning for the Frye twins",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Underworld"
+      ],
+      "body": "||@Assassin's Creed: Underworld: By 1868 Ethan was dying of pleurisy. George stayed with him and promised to continue the twins' training.|| He thought the twins reckless but planned their missions. Against the [[Templars]], who controlled London, he held to Ethan's course of waiting for a better moment.\n\nIn February 1868 George sent Jacob after [[Rupert Ferris]] and Evie after [[David Brewster]] in Croydon. The twins came back urging a strike in London, since Evie had learned that [[Crawford Starrick]] was chasing another [[Piece of Eden]]. George said the Templars were too strong and the [[Assassin Council]] knew better, as Ethan would have agreed. The twins defied him.\n\nMonths later George came to London and met Henry, who told him of the twins' [[Liberation of London|progress]] and their discovery of a [[Shroud of Eden 2|Shroud of Eden]]. George told a doubtful Henry that the Brotherhood needed analysts as much as fighters."
+    },
+    {
+      "heading": "Working with Pierrette Arnaud",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "body": "In 1873 George met [[Pierrette Arnaud]] at a pub in Crawley, back from [[Egypt]]. From [[Cairo]] and the [[Suez Canal]] she had a list of London businesses with Templar ties. Most had failed in the [[Vienna]] stock market crash, George told her, but Drake Line had not, and they agreed to investigate it. He offered her promotion to [[Master Assassin]].\n\nThey traced Templar leads for nine years, especially after ||@Assassin's Creed: The Engine of History – The Resurrection Plot: [[Konstanze von Visler]] betrayed the Assassins twice||. In spring 1882 George met her at [[Crabbet Farm]] and assigned her to protect Queen [[Victoria]], whom he thought the Templars were targeting. Pierrette refused until he cited the assassination of [[Alexander II of Russia|Alexander II]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1820,
+      "month": 4,
+      "day": 30,
+      "label": "30 April 1820",
+      "text": "Born in Crawley.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Crawley"
+    },
+    {
+      "year": 1847,
+      "label": "1847",
+      "text": "Cecily Frye dies giving birth to the twins Jacob and Evie, and Ethan leaves for India for six years.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Cecily Frye",
+        "Ethan Frye"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1860,
+      "label": "1860",
+      "text": "Receives a letter for Ethan saying that Jayadeep Mir is held in the Darkness by the Indian Brotherhood. Ethan goes to India to free him.",
+      "media": [
+        "Assassin's Creed: Underworld"
+      ],
+      "refs": [
+        "Jayadeep Mir",
+        "The Darkness"
+      ]
+    },
+    {
+      "year": 1862,
+      "label": "1862",
+      "text": "Hears Ethan's account of killing Robert Waugh at George's home in Croydon, and plans with him how to use Waugh's body.",
+      "media": [
+        "Assassin's Creed: Underworld"
+      ],
+      "place": "Croydon",
+      "refs": [
+        "Robert Waugh"
+      ]
+    },
+    {
+      "year": 1867,
+      "label": "1867",
+      "text": "Advises Pierrette Arnaud to leave England for Egypt.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "refs": [
+        "Pierrette Arnaud"
+      ]
+    },
+    {
+      "year": 1868,
+      "month": 2,
+      "label": "February 1868",
+      "text": "Sends Jacob after Rupert Ferris and Evie after David Brewster in Croydon, then refuses their plan to strike in London.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Croydon",
+      "refs": [
+        "Rupert Ferris",
+        "David Brewster"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Stays at Ethan's bedside in his last days and promises to continue Jacob and Evie's training.",
+      "media": [
+        "Assassin's Creed: Underworld"
+      ],
+      "refs": [
+        "Ethan Frye"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Visits London some months after the twins' defiance and meets Henry Green, to whom he hands a book on the Shroud of Eden.",
+      "media": [
+        "Assassin's Creed: Underworld"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1873,
+      "label": "1873",
+      "text": "Meets Pierrette Arnaud in a Crawley pub, offers her promotion to Master Assassin and begins an investigation of Drake Line.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "place": "Crawley",
+      "refs": [
+        "Pierrette Arnaud",
+        "Master Assassin"
+      ]
+    },
+    {
+      "year": 1882,
+      "label": "Spring 1882",
+      "text": "Meets Pierrette at Crabbet Farm and assigns her to protect Queen Victoria.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "place": "Crabbet Farm",
+      "refs": [
+        "Victoria"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ethan Frye",
+      "kind": "friend-of",
+      "label": "close friend",
+      "note": "Ethan rescued him from robbers, and they became good friends after Ethan returned from India."
+    },
+    {
+      "to": "Ethan Frye",
+      "kind": "rescued-by",
+      "label": "rescuer",
+      "note": "Ethan saved him from robbers on a Crawley riverbank."
+    },
+    {
+      "to": "Ethan Frye",
+      "kind": "student-of",
+      "label": "superior and teacher"
+    },
+    {
+      "to": "Cecily Frye",
+      "kind": "student-of",
+      "label": "superior and teacher"
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "commanded",
+      "label": "planned his missions",
+      "note": "He directed his assignments in 1868."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "commanded",
+      "label": "planned her missions",
+      "note": "He directed her assignments in 1868."
+    },
+    {
+      "to": "Jayadeep Mir",
+      "kind": "ally-of",
+      "label": "Henry Green",
+      "note": "He urged him to take a new name and organize a London network.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Underworld"
+    },
+    {
+      "to": "Pierrette Arnaud",
+      "kind": "commanded",
+      "label": "partner and subordinate",
+      "note": "He sent her to Egypt in 1867 and offered her promotion in 1873."
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "Brotherhood"
+    },
+    {
+      "to": "Crawley",
+      "kind": "born-in",
+      "label": "birthplace"
+    },
+    {
+      "to": "Croydon",
+      "kind": "lived-in",
+      "label": "home in 1862"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "supporting",
+      "note": "First appearance, as the contact who sends the twins on missions."
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Peter Mikhail played George in *Syndicate*, released in 2015.",
+      "kind": "development"
+    },
+    {
+      "text": "His robes resemble those of the protagonist in leaked pre-release screenshots, when the game was still called *Assassin's Creed: Victory*.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "George Westhouse",
+      "url": "https://assassinscreed.fandom.com/wiki/George_Westhouse",
+      "site": "acwiki"
+    }
+  ]
+}

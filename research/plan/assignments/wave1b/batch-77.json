@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 77,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "momochi-sandayu",
+      "title": "Momochi Sandayu",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/mo/momochi-sandayu.wiki",
+      "source_chars": 13217,
+      "wikipedia": null,
+      "output": "data/entities/character/momochi-sandayu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "major",
+          "note": "Iga ikki leader and Master Assassin who dies in 1581."
+        }
+      ]
+    },
+    {
+      "id": "rafael-joaquin-de-ferrer",
+      "title": "Rafael Joaquín de Ferrer",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ra/rafael-joaquin-de-ferrer.wiki",
+      "source_chars": 13032,
+      "wikipedia": null,
+      "output": "data/entities/character/rafael-joaquin-de-ferrer.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "antagonist",
+          "note": "Templar who strikes deals with the governor and Baptiste"
+        }
+      ]
+    },
+    {
+      "id": "jeanne",
+      "title": "Jeanne",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/je/jeanne.wiki",
+      "source_chars": 12996,
+      "wikipedia": null,
+      "output": "data/entities/character/jeanne.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "major",
+          "note": "Aveline's mother; found at Chichén Itzá with the diary pages"
+        }
+      ]
+    }
+  ]
+}

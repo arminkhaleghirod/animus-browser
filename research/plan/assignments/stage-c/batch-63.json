@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 63,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "oichi",
+      "title": "Oichi",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/oi/oichi.wiki",
+      "source_chars": 2482,
+      "wikipedia": null,
+      "output": "data/entities/character/oichi.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "supporting",
+          "note": "Nobunaga's sister, present in Oda court affairs."
+        }
+      ]
+    },
+    {
+      "id": "ktesos",
+      "title": "Ktesos",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/kt/ktesos.wiki",
+      "source_chars": 2392,
+      "wikipedia": null,
+      "output": "data/entities/character/ktesos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "The Ram, already killed by Aya before Bayek's hunt."
+        }
+      ]
+    },
+    {
+      "id": "edward-bayley",
+      "title": "Edward Bayley",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ed/edward-bayley.wiki",
+      "source_chars": 2356,
+      "wikipedia": null,
+      "output": "data/entities/character/edward-bayley.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Omnibus maker who founds the London General Omnibus Company"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 10,
+  "of": 14,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "italian-brotherhood-of-assassins",
+      "title": "Italian Brotherhood of Assassins",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/it/italian-brotherhood-of-assassins.wiki",
+      "source_chars": 109403,
+      "wikipedia": null,
+      "output": "data/entities/faction/italian-brotherhood-of-assassins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Italian Assassin guild that Ezio joins"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Ezio's Italian Brotherhood, rebuilt from scratch in Rome."
+        }
+      ]
+    },
+    {
+      "id": "house-of-pazzi",
+      "title": "House of Pazzi",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ho/house-of-pazzi.wiki",
+      "source_chars": 10884,
+      "wikipedia": null,
+      "output": "data/entities/faction/house-of-pazzi.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Florentine family behind the Pazzi conspiracy"
+        }
+      ]
+    }
+  ]
+}

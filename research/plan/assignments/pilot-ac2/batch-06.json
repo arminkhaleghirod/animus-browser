@@ -1,0 +1,59 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 6,
+  "of": 14,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "giovanni-auditore-da-firenze",
+      "title": "Giovanni Auditore da Firenze",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gi/giovanni-auditore-da-firenze.wiki",
+      "source_chars": 21473,
+      "wikipedia": null,
+      "output": "data/entities/character/giovanni-auditore-da-firenze.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Ezio's father, framed for treason and hanged"
+        }
+      ]
+    },
+    {
+      "id": "caterina-sforza",
+      "title": "Caterina Sforza",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ca/caterina-sforza.wiki",
+      "source_chars": 21125,
+      "wikipedia": null,
+      "output": "data/entities/character/caterina-sforza.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Lady of Forlì who fights Riario's rule"
+        }
+      ]
+    },
+    {
+      "id": "maria-auditore-da-firenze",
+      "title": "Maria Auditore da Firenze",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/maria-auditore-da-firenze.wiki",
+      "source_chars": 13561,
+      "wikipedia": null,
+      "output": "data/entities/character/maria-auditore-da-firenze.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Ezio's mother, silenced by grief after the betrayal"
+        }
+      ]
+    }
+  ]
+}

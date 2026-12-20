@@ -1,0 +1,146 @@
+{
+  "id": "brontes",
+  "type": "character",
+  "wiki_title": "Brontes",
+  "name": "Brontes",
+  "aliases": [
+    "Brontes the Thunderer"
+  ],
+  "tagline": "One-eyed Isu-made Cyclops held in a vault beneath the Isle of Thisvi",
+  "summary": "Brontes the Thunderer was one of the Cyclopes, one-eyed hybrid beasts the Isu made in the Olympos Project. He was kept in a vault under the Isle of Thisvi in Greece. He appears in *Assassin's Creed: Odyssey* as an antagonist.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -422,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "died": {
+      "year": -422,
+      "circa": true,
+      "label": "c. 422 BCE",
+      "place": "Cave of the Forgotten Isle",
+      "cause": "killed in combat",
+      "killer": "Kassandra"
+    },
+    "gender": "male",
+    "species": "hybrid",
+    "affiliations": [
+      {
+        "group": "Olympos Project"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "A creature of the Olympos Project",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Brontes was one of the [[Cyclops|Cyclopes]] created by the [[Isu]] under the [[Olympos Project]]. The creature was held in a vault, the [[Cave of the Forgotten Isle]], beneath the [[Isle of Thisvi]].\n\nHis mind was close to an animal's, and he attacked anything he saw moving. He stood two or three times the height of a man. His steps and blows made the ground tremble, and one hit could bring a target down. Rage made him quicker and harder to hurt, almost invincible."
+    },
+    {
+      "heading": "Accounts before the encounter",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Two people said they had met the Cyclops before [[Kassandra]] faced him. [[Barnabas]] claimed Brontes had taken his eye. [[Empedokles]] was sure the creature was [[Ares]], the god of war, and therefore one of his own siblings."
+    },
+    {
+      "heading": "Return to the vault",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "||Empedokles went back to the vault during the [[Peloponnesian War]], and Brontes killed him on the spot. Kassandra had come with him. She fought the Cyclops and killed it, taking the [[Prize of the Cyclops]] and a [[Polyphemos Cyclops Bludgeon|bludgeon]] he carried. When she removed the [[Atlantis artifact]] from his body, the transformation reversed and left the dried corpse of a human.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -422,
+      "circa": true,
+      "label": "c. 422 BCE",
+      "text": "Brontes kills Empedokles in the vault, then is killed by Kassandra, who takes the Prize of the Cyclops.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Cave of the Forgotten Isle",
+      "refs": [
+        "Empedokles",
+        "Kassandra",
+        "Atlantis artifact"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "creators"
+    },
+    {
+      "to": "Olympos Project",
+      "kind": "part-of"
+    },
+    {
+      "to": "Cave of the Forgotten Isle",
+      "kind": "based-in",
+      "label": "vault"
+    },
+    {
+      "to": "Cave of the Forgotten Isle",
+      "kind": "died-in",
+      "spoiler": "major"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Empedokles",
+      "kind": "killed",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Atlantis artifact",
+      "kind": "owner-of",
+      "label": "artifact in his body",
+      "spoiler": "major"
+    },
+    {
+      "to": "Polyphemos Cyclops Bludgeon",
+      "kind": "owner-of",
+      "label": "bludgeon"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "antagonist",
+      "note": "Cyclops hybrid held in the vault, killed by Kassandra."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In Greek mythology Brontes ('thunderer') was a son of Uranus and Gaia. His father threw him and his brothers Steropes and Arges into Tartaros, and Zeus later freed them. They forged his thunderbolts, Poseidon's trident and Hades' helm of darkness.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brontes",
+      "url": "https://assassinscreed.fandom.com/wiki/Brontes",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "vikings",
+  "type": "concept",
+  "wiki_title": "Vikings",
+  "name": "Vikings",
+  "tagline": "Seafaring Scandinavian raiders and traders of the late 8th to early 11th century",
+  "summary": "The Vikings were seafaring Scandinavians who raided and traded with neighbouring northern countries in the Early and High Middle Ages. The period from the late 8th to the early 11th century is the Viking Age. Norse people were the best known among them, but Danes and Swedes raided as well. The Assassin's Creed series first meets them as the Varangians of Constantinople and follows them to England in *Assassin's Creed: Valhalla*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 793,
+    "end": 1000,
+    "label": "Late 8th to early 11th century"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Raiders from Scandinavia",
+      "body": "The Viking Age is the stretch from the late 8th century to the early 11th. Its raiders often counted [[Norse people]] among them, and the Norse became the archetype in modern culture, but [[Denmark|Danes]] and [[Sweden|Swedes]] raided too. The Anglo-Saxons called every Viking invader a Dane, whatever their descent.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "heading": "Britain and the north",
+      "body": "In 793, during the [[Lindisfarne raid]], a Viking raider defeated an [[Anglo-Saxon]] warrior and offered him a place in his clan. ||@Assassin's Creed: Rogue: The Anglo-Saxon cried out that God had abandoned his people and that only chaos remained, and the raider, pitying him, killed him on the spot.||\n\nIn 873 the Vikings came back to [[Great Britain]] to [[Viking expansion|expand]]. One of them was [[Eivor Varinsdottir]], a shieldmaiden of the [[Raven Clan]] and an ally of the [[Assassins|Hidden Ones]]. ||@Assassin's Creed: Valhalla: King [[Alfred the Great|Alfred]] of [[Wessex]] opposed the invaders, and he was the Grand Maegester of the [[Order of the Ancients]].||\n\nAround 984 the Viking Hidden One and ''skald'' [[Thorvald Hjaltason|Þórvaldr Hjaltason]] fought in the [[Battle of Fýrisvellir]] against [[Styrbjörn the Strong]]. In 986 the Vikings sailed west of [[Greenland]] in search of food and trade with the Inuit, until falling temperatures ended the voyages.",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Last Descendants – Fate of the Gods",
+        "Assassin's Creed: Pirates"
+      ]
+    },
+    {
+      "heading": "The east and the Varangian Guard",
+      "body": "Other Vikings went east, founded the Kievan Rus' and so laid the base of modern [[Russia]], and sailed down the Dnieper to raid [[Constantinople]]. The [[Byzantine Empire|Byzantines]] drove them back, then let the Rus trade in the city. In 988 the Byzantine emperor Basil II received a force of 8,000 Rus mercenaries as his bodyguard. They became the [[Varangian|Varangian Guard]] and were still active long after the [[Fall of Constantinople]].\n\nIn the early 16th century the Mentor [[Ezio Auditore da Firenze|Ezio Auditore]] met several Varangians in the pay of the [[Byzantine Rite of the Templar Order|Byzantine Templars]] while he searched for the [[Masyaf Key]]s in Constantinople and in [[Derinkuyu]].",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 793,
+      "label": "793",
+      "text": "Lindisfarne raid. A Viking raider defeats an Anglo-Saxon warrior, offers him a place in his clan and kills him when the man despairs.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Lindisfarne",
+      "refs": [
+        "Lindisfarne raid"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "The Vikings return to Great Britain to expand. Eivor Varinsdottir is among them, and King Alfred of Wessex stands against them.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Great Britain",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Alfred the Great"
+      ]
+    },
+    {
+      "year": 984,
+      "circa": true,
+      "label": "c. 984",
+      "text": "Þórvaldr Hjaltason takes part in the Battle of Fýrisvellir against Styrbjörn the Strong.",
+      "media": [
+        "Assassin's Creed: Last Descendants – Fate of the Gods"
+      ],
+      "refs": [
+        "Thorvald Hjaltason",
+        "Battle of Fýrisvellir",
+        "Styrbjörn the Strong"
+      ]
+    },
+    {
+      "year": 986,
+      "label": "986",
+      "text": "Vikings sail west of Greenland to seek food and trade with Inuit tribes, until falling temperatures stop the voyages.",
+      "media": [
+        "Assassin's Creed: Pirates"
+      ],
+      "place": "Greenland"
+    },
+    {
+      "year": 988,
+      "label": "988",
+      "text": "Emperor Basil II receives 8,000 Rus Viking mercenaries as his bodyguard, the beginning of the Varangian Guard.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Varangian"
+      ]
+    },
+    {
+      "year": 1511,
+      "circa": true,
+      "label": "Early 16th century",
+      "text": "Ezio Auditore meets Varangians employed by the Byzantine Templars in Constantinople and Derinkuyu.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Derinkuyu"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Varangian",
+      "kind": "founder-of",
+      "label": "Varangian Guard",
+      "note": "Rus Vikings became the bodyguard of Basil II."
+    },
+    {
+      "to": "Alfred the Great",
+      "kind": "enemy-of",
+      "label": "opponent in Britain",
+      "note": "Alfred of Wessex opposed the Viking invasion of 873.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "minor",
+      "note": "Ezio meets Varangians in Constantinople and Derinkuyu."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "mentioned",
+      "note": "A lost file on Viking pioneers."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "A personal file recalls the Lindisfarne raid."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Fate of the Gods",
+      "role": "minor",
+      "note": "Þórvaldr Hjaltason at Fýrisvellir."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Song of Glory",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major",
+      "note": "Eivor and the Raven Clan settle in England."
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "supporting"
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla (webcomic)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Blood Brothers",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – The Hidden Codex",
+      "role": "supporting"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Sword of the White Horse",
+      "role": "supporting"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage – Daughter of No One",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Vikings",
+      "url": "https://assassinscreed.fandom.com/wiki/Vikings",
+      "site": "acwiki"
+    },
+    {
+      "title": "Vikings",
+      "url": "https://en.wikipedia.org/wiki/Viking_Age",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Varangians",
+      "url": "https://en.wikipedia.org/wiki/Varangians",
+      "site": "wikipedia"
+    }
+  ]
+}

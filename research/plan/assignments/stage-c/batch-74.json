@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 74,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assault-on-masyaf",
+      "title": "Assault on Masyaf",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assault-on-masyaf.wiki",
+      "source_chars": 12990,
+      "wikipedia": null,
+      "output": "data/entities/event/assault-on-masyaf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Attack on the fortress that threatens Altaïr's library"
+        }
+      ]
+    },
+    {
+      "id": "fight-for-the-masyaf-keys",
+      "title": "Fight for the Masyaf Keys",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fi/fight-for-the-masyaf-keys.wiki",
+      "source_chars": 11463,
+      "wikipedia": null,
+      "output": "data/entities/event/fight-for-the-masyaf-keys.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Search for the five keys across the Ottoman world"
+        }
+      ]
+    },
+    {
+      "id": "attacks-on-tulum",
+      "title": "Attacks on Tulum",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/at/attacks-on-tulum.wiki",
+      "source_chars": 10691,
+      "wikipedia": null,
+      "output": "data/entities/event/attacks-on-tulum.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Spanish invasion Edward joins alongside the Assassins"
+        }
+      ]
+    },
+    {
+      "id": "blockade-of-nassau",
+      "title": "Blockade of Nassau",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/bl/blockade-of-nassau.wiki",
+      "source_chars": 9352,
+      "wikipedia": null,
+      "output": "data/entities/event/blockade-of-nassau.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Royal Navy blockade that forces the pirates to accept the pardon"
+        }
+      ]
+    }
+  ]
+}

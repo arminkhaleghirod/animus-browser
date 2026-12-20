@@ -1,0 +1,102 @@
+{
+  "id": "azuchi-castle",
+  "type": "location",
+  "wiki_title": "Azuchi Castle",
+  "name": "Azuchi Castle",
+  "aliases": [
+    "安土城"
+  ],
+  "tagline": "Oda Nobunaga's stronghold in Ōmi province during the Sengoku period",
+  "summary": "Azuchi Castle was a Japanese castle in Ōmi, on ground that is now the Azuchi neighborhood of Ōmihachiman. It was one of the main strongholds of the daimyō Oda Nobunaga and his household. *Assassin's Creed Shadows* is set in part there.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1582,
+    "end": 1582,
+    "label": "Sengoku period Japan"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Ōmi",
+    "real_world": true,
+    "status": "ruins in the Azuchi neighborhood of Ōmihachiman"
+  },
+  "sections": [
+    {
+      "heading": "Nobunaga's stronghold",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "During the [[Sengoku period]] the castle was one of the principal strongholds of the [[daimyō]] [[Oda Nobunaga]] and his family household, until ||@Assassin's Creed: Shadows: Nobunaga was murdered in 1582||. [[Toyotomi Hideyoshi|Hashiba Hideyoshi]] and Nobunaga's son Nobutada both kept residences inside it. Its ruins lie in the Azuchi neighborhood of Ōmihachiman."
+    },
+    {
+      "heading": "Nene and the hunt for the Shinbakufu",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Days after Nobunaga's death, the samurai [[Yasuke]] returned to Azuchi to find Hideyoshi's wife, Lady [[Nene]]. At her residence he learned that ||@Assassin's Creed: Shadows: Nene and her husband were the targets of an assassination plot by [[Akechi Mitsuhide]], the general who had betrayed Nobunaga||. Yasuke protected her. Nene said Hideyoshi had gone to [[Himeji Castle]] to rally his allies, and she gave Yasuke the name of her contact [[Aoi]], in [[Ōtsu]], who might help him track the [[Shinbakufu]], the group behind Nobunaga's death.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "||@Assassin's Creed: Shadows: Nobunaga is murdered, ending his rule from Azuchi||.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Oda Nobunaga",
+        "Honnō-ji incident"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "year": 1582,
+      "label": "1582, days after Nobunaga's death",
+      "text": "Yasuke returns to Azuchi and meets Nene, who sends him toward Aoi in Ōtsu.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Yasuke",
+        "Nene",
+        "Aoi"
+      ],
+      "place": "Azuchi Castle",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ōmi",
+      "kind": "located-in",
+      "label": "province"
+    },
+    {
+      "to": "Oda Nobunaga",
+      "kind": "owned-by",
+      "label": "principal stronghold",
+      "note": "One of the main strongholds of Nobunaga and his household."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "setting",
+      "note": "Yasuke visits Lady Nene at her residence in the castle."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Azuchi Castle",
+      "url": "https://assassinscreed.fandom.com/wiki/Azuchi_Castle",
+      "site": "acwiki"
+    }
+  ]
+}

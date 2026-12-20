@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "batch": 1,
+  "of": 12,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-iii/01.md",
+  "pages": [
+    {
+      "title": "Refresher Course",
+      "slug": "refresher-course",
+      "path": "research/cache/acwiki/text/re/refresher-course.wiki",
+      "date": "30 October 2012",
+      "location": "Grand Temple, New York, United States",
+      "source": "",
+      "length": 2752
+    },
+    {
+      "title": "A Deadly Performance",
+      "slug": "a-deadly-performance",
+      "path": "research/cache/acwiki/text/a-/a-deadly-performance.wiki",
+      "date": "18 April 1754",
+      "location": "London, Great Britain",
+      "source": "Haytham Kenway",
+      "length": 10326
+    },
+    {
+      "title": "Journey to the New World",
+      "slug": "journey-to-the-new-world",
+      "path": "research/cache/acwiki/text/jo/journey-to-the-new-world.wiki",
+      "date": "20 April - 8 July 1754",
+      "location": "Atlantic Ocean",
+      "source": "Haytham Kenway",
+      "length": 19776
+    },
+    {
+      "title": "Welcome to Boston",
+      "slug": "welcome-to-boston",
+      "path": "research/cache/acwiki/text/we/welcome-to-boston.wiki",
+      "date": "8 July 1754",
+      "location": "Boston, Massachusetts Bay, British America",
+      "source": "Haytham Kenway",
+      "length": 6309
+    },
+    {
+      "title": "Johnson's Errand",
+      "slug": "johnson-s-errand",
+      "path": "research/cache/acwiki/text/jo/johnson-s-errand.wiki",
+      "date": "8 July 1754",
+      "location": "Boston, Massachusetts Bay, British America",
+      "source": "Haytham Kenway",
+      "length": 9384
+    }
+  ]
+}

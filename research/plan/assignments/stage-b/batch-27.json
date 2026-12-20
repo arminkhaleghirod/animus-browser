@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 27,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "apollodorus",
+      "title": "Apollodorus",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ap/apollodorus.wiki",
+      "source_chars": 14642,
+      "wikipedia": null,
+      "output": "data/entities/character/apollodorus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Informant who guides Bayek and dies warning of the Order."
+        }
+      ]
+    },
+    {
+      "id": "george-monro",
+      "title": "George Monro",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ge/george-monro.wiki",
+      "source_chars": 14523,
+      "wikipedia": null,
+      "output": "data/entities/character/george-monro.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "major",
+          "note": "New York governor and Templar who recruits Shay after the rescue."
+        }
+      ]
+    },
+    {
+      "id": "rayhan",
+      "title": "Rayhan",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ra/rayhan.wiki",
+      "source_chars": 14089,
+      "wikipedia": null,
+      "output": "data/entities/character/rayhan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "major",
+          "note": "Hidden One mentor who grants Basim access to the Isu temple."
+        }
+      ]
+    }
+  ]
+}

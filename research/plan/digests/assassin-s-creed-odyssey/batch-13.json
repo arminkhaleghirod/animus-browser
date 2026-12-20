@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 13,
+  "of": 61,
+  "group": "chain 3 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/13.md",
+  "pages": [
+    {
+      "title": "To Find a Girl",
+      "slug": "to-find-a-girl",
+      "path": "research/cache/acwiki/text/to/to-find-a-girl.wiki",
+      "date": "431–429 BCE",
+      "location": "Korinthia, Greece",
+      "source": "Kassandra",
+      "length": 16636
+    },
+    {
+      "title": "To Help a Girl",
+      "slug": "to-help-a-girl",
+      "path": "research/cache/acwiki/text/to/to-help-a-girl.wiki",
+      "date": "431 – 429 BCE",
+      "location": "Korinth, Greece",
+      "source": "Kassandra",
+      "length": 15572
+    },
+    {
+      "title": "Follow That Boat",
+      "slug": "follow-that-boat",
+      "path": "research/cache/acwiki/text/fo/follow-that-boat.wiki",
+      "date": "431 BCE– 429 BCE",
+      "location": "Korinth, Greece",
+      "source": "Kassandra",
+      "length": 8670
+    },
+    {
+      "title": "Port of Lawlessness",
+      "slug": "port-of-lawlessness",
+      "path": "research/cache/acwiki/text/po/port-of-lawlessness.wiki",
+      "date": "431–429 BCE",
+      "location": "Korinth, Greece",
+      "source": "Kassandra",
+      "length": 9236
+    }
+  ]
+}

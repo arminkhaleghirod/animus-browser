@@ -1,0 +1,234 @@
+{
+  "id": "attacks-on-tulum",
+  "type": "event",
+  "wiki_title": "Attacks on Tulum",
+  "name": "Attacks on Tulum",
+  "aliases": [],
+  "tagline": "Templar-backed raids on the Caribbean Assassins' headquarters at Tulum, 1716 to 1721",
+  "summary": "From 1716 to May 1721 slavers, British troops and the Spanish Navy attacked Tulum, the Yucatán headquarters of the Caribbean Assassins, on behalf of the Templars. The pirate Edward Kenway was in Tulum for the first raid and later fought in the last.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1716,
+    "end": 1721,
+    "label": "Golden Age of Piracy"
+  },
+  "facts": {
+    "start": {
+      "year": 1716,
+      "label": "1716",
+      "place": "Tulum"
+    },
+    "end": {
+      "year": 1721,
+      "month": 5,
+      "label": "May 1721",
+      "place": "Tulum"
+    },
+    "place": "Tulum",
+    "outcome": "The Assassins repelled every attack but lost most of their resources and later moved their base to Great Inagua.",
+    "part_of": "Assassin-Templar War"
+  },
+  "sections": [
+    {
+      "heading": "The maps and the vial",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In the early 18th century the [[West Indies Brotherhood of Assassins|Caribbean Assassins]] had more resources than their [[West Indies Rite of the Templar Order|Templar counterparts]]. Their Mentor was [[Ah Tabai]], son of the earlier Mentor [[Bahlam]]. In 1715 Ah Tabai sent a visiting British Assassin, [[Duncan Walpole]], to look into rumours of a [[Sage]].\n\n||Walpole had been writing to the Templar Grand Master and Governor of [[Cuba]], [[Laureano de Torres y Ayala]], and agreed to defect. He stole a [[blood vial]] and maps of the Assassin camps in the West Indies to pay for his place in the Order.|| On the way to [[Havana]] his ship, [[HMS Intrigue]], met the pirate ship [[Jacobite]] under [[Abel Bramah]], and both were destroyed. Walpole was shipwrecked on [[Cape Bonavista]] with [[Edward Kenway]], the only survivor of the Jacobite's crew. ||Walpole attacked Edward and was killed, and Edward took his letters, the vial and the maps.||\n\nEdward did not know what the objects were worth. He decided to pose as Walpole and sell the vial and maps to Torres for money. ||The ruse worked, and the Templars learned where the Assassins' [[Assassin bureau|bureaus]] were.||"
+    },
+    {
+      "heading": "The 1716 raids",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In 1716 the Templars attacked every Assassin base in the West Indies, taking the Brotherhood by surprise. [[Lucia Márquez]], [[Hilary Flint]], [[Kenneth Abraham]] and [[Jing Lang]] led the raids on the bureaus in the [[Cayman Islands]], Havana, [[Kingston]] and [[Nassau]]. The Order also influenced the British [[Royal Navy]] to assault Tulum, the Caribbean Assassins' main headquarters.\n\nThe attack was led by [[Laurens Prins]], a Dutch slaver who worked with the Templars. He had the approval of the Jamaican governor [[Archibald Hamilton]] to extend his slaving to [[Mexico]]. British troops under his command killed or captured many Assassins.\n\nEdward happened to be in Tulum. His friend [[Mary Read]], an Assassin, had invited him there, hoping he could help find the Sage [[Bartholomew Roberts]]. The crew of the [[Jackdaw]] was taken prisoner along with the Assassins, and Edward offered to free them all. With his help the Assassins released their brethren and drove the British off. Prins retreated and gave up his plans for Mexico. Ah Tabai forgave Edward for his past wrongs against the Brotherhood, but Edward would not change his self-serving ways, and Ah Tabai told him he was no longer welcome in Tulum.\n\nEdward went on defending the bureaus against Templar incursions and helped the local Assassin leaders kill the Templars behind the attacks, partly to make amends for exposing the bureaus. His main reason was the Templar keys that each Templar leader carried, which opened a set of armour hidden on [[Great Inagua]]."
+    },
+    {
+      "heading": "Five years of Spanish raids",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "For five more years the Templars sent the [[Spanish Navy]] against Tulum at intervals. The Assassins repelled every raid even without Edward, but they lost most of their resources and manpower, and by 1721 the Caribbean Brotherhood was a fraction of its former strength.\n\nIn the last attack Edward came back to fight beside the Assassins. ||Mary Read had died in prison at [[Port Royal]], and her final wish was that he make amends.|| With Ah Tabai, his former quartermaster [[Adéwalé]] and a few other Assassins, he drove the Spanish troops back to their ship. ||There he assassinated their captain, which ended the assault. Ah Tabai then welcomed him into the Brotherhood, having recognized his wish to change, and Edward worked to remove what was left of the Templar presence in the West Indies.||"
+    },
+    {
+      "heading": "The move to Great Inagua",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "||@Assassin's Creed IV: Black Flag: In 1722 Edward assassinated Torres in the [[Observatory (Isu)|Observatory]]. Learning that his wife [[Caroline Scott-Kenway|Caroline]] had died, he decided to go home to [[England]] and raise his daughter [[Jennifer Scott]].|| Before leaving he offered his hideout on Great Inagua to the Caribbean Brotherhood, whose earlier bases had all been compromised.\n\nAh Tabai accepted. He thought that in time the Assassins should scatter and live among the people they protected, as [[Altaïr Ibn-La'Ahad]] had once advised. The Assassins moved to the new base, though a few stayed in Tulum. For decades afterwards they kept their hold on the West Indies, because Edward's work had left the Templars unable to rebuild there."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1715,
+      "label": "1715",
+      "text": "Ah Tabai sends the visiting British Assassin Duncan Walpole to investigate rumours of a Sage.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Caribbean",
+      "refs": [
+        "Ah Tabai",
+        "Duncan Walpole"
+      ]
+    },
+    {
+      "year": 1716,
+      "label": "1716",
+      "text": "The Templars strike all Assassin bases in the West Indies, and the Royal Navy assaults Tulum under the slaver Laurens Prins.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Tulum",
+      "refs": [
+        "Laurens Prins",
+        "Lucia Márquez",
+        "Hilary Flint",
+        "Kenneth Abraham",
+        "Jing Lang"
+      ]
+    },
+    {
+      "year": 1716,
+      "label": "1716",
+      "text": "Edward Kenway helps free captive Assassins and his own crew, and the British retreat. Ah Tabai bars him from Tulum.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Tulum",
+      "refs": [
+        "Edward Kenway",
+        "Ah Tabai",
+        "Mary Read"
+      ]
+    },
+    {
+      "year": 1716,
+      "label": "1716 to May 1721",
+      "text": "The Spanish Navy raids Tulum at intervals. The Assassins hold the town but lose most of their men and resources.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Tulum",
+      "refs": [
+        "Spanish Navy"
+      ]
+    },
+    {
+      "year": 1721,
+      "month": 5,
+      "label": "May 1721",
+      "text": "||In the final Spanish attack Edward joins the defence, kills the Spanish captain and is accepted into the Brotherhood by Ah Tabai.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Tulum",
+      "refs": [
+        "Edward Kenway",
+        "Ah Tabai",
+        "Adéwalé"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "year": 1722,
+      "label": "1722",
+      "text": "Edward offers his hideout on Great Inagua to the Assassins, and they relocate there, though some stay in Tulum.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Great Inagua",
+      "refs": [
+        "Edward Kenway",
+        "Ah Tabai",
+        "Great Inagua"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin-Templar War",
+      "kind": "part-of",
+      "label": "war"
+    },
+    {
+      "to": "Tulum",
+      "kind": "occurred-at",
+      "label": "Assassin headquarters"
+    },
+    {
+      "to": "Spanish Treasure Fleet",
+      "kind": "successor-of",
+      "label": "previous event in the timeline"
+    },
+    {
+      "to": "Siege of Charles-Towne",
+      "kind": "predecessor-of",
+      "label": "next event in the timeline"
+    },
+    {
+      "to": "Ah Tabai",
+      "kind": "commanded-by",
+      "label": "Caribbean Assassin Mentor"
+    },
+    {
+      "to": "Mary Read",
+      "kind": "commanded-by",
+      "label": "Assassin"
+    },
+    {
+      "to": "Adéwalé",
+      "kind": "commanded-by",
+      "label": "Assassin"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "commanded-by",
+      "label": "pirate who defended Tulum"
+    },
+    {
+      "to": "Laureano de Torres y Ayala",
+      "kind": "enemy-of",
+      "label": "Templar Grand Master",
+      "note": "The Templar leader in Havana who received the stolen maps."
+    },
+    {
+      "to": "Laurens Prins",
+      "kind": "enemy-of",
+      "label": "Dutch slaver",
+      "note": "He led the 1716 assault on Tulum."
+    },
+    {
+      "to": "West Indies Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "Caribbean Assassins",
+      "note": "The raids targeted their headquarters."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major",
+      "note": "Edward defends Tulum in Overrun and Outnumbered and again in ...Everything Is Permitted."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Attacks on Tulum",
+      "url": "https://assassinscreed.fandom.com/wiki/Attacks_on_Tulum",
+      "site": "acwiki"
+    }
+  ]
+}

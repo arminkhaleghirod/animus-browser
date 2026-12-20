@@ -1,0 +1,88 @@
+{
+  "id": "atlantic-ocean",
+  "type": "location",
+  "wiki_title": "Atlantic Ocean",
+  "name": "Atlantic Ocean",
+  "aliases": [],
+  "tagline": "The ocean between the Old World and the Americas, crossed by European ships from the Age of Discovery",
+  "summary": "The Atlantic Ocean divides Europe, Africa and Asia from the Americas. European crossings and the slave trade made it a busy sea route after the Age of Discovery. In *Assassin's Creed: Rogue* its northern waters around the Gulf of Saint Lawrence are the setting for the naval missions.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1750,
+    "end": 1750,
+    "label": "Mid-18th century"
+  },
+  "facts": {
+    "kind": "region",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A sea crossing of weeks or months",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The Atlantic is the world's second largest ocean. It separates the \"Old World\" of [[Europe]], [[Africa]] and [[Asia]] from the \"New World\" of [[North America]] and [[South America]]. After the [[Age of Discovery]] European explorers crossed it regularly, and colonization of the Americas followed.\n\nA crossing from Europe took six weeks at best. Storms, seasickness and dwindling food could stretch it to several months. European ships also carried African [[Slavery|slaves]] to the colonies, and the captives had the worst of it: chained below deck, seldom allowed up for air, given one meal a day and prey to disease."
+    },
+    {
+      "heading": "The North Atlantic and the Gulf of Saint Lawrence",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III"
+      ],
+      "body": "The northern Atlantic is covered in places by sea ice and hit by frequent blizzards, which makes navigation hard. Many of its wrecks came from failed searches for the [[Northwest Passage]].\n\nIn the mid-18th century [[Shay Cormac]] explored the Gulf of Saint Lawrence and the coast of Nova Scotia. Thick ice closed off some stretches until he had upgraded his ship, the [[Morrigan]]. Notable places on its shores include [[Halifax]], [[Anticosti Island]] and [[Newfoundland]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1750,
+      "circa": true,
+      "label": "Mid-18th century",
+      "text": "Shay Cormac sails the Gulf of Saint Lawrence and the Nova Scotia coast aboard the Morrigan, reaching the iced-over areas only after upgrading the ship.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Shay Cormac",
+        "Morrigan"
+      ]
+    }
+  ],
+  "relations": [],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "main-setting",
+      "note": "North Atlantic naval theatre of the main missions; icebergs can be destroyed for cargo or Animus data fragments."
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Atlantic Ocean",
+      "url": "https://assassinscreed.fandom.com/wiki/Atlantic_Ocean",
+      "site": "acwiki"
+    }
+  ]
+}

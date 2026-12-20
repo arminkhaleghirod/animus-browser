@@ -1,0 +1,937 @@
+{
+  "id": "order-of-the-ancients",
+  "type": "faction",
+  "wiki_title": "Order of the Ancients",
+  "name": "Order of the Ancients",
+  "aliases": [
+    "Order of Ancients",
+    "the Snake",
+    "the Masked Ones",
+    "Order of Heretics"
+  ],
+  "tagline": "Secret religious order that served the Isu from Pharaonic Egypt to Anglo-Saxon England",
+  "summary": "The Order of the Ancients was a secretive religious society founded around 1334 BCE by the pharaoh Smenkhkare. It revered the Isu and used the Pieces of Eden to steer rulers and empires from Egypt and Persia to Britain, until the Hidden Ones and others began to oppose it.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -1334,
+    "end": 878,
+    "label": "Antiquity to the early Middle Ages"
+  },
+  "facts": {
+    "kind": "order",
+    "founded": {
+      "year": -1334,
+      "circa": true,
+      "label": "c. 1334 BCE"
+    },
+    "dissolved": {
+      "year": 878,
+      "circa": true,
+      "label": "c. 878"
+    },
+    "leaders": [
+      {
+        "who": "Smenkhkare"
+      }
+    ],
+    "creed": "Steer humanity under the wisest and strongest, and use the Pieces of Eden to rebuild Isu societies and revive the Isu."
+  },
+  "sections": [
+    {
+      "heading": "Founding and beliefs",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The Order of the Ancients, also called the Snake, the Masked Ones and, by its enemies, the Order of Heretics, was a secret religious society that worked across the ancient world. The pharaoh [[Smenkhkare]] founded it around 1334 BCE to find and use Isu technology. He joined his own tomb to the Isu vault [[Eeyoo Sekedoo Aat]] to keep it hidden.\n\nMembers saw the [[Isu]] as superior beings and meant to use the [[Piece of Eden|Pieces of Eden]] to bring Isu-style societies back to Earth and to revive the Isu. They revered three deities, the [[Father of Understanding]], the [[Mother of Wisdom]] and the [[Sacred Voice]], and feared the Isu-descended \"Tainted Ones\" while recruiting some. The English branch was led by a Grand Maegester over five Maegesters."
+    },
+    {
+      "heading": "Persia and Greece",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In Persia the Order shaped the reigns of Achaemenid kings, among them [[Darius I of Persia|Darius I]] and [[Xerxes I of Persia|Xerxes I]]. It worked beside the [[Cult of Kosmos]], and both wanted Xerxes as overlord of [[Greece]]. During the reign of Xerxes, the Persian elites [[Darius|Artabanus]], [[Amorges]] and [[Pactyas]] discovered the Order and, with other nobles, formed a resistance called the [[Protectors of Persia]]. ||They killed Xerxes in an ambush in August 465 BCE||. When Artabanus then planned to kill the new king, [[Artaxerxes I of Persia|Artaxerxes I]], ||Amorges betrayed him and joined the Order||. ||Artabanus fled Persia under the new name Darius||, and Amorges, by now a leader, sent Pactyas and the [[Order of Hunters]] after him.\n\nAround 429 BCE the Hunters went to [[Makedonia]] for the Spartan mercenary [[Kassandra]], a Tainted One. ||Darius killed Pactyas there||. In the 420s BCE the Order burned the village of [[Dyme]] and took Kassandra's son [[Elpidios]]. ||Kassandra and Darius killed Amorges in Messene, and she then hunted down the [[Order of Dominion]]||."
+    },
+    {
+      "heading": "Alexander and the Qin",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed Encyclopedia"
+      ],
+      "body": "In the 4th century BCE the Order allied with [[Alexander the Great]] and gave him two Pieces of Eden, a Staff and the [[Trident of Eden|Trident]]. ||@Assassin's Creed II: a member of a Babylonian group opposed to the Order, [[Iltani]], poisoned him in 323 BCE||. A century later it backed [[Qin Shi Huang]], the first emperor of a unified [[China]]. ||@Assassin's Creed II: The youxia [[Wei Yu]] killed him with a spear in 210 BCE||."
+    },
+    {
+      "heading": "Ptolemaic Egypt",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Origins – Desert Oath",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "By the 1st century BCE the Order held high posts in the court of [[Ptolemy XII Auletes]]. In 70 BCE [[Raia]] hired the mercenary [[Bion]] to wipe out the [[Medjay]] bloodline, which left only [[Bayek]]. ||@Assassin's Creed: Origins – Desert Oath: Around 56 BCE Bayek killed Bion, then Raia in Alexandria||.\n\nAfter Ptolemy XII died in 51 BCE the Order could not sway [[Cleopatra]], had her expelled in 49 BCE and made her brother [[Ptolemy XIII]] its puppet. In Egypt it was led by [[Flavius Metellus]], a Roman general under [[Gaius Julius Caesar|Julius Caesar]]. Believing the [[Siwa Vault]] opened with the Apple of Eden and the Medjay bloodline, members seized Bayek and his son [[Khemu]] there in 49 BCE. The door did not respond, and they left [[Medunamun]] in Siwa as Oracle with the Apple. ||@Assassin's Creed: Origins: Khemu died in the struggle, and Bayek went on to kill Medunamun, [[Rudjek]], [[Eudoros]], [[Taharqa]], [[Khaliset]], [[Hetepi]] and [[Berenike]], while his wife [[Amunet|Aya]] killed [[Actaeon]] and [[Ktesos]]||.\n\nIn late 48 BCE [[Pothinus]] and [[Lucius Septimius]] plotted against Cleopatra, and ||@Assassin's Creed: Origins: Septimius ambushed and killed [[Pompey]]||. ||@Assassin's Creed: Origins: Caesar still sided with Cleopatra, and Bayek killed Pothinus at the Battle of the Nile||. Flavius and Septimius later joined the Apple to Alexander's Staff and opened the Siwa Vault, and Bayek took the Apple from Flavius at Cyrene. In 46 BCE the priest [[Menkhtu]] built a sect from the Order's remnants. ||@Assassin's Creed: Rebellion: The Hidden Ones, the group Bayek and Aya founded, killed him and his followers||."
+    },
+    {
+      "heading": "Rome and the emperors",
+      "media": [
+        "Assassin's Creed: Origins",
+        "The Hidden Ones (DLC)",
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed II"
+      ],
+      "body": "The Order backed Cleopatra and Caesar and spread through the Roman Republic, where Aya founded a Roman branch of the Hidden Ones. ||@Assassin's Creed: Origins: On the Ides of March, 44 BCE, Aya mortally wounded Septimius at the Theatre of Pompey, and he told her that Caesar was the Order's \"Father of Understanding\". Aya and the senators then killed Caesar||. [[Octavian]] took over the Order. ||@The Hidden Ones (DLC): In 38 BCE Bayek killed the general [[Gaius Julius Rufio]], who was preparing to invade Egypt, on his ship||. ||@Assassin's Creed: Origins (comic): In 30 BCE Cleopatra took her life with poison from Aya||. The Order went on influencing emperors such as [[Caligula]], ||@Assassin's Creed II: whom the Hidden One [[Leonius]] killed on 24 January 41 CE||."
+    },
+    {
+      "heading": "Arthur, Tang China and Charlemagne",
+      "media": [
+        "Assassin's Creed: Valhalla – Sword of the White Horse",
+        "Assassin's Creed: Heresy",
+        "Assassin's Creed II",
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Dynasty"
+      ],
+      "body": "In the 6th century the Order allied with King [[Arthur Pendragon]], who carried the Sword of Eden [[Excalibur]], and Arthur became one of its leaders. ||@Assassin's Creed: Valhalla – Sword of the White Horse: He died at Camlann after his wife, his best friend and his son betrayed him without meaning to, and a trusted ally hid Excalibur||. In the 8th century the Chinese branch, the [[Golden Turtles]], influenced Emperor [[Li Longji|Xuanzong]]'s court through Empress [[Yang Yuhuan]] and her trusted officials [[Yang Guozhong]] and [[An Lushan]], both members. An Lushan split off the [[Yeluohe]] and rebelled.\n\nIn 803 the scholar [[Alcuin]] found the Order in Charlemagne's empire and wrote a warning to the king on 10 May 804. ||@Assassin's Creed: Valhalla: [[Charlemagne]] was himself a leader of the Order. Alcuin died a week later and his letter ended up with the Anglo-Saxon branch||."
+    },
+    {
+      "heading": "Baghdad, Constantinople and the Silk Road",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Assassin's Creed: The Golden City",
+        "Assassin's Creed: The Silk Road"
+      ],
+      "body": "In the 9th century the Order's oldest Persian chapter ruled from Baghdad against heavy opposition from the [[Hidden Ones of Alamut]]. By the 860s [[Qabiha]], the favorite concubine of Caliph [[Al-Mutawakkil]], led it, with the Caliph as her puppet. She wanted the [[Alamut Temple]] under the Hidden Ones' fortress. ||@Assassin's Creed: Mirage: The thief [[Basim Ibn Ishaq]] killed Al-Mutawakkil at Anbar in December 861, then the Order's other members in Baghdad one by one, and [[Roshan]] killed Qabiha||.\n\nIn Constantinople the Order under [[Isaac]] allied with Emperor [[Basil I]]. In 867 it tried to kill his son [[Leo VI the Wise|Leo]], and the Hidden One [[Hytham]] foiled it. ||@Assassin's Creed: The Golden City: The Hidden Ones killed Isaac and his men at the Hippodrome, which ended the alliance||. A foreign member of the Order united Sogdian tribes as the [[Snake-Eaters]] to control the Silk Road, and by 870 his granddaughter [[Dunya]] led them. ||@Assassin's Creed: The Silk Road: The Hidden Ones wiped them out at [[Chang'an]]||."
+    },
+    {
+      "heading": "Northern Europe and the Templars",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "By the late 9th century Christianity and Islam had thinned the Order, though it still held high posts in the Anglo-Saxon kingdoms. Its English Grand Maegester was [[Æthelwulf, King of Wessex|Æthelwulf]], then [[Æthelred I, King of Wessex|Æthelred I]], ||and from 871 his brother [[Alfred the Great|Alfred]], who despised the Order's polytheism and privately vowed to destroy it||.\n\nIn 872 the Hidden Ones returned to Northern Europe after four centuries. The Viking [[Eivor Varinsdottir]], allied with Basim and [[Hytham]], ||killed the Order's Norwegian agent [[Kjotve the Cruel]]||. ||Alfred, who with his confidant [[Goodwin]] planned a \"Universal Order\" bound to Christian principles, sent Eivor anonymous letters, signed \"Poor-Fellow Soldier of Christ\", that named members to hunt. [[Gorm Kjotvesson|Gorm]] died at her hands in Vinland and [[Fulke]] in the siege of [[Portcestre]]||. ||In 878 Alfred met Eivor at [[Athelnay]], revealed that he was both the letter writer and the Order's Grand Maegester, and explained his plan. She spared him, and most of the Order was reorganized as the [[Templars]]||. Some survivors resisted with support from the Church and the [[Descendants of the Round Table]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -1334,
+      "circa": true,
+      "label": "c. 1334 BCE",
+      "text": "Pharaoh Smenkhkare founds the Order of the Ancients and joins his tomb to the Isu vault Eeyoo Sekedoo Aat.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "Smenkhkare",
+        "Eeyoo Sekedoo Aat"
+      ]
+    },
+    {
+      "year": -465,
+      "month": 8,
+      "label": "August 465 BCE",
+      "text": "The Protectors of Persia (Artabanus, Amorges and Pactyas, with other elites) kill Xerxes I in an ambush on his convoy.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Persia",
+      "refs": [
+        "Xerxes I of Persia",
+        "Amorges",
+        "Pactyas"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -465,
+      "circa": true,
+      "label": "c. 465 BCE",
+      "text": "Amorges betrays Artabanus, joins the Order and becomes a leader; Artabanus flees as Darius.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Amorges",
+        "Darius"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -429,
+      "circa": true,
+      "label": "c. 429 BCE",
+      "text": "The Order of Hunters under Pactyas travels to Makedonia to kill Kassandra, and Pactyas is killed by Darius.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Makedonia",
+      "refs": [
+        "Pactyas",
+        "Kassandra",
+        "Order of Hunters"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -450,
+      "circa": true,
+      "label": "5th century BCE",
+      "text": "Ianthe and five other members trace an Isu dagger to a vault on Kephallonia, hire Cadmus to fetch it and betray him; the dagger breaks in two when Cadmus kills Ianthe.",
+      "media": [
+        "Assassin's Creed: Escape Room Puzzle Book"
+      ],
+      "place": "Kephallonia",
+      "refs": [
+        "Ianthe",
+        "Cadmus",
+        "Vejovis' dagger"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Escape Room Puzzle Book"
+    },
+    {
+      "year": -420,
+      "circa": true,
+      "label": "420s BCE",
+      "text": "The Order burns Dyme and takes Kassandra's son Elpidios; Kassandra and Darius kill Amorges in Messene.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Messene",
+      "refs": [
+        "Amorges",
+        "Elpidios",
+        "Dyme"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -323,
+      "label": "323 BCE",
+      "text": "Iltani poisons Alexander the Great, and his empire breaks up.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Alexander the Great",
+        "Iltani"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": -210,
+      "label": "210 BCE",
+      "text": "The youxia Wei Yu kills Qin Shi Huang with a spear.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Qin Shi Huang",
+        "Wei Yu"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": -70,
+      "label": "70 BCE",
+      "text": "Raia hires Bion to wipe out the Medjay bloodline.",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Origins – Desert Oath"
+      ],
+      "refs": [
+        "Raia",
+        "Bion",
+        "Medjay"
+      ]
+    },
+    {
+      "year": -56,
+      "circa": true,
+      "label": "c. 56 BCE",
+      "text": "Bayek kills Bion, and later Raia in Alexandria.",
+      "media": [
+        "Assassin's Creed: Origins – Desert Oath"
+      ],
+      "refs": [
+        "Bayek",
+        "Bion",
+        "Raia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins – Desert Oath"
+    },
+    {
+      "year": -51,
+      "label": "51 BCE",
+      "text": "Ptolemy XII dies; his children Ptolemy XIII and Cleopatra rule together.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Ptolemy XII Auletes",
+        "Cleopatra"
+      ]
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "The Order has Cleopatra expelled from Egypt, takes Ptolemy XIII as puppet, and seizes Bayek and Khemu at the Siwa Vault.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Cleopatra",
+        "Ptolemy XIII",
+        "Khemu",
+        "Siwa Vault"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek kills Rudjek at the Bent Pyramid, beginning his hunt of the Order.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Bent Pyramid",
+      "refs": [
+        "Rudjek",
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -48,
+      "label": "Late 48 BCE",
+      "text": "Pothinus and Septimius plot to kill Cleopatra; Septimius kills Pompey. Months later Bayek kills Pothinus at the Battle of the Nile.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Pothinus",
+        "Lucius Septimius",
+        "Pompey",
+        "Battle of the Nile"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -46,
+      "label": "46 BCE",
+      "text": "The Hidden Ones kill Menkhtu and his followers, who had formed the Sect of the Ibis Reborn.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Giza",
+      "refs": [
+        "Menkhtu"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "text": "Aya mortally wounds Septimius at the Theatre of Pompey; Caesar is assassinated.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Lucius Septimius",
+        "Gaius Julius Caesar",
+        "Amunet"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Bayek kills Gaius Julius Rufio's lieutenants and then Rufio, ending the planned invasion of Egypt from the Sinai.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Sinai",
+      "refs": [
+        "Gaius Julius Rufio"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -30,
+      "label": "30 BCE",
+      "text": "Octavian's army takes Alexandria; Cleopatra takes poison from Aya.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Octavian",
+        "Cleopatra",
+        "Amunet"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": 41,
+      "month": 1,
+      "day": 24,
+      "label": "24 January 41",
+      "text": "The Hidden One Leonius kills Caligula in a corridor beneath Palatine Hill.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Caligula",
+        "Leonius"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": 259,
+      "label": "259",
+      "text": "Caïus Fulvus Vultur kills Lucius at Lugdunum to take the Ankh; Lucius's son Aquilus kills Vultur and recovers it.",
+      "media": [
+        "Assassin's Creed 2: Aquilus",
+        "Assassin's Creed 3: Accipiter"
+      ],
+      "place": "Lugdunum",
+      "refs": [
+        "Caïus Fulvus Vultur",
+        "Aquilus",
+        "Ankh"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": 550,
+      "circa": true,
+      "label": "6th century",
+      "text": "The Order allies with King Arthur and Arthur joins its leaders; he dies at Camlann.",
+      "media": [
+        "Assassin's Creed: Valhalla – Sword of the White Horse"
+      ],
+      "place": "Britain",
+      "refs": [
+        "Arthur Pendragon",
+        "Excalibur"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla – Sword of the White Horse"
+    },
+    {
+      "year": 750,
+      "circa": true,
+      "label": "8th century",
+      "text": "The Golden Turtles gain influence at the Tang court under Emperor Xuanzong; An Lushan founds the Yeluohe and rebels.",
+      "media": [
+        "Assassin's Creed: Dynasty"
+      ],
+      "place": "China",
+      "refs": [
+        "Golden Turtles",
+        "An Lushan",
+        "Yeluohe"
+      ]
+    },
+    {
+      "year": 803,
+      "label": "803",
+      "text": "Alcuin uncovers the Order inside Charlemagne's empire.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Carolingian Empire",
+      "refs": [
+        "Alcuin"
+      ]
+    },
+    {
+      "year": 804,
+      "month": 5,
+      "day": 10,
+      "label": "10 May 804",
+      "text": "Alcuin writes to Charlemagne to warn him of the Order, and dies a week later; the letter never reaches the king.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Alcuin",
+        "Charlemagne"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 861,
+      "month": 12,
+      "label": "December 861",
+      "text": "Basim Ibn Ishaq kills Caliph Al-Mutawakkil at Anbar after the caliph meets five masked members of the Order.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Anbar",
+      "refs": [
+        "Al-Mutawakkil",
+        "Basim Ibn Ishaq"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 867,
+      "label": "867",
+      "text": "The Order tries to kill Leo VI in Constantinople; Hytham foils the attack.",
+      "media": [
+        "Assassin's Creed: The Golden City"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Leo VI the Wise",
+        "Hytham",
+        "Isaac"
+      ]
+    },
+    {
+      "year": 870,
+      "label": "870",
+      "text": "Dunya takes over the Snake-Eaters after her father's death.",
+      "media": [
+        "Assassin's Creed: The Silk Road"
+      ],
+      "refs": [
+        "Dunya",
+        "Snake-Eaters"
+      ]
+    },
+    {
+      "year": 871,
+      "label": "871",
+      "text": "Alfred becomes Grand Maegester after the death of his brother Æthelred I.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Alfred the Great",
+        "Æthelred I, King of Wessex"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 872,
+      "label": "872",
+      "text": "The Hidden Ones oppose the Order in Britain for the first time; Eivor kills Kjotve the Cruel.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Norway",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Kjotve the Cruel"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 878,
+      "label": "878",
+      "text": "Alfred reveals to Eivor at Athelnay that he is the Order's Grand Maegester and plans to reform it.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Athelnay",
+      "refs": [
+        "Alfred the Great",
+        "Eivor Varinsdottir",
+        "Athelnay"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 880,
+      "circa": true,
+      "label": "880s",
+      "text": "Makira, Qabiha's former stewardess, joins the Order in England and is killed at Ravensburg by Eivor and Roshan.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Ravensburg",
+      "refs": [
+        "Makira",
+        "Roshan"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Smenkhkare",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "The pharaoh founded it around 1334 BCE."
+    },
+    {
+      "to": "Knights Templar",
+      "kind": "predecessor-of",
+      "label": "Templar Order's public face",
+      "note": "The Ancients are named as the order's precursor."
+    },
+    {
+      "to": "Templars",
+      "kind": "predecessor-of",
+      "label": "reformed successor",
+      "note": "Alfred reorganized most of the Order into the Templars in 878.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Instruments of the First Will",
+      "kind": "predecessor-of",
+      "label": "possible successor",
+      "note": "Shaun Hastings theorized in 2020 that the Order preceded them.",
+      "certainty": "theory"
+    },
+    {
+      "to": "Assassins",
+      "kind": "enemy-of",
+      "label": "Hidden Ones",
+      "note": "They began opposing the Order in 47 BCE and fought it for centuries."
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "ally-of",
+      "label": "partner in Greece",
+      "note": "The two groups worked independently, though their aims often matched."
+    },
+    {
+      "to": "Alfred the Great",
+      "kind": "betrayed-by",
+      "label": "Grand Maegester who wanted to destroy it",
+      "note": "He turned Eivor against the English branch.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Alfred the Great",
+      "kind": "commanded-by",
+      "label": "Grand Maegester",
+      "note": "From 871.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Æthelred I, King of Wessex",
+      "kind": "commanded-by",
+      "label": "Grand Maegester",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Æthelwulf, King of Wessex",
+      "kind": "commanded-by",
+      "label": "Grand Maegester",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Flavius Metellus",
+      "kind": "commanded-by",
+      "label": "leader in Egypt",
+      "note": "A Roman general who served Caesar.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Qabiha",
+      "kind": "commanded-by",
+      "label": "leader in the Abbasid Caliphate",
+      "note": "Led the Persian branch in the 860s.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Amorges",
+      "kind": "commanded-by",
+      "label": "leader of the Persian branch",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Alexander the Great",
+      "kind": "ally-of",
+      "label": "given a Staff and the Trident"
+    },
+    {
+      "to": "Qin Shi Huang",
+      "kind": "ally-of",
+      "label": "supported emperor"
+    },
+    {
+      "to": "Gaius Julius Caesar",
+      "kind": "ally-of",
+      "label": "ally and \"Father of Understanding\"",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "ally-of",
+      "label": "queen the Order sought to influence",
+      "note": "She later cut all ties."
+    },
+    {
+      "to": "Arthur Pendragon",
+      "kind": "ally-of",
+      "label": "king who joined its leaders"
+    },
+    {
+      "to": "Charlemagne",
+      "kind": "ally-of",
+      "label": "hidden member",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Descendants of the Round Table",
+      "kind": "ally-of",
+      "label": "partner against Alfred's reforms"
+    },
+    {
+      "to": "Khemu",
+      "kind": "killed",
+      "label": "Bayek's son",
+      "note": "Died during the Order's attempt to open the Siwa Vault.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Pompey",
+      "kind": "killed",
+      "label": "Roman general",
+      "note": "Killed by Lucius Septimius on the Order's orders.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Cadmus",
+      "kind": "betrayed",
+      "label": "mercenary",
+      "note": "Betrayed and trapped in a vault on Kephallonia.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Escape Room Puzzle Book"
+    },
+    {
+      "to": "Bayek",
+      "kind": "enemy-of",
+      "label": "Medjay who hunted its members"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "enemy-of",
+      "label": "Tainted One the Hunters pursued"
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "enemy-of",
+      "label": "Viking who broke the English branch",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "enemy-of",
+      "label": "Hidden One who destroyed the Persian branch",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Egypt",
+      "kind": "based-in"
+    },
+    {
+      "to": "Persia",
+      "kind": "based-in"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "based-in",
+      "label": "Persian branch's seat in the 860s"
+    },
+    {
+      "to": "England",
+      "kind": "based-in",
+      "label": "Anglo-Saxon branch"
+    },
+    {
+      "to": "Battle of the Nile",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Siege of Alexandria",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Siege of Portcestre",
+      "kind": "participated-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed – The Ankh of Isis Trilogy",
+      "role": "antagonist",
+      "note": "First appearance, a retroactive one."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "antagonist",
+      "note": "Masked rulers of Ptolemaic Egypt who manipulate Ptolemy XIII and Caesar."
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Origins – Desert Oath",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "antagonist",
+      "note": "The Hunter's Hounds event; The Mask of the Ibis event mentions it."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned"
+    },
+    {
+      "media": "Legacy of the First Blade",
+      "role": "antagonist",
+      "note": "The Persian branch hunts Kassandra and Darius."
+    },
+    {
+      "media": "Assassin's Creed: Dynasty",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Song of Glory",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "antagonist",
+      "note": "The Anglo-Saxon branch that Alfred the Great leads and Eivor dismantles."
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "cameo",
+      "note": "Appears in simulation only."
+    },
+    {
+      "media": "Shared History",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Blood Brothers",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: The Silk Road",
+      "role": "antagonist",
+      "note": "The Snake-Eaters."
+    },
+    {
+      "media": "Assassin's Creed: The Imperial Jade Seal",
+      "role": "supporting",
+      "note": "Appears in Chang'an Wang."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Sword of the White Horse",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Escape Room Puzzle Book",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: The Golden City",
+      "role": "antagonist",
+      "note": "The Byzantine branch under Isaac."
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "antagonist",
+      "note": "Isu-seeking rulers behind the caliphate's politics."
+    },
+    {
+      "media": "Valley of Memory",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage – Daughter of No One",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage – A Soar of Eagles",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The animal names of the Egyptian branch in the Ptolemaic era stand for Egyptian gods: the Crocodile for Sobek, the Heron for the Bennu, the Hippo for Taweret, the Hyena for Wepwawet, the Ibis for Thoth, the Jackal for Anubis, the Lion for Maahes, the Ram for Khnum, the Scarab for Khepri, the Scorpion for Serqet, the Snake for Apep and the Vulture for Nekhbet.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The Ptolemaic members' masks and headdresses carry symbols of divinity and kingship: a double feather crown evoking Amun, a solar disc with a uraeus, and the braided false beard of Osiris. The serpent in their insignia wears the double crown, which stands for the wish to rule all of Egypt.",
+      "kind": "development"
+    },
+    {
+      "text": "The Order's symbol, a snake, contrasts with the Assassins' eagle. The ankh beside the crowned snake resembles the cross pattée of the Knights Templar.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Order of the Ancients",
+      "url": "https://assassinscreed.fandom.com/wiki/Order_of_the_Ancients",
+      "site": "acwiki"
+    }
+  ]
+}

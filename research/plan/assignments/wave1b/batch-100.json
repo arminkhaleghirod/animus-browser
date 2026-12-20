@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 100,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "phoenix-project",
+      "title": "Phoenix Project",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ph/phoenix-project.wiki",
+      "source_chars": 9694,
+      "wikipedia": null,
+      "output": "data/entities/concept/phoenix-project.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Abstergo's Isu-genome project, targeted by Bishop's Initiates in the present day."
+        }
+      ]
+    },
+    {
+      "id": "isu-map",
+      "title": "Isu map",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/is/isu-map.wiki",
+      "source_chars": 8975,
+      "wikipedia": null,
+      "output": "data/entities/concept/isu-map.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Map found in the vault pointing to more Pieces of Eden."
+        }
+      ]
+    },
+    {
+      "id": "renovation",
+      "title": "Renovation",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/re/renovation.wiki",
+      "source_chars": 7217,
+      "wikipedia": null,
+      "output": "data/entities/concept/renovation.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Monro's rebuilding plan that draws Shay into the Templars."
+        }
+      ]
+    },
+    {
+      "id": "medjay",
+      "title": "Medjay",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/me/medjay.wiki",
+      "source_chars": 7078,
+      "wikipedia": null,
+      "output": "data/entities/concept/medjay.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Bayek's protector role that anchors the whole story."
+        }
+      ]
+    }
+  ]
+}

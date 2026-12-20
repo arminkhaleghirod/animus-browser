@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 20,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/20.md",
+  "pages": [
+    {
+      "title": "Homecoming (Valhalla)",
+      "slug": "homecoming-valhalla",
+      "path": "research/cache/acwiki/text/ho/homecoming-valhalla.wiki",
+      "date": "c. 875",
+      "location": "Lincoln, Lincolnscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 17585
+    },
+    {
+      "title": "In the Absence of an Ealdorman",
+      "slug": "in-the-absence-of-an-ealdorman",
+      "path": "research/cache/acwiki/text/in/in-the-absence-of-an-ealdorman.wiki",
+      "date": "c. 875",
+      "location": "Lincoln, Lincolnscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 25519
+    }
+  ]
+}

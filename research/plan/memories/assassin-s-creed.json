@@ -1,0 +1,280 @@
+{
+  "game": "assassin-s-creed",
+  "title": "Assassin's Creed",
+  "count": 28,
+  "chains": [
+    [
+      {
+        "title": "Acquisition",
+        "slug": "acquisition",
+        "path": "research/cache/acwiki/text/ac/acquisition.wiki",
+        "date": "July 1191",
+        "location": "Jerusalem, Ayyubid Sultanate",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 6430
+      },
+      {
+        "title": "Failure",
+        "slug": "failure",
+        "path": "research/cache/acwiki/text/fa/failure.wiki",
+        "date": "July 1191",
+        "location": "Masyaf, Assassin territory",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 5720
+      },
+      {
+        "title": "Guardian (memory)",
+        "slug": "guardian-memory",
+        "path": "research/cache/acwiki/text/gu/guardian-memory.wiki",
+        "date": "July 1191",
+        "location": "Masyaf, Assassin territory",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 2741
+      },
+      {
+        "title": "Glory",
+        "slug": "glory",
+        "path": "research/cache/acwiki/text/gl/glory.wiki",
+        "date": "July 1191",
+        "location": "Masyaf, Assassin territory",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 6751
+      },
+      {
+        "title": "Eavesdropping (Masun)",
+        "slug": "eavesdropping-masun",
+        "path": "research/cache/acwiki/text/ea/eavesdropping-masun.wiki",
+        "date": "July 1191",
+        "location": "Masyaf, Assassin territory",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 6426
+      },
+      {
+        "title": "Pickpocketing (Masun)",
+        "slug": "pickpocketing-masun",
+        "path": "research/cache/acwiki/text/pi/pickpocketing-masun.wiki",
+        "date": "July 1191",
+        "location": "Masyaf, Assassin territory",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 3292
+      },
+      {
+        "title": "Interrogation (Masun)",
+        "slug": "interrogation-masun",
+        "path": "research/cache/acwiki/text/in/interrogation-masun.wiki",
+        "date": "July 1191",
+        "location": "Masyaf, Assassin territory",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 3200
+      },
+      {
+        "title": "Knowledge (Masun)",
+        "slug": "knowledge-masun",
+        "path": "research/cache/acwiki/text/kn/knowledge-masun.wiki",
+        "date": "July 1191",
+        "location": "Masyaf, Assassin territory",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 4629
+      }
+    ],
+    [
+      {
+        "title": "Knowledge (Robert de Sablé)",
+        "slug": "knowledge-robert-de-sable",
+        "path": "research/cache/acwiki/text/kn/knowledge-robert-de-sable.wiki",
+        "date": "September 1191",
+        "location": "Jerusalem, Ayyubid Empire",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 6475
+      },
+      {
+        "title": "Assassination (Robert de Sablé)",
+        "slug": "assassination-robert-de-sable",
+        "path": "research/cache/acwiki/text/as/assassination-robert-de-sable.wiki",
+        "date": "September 1191",
+        "location": "Jerusalem, Ayyubid Empire",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 8278
+      },
+      {
+        "title": "Assassination II (Robert de Sablé)",
+        "slug": "assassination-ii-robert-de-sable",
+        "path": "research/cache/acwiki/text/as/assassination-ii-robert-de-sable.wiki",
+        "date": "7 September 1191",
+        "location": "Arsuf, Kingdom of Jerusalem",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 10239
+      },
+      {
+        "title": "Assassination (Al Mualim)",
+        "slug": "assassination-al-mualim",
+        "path": "research/cache/acwiki/text/as/assassination-al-mualim.wiki",
+        "date": "September 1191",
+        "location": "Masyaf, Syria",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 13415
+      }
+    ],
+    [
+      {
+        "title": "Knowledge (Abu'l Nuqoud)",
+        "slug": "knowledge-abu-l-nuqoud",
+        "path": "research/cache/acwiki/text/kn/knowledge-abu-l-nuqoud.wiki",
+        "date": "August 1191",
+        "location": "Damascus, Ayyubid Sultanate",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 4059
+      },
+      {
+        "title": "Assassination (Abu'l Nuqoud)",
+        "slug": "assassination-abu-l-nuqoud",
+        "path": "research/cache/acwiki/text/as/assassination-abu-l-nuqoud.wiki",
+        "date": "August 1191",
+        "location": "Damascus, Ayyubid Empire",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 9447
+      }
+    ],
+    [
+      {
+        "title": "Knowledge (Garnier de Naplouse)",
+        "slug": "knowledge-garnier-de-naplouse",
+        "path": "research/cache/acwiki/text/kn/knowledge-garnier-de-naplouse.wiki",
+        "date": "July 1191",
+        "location": "Acre, Kingdom of Jerusalem",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 3946
+      },
+      {
+        "title": "Assassination (Garnier de Naplouse)",
+        "slug": "assassination-garnier-de-naplouse",
+        "path": "research/cache/acwiki/text/as/assassination-garnier-de-naplouse.wiki",
+        "date": "July 1191",
+        "location": "Acre, Kingdom of JerusalemMasyaf, Levant",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 10359
+      }
+    ],
+    [
+      {
+        "title": "Knowledge (Jubair al Hakim)",
+        "slug": "knowledge-jubair-al-hakim",
+        "path": "research/cache/acwiki/text/kn/knowledge-jubair-al-hakim.wiki",
+        "date": "August 1191",
+        "location": "Damascus, Ayyubid Empire",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 4173
+      },
+      {
+        "title": "Assassination (Jubair al Hakim)",
+        "slug": "assassination-jubair-al-hakim",
+        "path": "research/cache/acwiki/text/as/assassination-jubair-al-hakim.wiki",
+        "date": "August 1191",
+        "location": "Damascus, Ayyubid Sultanate",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 9027
+      }
+    ],
+    [
+      {
+        "title": "Knowledge (Majd Addin)",
+        "slug": "knowledge-majd-addin",
+        "path": "research/cache/acwiki/text/kn/knowledge-majd-addin.wiki",
+        "date": "August 1191",
+        "location": "Jerusalem, Ayyubid Sultanate",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 4302
+      },
+      {
+        "title": "Assassination (Majd Addin)",
+        "slug": "assassination-majd-addin",
+        "path": "research/cache/acwiki/text/as/assassination-majd-addin.wiki",
+        "date": "August 1191",
+        "location": "Jerusalem, Ayyubid Sultante",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 11642
+      }
+    ],
+    [
+      {
+        "title": "Knowledge (Sibrand)",
+        "slug": "knowledge-sibrand",
+        "path": "research/cache/acwiki/text/kn/knowledge-sibrand.wiki",
+        "date": "August 1191",
+        "location": "Acre, Kingdom of Jerusalem",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 3500
+      },
+      {
+        "title": "Assassination (Sibrand)",
+        "slug": "assassination-sibrand",
+        "path": "research/cache/acwiki/text/as/assassination-sibrand.wiki",
+        "date": "August 1191",
+        "location": "Acre, Kingdom of JerusalemMasyaf, Levant",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 9936
+      }
+    ],
+    [
+      {
+        "title": "Knowledge (Talal)",
+        "slug": "knowledge-talal",
+        "path": "research/cache/acwiki/text/kn/knowledge-talal.wiki",
+        "date": "July 1191",
+        "location": "Jerusalem, Ayyubid Empire",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 4286
+      },
+      {
+        "title": "Assassination (Talal)",
+        "slug": "assassination-talal",
+        "path": "research/cache/acwiki/text/as/assassination-talal.wiki",
+        "date": "July 1191",
+        "location": "Jerusalem, Ayyubid Empire",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 10756
+      }
+    ],
+    [
+      {
+        "title": "Knowledge (Tamir)",
+        "slug": "knowledge-tamir",
+        "path": "research/cache/acwiki/text/kn/knowledge-tamir.wiki",
+        "date": "July 1191",
+        "location": "Damascus, Ayyubid Sultanate",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 6216
+      },
+      {
+        "title": "Assassination (Tamir)",
+        "slug": "assassination-tamir",
+        "path": "research/cache/acwiki/text/as/assassination-tamir.wiki",
+        "date": "July 1191",
+        "location": "Damascus, Ayyubid Sultanate",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 9329
+      }
+    ],
+    [
+      {
+        "title": "Knowledge (William of Montferrat)",
+        "slug": "knowledge-william-of-montferrat",
+        "path": "research/cache/acwiki/text/kn/knowledge-william-of-montferrat.wiki",
+        "date": "August 1191",
+        "location": "Acre, Kingdom of Jerusalem",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 4568
+      },
+      {
+        "title": "Assassination (William of Montferrat)",
+        "slug": "assassination-william-of-montferrat",
+        "path": "research/cache/acwiki/text/as/assassination-william-of-montferrat.wiki",
+        "date": "August 1191",
+        "location": "Acre, Kingdom of JerusalemMasyaf, Levant",
+        "source": "Altaïr Ibn-La'Ahad",
+        "length": 13332
+      }
+    ]
+  ],
+  "loose": []
+}

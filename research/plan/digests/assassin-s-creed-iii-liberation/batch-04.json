@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-iii-liberation",
+  "title": "Assassin's Creed III: Liberation",
+  "batch": 4,
+  "of": 5,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-iii-liberation/04.md",
+  "pages": [
+    {
+      "title": "Supplying the Revolution",
+      "slug": "supplying-the-revolution",
+      "path": "research/cache/acwiki/text/su/supplying-the-revolution.wiki",
+      "date": "1776",
+      "location": "Louisiana Bayou, Spanish Louisiana,",
+      "source": "Aveline de Grandpré",
+      "length": 4739
+    },
+    {
+      "title": "The Last Dance",
+      "slug": "the-last-dance",
+      "path": "research/cache/acwiki/text/th/the-last-dance.wiki",
+      "date": "13 October 1776",
+      "location": "New Orleans, Spanish Louisiana,",
+      "source": "Aveline de Grandpré",
+      "length": 8468
+    },
+    {
+      "title": "A Fool's Errand",
+      "slug": "a-fool-s-errand",
+      "path": "research/cache/acwiki/text/a-/a-fool-s-errand.wiki",
+      "date": "1777",
+      "location": "New York, British America",
+      "source": "Aveline de Grandpré",
+      "length": 6716
+    },
+    {
+      "title": "Abandoning Pretense",
+      "slug": "abandoning-pretense",
+      "path": "research/cache/acwiki/text/ab/abandoning-pretense.wiki",
+      "date": "1777",
+      "location": "New Orleans, Spanish Louisiana,",
+      "source": "Aveline de Grandpré",
+      "length": 4378
+    },
+    {
+      "title": "Confronting Agaté",
+      "slug": "confronting-agate",
+      "path": "research/cache/acwiki/text/co/confronting-agate.wiki",
+      "date": "1777",
+      "location": "Louisiana Bayou, Spanish Louisiana,",
+      "source": "Aveline de Grandpré",
+      "length": 5467
+    },
+    {
+      "title": "Reconciliation",
+      "slug": "reconciliation",
+      "path": "research/cache/acwiki/text/re/reconciliation.wiki",
+      "date": "1777",
+      "location": "New Orleans, Spanish Louisiana,",
+      "source": "Aveline de Grandpré",
+      "length": 3089
+    },
+    {
+      "title": "Erudito (memory)",
+      "slug": "erudito-memory",
+      "path": "research/cache/acwiki/text/er/erudito-memory.wiki",
+      "date": "1777",
+      "location": "New Orleans, Spanish Louisiana,",
+      "source": "Aveline de Grandpré",
+      "length": 3852
+    }
+  ]
+}

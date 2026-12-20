@@ -1,0 +1,106 @@
+{
+  "assignment": "wave1b",
+  "batch": 98,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "isu",
+      "title": "Isu",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/is/isu.wiki",
+      "source_chars": 56398,
+      "wikipedia": null,
+      "output": "data/entities/concept/isu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Precursor race whose genome and Pieces of Eden drive the Templar and Abstergo goals."
+        }
+      ]
+    },
+    {
+      "id": "greek-mythology",
+      "title": "Greek mythology",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gr/greek-mythology.wiki",
+      "source_chars": 24373,
+      "wikipedia": null,
+      "output": "data/entities/concept/greek-mythology.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Myth creatures and gods the game treats as real artifact effects"
+        }
+      ]
+    },
+    {
+      "id": "initiation-into-the-assassin-order",
+      "title": "Initiation into the Assassin Order",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/in/initiation-into-the-assassin-order.wiki",
+      "source_chars": 18544,
+      "wikipedia": null,
+      "output": "data/entities/concept/initiation-into-the-assassin-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Ezio's induction into the Order after the Apple duel"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Ceremony that brings Claudia and apprentices into the Order."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Assassin initiation Ezio goes through in Constantinople"
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Arno's induction into the Brotherhood after he leaves the Templars."
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Basim's induction into the Hidden Ones at Alamut."
+        }
+      ]
+    },
+    {
+      "id": "human",
+      "title": "Human",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/hu/human.wiki",
+      "source_chars": 16424,
+      "wikipedia": null,
+      "output": "data/entities/concept/human.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Al Mualim's and the Templars' plan to brainwash humanity into peace"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Humanity created as Isu workers who revolted"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Humanity's fate, which Juno frames as the central question."
+        }
+      ]
+    }
+  ]
+}

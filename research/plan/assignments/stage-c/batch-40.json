@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 40,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "pasherenptah",
+      "title": "Pasherenptah",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pa/pasherenptah.wiki",
+      "source_chars": 6436,
+      "wikipedia": null,
+      "output": "data/entities/character/pasherenptah.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "High Priest of Memphis who helps unmask the Lizard."
+        }
+      ]
+    },
+    {
+      "id": "benjamin-disraeli",
+      "title": "Benjamin Disraeli",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/be/benjamin-disraeli.wiki",
+      "source_chars": 6422,
+      "wikipedia": null,
+      "output": "data/entities/character/benjamin-disraeli.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Prime Minister targeted by a Templar assassination plot"
+        }
+      ]
+    },
+    {
+      "id": "clara-o-dea",
+      "title": "Clara O'Dea",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/cl/clara-o-dea.wiki",
+      "source_chars": 6361,
+      "wikipedia": null,
+      "output": "data/entities/character/clara-o-dea.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Twins' ally whose illness Nightingale treats"
+        }
+      ]
+    }
+  ]
+}

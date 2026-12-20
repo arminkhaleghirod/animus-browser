@@ -1,0 +1,82 @@
+{
+  "id": "isla-providencia",
+  "type": "location",
+  "wiki_title": "Isla Providencia",
+  "name": "Isla Providencia",
+  "aliases": [
+    "Providence Island"
+  ],
+  "tagline": "Caribbean island southwest of Jamaica with an abandoned Mayan temple complex",
+  "summary": "Isla Providencia is an island in the West Indies, southwest of Jamaica. A Mayan settlement once stood there, and its temple complex was left behind when the islanders departed.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1718,
+    "end": 1720,
+    "label": "Caribbean, Golden Age of Piracy"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Caribbean",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Stranded on the island",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Isla Providencia (English: Providence Island) lies in the [[Caribbean|West Indies]], southwest of [[Jamaica]]. The [[Maya]] once settled it. They later abandoned the island and left a massive temple complex behind.\n\nIn 1718 ||[[Jack Rackham]] marooned [[Charles Vane]] and [[Edward Kenway]] there and took Kenway's ship, the [[Jackdaw]], for himself||. Over the following months Vane's mind deteriorated until he lived as a recluse in the jungle, coming out only to steal Kenway's food. After four months Kenway went after him, chasing him through the swamps and ruins until he caught and subdued him in the Mayan ruins.\n\nBoth men eventually left. Kenway captured a fishing [[schooner]] and sailed back to [[Nassau]]. Vane was found in 1720 and taken to [[Port Royal]], Jamaica, where ||he was imprisoned and some time later executed||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1718,
+      "label": "1718",
+      "text": "||Jack Rackham maroons Charles Vane and Edward Kenway on the island and takes the Jackdaw.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Isla Providencia",
+      "spoiler": "major"
+    },
+    {
+      "year": 1720,
+      "label": "1720",
+      "text": "Vane is found on the island and taken to Port Royal, Jamaica, where he is imprisoned. ||He is executed some time later.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Port Royal",
+      "refs": [
+        "Charles Vane"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Caribbean",
+      "kind": "located-in",
+      "label": "West Indies"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting",
+      "note": "Vane and Edward Kenway are stranded there; Kenway hunts Vane through the ruins."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Isla Providencia",
+      "url": "https://assassinscreed.fandom.com/wiki/Isla_Providencia",
+      "site": "acwiki"
+    }
+  ]
+}

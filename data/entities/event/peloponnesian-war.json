@@ -1,0 +1,232 @@
+{
+  "id": "peloponnesian-war",
+  "type": "event",
+  "wiki_title": "Peloponnesian War",
+  "name": "Peloponnesian War",
+  "aliases": [
+    "Archidamian War"
+  ],
+  "tagline": "The 431 to 404 BCE war between Athens and Sparta and their allied leagues",
+  "summary": "The Peloponnesian War was fought in ancient Greece between the Delian League under Athens and the Peloponnesian League under Sparta, both seeking dominance over the Greek world. In *Assassin's Creed: Odyssey* the mercenary Kassandra hires herself and her crew to either side.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -431,
+    "end": -404,
+    "label": "Athens against Sparta"
+  },
+  "facts": {
+    "start": {
+      "year": -431,
+      "label": "431 BCE",
+      "place": "Greece"
+    },
+    "end": {
+      "year": -404,
+      "label": "404 BCE",
+      "place": "Athens"
+    },
+    "place": "Greece",
+    "outcome": "Sparta and the Peloponnesian League won and occupied Athens."
+  },
+  "sections": [
+    {
+      "heading": "The two leagues",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "The war set the [[Delian League]], led by [[Athens]], against the [[Peloponnesian League]], led by [[Sparta]]. Athens was supported by [[Delos]], [[Kephallonia]], [[Paros]], [[Argos]], [[Thessaly]] and [[Thrace]]. Sparta had the backing of the [[Achaemenid Empire]], Korinthia, Messenia, Boeotia, [[Makedonia]] and others. The [[Cult of Kosmos]] and the [[Order of the Ancients]] were active on both sides. Athenian commanders include [[Perikles]] and [[Kleon]]; Spartan ones include King [[Archidamos of Sparta|Archidamos]], [[Nikolaos]], [[Stentor]] and [[Brasidas]].\n\nThe first phase is called the Archidamian War, after Archidamos. The war ended in 404 BCE with a Spartan victory and the occupation of Athens."
+    },
+    {
+      "heading": "Kassandra's campaigns",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Legacy of the First Blade",
+        "Assassin's Creed: Odyssey (novel)",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "In 431 BCE the Spartan general Nikolaos and his adopted son Stentor took [[Megara]] with Kassandra's help, and the Athenian army later retook it. At [[Pylos]] in 425 BCE, Brasidas led the Spartans with Kassandra's help against an Athenian force under Kleon. Brasidas was wounded, Kassandra was captured and the Athenians won. In 424 BCE Brasidas took the Athenian colony of [[Amphipolis]] without bloodshed, and [[Thucydides]], sent to retake it, failed and was later exiled.\n\nIn the 420s BCE rebels on [[Mykonos]] and [[Delos]], backed by Sparta, killed [[Podarkes]], the leader of the [[Silver Islands]]. The Athenian army under [[Diokles]] was later beaten by [[Thaletas]], [[Herodianos]] and Kassandra. Athens and Sparta agreed an armistice in 423 BCE, which broke down in 422 BCE.\n\nThe two armies met again at Amphipolis. ||@Assassin's Creed: Odyssey: Kassandra assassinated Kleon during the fight, Sparta won, and Brasidas was killed by [[Alexios|Deimos]].|| After the battle the leagues opened talks, and the [[Peace of Nicias]] of 421 BCE ended the first half of the war. It was broken eight years later and the fighting resumed."
+    }
+  ],
+  "moments": [
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "The war begins. Nikolaos and Stentor, with Kassandra's help, capture Megara for Sparta.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Megara",
+      "refs": [
+        "Nikolaos",
+        "Stentor"
+      ]
+    },
+    {
+      "year": -425,
+      "label": "425 BCE",
+      "text": "Spartans under Brasidas and Athenians under Kleon fight at Pylos. Brasidas is wounded, Kassandra is captured and the Athenians win.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Pylos",
+      "refs": [
+        "Brasidas",
+        "Kleon",
+        "Kassandra"
+      ]
+    },
+    {
+      "year": -424,
+      "label": "424 BCE",
+      "text": "Brasidas takes Amphipolis from Athens without bloodshed. Thucydides fails to retake it and is later exiled.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Amphipolis",
+      "refs": [
+        "Brasidas",
+        "Thucydides"
+      ]
+    },
+    {
+      "year": -423,
+      "label": "423 BCE",
+      "text": "Sparta and Athens agree an armistice.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "The armistice is broken. ||At Amphipolis Sparta wins, Kassandra assassinates Kleon and Deimos kills Brasidas.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Amphipolis",
+      "refs": [
+        "Battle of Amphipolis",
+        "Kleon",
+        "Brasidas"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -421,
+      "label": "421 BCE",
+      "text": "The Peace of Nicias is signed and ends the first half of the war.",
+      "media": [
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "refs": [
+        "Peace of Nicias"
+      ]
+    },
+    {
+      "year": -404,
+      "label": "404 BCE",
+      "text": "Sparta wins the war and Athens is occupied.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Athens",
+        "Sparta"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Greco-Persian Wars",
+      "kind": "successor-of",
+      "label": "previous conflict"
+    },
+    {
+      "to": "Greece",
+      "kind": "occurred-at",
+      "label": "theatre of war"
+    },
+    {
+      "to": "Perikles",
+      "kind": "commanded-by",
+      "label": "Athenian commander"
+    },
+    {
+      "to": "Kleon",
+      "kind": "commanded-by",
+      "label": "Athenian commander",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Archidamos of Sparta",
+      "kind": "commanded-by",
+      "label": "Spartan king"
+    },
+    {
+      "to": "Brasidas",
+      "kind": "commanded-by",
+      "label": "Spartan general",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Nikolaos",
+      "kind": "commanded-by",
+      "label": "Spartan general"
+    },
+    {
+      "to": "Alexios",
+      "kind": "commanded-by",
+      "label": "Athenian-aligned commander",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major"
+    },
+    {
+      "media": "Legacy of the First Blade",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed Crossover Stories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Peloponnesian War",
+      "url": "https://assassinscreed.fandom.com/wiki/Peloponnesian_War",
+      "site": "acwiki"
+    }
+  ]
+}

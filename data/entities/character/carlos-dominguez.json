@@ -1,0 +1,229 @@
+{
+  "id": "carlos-dominguez",
+  "type": "character",
+  "wiki_title": "Carlos Dominguez",
+  "name": "Carlos Dominguez",
+  "aliases": [
+    "Dominguez",
+    "The Captain"
+  ],
+  "tagline": "Hard-drinking Spanish ship captain who hauled cargo in and out of 1760s New Orleans",
+  "summary": "Carlos Dominguez was a Spanish sea captain who took work from anyone willing to pay and spent most of his earnings in taverns. In the 1760s he moved cargo through New Orleans, and his path crossed that of the Assassin Aveline de Grandpré. Abstergo Entertainment later used his genetic memories as an Animi Avatar in *Assassin's Creed III: Liberation*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1730,
+    "end": 1803,
+    "label": "Colonial New Orleans"
+  },
+  "facts": {
+    "born": {
+      "year": 1730,
+      "circa": true,
+      "label": "1730s",
+      "place": "Spain"
+    },
+    "died": {
+      "year": 1803,
+      "label": "1803",
+      "place": "Atlantic Ocean",
+      "cause": "reported missing at sea"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Spanish",
+    "occupations": [
+      "ship captain"
+    ],
+    "affiliations": [
+      {
+        "group": "Templars",
+        "role": "hired captain",
+        "from": 1765,
+        "to": 1768
+      },
+      {
+        "group": "Assassins",
+        "role": "captain working for Aveline de Grandpré",
+        "from": 1768,
+        "to": 1803
+      }
+    ],
+    "voice": "Marcel Jeannin",
+    "first_appearance": "Assassin's Creed III: Liberation"
+  },
+  "sections": [
+    {
+      "heading": "A captain for hire",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "Dominguez was born in Spain in the 1730s to a family of modest means. He went to sea at the first chance, worked hard and came to captain his own ship. He took jobs from anyone who paid, and most of the money went on drink in the taverns.\n\nAt some point the Templar [[Rafael Joaquín de Ferrer]] hired him to carry goods to and from [[New Orleans]]. In early 1765 Dominguez began diverting shipments meant for [[Gilbert-Antoine de Saint Maxent]], and the losses hurt the [[Philippe de Grandpré|de Grandpré]] shipping business. The family opened an investigation, and Dominguez and his crew were among the suspects.\n\nOn 29 January the Assassin [[Aveline de Grandpré]] came to his ship to learn where the missing cargo had gone. He told her it had reached its intended recipient and started pouring her a drink, taken with her looks and bearing. By the time he was ready she had gone, with paperwork that gave the location of the goods.\n\nIn 1768 Aveline traced him again through his link to de Ferrer, hoping to learn the Templar's plans for the city. De Ferrer's secrecy and Dominguez's drunkenness left her with little, and she walked away from the inebriated captain."
+    },
+    {
+      "heading": "The ship and the debt",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "Later in 1768 Aveline boarded his ship to destroy it and draw the governor [[Antonio de Ulloa]] out of [[La Balize]]. Dominguez crept up on her while she set the explosives, recognised her, lost his nerve and sent his guards in his place.\n\n||He begged for mercy once she had beaten them, promising to change his ways. Aveline scolded him and let him go, and both left the ship before it blew up. With the vessel gone, his service to the Templars ended.||\n\n||At the docks that year he blamed her for his bad luck and explained that a trader he had lent money to had grown rich and refused to repay him. Aveline offered to settle it if he made himself useful. With her help he became the owner of a new ship and worked for her, reforming under her eye. His tales of her climbing led, a few years later, to a challenge to a race.||\n\n||He was reported missing at sea in 1803.||\n\nIn 2012 [[Abstergo Entertainment]] used his [[Genetic memory|genetic memories]] for the Animi Avatar called the [[Captain (Liberation Animi Avatar)|Captain]] in its geosimulation workspace on the portable [[Animus]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1730,
+      "circa": true,
+      "label": "1730s",
+      "text": "Born in Spain to a family of modest means.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Spain"
+    },
+    {
+      "year": 1765,
+      "label": "Early 1765",
+      "text": "Begins redirecting shipments meant for Gilbert-Antoine de Saint Maxent, harming the de Grandpré shipping business.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Gilbert-Antoine de Saint Maxent",
+        "Philippe de Grandpré"
+      ]
+    },
+    {
+      "year": 1765,
+      "month": 1,
+      "day": 29,
+      "label": "29 January",
+      "text": "Aveline de Grandpré visits his ship; she leaves with paperwork showing where the missing goods went.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré"
+      ]
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "Aveline questions him about de Ferrer's plans but learns little because he is drunk.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré",
+        "Rafael Joaquín de Ferrer"
+      ]
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "Aveline blows up his ship to lure Antonio de Ulloa out of La Balize; he is spared and his work for the Templars ends.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "La Balize",
+      "refs": [
+        "Aveline de Grandpré",
+        "Antonio de Ulloa"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "Aveline helps him to a new ship and takes him into her service.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1803,
+      "label": "1803",
+      "text": "Reported missing at sea.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Atlantic Ocean",
+      "spoiler": "major"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Abstergo Entertainment uses his genetic memories as the Captain, an Animi Avatar in its portable Animus geosimulation workspace.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Abstergo Entertainment"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rafael Joaquín de Ferrer",
+      "kind": "served",
+      "label": "employer",
+      "note": "De Ferrer paid him to transport goods to and from New Orleans.",
+      "until": 1768
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "served",
+      "label": "employer",
+      "note": "She helped him to a new ship and he worked under her supervision.",
+      "from": 1768,
+      "spoiler": "major"
+    },
+    {
+      "to": "New Orleans",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "supporting",
+      "note": "Appears as a Templar contractor who later works for Aveline."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "minor",
+      "note": "Shown in Initiates art as a drunk captain."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Carlos is a Spanish form of Charles, from a Germanic word for a free man. Dominguez is a patronymic of Domingo, from Latin words meaning belonging to the Lord."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "In the memory \"At the Pub\" he sings a few lines of \"Spanish Ladies\", swapping \"fair Spanish ladies\" for \"best Paris ladies\". The song returns as a sea shanty in *Assassin's Creed IV: Black Flag*."
+    },
+    {
+      "kind": "continuity",
+      "text": "Like other people in Abstergo Entertainment's *Liberation* product, his database entry was edited to omit the Templars and to cover up his less exemplary traits."
+    },
+    {
+      "kind": "development",
+      "text": "The internal files of *Assassin's Creed III: Liberation* name him Diego Domingues."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Carlos Dominguez",
+      "url": "https://assassinscreed.fandom.com/wiki/Carlos_Dominguez",
+      "site": "acwiki"
+    }
+  ]
+}

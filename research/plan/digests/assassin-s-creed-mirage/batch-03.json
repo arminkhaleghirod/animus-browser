@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-mirage",
+  "title": "Assassin's Creed: Mirage",
+  "batch": 3,
+  "of": 13,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-mirage/03.md",
+  "pages": [
+    {
+      "title": "Follow Nur's Lead",
+      "slug": "follow-nur-s-lead",
+      "path": "research/cache/acwiki/text/fo/follow-nur-s-lead.wiki",
+      "date": "860s",
+      "location": "Harbiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 6177
+    },
+    {
+      "title": "Zeroing In",
+      "slug": "zeroing-in",
+      "path": "research/cache/acwiki/text/ze/zeroing-in.wiki",
+      "date": "860s",
+      "location": "Harbiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 5119
+    },
+    {
+      "title": "Jailbreak",
+      "slug": "jailbreak",
+      "path": "research/cache/acwiki/text/ja/jailbreak.wiki",
+      "date": "860s",
+      "location": "Baghdad, Abbasid Caliphate",
+      "source": "Basim ibn Ishaq",
+      "length": 13316
+    },
+    {
+      "title": "A Delicate Alliance",
+      "slug": "a-delicate-alliance",
+      "path": "research/cache/acwiki/text/a-/a-delicate-alliance.wiki",
+      "date": "862",
+      "location": "Baghdad, Abbasid Caliphate Water Mill, Wilderness, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 8255
+    },
+    {
+      "title": "First Order",
+      "slug": "first-order",
+      "path": "research/cache/acwiki/text/fi/first-order.wiki",
+      "date": "860s",
+      "location": "Caravanserai, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 23527
+    },
+    {
+      "title": "Old Wounds (Mirage)",
+      "slug": "old-wounds-mirage",
+      "path": "research/cache/acwiki/text/ol/old-wounds-mirage.wiki",
+      "date": "860s",
+      "location": "Anbar, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 3413
+    }
+  ]
+}

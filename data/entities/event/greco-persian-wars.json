@@ -1,0 +1,282 @@
+{
+  "id": "greco-persian-wars",
+  "type": "event",
+  "wiki_title": "Greco-Persian Wars",
+  "name": "Greco-Persian Wars",
+  "aliases": [
+    "Persian Wars"
+  ],
+  "tagline": "Fifty-year struggle between the Achaemenid Empire and the Greek city-states, 499 to 449 BCE",
+  "summary": "The Greco-Persian Wars were a series of conflicts between the Achaemenid Empire and the Greek city-states, fought in Greece, the Aegean Sea, Cyprus and Egypt. In *Assassin's Creed: Odyssey* they are the wider conflict around the Battle of Thermopylae, the memory of that battle.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -499,
+    "end": -449,
+    "label": "Classical Greece"
+  },
+  "facts": {
+    "start": {
+      "year": -499,
+      "label": "499 BCE"
+    },
+    "end": {
+      "year": -449,
+      "label": "449 BCE"
+    },
+    "place": "Greece",
+    "outcome": "A Greek victory; Macedon, Thrace and Ionia regained independence from Persia."
+  },
+  "sections": [
+    {
+      "heading": "Two sides and a first invasion",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The Greco-Persian Wars, also called the Persian Wars, ran from 499 BCE to 449 BCE. The [[Achaemenid Empire]] fought a loose alliance of Greek city-states, among them [[Athens]], [[Sparta]], Thespiae, Thebes and Cyprus, with the [[Delian League]] on the same side. Persia's subordinate allies included Halicarnassus, [[Thessaly]], [[Boeotia]], Thebes and [[Makedonia]]. The fighting ranged over [[Greece]], the Aegean Sea, Cyprus and Egypt.\n\nThe first Persian invasion of Greece lasted from 492 to 490 BCE and was King [[Darius I of Persia]]'s attempt to subjugate the country. It ended with the Greek win at the [[Battle of Marathon]], fought on Marathon Beach. To commemorate the victory the Athenians dedicated a [[Athenian Treasury|treasury]] to [[Apollo]] in the [[Sanctuary of Delphi]], and a group of statues was raised near the sanctuary's southeastern entrance."
+    },
+    {
+      "heading": "Xerxes invades",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Darius's son and successor [[Xerxes I of Persia]] planned a second attempt. The [[Cult of Kosmos]], which had backed Darius, backed him too. After several years of raising an army and a fleet, he crossed the Hellespont in 480 BCE and invaded Greece. The Persians overran Makedonia and [[Malis]] and reached the [[Hot Gates of Thermopylai]], where a united Greek army under King [[Leonidas I of Sparta]] met them.\n\nAt the [[Battle of Thermopylae]] the Greeks and Spartans gained the upper hand by forcing the Persians to fight in the narrow pass. ||[[Ephialtes of Trachis]] then betrayed them by showing the Persians a way around, and the Persians cut down the whole Spartan force.||\n\nAfter Thermopylae the Greeks drew the Persians into a sea battle at [[Battle of Salamis|Salamis]]. They won it and forced most of the Persian army to withdraw into Asia. In 479 BCE the Persian army and the allied Greek city-states fought their last land battle at [[Battle of Plataia|Plataia]]. The Greek victory effectively ended the invasion of Greece. The [[Battle of the Eurymedon]] is also counted among its battles, and the war closed in 449 BCE with Macedon, Thrace and Ionia free of Persian rule."
+    },
+    {
+      "heading": "Commanders",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "On the Greek side the commanders included Leonidas I, Pausanias the Regent and [[Perikles]]. On the Persian side they were Darius I until 486 BCE, then Xerxes I, [[Artemisia I of Caria]], [[Datis]] and [[Mardonius]]. ||Leonidas and Mardonius both died in the war.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -499,
+      "label": "499 BCE",
+      "text": "The Greco-Persian Wars begin.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Greece",
+      "refs": [
+        "Achaemenid Empire"
+      ]
+    },
+    {
+      "year": -492,
+      "label": "492 BCE",
+      "text": "Darius I begins the first Persian invasion of Greece.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Darius I of Persia"
+      ]
+    },
+    {
+      "year": -490,
+      "label": "490 BCE",
+      "text": "The Greeks win the Battle of Marathon, ending the first invasion. The Athenians later dedicate a treasury to Apollo at Delphi.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Marathon Beach",
+      "refs": [
+        "Battle of Marathon",
+        "Athenian Treasury",
+        "Sanctuary of Delphi"
+      ]
+    },
+    {
+      "year": -480,
+      "label": "480 BCE",
+      "text": "Xerxes I crosses the Hellespont with the backing of the Cult of Kosmos and invades Greece. He overruns Makedonia and Malis and meets Leonidas I's army at the Hot Gates of Thermopylai.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Hot Gates of Thermopylai",
+      "refs": [
+        "Xerxes I of Persia",
+        "Leonidas I of Sparta",
+        "Cult of Kosmos"
+      ]
+    },
+    {
+      "year": -480,
+      "label": "480 BCE",
+      "text": "||Ephialtes of Trachis shows the Persians a way around the pass, and they overrun and kill the Spartan force.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Hot Gates of Thermopylai",
+      "refs": [
+        "Ephialtes of Trachis",
+        "Battle of Thermopylae"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -479,
+      "label": "479 BCE",
+      "text": "The Persian army and the allied Greek city-states fight their last land battle at Plataia. The Greek victory effectively ends the invasion.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Ruins of Plataia",
+      "refs": [
+        "Battle of Plataia"
+      ]
+    },
+    {
+      "year": -449,
+      "label": "449 BCE",
+      "text": "The Greco-Persian Wars end.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Achaemenid Empire"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Battle of the Champions",
+      "kind": "successor-of",
+      "label": "previous event"
+    },
+    {
+      "to": "Peloponnesian War",
+      "kind": "predecessor-of",
+      "label": "next war"
+    },
+    {
+      "to": "Greece",
+      "kind": "occurred-at",
+      "label": "main theatre"
+    },
+    {
+      "to": "Achaemenid Empire",
+      "kind": "participated-in",
+      "label": "Persian empire"
+    },
+    {
+      "to": "Athens",
+      "kind": "participated-in",
+      "label": "Greek city-state"
+    },
+    {
+      "to": "Sparta",
+      "kind": "participated-in",
+      "label": "Greek city-state"
+    },
+    {
+      "to": "Delian League",
+      "kind": "participated-in",
+      "label": "Greek alliance"
+    },
+    {
+      "to": "Battle of Marathon",
+      "kind": "participated-in",
+      "label": "battle of the first invasion"
+    },
+    {
+      "to": "Battle of Thermopylae",
+      "kind": "participated-in",
+      "label": "battle of the second invasion"
+    },
+    {
+      "to": "Battle of Salamis",
+      "kind": "participated-in",
+      "label": "naval battle"
+    },
+    {
+      "to": "Battle of Plataia",
+      "kind": "participated-in",
+      "label": "last land battle of the invasion"
+    },
+    {
+      "to": "Battle of the Eurymedon",
+      "kind": "participated-in",
+      "label": "battle of the war"
+    },
+    {
+      "to": "Leonidas I of Sparta",
+      "kind": "commanded-by",
+      "label": "Greek commander at Thermopylae",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Perikles",
+      "kind": "commanded-by",
+      "label": "Greek commander"
+    },
+    {
+      "to": "Darius I of Persia",
+      "kind": "commanded-by",
+      "label": "Persian king until 486 BCE"
+    },
+    {
+      "to": "Xerxes I of Persia",
+      "kind": "commanded-by",
+      "label": "Persian king"
+    },
+    {
+      "to": "Artemisia I of Caria",
+      "kind": "commanded-by",
+      "label": "Persian commander"
+    },
+    {
+      "to": "Datis",
+      "kind": "commanded-by",
+      "label": "Persian commander"
+    },
+    {
+      "to": "Mardonius",
+      "kind": "commanded-by",
+      "label": "Persian commander",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "ally-of",
+      "label": "backer of Darius and Xerxes"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "ally-of",
+      "label": "present on both sides"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "The wider conflict that frames the Thermopylae opening."
+    },
+    {
+      "media": "Legacy of the First Blade",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Greco-Persian Wars",
+      "url": "https://assassinscreed.fandom.com/wiki/Greco-Persian_Wars",
+      "site": "acwiki"
+    }
+  ]
+}

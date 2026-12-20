@@ -1,0 +1,98 @@
+{
+  "id": "jarjaraya",
+  "type": "location",
+  "wiki_title": "Jarjaraya",
+  "name": "Jarjaraya",
+  "aliases": [],
+  "tagline": "Town on the Tigris southeast of Baghdad that sheltered freed Zanj slaves",
+  "summary": "Jarjaraya was a town in medieval Iraq, on the Tigris southeast of Baghdad. In the 9th century it housed many Zanj slaves freed by the rebellion of Ali ibn Muhammad, along with merchants who had traveled toward Baghdad for trade and were barely getting by.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Iraq"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Iraq",
+    "real_world": true,
+    "status": "abandoned before the 13th century"
+  },
+  "sections": [
+    {
+      "heading": "Executions in the 860s",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In the 860s the [[Order of the Ancients]] used its contacts in the [[Turkic Army]] of the [[Abbasid Caliphate]] to have Zanj slaves and rebels captured and executed in Jarjaraya. A captain, [[Dogan bin Arslan]], oversaw the killings. The aim was to draw out [[Ali ibn Muhammad]], because the Order expected the [[Zanj Rebellion]] to collapse without him.\n\nAli told the [[Hidden Ones of Alamut|Alamut Hidden Ones]], who agreed to help and sent [[Basim Ibn Ishaq]] to go with him to the town. Civilians feared the same execution for talking to rebels, so Basim got little out of them. Between his own skill at gathering information and Ali's harsher methods, the two learned of [[Dogan's Farm]], outside the town, where captured rebels were taken to die. Basim freed the prisoners there, and Ali led them against Dogan's villa. ||Dogan was killed in the attack, which ended the executions.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "The Order of the Ancients has Zanj slaves and rebels executed in Jarjaraya to lure out Ali ibn Muhammad.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Jarjaraya",
+      "refs": [
+        "Order of the Ancients",
+        "Dogan bin Arslan",
+        "Ali ibn Muhammad"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Basim frees the rebels held at Dogan's farm, and Ali leads them against Dogan's villa. ||Dogan dies in the attack.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Jarjaraya",
+      "spoiler": "major",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Ali ibn Muhammad",
+        "Dogan bin Arslan"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Iraq",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "located-in",
+      "label": "nearby city",
+      "note": "The town lay southeast of Baghdad."
+    },
+    {
+      "to": "Tigris",
+      "kind": "located-in",
+      "label": "river",
+      "note": "It stood beside the Tigris."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "Basim and Ali investigate the executions of Zanj rebels run by Captain Dogan, and end them."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Jarjaraya",
+      "url": "https://assassinscreed.fandom.com/wiki/Jarjaraya",
+      "site": "acwiki"
+    }
+  ]
+}

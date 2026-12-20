@@ -1,0 +1,144 @@
+{
+  "id": "suhail",
+  "type": "character",
+  "wiki_title": "Suhail",
+  "name": "Suhail",
+  "aliases": [
+    "Al-Anqa",
+    "The Bird",
+    "The Tax Collector"
+  ],
+  "tagline": "Baghdad's regional tax collector and a member of the Order of the Ancients in the 860s",
+  "summary": "Suhail was the regional tax collector of Baghdad in the 860s, living in a mansion in the Karkh district. He also served the Order of the Ancients under Ning, who set him the task of raising money. He appears in *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "died": {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "place": "Tax Collector's Mansion",
+      "killer": "Basim Ibn Ishaq",
+      "cause": "assassinated"
+    },
+    "species": "human",
+    "occupations": [
+      "tax collector"
+    ],
+    "affiliations": [
+      {
+        "group": "Order of the Ancients",
+        "role": "agent under Ning"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "The tax collector of Baghdad",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "By the 860s Suhail held the post of regional tax collector in [[Baghdad]] and lived in a [[Tax Collector's Mansion|mansion]] in the [[Karkh]] district. He had also joined the [[Order of the Ancients]], where he answered to [[Ning]] and worked alongside another member, [[Javed]]. Within the Order he went by the cryptonym Al-Anqa, \"the Bird\".\n\nOn Ning's instructions he raised the taxes on the merchants of [[the Bazaar]], foreign traders above all, and had his guards harass anyone who paid late. The money paid for a blockade of the harbor that Javed oversaw. Javed's own orders from Ning were to find a precious Chinese hairpin.\n\nSuhail had a second problem. A group of merchants on the road to Baghdad included one who had learned that he was Al-Anqa. He hired [[bandit]]s to frighten them, and the caravan stopped at the [[Palm Grove]]. Ning then sent him a letter threatening his life, because the blockade was not getting enough money, and he went back to squeezing the Bazaar."
+    },
+    {
+      "heading": "Basim's inquiry",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The [[Hidden Ones of Alamut|Alamut Hidden One]] [[Basim Ibn Ishaq]] dealt with the bandits and let the merchants reach the city safely. Having learned from them that the tax collector was Al-Anqa, he entered the mansion. ||@Assassin's Creed: Mirage: Basim assassinated Suhail as he waited, uneasy, for his guards to bring back the latest takings from the merchants.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Suhail raises merchant taxes in the Bazaar on Ning's orders to pay for Javed's blockade of the harbor.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Ning",
+        "Javed",
+        "the Bazaar"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Basim Ibn Ishaq assassinates Suhail in his mansion in Karkh.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Tax Collector's Mansion",
+      "refs": [
+        "Basim Ibn Ishaq"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of"
+    },
+    {
+      "to": "Ning",
+      "kind": "served",
+      "label": "superior",
+      "note": "He raised taxes on Ning's instructions and received a letter threatening his life."
+    },
+    {
+      "to": "Javed",
+      "kind": "ally-of",
+      "label": "fellow Order member",
+      "note": "His taxes funded the blockade Javed oversaw."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Tax Collector's Mansion",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "supporting",
+      "note": "Ancient who raised merchant taxes to fund the harbor blockade; met in Of Toil and Taxes."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Al-Anqa is the name of a female bird in Arabian mythology said to fly far away and appear only once in ages. A merchant in the game wonders why the tax collector would take the name of a female bird.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Suhail",
+      "url": "https://assassinscreed.fandom.com/wiki/Suhail",
+      "site": "acwiki"
+    }
+  ]
+}

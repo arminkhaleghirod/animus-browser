@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 11,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-hidden-secrets-pack",
+      "title": "The Hidden Secrets Pack",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-hidden-secrets-pack.wiki",
+      "source_chars": 1885,
+      "wikipedia": null,
+      "output": "data/entities/media/the-hidden-secrets-pack.json",
+      "appears_in": []
+    }
+  ]
+}

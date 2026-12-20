@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 18,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/18.md",
+  "pages": [
+    {
+      "title": "Burning the Firebrand",
+      "slug": "burning-the-firebrand",
+      "path": "research/cache/acwiki/text/bu/burning-the-firebrand.wiki",
+      "date": "c. 874",
+      "location": "Jorvik, Kingdom of Northumbria",
+      "source": "Eivor Varinsdottir",
+      "length": 21744
+    },
+    {
+      "title": "Pricking the Needle",
+      "slug": "pricking-the-needle",
+      "path": "research/cache/acwiki/text/pr/pricking-the-needle.wiki",
+      "date": "c. 874",
+      "location": "Jorvik, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 20056
+    }
+  ]
+}

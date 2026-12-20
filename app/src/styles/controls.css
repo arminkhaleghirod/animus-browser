@@ -1,0 +1,55 @@
+/* Small form controls used inside files. */
+
+/* Two or three exclusive choices on one line */
+.seg {
+  display: inline-flex;
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-paper);
+  overflow: hidden;
+}
+
+.seg button {
+  padding: 0.22rem 0.75rem 0.2rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--ink-2);
+  transition:
+    background-color var(--t-state) var(--ease-out),
+    color var(--t-state) var(--ease-out);
+}
+
+.seg button + button {
+  border-left: 1px solid var(--ink);
+}
+
+.seg button:hover {
+  background: var(--cyan-wash);
+  color: var(--ink);
+}
+
+.seg button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.seg button:focus-visible {
+  outline-offset: -3px;
+}
+
+/* A line of help under a control */
+.hint {
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  line-height: 1.35;
+  color: var(--ink-3);
+}
+
+/* Compact action inside a header cell */
+.btn--cell {
+  min-height: 1.875rem;
+  padding: 0 0.7rem;
+  font-size: var(--text-small);
+  margin-top: 0.15rem;
+}

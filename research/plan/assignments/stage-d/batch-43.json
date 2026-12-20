@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 43,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-memories",
+      "title": "Assassin's Creed: Memories",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-memories.wiki",
+      "source_chars": 8735,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-memories.json",
+      "appears_in": []
+    }
+  ]
+}

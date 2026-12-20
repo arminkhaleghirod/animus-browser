@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 1,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "kassandra",
+      "title": "Kassandra",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ka/kassandra.wiki",
+      "source_chars": 205255,
+      "wikipedia": "research/cache/wikipedia/text/al/alexios-and-kassandra.wiki",
+      "output": "data/entities/character/kassandra.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "protagonist",
+          "note": "Mercenary heroine; family secrets, Cult pursuit, canon Eagle Bearer"
+        }
+      ]
+    }
+  ]
+}

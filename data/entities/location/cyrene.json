@@ -1,0 +1,198 @@
+{
+  "id": "cyrene",
+  "type": "location",
+  "wiki_title": "Cyrene",
+  "name": "Cyrene",
+  "aliases": [],
+  "tagline": "Greek colonial city in Cyrenaica, in present-day Libya, ruled by the Ptolemies and then Rome",
+  "summary": "Cyrene was the oldest and most important of the five Greek cities of Cyrenaica, in a valley north of the Green Mountains in present-day Libya. Founded from Thera in 630 BCE, it passed from the Ptolemaic Kingdom to Rome and was abandoned by 365 CE. In *Assassin's Creed: Origins* it is a stop on Bayek's hunt for the Order of the Ancients.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -630,
+    "end": 365,
+    "label": "Greek, Ptolemaic and Roman Cyrenaica"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Cyrenaica",
+    "real_world": true,
+    "status": "abandoned by 365 CE"
+  },
+  "sections": [
+    {
+      "heading": "A Greek colony in Cyrenaica",
+      "media": [
+        "Discovery Tour: Ancient Egypt",
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Cyrene stood in a valley north of the Green Mountains in present-day [[Libya]]. Its name came from the spring Kyre, which the Greeks consecrated to [[Apollo]]. [[Battos Aristottle|Battos I]], a man of [[Thera]], consulted the [[Pythia]] at the [[Sanctuary of Delphi]] and was told to found a city in North Africa. In 630 BCE he led settlers from Thera to Libya and founded Cyrene, which grew into the first and largest of the five colonial cities of [[Cyrenaica]]. Battos reigned as king, and a [[Tomb of Battos|tomb]] was raised for him in the city. Kings ruled for two centuries, until a rebellion ended the monarchy and the aristocracy took over.\n\nIn the 4th century BCE, the philosopher [[Aristippos]], a pupil of [[Sokrates]], founded the Cyrenaic school there, and the city earned the nickname \"[[Athens]] of [[Africa]]\". During the 3rd century BCE it came under the [[Ptolemaic Kingdom]], governed from [[Alexandria]]. The Ptolemies bequeathed Cyrenaica to [[Rome]]."
+    },
+    {
+      "heading": "Wealth under Rome",
+      "media": [
+        "Discovery Tour: Ancient Egypt",
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Under Roman influence Cyrene became an economic power on the [[Mediterranean Sea]]. Its medical school rivaled every Greek institute except the one on [[Kos]], and mathematicians, astronomers and geographers were born or taught there. The Romans built temples to their own gods, among them [[Temple of Zeus, Cyrene|Zeus]], [[Apollonion of Cyrene|Apollo]] and [[Cyrene (mythology)|Cyrene]], and raised fountains in honor of the city's namesake.\n\nThe trade that made the city prosper was in [[silphium]] and [[Poppy|poppies]], from which opium oil was also pressed. Silphium was thought a gift of the gods and sold at high prices, but demand, over-exploitation and a changing climate drove the plant to extinction. In the 1st century BCE Cyrene also had one of the two [[Cyrene Gladiator Arena|gladiator arenas]] of Ptolemaic Egypt, the other being at [[Krokodilopolis]]."
+    },
+    {
+      "heading": "Flavius Metellus and the Apple",
+      "media": [
+        "Assassin's Creed: Origins",
+        "The Curse of the Pharaohs"
+      ],
+      "body": "From at least 49 BCE the city was governed by [[Flavius Metellus]], a leader of the [[Order of the Ancients]]. In 47 BCE the [[Medjay]] [[Bayek]] of [[Siwa]] came to hunt him, because Flavius held an [[Apple of Eden 2|Apple of Eden]]. Bayek had met the healer [[Praxilla (Cyrenean)|Praxilla]] at a farm south of the city, and her friend [[Diocles]] sent him to the [[Roman Akropolis]], the fort where Flavius lived. ||@Assassin's Creed: Origins: Bayek slipped inside, confronted Flavius, killed him and took the Apple||.\n\nDiocles then met Bayek in the [[Agora of Cyrene|Agora]] and told him of [[Leander (Cyrenean)|Leander]], a corrupt magistrate who had worked with Flavius. Diocles asked Bayek to find his friend [[Simonides]], who had gone to an event at Leander's [[Leander's Villa|villa]] and not come back, and was likely drinking in a tavern."
+    },
+    {
+      "heading": "Decline and abandonment",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "body": "A Jewish revolt of 115 to 117 CE (the Kitos War) badly damaged the city, and it was not rebuilt for some years. Repeated fighting, poor management of the silphium crop and earthquakes wore it down further, and by 365 CE it was completely abandoned."
+    }
+  ],
+  "moments": [
+    {
+      "year": -630,
+      "label": "630 BCE",
+      "text": "Battos I leads settlers from Thera to Libya and founds Cyrene.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "refs": [
+        "Battos Aristottle",
+        "Thera"
+      ]
+    },
+    {
+      "year": -600,
+      "label": "600 BCE",
+      "text": "Battos I dies after reigning as king; a tomb is later built for him in the city.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "refs": [
+        "Battos Aristottle",
+        "Tomb of Battos"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Discovery Tour: Ancient Egypt"
+    },
+    {
+      "year": -96,
+      "label": "96 BCE",
+      "text": "The Ptolemies bequeath Cyrenaica to Rome, and Cyrene becomes Roman territory.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "refs": [
+        "Ptolemaic Kingdom",
+        "Rome"
+      ]
+    },
+    {
+      "year": -49,
+      "label": "By 49 BCE",
+      "text": "Flavius Metellus, a leader of the Order of the Ancients, is governing Cyrene.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Flavius Metellus",
+        "Order of the Ancients"
+      ],
+      "circa": true
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Bayek of Siwa arrives in Cyrene to hunt Flavius, who holds an Apple of Eden. ||@Assassin's Creed: Origins: Bayek kills Flavius in the Roman Akropolis and takes the Apple||.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Roman Akropolis",
+      "refs": [
+        "Bayek",
+        "Flavius Metellus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": 115,
+      "label": "115 to 117 CE",
+      "text": "A revolt in the Jewish quarter greatly damages Cyrene.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ]
+    },
+    {
+      "year": 365,
+      "label": "By 365 CE",
+      "text": "Cyrene is completely abandoned.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Cyrenaica",
+      "kind": "located-in",
+      "label": "region",
+      "note": "Cyrene was the first and largest of its five Greek cities."
+    },
+    {
+      "to": "Battos Aristottle",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "He led the settlers from Thera in 630 BCE."
+    },
+    {
+      "to": "Ptolemaic Kingdom",
+      "kind": "part-of",
+      "label": "ruling kingdom",
+      "note": "Cyrene was Ptolemaic territory until 96 BCE."
+    },
+    {
+      "to": "Roman Republic",
+      "kind": "part-of",
+      "label": "ruling state",
+      "note": "Cyrene became Roman territory in 96 BCE."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Bayek hunts Flavius Metellus in the city and takes the Apple of Eden from him."
+    },
+    {
+      "media": "The Curse of the Pharaohs",
+      "role": "mentioned"
+    },
+    {
+      "media": "Discovery Tour: Ancient Egypt",
+      "role": "setting",
+      "note": "Guided tours cover the founding of Cyrene, its monuments and its exports."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "*Assassin's Creed: Origins* places Cyrene much nearer to Alexandria than it was. The real city lay almost 500 miles to the west, near the modern Libyan village of Shahhat.",
+      "kind": "history"
+    },
+    {
+      "text": "The Roman soldiers in the artwork wear equipment typical of the mid 1st century CE, which is out of period, and the gatehouses of the city walls look more like triumphal arches than gatehouses.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cyrene",
+      "url": "https://assassinscreed.fandom.com/wiki/Cyrene",
+      "site": "acwiki"
+    }
+  ]
+}

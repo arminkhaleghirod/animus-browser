@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 89,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "baptiste-s-acolytes",
+      "title": "Baptiste's Acolytes",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ba/baptiste-s-acolytes.wiki",
+      "source_chars": 2276,
+      "wikipedia": null,
+      "output": "data/entities/faction/baptiste-s-acolytes.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Followers of Baptiste's Mackandal cult, hunted in the bayou"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-of-france",
+      "title": "Kingdom of France",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ki/kingdom-of-france.wiki",
+      "source_chars": 2274,
+      "wikipedia": null,
+      "output": "data/entities/faction/kingdom-of-france.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "French backing for Cesare's army, via General Octavian."
+        }
+      ]
+    },
+    {
+      "id": "loyalists",
+      "title": "Loyalists",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/lo/loyalists.wiki",
+      "source_chars": 2133,
+      "wikipedia": null,
+      "output": "data/entities/faction/loyalists.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Loyalist soldiers on the New York frontier, Davidson's side"
+        }
+      ]
+    },
+    {
+      "id": "tahirids",
+      "title": "Tahirids",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ta/tahirids.wiki",
+      "source_chars": 1752,
+      "wikipedia": null,
+      "output": "data/entities/faction/tahirids.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Governing dynasty whose protection of Alamut the Order bargains away."
+        }
+      ]
+    }
+  ]
+}

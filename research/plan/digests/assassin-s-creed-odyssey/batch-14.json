@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 14,
+  "of": 61,
+  "group": "chain 3 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/14.md",
+  "pages": [
+    {
+      "title": "Monger Down",
+      "slug": "monger-down",
+      "path": "research/cache/acwiki/text/mo/monger-down.wiki",
+      "date": "431 BCE – 429 BCE",
+      "location": "Korinth, Korinthia, Greece",
+      "source": "Kassandra",
+      "length": 13547
+    },
+    {
+      "title": "Abandoned By the Gods",
+      "slug": "abandoned-by-the-gods",
+      "path": "research/cache/acwiki/text/ab/abandoned-by-the-gods.wiki",
+      "date": "Autumn 429 BCE",
+      "location": "Athens, Attika, Greece",
+      "source": "Kassandra",
+      "length": 13033
+    },
+    {
+      "title": "And the Streets Run Red",
+      "slug": "and-the-streets-run-red",
+      "path": "research/cache/acwiki/text/an/and-the-streets-run-red.wiki",
+      "date": "Autumn 429 BCE",
+      "location": "Athens, Attika, Greece",
+      "source": "Kassandra",
+      "length": 4353
+    },
+    {
+      "title": "Athens's Last Hope",
+      "slug": "athens-s-last-hope",
+      "path": "research/cache/acwiki/text/at/athens-s-last-hope.wiki",
+      "date": "Autumn 429 BCE",
+      "location": "Athens, Greece",
+      "source": "Kassandra",
+      "length": 11715
+    },
+    {
+      "title": "A Mother's Prayers",
+      "slug": "a-mother-s-prayers",
+      "path": "research/cache/acwiki/text/a-/a-mother-s-prayers.wiki",
+      "date": "429 BCE",
+      "location": "Naxos Island, Greece",
+      "source": "Kassandra",
+      "length": 12039
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "al-hasan-ibn-musa",
+  "type": "character",
+  "wiki_title": "Al-Hasan ibn Musa",
+  "name": "Al-Hasan ibn Musa",
+  "aliases": [
+    "Al-Ḥasan ibn Mūsā ibn Shākir"
+  ],
+  "tagline": "Persian scholar of the Banu Musa brothers who served the Hidden Ones as an engineer in Baghdad",
+  "summary": "Al-Hasan ibn Musa was a ninth-century Persian scholar of astronomy, mathematics and technology. With his brothers Abu Jafar and Ahmad he served the Abbasid court, and he later joined the Hidden Ones of Alamut and supplied their members with tools.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 800,
+    "end": 899,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "born": {
+      "year": 800,
+      "circa": true,
+      "label": "Early 9th century"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Persian",
+    "occupations": [
+      "scholar",
+      "mathematician",
+      "astronomer",
+      "inventor",
+      "engineer",
+      "architect"
+    ],
+    "affiliations": [
+      {
+        "group": "Abbasid Caliphate"
+      },
+      {
+        "group": "Hidden Ones of Alamut"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "A scholar of the Abbasid court",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Al-Hasan's father, Mūsā ibn Shākir, was a celebrated astronomer and the governor of Khurasan, and Al-Hasan was born in the early ninth century. The family's standing paid for an elite education for him and his brothers [[Abu Jafar Muhammad ibn Musa|Abu Jafar]] and [[Ahmad ibn Musa|Ahmad]]. All three later worked at the [[Abbasid Caliphate|Abbasid]] court as mathematicians, inventors and scholars, and [[Tabid Al-Nubi]] says they became close to the caliph [[Al-Mutawakkil]].\n\nAround 830 the brothers took part in [[Muhammad ibn Musa al-Khwarizmi]]'s calculation of the circumference of the Earth. They funded trips to the [[Byzantine Empire]] to buy manuscripts and published twenty books, of which the [[Book of Ingenious Devices]] was the most important. The caliph's friendship also secured them well-paid posts as architects and city planners overseeing canal construction.\n\nThe brothers came to loathe the Caliphate, for reasons they refused to give, and joined the [[Hidden Ones of Alamut]] to oppose the corruption and injustice overrunning [[Baghdad]]."
+    },
+    {
+      "heading": "Engineer to the Hidden Ones",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In 862 Al-Hasan met [[Basim Ibn Ishaq]], a new recruit, who now and then mistook him for one of his brothers, since the three looked identical. Al-Hasan forged Basim's [[Hidden Blade]] and gave it to him before the induction ceremony. Basim remarked that he was calmer than he had expected to be, and Al-Hasan told him that was the result of hard work and of leaving nothing to chance.\n\nLater he left [[Alamut]] with his brothers for Baghdad and settled in one of the Hidden Ones' bureaus there. He supplied the brotherhood's members, Basim among them, with tools for their missions and upgraded their equipment from the materials they brought him.\n\nOf the three, only Al-Hasan took a strong interest in spirituality alongside science, and he prized the traditions and ideals of the Hidden Ones. He considered induction into the brotherhood a great honor. The brothers bickered, but working together they produced marvels."
+    }
+  ],
+  "moments": [
+    {
+      "year": 800,
+      "circa": true,
+      "label": "Early 9th century",
+      "text": "Born to Mūsā ibn Shākir, astronomer and governor of Khurasan, in the Abbasid Caliphate.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "year": 830,
+      "circa": true,
+      "label": "c. 830",
+      "text": "The Banu Musa brothers take part in al-Khwarizmi's calculation of the Earth's circumference.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Muhammad ibn Musa al-Khwarizmi"
+      ]
+    },
+    {
+      "year": 862,
+      "circa": true,
+      "label": "c. 862",
+      "text": "Meets Basim Ibn Ishaq and gives him the Hidden Blade he made before Basim's induction.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Alamut",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Hidden Blade"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abu Jafar Muhammad ibn Musa",
+      "kind": "sibling-of",
+      "label": "brother"
+    },
+    {
+      "to": "Ahmad ibn Musa",
+      "kind": "sibling-of",
+      "label": "brother"
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "served",
+      "label": "Hidden One he equipped",
+      "note": "Al-Hasan made Basim's Hidden Blade and later upgraded his gear in Baghdad."
+    },
+    {
+      "to": "Al-Mutawakkil",
+      "kind": "friend-of",
+      "label": "caliph",
+      "note": "Tabid Al-Nubi says the brothers became close to the caliph."
+    },
+    {
+      "to": "Muhammad ibn Musa al-Khwarizmi",
+      "kind": "ally-of",
+      "label": "fellow scholar",
+      "note": "The brothers took part in his calculation of the Earth's circumference."
+    },
+    {
+      "to": "Hidden Ones of Alamut",
+      "kind": "member-of",
+      "label": "Alamut Brotherhood"
+    },
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "served",
+      "label": "court scholar",
+      "note": "He served the court before turning against the Caliphate."
+    },
+    {
+      "to": "Baghdad",
+      "kind": "based-in",
+      "label": "Hidden Ones' bureau"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "supporting",
+      "note": "Upgrades Basim's equipment; found at the Karkh and Sharqiyah bureaus."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Al-Hasan is a non-player character who upgrades Basim's equipment, as his brothers do. Abu Jafar and Ahmad stay at fixed locations, while Al-Hasan can be found at both the Karkh and Sharqiyah bureaus."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Al-Hasan ibn Musa",
+      "url": "https://assassinscreed.fandom.com/wiki/Al-Hasan_ibn_Musa",
+      "site": "acwiki"
+    }
+  ]
+}

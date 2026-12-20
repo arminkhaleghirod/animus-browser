@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 60,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "pythia-431-bce",
+      "title": "Pythia (431 BCE)",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/py/pythia-431-bce.wiki",
+      "source_chars": 3128,
+      "wikipedia": null,
+      "output": "data/entities/character/pythia-431-bce.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Delphi priestess whose prophecy dooms baby Alexios"
+        }
+      ]
+    },
+    {
+      "id": "silanos",
+      "title": "Silanos",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/si/silanos.wiki",
+      "source_chars": 3116,
+      "wikipedia": null,
+      "output": "data/entities/character/silanos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Cultist ruler of Paros, killed by Kassandra"
+        }
+      ]
+    },
+    {
+      "id": "cassidy-finnegan",
+      "title": "Cassidy Finnegan",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ca/cassidy-finnegan.wiki",
+      "source_chars": 3098,
+      "wikipedia": null,
+      "output": "data/entities/character/cassidy-finnegan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "New York figure who gives Shay her late son's robes."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "fort-duquesne",
+  "type": "location",
+  "wiki_title": "Fort Duquesne",
+  "name": "Fort Duquesne",
+  "aliases": [
+    "Fort Du Quesne",
+    "Fort Pitt"
+  ],
+  "tagline": "Wooden frontier fort at the meeting of the Allegheny and Monongahela rivers, later Fort Pitt",
+  "summary": "Fort Duquesne was a fortified post on the American frontier in Pennsylvania, at the junction of the Allegheny and Monongahela rivers. The French held it from 1754, and the British renamed it Fort Pitt after taking it in 1758. The city of Pittsburgh grew on the site. It is a location in *Assassin's Creed III*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1754,
+    "label": "French and Indian War and Revolutionary frontier"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Pennsylvania",
+    "real_world": true,
+    "status": "rebuilt as Fort Pitt; the site became Pittsburgh"
+  },
+  "sections": [
+    {
+      "heading": "From Virginian outpost to French fort",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The point where the two rivers meet the Ohio River offered a water supply and surrounding forest for settlement and trade, and several Native American camps lay nearby. The [[British Empire|British]] and [[French Empire|French]] empires both took an interest in the region. France claimed the area because it lay within the Mississippi River's drainage basin, and began fortifying the river in several places. That started a territorial dispute with the colonies.\n\nOn 17 February 1754 the Virginians, on the orders of [[George Washington]], began building a post of their own. French Canadians attacked it on 18 April and took it. The site was renamed after the governor of New France, the Marquis Duquesne, and the [[French Army]] built it up on the model of Fort Frontenac in Ontario. Its low, swampy ground, ringed by higher land, was a disadvantage in battle."
+    },
+    {
+      "heading": "The Braddock Expedition and the fall of the French fort",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Washington's first attempt to retake the area, at the start of the [[French and Indian War]], began with the building of Fort Necessity, which the French also captured. General [[Edward Braddock]] then planned a second attack, the [[Braddock Expedition]], despite Washington's warnings. His soldiers gathered at [[Fort St-Mathieu]] and marched on the fort. ||On the way a plot by the Templar [[Haytham Kenway]] killed Braddock, and the troops surrendered to French ambushers||.\n\nIn 1758 a small attack led by James Grant ended in heavy losses. A few months later the Forbes Expedition forced the French to abandon the fort, and they burned it.\n\nAfter the war the fort was rebuilt on a similar plan and renamed Fort Pitt, and British soldiers held it well into the [[American Revolutionary War]]. ||The Assassin [[Ratonhnhaké:ton]] later infiltrated it and gave it to the [[Continental Army]], at a later point||. When the war ended the area grew into Pittsburgh, and a monument to the fort is set into the ground of downtown Pittsburgh, where it stood."
+    },
+    {
+      "heading": "Layout",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The fort stood on marshland and varied in height, bordered by hills, rock formations, large trees and streams. The walls were all timber, cut to follow the uneven ground, with extra wall sections inside against the hills. Supply trains used the main gate on the eastern road, and patrols used a secondary gate to the north. The trees allowed several more ways in from above, and seven watchtowers guarded against them: three above the main gate, two at the secondary entrance and two on the southern side. Three cannons and several soldiers faced the main road.\n\nInside stood three wooden lodges, a gunpowder store, a small farm and a livestock area, and a large stone headquarters crowned the hill."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1754,
+      "month": 2,
+      "day": 17,
+      "label": "17 February 1754",
+      "text": "The Virginians begin building a post at the river junction on the orders of George Washington.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "George Washington"
+      ]
+    },
+    {
+      "year": 1754,
+      "month": 4,
+      "day": 18,
+      "label": "18 April 1754",
+      "text": "French Canadians capture the Virginian post, which is renamed Fort Duquesne after the Marquis Duquesne.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "French Army"
+      ]
+    },
+    {
+      "year": 1755,
+      "label": "1755",
+      "text": "||The Braddock Expedition against the fort collapses when Haytham Kenway ambushes and kills General Edward Braddock.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Haytham Kenway",
+        "Edward Braddock",
+        "Braddock Expedition"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1758,
+      "label": "1758",
+      "text": "A small attack led by James Grant on the fort ends in heavy losses.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 1758,
+      "label": "1758, a few months later",
+      "text": "The Forbes Expedition leads the French to abandon Fort Duquesne and burn it. After the war the British rebuild it as Fort Pitt.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Pennsylvania",
+      "kind": "located-in",
+      "label": "state"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "setting",
+      "note": "Haytham ambushes Braddock during the expedition against the fort, and Ratonhnhaké:ton later infiltrates it for the Continental Army."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Mentioned indirectly in a database entry."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The fort is called Fort Duquesne throughout the game, even after it becomes Fort Pitt, and its layout stays as it was in the French and Indian War.",
+      "kind": "continuity"
+    },
+    {
+      "text": "The only French soldiers in the game are at this location when Haytham visits it. Their voice lines are the same as the Continental Army's, and their models are partly color swaps. British patrols lured to the fort do not fight them and join together against the player.",
+      "kind": "development"
+    },
+    {
+      "text": "The layout of the in-game fort bears no resemblance to the real one.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fort Duquesne",
+      "url": "https://assassinscreed.fandom.com/wiki/Fort_Duquesne",
+      "site": "acwiki"
+    }
+  ]
+}

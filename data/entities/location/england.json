@@ -1,0 +1,271 @@
+{
+  "id": "england",
+  "type": "location",
+  "wiki_title": "England",
+  "name": "England",
+  "aliases": [],
+  "tagline": "Constituent country of the United Kingdom, on the island of Great Britain",
+  "summary": "England is a constituent country of the United Kingdom, east of Wales and south of Scotland on the island of Great Britain. Its capital is London, in the southeast. The country is a setting across many games, novels, comics and other releases of the series.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 455,
+    "end": 1801,
+    "label": "From the Heptarchy to the Kingdom of Great Britain"
+  },
+  "facts": {
+    "kind": "country",
+    "parent": "United Kingdom",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The country",
+      "body": "England lies on the island of [[Great Britain]], east of [[Wales]] and south of [[Scotland]]. [[London]], the capital of the [[United Kingdom]], is in the southeast. The people are English, the language is English and the religion is [[Christianity]]. Other major cities are [[York]] and [[Winchester]], and [[Stonehenge]] is its major landmark. It has a [[British Brotherhood of Assassins|British Brotherhood]] of Assassins and a [[British Rite of the Templar Order|British Rite]] of Templars, and its major conflicts include the [[English Civil War]], [[World War I]] and [[World War II]]."
+    },
+    {
+      "heading": "From the Heptarchy to the Kingdom of England",
+      "body": "Before the Kingdom of England, the land was divided among the seven kingdoms of the [[Heptarchy]]: [[Kent]], [[Sussex]], [[East Anglia]], [[Wessex]], [[Essex]], [[Mercia]] and [[Northumbria]]. The [[Kingdom of England]] followed from 927 to 1707, and the Kingdom of Great Britain from 1707 to 1801."
+    }
+  ],
+  "moments": [
+    {
+      "year": 455,
+      "circa": true,
+      "label": "c. 455",
+      "text": "The Kingdom of Kent begins; it lasts until 871.",
+      "refs": [
+        "Kent"
+      ]
+    },
+    {
+      "year": 477,
+      "circa": true,
+      "label": "c. 477",
+      "text": "The Kingdom of Sussex begins; it lasts until 860.",
+      "refs": [
+        "Sussex"
+      ]
+    },
+    {
+      "year": 519,
+      "label": "519",
+      "text": "The Kingdom of Wessex begins; it lasts until 927.",
+      "refs": [
+        "Wessex"
+      ]
+    },
+    {
+      "year": 527,
+      "label": "527",
+      "text": "The Kingdoms of Essex and Mercia begin. Essex lasts until 825 and Mercia until 918.",
+      "refs": [
+        "Essex",
+        "Mercia"
+      ]
+    },
+    {
+      "year": 550,
+      "circa": true,
+      "label": "6th century",
+      "text": "The Kingdom of East Anglia begins; it lasts until 918.",
+      "refs": [
+        "East Anglia"
+      ]
+    },
+    {
+      "year": 654,
+      "label": "654",
+      "text": "The Kingdom of Northumbria begins; it lasts until 954.",
+      "refs": [
+        "Northumbria"
+      ]
+    },
+    {
+      "year": 927,
+      "label": "927",
+      "text": "The Kingdom of England begins; it lasts until 1707.",
+      "refs": [
+        "Kingdom of England"
+      ]
+    },
+    {
+      "year": 1707,
+      "label": "1707",
+      "text": "The Kingdom of Great Britain begins; it lasts until 1801."
+    }
+  ],
+  "relations": [
+    {
+      "to": "United Kingdom",
+      "kind": "located-in",
+      "label": "current state",
+      "note": "England is a constituent country of the United Kingdom."
+    },
+    {
+      "to": "Great Britain",
+      "kind": "located-in",
+      "label": "island"
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "based-in",
+      "label": "Assassin branch"
+    },
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "based-in",
+      "label": "Templar branch"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Unity (novel)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting"
+    },
+    {
+      "media": "The Darwin and Dickens Conspiracy",
+      "role": "setting"
+    },
+    {
+      "media": "Jack the Ripper (DLC)",
+      "role": "setting"
+    },
+    {
+      "media": "The Last Maharaja",
+      "role": "setting"
+    },
+    {
+      "media": "The Dreadful Crimes",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed (film)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: The Official Movie Novelization",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Gold",
+      "role": "setting"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting"
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "setting"
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla (webcomic)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Blood Brothers",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – The Hidden Codex",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Highlands Children",
+      "role": "setting"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Sword of the White Horse",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Escape Room Puzzle Book",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "setting"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "England",
+      "url": "https://assassinscreed.fandom.com/wiki/England",
+      "site": "acwiki"
+    }
+  ]
+}

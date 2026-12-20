@@ -1,0 +1,97 @@
+{
+  "game": "assassin-s-creed-rogue",
+  "title": "Assassin's Creed: Rogue",
+  "setting": {
+    "start": 1752,
+    "end": 1760,
+    "places": "Colonial New York and the Hudson River Valley, the North Atlantic and Arctic, Lisbon, Haiti and Versailles"
+  },
+  "characters": [
+    { "title": "Shay Cormac", "tier": "S", "role": "protagonist", "why": "Assassin-turned-Templar lead whose switch drives the whole story." },
+    { "title": "Achilles Davenport", "tier": "S", "role": "major", "why": "Colonial Assassin mentor whose Precursor-box mistake ignites the plot." },
+    { "title": "Haytham Kenway", "tier": "A", "role": "major", "why": "Templar Grand Master who inducts Shay and spares Achilles." },
+    { "title": "Liam O'Brien", "tier": "A", "role": "supporting", "why": "Shay's best friend; Shay blames him, then kills him in the Arctic." },
+    { "title": "Louis-Joseph Gaultier, Chevalier de la Vérendrye", "tier": "A", "role": "antagonist", "why": "Shoots Shay at the Davenport Homestead cliff, starting his flight." },
+    { "title": "Kesegowaase", "tier": "A", "role": "antagonist", "why": "Shay's former tutor, killed by Shay at Fort William Henry." },
+    { "title": "Hope Jensen", "tier": "A", "role": "antagonist", "why": "New York Assassin chief whom Shay kills, breaking the local network." },
+    { "title": "Benjamin Franklin", "tier": "A", "role": "supporting", "why": "Helps Shay locate the Lisbon Piece of Eden." },
+    { "title": "George Monro", "tier": "A", "role": "major", "why": "New York governor and Templar who recruits Shay after the rescue." },
+    { "title": "Adéwalé", "tier": "A", "role": "supporting", "why": "Former Jackdaw quartermaster and Shay's victim; Shay regrets it." },
+    { "title": "Charles Dorian", "tier": "A", "role": "supporting", "why": "French Assassin guarding the box at Versailles; Shay kills him." },
+    { "title": "Numbskull", "tier": "A", "role": "major", "why": "Abstergo analyst whose present-day files frame the entire story." },
+    { "title": "Melanie Lemay", "tier": "A", "role": "supporting", "why": "Abstergo recruiter who sends the present-day player into Shay's memories." },
+    { "title": "Juhani Otso Berg", "tier": "A", "role": "supporting", "why": "Master Templar who directs the present-day memory upload." },
+    { "title": "Cassidy Finnegan", "tier": "B", "role": "supporting", "why": "New York figure who gives Shay her late son's robes." },
+    { "title": "Barry Finnegan", "tier": "B", "role": "supporting", "why": "Cassidy's husband, a New York figure in Shay's early city arc." },
+    { "title": "Violet da Costa", "tier": "B", "role": "supporting", "why": "Credited cast member quoted in the game's Assassin-Templar dialogue." },
+    { "title": "George Washington", "tier": "B", "role": "supporting", "why": "Credited Kenway-saga figure appearing in the colonial campaign." },
+    { "title": "William Johnson", "tier": "B", "role": "supporting", "why": "Credited Kenway-saga figure from the colonial frontier." },
+    { "title": "Christopher Gist", "tier": "B", "role": "supporting", "why": "Credited frontier figure from the River Valley campaign." },
+    { "title": "Jack Weeks", "tier": "B", "role": "supporting", "why": "Credited cast member tied to the Colonial and naval story." },
+    { "title": "James Wardrop", "tier": "B", "role": "supporting", "why": "Credited cast member tied to the colonial military story." },
+    { "title": "Samuel Smith", "tier": "B", "role": "supporting", "why": "Credited cast member tied to the New York story." }
+  ],
+  "locations": [
+    { "title": "New York City", "tier": "A", "why": "Shay's base after the rescue; Monro's city and the rebuild." },
+    { "title": "River Valley", "tier": "A", "why": "Hudson River Valley, main land region of the game." },
+    { "title": "Lisbon", "tier": "A", "why": "Site of the Piece of Eden and the 1755 earthquake." },
+    { "title": "Haiti", "tier": "A", "why": "Origin of the Precursor box and the 1751 earthquake." },
+    { "title": "Davenport Homestead", "tier": "A", "why": "Colonial Assassin base where Shay's flight begins." },
+    { "title": "Palace of Versailles", "tier": "A", "why": "Where Shay finds and takes the box from Dorian." },
+    { "title": "Arctic Temple", "tier": "A", "why": "Arctic Precursor temple where Liam dies and the Piece is destroyed." },
+    { "title": "Seismic Temple", "tier": "A", "why": "Underground Lisbon temple where the earthquake is triggered." },
+    { "title": "Atlantic Ocean", "tier": "B", "why": "North Atlantic naval theatre of the main missions." },
+    { "title": "Arctic Ocean", "tier": "B", "why": "Icy final region where the Arctic temple lies." },
+    { "title": "North America", "tier": "B", "why": "Colonial setting of the central campaign." },
+    { "title": "Ireland", "tier": "B", "why": "Shay's Irish heritage and upbringing." },
+    { "title": "Port-au-Prince", "tier": "B", "why": "Haitian city hit by the 1751 earthquake." }
+  ],
+  "factions": [
+    { "title": "Assassins", "tier": "A", "why": "Core order Shay betrays and is hunted by." },
+    { "title": "American Brotherhood of Assassins", "tier": "A", "why": "Colonial Brotherhood Shay serves before switching sides." },
+    { "title": "American Rite of the Templar Order", "tier": "A", "why": "Colonial Templar Rite that inducts Shay." },
+    { "title": "British Army", "tier": "A", "why": "Army Shay fights for in the early campaigns." },
+    { "title": "Parisian Brotherhood of Assassins", "tier": "B", "why": "French Assassins guarding the Precursor box." },
+    { "title": "Royal Navy", "tier": "B", "why": "Naval force whose strength frames the Seven Years' War." },
+    { "title": "Abstergo Entertainment", "tier": "B", "why": "Present-day Abstergo front running the memory analysis." },
+    { "title": "Gang", "tier": "B", "why": "New York criminal gangs Shay drives out." },
+    { "title": "French Army", "tier": "B", "why": "Enemy forces across the colonial campaign." },
+    { "title": "West Indies Brotherhood of Assassins", "tier": "B", "why": "Caribbean Assassins who lost the box after the Haiti quake." }
+  ],
+  "artifacts": [
+    { "title": "Apples of Eden", "tier": "A", "why": "Pieces of Eden the Assassins seek and Shay believes are structures." },
+    { "title": "Precursor box", "tier": "A", "why": "Wooden box that reveals the locations of Pieces of Eden." }
+  ],
+  "events": [
+    { "title": "Seven Years' War", "tier": "A", "why": "Historical war framing the entire campaign." },
+    { "title": "1751 Port-au-Prince earthquake", "tier": "A", "why": "Haiti quake that the box is tied to." },
+    { "title": "1755 Lisbon earthquake", "tier": "A", "why": "Quake Shay triggers by taking the Piece in Lisbon." },
+    { "title": "Great Purge (1757-1763)", "tier": "A", "why": "Templar purge that destroys the Colonial Brotherhood." },
+    { "title": "Siege of Fort William Henry", "tier": "B", "why": "Battle where Shay kills Kesegowaase and Monro dies." },
+    { "title": "Sigma Team", "tier": "B", "why": "Templar research team Juhani Otso Berg belongs to." },
+    { "title": "American Revolution", "tier": "B", "why": "Ending revolution that Cormac says ended Templar influence." }
+  ],
+  "concepts": [
+    { "title": "Voynich manuscript", "tier": "A", "why": "Manuscript needed to interpret the Precursor box." },
+    { "title": "Renovation", "tier": "A", "why": "Monro's rebuilding plan that draws Shay into the Templars." },
+    { "title": "Isu script", "tier": "B", "why": "Precursor script the Templar cell is deciphering." }
+  ],
+  "modern_day": {
+    "extent": "framing",
+    "playable": false,
+    "lead": "Numbskull",
+    "characters": ["Numbskull", "Melanie Lemay", "Juhani Otso Berg"],
+    "note": "The 2014 present-day frame runs through Numbskull's files and the Abstergo interface, with Lemay recruiting and Berg narrating. The ending offers Numbskull a choice to join the Templars or die."
+  },
+  "expansions": [],
+  "threads": [
+    { "idea": "The Precursor box is stolen from the Caribbean Assassins after the Haiti earthquake, linking Black Flag-era events to Rogue.", "titles": ["Precursor box", "1751 Port-au-Prince earthquake", "West Indies Brotherhood of Assassins"] },
+    { "idea": "Adéwalé's Black Flag history and Haytham Kenway's Assassin's Creed III role both carry into Rogue's Kenway-saga cast.", "titles": ["Adéwalé", "Haytham Kenway"] },
+    { "idea": "Charles Dorian, guarding the box at Versailles, is the father of Arno Dorian, who appears in Assassin's Creed: Unity.", "titles": ["Charles Dorian", "Arno Dorian", "Palace of Versailles"] },
+    { "idea": "Achilles Davenport's mentorship of Ah Tabai was developed alongside Assassin's Creed III's production team, tying Rogue to AC III.", "titles": ["Achilles Davenport", "Ah Tabai"] },
+    { "idea": "Juhani Otso Berg's Sigma Team background continues into the Assassin's Creed: Reflections comic miniseries.", "titles": ["Juhani Otso Berg", "Sigma Team"] },
+    { "idea": "Benjamin Franklin, George Washington and William Johnson return from Assassin's Creed III's Kenway saga.", "titles": ["Benjamin Franklin", "George Washington", "William Johnson"] },
+    { "idea": "Pieces of Eden located through the Precursor box lead Achilles to the Arctic temple, where the Piece is destroyed.", "titles": ["Apples of Eden", "Arctic Temple", "Seismic Temple"] },
+    { "idea": "Edward Kenway and Ratonhnhaké:ton appear only in Numbskull's present-day files, linking Rogue to the wider Kenway and Assassin's Creed III lines.", "titles": ["Edward Kenway", "Ratonhnhaké:ton", "Numbskull"] }
+  ]
+}

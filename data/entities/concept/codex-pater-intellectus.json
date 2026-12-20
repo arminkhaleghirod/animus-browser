@@ -1,0 +1,129 @@
+{
+  "id": "codex-pater-intellectus",
+  "type": "concept",
+  "wiki_title": "Codex Pater Intellectus",
+  "name": "Codex Pater Intellectus",
+  "aliases": [
+    "Codex of the Father of Understanding"
+  ],
+  "tagline": "Jacques de Molay's codex on the Isu and the Templars, hidden beneath the Paris Temple",
+  "summary": "The Codex Pater Intellectus (English: Codex of the Father of Understanding) was written by the Templar Grand Master and Sage Jacques de Molay. It set down his knowledge of the Isu and his personal thoughts on the Templars, and it was kept with a Sword of Eden in the vault under the Paris Temple.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1307,
+    "end": 1700,
+    "label": "1307 and four centuries after"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Hidden beneath the Temple",
+      "body": "In 1307 forces of King [[Philip IV of France|Philip the Fair]] attacked the Templars' [[Temple (Paris)|Temple]] in [[Paris]], in the [[Persecution of the Templars|assault]] the [[Assassins]] had orchestrated. [[Jacques de Molay]] ordered [[Jacques de Molay's advisor|his advisor]] to hide the codex and a [[Sword of Eden 1|Sword of Eden]] in the vault below. Entering the fortress, the advisor saw the [[Master Assassin]] [[Thomas de Carneillon]] steal both and chased him. After a short fight the advisor turned the Sword's power on the Assassin, took back the book and placed both objects in the vault as instructed. ||@Assassin's Creed: Unity: De Carneillon killed him as he left the vault.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "heading": "Germain finds it",
+      "body": "About four centuries later the silversmith and [[Sage]] [[François-Thomas Germain]], guided by visions of the [[Isu]], found the vault and what was hidden in it. Reading de Molay's codex, he felt a bond with the former Grand Master and resolved to reform the Templar Order on de Molay's vision.\n\nHis extremist views met skepticism from other Templars, and Grand Master [[François de la Serre]] exiled him. He still gathered like-minded followers. ||@Assassin's Creed: Unity: He arranged de la Serre's assassination and then the [[French Revolution]], which took [[France]]'s nobility's power and gave it to the growing middle class under the Templars' [[New World Order|wider plan]] for easier control of humanity.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1307,
+      "label": "1307",
+      "text": "During the attack on the Paris Temple, Jacques de Molay has his advisor hide the codex and a Sword of Eden in the vault beneath it. Thomas de Carneillon steals them, and the advisor retrieves them and returns them to the vault.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Temple (Paris)",
+      "refs": [
+        "Jacques de Molay",
+        "Jacques de Molay's advisor",
+        "Thomas de Carneillon",
+        "Sword of Eden 1"
+      ]
+    },
+    {
+      "year": 1307,
+      "label": "1307",
+      "text": "Thomas de Carneillon kills the advisor as he leaves the vault.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Temple (Paris)",
+      "refs": [
+        "Thomas de Carneillon",
+        "Jacques de Molay's advisor"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1700,
+      "circa": true,
+      "label": "About four centuries later",
+      "text": "François-Thomas Germain, guided by Isu visions, finds the vault and reads the codex.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Temple (Paris)",
+      "refs": [
+        "François-Thomas Germain"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Jacques de Molay",
+      "kind": "created-by",
+      "label": "author",
+      "note": "He wrote it as Grand Master and Sage."
+    },
+    {
+      "to": "François-Thomas Germain",
+      "kind": "owned-by",
+      "label": "finder",
+      "note": "He found the codex in the vault and built his reformed Templar movement on it."
+    },
+    {
+      "to": "Temple (Paris)",
+      "kind": "located-in",
+      "label": "hiding place",
+      "note": "It lay in the vault beneath the Temple."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "major",
+      "note": "Jacques de Molay's codex, hidden with the Sword in 1307."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Codex Pater Intellectus is an incorrect Latin form for Codex of the Father of Understanding. The correct form would be Codex Patris Intellectus.",
+      "kind": "development"
+    },
+    {
+      "text": "The book's interior pages use f.3v and f.4r of Ms. Codex 1264, a 16th-century German astrological treatise also called Seals of the Planets. They describe the planet Mercury and give sigils and a magic square thought to help summon its powers.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Codex Pater Intellectus",
+      "url": "https://assassinscreed.fandom.com/wiki/Codex_Pater_Intellectus",
+      "site": "acwiki"
+    },
+    {
+      "title": "OPenn: Ms. Codex 1264, Seals of the planets",
+      "url": "https://openn.library.upenn.edu/Data/0002/html/mscodex1264.html",
+      "site": "other"
+    }
+  ]
+}

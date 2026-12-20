@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 62,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "jacques-de-molay-s-advisor",
+      "title": "Jacques de Molay's advisor",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/jacques-de-molay-s-advisor.wiki",
+      "source_chars": 2806,
+      "wikipedia": null,
+      "output": "data/entities/character/jacques-de-molay-s-advisor.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Hides the Sword and Codex in the 1307 prologue."
+        }
+      ]
+    },
+    {
+      "id": "harkhuf",
+      "title": "Harkhuf",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ha/harkhuf.wiki",
+      "source_chars": 2551,
+      "wikipedia": null,
+      "output": "data/entities/character/harkhuf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Apollodorus' informant in Sais who points Bayek to the Scarab."
+        }
+      ]
+    },
+    {
+      "id": "actaeon",
+      "title": "Actaeon",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ac/actaeon.wiki",
+      "source_chars": 2538,
+      "wikipedia": null,
+      "output": "data/entities/character/actaeon.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "The Vulture, already killed by Aya before Bayek's hunt."
+        }
+      ]
+    }
+  ]
+}

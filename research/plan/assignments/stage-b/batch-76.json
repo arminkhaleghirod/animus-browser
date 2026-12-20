@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-b",
+  "batch": 76,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "davenport-homestead",
+      "title": "Davenport Homestead",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/da/davenport-homestead.wiki",
+      "source_chars": 20504,
+      "wikipedia": null,
+      "output": "data/entities/location/davenport-homestead.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Achilles's manor where Connor trains and returns"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Colonial Assassin base where Shay's flight begins."
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "title": "Japan",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ja/japan.wiki",
+      "source_chars": 19252,
+      "wikipedia": null,
+      "output": "data/entities/location/japan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "The whole story unfolds across feudal Japan."
+        }
+      ]
+    },
+    {
+      "id": "new-orleans",
+      "title": "New Orleans",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ne/new-orleans.wiki",
+      "source_chars": 17519,
+      "wikipedia": null,
+      "output": "data/entities/location/new-orleans.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Main city where French, Spanish and Templar power collide"
+        }
+      ]
+    },
+    {
+      "id": "alexandria",
+      "title": "Alexandria",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/alexandria.wiki",
+      "source_chars": 17349,
+      "wikipedia": null,
+      "output": "data/entities/location/alexandria.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Ptolemaic capital; the siege and Ptolemy's downfall."
+        }
+      ]
+    }
+  ]
+}

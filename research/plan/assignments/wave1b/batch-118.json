@@ -1,0 +1,81 @@
+{
+  "assignment": "wave1b",
+  "batch": 118,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "order-of-the-ancients",
+      "title": "Order of the Ancients",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/or/order-of-the-ancients.wiki",
+      "source_chars": 95870,
+      "wikipedia": null,
+      "output": "data/entities/faction/order-of-the-ancients.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Masked antagonists who manipulate Ptolemy and Caesar."
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Isu-seeking antagonists manipulating the caliphate's politics."
+        }
+      ]
+    },
+    {
+      "id": "japanese-brotherhood-of-assassins",
+      "title": "Japanese Brotherhood of Assassins",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ja/japanese-brotherhood-of-assassins.wiki",
+      "source_chars": 40275,
+      "wikipedia": null,
+      "output": "data/entities/faction/japanese-brotherhood-of-assassins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Kakushiba ikki that Naoe and Yasuke rebuild."
+        }
+      ]
+    },
+    {
+      "id": "templars",
+      "title": "Templars",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/te/templars.wiki",
+      "source_chars": 31303,
+      "wikipedia": null,
+      "output": "data/entities/faction/templars.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Haytham's order, pursuing the medallion and the Temple"
+        }
+      ]
+    },
+    {
+      "id": "wessex",
+      "title": "Wessex",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/we/wessex.wiki",
+      "source_chars": 2369,
+      "wikipedia": null,
+      "output": "data/entities/faction/wessex.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Alfred's kingdom and the main English opposition to the Norse."
+        }
+      ]
+    }
+  ]
+}

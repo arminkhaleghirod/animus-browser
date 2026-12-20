@@ -1,0 +1,291 @@
+{
+  "id": "project-siren",
+  "type": "event",
+  "wiki_title": "Project Siren",
+  "name": "Project Siren",
+  "aliases": [],
+  "tagline": "Top-level Templar operation of 2012 aimed at an Apple of Eden and Desmond Miles",
+  "summary": "Project Siren was an operation of the Templar Inner Sanctum, run through Abstergo Industries in 2012. Its aim was to draw out of Desmond Miles what his ancestors had learned about an Apple of Eden. The Templars treated it as top secret, even from most of their own members.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 2012,
+    "end": 2023,
+    "label": "Abstergo's Animus Project"
+  },
+  "facts": {
+    "start": {
+      "year": 2012,
+      "label": "2012",
+      "place": "Rome"
+    },
+    "end": {
+      "year": 2012,
+      "month": 10,
+      "day": 10,
+      "label": "10 October 2012",
+      "place": "Rome"
+    },
+    "place": "Rome"
+  },
+  "sections": [
+    {
+      "heading": "The scheme",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed II",
+        "Assassin's Creed: Revelations"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood",
+      "body": "The Templar [[Inner Sanctum of the Templar Order|Inner Sanctum]] wanted more from [[Desmond Miles]] about an [[Apple of Eden 6|Apple of Eden]] that his ancestors had handled. [[Abstergo Industries]], the Templar front company, had abducted him for the [[Animus Project]], but its overseer [[Warren Vidic]] saw that Desmond would never cooperate willingly.\n\nIn 2012 Vidic was under growing pressure from the Templar [[Grand Master of the Templar Order|Grand Master]] and from Abstergo's CEO [[Alan Rikkin]] to show results. He and his assistant [[Lucy Stillman]] agreed that Desmond should leave the [[Animus Project laboratory|laboratory]] at Abstergo's Rome facility if his [[Genetic memory|genetic memories]] gave up their contents too slowly. Lucy would contact the Assassins [[Shaun Hastings]] and [[Rebecca Crane]], who would take him to their [[Rome hideout|hideout]]. Vidic told her to make the escape look convincing.\n\nBoth Templars expected Desmond to relax among Assassins and reach the memories Abstergo wanted more easily. Once the Assassins found the Apple, Lucy was to alert Vidic in secret, and the Templars would take it. They meant to use it to [[New World Order|impose peace]], powering their [[Eye-Abstergo]] satellite when it joined the global [[Akashic Satellite Plexus]]."
+    },
+    {
+      "heading": "The Colosseum",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed III",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Initiates"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood",
+      "body": "The [[Isu]] [[Juno]], who knew how dangerous Lucy was, ruined the plan. Desmond's [[Assassin cell]] reached the [[Colosseum Vault]] on 10 October, and Juno pushed Desmond to kill Lucy the moment he touched the Apple. She showed him a [[Calculations|vision]] of what would follow if he spared her: Lucy would hand the Apple to the Templars, the Eye-Abstergo launch would fail because of the [[Second Disaster]], and humanity would be wiped out. Desmond stopped resisting and stabbed Lucy with his [[Hidden Blade]].\n\nHe learned what Project Siren had been, and what Lucy intended, while reliving the memories of [[Clay Kaczmarek]] in the Animus' [[Black Room]]. He still felt remorse for killing her.\n\nWithout the Apple, Abstergo could not meet the Eye-Abstergo launch date of 21 December 2012, and the Templars dropped their plans."
+    },
+    {
+      "heading": "Inside the Order",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood",
+      "body": "The project stayed classified, yet the Master Templar [[Daniel Cross]] found out about it on 13 October. He phoned his Templar psychiatrist, Dr. [[Sung]], in a panic, and she could not make sense of what he was saying. Four days later, furious that the Assassins had slipped away again, he called Vidic. Vidic was startled that Cross knew the project at all. Cross explained that his new clearance as a member of the Inner Sanctum let him read the reports on the project's creation and on its recent collapse.\n\nTen years on, the documents were still closed to ordinary Templars. In 2023 the Templar [[Shimazu Sei]] told the Animus test subject [[Noa Kim]] about Desmond and Lucy's \"escape\" from Abstergo, apparently unaware of what it had really been."
+    }
+  ],
+  "moments": [
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Vidic and Lucy Stillman agree that Desmond should leave the Rome laboratory for the Assassins' hideout if his progress in the Animus is too slow.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Warren Vidic",
+        "Lucy Stillman",
+        "Desmond Miles"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "day": 10,
+      "label": "10 October 2012",
+      "text": "At the Colosseum Vault Desmond kills Lucy Stillman on the strength of a vision from Juno, and the plan to take the Apple collapses.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed III"
+      ],
+      "place": "Colosseum Vault",
+      "refs": [
+        "Desmond Miles",
+        "Lucy Stillman",
+        "Juno"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 2012",
+      "text": "Daniel Cross learns of the project and phones his psychiatrist, Dr. Sung, in a panic.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Daniel Cross",
+        "Sung"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "day": 17,
+      "label": "17 October 2012",
+      "text": "Cross calls Warren Vidic in a rage and reveals that he has read the project's reports with his Inner Sanctum clearance.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Daniel Cross",
+        "Warren Vidic"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "day": 21,
+      "label": "21 December 2012",
+      "text": "Date set for the launch of the Eye-Abstergo satellite, which the project was meant to power with the Apple; Abstergo misses it without the Apple.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Eye-Abstergo"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 2023,
+      "label": "2023",
+      "text": "Shimazu Sei recounts Desmond and Lucy's \"escape\" from Abstergo to Noa Kim, apparently unaware it was staged.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "refs": [
+        "Shimazu Sei",
+        "Noa Kim"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Inner Sanctum of the Templar Order",
+      "kind": "created-by",
+      "label": "authors of the plan",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Abstergo Industries",
+      "kind": "created-by",
+      "label": "front company that ran it",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Warren Vidic",
+      "kind": "participated-in",
+      "label": "overseer of the Animus Project",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Lucy Stillman",
+      "kind": "participated-in",
+      "label": "Vidic's assistant, sent to deliver Desmond",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Desmond Miles",
+      "kind": "participated-in",
+      "label": "target of the plan",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Shaun Hastings",
+      "kind": "participated-in",
+      "label": "Assassin Lucy was to contact",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Rebecca Crane",
+      "kind": "participated-in",
+      "label": "Assassin Lucy was to contact",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Juno",
+      "kind": "participated-in",
+      "label": "Isu who steered Desmond to end it",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Daniel Cross",
+      "kind": "participated-in",
+      "label": "Master Templar who learned of it afterwards",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Colosseum Vault",
+      "kind": "occurred-at",
+      "label": "where the plan collapsed",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Rome",
+      "kind": "occurred-at",
+      "label": "Abstergo facility and Assassin hideout",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "major",
+      "note": "First seen, without a name; identified retroactively."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "major",
+      "note": "The Lost Archive names it as Project Siren."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The name comes from the sirens of Greek mythology, who lured sailors onto rocks with their singing.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Project Siren",
+      "url": "https://assassinscreed.fandom.com/wiki/Project_Siren",
+      "site": "acwiki"
+    }
+  ]
+}

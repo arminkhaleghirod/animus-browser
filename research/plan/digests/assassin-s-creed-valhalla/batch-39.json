@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 39,
+  "of": 93,
+  "group": "chain 6 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/39.md",
+  "pages": [
+    {
+      "title": "A Fated Encounter",
+      "slug": "a-fated-encounter",
+      "path": "research/cache/acwiki/text/a-/a-fated-encounter.wiki",
+      "date": "c. 878",
+      "location": "Ravensthorpe, Ledecestrescire, MerciaIsle of Skye, Scotland",
+      "source": "Eivor Varinsdottir",
+      "length": 1550
+    },
+    {
+      "title": "A Distorted Dream",
+      "slug": "a-distorted-dream",
+      "path": "research/cache/acwiki/text/a-/a-distorted-dream.wiki",
+      "date": "",
+      "location": "Ravensthorpe, Ledecestrescire, Danish MerciaIsle of Skye",
+      "source": "Eivor Varinsdottir",
+      "length": 8063
+    },
+    {
+      "title": "Tossing and Turning",
+      "slug": "tossing-and-turning",
+      "path": "research/cache/acwiki/text/to/tossing-and-turning.wiki",
+      "date": "",
+      "location": "Isle of Skye",
+      "source": "Eivor Varinsdottir",
+      "length": 20279
+    },
+    {
+      "title": "Night and Day",
+      "slug": "night-and-day",
+      "path": "research/cache/acwiki/text/ni/night-and-day.wiki",
+      "date": "",
+      "location": "Isle of Skye",
+      "source": "Eivor Varinsdottir",
+      "length": 14482
+    },
+    {
+      "title": "Counting Sheep",
+      "slug": "counting-sheep",
+      "path": "research/cache/acwiki/text/co/counting-sheep.wiki",
+      "date": "",
+      "location": "Isle of Skye",
+      "source": "Eivor Varinsdottir",
+      "length": 10736
+    }
+  ]
+}

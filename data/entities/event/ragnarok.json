@@ -1,0 +1,248 @@
+{
+  "id": "ragnarok",
+  "type": "event",
+  "wiki_title": "Ragnarök",
+  "name": "Ragnarök",
+  "aliases": [
+    "Twilight of the Gods"
+  ],
+  "tagline": "Final battle of the Norse gods, fought at Asgard as the Great Catastrophe struck",
+  "summary": "Ragnarök is the battle that Norse myth places at the end of the gods. In the games it was a real fight in the Isu city of Asgard, between the Æsir and their einherjar and a host of Muspels, jötnar, the unworthy dead and Loki's children. It took place as the Great Catastrophe struck the Earth, and the Isu Odin's actions helped bring it about.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -75000,
+    "end": -75000,
+    "label": "Isu Era"
+  },
+  "facts": {
+    "start": {
+      "year": -75000,
+      "label": "75,000 BCE (2306 IE)",
+      "place": "Asgard"
+    },
+    "place": "Asgard",
+    "outcome": "||The Æsir and Vanir were wiped out, along with the forces that fought them.||"
+  },
+  "sections": [
+    {
+      "heading": "The myth and the memory of it",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Last Descendants – Fate of the Gods",
+        "Echoes of History"
+      ],
+      "body": "In [[Norse mythology]], Ragnarök is a battle prophesied in the *Völuspá*, a poem of the *Poetic Edda*. A seeress recites it to [[Odin]]. She foretells the deaths of ||@Assassin's Creed: Valhalla: Týr, Freyr, Heimdall and Loki||, a run of natural disasters, and the sinking of the world under water. The world then resurfaces fertile, and two human survivors, Líf and Lífþrasir, repopulate it. The Norse expected the battle to cost many of their gods their lives, ||@Assassin's Creed: Valhalla: Odin and [[Thor]] among them||.\n\nIn the games the myth is the human memory of a real event. After the [[Great Catastrophe]] people remembered Ragnarök as a cycle in which a cataclysm destroys the world so it can start again. Around 2016, [[Sebastian Monroe]] described the same idea as common to mythologies everywhere: a flood or a fire wipes the slate clean, and the survivors inherit a purified world. The part people forget, he said, is that the cycle then starts over."
+    },
+    {
+      "heading": "The battle at Asgard",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Dawn of Ragnarök",
+        "The Forgotten Saga",
+        "Echoes of History"
+      ],
+      "body": "Ragnarök was fought at [[Asgard]] during the [[Isu Era]], as the Great Catastrophe struck the [[Earth]]. It is dated to 75,000 BCE, which is 2306 in the Isu Era calendar. The [[Æsir]] and their [[einherjar]] stood against the [[Muspels]], the [[jötnar]], the souls of the unworthy dead, Loki, and his three children: [[Fenrir]], [[Jörmungandr]] and [[Hel]]. The [[Vanir]] are counted with the Æsir.\n\nOdin set much of it in motion. He stole the [[mead of poetry]] from the jötnar's custody, and ||@Dawn of Ragnarök: he killed the Muspel warlord [[Surtr]]||. Some of the Isu had predicted or been warned of the Great Catastrophe, and a number of them saw it as Ragnarök for their species. Fenrir's birth was taken as the sign that the cataclysm could no longer be avoided. His father Loki smuggled him into Asgard, afraid that the jötnar among whom the boy was born would kill him. The [[Nornir]] had warned Odin that Fenrir would play a part in Odin's own death at the onset of Ragnarök. Odin honored the blood bond he had sworn with Loki, which forbade him to harm the child. Loki still did not trust him, and the schemes of both men helped bring the disaster about.\n\n||@Assassin's Creed: Valhalla: The Æsir and Vanir were wiped out, Odin, Freyja, Týr, Thor, Heimdall, Sif, Freyr and Idun among them, and the jötnar fell with them. Fenrir and Jörmungandr are counted among the dead as well.|| ||@Dawn of Ragnarök: Loki and Surtr are dead, and so are the Muspels.|| ||@The Forgotten Saga: Hel's armies are also destroyed.||"
+    },
+    {
+      "heading": "The next cycle",
+      "media": [
+        "Assassin's Creed: Last Descendants – Fate of the Gods",
+        "Assassin's Creed III"
+      ],
+      "body": "||@Assassin's Creed III: In 2012 [[Desmond Miles]] averted the [[Second Disaster]].|| [[Isaiah]], a member of the [[Instruments of the First Will]] and a former [[Templars|Templar]], took this as an attempt to get around the end of the next Ragnarök cycle. Offended by this, he tried to use the [[Trident of Eden]] to destroy the world, intending to rule whatever followed. ||@Assassin's Creed: Last Descendants – Fate of the Gods: His plot was undone with help from [[Minerva]] around 2016, during the [[Ascendance Event]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -75000,
+      "label": "75,000 BCE (2306 IE)",
+      "text": "Ragnarök is fought at Asgard as the Great Catastrophe strikes the Earth. The Æsir and einherjar face the Muspels, the jötnar, the unworthy dead, Loki and his children.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Asgard",
+      "refs": [
+        "Great Catastrophe",
+        "Odin",
+        "Loki"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "||@Assassin's Creed III: Desmond Miles averts the Second Disaster, which Isaiah later reads as an attempt to evade the next Ragnarök cycle.||",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Last Descendants – Fate of the Gods"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Second Disaster",
+        "Isaiah"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 2016,
+      "circa": true,
+      "label": "c. 2016",
+      "text": "||Isaiah tries to use the Trident of Eden to destroy the world and rule what follows. His plot is undone with help from Minerva during the Ascendance Event.||",
+      "media": [
+        "Assassin's Creed: Last Descendants – Fate of the Gods"
+      ],
+      "refs": [
+        "Isaiah",
+        "Trident of Eden",
+        "Minerva",
+        "Ascendance Event"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Last Descendants – Fate of the Gods"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Human-Isu War",
+      "kind": "successor-of",
+      "label": "previous event"
+    },
+    {
+      "to": "Assassin-Templar War",
+      "kind": "predecessor-of",
+      "label": "next event"
+    },
+    {
+      "to": "Asgard",
+      "kind": "occurred-at",
+      "label": "city of the Æsir"
+    },
+    {
+      "to": "Odin",
+      "kind": "commanded-by",
+      "label": "leader of the Æsir"
+    },
+    {
+      "to": "Loki",
+      "kind": "commanded-by",
+      "label": "leader of the opposing host"
+    },
+    {
+      "to": "Hel",
+      "kind": "commanded-by",
+      "label": "commander of the army of the dead"
+    },
+    {
+      "to": "Surtr",
+      "kind": "commanded-by",
+      "label": "Muspel warlord"
+    },
+    {
+      "to": "Fenrir",
+      "kind": "participated-in",
+      "label": "son of Loki"
+    },
+    {
+      "to": "Jörmungandr",
+      "kind": "participated-in",
+      "label": "child of Loki"
+    },
+    {
+      "to": "Thor",
+      "kind": "participated-in",
+      "label": "Æsir warrior"
+    },
+    {
+      "to": "Freyja",
+      "kind": "participated-in",
+      "label": "Æsir warrior"
+    },
+    {
+      "to": "Týr",
+      "kind": "participated-in",
+      "label": "Æsir warrior"
+    },
+    {
+      "to": "Heimdall",
+      "kind": "participated-in",
+      "label": "Æsir warrior"
+    },
+    {
+      "to": "Sif",
+      "kind": "participated-in",
+      "label": "Æsir warrior"
+    },
+    {
+      "to": "Freyr",
+      "kind": "participated-in",
+      "label": "Vanir god on the Æsir side"
+    },
+    {
+      "to": "Idun",
+      "kind": "participated-in",
+      "label": "Æsir goddess"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Last Descendants – Fate of the Gods",
+      "role": "mentioned",
+      "note": "Sebastian Monroe discusses the cycle, and Isaiah's plot is framed by it."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major",
+      "note": "The battle itself, carried into the Norse plot."
+    },
+    {
+      "media": "The Way of the Berserker",
+      "role": "mentioned"
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "mentioned"
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "mentioned"
+    },
+    {
+      "media": "Mastery Challenge",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Forgotten Saga",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Last Chapter",
+      "role": "mentioned"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "cameo",
+      "note": "Shown in a painting."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Forgotten Myths",
+      "role": "mentioned"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Ragnarök",
+      "url": "https://assassinscreed.fandom.com/wiki/Ragnarök",
+      "site": "acwiki"
+    }
+  ]
+}

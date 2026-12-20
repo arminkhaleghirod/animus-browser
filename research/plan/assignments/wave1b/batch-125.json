@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 125,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "oda-clan",
+      "title": "Oda clan",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/od/oda-clan.wiki",
+      "source_chars": 1806,
+      "wikipedia": null,
+      "output": "data/entities/faction/oda-clan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Nobunaga's clan, which invades Iga and clashes with the Brotherhood."
+        }
+      ]
+    },
+    {
+      "id": "delian-league",
+      "title": "Delian League",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/de/delian-league.wiki",
+      "source_chars": 1657,
+      "wikipedia": null,
+      "output": "data/entities/faction/delian-league.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Athenian alliance Kassandra fights for in the early war"
+        }
+      ]
+    },
+    {
+      "id": "peloponnesian-league",
+      "title": "Peloponnesian League",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pe/peloponnesian-league.wiki",
+      "source_chars": 1459,
+      "wikipedia": null,
+      "output": "data/entities/faction/peloponnesian-league.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Spartan alliance Kassandra fights for in the early war"
+        }
+      ]
+    }
+  ]
+}

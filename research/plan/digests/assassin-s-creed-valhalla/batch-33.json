@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 33,
+  "of": 93,
+  "group": "chain 3 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/33.md",
+  "pages": [
+    {
+      "title": "Restless Dreams",
+      "slug": "restless-dreams",
+      "path": "research/cache/acwiki/text/re/restless-dreams.wiki",
+      "date": "",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 11668
+    },
+    {
+      "title": "The Rescue (Valhalla)",
+      "slug": "the-rescue-valhalla",
+      "path": "research/cache/acwiki/text/th/the-rescue-valhalla.wiki",
+      "date": "",
+      "location": "Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 11209
+    },
+    {
+      "title": "Gift to the God",
+      "slug": "gift-to-the-god",
+      "path": "research/cache/acwiki/text/gi/gift-to-the-god.wiki",
+      "date": "",
+      "location": "Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 26536
+    },
+    {
+      "title": "Seeking Shelter",
+      "slug": "seeking-shelter",
+      "path": "research/cache/acwiki/text/se/seeking-shelter.wiki",
+      "date": "",
+      "location": "Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 8632
+    }
+  ]
+}

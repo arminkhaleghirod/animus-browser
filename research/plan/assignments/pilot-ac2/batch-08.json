@@ -1,0 +1,86 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 8,
+  "of": 14,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "venice",
+      "title": "Venice",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ve/venice.wiki",
+      "source_chars": 32226,
+      "wikipedia": null,
+      "output": "data/entities/location/venice.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Center of the Barbarigo and Templar conspiracies"
+        }
+      ]
+    },
+    {
+      "id": "florence",
+      "title": "Florence",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fl/florence.wiki",
+      "source_chars": 26444,
+      "wikipedia": null,
+      "output": "data/entities/location/florence.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Ezio's home city and the Pazzi conspiracy's setting"
+        }
+      ]
+    },
+    {
+      "id": "monteriggioni",
+      "title": "Monteriggioni",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/mo/monteriggioni.wiki",
+      "source_chars": 20700,
+      "wikipedia": null,
+      "output": "data/entities/location/monteriggioni.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Auditore villa hub where Ezio's base is upgraded"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Ezio's home town, besieged and ruined in 1499."
+        }
+      ]
+    },
+    {
+      "id": "villa-auditore",
+      "title": "Villa Auditore",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/vi/villa-auditore.wiki",
+      "source_chars": 19494,
+      "wikipedia": null,
+      "output": "data/entities/location/villa-auditore.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Ezio's headquarters and the family's countryside home"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Auditore villa Cesare attacks; the present-day team's last safehouse."
+        }
+      ]
+    }
+  ]
+}

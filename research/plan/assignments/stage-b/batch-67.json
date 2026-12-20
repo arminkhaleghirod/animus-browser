@@ -1,0 +1,86 @@
+{
+  "assignment": "stage-b",
+  "batch": 67,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "american-rite-of-the-templar-order",
+      "title": "American Rite of the Templar Order",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/am/american-rite-of-the-templar-order.wiki",
+      "source_chars": 111574,
+      "wikipedia": null,
+      "output": "data/entities/faction/american-rite-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Colonial Templar Rite that inducts Shay."
+        }
+      ]
+    },
+    {
+      "id": "levantine-brotherhood-of-assassins",
+      "title": "Levantine Brotherhood of Assassins",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/le/levantine-brotherhood-of-assassins.wiki",
+      "source_chars": 39710,
+      "wikipedia": null,
+      "output": "data/entities/faction/levantine-brotherhood-of-assassins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Regional Assassin branch that Altaïr serves in the Holy Land"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Altaïr's Assassin brotherhood in Masyaf"
+        }
+      ]
+    },
+    {
+      "id": "assassin-council",
+      "title": "Assassin Council",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-council.wiki",
+      "source_chars": 15019,
+      "wikipedia": null,
+      "output": "data/entities/faction/assassin-council.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Governing council that gives Arno his targets."
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Crawley council that orders the twins to stay put"
+        }
+      ]
+    },
+    {
+      "id": "ptolemaic-kingdom",
+      "title": "Ptolemaic Kingdom",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pt/ptolemaic-kingdom.wiki",
+      "source_chars": 3337,
+      "wikipedia": null,
+      "output": "data/entities/faction/ptolemaic-kingdom.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Egyptian kingdom torn apart by the succession war."
+        }
+      ]
+    }
+  ]
+}

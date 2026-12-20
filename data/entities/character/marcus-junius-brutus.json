@@ -1,0 +1,357 @@
+{
+  "id": "marcus-junius-brutus",
+  "type": "character",
+  "wiki_title": "Marcus Junius Brutus",
+  "name": "Marcus Junius Brutus",
+  "aliases": [
+    "Brutus"
+  ],
+  "tagline": "Roman senator and early member of the Hidden Ones",
+  "summary": "Marcus Junius Brutus was a politician of the late Roman Republic and one of the first Roman Hidden Ones, recruited by Aya in 47 BCE. He helped lead the conspiracy against Gaius Julius Caesar and was the first known human to find the Colosseum Vault. His armor and dagger are recovered by Ezio Auditore in *Assassin's Creed: Brotherhood*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -85,
+    "end": -42,
+    "label": "Late Roman Republic"
+  },
+  "facts": {
+    "born": {
+      "year": -85,
+      "month": 6,
+      "label": "June 85 BCE",
+      "place": "Rome"
+    },
+    "died": {
+      "year": -42,
+      "month": 10,
+      "day": 23,
+      "label": "23 October 42 BCE",
+      "place": "Philippi",
+      "cause": "suicide"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Roman",
+    "occupations": [
+      "senator",
+      "politician",
+      "Hidden One"
+    ],
+    "affiliations": [
+      {
+        "group": "Roman Hidden Ones",
+        "from": -47
+      },
+      {
+        "group": "Greek Brotherhood of Assassins",
+        "role": "founder"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Project Legacy"
+  },
+  "sections": [
+    {
+      "heading": "A founding Hidden One",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "body": "Brutus and [[Gaius Cassius Longinus]] were recruited by [[Amunet|Aya]] in 47 BCE and became two of the first [[Roman Hidden Ones]]. They met her in [[Alexandria]] to prepare for the move to [[Rome]] against the [[Order of the Ancients]]. By about 45 BCE many senators feared [[Gaius Julius Caesar|Caesar]], now dictator. Caesar belonged to the Order, and the Hidden Ones began a conspiracy against him that drew in forty senators, the *Liberatores*."
+    },
+    {
+      "heading": "The vault beneath the temple",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "Dreams of a cavern led Brutus to the [[Colosseum Vault]], a sealed [[Isu]] vault below what became the [[Basilica di Santa Maria in Ara Coeli]]. Cassius had given him the task of planning Caesar's death, and he made the Temple of [[Juno]] above it the conspirators' meeting place. After the councils he explored the cavern alone, found how to open it and activated the pedestal, and saw Rome in flames. He wrote the [[Scrolls of Romulus]] about the dreams and the vault, and after the assassination left them in the temple with his heirloom [[Armor of Brutus|armor]]."
+    },
+    {
+      "heading": "The Ides of March",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "In 44 BCE Brutus had Aya kill [[Magnus]], an orator backing Caesar. His visions dictated the Ides of March for the attack, and he planned that the conspirators would strike together so that none could back out. At the [[Theatre of Pompey]] Aya dealt with [[Lucius Septimius]] while Brutus and Cassius waited in the Senate.\n\n||@Assassin's Creed: Origins: Brutus gave Aya a dagger that Caesar had given him, and she delivered the first stab. The senators stabbed Caesar twenty-three times. Caesar stopped resisting when he saw Brutus, who struck the last blow and declared Rome free.||",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "heading": "Flight to Crete",
+      "media": [
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "[[Marcus Antonius]] proposed an amnesty for the Hidden Ones, but unrest forced them into hiding. Aya, knocked out in a fight, questioned his choice to kill Caesar in the Senate; Cassius persuaded them to leave. When Antonius blocked their way Aya stopped Brutus from killing him. Brutus then left her in charge of the Hidden Ones in Rome, and she gave him a dagger. He sailed to [[Krete|Crete]] and founded the [[Greek Brotherhood of Assassins]] to fight the island's tyrants.\n\n||@Assassin's Creed: Origins (comic): Antonius and Caesar's adopted heir [[Augustus|Octavian]] moved to bring down the *Liberatores*. At the [[Battle of Philippi]] in 42 BCE Brutus saw certain defeat and killed himself. @Assassin's Creed: Project Legacy: His fellow Hidden Ones tried to revive him with the [[Shroud of Eden 1|Shroud of Eden]]; he opened his eyes and moved but did not breathe, and fell still again.||",
+      "spoiler": "minor"
+    },
+    {
+      "heading": "What came after",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed II",
+        "Assassin's Creed: The Fall"
+      ],
+      "body": "In 1320 Dante placed Brutus and Cassius in the lowest circle of hell in the *Inferno*, although Dante was an Assassin. Before 1500 the [[Followers of Romulus]] found his armor and dagger in the Temple of Juno and hid them under the [[Palatine Hill]], in a chamber opened by six keys scattered across Rome. In 1503 [[Giovanni Borgia]], like Brutus exposed to the Shroud, relived some of his memories, and [[Ezio Auditore da Firenze]] gathered the keys and took the armor and dagger. A marble bust of him stood in the Mentor's office in Dubai by 2000."
+    }
+  ],
+  "moments": [
+    {
+      "year": -85,
+      "month": 6,
+      "label": "June 85 BCE",
+      "text": "Born in Rome.",
+      "place": "Rome"
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Recruited by Aya with Cassius as one of the first Hidden Ones, and meets her in Alexandria.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Amunet",
+        "Gaius Cassius Longinus"
+      ]
+    },
+    {
+      "year": -45,
+      "circa": true,
+      "label": "c. 45 BCE",
+      "text": "The Hidden Ones begin a conspiracy against Caesar, recruiting forty senators.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Gaius Julius Caesar"
+      ]
+    },
+    {
+      "year": -44,
+      "label": "Ides of March, 44 BCE",
+      "text": "||@Assassin's Creed: Origins: Leads the assassination of Julius Caesar at the Senate.||",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Gaius Julius Caesar",
+        "Amunet"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -44,
+      "label": "After the Ides of March, 44 BCE",
+      "text": "Leaves Rome after the Senate grants an amnesty, entrusts the Roman Hidden Ones to Aya and sails to Crete.",
+      "media": [
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "place": "Krete",
+      "refs": [
+        "Marcus Antonius"
+      ]
+    },
+    {
+      "year": -42,
+      "month": 10,
+      "day": 23,
+      "label": "23 October 42 BCE",
+      "text": "||@Assassin's Creed: Origins (comic): Dies by suicide after defeat at the Battle of Philippi.||",
+      "media": [
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Philippi",
+      "refs": [
+        "Marcus Antonius",
+        "Augustus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins (comic)"
+    },
+    {
+      "year": 1320,
+      "label": "1320",
+      "text": "Dante Alighieri places Brutus and Cassius in the lowest circle of hell in the *Inferno*.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Dante Alighieri"
+      ]
+    },
+    {
+      "year": 1500,
+      "circa": true,
+      "label": "Before 1500",
+      "text": "The Followers of Romulus find his armor and dagger in the Temple of Juno and hide them beneath the Palatine Hill.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Palatine Hill",
+      "refs": [
+        "Followers of Romulus"
+      ]
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Giovanni Borgia relives some of his memories; later that year Ezio Auditore recovers his armor and dagger.",
+      "media": [
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Giovanni Borgia",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 2000,
+      "label": "By 2000",
+      "text": "A marble bust of Brutus stands in the Mentor's office in Dubai.",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "place": "Dubai"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Gaius Cassius Longinus",
+      "kind": "ally-of",
+      "label": "fellow Hidden One",
+      "note": "Recruited with him and fled Rome with him."
+    },
+    {
+      "to": "Amunet",
+      "kind": "ally-of",
+      "label": "recruiter",
+      "note": "Aya recruited him and he later left the Roman Hidden Ones in her charge."
+    },
+    {
+      "to": "Roman Hidden Ones",
+      "kind": "member-of",
+      "label": "early member"
+    },
+    {
+      "to": "Greek Brotherhood of Assassins",
+      "kind": "founder-of",
+      "label": "Cretan branch"
+    },
+    {
+      "to": "Gaius Julius Caesar",
+      "kind": "killed",
+      "label": "victim",
+      "note": "He struck the last blow.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Marcus Antonius",
+      "kind": "enemy-of",
+      "label": "opponent"
+    },
+    {
+      "to": "Augustus",
+      "kind": "enemy-of",
+      "label": "opponent",
+      "note": "Octavian fought him at Philippi."
+    },
+    {
+      "to": "Armor of Brutus",
+      "kind": "owner-of",
+      "label": "heirloom armor"
+    },
+    {
+      "to": "Dagger of Brutus",
+      "kind": "owner-of",
+      "label": "dagger given by Aya"
+    },
+    {
+      "to": "Rome",
+      "kind": "born-in"
+    },
+    {
+      "to": "Philippi",
+      "kind": "died-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned",
+      "note": "His scrolls, armor and dagger are the subject of the Lairs of Romulus."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "supporting",
+      "note": "His memories are relived by Giovanni Borgia."
+    },
+    {
+      "media": "Assassin's Creed: The Fall",
+      "role": "cameo",
+      "note": "A marble bust in the Mentor's office."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Where's the Assassin?",
+      "role": "cameo",
+      "note": "Non-canonical appearance."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Brutus is first mentioned in *Assassin's Creed: Brotherhood* (2010), appears on screen for the first time in *Assassin's Creed: Origins* (2017) and returns in the 2018 *Origins* comic."
+    },
+    {
+      "kind": "history",
+      "text": "The historical Brutus belonged to the patrician Junia gens, whose members believed they descended from the goddess Juno."
+    },
+    {
+      "kind": "continuity",
+      "text": "His ability to activate the pedestal of the Colosseum Vault suggests that he carried a high concentration of Isu DNA.",
+      "certainty": "inferred"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marcus Junius Brutus",
+      "url": "https://assassinscreed.fandom.com/wiki/Marcus_Junius_Brutus",
+      "site": "acwiki"
+    }
+  ]
+}

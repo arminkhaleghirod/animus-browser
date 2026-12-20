@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 31,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "carlos-dominguez",
+      "title": "Carlos Dominguez",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ca/carlos-dominguez.wiki",
+      "source_chars": 8100,
+      "wikipedia": null,
+      "output": "data/entities/character/carlos-dominguez.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "supporting",
+          "note": "Drunk smuggling captain who ends up working for Aveline"
+        }
+      ]
+    },
+    {
+      "id": "ning",
+      "title": "Ning",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ni/ning.wiki",
+      "source_chars": 8026,
+      "wikipedia": null,
+      "output": "data/entities/character/ning.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Chinese merchant identified as Order leader in Karkh."
+        }
+      ]
+    },
+    {
+      "id": "lagos",
+      "title": "Lagos",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/la/lagos.wiki",
+      "source_chars": 7855,
+      "wikipedia": null,
+      "output": "data/entities/character/lagos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Arkadian archon and reluctant Cult member"
+        }
+      ]
+    }
+  ]
+}

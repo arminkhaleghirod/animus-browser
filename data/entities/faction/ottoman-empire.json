@@ -1,0 +1,420 @@
+{
+  "id": "ottoman-empire",
+  "type": "faction",
+  "wiki_title": "Ottoman Empire",
+  "name": "Ottoman Empire",
+  "aliases": [
+    "Ottomans"
+  ],
+  "tagline": "Turkish empire that ruled Constantinople from 1453 and sheltered an Assassin brotherhood",
+  "summary": "The Ottoman Empire was a Turkish state that ruled most of the former Byzantine lands from Constantinople. In the series it governs the city during Ezio Auditore's visit in 1511 and 1512, with the Janissaries as its elite soldiers and an Ottoman Brotherhood of Assassins working within it. Its sultans are drawn into the wider struggle between Assassins and Templars.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1299,
+    "end": 1922,
+    "label": "Ottoman Constantinople"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 1299,
+      "label": "1299"
+    },
+    "dissolved": {
+      "year": 1922,
+      "month": 11,
+      "day": 1,
+      "label": "1 November 1922"
+    },
+    "headquarters": "Constantinople",
+    "leaders": [
+      {
+        "who": "Osman I",
+        "from": 1299
+      },
+      {
+        "who": "Suleiman",
+        "from": 1520
+      }
+    ],
+    "creed": "Rule and expand a multi-ethnic Islamic empire from Constantinople."
+  },
+  "sections": [
+    {
+      "heading": "Rise and the Janissaries",
+      "body": "The Ottomans entered Anatolia in 1227, moving west into Seljuk territory, and built a principality there under Ertuğrul. His son [[Osman I]] expanded it, and both the state and its people took his name. Conquered states left enemies behind, among them [[Shahkulu]], a Turkmen from eastern Anatolia. The empire came into its own on 29 May 1453, when [[Mehmet II]] took [[Constantinople]] from the Byzantines and deposed the last emperor, [[Constantine XI Palaiologos]]. Its capitals were [[Bursa]] and then Constantinople.\n\nThe [[Janissary|Janissaries]] were the sultan's private guard and the first standing Ottoman army. They were Christian boys taken from conquered lands, converted to [[Islam]] and given an elite education, and they were the mainstay of the force that took Constantinople in 1453. In the early 16th century the city's people feared them for their mistreatment of civilians, and they patrolled the streets hunting Byzantine guards. [[Ezio Auditore da Firenze]] exploited the hostility between the two sides, using bombs and dead bodies to start fights between them.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Recollection"
+      ]
+    },
+    {
+      "heading": "Wars and succession",
+      "body": "In 1476 the Ottomans, under the Grand Vizier [[Ishak Pasha]], helped put down a [[Hungary|Hungarian]] uprising and went to war with [[Wallachia]], defeating its rebel prince [[Vlad Tepes]]. ||@Assassin's Creed: Revelations: Ishak Pasha was secretly an Assassin, and he brokered a truce between the Ottomans and the Assassins. [[Vali cel Tradat]], who had served the Assassins for nearly ten years, saw the truce as a betrayal of his Wallachian heritage and defected to the Templars.||\n\nSultan [[Bayezid II]] later fought the remnants of the Byzantine Empire, led by [[Manuel Palaiologos]], who wanted to restore the empire. Bayezid had chosen his son [[Ahmet]] as heir, but the Janissaries backed another son, [[Selim I|Selim]], and helped him force Bayezid to abdicate. Selim became sultan in 1512. ||@Assassin's Creed: Revelations: He marched on Constantinople with the Janissaries and found Ahmet facing Ezio. He told Ahmet that their father had chosen him after all, strangled him and pushed him off a cliff. His reason was that Ahmet, a high-ranking Templar in secret, had betrayed the Ottomans by allying with the Byzantines.||\n\n[[Suleiman]] took the throne in 1520 at the age of 26. His reforms improved the bureaucracy, which became a well-oiled engine despite its size, and he extended the empire from Algeria to the Persian Gulf and from Austria to Egypt, honouring the cultures, traditions and religions of his subjects.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "heading": "The Ottomans and the Assassins",
+      "body": "In 1204 the Mentor [[Altaïr Ibn-La'Ahad]] went to Byzantine Constantinople to found an Assassin order, but the [[Fourth Crusade]] kept him from doing it. The Polo brothers, [[Niccolò Polo|Niccolò]] and [[Maffeo Polo|Maffeo]], later established a guild in the city. After the Ottoman conquest ||@Assassin's Creed: Revelations: Ishak Pasha recruited citizens into the [[Ottoman Brotherhood of Assassins]], and when he died the task passed to the Master Assassin [[Yusuf Tazim]], one of his recruits.|| Between 1481 and 1492 [[Lorenzo de' Medici]] told Ezio that the Ottomans had hired a ship to scout the coast of [[Romagna]] for a landing place, and Ezio killed its captain. When Bayezid gave refuge to Jews fleeing the Inquisition in Spain and Portugal, [[Ferdinand II of Aragon|Ferdinand II]], under Templar influence, sent agents among the refugees. The Italian Assassins killed them and took their places. Yusuf and the Italian Assassins helped end the [[Ottoman–Venetian War]], and they destroyed a ship of mercenaries that [[Rodrigo Borgia]] meant to send to Constantinople. The admiral and cartographer [[Piri Reis]] first had his maps stolen by the Assassins and later joined them as a scholar and bomb-maker.\n\nIn 1511 Ezio came to the Ottoman Assassins' [[Galata headquarters|headquarters]] to find the [[Masyaf Keys|five keys]] to Altaïr's library. Yusuf taught him the Ottoman techniques, including the [[Hookblade]], and they led the Ottoman Assassins against the Byzantine Templars and Ahmet. The Assassins formed a strong alliance with Prince Suleiman. After he became sultan he expelled the [[Knights Hospitalier]], long-time Templar allies, from [[Rhodes]], and the rivalry between the Ottomans and the Hospitallers lasted for centuries. In 1808 ||@Assassin's Creed: Templars: the Libyan Assassin [[Ahkbar]] poisoned Sultan [[Selim III]] for refusing to sell the [[Koh-i-Noor]], a Piece of Eden. The Black Cross [[Jan van der Graff]] then killed Ahkbar and escaped from the arriving Assassins.||",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed II",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Templars"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1204,
+      "label": "1204",
+      "text": "Altaïr Ibn-La'Ahad travels to Byzantine Constantinople to found an Assassin order but cannot do so because of the Fourth Crusade.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Fourth Crusade"
+      ]
+    },
+    {
+      "year": 1227,
+      "label": "1227",
+      "text": "The Ottomans migrate west into the Seljuk Empire in Anatolia and found a principality under Ertuğrul.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Anatolia"
+      ]
+    },
+    {
+      "year": 1299,
+      "label": "1299",
+      "text": "The Ottoman state is founded under Osman I.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Osman I"
+      ]
+    },
+    {
+      "year": 1453,
+      "month": 5,
+      "day": 29,
+      "label": "29 May 1453",
+      "text": "Mehmet II captures Constantinople and deposes the last Byzantine emperor, Constantine XI Palaiologos.",
+      "media": [
+        "Assassin's Creed: Recollection"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Mehmet II",
+        "Constantine XI Palaiologos",
+        "Constantinople"
+      ]
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Ishak Pasha helps crush a Hungarian uprising and the Ottomans defeat Vlad Tepes in Wallachia.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Ishak Pasha",
+        "Vlad Tepes",
+        "Wallachia"
+      ]
+    },
+    {
+      "year": 1481,
+      "circa": true,
+      "label": "Between 1481 and 1492",
+      "text": "Ezio kills the captain of an Ottoman scouting ship off Romagna on Lorenzo de' Medici's request.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Lorenzo de' Medici",
+        "Romagna"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Ezio reaches the Ottoman Assassins' headquarters in Constantinople in search of the Masyaf Keys.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Yusuf Tazim",
+        "Masyaf Keys"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Bayezid II hands the throne to Selim instead of Ahmet.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Bayezid II",
+        "Selim I",
+        "Ahmet"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Selim kills his brother Ahmet outside Constantinople.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Selim I",
+        "Ahmet"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1520,
+      "label": "1520",
+      "text": "Suleiman, aged 26, becomes sultan.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Suleiman"
+      ]
+    },
+    {
+      "year": 1808,
+      "label": "1808",
+      "text": "Ahkbar poisons Sultan Selim III to take the Koh-i-Noor and is killed by Jan van der Graff.",
+      "media": [
+        "Assassin's Creed: Templars"
+      ],
+      "refs": [
+        "Selim III",
+        "Ahkbar",
+        "Koh-i-Noor",
+        "Jan van der Graff"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Templars"
+    },
+    {
+      "year": 1922,
+      "month": 11,
+      "day": 1,
+      "label": "1 November 1922",
+      "text": "The Ottoman Empire is dissolved.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Constantinople",
+      "kind": "based-in",
+      "label": "capital",
+      "note": "It took the city in 1453 and ruled from it."
+    },
+    {
+      "to": "Bursa",
+      "kind": "based-in",
+      "label": "earlier capital"
+    },
+    {
+      "to": "Janissary",
+      "kind": "commanded",
+      "label": "elite guard",
+      "note": "Christian boys from conquered lands, raised as the sultan's guard and first standing army."
+    },
+    {
+      "to": "Osman I",
+      "kind": "founder-of",
+      "label": "founder",
+      "note": "The empire and its people took his name."
+    },
+    {
+      "to": "Mehmet II",
+      "kind": "commanded-by",
+      "label": "conqueror of Constantinople"
+    },
+    {
+      "to": "Ishak Pasha",
+      "kind": "commanded-by",
+      "label": "Grand Vizier",
+      "note": "He led the 1476 campaign against Wallachia."
+    },
+    {
+      "to": "Ishak Pasha",
+      "kind": "ally-of",
+      "label": "secret Assassin who brokered the truce",
+      "note": "He arranged the truce between the Ottomans and the Assassins.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Bayezid II",
+      "kind": "commanded-by",
+      "label": "sultan",
+      "note": "He fought the Byzantine remnants and later abdicated in favour of Selim."
+    },
+    {
+      "to": "Selim I",
+      "kind": "commanded-by",
+      "label": "sultan from 1512",
+      "note": "The Janissaries helped him win the throne."
+    },
+    {
+      "to": "Suleiman",
+      "kind": "commanded-by",
+      "label": "sultan from 1520",
+      "note": "He brought the empire to its greatest extent."
+    },
+    {
+      "to": "Selim III",
+      "kind": "commanded-by",
+      "label": "sultan",
+      "note": "Ahkbar poisoned him in 1808 to take the Koh-i-Noor.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Templars"
+    },
+    {
+      "to": "Ottoman Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Assassin brotherhood",
+      "note": "It recruited in Constantinople under a truce with the Ottomans."
+    },
+    {
+      "to": "Yusuf Tazim",
+      "kind": "ally-of",
+      "label": "Master Assassin",
+      "note": "He leads the Ottoman Assassins in 1511."
+    },
+    {
+      "to": "Piri Reis",
+      "kind": "ally-of",
+      "label": "admiral and cartographer",
+      "note": "He joined the Assassins as a scholar and bomb-maker."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "Italian Mentor",
+      "note": "He worked with the Ottoman Assassins in 1511 and 1512."
+    },
+    {
+      "to": "Manuel Palaiologos",
+      "kind": "enemy-of",
+      "label": "Byzantine claimant",
+      "note": "He led the Byzantine remnants against Bayezid II."
+    },
+    {
+      "to": "Ahmet",
+      "kind": "enemy-of",
+      "label": "Templar prince",
+      "note": "Selim killed him, believing he had allied with the Byzantines.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Vlad Tepes",
+      "kind": "enemy-of",
+      "label": "prince of Wallachia",
+      "note": "The Ottomans defeated him in 1476.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Knights Hospitalier",
+      "kind": "enemy-of",
+      "label": "Templar allies",
+      "note": "Suleiman expelled them from Rhodes."
+    },
+    {
+      "to": "Shahkulu",
+      "kind": "enemy-of",
+      "label": "Turkmen enemy",
+      "note": "A Turkmen from eastern Anatolia whose people were conquered by the Ottomans."
+    },
+    {
+      "to": "Byzantine Empire",
+      "kind": "successor-of",
+      "label": "predecessor state",
+      "note": "It took Byzantine territory and the capital."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "Ottomans hire a ship to scout the Romagna coast."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "major",
+      "note": "Constantinople under Sultan Bayezid II and then Selim."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "supporting",
+      "note": "Includes a map of the empire."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "The Hospitaller's Plea tells of the rivalry with the Knights Hospitaller."
+    },
+    {
+      "media": "Assassin's Creed: Templars",
+      "role": "supporting",
+      "note": "Selim III and the Koh-i-Noor."
+    },
+    {
+      "media": "Assassin's Creed: The Official Movie Novelization",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "minor"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ottoman Empire",
+      "url": "https://assassinscreed.fandom.com/wiki/Ottoman_Empire",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "assignment": "wave1b",
+  "batch": 16,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "haytham-kenway",
+      "title": "Haytham Kenway",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ha/haytham-kenway.wiki",
+      "source_chars": 95125,
+      "wikipedia": null,
+      "output": "data/entities/character/haytham-kenway.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "protagonist",
+          "note": "Templar co-lead and Connor's father; opening act"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Edward's son by his second marriage; grandfather of Connor"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "major",
+          "note": "Templar Grand Master who inducts Shay and spares Achilles."
+        }
+      ]
+    }
+  ]
+}

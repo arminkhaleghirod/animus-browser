@@ -1,0 +1,157 @@
+{
+  "id": "third-crusade",
+  "type": "event",
+  "wiki_title": "Third Crusade",
+  "name": "Third Crusade",
+  "aliases": [],
+  "tagline": "Christian campaign to retake Jerusalem from Saladin, 1189 to 1192",
+  "summary": "The Third Crusade was an attempt by many of medieval Christendom's leaders to reconquer Jerusalem from Saladin. King Richard I of England led the main force. It is the war behind the story of the first *Assassin's Creed* game, in which the Assassin Altaïr hunts targets on both sides of the conflict.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1189,
+    "end": 1192,
+    "label": "The Crusades"
+  },
+  "facts": {
+    "start": {
+      "year": 1189,
+      "month": 5,
+      "label": "May 1189"
+    },
+    "end": {
+      "year": 1192,
+      "month": 10,
+      "label": "October 1192"
+    },
+    "place": "Levant",
+    "outcome": "The Saracens allowed unarmed Christian pilgrimages to the Holy Land, and Jerusalem stayed under Saracen control."
+  },
+  "sections": [
+    {
+      "heading": "The war for Jerusalem",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles",
+        "Assassin's Creed"
+      ],
+      "body": "The Crusaders were led mainly by King [[Richard I of England]]. Their ranks included the [[Templars]], the [[Knights Teutonic|Teutonic Knights]] and the [[Knights Hospitalier|Hospitallers]], and the forces of England, France, the Holy Roman Empire and the Kingdom of Jerusalem. Other commanders were [[Philip II of France]], [[Frederick Barbarossa]], [[Guy of Lusignan]], [[Conrad of Montferrat]], [[William of Montferrat]], [[Garnier de Naplouse]] and [[Sibrand]]. Against them stood the [[Saracens]] under [[Saladin]], drawn from the [[Ayyubid dynasty]], the Zengids and the Sultanate of Rum. The Nizari Ismaili state, the [[Levantine Brotherhood of Assassins|Levantine Assassins]], stands on the Saracen side. ||@Assassin's Creed: [[Al Mualim]] led it from 1189 to 1191, and [[Altaïr Ibn-La'Ahad]] from 1191 to 1192.||\n\nRichard began by conquering [[Cyprus]] and then won the [[Siege of Acre|siege of Acre]] at [[Acre]]. Afterwards his knights slaughtered three thousand captives. The Crusaders then marched south to Jaffa, intending to go on to [[Jerusalem]]. Saladin gathered his army in front of the broken citadel of [[Arsuf]] to stop them and keep Jerusalem in Muslim hands. The war ended in October 1192 with Saladin's side allowing unarmed Christian pilgrimages to the Holy Land while Jerusalem remained in Saracen hands."
+    },
+    {
+      "heading": "The Battle of Arsuf",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed",
+      "body": "At the [[Battle of Arsuf]] Richard led the Crusader army against Saladin. The Templar [[Grand Master of the Templar Order|Grand Master]] [[Robert de Sablé]] asked Richard to join Saladin against the Levantine Assassins, who were behind the murders of eight influential Crusaders and Saracens, the [[Hunt for the Nine]]. Before he could finish, the Assassin Altaïr reached him after fighting across the battlefield.\n\nAltaïr told Richard that de Sablé had [[New World Order|ulterior motives]]. De Sablé denied it. Richard ruled that the two should fight, believing God would protect whoever spoke the truth. Altaïr won the duel, and de Sablé then revealed that Altaïr's Mentor Al Mualim was a Templar collaborator. Altaïr left for [[Masyaf]] to confront him, the [[Retaking of Masyaf]], and Richard wished him a safe journey."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1189,
+      "month": 5,
+      "label": "May 1189",
+      "text": "The Third Crusade begins.",
+      "place": "Levant"
+    },
+    {
+      "year": 1192,
+      "month": 10,
+      "label": "October 1192",
+      "text": "The Third Crusade ends. Unarmed Christian pilgrims may visit the Holy Land and Jerusalem remains under Saracen control.",
+      "place": "Jerusalem"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Battle of Hattin",
+      "kind": "successor-of",
+      "label": "preceding battle"
+    },
+    {
+      "to": "Fourth Crusade",
+      "kind": "predecessor-of",
+      "label": "next crusade"
+    },
+    {
+      "to": "Siege of Acre",
+      "kind": "predecessor-of",
+      "label": "major siege",
+      "note": "Richard I won the siege of Acre during the campaign."
+    },
+    {
+      "to": "Battle of Arsuf",
+      "kind": "predecessor-of",
+      "label": "major battle",
+      "note": "Richard I met Saladin's army at Arsuf during the march south."
+    },
+    {
+      "to": "Levant",
+      "kind": "occurred-at",
+      "label": "main theatre"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Altaïr's Chronicles",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Bloodlines",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting",
+      "note": "In the story The Eagle's Shadow."
+    },
+    {
+      "media": "Assassin's Creed: Escape Room Puzzle Book",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Third Crusade",
+      "url": "https://assassinscreed.fandom.com/wiki/Third_Crusade",
+      "site": "acwiki"
+    }
+  ]
+}

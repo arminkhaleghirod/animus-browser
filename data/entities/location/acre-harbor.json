@@ -1,0 +1,104 @@
+{
+  "id": "acre-harbor",
+  "type": "location",
+  "wiki_title": "Acre harbor",
+  "name": "Acre harbor",
+  "aliases": [],
+  "tagline": "Main port of Acre during the Third Crusade, held by the Knights Teutonic",
+  "summary": "The Acre harbor was the main port of Acre, in the city's Middle District. During the Third Crusade it mattered to the Crusaders and to Richard I of England. In 1191 it was under the control of the Knights Teutonic.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1191,
+    "end": 1191,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Acre"
+  },
+  "sections": [
+    {
+      "heading": "The port in 1191",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "The harbor lay in the Middle District of [[Acre]] and was walled off from the rest of the city, with two gates. It had two lighthouses, one to the east of the docks and one to the south, and a [[Viewpoint|viewpoint]]. Drunken sailors crowded the docks, and the harbor had a brothel.\n\nIn 1191 a team of [[Levantine Brotherhood of Assassins|Levantine Assassins]] came to the harbor to kill [[Isembart]], a knight and close friend of [[William of Montferrat]] who had arrived by ship. ||@Assassin's Creed: Rebellion: They succeeded, and William lost Isembart's protection before [[Altaïr Ibn-La'Ahad]] assassinated him.||\n\nLater that year [[Sibrand]], newly appointed [[Grand Master of the Knights Teutonic|Grand Master]] of the [[Knights Teutonic]] and ||@Assassin's Creed: a Templar||, took control of the port and ran it from the Venetian quarter, where he lived. On his orders the Knights seized almost a hundred ships and pressed their crews into service, with harsh penalties for anyone who held on to a seized vessel. The fleet was meant to blockade the coast so that no reinforcements could reach [[Richard I of England|King Richard I]] by sea. The Knights said the King had given them jurisdiction over the port. One sailor on the northern docks, where Sibrand had no knights, kept refusing to give up his property and was threatened with seizure and with a charge of conspiracy against the King, punishable by death.\n\nAfraid of the Assassins, Sibrand closed off the docks district and had his knights patrol twice as heavily. ||@Assassin's Creed: He finally withdrew to a supplied private ship, and Altaïr slipped into the harbor and assassinated him on board.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Levantine Assassins kill Isembart at the harbor, leaving William of Montferrat without his protection.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Acre",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rebellion"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Sibrand takes control of the harbor and claims nearly a hundred ships for a blockade against Richard I.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Acre"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Altaïr assassinates Sibrand on his private ship in the harbor.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Acre",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Acre",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Knights Teutonic",
+      "kind": "owned-by",
+      "label": "controlling order",
+      "note": "They held the port in 1191.",
+      "from": 1191
+    },
+    {
+      "to": "Sibrand",
+      "kind": "owned-by",
+      "label": "Grand Master in command",
+      "note": "He oversaw the port and planned the blockade.",
+      "from": 1191
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "setting",
+      "note": "Sibrand oversees the naval blockade from the harbor, where Altaïr hunts him."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "setting",
+      "note": "||Assassins kill Isembart in the mission Fighting Fair.||"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Acre harbor",
+      "url": "https://assassinscreed.fandom.com/wiki/Acre_harbor",
+      "site": "acwiki"
+    }
+  ]
+}

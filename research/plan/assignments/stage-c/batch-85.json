@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 85,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "sample-17-project",
+      "title": "Sample 17 Project",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sa/sample-17-project.wiki",
+      "source_chars": 7042,
+      "wikipedia": null,
+      "output": "data/entities/faction/sample-17-project.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Abstergo initiative mining Desmond's DNA for Precursor sites"
+        }
+      ]
+    },
+    {
+      "id": "spanish-empire",
+      "title": "Spanish Empire",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sp/spanish-empire.wiki",
+      "source_chars": 6750,
+      "wikipedia": null,
+      "output": "data/entities/faction/spanish-empire.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Crown whose treasure fleet and governors Edward fights"
+        }
+      ]
+    },
+    {
+      "id": "gang",
+      "title": "Gang",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ga/gang.wiki",
+      "source_chars": 6627,
+      "wikipedia": null,
+      "output": "data/entities/faction/gang.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "New York criminal gangs Shay drives out."
+        }
+      ]
+    },
+    {
+      "id": "caliph",
+      "title": "Caliph",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ca/caliph.wiki",
+      "source_chars": 6553,
+      "wikipedia": null,
+      "output": "data/entities/faction/caliph.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Office held by al-Mutawakkil and later figures in the story."
+        }
+      ]
+    }
+  ]
+}

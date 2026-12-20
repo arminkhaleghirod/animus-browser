@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 117,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-strand",
+      "title": "The Strand",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-strand.wiki",
+      "source_chars": 1539,
+      "wikipedia": null,
+      "output": "data/entities/location/the-strand.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Borough of the Strand, one of the seven districts"
+        }
+      ]
+    },
+    {
+      "id": "atlas-village",
+      "title": "Atlas Village",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/at/atlas-village.wiki",
+      "source_chars": 1514,
+      "wikipedia": null,
+      "output": "data/entities/location/atlas-village.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Where Ezio finally kills Leandros after a long chase"
+        }
+      ]
+    },
+    {
+      "id": "kyllene",
+      "title": "Kyllene",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ky/kyllene.wiki",
+      "source_chars": 1495,
+      "wikipedia": null,
+      "output": "data/entities/location/kyllene.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Olympic Games venue in the Testikles quest"
+        }
+      ]
+    },
+    {
+      "id": "sacred-cenote",
+      "title": "Sacred Cenote",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sa/sacred-cenote.wiki",
+      "source_chars": 1462,
+      "wikipedia": null,
+      "output": "data/entities/location/sacred-cenote.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Cave system where Aveline retrieves the Prophecy Disk fragments"
+        }
+      ]
+    }
+  ]
+}

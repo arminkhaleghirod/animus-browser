@@ -1,0 +1,170 @@
+{
+  "id": "janissary",
+  "type": "faction",
+  "wiki_title": "Janissary",
+  "name": "Janissary",
+  "aliases": [
+    "Janissaries",
+    "Yeniçeri"
+  ],
+  "tagline": "Elite infantry and bodyguard of the Ottoman sultans, recruited from Christian boys",
+  "summary": "The Janissaries were the Ottoman Empire's first standing army and the sultan's household troops. Recruited as boys from conquered lands, they garrisoned and policed Constantinople, where in 1511 they became the enemy of the Assassin Ezio Auditore. They are the common guards of *Assassin's Creed: Revelations*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1363,
+    "end": 1826,
+    "label": "Ottoman standing army"
+  },
+  "facts": {
+    "kind": "military",
+    "founded": {
+      "year": 1363,
+      "label": "1363"
+    },
+    "dissolved": {
+      "year": 1826,
+      "label": "1826"
+    },
+    "headquarters": "Constantinople",
+    "parent": "Ottoman Empire",
+    "leaders": [
+      {
+        "who": "Tarik Barleti"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Recruitment and rise",
+      "body": "Sultan Murad I created the Janissaries, who were called Yeniçeri in Turkish. Recruits came from the Christian boys of conquered lands, often Greeks, who were converted to [[Islam]] under the devshirme system (the \"Collection of Children\"). Because of this levy people nicknamed them \"slave soldiers\". Boys chosen for strength went into the corps, and the cleverer ones were schooled as scientists, architects or officials.\n\nThey were the [[Ottoman Empire]]'s first standing army: infantry who formed the sultan's household troops and bodyguard. They were the mainstay of the army that invaded [[Constantinople]] in 1453 under Sultan [[Mehmet II]]. After the 17th century their strength and importance faded, and Sultan Mahmud II abolished them in 1826 after the event known as the Auspicious Incident.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "heading": "Constantinople under Tarik",
+      "body": "In the early 16th century [[Tarik Barleti]] led the Janissaries. Some of them bullied the people of Constantinople, smashing market stalls and seizing wares, and citizens both feared them and resented men who seemed to answer to no law.\n\nIn 1511 the Assassin [[Ezio Auditore da Firenze|Ezio Auditore]] used that resentment, paying heralds to start a [[Riot at the Harbor of Theodosius|riot]] in the [[Harbor of Theodosius]]. Under cover of the confusion he slipped into the harbor and spied on a meeting between Tarik and the Byzantine Templars [[Manuel Palaiologos]] and [[Shahkulu]]. Later, on the orders of Prince [[Suleiman I|Suleiman]], Ezio lured a Janissary into a hiding place, killed him and wore his clothes to enter the Janissary camp in the [[Constantine District]]. The body was found and the whole camp was alerted. ||When Ezio assassinated Tarik he learned that Tarik was no traitor and had only been trying to infiltrate the Templars||.\n\nAfter Ezio's escape the Janissaries patrolled all of Constantinople and raised the [[Great Chain]] to stop him leaving. He destroyed the chain with a bomb, sank the ships blocking the [[Golden Horn]] with [[Greek Fire]], and sailed for [[Derinkuyu]] on a chartered ship. When he came back to the city the Janissaries were on high alert and had issued a warrant for his capture.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1363,
+      "label": "1363",
+      "text": "Sultan Murad I founds the Janissary corps.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 1453,
+      "label": "1453",
+      "text": "The Janissaries are the mainstay of the Ottoman army that invades Constantinople under Sultan Mehmet II.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Mehmet II"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Ezio Auditore pays heralds to incite a riot in the Harbor of Theodosius, and uses it to spy on a meeting between Tarik Barleti and the Byzantine Templars Manuel Palaiologos and Shahkulu.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Harbor of Theodosius",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Tarik Barleti",
+        "Manuel Palaiologos",
+        "Shahkulu"
+      ]
+    },
+    {
+      "year": 1826,
+      "label": "1826",
+      "text": "Sultan Mahmud II abolishes the Janissaries after the Auspicious Incident.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ottoman Empire",
+      "kind": "part-of",
+      "label": "its first standing army"
+    },
+    {
+      "to": "Tarik Barleti",
+      "kind": "commanded-by",
+      "label": "commander in the early 16th century"
+    },
+    {
+      "to": "Mehmet II",
+      "kind": "commanded-by",
+      "label": "sultan",
+      "note": "The Janissaries were the mainstay of the army that invaded Constantinople in 1453 under his command."
+    },
+    {
+      "to": "Constantinople",
+      "kind": "based-in"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of",
+      "note": "They hunted him through Constantinople after he escaped their camp."
+    },
+    {
+      "to": "Riot at the Harbor of Theodosius",
+      "kind": "participated-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "major",
+      "note": "The city guard of Constantinople and the force Tarik Barleti commands."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Revelations – Discover Your Legacy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor",
+      "note": "Appears in The Ottoman Connection."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "\"Yeniçeri\" joins the Turkish words yeni, \"new\", and çeri, \"army\", and can also be translated as \"new soldiers\".",
+      "kind": "history"
+    },
+    {
+      "text": "The novelization of *Assassin's Creed: Revelations* describes the Janissaries as wearing white armor. In the game their armor is hidden under embroidered uniforms.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Janissary",
+      "url": "https://assassinscreed.fandom.com/wiki/Janissary",
+      "site": "acwiki"
+    }
+  ]
+}

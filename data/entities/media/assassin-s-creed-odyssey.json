@@ -1,0 +1,649 @@
+{
+  "id": "assassin-s-creed-odyssey",
+  "type": "media",
+  "wiki_title": "Assassin's Creed: Odyssey",
+  "name": "Assassin's Creed: Odyssey",
+  "aliases": [
+    "Assassin's Creed Odyssey",
+    "Odyssey"
+  ],
+  "tagline": "Open-world action RPG set in Greece during the Peloponnesian War",
+  "summary": "The eleventh main Assassin's Creed game, released in 2018, follows a Spartan mercenary through the Peloponnesian War as they hunt a secret cult and look for their family. Layla Hassan, introduced in Origins, relives the story in the modern day. Two story expansions and a free epilogue extend it.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": -480,
+    "end": 2018,
+    "label": "Ancient Greece and the present day"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2018,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 2018 (PlayStation 4, Windows, Xbox One; Nintendo Switch cloud version in Japan only)"
+    },
+    "developer": "Ubisoft Quebec, with additional work by other Ubisoft studios",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 4",
+      "Xbox One",
+      "Microsoft Windows",
+      "Nintendo Switch (Japan only, cloud)",
+      "Google Stadia"
+    ],
+    "setting": {
+      "start": -480,
+      "end": 2018,
+      "places": [
+        "Kephallonia",
+        "Megaris",
+        "Athens",
+        "Sparta",
+        "Delphi",
+        "Naxos",
+        "Thera",
+        "Atlantis",
+        "London"
+      ]
+    },
+    "protagonists": [
+      "Kassandra",
+      "Alexios",
+      "Layla Hassan"
+    ],
+    "antagonists": [
+      "Cult of Kosmos"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "moderate",
+      "playable": true,
+      "lead": "Layla Hassan",
+      "note": "Layla leads an Assassin cell out of a London safehouse, recovers the Spear of Leonidas and explores the Atlantis gateway on Thera between Animus sessions."
+    },
+    "play": {
+      "style": "action-rpg",
+      "structure": "open world with dialogue choices and branching quests",
+      "standalone": "The Greek story needs no earlier game, and the Assassin and Templar conflict plays a small part. Layla's modern-day thread continues from Origins and continues in Valhalla.",
+      "known_for": [
+        "player choices and several endings",
+        "naval combat with the Adrestia",
+        "the Mercenary System",
+        "Greek myth monsters as Isu experiments",
+        "optional romances"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "Xbox One",
+          "score": "87/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PC",
+          "score": "86/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 4",
+          "score": "83/100"
+        },
+        {
+          "source": "IGN",
+          "score": "9.2/10"
+        },
+        {
+          "source": "PC Gamer US",
+          "score": "90/100"
+        },
+        {
+          "source": "Game Informer",
+          "score": "8.25/10"
+        },
+        {
+          "source": "GameSpot",
+          "score": "8/10"
+        },
+        {
+          "source": "GamesRadar",
+          "score": "5/5"
+        },
+        {
+          "source": "Giant Bomb",
+          "score": "3/5"
+        },
+        {
+          "source": "Eurogamer",
+          "score": "Recommended"
+        }
+      ],
+      "sales": "More than 10 million copies by March 2020; third best-selling game in the US in October 2018, behind Call of Duty: Black Ops 4 and Red Dead Redemption II",
+      "awards": [
+        "Titanium Awards 2018: Best Artistic Design (won)",
+        "Steam Awards 2018: Best Alternate History (won)",
+        "The Game Awards 2018: nominated for Game of the Year, Best Art Direction, Best Performance (Melissanthi Mahut) and Best Action/Adventure Game",
+        "15th British Academy Games Awards: nominated for Best Game and Performer (Melissanthi Mahut)",
+        "22nd D.I.C.E. Awards: nominated for Role-Playing Game of the Year",
+        "30th GLAAD Media Awards: nominated for Outstanding Video Game"
+      ],
+      "critics": "Metacritic lists the reviews as generally favourable. Critics praised the open world, the faster combat and the story choices, and often named Kassandra among the best protagonists in the series. They criticised the pacing, the grind and the experience boosts sold as microtransactions. Critics and players were mixed on how far the role-playing focus pushed the game from earlier Assassin's Creed titles.",
+      "players": "Fans raised the Shadow Heritage episode on Reddit and social media in January 2019, and the LGBT+ community criticised it. ||@Legacy of the First Blade: Shadow Heritage: The protagonist ends up in a heterosexual relationship with a child whatever romance the player had pursued.|| Dumont apologised on the Ubisoft forums, and the achievement was renamed in February.",
+      "standing": "After the release of Christopher Nolan's The Odyssey in July 2026, IGN reported the player base nearly doubling, and by August 2026 the game held 89 percent positive reviews on Steam, ahead of Assassin's Creed II at 86 percent."
+    },
+    "lore_notes": [
+      {
+        "kind": "departure",
+        "text": "It carries the series further into action role-playing after Origins, with dialogue choices and several endings, and gives the Assassin and Templar conflict a smaller part than most games in the series. The game was first planned as a spin-off."
+      },
+      {
+        "kind": "departure",
+        "text": "Greek myth monsters such as Medusa, the Sphinx, the Minotaur and the Cyclops appear as boss fights. The game explains them as Isu experiments."
+      },
+      {
+        "kind": "introduced",
+        "text": "The Cult of Kosmos is a secret group that manipulates both sides of the Peloponnesian War, and the Staff of Hermes Trismegistus is an Isu artifact that Layla's team believes lies in Atlantis. ||Its keeper gains biological immortality.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "||Kassandra is the daughter of Pythagoras, who is a descendant of the Isu, and she becomes the Staff's Keeper. In the present, Layla learns that she is the prophesied one who will bring balance between chaos and order, and Kassandra warns her to destroy the Pieces of Eden.||"
+      },
+      {
+        "kind": "canon-status",
+        "text": "Kassandra is the canonical Eagle Bearer. The novelization, which has her as sole protagonist, and Valhalla, which has her as a guest character, confirm it. The Alexios route is a player option, and the game says the Animus fills gaps in the degraded DNA with invented scenes."
+      },
+      {
+        "kind": "canon-status",
+        "text": "The choice-dependent outcomes for Deimos and the family come from the player's decisions. The game does not fix them as canon."
+      },
+      {
+        "kind": "introduced",
+        "text": "||@The Fate of Atlantis: The Eagle Bearer becomes the Keeper of the Staff and helps sink Atlantis, and Layla accidentally kills Victoria Bibeau.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "Darius, first mentioned in Assassin's Creed II, appears, and the Order of the Ancients from Origins is shown hunting the Eagle Bearer. The episodes connect the game to the first Hidden Blade."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Setting and premise",
+      "body": "*Odyssey* is the eleventh main game in the series, made by [[Ubisoft]]'s Quebec studio and released on 5 October 2018. Its historical half is set in Greece during the opening years of the [[Peloponnesian War]], from 431 to 422 BCE, about four centuries before the founding of the Hidden Ones in *Assassin's Creed: Origins*. The player chooses Alexios or Kassandra, grandchildren of [[Leonidas I of Sparta|Leonidas]], to play a mercenary who can fight for Athens or for Sparta while hunting the [[Cult of Kosmos]], a secret group that is steering both sides. Kassandra is the canonical choice.\n\nThe modern-day frame follows [[Layla Hassan]], introduced in *Origins* and now working with the [[Assassins]]. From a safehouse in [[London]] she leads a cell of [[Victoria Bibeau]], [[Kiyoshi Takakura]] and [[Alannah Ryan]] in a search for [[Atlantis]] and the [[Staff of Hermes Trismegistus]]. She takes DNA from Leonidas' [[Spear of Leonidas|spear]] and relives his grandchild's memories in her [[Animus]].",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "heading": "The story",
+      "body": "The game opens at Thermopylae in 480 BCE, with Leonidas holding a pass against the Persians, then cuts to 2018. In 431 BCE Kassandra is a mercenary on [[Kephallonia]]. [[Elpenor]] hires her to kill the \"Wolf of Sparta\" in [[Megaris]], and she leaves the island in command of [[Barnabas]]'s ship, the [[Adrestia]]. ||The Wolf is her father [[Nikolaos]], who threw her from Mount Taygetos as a child after she tried to stop the Spartans sacrificing her infant brother Alexios on the Pythia's word.||\n\nElpenor belongs to the Cult, which is targeting her family. ||Her brother survived the fall and the Cult has raised him as its champion Deimos, and Nikolaos is not her biological father.|| The search for her mother [[Myrrine]] runs through Argolis and Korinth to Naxos, where Myrrine rules under the alias Phoenix. ||Her real father is [[Pythagoras]], who guards the gateway to Atlantis beneath Thera and sends her after four artifacts that turned their wielders into monsters of Greek myth.||\n\n||In 429 BCE Deimos assassinates [[Perikles]] during the plague of Athens and the Cult kills her friend [[Phoibe]]. At the Battle of Amphipolis in 422 BCE Deimos kills [[Brasidas]] and Kassandra kills the Cultist [[Kleon]].|| On Mount Taygetos, depending on the player's choices, ||Kassandra either kills Deimos, possibly after he has murdered Myrrine, or persuades him to come home.|| Beneath Delphi she finds the Cult's pyramid and ||[[Aspasia]], who is its original leader and says she turned against it once Deimos took over.|| ||Pythagoras gives her the Staff, which makes her biologically immortal. In the present she hands it to Layla before she dies.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "heading": "How it plays",
+      "body": "*Odyssey* is an open-world action role-playing game. Dialogue options, branching quests and several endings shape the story, and romance is optional. The *Adrestia* brings back the naval combat of *Assassin's Creed IV: Black Flag* and *Assassin's Creed: Rogue*. Harming innocents no longer costs synchronization. A bounty sends one of more than 50 mercenaries after the player instead. Weakening a city-state's leader prompts the rival side to invade, and the player can join that battle. Within the fiction, the choices exist because the spear gave Layla badly damaged DNA, so the Animus fills the missing stretches with invented scenes.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Rogue"
+      ]
+    },
+    {
+      "heading": "Expansions and the epilogue",
+      "body": "*Legacy of the First Blade* ran from December 2018 to March 2019, alongside the main story. The [[Order of the Ancients]], the forerunner of the Templars seen in *Origins*, hunts the Eagle Bearer to end a bloodline it thinks too powerful. [[Darius]], first mentioned in *Assassin's Creed II*, helps, and the episodes give the history of the first Hidden Blade. ||@Legacy of the First Blade: Shadow Heritage: The second episode ends with the protagonist in a heterosexual relationship with a child, [[Elpidios]], whatever romance the player pursued.|| Players objected, citing Creative Director Jonathan Dumont's October 2018 *Entertainment Weekly* interview, in which he said the game never forces romance.\n\n*The Fate of Atlantis* ran from April to July 2019. The Eagle Bearer meets the Isu [[Aletheia]], who lives in the Staff and sends them through trials set in Elysium, the Underworld and Atlantis. ||@The Fate of Atlantis: Once the trials end, [[Poseidon]] and the Eagle Bearer sink Atlantis. In the present Layla accidentally kills Victoria Bibeau in a rage and cripples [[Juhani Otso Berg]].||\n\n*Those Who Are Treasured*, a free update of 14 December 2021, is set in 421 BCE on Korfu. ||@Assassin's Creed: Odyssey: An Apple of Eden corrupts Barnabas, and the Eagle Bearer, having freed him, tells him about the immortality. The Eagle Bearer gives the spear to Herodotos and leaves Greece, and centuries later places a scroll in the Library of Alexandria.|| In *Assassin's Creed: Valhalla*, \"A Fated Encounter\" brings [[Eivor Varinsdottir]] and Kassandra together.",
+      "media": [
+        "Legacy of the First Blade",
+        "Legacy of the First Blade: Shadow Heritage",
+        "The Fate of Atlantis",
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "heading": "Development",
+      "body": "Ubisoft Quebec began work in 2015, shortly after the release of *Assassin's Creed: Syndicate*, on a planned spin-off titled *Odyssey, an Assassin's Creed Adventure*. Player choice was modelled on *The Witcher 3*, *Skyrim* and *Fallout*. A ten-day field trip took the developers to Sparta, Delphi, Olympia and Athens. The historian Stéphanie-Anne Ruatta guided the world design, yet the team added landmarks and decoration to Sparta that its minimalist real counterpart lacked. The Flight composed the score.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "heading": "Release and reception",
+      "body": "It came out on PlayStation 4, Windows and Xbox One, with a Japan-only Switch cloud version, and reached Stadia on 19 November 2019. [[Gordon Doherty]]'s novelization had appeared on 5 October 2018, and the season pass added remasters of *Assassin's Creed III* and *Assassin's Creed III: Liberation*. Critics praised Greece, the combat and Kassandra, and criticised the pacing and the experience boosts sold as microtransactions. Sales passed 10 million by March 2020.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)",
+        "Assassin's Creed III Remastered",
+        "Assassin's Creed III: Liberation"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -480,
+      "label": "480 BCE",
+      "text": "Leonidas holds the pass at Thermopylae against the Persians, the opening scene of the game.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Thermopylae",
+      "refs": [
+        "Leonidas I of Sparta",
+        "Kurush"
+      ]
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "The Peloponnesian War begins, and Kassandra is working as a mercenary on Kephallonia.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Kephallonia",
+      "refs": [
+        "Kassandra",
+        "Peloponnesian War"
+      ]
+    },
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "Deimos assassinates Perikles during the plague of Athens, and the Cult kills Phoibe.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Perikles",
+        "Phoibe",
+        "Plague of Athens"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -425,
+      "label": "425 BCE",
+      "text": "Kassandra fights beside Brasidas at the Battle of Pylos, meets Deimos fighting for Athens, and is taken prisoner to Athens.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Pylos",
+      "refs": [
+        "Battle of Pylos",
+        "Brasidas",
+        "Kleon"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "At the Battle of Amphipolis Deimos kills Brasidas and Kassandra kills Kleon.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Amphipolis",
+      "refs": [
+        "Battle of Amphipolis",
+        "Brasidas",
+        "Kleon"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "After inheriting the Staff of Hermes Trismegistus, the Eagle Bearer meets Aletheia and begins the trials that sink Atlantis.",
+      "media": [
+        "The Fate of Atlantis"
+      ],
+      "refs": [
+        "Aletheia",
+        "Staff of Hermes Trismegistus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "The Fate of Atlantis"
+    },
+    {
+      "year": -421,
+      "label": "421 BCE",
+      "text": "The Eagle Bearer holidays on Korfu, finds an Apple of Eden and leaves Greece with Barnabas.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Corfu",
+      "refs": [
+        "Barnabas"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2015,
+      "label": "2015",
+      "text": "Development begins at Ubisoft Quebec shortly after the release of Assassin's Creed: Syndicate.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Ubisoft"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 5,
+      "day": 31,
+      "label": "31 May 2018",
+      "text": "The Assassin's Creed Wiki dates the announcement of the game to this day. Wikipedia says the name leaked in May 2018 and Ubisoft officially announced it at E3 2018.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 2018,
+      "month": 9,
+      "day": 14,
+      "label": "14 September 2018",
+      "text": "The game is declared gold.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "day": 2,
+      "label": "2 October 2018",
+      "text": "The Gold edition goes on sale ahead of the general release.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 2018",
+      "text": "Released on PlayStation 4, Windows and Xbox One, with the Switch cloud version in Japan the same day. Gordon Doherty's novelization appears on the same day.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "refs": [
+        "Gordon Doherty"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 11,
+      "day": 14,
+      "label": "14 November 2018",
+      "text": "The Visual Customization feature is added.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 12,
+      "label": "December 2018",
+      "text": "The first episode of Legacy of the First Blade is released; the three episodes run to March 2019.",
+      "media": [
+        "Legacy of the First Blade"
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "label": "January 2019",
+      "text": "Shadow Heritage ends on a cut-scene that puts the protagonist in a heterosexual relationship with a child, and players complain.",
+      "media": [
+        "Legacy of the First Blade: Shadow Heritage"
+      ],
+      "refs": [
+        "Elpidios"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Legacy of the First Blade: Shadow Heritage"
+    },
+    {
+      "year": 2019,
+      "month": 2,
+      "day": 26,
+      "label": "26 February 2019",
+      "text": "New Game Plus is released.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "label": "April 2019",
+      "text": "The first episode of The Fate of Atlantis is released; the three episodes run to July 2019.",
+      "media": [
+        "The Fate of Atlantis"
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 5,
+      "label": "May 2019",
+      "text": "Ubisoft launches Beyond Medusa's Gate, a location-based virtual reality experience in 100 locations in Europe and North America.",
+      "media": [
+        "Beyond Medusa's Gate"
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 6,
+      "label": "June 2019",
+      "text": "The story creator mode opens, letting players make and share quests.",
+      "media": [
+        "Story Creator Mode"
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 9,
+      "label": "September 2019",
+      "text": "Discovery Tour: Ancient Greece is released.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 11,
+      "day": 19,
+      "label": "19 November 2019",
+      "text": "The game comes to Google Stadia.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 3,
+      "label": "March 2020",
+      "text": "Sales pass 10 million copies.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "label": "November 2020",
+      "text": "Assassin's Creed: Valhalla, the sequel, is released.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 8,
+      "label": "August 2021",
+      "text": "A patch raises the frame rate to 60 fps on PlayStation 5 and Xbox Series X/S.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 12,
+      "day": 14,
+      "label": "14 December 2021",
+      "text": "The free update adds Those Who Are Treasured; Valhalla receives the crossover mission A Fated Encounter.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Eivor Varinsdottir"
+      ]
+    },
+    {
+      "year": 2026,
+      "month": 7,
+      "label": "July 2026",
+      "text": "After the release of Christopher Nolan's The Odyssey, the game's active player base nearly doubles within a week, according to IGN.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": 2026,
+      "month": 8,
+      "label": "August 2026",
+      "text": "The game reaches 89 percent positive reviews on Steam and passes Assassin's Creed II at 86 percent.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Assassin's Creed II"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Origins",
+      "kind": "successor-of",
+      "label": "previous game",
+      "note": "Layla Hassan's story continues from Origins; the historical story is set about four centuries earlier."
+    },
+    {
+      "to": "Assassin's Creed: Valhalla",
+      "kind": "predecessor-of",
+      "label": "direct sequel",
+      "note": "Layla's modern-day story continues there, and Kassandra returns in a bonus questline."
+    },
+    {
+      "to": "Legacy of the First Blade",
+      "kind": "related-to",
+      "label": "expansion",
+      "note": "Three-episode expansion set during the main campaign."
+    },
+    {
+      "to": "The Fate of Atlantis",
+      "kind": "related-to",
+      "label": "expansion",
+      "note": "Three-episode expansion set after the main story."
+    },
+    {
+      "to": "Assassin's Creed: Odyssey downloadable content",
+      "kind": "related-to",
+      "label": "downloadable content"
+    },
+    {
+      "to": "Assassin's Creed: Odyssey (novel)",
+      "kind": "related-to",
+      "label": "novelization",
+      "note": "Gordon Doherty's novel, with Kassandra as sole protagonist."
+    },
+    {
+      "to": "Assassin's Creed: Odyssey (audiobook)",
+      "kind": "related-to",
+      "label": "audiobook"
+    },
+    {
+      "to": "Assassin's Creed: Odyssey soundtrack",
+      "kind": "related-to",
+      "label": "soundtrack"
+    },
+    {
+      "to": "Discovery Tour: Ancient Greece",
+      "kind": "related-to",
+      "label": "educational mode",
+      "note": "Second entry in the Discovery Tour sub-series."
+    },
+    {
+      "to": "Beyond Medusa's Gate",
+      "kind": "related-to",
+      "label": "virtual reality experience"
+    },
+    {
+      "to": "Story Creator Mode",
+      "kind": "related-to",
+      "label": "quest creation mode"
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "Elias Toufexis, who voices both Leonidas and Nikolaos, auditioned by reading a scene from The Godfather in a Greek accent so the real script could not leak.",
+      "kind": "development"
+    },
+    {
+      "text": "The team recorded 20,000 lines of dialogue for the procedurally generated quests and created more than 30 hours of interactive cut-scenes.",
+      "kind": "development"
+    },
+    {
+      "text": "A feature that let players compare their story choices with those of the rest of the player base was built and then scrapped.",
+      "kind": "development"
+    },
+    {
+      "text": "The score uses dulcimers, lyres, panpipes and a bouzouki. The Flight kept one piece from earlier games, \"Ezio's Family\".",
+      "kind": "development"
+    },
+    {
+      "text": "Real Spartans lived minimalist lives. The developers gave Spartan cities extra landmarks and decoration to match what players expect of a warrior state.",
+      "kind": "history"
+    },
+    {
+      "text": "The role-playing journey was inspired by Homer's epic poem the Odyssey, and the dialogue system by the dialogues of Plato.",
+      "kind": "development"
+    },
+    {
+      "text": "A 2020 Bloomberg report alleged that the Odyssey team pushed for Kassandra as the only lead character and was told that was not an option.",
+      "kind": "development"
+    },
+    {
+      "text": "Ubisoft's microtransaction revenue on the game was 170 percent higher than on Origins.",
+      "kind": "reception"
+    },
+    {
+      "text": "Ubisoft greenlit Immortals Fenyx Rising, a game built on Greek gods and monsters, after the positive reception of Odyssey.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed: Odyssey (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Odyssey",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Odyssey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Odyssey",
+      "site": "wikipedia"
+    }
+  ]
+}

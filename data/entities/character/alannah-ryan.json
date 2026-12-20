@@ -1,0 +1,221 @@
+{
+  "id": "alannah-ryan",
+  "type": "character",
+  "wiki_title": "Alannah Ryan",
+  "name": "Alannah Ryan",
+  "aliases": [],
+  "tagline": "Boston student and Assassin recruit, historian to Layla Hassan's cell",
+  "summary": "Alannah Ryan is an American student from Boston who was recruited into the Assassin Order in 2017. In 2018 she joined Layla Hassan's cell as its historian during the search for Herodotos' lost writings and the location of Atlantis. She is a voice-only character in *Assassin's Creed Odyssey* and its expansions.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 2017,
+    "end": 2018,
+    "label": "Present day"
+  },
+  "facts": {
+    "gender": "female",
+    "species": "human",
+    "nationality": "American",
+    "occupations": [
+      "student",
+      "Assassin",
+      "historian"
+    ],
+    "affiliations": [
+      {
+        "group": "Assassins",
+        "from": 2017
+      },
+      {
+        "group": "Assassin cell",
+        "role": "historian of Layla Hassan's cell",
+        "from": 2018
+      }
+    ],
+    "voice": "Elana Dunkelman",
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Recruit in training",
+      "body": "Alannah was a student in [[Boston]], Massachusetts, when [[William Miles]] recruited her into the Assassin Order at some point in 2017. She reads and speaks English, Latin, Ancient Greek and Sanskrit.\n\nIn August 2017 [[Layla Hassan]] chose a group of candidates to go with her on a mission to [[Quebec]], and Alannah was one of them because of her knowledge of ancient documents and church construction. She was still in training, so Layla did not let her join the field work.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "heading": "Historian of the cell",
+      "body": "By 2018 Alannah belonged to Layla's cell, which was looking for historical artifacts, above all the *[[Lost Histories]]* of the scholar [[Herodotos]]. She acted as the team's historian and fed Layla details about Herodotos while Layla relived the memories of the Spartan *misthios* [[Kassandra]].\n\nOnce the location of [[Atlantis]] beneath [[Thera]] was known, the cell sailed there on the *[[Altaïr II]]*, a ship owned by [[Gavin Banks]]. While Layla was deep inside Atlantis trying to open the throne room, [[Sigma Team]] attacked the ship. The cell drove them off, though [[Kiyoshi Takakura]] was wounded. Alannah phoned Layla to warn her that someone was listening in on their communications, and the team went dark until Atlantis could safely be opened.\n\nWhen contact resumed, Layla told the team about her confrontation with Sigma Team's commander, [[Juhani Otso Berg]], and ||@The Fate of Atlantis: the death of the cell's doctor, [[Victoria Bibeau]]||. She asked to be picked up from the vault. ||@Assassin's Creed: Valhalla: Afterwards the relationship between Layla and both Alannah and Kiyoshi was strained, and they went their separate ways.||",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "The Lost Tales of Greece",
+        "The Fate of Atlantis",
+        "Assassin's Creed: Valhalla"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 2017,
+      "label": "2017",
+      "text": "Recruited into the Assassin Order by William Miles while a student in Boston.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Boston",
+      "refs": [
+        "William Miles"
+      ]
+    },
+    {
+      "year": 2017,
+      "month": 8,
+      "label": "August 2017",
+      "text": "Named by Layla Hassan as a candidate for the Quebec mission, but kept out of the field because she was still in training.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Quebec",
+      "refs": [
+        "Layla Hassan"
+      ]
+    },
+    {
+      "year": 2018,
+      "label": "2018",
+      "text": "Joined Layla Hassan's cell as its historian during the search for Herodotos' Lost Histories.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Layla Hassan",
+        "Lost Histories"
+      ]
+    },
+    {
+      "year": 2018,
+      "label": "2018",
+      "text": "Travelled with the cell to Thera aboard the Altaïr II. Sigma Team attacked the ship, and Alannah warned Layla that their communications were being monitored.",
+      "media": [
+        "The Lost Tales of Greece"
+      ],
+      "place": "Thera",
+      "refs": [
+        "Altaïr II",
+        "Sigma Team",
+        "Kiyoshi Takakura"
+      ]
+    },
+    {
+      "year": 2018,
+      "label": "After the Atlantis mission, 2018",
+      "text": "Her and Kiyoshi Takakura's relationship with Layla Hassan became strained, and they went their separate ways.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Layla Hassan",
+        "Kiyoshi Takakura"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassins",
+      "kind": "member-of",
+      "label": "recruit"
+    },
+    {
+      "to": "Assassin cell",
+      "kind": "member-of",
+      "label": "Layla Hassan's cell",
+      "note": "Her role there was historian, in 2018."
+    },
+    {
+      "to": "William Miles",
+      "kind": "ally-of",
+      "label": "recruiter",
+      "note": "He recruited her into the Order in 2017."
+    },
+    {
+      "to": "Layla Hassan",
+      "kind": "ally-of",
+      "label": "cell leader",
+      "note": "She supplied historical details on Herodotos while Layla relived Kassandra's memories."
+    },
+    {
+      "to": "Kiyoshi Takakura",
+      "kind": "ally-of",
+      "label": "cell member"
+    },
+    {
+      "to": "Gavin Banks",
+      "kind": "ally-of",
+      "label": "ship owner",
+      "note": "The cell travelled to Thera on his ship, the Altaïr II."
+    },
+    {
+      "to": "Sigma Team",
+      "kind": "enemy-of",
+      "note": "The cell fought them off when they attacked the ship at Thera."
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "relative-of",
+      "label": "possible ancestor",
+      "note": "Fans read her Irish sailor great-great-grandfather and her luck remark as a hint, which no release confirms.",
+      "certainty": "theory"
+    },
+    {
+      "to": "Boston",
+      "kind": "born-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting",
+      "note": "First appearance, voice only."
+    },
+    {
+      "media": "The Lost Tales of Greece",
+      "role": "supporting",
+      "note": "Voice only."
+    },
+    {
+      "media": "The Fate of Atlantis",
+      "role": "supporting",
+      "note": "Voice only."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned",
+      "note": "Mentioned in modern-day conversation."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Elana Dunkelman voices Alannah, and also voices the Pythia and a servant helot in the same game.",
+      "kind": "development"
+    },
+    {
+      "text": "In an optional conversation in the first modern-day sequence of Odyssey, Alannah says her great-great-grandfather was an Irish sailor and adventurer. Layla replies that Alannah makes her own luck, the catchphrase of Shay Cormac from Assassin's Creed Rogue (2014).",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The Shay Cormac reference could hint at a family link between Shay and Alannah. No release states it.",
+      "kind": "continuity",
+      "certainty": "theory"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alannah Ryan",
+      "url": "https://assassinscreed.fandom.com/wiki/Alannah_Ryan",
+      "site": "acwiki"
+    }
+  ]
+}

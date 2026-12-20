@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-syndicate",
+  "title": "Assassin's Creed: Syndicate",
+  "batch": 6,
+  "of": 15,
+  "group": "chain 2 of 10",
+  "output": "research/digests/assassin-s-creed-syndicate/06.md",
+  "pages": [
+    {
+      "title": "Freedom of the Press",
+      "slug": "freedom-of-the-press",
+      "path": "research/cache/acwiki/text/fr/freedom-of-the-press.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 10756
+    },
+    {
+      "title": "The Crate Escape",
+      "slug": "the-crate-escape",
+      "path": "research/cache/acwiki/text/th/the-crate-escape.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 6697
+    },
+    {
+      "title": "A Spoonful of Syrup",
+      "slug": "a-spoonful-of-syrup",
+      "path": "research/cache/acwiki/text/a-/a-spoonful-of-syrup.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 5639
+    },
+    {
+      "title": "Unnatural Selection",
+      "slug": "unnatural-selection",
+      "path": "research/cache/acwiki/text/un/unnatural-selection.wiki",
+      "date": "July 1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 5963
+    },
+    {
+      "title": "On the Origin of Syrup",
+      "slug": "on-the-origin-of-syrup",
+      "path": "research/cache/acwiki/text/on/on-the-origin-of-syrup.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 4971
+    }
+  ]
+}

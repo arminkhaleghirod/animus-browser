@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 26,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "suleiman-i",
+      "title": "Suleiman I",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/su/suleiman-i.wiki",
+      "source_chars": 15612,
+      "wikipedia": null,
+      "output": "data/entities/character/suleiman-i.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Ottoman prince allied with Ezio against Ahmet"
+        }
+      ]
+    },
+    {
+      "id": "micheletto-corella",
+      "title": "Micheletto Corella",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/mi/micheletto-corella.wiki",
+      "source_chars": 15527,
+      "wikipedia": null,
+      "output": "data/entities/character/micheletto-corella.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "antagonist",
+          "note": "Cesare's personal assassin; hunts Pietro for the castle key."
+        }
+      ]
+    },
+    {
+      "id": "flavius-metellus",
+      "title": "Flavius Metellus",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fl/flavius-metellus.wiki",
+      "source_chars": 15424,
+      "wikipedia": null,
+      "output": "data/entities/character/flavius-metellus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "Caesar's lieutenant and the Order's leader in Egypt, the Lion."
+        }
+      ]
+    }
+  ]
+}

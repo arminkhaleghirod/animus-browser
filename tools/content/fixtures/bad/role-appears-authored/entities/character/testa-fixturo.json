@@ -1,0 +1,179 @@
+{
+  "id": "testa-fixturo",
+  "type": "character",
+  "wiki_title": "Testa Fixturo",
+  "name": "Testa Fixturo",
+  "aliases": [
+    "Fixturo the Elder"
+  ],
+  "tagline": "Invented senator of the Fixture Republic",
+  "summary": "Testa Fixturo is an invented senator who exists to exercise the content tools. She first appears in [[Fixture's Creed]]. Her life runs from the civil wars to the first emperor's death.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -49,
+    "end": 14,
+    "label": "Late Republic"
+  },
+  "facts": {
+    "born": {
+      "year": -49,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 49 BCE",
+      "place": "Fixtureville"
+    },
+    "died": {
+      "year": 14,
+      "month": 8,
+      "day": 19,
+      "label": "19 August 14 CE",
+      "place": "Fixtureville",
+      "cause": "old age"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Fixturan",
+    "occupations": [
+      "senator",
+      "spymaster"
+    ],
+    "affiliations": [
+      {
+        "group": "Order of Stubs",
+        "role": "Grand Master",
+        "from": -30,
+        "to": 10
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Fixture's Creed"
+  },
+  "sections": [
+    {
+      "heading": "Early years",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "body": "Testa was born in [[Fixtureville]] while the civil wars were at their height. Her father, [[Mario Mockito]], raised her among the Stubs, and a tutor called [[Nonexistent Person]] taught her letters.\n\nBy sixteen she had joined the [[Order of Stubs]]."
+    },
+    {
+      "heading": "Later life",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "body": "A decade later she held the [[Apple of Mocking]]. ||She dies of old age in Fixtureville||, and the Order buries her without ceremony.\n\nShe left a short will. ||@Fixture's Creed: Brotherhood of Stubs: Her ashes are scattered at the Café d'Épreuve||."
+    },
+    {
+      "heading": "Reception in the Order",
+      "media": [
+        "Fixture's Creed",
+        "Fixture's Creed: Brotherhood of Stubs"
+      ],
+      "body": "Opinion of her split along generational lines. ||@Fixture's Creed: Younger members revered her as a founder||, while ||@Fixture's Creed: Brotherhood of Stubs: older members blamed her for the schism||."
+    }
+  ],
+  "moments": [
+    {
+      "year": -49,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 49 BCE",
+      "text": "Testa is born in Fixtureville to Mario Mockito.",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "place": "Fixtureville",
+      "refs": [
+        "Mario Mockito"
+      ]
+    },
+    {
+      "year": -47,
+      "circa": true,
+      "label": "c. 47 BCE",
+      "text": "She first handles the Apple of Mocking as a child.",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "refs": [
+        "Apple of Mocking"
+      ]
+    },
+    {
+      "year": 14,
+      "month": 8,
+      "day": 19,
+      "label": "19 August 14 CE",
+      "text": "Testa dies.",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "place": "Fixtureville",
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Mario Mockito",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Émile Fixtûro",
+      "kind": "mentor-of",
+      "label": "student",
+      "note": "She trained him for two years."
+    },
+    {
+      "to": "Émile Fixtûro",
+      "kind": "ally-of",
+      "label": "comrade"
+    },
+    {
+      "to": "Order of Stubs",
+      "kind": "leader-of",
+      "label": "order",
+      "from": -30,
+      "until": 10
+    },
+    {
+      "to": "Apple of Mocking",
+      "kind": "owner-of",
+      "label": "relic"
+    },
+    {
+      "to": "Cafe d’Epreuve",
+      "kind": "born-in",
+      "label": "birthplace"
+    },
+    {
+      "to": "Ghost Nobody",
+      "kind": "friend-of"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Fixture's Creed",
+      "role": "appears",
+      "note": "Leads the Fixtureville plot."
+    },
+    {
+      "media": "Fixture's Creed: Brotherhood of Stubs",
+      "role": "cameo"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The name is a joke on test fixtures.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

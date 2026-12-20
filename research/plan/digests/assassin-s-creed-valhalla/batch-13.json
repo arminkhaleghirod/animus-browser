@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 13,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/13.md",
+  "pages": [
+    {
+      "title": "Walls and Shadows",
+      "slug": "walls-and-shadows",
+      "path": "research/cache/acwiki/text/wa/walls-and-shadows.wiki",
+      "date": "873 CE",
+      "location": "Lunden, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 25683
+    },
+    {
+      "title": "Smashing the Compass",
+      "slug": "smashing-the-compass",
+      "path": "research/cache/acwiki/text/sm/smashing-the-compass.wiki",
+      "date": "873 CE",
+      "location": "Lunden, Danelaw",
+      "source": "Eivor Varinsdottir",
+      "length": 16458
+    },
+    {
+      "title": "Reporting on Lunden",
+      "slug": "reporting-on-lunden",
+      "path": "research/cache/acwiki/text/re/reporting-on-lunden.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2874
+    }
+  ]
+}

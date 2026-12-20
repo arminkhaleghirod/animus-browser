@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-brotherhood",
+  "title": "Assassin's Creed: Brotherhood",
+  "batch": 5,
+  "of": 5,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-brotherhood/05.md",
+  "pages": [
+    {
+      "title": "Demilitarization",
+      "slug": "demilitarization",
+      "path": "research/cache/acwiki/text/de/demilitarization.wiki",
+      "date": "August 1503",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3424
+    },
+    {
+      "title": "Seeing Red",
+      "slug": "seeing-red",
+      "path": "research/cache/acwiki/text/se/seeing-red.wiki",
+      "date": "September 1503",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3132
+    },
+    {
+      "title": "All Roads Lead To...",
+      "slug": "all-roads-lead-to",
+      "path": "research/cache/acwiki/text/al/all-roads-lead-to.wiki",
+      "date": "December 1503",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 5735
+    },
+    {
+      "title": "Pax Romana",
+      "slug": "pax-romana",
+      "path": "research/cache/acwiki/text/pa/pax-romana.wiki",
+      "date": "12 March 1507",
+      "location": "Viana, Kingdom of Navarre",
+      "source": "Ezio Auditore da Firenze",
+      "length": 9640
+    },
+    {
+      "title": "A Seed",
+      "slug": "a-seed",
+      "path": "research/cache/acwiki/text/a-/a-seed.wiki",
+      "date": "1506",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 1978
+    }
+  ]
+}

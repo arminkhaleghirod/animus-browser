@@ -1,0 +1,75 @@
+{
+  "id": "sakai",
+  "type": "location",
+  "wiki_title": "Sakai",
+  "name": "Sakai",
+  "aliases": [],
+  "tagline": "Major seaport in Osaka Prefecture, where Yasuke arrived in Japan in 1579",
+  "summary": "Sakai is a city in Osaka Prefecture, Japan, and a major seaport. In the Sengoku period it was the main trading and commercial port of the province of Izumi. It appears in *Assassin's Creed: Shadows* and *Tales of Iga*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1579,
+    "end": 1579,
+    "label": "Sengoku period"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Izumi Settsu",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A port city of Izumi",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Sakai lies in what is now Osaka Prefecture. It was a major seaport, and the main trading and commercial port of the province of Izumi within [[Izumi Settsu]].\n\n[[Yasuke]] arrived in Japan there in 1579. He had been brought over as a slave on [[Portuguese Empire|Portuguese]] ships."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1579,
+      "label": "1579",
+      "text": "Yasuke arrives at the port of Sakai, brought to Japan as a slave on Portuguese ships.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Sakai",
+      "refs": [
+        "Yasuke"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Izumi Settsu",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Osaka",
+      "kind": "located-in",
+      "label": "prefecture"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "setting",
+      "note": "Yasuke arrives at the port."
+    },
+    {
+      "media": "Assassin's Creed: Shadows – Tales of Iga",
+      "role": "setting"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Sakai",
+      "url": "https://assassinscreed.fandom.com/wiki/Sakai",
+      "site": "acwiki"
+    }
+  ]
+}

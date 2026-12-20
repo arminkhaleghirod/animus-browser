@@ -1,0 +1,93 @@
+{
+  "id": "scotland-yard",
+  "type": "location",
+  "wiki_title": "Scotland Yard",
+  "name": "Scotland Yard",
+  "aliases": [],
+  "tagline": "Headquarters of the Metropolitan Police Service on the Strand in London",
+  "summary": "Scotland Yard is the headquarters of the Metropolitan Police Service, located in the Strand, London. The land once held a residence of the Scottish monarchy.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1829,
+    "end": 1872,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "London",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "From Scottish residence to police headquarters",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Before the building existed, the land belonged to King [[Kenneth III of Scotland]], who received it from King [[Edgar the Peaceful]] of [[England]] in the 10th century. For nearly 600 years it was where the [[Scotland|Scottish]] monarchy stayed when visiting England.\n\nWhen Scotland and England unified in 1707, the palace was demolished and government buildings and residences were built on the site. After Prime Minister [[Robert Peel]] created the [[Metropolitan Police Service]] in 1829, the area became its headquarters. The rear entrance opened onto Great Scotland Yard, which gave the police force its name around the world."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1707,
+      "label": "1707",
+      "text": "Scotland unifies with England and the palace on the site is demolished.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1829,
+      "label": "1829",
+      "text": "Robert Peel creates the Metropolitan Police Service and the site is chosen as its headquarters.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Robert Peel",
+        "Metropolitan Police Service"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "the Strand",
+      "kind": "located-in",
+      "label": "street"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Locus",
+      "role": "setting"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Scotland Yard",
+      "url": "https://assassinscreed.fandom.com/wiki/Scotland_Yard",
+      "site": "acwiki"
+    },
+    {
+      "title": "Database: Scotland Yard",
+      "url": "https://assassinscreed.fandom.com/wiki/Database:_Scotland_Yard",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "house-of-wisdom",
+  "type": "location",
+  "wiki_title": "House of Wisdom",
+  "name": "House of Wisdom",
+  "aliases": [
+    "Bayt al-Hikmah"
+  ],
+  "tagline": "Baghdad's great library and academy under the Abbasid caliphs",
+  "summary": "The House of Wisdom was a library, public academy and center of learning in Baghdad, the capital of the Abbasid Caliphate. Built under Caliph al-Mansur, it was one of the largest public libraries in the world during the Islamic Golden Age.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 754,
+    "end": 1258,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Baghdad",
+    "real_world": true,
+    "status": "destroyed in the Mongol sack of Baghdad in 1258"
+  },
+  "sections": [
+    {
+      "heading": "The caliphs' library",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Mirage – Daughter of No One"
+      ],
+      "body": "The second [[Abbasid Caliphate]] caliph, [[al-Mansur]], had the House of Wisdom built in [[Baghdad]], first as a royal library where ancient knowledge was kept and translated into Arabic. It was modeled on the [[Library of Alexandria]] and the Gundishapur Academy in [[Iran]], and like them it was later opened to the public.\n\nIn 819 a young thief, [[Roshan]], hid in the library while on the run for killing her abusive husband. She learned under an old engineer, [[Bakhit]], who after three months offered her work as his assistant and a home in [[Tabriz]]. She left with him. Around 820 the mathematician [[Muhammad ibn Musa al-Khwarizmi]] became astronomer and head librarian, and he began teaching astronomy and mathematics to a young [[Basim Ibn Ishaq]], a frequent visitor."
+    },
+    {
+      "heading": "The Martyrs of Agaunum in 824",
+      "media": [
+        "Assassin's Creed: Mirage – Daughter of No One"
+      ],
+      "body": "In 824 part of the House was closed for a meeting between the [[Martyrs of Agaunum]] and a buyer, an agent of the [[Order of the Ancients]] who wanted a case the Martyrs held. ||The mercenaries Roshan, the Roman pirate [[Dias]] and the Persian [[Azadeh]] attacked and killed the Martyrs, and their employer, the [[Master Assassin]] [[Fuladh Al Haami]], killed the buyer. Dias grabbed the case, triggered its explosive defense and died. Fuladh took the case and offered Roshan a place with the [[Assassins|Hidden Ones]], which she accepted.||"
+    },
+    {
+      "heading": "Trouble at the House in the 860s",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "By the 860s [[Fazil Fahim al-Kemsa]] was in charge of the House and its district. ||@Assassin's Creed: Mirage: He was one of the leaders of the Order, which had placed him there.|| With his subordinates [[Hassan]] and [[Zahra]] he built the [[Alruh]], a machine for deciphering [[Memory Seals]], and set a library fire to steal a manuscript he then tried to decode.\n\nBasim, by then an initiate of the Hidden Ones of Alamut, was sent to expose the corruption and find the vanished inventor [[Ahmad ibn Musa]]. ||@Assassin's Creed: Mirage: He rescued the scholar [[Hunayn ibn Ishaq]], whom Zahra had forced to work on the manuscript, and assassinated her. He then found Ahmad in a desert excavation site, guided by the workshop assistant [[Hamid Al-Haleem]], and assassinated Hassan, who had wanted the inventor to finish the Alruh.|| During a Great Symposium Basim returned for Fazil. ||@Assassin's Creed: Mirage: Fazil had retreated to a hidden chamber under the House to continue his Alruh experiments. His newest test subject was Basim in disguise, and Basim killed him, ending the Order's hold on the House.|| He also found the Kitab al-Azif for the author [[Al-Jahiz]]."
+    },
+    {
+      "heading": "Decline",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "From 836 the caliphs regularly left Baghdad, and the House is rarely mentioned after the reign of [[al-Mutawakkil]] (847 to 861). It held at least 8,000 Arabic books, listed in Ibn al-Nadim's *Kitab al-Fihrist* of 987. The Mongols destroyed it in the [[sack of Baghdad]] in 1258."
+    }
+  ],
+  "moments": [
+    {
+      "year": 819,
+      "label": "819",
+      "text": "The thief Roshan shelters in the House of Wisdom and begins to learn from the engineer Bakhit.",
+      "media": [
+        "Assassin's Creed: Mirage – Daughter of No One"
+      ],
+      "place": "House of Wisdom"
+    },
+    {
+      "year": 820,
+      "circa": true,
+      "label": "c. 820",
+      "text": "Al-Khwarizmi is appointed astronomer and head librarian and begins teaching the young Basim.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "House of Wisdom"
+    },
+    {
+      "year": 824,
+      "label": "824",
+      "text": "Roshan, Dias and Azadeh attack the Martyrs of Agaunum at the House, and Fuladh offers Roshan a place with the Hidden Ones.",
+      "media": [
+        "Assassin's Creed: Mirage – Daughter of No One"
+      ],
+      "place": "House of Wisdom",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage – Daughter of No One"
+    },
+    {
+      "year": 836,
+      "label": "From 836",
+      "text": "The Abbasid caliphs begin regular absences from Baghdad, and the House is thereafter rarely mentioned.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Fazil Fahim al-Kemsa runs the House for the Order of the Ancients and builds the Alruh. Basim investigates and ends the Order's hold.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "House of Wisdom",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 987,
+      "label": "987",
+      "text": "Ibn al-Nadim compiles the Kitab al-Fihrist, which lists at least 8,000 Arabic books held by the House.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "year": 1258,
+      "label": "1258",
+      "text": "The Mongol sack of Baghdad destroys the House of Wisdom.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Baghdad",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "al-Mansur",
+      "kind": "created-by",
+      "label": "founding caliph"
+    },
+    {
+      "to": "Fazil Fahim al-Kemsa",
+      "kind": "ruled",
+      "label": "head of the House"
+    },
+    {
+      "to": "Muhammad ibn Musa al-Khwarizmi",
+      "kind": "lived-in",
+      "label": "astronomer and head librarian"
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "lived-in",
+      "label": "visitor and Hidden One"
+    },
+    {
+      "to": "Roshan",
+      "kind": "lived-in",
+      "label": "refugee and student"
+    },
+    {
+      "to": "Bakhit",
+      "kind": "lived-in",
+      "label": "engineer"
+    },
+    {
+      "to": "Al-Jahiz",
+      "kind": "lived-in",
+      "label": "author"
+    },
+    {
+      "to": "Martyrs of Agaunum",
+      "kind": "died-in",
+      "label": "mercenary company",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage – Daughter of No One"
+    },
+    {
+      "to": "Alruh",
+      "kind": "owner-of",
+      "label": "machine built in the House"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned",
+      "note": "Basim recalls al-Khwarizmi teaching him astronomy and mathematics there."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "main-setting",
+      "note": "Basim investigates the Order of the Ancients' work on the Alruh."
+    },
+    {
+      "media": "Assassin's Creed: Mirage – Daughter of No One",
+      "role": "setting",
+      "note": "Roshan shelters here in 819 and returns in 824 on a job."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The House of Wisdom stood within the Round City of Baghdad. The game places it in the outlying Abbasiyah district.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "House of Wisdom",
+      "url": "https://assassinscreed.fandom.com/wiki/House_of_Wisdom",
+      "site": "acwiki"
+    }
+  ]
+}

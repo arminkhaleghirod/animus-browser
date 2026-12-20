@@ -1,0 +1,209 @@
+{
+  "id": "jasoor-ibn-basil",
+  "type": "character",
+  "wiki_title": "Jasoor ibn Basil",
+  "name": "Jasoor ibn Basil",
+  "aliases": [
+    "Al-Rukh",
+    "The Roc"
+  ],
+  "tagline": "Abbasid general of the Turkic Army in 9th-century Baghdad",
+  "summary": "Jasoor ibn Basil was a general in the Abbasid Turkic Army at Baghdad in the 860s, with a long military record behind him. He served under the warlord Wasif al-Turki against the Zanj Rebellion. He appears in *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad, 860s"
+  },
+  "facts": {
+    "died": {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "place": "Qasr Salih",
+      "cause": "killed in a duel with Basim",
+      "killer": "Basim Ibn Ishaq"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Abbasid",
+    "occupations": [
+      "general"
+    ],
+    "affiliations": [
+      {
+        "group": "Turkic Army",
+        "role": "general"
+      },
+      {
+        "group": "Abbasid Caliphate"
+      },
+      {
+        "group": "Order of the Ancients",
+        "role": "cryptonym Al-Rukh"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "A general with a guarded past",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Jasoor ibn Basil was a general of the [[Turkic Army]] in [[Baghdad]] under the [[Abbasid Caliphate]]. His long and successful career carried him up through the ranks, ||but he was a coward who took credit for victories won by his fellow soldiers and went to great lengths to keep that secret||. [[Ali ibn Muhammad]] knew of him and called him a coward who stole credit for victories won by others.\n\n||By the 860s Jasoor had joined the [[Order of the Ancients]], where his cryptonym was Al-Rukh, the Roc. He served under the warlord [[Wasif al-Turki]] with another military commander, [[Nadir ibn Havid]].||"
+    },
+    {
+      "heading": "The Zanj rebels",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Jasoor and Nadir were charged with ending the brewing [[Zanj Rebellion]], and they worked with an Abbasid captain, [[Dogan bin Arslan]], to draw out its leader, Ali. Jasoor sent Dogan a letter asking him to the [[Officers' Club]] to report on the rebel hunt in [[Jarjaraya]] and on a stranger who was asking questions around the town. The stranger was [[Basim Ibn Ishaq]].\n\nWhile they waited for Dogan, Jasoor brought up the widow of an executed rebel. Nadir suggested he take her as a slave, but Jasoor refused, afraid of Wasif's wrath if he stepped out of line. He admitted that his integrity was under constant question, and Nadir replied that his loyalty and his killing of rebels should silence the rumors. When soldiers came in with news that ||Dogan had been found dead||, both men left the club for their own safety. The intruder they suspected was Basim, a [[Assassins|Hidden One]] who ||had killed Dogan|| and listened to their conversation."
+    },
+    {
+      "heading": "Qasr Salih",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Afraid for his life, Jasoor withdrew to his villa at the [[Qasr Salih]] and added to its guard in case Dogan's killer came for him next. Basim got in anyway and found Jasoor with his guards in his private quarters. ||Basim killed the guards. Jasoor called out for more of them but was left to face Basim alone, and Basim killed him.\n\nOn the body Basim found a letter from Wasif, signed with the alias Al-Mardikhwar. It confronted Jasoor about his fabricated military career and ordered him to meet Wasif at the [[The Great Garrison|Great Garrison]] to discuss it.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "General of the Turkic Army at Baghdad, tasked with ending the Zanj Rebellion alongside Nadir ibn Havid.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Turkic Army",
+        "Zanj Rebellion",
+        "Nadir ibn Havid"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Writes to Dogan bin Arslan to invite him to the Officers' Club, then waits there with Nadir until soldiers report that Dogan is dead.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Officers' Club",
+      "refs": [
+        "Dogan bin Arslan",
+        "Nadir ibn Havid"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Killed by Basim Ibn Ishaq at his villa in the Qasr Salih; a letter from Wasif al-Turki about his false military record is found on him.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Qasr Salih",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Wasif al-Turki"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Turkic Army",
+      "kind": "member-of",
+      "label": "general"
+    },
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "served",
+      "label": "employer"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "member",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Wasif al-Turki",
+      "kind": "commanded-by",
+      "label": "superior in the Order",
+      "note": "Wasif summoned him to the Great Garrison over his invented record.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Nadir ibn Havid",
+      "kind": "ally-of",
+      "label": "fellow commander of the Order",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Dogan bin Arslan",
+      "kind": "ally-of",
+      "label": "Abbasid captain",
+      "note": "Jasoor invited him to the Officers' Club."
+    },
+    {
+      "to": "Ali ibn Muhammad",
+      "kind": "enemy-of",
+      "label": "rebel leader"
+    },
+    {
+      "to": "Zanj Rebellion",
+      "kind": "participated-in",
+      "note": "Fought it on the Abbasid side."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Qasr Salih",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "antagonist",
+      "note": "Ancient killed by Basim at Qasr Salih."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "His cryptonym Al-Rukh refers to the Roc, a giant bird of prey from Middle Eastern mythology that appears in tales of *One Thousand and One Nights*."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jasoor ibn Basil",
+      "url": "https://assassinscreed.fandom.com/wiki/Jasoor_ibn_Basil",
+      "site": "acwiki"
+    }
+  ]
+}

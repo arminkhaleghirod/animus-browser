@@ -1,0 +1,97 @@
+{
+  "id": "apollodorus-estate",
+  "type": "location",
+  "wiki_title": "Apollodorus' Estate",
+  "name": "Apollodorus' Estate",
+  "aliases": [],
+  "tagline": "Estate in the Kanopos Nome where Cleopatra's advisor received Bayek",
+  "summary": "Apollodorus' Estate belonged to Apollodorus, the most trusted advisor of the pharaoh Cleopatra. It lies in the Kanopos Nome in Egypt, employed farmers, a Master of Arms and a blacksmith, and became the first makeshift base of the Hidden Ones.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Kanopos Nome",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "The estate in 48 BCE",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 48 BCE [[Apollodorus]] invited the [[Medjay]] [[Bayek]] of [[Siwa]] to his estate. There Bayek was reunited with [[Aya]] and met [[Cleopatra]] and [[Pasherenptah]], High Priest of [[Ptah]] in [[Memphis]]. The pair learned of the [[Order of the Ancients]], a group manipulating [[Ptolemy XIII]], Cleopatra's younger brother and co-ruler, in order to rule Egypt. Cleopatra asked Bayek to become her Medjay and swapped his cotton badge for a gold one. He agreed and set out after the order.\n\nThe next day the steward [[Pelias]] asked Bayek to collect a letter from the pigeon tower, since a young servant, [[Ruia]], sent for it earlier had not returned. ||Bayek found Ruia dead in a cart of hay, concluded that the Master of Arms, [[Dymnos]], had killed her, and killed Dymnos in the barracks in self-defence.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Apollodorus invites Bayek to the estate, where Cleopatra and Pasherenptah tell him of the Order of the Ancients and Cleopatra makes him her Medjay.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Cleopatra",
+        "Apollodorus"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE, the following day",
+      "text": "||Bayek finds Ruia's body and kills the Master of Arms Dymnos in the barracks.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Ruia",
+        "Dymnos"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Kanopos Nome",
+      "kind": "located-in",
+      "label": "nome"
+    },
+    {
+      "to": "Egypt",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Apollodorus",
+      "kind": "owned-by",
+      "label": "owner"
+    },
+    {
+      "to": "Hidden Ones",
+      "kind": "based-in",
+      "label": "first makeshift base",
+      "note": "It became the first makeshift base of the Hidden Ones."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Bayek and Aya meet Cleopatra here and learn of the Order of the Ancients."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Apollodorus' Estate",
+      "url": "https://assassinscreed.fandom.com/wiki/Apollodorus%27_Estate",
+      "site": "acwiki"
+    }
+  ]
+}

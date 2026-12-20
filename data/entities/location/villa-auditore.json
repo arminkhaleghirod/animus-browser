@@ -1,0 +1,300 @@
+{
+  "id": "villa-auditore",
+  "type": "location",
+  "wiki_title": "Villa Auditore",
+  "name": "Villa Auditore",
+  "aliases": [
+    "Auditore Villa"
+  ],
+  "tagline": "Fortified family home of the Auditore in Monteriggioni and base of the Italian Assassins",
+  "summary": "The Villa Auditore is the largest building in the Tuscan town of Monteriggioni. The Auditore family lived there and used it as the headquarters of the Italian Assassins until the siege of 1500. A Sanctuary lies beneath it.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1290,
+    "end": 2012,
+    "label": "Auditore stronghold"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Monteriggioni",
+    "real_world": false,
+    "status": "Heavily damaged in the siege of 2 January 1500 and still ruined in 2012"
+  },
+  "sections": [
+    {
+      "heading": "Domenico's villa",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "The villa was built in 1290, and a Florentine attack in 1320 damaged its facade. In August 1327 [[Domenico Auditore]] bought it, added a new facade and a [[painting gallery]], and made it a fortified home and a training ground for the town, with hidden rooms throughout. He later built the [[Auditore Family Crypt]], and an escape route running north out of the town was later joined to it.\n\nThe [[Sanctuary]] lies below, entered through a hidden stair behind the bookcase in Mario's study. Seven Assassin statues stand in it. Six carry [[Assassin Seals]] that open the gate before the statue of [[Altaïr Ibn-La'Ahad]], which held the [[Armor of Altaïr]]."
+    },
+    {
+      "heading": "Mario and Ezio",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "By 1436 the brothers [[Mario Auditore|Mario]] and [[Giovanni Auditore da Firenze|Giovanni]] lived in the villa. Mario became its sole master in 1454 and spent his money on war and mercenaries, so it decayed into a store for weapons and, for a time, the [[Shroud of Eden 1|Shroud of Eden]]. He questioned the Florentine spy [[Luciano Pezzati]] there.\n\nIn January 1477 [[Ezio Auditore da Firenze|Ezio]], [[Maria Auditore da Firenze|Maria]] and [[Claudia Auditore da Firenze|Claudia]] came for refuge after ||@Assassin's Creed II: Giovanni, Federico and Petruccio were executed||. Ezio stayed, funded the renovation, and by late December 1499 the villa was an opulent Assassin headquarters. In the study, the Codex Wall showed a world map of the Pieces of Eden once Ezio had set every page. Maria's room held a box for the feathers Ezio collected for her."
+    },
+    {
+      "heading": "The siege and after",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "On 2 January 1500 papal forces under [[Cesare Borgia]] besieged Monteriggioni. ||@Assassin's Creed: Brotherhood: Mario was killed and the villa was devastated.|| During the attack a cannonball hit Ezio's room, where he was with [[Caterina Sforza]], and the ceiling fell on the Armor of Altaïr. Ezio left it behind. The Borgia destroyed or stole the paintings.\n\nAbout 1501 [[Lo Sparviero]] guarded the crypt and killed the bribed guards who waited at the villa for the Templar spy [[Pietro de Galencia]]. The Auditore later took the town back but apparently did not return to the villa, and the damage was still visible in 2012."
+    },
+    {
+      "heading": "The villa in 2012",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "By 2012 the villa was a World Preservation Site with a plaque that told of its destruction in the Borgia campaign of 1500. On 16 September 2012 [[Desmond Miles]], [[Lucy Stillman]], [[Rebecca Crane]] and [[Shaun Hastings]] settled in the Sanctuary to hide from the Templars. They lived in the villa until 10 October and went out only for supplies."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1290,
+      "label": "1290",
+      "text": "The villa is built. The identity of the builder is unknown.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 1320,
+      "label": "1320",
+      "text": "A Florentine attack damages the villa's facade.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 1327,
+      "month": 8,
+      "day": 13,
+      "label": "13 August 1327",
+      "text": "Domenico Auditore buys the villa, builds a new facade and a painting gallery, and redesigns it as a fortified home and a training ground for the town.",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Domenico Auditore"
+      ]
+    },
+    {
+      "year": 1436,
+      "label": "By 1436",
+      "text": "Mario and Giovanni Auditore, the newest generation of Auditore Assassins, live in the villa.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Mario Auditore",
+        "Giovanni Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1454,
+      "label": "1454",
+      "text": "Mario becomes sole ruler of Monteriggioni and the villa's main resident. He starts using the painting gallery to hold art imported through Giovanni's Florentine connections, and interrogates Luciano Pezzati in the villa.",
+      "media": [
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Luciano Pezzati"
+      ]
+    },
+    {
+      "year": 1477,
+      "month": 1,
+      "label": "January 1477",
+      "text": "Ezio, Maria and Claudia Auditore reach the villa seeking refuge after the executions of Giovanni, Federico and Petruccio.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Maria Auditore da Firenze",
+        "Claudia Auditore da Firenze"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1499,
+      "month": 12,
+      "label": "Late December 1499",
+      "text": "The renovated villa is an opulent headquarters of the Italian Assassins.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 1500,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1500",
+      "text": "Papal forces under Cesare Borgia besiege Monteriggioni, kill Mario and devastate the villa. A cannonball collapses the ceiling of Ezio's room onto the Armor of Altaïr, which he leaves behind. The villa is abandoned.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Cesare Borgia",
+        "Caterina Sforza",
+        "Armor of Altaïr"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1501,
+      "circa": true,
+      "label": "Around 1501",
+      "text": "Lo Sparviero kills the bribed guards waiting at the villa for Pietro de Galencia, but the chest Pietro stole is already in Templar hands.",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "refs": [
+        "Lo Sparviero",
+        "Pietro de Galencia"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1554,
+      "label": "1554",
+      "text": "Giovannino Zeti betrays Monteriggioni to the Medici, who let the Auditore keep ruling the town as their vassals.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Giovannino Zeti",
+        "House of Medici"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 16,
+      "label": "16 September 2012",
+      "text": "Desmond Miles, Lucy Stillman, Rebecca Crane and Shaun Hastings set up a base in the Sanctuary beneath the villa. Another account dates their arrival in town to 9 September.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Lucy Stillman",
+        "Rebecca Crane",
+        "Shaun Hastings"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "day": 10,
+      "label": "10 October 2012",
+      "text": "The Assassin team leaves the villa and Monteriggioni.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Monteriggioni",
+      "kind": "located-in",
+      "label": "town"
+    },
+    {
+      "to": "House of Auditore",
+      "kind": "owned-by",
+      "label": "family home"
+    },
+    {
+      "to": "Domenico Auditore",
+      "kind": "created-by",
+      "label": "renovated by",
+      "note": "He bought the villa in 1327 and rebuilt its facade."
+    },
+    {
+      "to": "Sanctuary",
+      "kind": "owner-of",
+      "label": "chamber beneath"
+    },
+    {
+      "to": "Auditore Family Crypt",
+      "kind": "owner-of",
+      "label": "family crypt"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "main-setting",
+      "note": "Ezio's headquarters, restored through his investments."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "setting",
+      "note": "Mario Auditore stores the Shroud of Eden here and questions Luciano Pezzati."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "main-setting",
+      "note": "The villa falls in the siege of 1500 and shelters Desmond's team in 2012."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "setting",
+      "note": "A database entry dates Domenico's purchase of the villa."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "The villa appears as a painting."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "setting",
+      "note": "Lo Sparviero fights bribed guards at the villa."
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "setting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The villa is fictional but looks something like the Villa di Maiano in Fiesole, northwest of Florence, in form, central portico, number of floors and tower. The Sforza and later the Pazzi owned the real villa, and a pattern on its iron gate resembles the Assassin insignia.",
+      "kind": "history"
+    },
+    {
+      "text": "The villa appears on the banner of Shaun Hastings' coffee stand in Assassin's Creed IV: Black Flag.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "One of Clay Kaczmarek's glyphs sat on a villa wall in Assassin's Creed II and was gone when the villa returned in Brotherhood.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Villa Auditore",
+      "url": "https://assassinscreed.fandom.com/wiki/Villa_Auditore",
+      "site": "acwiki"
+    }
+  ]
+}

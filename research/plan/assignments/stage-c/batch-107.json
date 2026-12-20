@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 107,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "tomb-of-alexander-the-great",
+      "title": "Tomb of Alexander the Great",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/to/tomb-of-alexander-the-great.wiki",
+      "source_chars": 3157,
+      "wikipedia": null,
+      "output": "data/entities/location/tomb-of-alexander-the-great.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Tomb the Order investigates before the siege."
+        }
+      ]
+    },
+    {
+      "id": "caribbean",
+      "title": "Caribbean",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ca/caribbean.wiki",
+      "source_chars": 3086,
+      "wikipedia": null,
+      "output": "data/entities/location/caribbean.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Haytham and Connor chase Church's ship here"
+        }
+      ]
+    },
+    {
+      "id": "the-bazaar",
+      "title": "The Bazaar",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-bazaar.wiki",
+      "source_chars": 3055,
+      "wikipedia": null,
+      "output": "data/entities/location/the-bazaar.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Karkh market where Suhail's merchant taxes are raised."
+        }
+      ]
+    },
+    {
+      "id": "bent-pyramid",
+      "title": "Bent Pyramid",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/be/bent-pyramid.wiki",
+      "source_chars": 3023,
+      "wikipedia": null,
+      "output": "data/entities/location/bent-pyramid.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Site of Rudjek's killing."
+        }
+      ]
+    }
+  ]
+}

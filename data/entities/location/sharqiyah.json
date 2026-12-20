@@ -1,0 +1,53 @@
+{
+  "id": "sharqiyah",
+  "type": "location",
+  "wiki_title": "Sharqiyah",
+  "name": "Sharqiyah",
+  "aliases": [],
+  "tagline": "Harbor region of Karkh in Baghdad, stronghold of the Turkic Army",
+  "summary": "Sharqiyah was the harbor region of Karkh in Baghdad, east of the suburbs of Tabik and the Fief of Rayasanah. It was the stronghold of the Turkic Army under Wasif al-Turki. It is a district of *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad, 860s"
+  },
+  "facts": {
+    "kind": "district",
+    "parent": "Karkh",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The Turkic Army's harbor district",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Sharqiyah was the harbor region of [[Karkh]], east of the suburbs of [[Tabik]] and the [[Fief of Rayasanah]]. At the height of the [[Abbasid Caliphate]]'s Golden Age it was the stronghold of the [[Turkic Army]], commanded by [[Wasif al-Turki]].\n\nIn the 860s the [[Assassins|Hidden Ones]] kept a [[Assassin bureau|bureau]] there. ||They used it to track members of the [[Order of the Ancients]].|| Landmarks included [[The Great Garrison]], [[Qasr Salih]], [[Prince's Gate]] and [[Al-Mi'dhana Al-'Ateeqa]]."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Karkh",
+      "kind": "part-of",
+      "label": "region of Baghdad"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "The Hidden Ones keep a bureau here, and the Turkic Army holds the district."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Sharqiyah",
+      "url": "https://assassinscreed.fandom.com/wiki/Sharqiyah",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "game": "assassin-s-creed-iii-liberation",
+  "title": "Assassin's Creed III: Liberation",
+  "setting": {
+    "start": 1765,
+    "end": 1777,
+    "places": "Louisiana (New Orleans and the bayou), Yucatán in Mexico, and the New York frontier"
+  },
+  "characters": [
+    { "title": "Aveline de Grandpré", "tier": "S", "role": "protagonist", "why": "Playable assassin; the story follows her infiltration of Louisiana's Templars" },
+    { "title": "Madeleine de L'Isle", "tier": "S", "role": "antagonist", "why": "Stepmother and secret Company Man; the story's central betrayal" },
+    { "title": "Agaté", "tier": "A", "role": "major", "why": "Aveline's mentor; his death drives the final act" },
+    { "title": "Gérald Blanc", "tier": "A", "role": "major", "why": "Fellow Assassin and trusted ally in New Orleans" },
+    { "title": "Rafael Joaquín de Ferrer", "tier": "A", "role": "antagonist", "why": "Templar who strikes deals with the governor and Baptiste" },
+    { "title": "Antonio de Ulloa", "tier": "A", "role": "antagonist", "why": "Templar Spanish governor who runs the covert slave trade" },
+    { "title": "Diego Vázquez", "tier": "A", "role": "antagonist", "why": "Spanish officer seizing the bayou; assassinated at the governor's ball" },
+    { "title": "Jeanne", "tier": "A", "role": "major", "why": "Aveline's mother; found at Chichén Itzá with the diary pages" },
+    { "title": "Baptiste", "tier": "A", "role": "antagonist", "why": "Would-be Templar defector who poses as Mackandal" },
+    { "title": "Jean-Jacques Blaise d'Abbadie", "tier": "A", "role": "antagonist", "why": "French governor who makes a deal to keep his post" },
+    { "title": "Élise Lafleur", "tier": "A", "role": "supporting", "why": "Smuggler ally who helps Aveline move supplies and escapees" },
+    { "title": "George Davidson", "tier": "A", "role": "supporting", "why": "Escaped slave Aveline helps north, later a Loyalist officer" },
+    { "title": "Ratonhnhaké:ton", "tier": "A", "role": "supporting", "why": "Connor, the Assassin who helps Aveline on the New York frontier" },
+    { "title": "Eve", "tier": "A", "role": "supporting", "why": "Elected rebellion leader in the First Civilization message" },
+    { "title": "Philippe de Grandpré", "tier": "B", "role": "supporting", "why": "Aveline's father; his death is reported, not shown" },
+    { "title": "François Mackandal", "tier": "B", "role": "supporting", "why": "Dead rebel whose identity Baptiste borrows to lure followers" },
+    { "title": "Houngan (San Danje)", "tier": "B", "role": "supporting", "why": "Bayou healer who supplies Aveline with antidotes and poisons" },
+    { "title": "Carlos Dominguez", "tier": "B", "role": "supporting", "why": "Drunk smuggling captain who ends up working for Aveline" }
+  ],
+  "locations": [
+    { "title": "New Orleans", "tier": "A", "why": "Main city where French, Spanish and Templar power collide" },
+    { "title": "Louisiana Bayou", "tier": "A", "why": "Swamp hideout territory and smuggling route central to the plot" },
+    { "title": "Chichen Itza", "tier": "A", "why": "Templar worksite with First Civilization ruins under a cenote" },
+    { "title": "Saint Louis Cathedral", "tier": "A", "why": "Site of Madeleine's induction, the Disk's assembly and her death" },
+    { "title": "New York", "tier": "A", "why": "Northern frontier where Aveline meets Connor and tracks George" },
+    { "title": "Louisiana", "tier": "A", "why": "Colony whose handover from France to Spain drives the plot" },
+    { "title": "Yucatán Peninsula", "tier": "B", "why": "Peninsula holding the Templar worksite and its cenotes" },
+    { "title": "Governor's Mansion (New Orleans)", "tier": "B", "why": "Where Aveline kills d'Abbadie and later attends the ball" },
+    { "title": "De Grandpré Mansion", "tier": "B", "why": "Family home where Aveline confronts Madeleine" },
+    { "title": "Agaté's Hut", "tier": "B", "why": "Mentor's bayou hideout, where Agaté meets his end" },
+    { "title": "Sacred Cenote", "tier": "B", "why": "Cave system where Aveline retrieves the Prophecy Disk fragments" },
+    { "title": "San Danje", "tier": "B", "why": "Maroon village where Aveline consults the houngan" }
+  ],
+  "factions": [
+    { "title": "Assassins", "tier": "A", "why": "Aveline's order; Agaté's trust in her decides the plot" },
+    { "title": "Louisiana Rite of the Templar Order", "tier": "A", "why": "Louisiana Templar cell that Madeleine secretly leads" },
+    { "title": "Erudito", "tier": "A", "why": "Hacker collective that breached Liberation and exposed censored memories" },
+    { "title": "Abstergo Industries", "tier": "A", "why": "Templar company that released Liberation as propaganda" },
+    { "title": "Baptiste's Acolytes", "tier": "B", "why": "Followers of Baptiste's Mackandal cult, hunted in the bayou" },
+    { "title": "Spanish Army", "tier": "B", "why": "Soldiers Vázquez bribes and sends to seize the bayou" },
+    { "title": "French Army", "tier": "B", "why": "French forces whose anger at Ulloa fuels the uprising" },
+    { "title": "Loyalists", "tier": "B", "why": "Loyalist soldiers on the New York frontier, Davidson's side" },
+    { "title": "Louisiana Brotherhood of Assassins", "tier": "B", "why": "Assassin cell in Louisiana, Aveline's local order" }
+  ],
+  "artifacts": [
+    { "title": "Prophecy Disk", "tier": "A", "why": "Two-part device whose scrambled First Civilization messages Aveline assembles" },
+    { "title": "Heart of the Brotherhood", "tier": "A", "why": "Aveline's mother's locket; it reveals the Eve message" }
+  ],
+  "events": [
+    { "title": "Human-Isu War", "tier": "A", "why": "First Civilization war; Eve's election appears in the Disk message" },
+    { "title": "Seven Years' War", "tier": "A", "why": "Its end sets up Spanish rule over New Orleans" },
+    { "title": "American Revolutionary War", "tier": "B", "why": "Aveline's smugglers deliver supplies to American Patriots" }
+  ],
+  "concepts": [
+    { "title": "Liberation", "tier": "A", "why": "The in-universe Abstergo product and its censored memories" },
+    { "title": "Slavery", "tier": "A", "why": "Central theme; Aveline's mission is freeing enslaved people" },
+    { "title": "Alligator", "tier": "B", "why": "Bayou predators that shape the route through the trees" },
+    { "title": "Smuggling", "tier": "B", "why": "Bayou smuggling networks that Vázquez and Lafleur contest" },
+    { "title": "Jeanne's diary pages", "tier": "B", "why": "Pages Aveline finds at Chichén Itzá that reveal her mother" }
+  ],
+  "modern_day": {
+    "extent": "framing",
+    "playable": false,
+    "characters": [],
+    "note": "The game is framed as an Abstergo product rather than a present-day story. Erudito's breach exposes the censored memories, and Desmond Miles does not appear."
+  },
+  "expansions": [
+    { "title": "Assassin's Creed III: Liberation downloadable content", "story": true, "why": "Includes Connor's Way, a New York memory told from Connor's view" }
+  ],
+  "threads": [
+    { "idea": "Synced PS3 play unlocks Connor's tomahawk and a New York memory, tying Liberation to Assassin's Creed III.", "titles": ["Ratonhnhaké:ton", "New York"] },
+    { "idea": "The Prophecy Disk and Aveline's locket carry the First Civilization message about Eve and the Human-Isu War.", "titles": ["Prophecy Disk", "Heart of the Brotherhood", "Eve", "Human-Isu War"] },
+    { "idea": "Abstergo Industries presents Liberation as a censored product, and Erudito breaches it to reveal the truth.", "titles": ["Abstergo Industries", "Erudito", "Liberation"] }
+  ]
+}

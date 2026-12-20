@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 1,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/01.md",
+  "pages": [
+    {
+      "title": "Prologue (Valhalla)",
+      "slug": "prologue-valhalla",
+      "path": "research/cache/acwiki/text/pr/prologue-valhalla.wiki",
+      "date": "856",
+      "location": "Heillboer, Rygjafylke, Norway",
+      "source": "Eivor Varinsdottir",
+      "length": 14015
+    },
+    {
+      "title": "Honor Bound",
+      "slug": "honor-bound",
+      "path": "research/cache/acwiki/text/ho/honor-bound.wiki",
+      "date": "872 CE",
+      "location": "Rygjafylke, Norway",
+      "source": "Eivor Varinsdottir",
+      "length": 15083
+    },
+    {
+      "title": "A Seer's Solace",
+      "slug": "a-seer-s-solace",
+      "path": "research/cache/acwiki/text/a-/a-seer-s-solace.wiki",
+      "date": "872 CE",
+      "location": "Fornburg, Norway",
+      "source": "Eivor Varinsdottir",
+      "length": 9208
+    },
+    {
+      "title": "Family Matters",
+      "slug": "family-matters",
+      "path": "research/cache/acwiki/text/fa/family-matters.wiki",
+      "date": "872 CE",
+      "location": "Fornburg, Rygjafylke, Norway",
+      "source": "Eivor Varinsdottir",
+      "length": 14389
+    }
+  ]
+}

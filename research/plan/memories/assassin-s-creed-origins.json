@@ -1,0 +1,447 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "count": 48,
+  "chains": [
+    [
+      {
+        "title": "The Heron Assassination",
+        "slug": "the-heron-assassination",
+        "path": "research/cache/acwiki/text/th/the-heron-assassination.wiki",
+        "date": "49 BCE48 BCE",
+        "location": "Siwa, Ptolemaic KingdomBent Pyramid, Saqqara Nome, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 2941
+      },
+      {
+        "title": "Homecoming (Origins)",
+        "slug": "homecoming-origins",
+        "path": "research/cache/acwiki/text/ho/homecoming-origins.wiki",
+        "date": "48 BCE",
+        "location": "Outskirts of Siwa, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 3540
+      },
+      {
+        "title": "The Oasis",
+        "slug": "the-oasis",
+        "path": "research/cache/acwiki/text/th/the-oasis.wiki",
+        "date": "48 BCE",
+        "location": "Outskirts of Siwa, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 9909
+      },
+      {
+        "title": "The False Oracle",
+        "slug": "the-false-oracle",
+        "path": "research/cache/acwiki/text/th/the-false-oracle.wiki",
+        "date": "48 BCE",
+        "location": "Siwa, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 16333
+      },
+      {
+        "title": "May Amun Walk Beside You",
+        "slug": "may-amun-walk-beside-you",
+        "path": "research/cache/acwiki/text/ma/may-amun-walk-beside-you.wiki",
+        "date": "48 BCE",
+        "location": "Siwa, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 2124
+      },
+      {
+        "title": "Aya (memory)",
+        "slug": "aya-memory",
+        "path": "research/cache/acwiki/text/ay/aya-memory.wiki",
+        "date": "48 BCE",
+        "location": "Alexandria, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 11474
+      },
+      {
+        "title": "Gennadios the Phylakitai",
+        "slug": "gennadios-the-phylakitai",
+        "path": "research/cache/acwiki/text/ge/gennadios-the-phylakitai.wiki",
+        "date": "48 BCE",
+        "location": "Alexandria, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 2636
+      },
+      {
+        "title": "End of the Snake",
+        "slug": "end-of-the-snake",
+        "path": "research/cache/acwiki/text/en/end-of-the-snake.wiki",
+        "date": "48 BCE",
+        "location": "Alexandria, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 7110
+      },
+      {
+        "title": "Egypt's Medjay",
+        "slug": "egypt-s-medjay",
+        "path": "research/cache/acwiki/text/eg/egypt-s-medjay.wiki",
+        "date": "48 BCE",
+        "location": "Alexandria, Ptolemaic KingdomKanopos Nome, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 14978
+      },
+      {
+        "title": "The Scarab's Sting",
+        "slug": "the-scarab-s-sting",
+        "path": "research/cache/acwiki/text/th/the-scarab-s-sting.wiki",
+        "date": "48 BCE",
+        "location": "Sais, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 14034
+      },
+      {
+        "title": "The Scarab's Lies",
+        "slug": "the-scarab-s-lies",
+        "path": "research/cache/acwiki/text/th/the-scarab-s-lies.wiki",
+        "date": "48 BCE",
+        "location": "Letopolis, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 18723
+      },
+      {
+        "title": "Pompeius Magnus",
+        "slug": "pompeius-magnus",
+        "path": "research/cache/acwiki/text/po/pompeius-magnus.wiki",
+        "date": "48 BCE",
+        "location": "Aegean Sea",
+        "source": "Aya",
+        "length": 9655
+      },
+      {
+        "title": "The Hyena (memory)",
+        "slug": "the-hyena-memory",
+        "path": "research/cache/acwiki/text/th/the-hyena-memory.wiki",
+        "date": "48 BCE",
+        "location": "Giza, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 17067
+      },
+      {
+        "title": "The Lizard's Mask",
+        "slug": "the-lizard-s-mask",
+        "path": "research/cache/acwiki/text/th/the-lizard-s-mask.wiki",
+        "date": "48 BCE",
+        "location": "Memphis, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 24185
+      },
+      {
+        "title": "The Lizard's Face",
+        "slug": "the-lizard-s-face",
+        "path": "research/cache/acwiki/text/th/the-lizard-s-face.wiki",
+        "date": "48 BCE",
+        "location": "Memphis, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 10116
+      },
+      {
+        "title": "The Crocodile's Scales",
+        "slug": "the-crocodile-s-scales",
+        "path": "research/cache/acwiki/text/th/the-crocodile-s-scales.wiki",
+        "date": "48 BCE",
+        "location": "Faiyum, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 18241
+      },
+      {
+        "title": "The Crocodile's Jaws",
+        "slug": "the-crocodile-s-jaws",
+        "path": "research/cache/acwiki/text/th/the-crocodile-s-jaws.wiki",
+        "date": "48 BCE",
+        "location": "Faiyum Oasis, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 32470
+      },
+      {
+        "title": "Way of the Gabiniani",
+        "slug": "way-of-the-gabiniani",
+        "path": "research/cache/acwiki/text/wa/way-of-the-gabiniani.wiki",
+        "date": "28 September 48 BCE",
+        "location": "Herakleion, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 21756
+      },
+      {
+        "title": "Aya: Blade of the Goddess",
+        "slug": "aya-blade-of-the-goddess",
+        "path": "research/cache/acwiki/text/ay/aya-blade-of-the-goddess.wiki",
+        "date": "30 September 48 BCE47 BCE",
+        "location": "Mediterrenean Coast of EgyptAlexandria, Ptolemaic Kingdom",
+        "source": "AyaBayek",
+        "length": 33048
+      },
+      {
+        "title": "The Battle of the Nile",
+        "slug": "the-battle-of-the-nile",
+        "path": "research/cache/acwiki/text/th/the-battle-of-the-nile.wiki",
+        "date": "February 47 BCE",
+        "location": "Nile Delta, Ptolemaic KingdomAlexandria, Ptolemaic Kingdom",
+        "source": "BayekAya",
+        "length": 11999
+      },
+      {
+        "title": "The Aftermath",
+        "slug": "the-aftermath",
+        "path": "research/cache/acwiki/text/th/the-aftermath.wiki",
+        "date": "47 BCE",
+        "location": "Alexandria, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 9620
+      },
+      {
+        "title": "The Final Weighing",
+        "slug": "the-final-weighing",
+        "path": "research/cache/acwiki/text/th/the-final-weighing.wiki",
+        "date": "47 BCE",
+        "location": "Siwa, Ptolemaic KingdomCyrenaica, Roman Republic",
+        "source": "Bayek",
+        "length": 26607
+      },
+      {
+        "title": "Last of the Medjay",
+        "slug": "last-of-the-medjay",
+        "path": "research/cache/acwiki/text/la/last-of-the-medjay.wiki",
+        "date": "46 BCE",
+        "location": "Alexandria, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 6826
+      },
+      {
+        "title": "Fall of an Empire, Rise of Another",
+        "slug": "fall-of-an-empire-rise-of-another",
+        "path": "research/cache/acwiki/text/fa/fall-of-an-empire-rise-of-another.wiki",
+        "date": "46 BCE15 March 44 BCE17 March 44 BCE",
+        "location": "Tyrrhenian SeaRome, Roman Republic",
+        "source": "Aya",
+        "length": 20963
+      },
+      {
+        "title": "Birth of the Creed",
+        "slug": "birth-of-the-creed",
+        "path": "research/cache/acwiki/text/bi/birth-of-the-creed.wiki",
+        "date": "43 BCE",
+        "location": "Rome, Roman RepublicMemphis, Ptolemaic Kingdom",
+        "source": "AyaBayek",
+        "length": 4664
+      }
+    ],
+    [
+      {
+        "title": "The Curse of the Pharaohs (memory)",
+        "slug": "the-curse-of-the-pharaohs-memory",
+        "path": "research/cache/acwiki/text/th/the-curse-of-the-pharaohs-memory.wiki",
+        "date": "34 BCE",
+        "location": ", Ptolemaic KingdomDuat",
+        "source": "Bayek",
+        "length": 22674
+      },
+      {
+        "title": "No Honor Amongst Thebes",
+        "slug": "no-honor-amongst-thebes",
+        "path": "research/cache/acwiki/text/no/no-honor-amongst-thebes.wiki",
+        "date": "34 BCE",
+        "location": "Thebes, Egypt",
+        "source": "Bayek",
+        "length": 11612
+      },
+      {
+        "title": "The Lady of Grace",
+        "slug": "the-lady-of-grace",
+        "path": "research/cache/acwiki/text/th/the-lady-of-grace.wiki",
+        "date": "34 BCE",
+        "location": "Thebes, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 14522
+      },
+      {
+        "title": "Cleansing Rite",
+        "slug": "cleansing-rite",
+        "path": "research/cache/acwiki/text/cl/cleansing-rite.wiki",
+        "date": "34 BCE",
+        "location": "Aaru",
+        "source": "Bayek",
+        "length": 1376
+      },
+      {
+        "title": "Something Rotten",
+        "slug": "something-rotten",
+        "path": "research/cache/acwiki/text/so/something-rotten.wiki",
+        "date": "34 BCE",
+        "location": "Aaru",
+        "source": "Bayek",
+        "length": 1625
+      },
+      {
+        "title": "Soured Libations",
+        "slug": "soured-libations",
+        "path": "research/cache/acwiki/text/so/soured-libations.wiki",
+        "date": "34 BCE",
+        "location": "Aaru",
+        "source": "Bayek",
+        "length": 1529
+      },
+      {
+        "title": "Aten Rising",
+        "slug": "aten-rising",
+        "path": "research/cache/acwiki/text/at/aten-rising.wiki",
+        "date": "34 BCE",
+        "location": "Thebes Nome, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 23863
+      },
+      {
+        "title": "The Heretic",
+        "slug": "the-heretic",
+        "path": "research/cache/acwiki/text/th/the-heretic.wiki",
+        "date": "34 BCE",
+        "location": "Thebes, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 9379
+      },
+      {
+        "title": "Blood in the Water (CotP)",
+        "slug": "blood-in-the-water-cotp",
+        "path": "research/cache/acwiki/text/bl/blood-in-the-water-cotp.wiki",
+        "date": "34 BCE",
+        "location": "Yebu Nome, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 14920
+      },
+      {
+        "title": "The King of Kings",
+        "slug": "the-king-of-kings",
+        "path": "research/cache/acwiki/text/th/the-king-of-kings.wiki",
+        "date": "34 BCE",
+        "location": ", Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 9041
+      },
+      {
+        "title": "A Pharaoh's Shadow",
+        "slug": "a-pharaoh-s-shadow",
+        "path": "research/cache/acwiki/text/a-/a-pharaoh-s-shadow.wiki",
+        "date": "34 BCE",
+        "location": "Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 1635
+      },
+      {
+        "title": "A Pharaoh's Heart and Name",
+        "slug": "a-pharaoh-s-heart-and-name",
+        "path": "research/cache/acwiki/text/a-/a-pharaoh-s-heart-and-name.wiki",
+        "date": "34 BCE",
+        "location": "Thebes, Ptolemaic KingdomYebu Nome, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 2142
+      },
+      {
+        "title": "A Pharaoh's Hemset",
+        "slug": "a-pharaoh-s-hemset",
+        "path": "research/cache/acwiki/text/a-/a-pharaoh-s-hemset.wiki",
+        "date": "34 BCE",
+        "location": "Heb Sed",
+        "source": "Bayek",
+        "length": 1819
+      },
+      {
+        "title": "A Pharaoh's Ka",
+        "slug": "a-pharaoh-s-ka",
+        "path": "research/cache/acwiki/text/a-/a-pharaoh-s-ka.wiki",
+        "date": "34 BCE",
+        "location": "Heb Sed",
+        "source": "Bayek",
+        "length": 2043
+      }
+    ],
+    [
+      {
+        "title": "The Hidden Ones (memory)",
+        "slug": "the-hidden-ones-memory",
+        "path": "research/cache/acwiki/text/th/the-hidden-ones-memory.wiki",
+        "date": "38 BCE",
+        "location": "Memphis, Ptolemaic KingdomKlysma Nome, Sinai, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 3400
+      },
+      {
+        "title": "The Land of Turquoise",
+        "slug": "the-land-of-turquoise",
+        "path": "research/cache/acwiki/text/th/the-land-of-turquoise.wiki",
+        "date": "38 BCE",
+        "location": "Klysma Nome, Sinai, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 4709
+      },
+      {
+        "title": "Where the Slaves Die",
+        "slug": "where-the-slaves-die",
+        "path": "research/cache/acwiki/text/wh/where-the-slaves-die.wiki",
+        "date": "38 BCE",
+        "location": "Klysma Nome, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 8732
+      },
+      {
+        "title": "The Walls of the Ruler",
+        "slug": "the-walls-of-the-ruler",
+        "path": "research/cache/acwiki/text/th/the-walls-of-the-ruler.wiki",
+        "date": "38 BCE",
+        "location": "Arsinoe Nome, Sinai, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 4367
+      },
+      {
+        "title": "The Setting Sun",
+        "slug": "the-setting-sun",
+        "path": "research/cache/acwiki/text/th/the-setting-sun.wiki",
+        "date": "38 BCE",
+        "location": "Arsinoe Nome, Egypt",
+        "source": "Bayek",
+        "length": 12359
+      },
+      {
+        "title": "No Chains Too Thick",
+        "slug": "no-chains-too-thick",
+        "path": "research/cache/acwiki/text/no/no-chains-too-thick.wiki",
+        "date": "38 BCE",
+        "location": "Arsinoe Nome, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 9083
+      },
+      {
+        "title": "Sic Semper Tyrannis",
+        "slug": "sic-semper-tyrannis",
+        "path": "research/cache/acwiki/text/si/sic-semper-tyrannis.wiki",
+        "date": "38 BCE",
+        "location": "Arsinoe Nome, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 8784
+      },
+      {
+        "title": "The Greater Good",
+        "slug": "the-greater-good",
+        "path": "research/cache/acwiki/text/th/the-greater-good.wiki",
+        "date": "38 BCE",
+        "location": "Arsinoe Nome, Sinai, Ptolemaic Kingdom",
+        "source": "Bayek",
+        "length": 12047
+      }
+    ]
+  ],
+  "loose": [
+    {
+      "title": "Ambush At Sea",
+      "slug": "ambush-at-sea",
+      "path": "research/cache/acwiki/text/am/ambush-at-sea.wiki",
+      "date": "48 BCE",
+      "location": "Krokodilopolis, Ptolemaic KingdomMediterranean Sea",
+      "source": "Bayek",
+      "length": 8807
+    }
+  ]
+}

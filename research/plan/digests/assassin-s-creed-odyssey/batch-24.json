@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 24,
+  "of": 61,
+  "group": "chain 8 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/24.md",
+  "pages": [
+    {
+      "title": "Knives in the Dark",
+      "slug": "knives-in-the-dark",
+      "path": "research/cache/acwiki/text/kn/knives-in-the-dark.wiki",
+      "date": "420s BCE",
+      "location": "Achaia, Greece",
+      "source": "Kassandra",
+      "length": 4598
+    },
+    {
+      "title": "Atos the Beast Caller (memory)",
+      "slug": "atos-the-beast-caller-memory",
+      "path": "research/cache/acwiki/text/at/atos-the-beast-caller-memory.wiki",
+      "date": "420s BCE",
+      "location": "Achaia, Greece",
+      "source": "Kassandra",
+      "length": 1772
+    },
+    {
+      "title": "Hirpes the Sordid (memory)",
+      "slug": "hirpes-the-sordid-memory",
+      "path": "research/cache/acwiki/text/hi/hirpes-the-sordid-memory.wiki",
+      "date": "420s BCE",
+      "location": "Pellene, Achaia, Greece",
+      "source": "Kassandra",
+      "length": 1624
+    },
+    {
+      "title": "Aias the Clean (memory)",
+      "slug": "aias-the-clean-memory",
+      "path": "research/cache/acwiki/text/ai/aias-the-clean-memory.wiki",
+      "date": "420s BCE",
+      "location": "Achaia, Greece",
+      "source": "Kassandra",
+      "length": 1548
+    },
+    {
+      "title": "Kephalon the Thinker (memory)",
+      "slug": "kephalon-the-thinker-memory",
+      "path": "research/cache/acwiki/text/ke/kephalon-the-thinker-memory.wiki",
+      "date": "420s BCE",
+      "location": "Achaia, Greece",
+      "source": "Kassandra",
+      "length": 1705
+    },
+    {
+      "title": "Proktos the Moon King (memory)",
+      "slug": "proktos-the-moon-king-memory",
+      "path": "research/cache/acwiki/text/pr/proktos-the-moon-king-memory.wiki",
+      "date": "420s BCE",
+      "location": "Achaia, Greece",
+      "source": "Kassandra",
+      "length": 1502
+    }
+  ]
+}

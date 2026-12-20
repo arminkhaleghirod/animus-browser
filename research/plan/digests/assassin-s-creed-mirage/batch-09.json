@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-mirage",
+  "title": "Assassin's Creed: Mirage",
+  "batch": 9,
+  "of": 13,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-mirage/09.md",
+  "pages": [
+    {
+      "title": "Tracks in the Desert",
+      "slug": "tracks-in-the-desert",
+      "path": "research/cache/acwiki/text/tr/tracks-in-the-desert.wiki",
+      "date": "860s",
+      "location": "Ramm Valley, Abbasid Caliphate",
+      "source": "Basim ibn Ishaq",
+      "length": 8460
+    },
+    {
+      "title": "In the Vulture's Nest",
+      "slug": "in-the-vulture-s-nest",
+      "path": "research/cache/acwiki/text/in/in-the-vulture-s-nest.wiki",
+      "date": "860s",
+      "location": "Northern Wilds, Abbasid Caliphate",
+      "source": "Basim ibn Ishaq",
+      "length": 19583
+    }
+  ]
+}

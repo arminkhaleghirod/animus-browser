@@ -1,0 +1,52 @@
+{
+  "assignment": "lexicon",
+  "batch": 13,
+  "of": 16,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "masyaf",
+      "title": "Masyaf",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/masyaf.wiki",
+      "source_chars": 26545,
+      "wikipedia": null,
+      "output": "data/entities/location/masyaf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Assassin fortress where Altaïr trains and confronts Al Mualim"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Altaïr's fortress and the library Ezio enters"
+        }
+      ]
+    },
+    {
+      "id": "grand-temple",
+      "title": "Grand Temple",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gr/grand-temple.wiki",
+      "source_chars": 23198,
+      "wikipedia": null,
+      "output": "data/entities/location/grand-temple.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Isu temple in New York revealed through the Synch Nexus"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Isu structure where the modern timeline culminates"
+        }
+      ]
+    }
+  ]
+}

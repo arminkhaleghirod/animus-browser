@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 41,
+  "of": 93,
+  "group": "chain 7 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/41.md",
+  "pages": [
+    {
+      "title": "Irish Trade",
+      "slug": "irish-trade",
+      "path": "research/cache/acwiki/text/ir/irish-trade.wiki",
+      "date": "c. 879",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6221
+    },
+    {
+      "title": "Irish Adventure",
+      "slug": "irish-adventure",
+      "path": "research/cache/acwiki/text/ir/irish-adventure.wiki",
+      "date": "c. 879",
+      "location": "Ravensthorpe, Ledecestrescire, MerciaDublin, Ireland",
+      "source": "Eivor Varinsdottir",
+      "length": 3864
+    },
+    {
+      "title": "Blood Bond",
+      "slug": "blood-bond",
+      "path": "research/cache/acwiki/text/bl/blood-bond.wiki",
+      "date": "c. 879",
+      "location": "Dublin,",
+      "source": "Eivor Varinsdottir",
+      "length": 20509
+    },
+    {
+      "title": "Snaring Thorstein",
+      "slug": "snaring-thorstein",
+      "path": "research/cache/acwiki/text/sn/snaring-thorstein.wiki",
+      "date": "c. 879",
+      "location": "Dublin,",
+      "source": "Eivor Varinsdottir",
+      "length": 9479
+    },
+    {
+      "title": "Rathdown Build Up",
+      "slug": "rathdown-build-up",
+      "path": "research/cache/acwiki/text/ra/rathdown-build-up.wiki",
+      "date": "c. 879",
+      "location": "Kingdom of Dublin",
+      "source": "Eivor Varinsdottir",
+      "length": 6044
+    },
+    {
+      "title": "Dublin's Reach",
+      "slug": "dublin-s-reach",
+      "path": "research/cache/acwiki/text/du/dublin-s-reach.wiki",
+      "date": "c. 879",
+      "location": "Dublin,",
+      "source": "Eivor Varinsdottir",
+      "length": 6656
+    },
+    {
+      "title": "An Eye for an Eye (Valhalla)",
+      "slug": "an-eye-for-an-eye-valhalla",
+      "path": "research/cache/acwiki/text/an/an-eye-for-an-eye-valhalla.wiki",
+      "date": "879 – 882",
+      "location": "Dublin,",
+      "source": "Eivor Varinsdottir",
+      "length": 4588
+    }
+  ]
+}

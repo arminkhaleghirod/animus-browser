@@ -1,0 +1,163 @@
+{
+  "id": "annetta",
+  "type": "character",
+  "wiki_title": "Annetta",
+  "name": "Annetta",
+  "aliases": [],
+  "tagline": "Maid of the Auditore household in Florence and sister of the courtesan Paola",
+  "summary": "Annetta was the live-in maid of the Auditore family of Florence, who were secretly Assassins. She was the younger sister of Paola, and in 1476 she took the Auditore women into hiding.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1457,
+    "end": 1511,
+    "label": "Renaissance Italy"
+  },
+  "facts": {
+    "born": {
+      "year": 1457,
+      "label": "1457",
+      "place": "Florence"
+    },
+    "died": {
+      "year": 1511,
+      "label": "1511",
+      "place": "Florence",
+      "circa": true
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Florentine",
+    "occupations": [
+      "housemaid"
+    ],
+    "affiliations": [
+      {
+        "group": "House of Auditore",
+        "role": "servant"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed II"
+  },
+  "sections": [
+    {
+      "heading": "Orphan and housemaid",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "Annetta and her sister [[Paola]] lost their parents young, when both were killed at sea. With few ways to earn a living, Paola went into prostitution, while Annetta became the live-in maid of the [[House of Auditore|Auditore family]] in [[Florence]], who were secretly [[Assassins]]."
+    },
+    {
+      "heading": "The arrests of 1476",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "In 1476 [[Giovanni Auditore da Firenze|Giovanni]], [[Federico Auditore da Firenze|Federico]] and [[Petruccio Auditore da Firenze|Petruccio]] were arrested at home on false charges of treason. [[Maria Auditore da Firenze|Maria]], [[Claudia Auditore da Firenze|Claudia]] and Annetta hid inside the house. Annetta nearly hit [[Ezio Auditore da Firenze|Ezio]] with a frying pan. He asked her to take his mother and sister somewhere safe, and she named her sister's place, [[La Rosa Colta]]. Ezio met them there, and Annetta was amused to watch him realize that Paola ran a [[brothel]]."
+    },
+    {
+      "heading": "Monteriggioni and the return to Florence",
+      "media": [
+        "Assassin's Creed: Renaissance",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "body": "Annetta later lived with the Auditore again, this time at the [[Villa Auditore]] in [[Monteriggioni]], where Ezio had taken his family. At some point afterwards she went back to Florence to live with Paola. ||@Assassin's Creed: Brotherhood (novel): She died there around 1511.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "After the arrest of Giovanni, Federico and Petruccio, Annetta hides with Maria and Claudia and then leads the family to La Rosa Colta.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Maria Auditore da Firenze",
+        "Claudia Auditore da Firenze",
+        "La Rosa Colta"
+      ]
+    },
+    {
+      "year": 1511,
+      "circa": true,
+      "label": "c. 1511",
+      "text": "Annetta dies in Florence, where she had returned to live with her sister.",
+      "media": [
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "place": "Florence",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood (novel)"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Paola",
+      "kind": "sibling-of",
+      "label": "sister"
+    },
+    {
+      "to": "House of Auditore",
+      "kind": "served",
+      "label": "employer",
+      "note": "She was the family's live-in maid."
+    },
+    {
+      "to": "Maria Auditore da Firenze",
+      "kind": "rescued",
+      "label": "mistress",
+      "note": "She took Maria and Claudia into hiding after the arrests."
+    },
+    {
+      "to": "Claudia Auditore da Firenze",
+      "kind": "rescued",
+      "label": "young mistress"
+    },
+    {
+      "to": "Florence",
+      "kind": "born-in"
+    },
+    {
+      "to": "Villa Auditore",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "Housemaid who gives Ezio shelter after the arrests"
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "*Assassin's Creed: Renaissance* mentions that Annetta was Ezio's wet-nurse, although she was only two years older than him.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Her parents are said to have died at sea in 1446 or 1447, which is before her birth in 1457.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Annetta is a diminutive of Anna, which derives from the Hebrew Channah, meaning favor or grace.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Annetta",
+      "url": "https://assassinscreed.fandom.com/wiki/Annetta",
+      "site": "acwiki"
+    }
+  ]
+}

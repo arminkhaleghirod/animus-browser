@@ -1,0 +1,156 @@
+{
+  "id": "thera",
+  "type": "location",
+  "wiki_title": "Thera",
+  "name": "Thera",
+  "aliases": [
+    "Caldera of Fate",
+    "Santorini"
+  ],
+  "tagline": "Volcanic Aegean island above the Isu vault that leads to Atlantis",
+  "summary": "Thera, also called the Caldera of Fate and today Santorini, is a Greek volcanic island in the southern Aegean Sea. A huge eruption around 1600 BCE ruined the Minoan civilization there. In *Assassin's Creed: Odyssey* the island sits over an Isu vault with a gateway to Atlantis.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -1600,
+    "end": 2018,
+    "label": "Aegean volcanic island"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Kyklades",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The caldera island",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Thera is the southernmost of the [[Kyklades]]. With [[Anaphi]] and [[Nisyros]] it formed the Greek region of the [[Volcanic Islands]]. Around 1600 BCE a gigantic volcanic eruption, one of the largest in history, all but destroyed the [[Minoan civilization]]. More than a thousand years later, in 431 BCE, the island still had no human inhabitants, and sulfur lakes and ancient [[Minoan Ruins|ruins]] dotted it.\n\nBeneath the island lies an [[Isu]] [[Temple (Isu)|vault]] that is the [[Gateway to the Lost City]], an entrance to the sunken city of [[Atlantis]]."
+    },
+    {
+      "heading": "Kassandra and the gateway",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In 429 BCE the Spartan *misthios* [[Kassandra]] came to Thera on the advice of her [[Myrrine|mother]]. She realigned the mirrors that reflected sunlight and opened the gateway. ||The aim was to find her biological father, and she met him there: [[Pythagoras]]. She took four [[Atlantis artifact|relics]], and Atlantis was sealed.|| Outside, her companions [[Barnabas]] and [[Herodotos]] were waiting for further adventures."
+    },
+    {
+      "heading": "Mentions in 48 BCE",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 48 BCE [[Amunet|Aya]] and [[Phoxidas]], working for the pharaoh [[Cleopatra]], were to meet the general [[Pompey]] off Thera's coast. At about the same time [[Bayek]] consulted the [[Oracle of Apollo]], [[Phoebe]], in the [[Green Mountains]] of [[Cyrenaica]]. She said of [[Flavius Metellus]] that he walks in splendor in the footsteps of the Therans, \"A god made flesh.\""
+    },
+    {
+      "heading": "Layla's dive, 2018",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In October 2018 [[Layla Hassan]] and her team sailed to Thera aboard the [[Altaïr II]]. Layla dived and swam the rest of the way to the hidden entrance to Atlantis. ||There she met Kassandra, who gave her the [[Staff of Hermes Trismegistus]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -1600,
+      "circa": true,
+      "label": "c. 1600 BCE",
+      "text": "A huge volcanic eruption on Thera destroys the Minoan civilization.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Thera",
+      "refs": [
+        "Minoan civilization"
+      ]
+    },
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "Kassandra travels to Thera and opens the Gateway to the Lost City.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Thera",
+      "refs": [
+        "Kassandra",
+        "Gateway to the Lost City",
+        "Pythagoras"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Aya and Phoxidas, working for Cleopatra, are to meet Pompey off the coast of Thera.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Thera",
+      "refs": [
+        "Amunet",
+        "Phoxidas",
+        "Cleopatra",
+        "Pompey"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "label": "October 2018",
+      "text": "Layla Hassan reaches the entrance to Atlantis on Thera and receives the Staff of Hermes Trismegistus from Kassandra.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Thera",
+      "refs": [
+        "Layla Hassan",
+        "Kassandra",
+        "Staff of Hermes Trismegistus"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Kyklades",
+      "kind": "part-of",
+      "label": "island group"
+    },
+    {
+      "to": "Volcanic Islands",
+      "kind": "part-of",
+      "label": "region"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "Kassandra opens the gateway to Atlantis here in 429 BCE, and Layla Hassan dives to its entrance in 2018."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "mentioned",
+      "note": "Aya and Phoxidas are to meet Pompey off the coast, and Phoebe refers to the Therans."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In history people lived on Thera during the Peloponnesian War, in a settlement now called Ancient Thera on the southeastern part of the island. The game shows the island uninhabited in 431 BCE.",
+      "kind": "history"
+    },
+    {
+      "text": "The Minoan Ruins on Thera may be meant to represent the Minoan city of Akrotiri. Its discoverer, the archaeologist Spyridon Marinatos, speculated that its destruction by the volcano inspired the story of Atlantis, and the Gateway to the Lost City lies beneath the in-game ruins.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thera",
+      "url": "https://assassinscreed.fandom.com/wiki/Thera",
+      "site": "acwiki"
+    }
+  ]
+}

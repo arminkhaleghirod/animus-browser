@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 22,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-hidden-ones-dlc",
+      "title": "The Hidden Ones (DLC)",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-hidden-ones-dlc.wiki",
+      "source_chars": 4925,
+      "wikipedia": null,
+      "output": "data/entities/media/the-hidden-ones-dlc.json",
+      "appears_in": []
+    }
+  ]
+}

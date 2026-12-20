@@ -1,0 +1,36 @@
+# build output
+node_modules/
+app/dist/
+app/dist-web/
+target/
+app/src-tauri/gen/
+*.tsbuildinfo
+
+# the built database is produced by tools/rebuild-lore.ps1
+app/src-tauri/resources/lore.db
+app/src-tauri/resources/lore.next.db
+
+# the harvested wiki pages (169 MB) are re-created by tools/harvest
+research/cache/
+
+# local state
+research/dev-user*.db*
+research/dropped/
+tools/.venv/
+__pycache__/
+*.pyc
+.claude/
+app-check/
+
+# design review captures and app screenshots that show game artwork
+docs/screens/
+
+# internal design-process records
+PRODUCT.md
+.impeccable/
+
+# build tooling fetched or generated on this machine
+
+
+# caches
+.cache/

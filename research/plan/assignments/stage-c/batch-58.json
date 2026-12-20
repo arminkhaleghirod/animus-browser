@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 58,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "dogan-bin-arslan",
+      "title": "Dogan bin Arslan",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/do/dogan-bin-arslan.wiki",
+      "source_chars": 3242,
+      "wikipedia": null,
+      "output": "data/entities/character/dogan-bin-arslan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Turkic captain who carried out the rebel executions."
+        }
+      ]
+    },
+    {
+      "id": "ceolwulf-ii-of-mercia",
+      "title": "Ceolwulf II of Mercia",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ce/ceolwulf-ii-of-mercia.wiki",
+      "source_chars": 3228,
+      "wikipedia": null,
+      "output": "data/entities/character/ceolwulf-ii-of-mercia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "supporting",
+          "note": "Mercian king whose court is caught in the English wars."
+        }
+      ]
+    },
+    {
+      "id": "javed",
+      "title": "Javed",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/javed.wiki",
+      "source_chars": 3195,
+      "wikipedia": null,
+      "output": "data/entities/character/javed.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Ancient who oversaw the Karkh harbor blockade."
+        }
+      ]
+    }
+  ]
+}

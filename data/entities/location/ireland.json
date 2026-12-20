@@ -1,0 +1,135 @@
+{
+  "id": "ireland",
+  "type": "location",
+  "wiki_title": "Ireland",
+  "name": "Ireland",
+  "aliases": [
+    "Éirinn",
+    "Inis Fáil",
+    "Hibernia"
+  ],
+  "tagline": "Island northwest of Europe, raided by Vikings and torn by religious and political conflict",
+  "summary": "Ireland is an island northwest of continental Europe, beside Great Britain. The series mostly refers to it through the conflicts of its history and the people who left it. *Assassin's Creed Valhalla: Wrath of the Druids* is set there.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "country",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The island and the Vikings",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Wrath of the Druids",
+        "Assassin's Creed: Valhalla – Geirmund's Saga"
+      ],
+      "body": "Ireland lies northwest of continental [[Europe]], next to [[Great Britain]]. Its Irish name is Éirinn, it has the poetic name Inis Fáil, and the [[Roman Empire|Romans]] called it Hibernia. Today it is divided between the Republic of Ireland and Northern Ireland, which is part of the [[United Kingdom]].\n\nWhile the [[Vikings]] expanded into [[England]], [[Ragnar Lothbrok]] and later his son [[Ubba Ragnarsson]] periodically raided Irish coastal settlements, between spells leading the [[Great Heathen Army]]. *Wrath of the Druids* adds a conflict between Gaelic druidry and early Celtic [[Christianity]]."
+    },
+    {
+      "heading": "Faith, rebellion and emigration",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Irish history has been marked by conflict between Catholics and Protestants, between nationalists and unionists, and between supporters and opponents of the [[British Empire]]. Under imperial rule Catholics and non-Conformists were persecuted, while Protestants suffered the backlash of Catholic republicans.\n\n[[William Johnson]] was born to Catholic parents and became a Protestant, because Catholicism limited his chances among the nobility under state-tolerated discrimination. Persecution and violence pushed Irish people such as [[Anne Bonny]], [[Duncan Little]] and [[John O'Brien]] to move to the [[United States|Thirteen Colonies]] or to fight the British in uprisings. Those uprisings were usually crushed until 1921, after the Anglo-Irish Treaty.\n\nIn the Irish War of Independence in the early 20th century, rebels under [[Michael Collins]] and [[Éamon de Valera]] won independence from the United Kingdom for most of the island. At least one [[Irish Assassin|Assassin]] was active in that war."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1921,
+      "label": "1921",
+      "text": "The Anglo-Irish Treaty follows a long run of Irish uprisings against the British that were usually crushed; most of the island gains independence from the United Kingdom.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Michael Collins",
+        "Éamon de Valera"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Europe",
+      "kind": "located-in",
+      "label": "continent",
+      "note": "The island lies northwest of continental Europe."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned",
+      "note": "Named in conversations about William Johnson and Duncan Little."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned",
+      "note": "An Irish Assassin was active in the War of Independence."
+    },
+    {
+      "media": "Assassin's Creed Unity: Abstergo Entertainment – Employee Handbook",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Tomb of the Khan",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned",
+      "note": "The Romans' name for the island, Hibernia, comes up."
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "mentioned",
+      "note": "Called Irland."
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "mentioned"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Ireland",
+      "url": "https://assassinscreed.fandom.com/wiki/Ireland",
+      "site": "acwiki"
+    }
+  ]
+}

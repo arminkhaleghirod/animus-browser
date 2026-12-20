@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 57,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "siege-of-monteriggioni",
+      "title": "Siege of Monteriggioni",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/si/siege-of-monteriggioni.wiki",
+      "source_chars": 19666,
+      "wikipedia": null,
+      "output": "data/entities/event/siege-of-monteriggioni.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Cesare's 1499 attack that ruins Ezio's home and kills Mario."
+        }
+      ]
+    },
+    {
+      "id": "boston-massacre",
+      "title": "Boston Massacre",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/bo/boston-massacre.wiki",
+      "source_chars": 14170,
+      "wikipedia": null,
+      "output": "data/entities/event/boston-massacre.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Haytham frames Connor, making him notorious in Boston"
+        }
+      ]
+    },
+    {
+      "id": "reign-of-terror",
+      "title": "Reign of Terror",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/re/reign-of-terror.wiki",
+      "source_chars": 13178,
+      "wikipedia": null,
+      "output": "data/entities/event/reign-of-terror.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Robespierre's regime that Arno works to bring down."
+        }
+      ]
+    },
+    {
+      "id": "zanj-rebellion",
+      "title": "Zanj Rebellion",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/za/zanj-rebellion.wiki",
+      "source_chars": 12174,
+      "wikipedia": null,
+      "output": "data/entities/event/zanj-rebellion.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "The uprising Basim joins in Sharqiyah and Baghdad."
+        }
+      ]
+    }
+  ]
+}

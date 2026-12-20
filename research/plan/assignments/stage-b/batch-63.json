@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 63,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "great-heathen-army",
+      "title": "Great Heathen Army",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gr/great-heathen-army.wiki",
+      "source_chars": 3237,
+      "wikipedia": null,
+      "output": "data/entities/event/great-heathen-army.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The historical army whose campaign Eivor joins and challenges."
+        }
+      ]
+    },
+    {
+      "id": "victorian-era",
+      "title": "Victorian era",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/vi/victorian-era.wiki",
+      "source_chars": 3179,
+      "wikipedia": null,
+      "output": "data/entities/event/victorian-era.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Setting period of the entire story"
+        }
+      ]
+    },
+    {
+      "id": "alexandrine-war",
+      "title": "Alexandrine war",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/alexandrine-war.wiki",
+      "source_chars": 3055,
+      "wikipedia": null,
+      "output": "data/entities/event/alexandrine-war.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Ptolemy's siege of Alexandria and the Caesar alliance."
+        }
+      ]
+    },
+    {
+      "id": "plague-of-athens",
+      "title": "Plague of Athens",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pl/plague-of-athens.wiki",
+      "source_chars": 3028,
+      "wikipedia": null,
+      "output": "data/entities/event/plague-of-athens.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Plague during Kassandra's return to Athens in 429 BCE"
+        }
+      ]
+    }
+  ]
+}

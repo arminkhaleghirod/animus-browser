@@ -1,0 +1,96 @@
+{
+  "id": "samurai",
+  "type": "concept",
+  "wiki_title": "Samurai",
+  "name": "Samurai",
+  "tagline": "Military nobility of feudal Japan, retainers of the daimyo",
+  "summary": "The samurai were the military nobles of feudal Japan, retainers of land-owning lords called daimyo. They and their lords governed Japan under the shogunate from the late 12th century to the 19th. The series draws on them in several Japanese settings, including *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1180,
+    "end": 1899,
+    "label": "Late 12th to 19th century"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "A warrior class",
+      "body": "The samurai were the military nobility of feudal [[Japan]]. They served land-owning lords called ''[[daimyō]]'', and a samurai with no lord was a ''[[rōnin]]''. From the late 12th century into the 19th, these lords and their samurai governed Japan under a military regime, the shogunate, while the Emperor and the Imperial Court held sovereignty in name only.",
+      "media": [
+        "Assassin's Creed: Memories",
+        "Assassin's Creed: Fragments – The Blade of Aizu"
+      ]
+    },
+    {
+      "heading": "Samurai in the games",
+      "body": "[[Miyamoto Musashi]], a ''rōnin'' who founded the Niten Ichi-ryū school of swordsmanship and wrote *The Book of Five Rings* and *Dokkodo*, is named as the best known samurai in history. [[Oda Nobunaga]], [[Toyotomi Hideyoshi]] and [[Tokugawa Ieyasu]] are named as the three great unifiers of Japan.\n\n[[Yasuke]], a former [[Africa]]n slave, served Nobunaga for a short time and was the first samurai born outside Japan. ||@Assassin's Creed: Shadows: He became a ''rōnin'' when his lord died in 1582.|| Women were rarely samurai. The 18th-century [[Japanese Rite of the Templar Order|Japanese Templar]] [[Shimazu Saito]] was one of the few known cases: because of her mixed heritage the [[Shimazu clan]] disowned her and called her a traitor, but she still regarded herself as a samurai.",
+      "media": [
+        "Assassin's Creed: Fragments – The Blade of Aizu",
+        "Assassin's Creed: Memories",
+        "Assassin's Creed: Shadows",
+        "Assassin's Creed: Forgotten Temple"
+      ]
+    },
+    {
+      "heading": "The end of the class",
+      "body": "The [[Tokugawa shogunate]] was dissolved during the [[Boshin War]], and the samurai age ended with it. The Meiji Restoration that followed abolished the caste system and turned Japan into a Westernized empire on the model of [[Britain]] and [[Prussia]].",
+      "media": [
+        "Assassin's Creed: Fragments – The Blade of Aizu"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Oda Nobunaga dies, and Yasuke, who had briefly served him, becomes a rōnin.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Yasuke",
+        "Oda Nobunaga"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Daimyō",
+      "kind": "served",
+      "label": "lords",
+      "note": "Samurai were the retainers of land-owning daimyo."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Shadows – Tales of Iga",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Samurai",
+      "url": "https://assassinscreed.fandom.com/wiki/Samurai",
+      "site": "acwiki"
+    }
+  ]
+}

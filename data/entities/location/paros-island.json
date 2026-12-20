@@ -1,0 +1,120 @@
+{
+  "id": "paros-island",
+  "type": "location",
+  "wiki_title": "Paros Island",
+  "name": "Paros Island",
+  "aliases": [
+    "Paros",
+    "The Marble Mountains"
+  ],
+  "tagline": "Marble-rich island of the Kyklades whose capital is Paros Harbor",
+  "summary": "Paros Island is a Greek island in the Kyklades of the Aegean Sea, with Paros Harbor as its capital. A mountain of marble made it the wealthiest island of the archipelago. In 429 BCE, during the Peloponnesian War, it was in open conflict with its neighbor Naxos.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -429,
+    "end": -429,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Kyklades",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A marble island",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Paros is a Greek island in the [[Kyklades]], in the [[Aegean Sea]]. Its capital is [[Paros Harbor]], a former *[[polis]]*. A mountain of marble fills the middle of the island, and the local militia oversees the quarries cut into it, the best known being the [[Fortified Marble Quarry]]. The marble made Paros the wealthiest island of the archipelago. By 429 BCE the number of artisans working the stone had grown sharply, and Paros paid the highest tribute of any member of the [[Delian League]].\n\nThe island has white sandy beaches, blue water and cypress trees. Its only region is Sculptor's Elysium, and the island of [[Atoll Point]] counts as part of it."
+    },
+    {
+      "heading": "The quarrel with Naxos",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Paros and [[Andros]] had both been under the control of [[Naxos Island]]. During the [[Peloponnesian War]] Paros was ruled by [[Silanos]], and under him it became more hostile to Naxos than before. ||Silanos belonged to the [[Peloponnesian League (Cult of Kosmos)|Peloponnesian League]] branch of the [[Cult of Kosmos]] and posed as an [[Athens|Athenian]] *[[polemarch]]*. He held the island after the Cult brought about the death of its former leader.||\n\nIn 429 BCE the Naxian oligarch [[Myrrine|Phoenix]] sent her admiral [[Euneas]] to negotiate with Paros. Raiders ambushed and sank his ship. Euneas and part of his crew were captured and tortured to make them turn against Naxos. While held, Euneas witnessed a meeting where one participant wore a mask he had never seen. ||Silanos or another Cult member attended.||\n\nSilanos then blockaded the harbor of Naxos and fought the Naxian fleet in the waters between the two islands. ||His ship, the [[Amber Dawn]], was sunk and he was killed. Afterwards Paros was placed under the leadership of Naxos.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "Euneas, sent by Phoenix to talk peace, is ambushed near Paros and taken prisoner with part of his crew.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Paros Island",
+      "refs": [
+        "Euneas",
+        "Myrrine",
+        "Silanos"
+      ]
+    },
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "Silanos blockades the harbor of Naxos and fights the Naxian fleet at sea; his ship, the Amber Dawn, is sunk and he dies. Paros passes under Naxos.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Paros Island",
+      "refs": [
+        "Silanos",
+        "Amber Dawn",
+        "Naxos Island"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Kyklades",
+      "kind": "located-in",
+      "label": "island group"
+    },
+    {
+      "to": "Naxos Island",
+      "kind": "rival-of",
+      "label": "hostile neighbor",
+      "note": "Paros was more hostile to Naxos under Silanos than before."
+    },
+    {
+      "to": "Delian League",
+      "kind": "part-of",
+      "label": "member state",
+      "note": "Paros paid the highest tribute of any member by 429 BCE."
+    },
+    {
+      "to": "Peloponnesian War",
+      "kind": "participated-in",
+      "label": "war"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "Island ruled by Silanos, who blockades Naxos from it."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The game gives Paros no epithet, unlike almost every other region. Ubisoft's own site names the island \"The Marble Mountains\".",
+      "kind": "development"
+    },
+    {
+      "text": "Paros flies the same banner as Naxos in the game.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Paros Island",
+      "url": "https://assassinscreed.fandom.com/wiki/Paros_Island",
+      "site": "acwiki"
+    }
+  ]
+}

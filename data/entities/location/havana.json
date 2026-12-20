@@ -1,0 +1,338 @@
+{
+  "id": "havana",
+  "type": "location",
+  "wiki_title": "Havana",
+  "name": "Havana",
+  "aliases": [
+    "La Habana"
+  ],
+  "tagline": "Cuban port city and Spanish treasure-fleet hub, seat of the Caribbean Templars in the early 1700s",
+  "summary": "Havana is the capital of Cuba and the largest city in the Caribbean. Founded by the Spanish in the early sixteenth century, it grew rich as the gathering point of the treasure fleet and drew pirates, Templars and Assassins. It is one of the main cities of *Assassin's Creed IV: Black Flag*.",
+  "canon": "mixed",
+  "tier": "A",
+  "era": {
+    "start": 1514,
+    "end": 2013,
+    "label": "Spanish colonial port"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Cuba",
+    "real_world": true,
+    "status": "Capital of Cuba"
+  },
+  "sections": [
+    {
+      "heading": "A fortified treasure port",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Identity",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed Encyclopedia"
+      ],
+      "body": "Havana is the capital of [[Cuba]] and the largest city in the [[Caribbean]]. After several early attempts to found a town near Havana Bay, the conquistador [[Diego Velázquez de Cuéllar]] settled the southern coast around 1514. In 1519 the town moved north, where the bay's narrow mouth sheltered ships and three harbours could be built. The French corsair [[Jacques de Sores]] burned part of it in 1555, and Spain began raising [[Forts|fortifications]].\n\nA royal decree of 1561 ordered every ship of the annual [[Spanish Treasure Fleet|treasure fleet]] to gather at Havana before crossing the [[Atlantic Ocean]]. The city supplied the fleet and became the richest and largest port in the Caribbean, and a target for [[Piracy|pirates]], some of whom slipped in and fed its corruption. The [[Castillo de San Salvador de la Punta]] and [[Castillo Morro]] were built against raids, which went on regardless. In 1634 the Crown named it \"Key to the New World and Rampart of the West Indies.\""
+    },
+    {
+      "heading": "Torres, Dinsmore and the Caribbean Templars",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The Templar [[Laureano de Torres y Ayala]] became Governor of Cuba in 1708 with help from allies at the Spanish court. From his [[Governor's Mansion (Havana)|mansion]] in the city he directed the [[West Indies Rite of the Templar Order|West Indies Rite]]. In July 1715 he inducted [[Julien du Casse]], [[Woodes Rogers]] and the pirate [[Edward Kenway]] into the Order there. He strengthened the island's defences and started its tobacco production, and he governed until 1716, then retired to charity work such as financing hospitals.\n\nThe Assassins kept an [[Assassin bureau]] in Havana under [[Rhona Dinsmore]]. The Templar agent [[Hilary Flint]] used local [[Pickpocketing|pickpockets]] to fund an arms race against her, and ||@Assassin's Creed IV: Black Flag: Dinsmore and Edward eliminated him in 1717||. ||@Assassin's Creed IV: Black Flag: After Torres died in 1722 and the Caribbean Templars declined||, she expanded her branch and held the city for many years, keeping it clear of territorial disputes."
+    },
+    {
+      "heading": "British capture and the late 18th century",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed: The Official Movie Novelization",
+        "Assassin's Creed Encyclopedia"
+      ],
+      "body": "By the middle of the 18th century Havana held more than 70,000 people, more than New York or Boston. The [[Seven Years' War]] reached it in 1762, when the British took the city. Colonel [[Israel Putnam]] of the [[British Army]] took part in the siege and was the sole survivor when his ship was wrecked. The Templar [[Shay Cormac]] sent two envoys there during the war, one to collect a document from a Spanish commander friendly to the Templars and one to pay respects to the governor, so that he would feel important and stay loyal.\n\nLess than a year later the [[Database: Treaty of Paris|Treaty of Paris]] returned Havana to Spain, in exchange for Spain's cession of [[Florida]] to Britain. Britain gave Florida back in 1783. In the late 18th century the [[de Grandpré company]], run by [[Aveline de Grandpré]], did business in the city, and in 1795 the body of [[Christopher Columbus]] was brought to Havana, to be sent on to [[Seville]] in 1899."
+    },
+    {
+      "heading": "The 19th century and after",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed Encyclopedia"
+      ],
+      "body": "Trade with the [[United States]] made Havana flourish in the 19th century, and it was called the Paris of the Caribbean. In 1898, during the Cuban War of Independence, the battleship *USS Maine* exploded in its port, which gave the United States a pretext to occupy the island for four years and began the Spanish-American War. Later a revolution under Fidel Castro installed a communist regime that nationalized all foreign assets, including those of the American United Fruit Company.\n\nIn 2013 the entertainment branch of [[Abstergo Industries]], [[Abstergo Entertainment]], used Havana as a simulated location in the console stage of its [[Animus]] technology, to influence the public."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1514,
+      "circa": true,
+      "label": "c. 1514",
+      "text": "Diego Velázquez de Cuéllar founds a settlement on Cuba's southern coast, the first form of Havana.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Identity"
+      ],
+      "refs": [
+        "Diego Velázquez de Cuéllar"
+      ]
+    },
+    {
+      "year": 1519,
+      "label": "1519",
+      "text": "The city moves to the north coast for strategic reasons, taking advantage of the bay's narrow entrance.",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ]
+    },
+    {
+      "year": 1555,
+      "label": "1555",
+      "text": "The French corsair Jacques de Sores partly burns Havana, forcing Spain to build fortifications.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Jacques de Sores"
+      ]
+    },
+    {
+      "year": 1561,
+      "label": "1561",
+      "text": "A Royal Decree requires the annual treasure fleet to assemble at Havana before the Atlantic crossing.",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ],
+      "refs": [
+        "Spanish Treasure Fleet"
+      ]
+    },
+    {
+      "year": 1634,
+      "label": "1634",
+      "text": "The Spanish Crown designates Havana the Key to the New World and Rampart of the West Indies.",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ]
+    },
+    {
+      "year": 1708,
+      "label": "1708",
+      "text": "Laureano de Torres y Ayala becomes Governor of Cuba and begins organizing the West Indies Rite from Havana.",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Laureano de Torres y Ayala"
+      ]
+    },
+    {
+      "year": 1715,
+      "month": 7,
+      "label": "July 1715",
+      "text": "Torres inducts Julien du Casse, Woodes Rogers and Edward Kenway into the Templar Order at the Governor's Mansion.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Governor's Mansion (Havana)",
+      "refs": [
+        "Julien du Casse",
+        "Woodes Rogers",
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 1716,
+      "label": "1716",
+      "text": "Torres leaves the governorship and retires to charitable work.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 1717,
+      "label": "1717",
+      "text": "||Rhona Dinsmore and Edward Kenway eliminate the Templar agent Hilary Flint.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Rhona Dinsmore",
+        "Hilary Flint",
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 1722,
+      "label": "1722",
+      "text": "||@Assassin's Creed IV: Black Flag: Torres dies, and the Caribbean Templars decline afterward.|| Dinsmore then widens her control of the city.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Laureano de Torres y Ayala",
+        "Rhona Dinsmore"
+      ]
+    },
+    {
+      "year": 1762,
+      "label": "1762",
+      "text": "The British capture Havana during the Seven Years' War. Israel Putnam is the sole survivor of his wrecked ship in the siege.",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Israel Putnam",
+        "Shay Cormac"
+      ]
+    },
+    {
+      "year": 1763,
+      "circa": true,
+      "label": "c. 1763",
+      "text": "Less than a year after the capture, the Treaty of Paris returns Havana to Spain, which cedes Florida to Britain.",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ],
+      "refs": [
+        "Database: Treaty of Paris"
+      ]
+    },
+    {
+      "year": 1783,
+      "label": "1783",
+      "text": "Britain returns Florida to Spain after losing the American Revolutionary War.",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ],
+      "refs": [
+        "Florida"
+      ]
+    },
+    {
+      "year": 1795,
+      "label": "1795",
+      "text": "The body of Christopher Columbus is transferred to Havana.",
+      "media": [
+        "Assassin's Creed: The Official Movie Novelization"
+      ],
+      "refs": [
+        "Christopher Columbus"
+      ]
+    },
+    {
+      "year": 1898,
+      "label": "1898",
+      "text": "The battleship USS Maine explodes in Havana's port, giving the United States a pretext to occupy Cuba for four years.",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ]
+    },
+    {
+      "year": 1899,
+      "label": "1899",
+      "text": "Columbus's body is sent from Havana to Seville.",
+      "media": [
+        "Assassin's Creed: The Official Movie Novelization"
+      ],
+      "refs": [
+        "Seville"
+      ]
+    },
+    {
+      "year": 2013,
+      "label": "2013",
+      "text": "Abstergo Entertainment builds a simulated Havana for the console stage of its Animus technology.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Abstergo Entertainment"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Cuba",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Caribbean",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Diego Velázquez de Cuéllar",
+      "kind": "created-by",
+      "label": "founder"
+    },
+    {
+      "to": "Seven Years' War",
+      "kind": "participated-in",
+      "label": "war",
+      "note": "The British captured the city in 1762."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "mentioned",
+      "note": "The de Grandpré company trades there"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting",
+      "note": "Torres inducts Edward into the Templars at the Governor's Mansion; Dinsmore's bureau fights Flint's arms race"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Shay Cormac sends envoys during the British siege"
+    },
+    {
+      "media": "Assassin's Creed: The Official Movie Novelization",
+      "role": "mentioned",
+      "note": "Columbus's body is moved there in 1795"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Havana is the only city in *Assassin's Creed IV: Black Flag* where no animals can be hunted.",
+      "kind": "development"
+    },
+    {
+      "text": "Several in-game sources speak of Havana's Poor District, though the cities of *Black Flag* are not divided into districts. The Poor, Middle and Rich labels match those used in *Assassin's Creed*.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Havana",
+      "url": "https://assassinscreed.fandom.com/wiki/Havana",
+      "site": "acwiki"
+    },
+    {
+      "title": "Governor's Mansion (Havana)",
+      "url": "https://assassinscreed.fandom.com/wiki/Governor%27s_Mansion_(Havana)",
+      "site": "acwiki"
+    }
+  ]
+}

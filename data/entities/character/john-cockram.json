@@ -1,0 +1,234 @@
+{
+  "id": "john-cockram",
+  "type": "character",
+  "wiki_title": "John Cockram",
+  "name": "John Cockram",
+  "aliases": [],
+  "tagline": "Nassau pirate who took the King's pardon and joined the Templars as a pirate hunter",
+  "summary": "John Cockram was a pirate based in Nassau who was a deputy to Benjamin Hornigold. After accepting the Crown's pardon he joined the West Indies Rite of the Templars and hunted his former allies, working alongside Josiah Burgess. He appears in *Assassin's Creed IV: Black Flag*, voiced by Diarmaid Murtagh.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1689,
+    "end": 1719,
+    "label": "Golden Age of Piracy"
+  },
+  "facts": {
+    "born": {
+      "year": 1689,
+      "label": "1689",
+      "place": "Kingdom of England"
+    },
+    "died": {
+      "year": 1719,
+      "month": 6,
+      "day": 19,
+      "label": "19 June 1719",
+      "place": "Príncipe",
+      "killer": "Edward Kenway"
+    },
+    "gender": "male",
+    "species": "human",
+    "occupations": [
+      "pirate",
+      "deputy to Benjamin Hornigold",
+      "pirate hunter",
+      "privateer"
+    ],
+    "affiliations": [
+      {
+        "group": "Republic of Pirates"
+      },
+      {
+        "group": "Templars",
+        "role": "pirate hunter",
+        "from": 1718,
+        "to": 1719
+      },
+      {
+        "group": "West Indies Rite of the Templar Order"
+      }
+    ],
+    "historical": true,
+    "voice": "Diarmaid Murtagh",
+    "first_appearance": "Assassin's Creed IV: Black Flag"
+  },
+  "sections": [
+    {
+      "heading": "Deputy in Nassau",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Pirates"
+      ],
+      "body": "In the days when [[Benjamin Hornigold]] was the leading figure of the pirate republic at [[Nassau]], Cockram was his deputy, with a base on [[Harbour Island]]. He married a daughter of the local merchant [[Richard Thompson]]. Like [[Josiah Burgess]], he was close to Hornigold.\n\nBy 1718 Cockram, Burgess and Hornigold had all lost patience with Nassau, which they thought had decayed into an unbearable slum. Cockram readily took the pardon that [[Woodes Rogers]] offered on behalf of the British Crown, and was then invited to join the [[Templars]], who meant to restore order in the Caribbean."
+    },
+    {
+      "heading": "The hunt for Roberts",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In 1719 Cockram and Burgess were sent to [[Príncipe]], an island off the west coast of [[Africa]], to find the [[Sages|Sage]] [[Bartholomew Roberts]]. Their Templar contacts won them the cooperation of the [[Portugal|Portuguese]] stationed there, and with that help they ambushed the crew Roberts belonged to. Roberts himself escaped.\n\n||As the pair prepared to leave and report to their Templar brothers, [[Edward Kenway]] killed them. Edward had joined forces with Roberts in return for the location of the [[Observatory (Isu)|Observatory]]. With their last breath Cockram and Burgess said the Templars had been a family to them, and accused Edward of acting from selfish motives.||",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1689,
+      "label": "1689",
+      "text": "Cockram is born in the Kingdom of England.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Kingdom of England"
+    },
+    {
+      "year": 1718,
+      "label": "1718",
+      "text": "Dissatisfied with the state of Nassau, Cockram accepts the pardon offered by Woodes Rogers and is invited into the Templars.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Woodes Rogers",
+        "Templars"
+      ]
+    },
+    {
+      "year": 1719,
+      "label": "1719",
+      "text": "With Josiah Burgess, Cockram travels to Príncipe to hunt Bartholomew Roberts and, aided by the Portuguese, ambushes Roberts' crew. Roberts slips away.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Príncipe",
+      "refs": [
+        "Josiah Burgess",
+        "Bartholomew Roberts"
+      ]
+    },
+    {
+      "year": 1719,
+      "month": 6,
+      "day": 19,
+      "label": "19 June 1719",
+      "text": "||Cockram and Burgess are killed by Edward Kenway on Príncipe.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Príncipe",
+      "refs": [
+        "Edward Kenway"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Josiah Burgess",
+      "kind": "ally-of",
+      "label": "fellow Templar and pirate hunter",
+      "note": "Cockram and Burgess were both close to Hornigold and were sent to Príncipe together."
+    },
+    {
+      "to": "Benjamin Hornigold",
+      "kind": "served",
+      "label": "leader in Nassau",
+      "note": "Cockram was his deputy, based on Harbour Island."
+    },
+    {
+      "to": "Woodes Rogers",
+      "kind": "served",
+      "label": "governor who offered the pardon",
+      "note": "Rogers described Cockram and Burgess as privateers with fast ships."
+    },
+    {
+      "to": "Richard Thompson",
+      "kind": "relative-of",
+      "label": "father-in-law",
+      "note": "Cockram married Thompson's daughter."
+    },
+    {
+      "to": "Templars",
+      "kind": "member-of"
+    },
+    {
+      "to": "West Indies Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "Republic of Pirates",
+      "kind": "member-of",
+      "label": "former pirate of Nassau"
+    },
+    {
+      "to": "Bartholomew Roberts",
+      "kind": "enemy-of",
+      "label": "Sage he was sent to find"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "killed-by",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Nassau",
+      "kind": "based-in"
+    },
+    {
+      "to": "Harbour Island",
+      "kind": "based-in"
+    },
+    {
+      "to": "Príncipe",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "supporting",
+      "note": "Portuguese-allied Templar sent to Príncipe to find Roberts"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned",
+      "note": "Has an entry in the Initiates database"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "mentioned",
+      "note": "Named in a lost-files journal as son-in-law of Richard Thompson"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "John Cockram was a real pirate. He lived into the 1720s, so ||@Assassin's Creed IV: Black Flag: his death in 1719 is the game's invention||.",
+      "kind": "history"
+    },
+    {
+      "text": "Early development art gives Cockram a red colour scheme like a redcoat's, as with Burgess. In the finished game he wears blue and gold.",
+      "kind": "development"
+    },
+    {
+      "text": "In combat he uses the move set of the Officer archetype.",
+      "kind": "development"
+    },
+    {
+      "text": "His database entry in *Black Flag* notes that some Abstergo Entertainment employees confused him with Burgess.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "John Cockram",
+      "url": "https://assassinscreed.fandom.com/wiki/John_Cockram",
+      "site": "acwiki"
+    }
+  ]
+}

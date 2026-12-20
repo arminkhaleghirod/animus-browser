@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 130,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "new-orleans",
+      "title": "New Orleans",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ne/new-orleans.wiki",
+      "source_chars": 17519,
+      "wikipedia": null,
+      "output": "data/entities/location/new-orleans.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Main city where French, Spanish and Templar power collide"
+        }
+      ]
+    },
+    {
+      "id": "alexandria",
+      "title": "Alexandria",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/alexandria.wiki",
+      "source_chars": 17349,
+      "wikipedia": null,
+      "output": "data/entities/location/alexandria.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Ptolemaic capital; the siege and Ptolemy's downfall."
+        }
+      ]
+    },
+    {
+      "id": "jerusalem",
+      "title": "Jerusalem",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/je/jerusalem.wiki",
+      "source_chars": 15735,
+      "wikipedia": null,
+      "output": "data/entities/location/jerusalem.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Holy city and one of the three Hunt for the Nine cities"
+        }
+      ]
+    },
+    {
+      "id": "baghdad",
+      "title": "Baghdad",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ba/baghdad.wiki",
+      "source_chars": 14691,
+      "wikipedia": null,
+      "output": "data/entities/location/baghdad.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Caliphate capital and the game's entire main setting."
+        }
+      ]
+    }
+  ]
+}

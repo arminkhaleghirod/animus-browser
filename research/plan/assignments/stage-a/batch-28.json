@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-a",
+  "batch": 28,
+  "of": 46,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "francois-thomas-germain",
+      "title": "François-Thomas Germain",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/fr/francois-thomas-germain.wiki",
+      "source_chars": 24615,
+      "wikipedia": null,
+      "output": "data/entities/character/francois-thomas-germain.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "antagonist",
+          "note": "Sage-Templar who wields the Sword of Eden; the final villain."
+        }
+      ]
+    }
+  ]
+}

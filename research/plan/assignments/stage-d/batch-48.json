@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 48,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-last-descendants",
+      "title": "Assassin's Creed: Last Descendants",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-last-descendants.wiki",
+      "source_chars": 71449,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-last-descendants.json",
+      "appears_in": []
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "batch": 7,
+  "of": 23,
+  "group": "chain 4 of 8",
+  "output": "research/digests/assassin-s-creed-shadows/07.md",
+  "pages": [
+    {
+      "title": "Before the Fall",
+      "slug": "before-the-fall",
+      "path": "research/cache/acwiki/text/be/before-the-fall.wiki",
+      "date": "",
+      "location": "Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 1007
+    },
+    {
+      "title": "Wolves and Foxes",
+      "slug": "wolves-and-foxes",
+      "path": "research/cache/acwiki/text/wo/wolves-and-foxes.wiki",
+      "date": "Late June 1582",
+      "location": "Yamashiro Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 8075
+    },
+    {
+      "title": "Secrets of the Blade",
+      "slug": "secrets-of-the-blade",
+      "path": "research/cache/acwiki/text/se/secrets-of-the-blade.wiki",
+      "date": "Early 1582",
+      "location": "Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 7253
+    },
+    {
+      "title": "The Meaning of the Blade",
+      "slug": "the-meaning-of-the-blade",
+      "path": "research/cache/acwiki/text/th/the-meaning-of-the-blade.wiki",
+      "date": "Late 1582",
+      "location": "Yamato, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 15950
+    }
+  ]
+}

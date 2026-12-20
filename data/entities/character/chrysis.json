@@ -1,0 +1,214 @@
+{
+  "id": "chrysis",
+  "type": "character",
+  "wiki_title": "Chrysis",
+  "name": "Chrysis",
+  "aliases": [],
+  "tagline": "Priestess of Hera raised at the Sanctuary of Asklepios in Argolis",
+  "summary": "Chrysis was a foundling raised by the priests of the Sanctuary of Asklepios who became a priestess of Hera at the Heraion of Argos. She was the mother of Dolops. Her influence over the priests of the sanctuary was already great when the misthios Kassandra came to Argolis during the Peloponnesian War.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -445,
+    "end": -430,
+    "label": "Classical Greece"
+  },
+  "facts": {
+    "died": {
+      "year": -430,
+      "label": "430 BCE",
+      "place": "Argolis"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Greek",
+    "occupations": [
+      "priestess of Hera"
+    ],
+    "affiliations": [
+      {
+        "group": "Priests of Asklepios",
+        "role": "raised among them"
+      },
+      {
+        "group": "Worshippers of the Bloodline"
+      },
+      {
+        "group": "Cult of Kosmos"
+      }
+    ],
+    "historical": true,
+    "voice": "Martha Tompoulidou",
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Foundling and priestess",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Her parents left Chrysis as a child at the [[Sanctuary of Asklepios]] in [[Argolis]]. The [[Priests of Asklepios|priests]] raised her as one of their own and taught her what they knew of the gods and of healing. She learned quickly, had a strong will and was well loved. She grew into a priestess of Hera at the nearby [[Heraion of Argos|sanctuary]] of the goddess and rose until she was thought its greatest priestess.\n\nChrysis bore a son, [[Dolops]], and kept his birth secret because she thought it shameful. Mother and son drifted apart, and he became a healer and then a farmer in [[Epidauros]]."
+    },
+    {
+      "heading": "A baby at the altar",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "body": "The [[Cult of Kosmos]] approached her at some point, and she gave up her teachers' beliefs for its ideals. As a member of the [[Worshippers of the Bloodline]] she gained power, and her title of servant of Hera protected her from backlash. In time every priest of the sanctuary was either her ally or her subject. [[Harpalos]], another Worshipper, wrote to tell her of the [[Followers of Ares]], whom he had found and joined.\n\nIn the 440s BCE [[Myrrine]] came from [[Sparta]] with a badly injured baby, [[Alexios]]. The priest [[Mydon]] could not save him and said so, and Myrrine laid the child at the [[Altar of Apollo Maleatas]] for the gods and left. Chrysis took him, healed him and raised him among her other charges to serve the Cult, teaching him that the world is pain. To keep this secret and prove his loyalty she made Mydon cut out his own tongue."
+    },
+    {
+      "heading": "Kassandra in Argolis",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "spoiler": "major",
+      "body": "When rumors spread of an eagle-bearing *misthios*, Chrysis made the priests swear to tell the stranger nothing, above all about a Spartan woman and her baby. Most agreed. [[Pleistos]] joined her, and [[Timoxenos]] protested. She also accused the healer [[Hippokrates]] of impiety, since she held that only the gods could heal. [[Kassandra]] saw her exchange words with his student [[Sostratos]] about the accusation and about where Hippokrates was working, at his clinic in [[Argos]].\n\nKassandra learned of her Cult ties and of Alexios, and found her at the Altar of Apollo Maleatas. Chrysis had left a slain eagle there as a warning. In a shrine nearby she laid the baby on the altar and asked Kassandra to join the Cult and make her family complete, speaking as though she were more of a mother to Leonidas' grandchildren than Myrrine had been. Kassandra refused, and Chrysis set the shrine on fire. ||@Assassin's Creed: Odyssey (novel): As she tried to flee, her estranged son Dolops attacked and killed her.|| ||@Assassin's Creed: Odyssey: If the player saves the baby from the fire, Chrysis is killed in the memory \"Death Comes For Us All\", and the player may otherwise assassinate her at the altar.||\n\nShe had raised several warriors and guards loyal to the Cult, she said, and the Sanctuary of Asklepios was held by fear or loyalty. [[Antonide]], an informant for [[Elpenor]] of the [[Eyes of Kosmos]], called her a crazy priestess and was too frightened to approach her."
+    }
+  ],
+  "moments": [
+    {
+      "year": -445,
+      "circa": true,
+      "label": "440s BCE",
+      "text": "Myrrine leaves her baby Alexios at the Altar of Apollo Maleatas, and Chrysis takes him and raises him for the Cult.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Altar of Apollo Maleatas",
+      "refs": [
+        "Myrrine",
+        "Alexios"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -430,
+      "label": "430 BCE",
+      "text": "Chrysis dies in Argolis after the confrontation at the Altar of Apollo Maleatas.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "place": "Argolis",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -423,
+      "label": "423 BCE",
+      "text": "In the historical record she accidentally burns down the oldest temple of Hera at the Heraion of Argos, which destroys the sanctuary. The game places her death earlier, in 430 BCE.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Heraion of Argos",
+      "certainty": "disputed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Dolops",
+      "kind": "parent-of",
+      "label": "son",
+      "note": "She kept his birth secret."
+    },
+    {
+      "to": "Alexios",
+      "kind": "mentor-of",
+      "label": "foster son",
+      "note": "She raised him for the Cult after Myrrine left him at the altar.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "member-of",
+      "label": "cult",
+      "spoiler": "major"
+    },
+    {
+      "to": "Worshippers of the Bloodline",
+      "kind": "member-of",
+      "label": "branch of the Cult",
+      "spoiler": "major"
+    },
+    {
+      "to": "Priests of Asklepios",
+      "kind": "student-of",
+      "label": "foster teachers",
+      "note": "They raised her at the sanctuary."
+    },
+    {
+      "to": "Sanctuary of Asklepios",
+      "kind": "lived-in",
+      "label": "home sanctuary"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "enemy-of",
+      "label": "adversary"
+    },
+    {
+      "to": "Hippokrates",
+      "kind": "enemy-of",
+      "label": "accused healer",
+      "note": "She accused him of impiety."
+    },
+    {
+      "to": "Mydon",
+      "kind": "commanded",
+      "label": "priest she silenced",
+      "note": "She forced him to cut out his own tongue.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Pleistos",
+      "kind": "ally-of",
+      "label": "priest ally"
+    },
+    {
+      "to": "Harpalos",
+      "kind": "ally-of",
+      "label": "fellow Worshipper",
+      "note": "He wrote to her about the Followers of Ares.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Dolops",
+      "kind": "killed-by",
+      "label": "possible killer",
+      "note": "In the novel he kills her. In the game she dies in \"Death Comes For Us All\" if the baby is saved.",
+      "certainty": "disputed",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey (novel)"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "antagonist",
+      "note": "Voiced by Martha Tompoulidou."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "antagonist"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "Chrysis was a real priestess of Hera. In the historical record she accidentally burned down the oldest temple of Hera at the Heraion of Argos in 423 BCE, an event the Historical Locations overlay mentions. The game places her death in 430 BCE."
+    },
+    {
+      "kind": "continuity",
+      "text": "Her motto in the game is \"Hush my child. May Hera bless our sacred family.\""
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chrysis",
+      "url": "https://assassinscreed.fandom.com/wiki/Chrysis",
+      "site": "acwiki"
+    }
+  ]
+}

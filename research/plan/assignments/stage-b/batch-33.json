@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 33,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "mas-ood-al-ya-qoob",
+      "title": "Mas'ood Al-Ya'qoob",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/mas-ood-al-ya-qoob.wiki",
+      "source_chars": 11948,
+      "wikipedia": null,
+      "output": "data/entities/character/mas-ood-al-ya-qoob.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Soap mill owner and first Order member Basim assassinates."
+        }
+      ]
+    },
+    {
+      "id": "nur",
+      "title": "Nur",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/nu/nur.wiki",
+      "source_chars": 11847,
+      "wikipedia": null,
+      "output": "data/entities/character/nur.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Friend mortally wounded saving Basim during the Alamut attack."
+        }
+      ]
+    },
+    {
+      "id": "louis-michel-le-peletier",
+      "title": "Louis-Michel le Peletier",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lo/louis-michel-le-peletier.wiki",
+      "source_chars": 11684,
+      "wikipedia": null,
+      "output": "data/entities/character/louis-michel-le-peletier.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "antagonist",
+          "note": "Templar who plans the King's execution; killed at the Palais-Royal."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "buckingham-palace-vault",
+  "type": "location",
+  "wiki_title": "Buckingham Palace vault",
+  "name": "Buckingham Palace vault",
+  "aliases": [],
+  "tagline": "Hidden crypt beneath the gardens of Buckingham Palace that held a Shroud of Eden",
+  "summary": "The Buckingham Palace vault is a hidden crypt under the gardens of Buckingham Palace in London, built in 1847 to hold one of the Shrouds of Eden, a Piece of Eden able to regenerate cells and restore the body. *Assassin's Creed: Syndicate* takes place partly there.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1847,
+    "end": 2015,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "vault",
+    "parent": "Buckingham Palace",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "A hiding place for the Shroud",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The vault is a crypt beneath the gardens of [[Buckingham Palace]] in [[London]]. It was made to hold [[Shroud of Eden 2|one of the Shrouds of Eden]], a [[Piece of Eden]] capable of cellular regeneration and biological restoration.\n\nThe Shroud had been in the city long before the crypt existed. In the early 18th century the [[British Brotherhood of Assassins|British Assassin]] [[Edward Kenway]] found it and hid it in the [[Tower of London]], away from the [[British Rite of the Templar Order|British Templars]], who were slowly taking control of London. In 1847 Prince Consort [[Albert of Saxe-Coburg and Gotha|Albert]], husband of Queen [[Victoria]], found the Shroud and had it moved to a specially built crypt under the palace gardens. It stayed there until 1868, when the Templar [[Grand Master of the Templar Order|Grand Master]] [[Crawford Starrick]] set out to learn its location with the help of the occultist [[Lucy Thorne]]."
+    },
+    {
+      "heading": "The search of 1868",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The Assassins [[Jayadeep Mir|Henry Green]] and [[Evie Frye]] were looking for the Shroud as well. Clues in the [[Kenway Mansion]] led them to the key to the vault, hidden atop [[St. Paul's Cathedral]]. The same clues pointed only to the Tower of London, the Shroud's first hiding place. Documents the Assassins gathered showed that Albert had moved it to Buckingham Palace.\n\nEvie and her twin brother [[Jacob Frye]] reached the palace after dismantling Starrick's organization, and attended a ball there. ||Starrick planned to kill Queen Victoria and the other heads of state and church at the ball. He took the key from Evie and used it to open the container holding the Shroud. After a long battle in the vault, the twins killed him, but only once the Shroud had been taken from his body, and they left it in the crypt.||"
+    },
+    {
+      "heading": "The vault in 2015",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In October 2015 the modern-day Assassins and [[Abstergo Industries]] both found the crypt through the [[Genetic memory|genetic memories]] of the Frye twins, and both infiltrated it to reach the Shroud. ||The two sides fought inside. [[Rebecca Crane]] was wounded and the Assassins had to flee, which let the Templars take the Shroud. [[Isabelle Ardant]], a member of the [[Inner Sanctum of the Templar Order|Inner Sanctum]], was killed there by [[Shaun Hastings]].||"
+    },
+    {
+      "heading": "An Isu temple beneath the crypt",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "certainty": "inferred",
+      "body": "Albert's crypt seems to have been built, without his knowledge, on the ruins of an ancient [[Isu]] [[Temple (Isu)|temple]]. The evidence is the Precursor architecture and technology inside it and the statues of [[Juno]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1700,
+      "circa": true,
+      "label": "Early 18th century",
+      "text": "Edward Kenway finds the Shroud of Eden and hides it in the Tower of London to keep it from the British Templars.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Tower of London",
+      "refs": [
+        "Edward Kenway",
+        "Shroud of Eden 2"
+      ]
+    },
+    {
+      "year": 1847,
+      "label": "1847",
+      "text": "Prince Consort Albert finds the Shroud and has it moved to a specially built crypt beneath the gardens of Buckingham Palace.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Buckingham Palace",
+      "refs": [
+        "Albert of Saxe-Coburg and Gotha",
+        "Victoria"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Crawford Starrick tries to learn the vault's location with Lucy Thorne, while Henry Green and Evie Frye follow clues from the Kenway Mansion to the key atop St. Paul's Cathedral.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Crawford Starrick",
+        "Lucy Thorne",
+        "Jayadeep Mir",
+        "Evie Frye"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "||Starrick opens the Shroud's container with the key taken from Evie and is killed by the Frye twins, who leave the Shroud in the crypt.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Buckingham Palace",
+      "refs": [
+        "Crawford Starrick",
+        "Evie Frye",
+        "Jacob Frye"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 2015,
+      "month": 10,
+      "label": "October 2015",
+      "text": "The Assassins and Abstergo Industries locate the crypt through the genetic memories of the Frye twins and infiltrate it. ||Rebecca Crane is wounded, the Templars take the Shroud, and Shaun Hastings kills Isabelle Ardant.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Buckingham Palace",
+      "refs": [
+        "Abstergo Industries",
+        "Rebecca Crane",
+        "Isabelle Ardant",
+        "Shaun Hastings"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Buckingham Palace",
+      "kind": "located-in",
+      "label": "palace above the crypt",
+      "note": "The crypt lies beneath the palace gardens."
+    },
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Albert of Saxe-Coburg and Gotha",
+      "kind": "created-by",
+      "label": "Prince Consort who built the crypt",
+      "note": "He had the crypt specially built for the Shroud."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "The Frye twins confront Crawford Starrick in the crypt in 1868, and the modern-day Assassins and Templars fight over the Shroud there in 2015."
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "setting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Concept art of the vault shows it was first meant to be an Isu temple.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Buckingham Palace vault",
+      "url": "https://assassinscreed.fandom.com/wiki/Buckingham_Palace_vault",
+      "site": "acwiki"
+    }
+  ]
+}

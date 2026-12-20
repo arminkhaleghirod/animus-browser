@@ -1,0 +1,194 @@
+{
+  "id": "philip-twopenny",
+  "type": "character",
+  "wiki_title": "Philip Twopenny",
+  "name": "Philip Twopenny",
+  "aliases": [
+    "Plutus"
+  ],
+  "tagline": "Joint Governor of the Bank of England and Templar of the British Rite who robbed his own bank",
+  "summary": "Philip Twopenny was a Tory member of the House of Commons who became joint Governor of the Bank of England alongside Thomas Newman Hunt. A member of the British Rite of the Templar Order, he used the pseudonym Plutus to arrange bank robberies that sent money to the Templars. He is an antagonist of *Assassin's Creed: Syndicate*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1827,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "born": {
+      "year": 1827,
+      "month": 1,
+      "day": 25,
+      "label": "25 January 1827",
+      "place": "United Kingdom"
+    },
+    "died": {
+      "year": 1868,
+      "label": "1868",
+      "place": "London",
+      "cause": "assassinated with a kukri",
+      "killer": "Jacob Frye"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "British",
+    "occupations": [
+      "Governor of the Bank of England",
+      "Member of Parliament",
+      "Templar"
+    ],
+    "affiliations": [
+      {
+        "group": "British Rite of the Templar Order"
+      },
+      {
+        "group": "Bank of England",
+        "role": "joint Governor"
+      }
+    ],
+    "historical": false,
+    "voice": "Clive Walton",
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "A privileged start",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Twopenny was the only child of an upper-class family. His mother died young in a boat accident, and his father gained from the marriage her shipping company, several sugar plantations in [[Mauritius]] and her father's connections. Philip grew up in comfort, attended Charterhouse and then Oxford. He sat one term in the House of Commons as a Tory.\n\nAt some point he joined the Templar Order. Thomas Newman Hunt became Governor of the [[Bank of England]] in 1867, and Twopenny was made his joint Governor, on the recommendation and with the backing of the [[Grand Master of the Templar Order|Grand Master]] [[Crawford Starrick]]. Twopenny ran the bank day to day, while Hunt was paid off from Twopenny's fortune."
+    },
+    {
+      "heading": "Plutus",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Twopenny knew the bank's workings and used them. Under the name Plutus he organized robberies of its branches: each quarter his men walked into the vault unhindered, took the money and left it at one of his storehouses to be collected. The money went to the Templars' coffers. Sergeant [[Frederick Abberline]] of the [[Metropolitan Police Service]] began to look into the thefts, which angered Twopenny, and he ordered his men to deal with the policeman before carrying out another robbery.\n\nIn a letter of 1868 he complained to one of his underlings that a man named Dredge had been loitering at the exchange and asking too many questions about the bank."
+    },
+    {
+      "heading": "The vault",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate",
+      "body": "During that last robbery Twopenny was in the vault looking over the stored paintings and thinking of taking one. The Assassin [[Jacob Frye]] had been hiding behind a canvas, cut through it with a [[kukri]] and killed him. As he lay dying he insisted that only the Templars understood how to invest and drive civilization forward.\n\nThe press covered his death widely, and his accomplices were arrested. The bank's printing plates had also been stolen, which brought inflation and riots as people stopped trusting the currency. [[Evie Frye]] recovered the plates and smuggled them back into the bank, and public faith in the economy returned."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1827,
+      "month": 1,
+      "day": 25,
+      "label": "25 January 1827",
+      "text": "Born in the United Kingdom, the only child of a wealthy family.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1867,
+      "label": "1867",
+      "text": "Thomas Newman Hunt becomes Governor of the Bank of England in 1867, and Twopenny, backed by Crawford Starrick, is made joint Governor.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Bank of England",
+      "refs": [
+        "Crawford Starrick"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Frederick Abberline begins to investigate the bank robberies, and Twopenny orders his men to deal with him.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Frederick Abberline"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob Frye kills Twopenny in the vault of the Bank of England.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Bank of England",
+      "refs": [
+        "Jacob Frye"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Templar of the British Rite"
+    },
+    {
+      "to": "Crawford Starrick",
+      "kind": "ally-of",
+      "label": "Grand Master",
+      "note": "Starrick recommended and supported his appointment at the Bank of England."
+    },
+    {
+      "to": "Bank of England",
+      "kind": "based-in",
+      "label": "joint Governor"
+    },
+    {
+      "to": "Frederick Abberline",
+      "kind": "enemy-of",
+      "label": "investigator",
+      "note": "Abberline looked into the robberies, and Twopenny ordered his men to deal with him."
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "killed-by",
+      "label": "assassin",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "London",
+      "kind": "lived-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "antagonist",
+      "note": "Bank of England robbery mastermind ||killed by Jacob||."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Plutus, the pseudonym Twopenny used, was the god of wealth in Greek mythology.",
+      "kind": "history"
+    },
+    {
+      "text": "The folk song \"The Tale of Twopenny\", about his death, was written for the game. Similar murder ballads exist for John Elliotson, Pearl Attaway and Maxwell Roth.",
+      "kind": "development",
+      "spoiler": "major"
+    },
+    {
+      "text": "Twopenny fights with a cane sword.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Philip Twopenny",
+      "url": "https://assassinscreed.fandom.com/wiki/Philip_Twopenny",
+      "site": "acwiki"
+    }
+  ]
+}

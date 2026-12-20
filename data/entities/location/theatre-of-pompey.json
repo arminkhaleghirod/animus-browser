@@ -1,0 +1,124 @@
+{
+  "id": "theatre-of-pompey",
+  "type": "location",
+  "wiki_title": "Theatre of Pompey",
+  "name": "Theatre of Pompey",
+  "aliases": [],
+  "tagline": "First permanent theatre in Rome, built in 55 BCE for Pompey and used for Senate meetings",
+  "summary": "The Theatre of Pompey was a theatre in ancient Rome, built in the late Roman Republic for the general Pompey. The Roman Senate also met there. In *Assassin's Creed: Origins* the Hidden Ones come to it on 15 March 44 BCE.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -55,
+    "end": 554,
+    "label": "Roman Republic to late antiquity"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Rome",
+    "real_world": true,
+    "status": "destroyed between 535 and 554 CE"
+  },
+  "sections": [
+    {
+      "heading": "A theatre for Pompey",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The theatre stood in [[Rome]] and was built in 55 BCE for the general [[Pompey]] under the [[Roman Republic]]. It was the first permanent theatre in the city. Besides performances it was a meeting place of the Roman Senate, and the complex included a garden and a Senate chamber. It was destroyed at some point between 535 and 554 CE."
+    },
+    {
+      "heading": "15 March 44 BCE",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "[[Gaius Julius Caesar|Julius Caesar]] had recently been appointed dictator for life, which tightened his hold on Rome and that of the [[Order of the Ancients]]. On 15 March the [[Assassins|Hidden Ones]] [[Amunet|Aya]], [[Marcus Junius Brutus]] and [[Gaius Cassius Longinus]] went to the theatre to carry out their plan against him.\n\nThey found Caesar talking with [[Lucius Septimius]] on the far side of the arena. Aya chose to deal with Septimius and his [[Soldier|guards]] herself and sent Brutus and Cassius to keep Caesar occupied at the Senate. ||@Assassin's Creed: Origins: She fought Septimius in the arena and killed him.||\n\nAya then made her way through the garden complex to the Senate chamber, where Caesar was addressing the senators. ||@Assassin's Creed: Origins: She came up behind him and stabbed him with her [[Hidden Blade]], and Brutus, Cassius and the other senators in the plot then stabbed him to death. The [[Assassination of Julius Caesar]] took place here.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -55,
+      "label": "55 BCE",
+      "text": "The Theatre of Pompey is built in Rome for Pompey.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Pompey"
+      ]
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "text": "Aya, Brutus and Cassius go to the theatre to carry out their plan. ||@Assassin's Creed: Origins: Aya kills Lucius Septimius in the arena, then stabs Julius Caesar in the Senate chamber.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Amunet",
+        "Marcus Junius Brutus",
+        "Gaius Cassius Longinus",
+        "Lucius Septimius",
+        "Assassination of Julius Caesar"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": 535,
+      "circa": true,
+      "label": "Between 535 and 554 CE",
+      "text": "The theatre is destroyed.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Rome"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Pompey",
+      "kind": "created-by",
+      "label": "builder",
+      "note": "The theatre was built for him."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned",
+      "note": "Mentioned indirectly in the Scrolls of Romulus."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Aya, Brutus and Cassius come here to assassinate Caesar."
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "setting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The floor tiles of the Senate chamber (the Curia) in the game copy those of the Curia Julia, a different building.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Theatre of Pompey",
+      "url": "https://assassinscreed.fandom.com/wiki/Theatre_of_Pompey",
+      "site": "acwiki"
+    }
+  ]
+}

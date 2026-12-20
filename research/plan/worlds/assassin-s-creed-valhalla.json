@@ -1,0 +1,100 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "setting": {
+    "start": 873,
+    "end": 879,
+    "places": "Norway (Hordaland, Stavanger), England (Mercia, East Anglia, Northumbria, Wessex) and Dublin in Ireland"
+  },
+  "characters": [
+    { "title": "Eivor Varinsdottir", "tier": "S", "role": "protagonist", "why": "Raven Clan jarl and playable Viking raider; the story's lead." },
+    { "title": "Basim ibn Ishaq", "tier": "S", "role": "antagonist", "why": "Hidden One from the Grey who betrays Layla and takes the Staff." },
+    { "title": "Odin", "tier": "A", "role": "major", "why": "Norse god whose promise of Valhalla frames Eivor's quest." },
+    { "title": "Sigurd Styrbjornsson", "tier": "A", "role": "major", "why": "Raven Clan ally and Eivor's closest companion in England." },
+    { "title": "Alfred the Great", "tier": "A", "role": "antagonist", "why": "King of Wessex who brands the Norse heathens and rules England." },
+    { "title": "Ivarr the Boneless", "tier": "A", "role": "antagonist", "why": "Great Heathen Army leader and the Norse rival in England." },
+    { "title": "Kjotve the Cruel", "tier": "A", "role": "antagonist", "why": "Norwegian tyrant whose conquest sets Eivor's clan out to sea." },
+    { "title": "Layla Hassan", "tier": "A", "role": "major", "why": "Present-day Assassin whose Animus dive into Eivor's memories drives the frame." },
+    { "title": "Desmond Miles", "tier": "A", "role": "major", "why": "Present-day Assassin who becomes The Reader inside the Grey." },
+    { "title": "Shaun Hastings", "tier": "A", "role": "supporting", "why": "Present-day Assassin in Layla's cell, guiding the Animus work." },
+    { "title": "Rebecca Crane", "tier": "A", "role": "supporting", "why": "Present-day Assassin and Animus engineer in Layla's cell." },
+    { "title": "Halfdan Ragnarsson", "tier": "B", "role": "antagonist", "why": "Great Heathen Army co-leader and Ivarr's brother in England." },
+    { "title": "Ubba Ragnarsson", "tier": "B", "role": "supporting", "why": "Ragnar's son and Great Heathen Army commander in the Midlands." },
+    { "title": "Guthrum", "tier": "B", "role": "antagonist", "why": "Danish king of East Anglia who opposes Eivor's settlement." },
+    { "title": "Randvi", "tier": "B", "role": "supporting", "why": "Raven Clan member and Eivor's trusted ally in England." },
+    { "title": "Loki", "tier": "B", "role": "major", "why": "Trickster god whose schemes shape the mythological plot." },
+    { "title": "Thor", "tier": "B", "role": "supporting", "why": "God of thunder appearing in the Norse mythology plot." },
+    { "title": "Fenrir", "tier": "B", "role": "supporting", "why": "Wolf of Ragnarök, tied to the Norse mythology plot." },
+    { "title": "Jupiter", "tier": "B", "role": "major", "why": "Isu figure who appears under the Suttungr persona in the story." },
+    { "title": "Minerva", "tier": "B", "role": "supporting", "why": "Isu figure who appears as Gunnlöð in the Norse plot." },
+    { "title": "Juno", "tier": "B", "role": "antagonist", "why": "Isu antagonist who appears as Hyrokkin; links back to Desmond's story." },
+    { "title": "Aletheia", "tier": "B", "role": "supporting", "why": "Isu consciousness within the Staff of Hermes, tied to Layla's arc." },
+    { "title": "Ceolwulf II of Mercia", "tier": "B", "role": "supporting", "why": "Mercian king whose court is caught in the English wars." }
+  ],
+  "locations": [
+    { "title": "England", "tier": "A", "why": "The main theatre: the broken Anglo-Saxon kingdoms Eivor invades." },
+    { "title": "Norway", "tier": "A", "why": "Eivor's homeland, left behind after the clan's expulsion." },
+    { "title": "Ravensthorpe", "tier": "A", "why": "Eivor's settlement, built up across the game as the clan's home." },
+    { "title": "Winchester", "tier": "A", "why": "Wessex's seat of power, where Alfred's rule is held." },
+    { "title": "London", "tier": "B", "why": "Major English city contested during the Viking campaign." },
+    { "title": "Dublin", "tier": "B", "why": "Irish Viking city where Eivor's cousin Bárid rules in 879." },
+    { "title": "Repton", "tier": "B", "why": "Mercian town where Ubba and Ivarr plan to depose the king." },
+    { "title": "Chippenham", "tier": "B", "why": "Site of the winter campaign against Wessex in 878." },
+    { "title": "Danelaw", "tier": "B", "why": "Danish-held northern and eastern England where the clans settle." },
+    { "title": "Hordaland", "tier": "B", "why": "Norwegian county housing the Yggdrasil Chamber in the present day." },
+    { "title": "North Sea", "tier": "B", "why": "The crossing Eivor's longship makes from Norway to England." },
+    { "title": "Tamworth Fortress", "tier": "B", "why": "Mercian stronghold assaulted during the English campaign." }
+  ],
+  "factions": [
+    { "title": "Raven Clan", "tier": "A", "why": "Eivor's Norse clan and the centre of the story." },
+    { "title": "Anglo-Saxons", "tier": "A", "why": "The English kingdoms the Vikings must conquer or resist." },
+    { "title": "Wessex", "tier": "A", "why": "Alfred's kingdom and the main English opposition to the Norse." },
+    { "title": "Assassins", "tier": "A", "why": "The present-day Brotherhood framing Layla's and Shaun's work." },
+    { "title": "Æsir", "tier": "B", "why": "The Norse gods whose plans run through the mythology plot." },
+    { "title": "Children of Danu", "tier": "B", "why": "Druidic cult Eivor fights in Dublin." },
+    { "title": "Sons of Ragnar", "tier": "B", "why": "Ragnar's sons leading the Great Heathen Army in England." },
+    { "title": "Valkyrie", "tier": "B", "why": "Divine warrior-maidens who escort the dead to Valhalla." }
+  ],
+  "artifacts": [
+    { "title": "Apples of Eden", "tier": "A", "why": "Isu artifacts that the game's present-day and Isu threads turn on." },
+    { "title": "Staff of Hermes Trismegistus", "tier": "A", "why": "Staff holding Aletheia; Basim takes it from Layla." },
+    { "title": "Yggdrasil", "tier": "A", "why": "Isu supercomputer in Norway whose anomalies threaten the Earth." },
+    { "title": "Calculations", "tier": "B", "why": "Isu prediction system Layla and the Reader keep running in the Grey." },
+    { "title": "Mjölnir", "tier": "B", "why": "Thor's hammer, a mythological relic in the Norse plot." },
+    { "title": "Gungnir", "tier": "B", "why": "Odin's spear, a relic tied to the god's Valhalla plot." }
+  ],
+  "events": [
+    { "title": "Viking expansion", "tier": "A", "why": "The Norse invasion of England the whole story is built on." },
+    { "title": "Great Heathen Army", "tier": "A", "why": "The historical army whose campaign Eivor joins and challenges." },
+    { "title": "Unification of Norway", "tier": "A", "why": "Kjotve's conquest that drives Eivor's clan from Norway." },
+    { "title": "Ragnarök", "tier": "B", "why": "The mythic end of the world, carried into the Norse plot." },
+    { "title": "Battle of Chippenham", "tier": "B", "why": "Alfred's Wessex campaign that the Norse clans fight in 878." },
+    { "title": "Great Catastrophe", "tier": "B", "why": "Isu-era planetary disaster that the Yggdrasil anomalies echo." },
+    { "title": "Human-Isu War", "tier": "B", "why": "Ancient conflict behind the Isu schemes in the Grey." }
+  ],
+  "concepts": [
+    { "title": "Vikings", "tier": "A", "why": "The Norse raiders and settlers at the centre of the game." },
+    { "title": "Valhalla (afterlife)", "tier": "A", "why": "The afterlife Eivor's journey is measured against." },
+    { "title": "Norse mythology", "tier": "A", "why": "The gods and myths the plot draws on and reinterprets." },
+    { "title": "Shieldmaiden", "tier": "B", "why": "Warrior women of the Norse, the role Eivor's story frames." },
+    { "title": "Christianity", "tier": "B", "why": "The Saxon faith set against the Norse gods in England." },
+    { "title": "Jötnar", "tier": "B", "why": "Giants of Norse myth who appear in the mythology plot." }
+  ],
+  "modern_day": {
+    "extent": "brief",
+    "playable": false,
+    "lead": "Layla Hassan",
+    "characters": ["Layla Hassan", "Shaun Hastings", "Rebecca Crane", "Desmond Miles"],
+    "note": "In 2020 Layla's cell in the Animus relive Eivor's memories to find the Yggdrasil Chamber in Norway. Layla uploads herself into the Grey, where she meets Basim and later stays behind as a helper to The Reader."
+  },
+  "expansions": [
+    { "title": "Assassin's Creed: Valhalla downloadable content", "story": true, "why": "Hub page listing the game's story DLC and cosmetic packs." }
+  ],
+  "threads": [
+    { "idea": "Layla's Animus work and Eivor's memories link back to Kassandra's Atlantis discovery, where Layla received the Staff of Hermes.", "titles": ["Layla Hassan", "Kassandra", "Staff of Hermes Trismegistus", "Aletheia"] },
+    { "idea": "Desmond's ending in the Grey, where The Reader calculates future catastrophes, is the same digital realm Layla and Basim enter in Valhalla.", "titles": ["Desmond Miles", "Layla Hassan", "Basim ibn Ishaq", "Yggdrasil"] },
+    { "idea": "Juno, the Isu who took over Desmond's body in Revelations, appears in Valhalla as Hyrokkin.", "titles": ["Juno", "Desmond Miles"] },
+    { "idea": "The Layla, Shaun and Rebecca cell in Valhalla is the same Assassin team that worked with Desmond in Italy and New York.", "titles": ["Shaun Hastings", "Rebecca Crane", "Desmond Miles", "Layla Hassan"] },
+    { "idea": "Ezio's Apple of Eden, recovered by Desmond's cell, belongs to the same Apples of Eden set that Valhalla's present-day plot uses.", "titles": ["Apple of Eden 6", "Apples of Eden", "Desmond Miles"] }
+  ]
+}

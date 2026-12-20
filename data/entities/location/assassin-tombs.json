@@ -1,0 +1,153 @@
+{
+  "id": "assassin-tombs",
+  "type": "location",
+  "wiki_title": "Assassin Tombs",
+  "name": "Assassin Tombs",
+  "aliases": [],
+  "tagline": "Six hidden Italian tombs honouring famous Assassins from around the world",
+  "summary": "The Assassin Tombs are six tombs or shrines hidden in churches and landmarks across Italy, each dedicated to a famed Assassin. Each holds a seal, and together the seals open a gate in the Sanctuary beneath Monteriggioni. Ezio Auditore explores them in *Assassin's Creed II*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1478,
+    "end": 1497,
+    "label": "Renaissance Italy"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Italy",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "Seven legends and six seals",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "The Italian Brotherhood presumably built the tombs in the 14th century, around the time [[Domenico Auditore]] made the [[Sanctuary]] beneath the [[Villa Auditore]] in [[Monteriggioni]]. The Sanctuary holds statues of seven of the Brotherhood's most illustrious Assassins. Six of them also have tombs, each with a treasure chest, a sarcophagus and a copy of the statue. Only [[Altaïr Ibn-La'Ahad]] has none. Each tomb holds an [[Assassin Seals|Assassin Seal]], and the six seals together open a gate in the Sanctuary. Skull-shaped locks open the secret paths into them.\n\nAs a young man [[Mario Auditore]] searched for the tombs without success. In 1478 he showed the Sanctuary to his nephew [[Ezio Auditore da Firenze|Ezio]] and urged him to find them."
+    },
+    {
+      "heading": "The six tombs",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Reflections",
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Three lie in Tuscany. [[Darius]], who killed [[Xerxes I of Persia]], has a tomb in the catacombs of the [[Basilica di Santa Maria Novella]]; Ezio found it in 1478 after overhearing a meeting of the [[Roman Rite of the Templar Order|Italian Templars]]. [[Iltani]], who poisoned [[Alexander the Great]], is commemorated in the *lanterna* above the dome of the [[Cattedrale di Santa Maria del Fiore]]. [[Wei Yu]], killer of [[Qin Shi Huang]], has a tomb atop the [[Torre Grossa]] in San Gimignano, reached through the Palazzo Comunale below.\n\nIn Romagna, beneath the [[Rocca di Ravaldino]] in [[Forlì]], is the tomb of [[Qulan Gal]], the Mongol Assassin who hit [[Genghis Khan]]'s horse with an arrow and so enabled [[Darim Ibn-La'Ahad]] to kill him. Two more are in [[Venice]]. The [[Basilica di San Marco]] holds a cenotaph of [[Amunet]], whom Assassin legend blamed for [[Cleopatra]]'s suicide. ||@Assassin's Creed: Origins: Amunet is in fact buried in Egypt beside her husband [[Bayek]].|| Beneath the [[Chiesa di Santa Maria della Visitazione]] is the tomb of [[Leonius]], who killed the emperor [[Caligula]]."
+    },
+    {
+      "heading": "The Armor of Altaïr and the family crypt",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "Behind the Sanctuary gate lay the [[Armor of Altaïr]], a nearly invulnerable suit made by the Levantine Mentor from what he had learned studying an [[Apple of Eden 2|Apple of Eden]]. Between 1478 and 1497 Ezio found all six tombs and set each seal at its statue, which opened the gate. He wore the armor for several years. ||@Assassin's Creed: Brotherhood: It was lost in the [[Siege of Monteriggioni]] on 2 January 1500.||\n\nA seventh tomb, the [[Auditore Family Crypt]], joins the Sanctuary by tunnels. Domenico built it for himself and his son [[Renato Auditore|Renato]], and carved his own story on its walls. Ezio explored it while he sought the six tombs. His father [[Giovanni Auditore da Firenze|Giovanni]] had done the same in his youth, and their descendant [[Desmond Miles]] visited in 2012."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1300,
+      "circa": true,
+      "label": "14th century",
+      "text": "The Italian Brotherhood presumably builds the six tombs, around the time of the Sanctuary in Monteriggioni.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "certainty": "inferred"
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Mario Auditore shows Ezio the Sanctuary and tells him of the tombs. Ezio finds the Santa Maria Novella tomb after eavesdropping on the Italian Templars.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Mario Auditore",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1497,
+      "label": "1497",
+      "text": "Ezio has found all six tombs, between 1478 and 1497, and taken the seals that open the gate to the Armor of Altaïr.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Armor of Altaïr"
+      ]
+    },
+    {
+      "year": 1500,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1500",
+      "text": "Ezio's Armor of Altaïr is lost in the Siege of Monteriggioni.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Siege of Monteriggioni"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Desmond Miles explores the Auditore Family Crypt.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Desmond Miles"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Italy",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "created-by",
+      "label": "presumed builders",
+      "note": "The tombs were presumably built by the Italian Brotherhood.",
+      "certainty": "inferred"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "main-setting",
+      "note": "Ezio finds all six tombs and uses the seals to open the Sanctuary gate."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Before the release of *Assassin's Creed: Origins* in 2017, each tomb was taken to hold the real remains of its Assassin, because every one contained a mummified body in a sarcophagus. ||@Assassin's Creed: Origins: Origins rewrote this by burying Amunet in Egypt beside Bayek, so the mummy in her Italian tomb is a fake.|| Whether the other five bodies are genuine remains unknown.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin Tombs",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin_Tombs",
+      "site": "acwiki"
+    }
+  ]
+}

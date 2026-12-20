@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 74,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-lineage",
+      "title": "Assassin's Creed: Lineage",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-lineage.wiki",
+      "source_chars": 15157,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-lineage.json",
+      "appears_in": []
+    }
+  ]
+}

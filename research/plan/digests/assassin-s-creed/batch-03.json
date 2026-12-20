@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed",
+  "title": "Assassin's Creed",
+  "batch": 3,
+  "of": 10,
+  "group": "chain 3 of 10",
+  "output": "research/digests/assassin-s-creed/03.md",
+  "pages": [
+    {
+      "title": "Knowledge (Abu'l Nuqoud)",
+      "slug": "knowledge-abu-l-nuqoud",
+      "path": "research/cache/acwiki/text/kn/knowledge-abu-l-nuqoud.wiki",
+      "date": "August 1191",
+      "location": "Damascus, Ayyubid Sultanate",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 4059
+    },
+    {
+      "title": "Assassination (Abu'l Nuqoud)",
+      "slug": "assassination-abu-l-nuqoud",
+      "path": "research/cache/acwiki/text/as/assassination-abu-l-nuqoud.wiki",
+      "date": "August 1191",
+      "location": "Damascus, Ayyubid Empire",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 9447
+    }
+  ]
+}

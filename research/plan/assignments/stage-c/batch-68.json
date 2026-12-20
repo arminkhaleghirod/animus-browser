@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 68,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "privateer",
+      "title": "Privateer",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pr/privateer.wiki",
+      "source_chars": 7570,
+      "wikipedia": null,
+      "output": "data/entities/concept/privateer.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Edward's English privateer past shapes his choices"
+        }
+      ]
+    },
+    {
+      "id": "writhing-dread",
+      "title": "Writhing Dread",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/wr/writhing-dread.wiki",
+      "source_chars": 6553,
+      "wikipedia": null,
+      "output": "data/entities/concept/writhing-dread.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Hybrid beast created by the Pythagoras artifacts"
+        }
+      ]
+    },
+    {
+      "id": "buddhism",
+      "title": "Buddhism",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/bu/buddhism.wiki",
+      "source_chars": 5995,
+      "wikipedia": null,
+      "output": "data/entities/concept/buddhism.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Temples and ikki tied to Buddhist institutions in the story."
+        }
+      ]
+    },
+    {
+      "id": "novice",
+      "title": "Novice",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/no/novice.wiki",
+      "source_chars": 5890,
+      "wikipedia": null,
+      "output": "data/entities/concept/novice.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Altaïr's demoted rank after the Solomon's Temple failure"
+        }
+      ]
+    }
+  ]
+}

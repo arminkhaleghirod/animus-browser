@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 119,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "bunker-hill",
+      "title": "Bunker Hill",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/bu/bunker-hill.wiki",
+      "source_chars": 970,
+      "wikipedia": null,
+      "output": "data/entities/location/bunker-hill.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Battle where Connor targets John Pitcairn"
+        }
+      ]
+    },
+    {
+      "id": "repton",
+      "title": "Repton",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/re/repton.wiki",
+      "source_chars": 932,
+      "wikipedia": null,
+      "output": "data/entities/location/repton.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Mercian town where Ubba and Ivarr plan to depose the king."
+        }
+      ]
+    },
+    {
+      "id": "danelaw",
+      "title": "Danelaw",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/da/danelaw.wiki",
+      "source_chars": 893,
+      "wikipedia": null,
+      "output": "data/entities/location/danelaw.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Danish-held northern and eastern England where the clans settle."
+        }
+      ]
+    },
+    {
+      "id": "north-sea",
+      "title": "North Sea",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/no/north-sea.wiki",
+      "source_chars": 840,
+      "wikipedia": null,
+      "output": "data/entities/location/north-sea.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The crossing Eivor's longship makes from Norway to England."
+        }
+      ]
+    }
+  ]
+}

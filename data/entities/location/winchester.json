@@ -1,0 +1,226 @@
+{
+  "id": "winchester",
+  "type": "location",
+  "wiki_title": "Winchester",
+  "name": "Winchester",
+  "aliases": [
+    "Wincestre",
+    "Venta Belgarum",
+    "Venta Caester"
+  ],
+  "tagline": "Roman-founded English city and Wessex capital in the age of Alfred the Great",
+  "summary": "Winchester, spelled Wincestre in *Assassin's Creed: Valhalla*, is a city and the county town of Hampshire, England. The Romans settled it in 70 CE as Venta Belgarum, and it later became the capital of the Kingdom of Wessex. In 877 the Raven Clan shieldmaiden Eivor goes there to work for King Alfred.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 70,
+    "end": 889,
+    "label": "Roman Britain to Anglo-Saxon Wessex"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "England",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Roman Venta Belgarum",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The [[Roman Empire]] settled the site in 70 CE as Venta Belgarum, after the local Gaulish tribe, the Belgae. The settlement quickly grew into a center of industry and education. Over time the local pagan religion turned into Catholicism.\n\nIn 306 CE Christians in the town were under frequent attack from Belgae warriors. The Hidden One [[Beatha]] was sent from the [[Venta Belgarum bureau]] to find Emperor [[Constantine I]] and carry a message asking him to protect the worshippers. Around 383, [[Magnus Maximus]] left for [[France|Gaul]] with most of his troops to usurp [[Gratian]], which ended formal Roman presence in the north and west of Britannia. Local feeling toward the Hidden Ones turned hostile, and [[Marcellus]] ordered the bureau evacuated, asking for its people to be relocated to [[London|Londinium]] and [[Colchester|Camulodunum]]."
+    },
+    {
+      "heading": "The Wessex capital and the Order's grip",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Saxons later farmed the land outside the decaying Roman walls. They called it Venta Caester, which over time corrupted to Wincestre. The town became the capital of the Kingdom of [[Wessex]], which by the 9th century dominated much of southern England.\n\nBy the 870s ||the [[Order of the Ancients]] held a strong position in the city. The Ancient [[Ealhferth]] was Bishop of Wincestre and used the alleged words of God to sway the people. His fellow member [[Selwyn]] was reeve and kept order in the city, and [[Hilda]] ran a criminal network made up mostly of orphaned children. King [[Alfred the Great]] was himself the [[Grand Maegester of the Order of the Ancients|Grand Maegester]], though he despised the Order's heretical beliefs. With his reeve [[Goodwin]] he planned to destroy it from within.||\n\n||Around 875 the [[Maegester]] [[Fulke]] found out about Alfred's dealings with the \"Poor-Fellow Soldier of Christ\", an informant working for the Order's downfall. He told Ealhferth, Selwyn and Hilda to make sure the king was \"burned to ash\" for his betrayal. The Order began attacking Alfred's reforms of religion and education. Alfred could not move against it himself without revealing that he was the Poor-Fellow Soldier, so he turned to the Raven Clan shieldmaiden [[Eivor Varinsdottir]].||"
+    },
+    {
+      "heading": "Eivor in Wincestre",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "The Last Chapter"
+      ],
+      "body": "Eivor came to Wincestre in 877, after her friend, the Hidden One [[Hytham]], received a letter signed by the Poor-Fellow Soldier. She met Alfred at [[the Old Minster]], where he handed her a second letter setting out the Order's plans in the city. Goodwin had been locked up in the [[Wincestre Garrison]] by Selwyn's men, and Eivor freed him. ||@Assassin's Creed: Valhalla: Selwyn died at her hands while he oversaw a public execution, and she then hunted down Hilda. Ealhferth had faked his death in order to murder Alfred during a speech at [[Witan Hall]]; Eivor killed him in the attempt and saved the king, which ended the Order's influence in the city.|| Alfred then offered to have her convert to Christianity, and when she refused he banished her from Wincestre.\n\nThe next year, once every Order member in England was dead, ||@Assassin's Creed: Valhalla: Eivor was given the key to Alfred's secret study in the Old Minster. Documents there showed that he planned to found a [[Templars|new order]] aiming at the [[New World Order|betterment]] of [[human]]ity.|| At some point during her time in the city she also explored the abandoned Venta Belgarum bureau and took a page of [[The Magas Codex]] and the seax [[Suttungr's Claw]] from it.\n\n||@The Last Chapter: Around 889 Eivor met Alfred a final time in the courtyard of the Old Minster. He invited her to join his Order. She declined, telling him she meant to leave England for good, and he wished her well on the journey.||"
+    },
+    {
+      "heading": "Places in the city",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Besides the Old Minster, Witan Hall and the Wincestre Garrison, the city's landmarks include the [[Wincestre Seminary]], [[Saint Peter's Church]], the [[The Nun's Minster|Nun's Minster]] and the [[Bishop's Residence]], which has a [[Temple of Mithras, Winchester|Temple of Mithras]] attached. Smaller sites include a jewelry workshop, a market warehouse and a shieldmaker's yard."
+    }
+  ],
+  "moments": [
+    {
+      "year": 70,
+      "label": "70 CE",
+      "text": "The Romans settle the site as Venta Belgarum, named after the Belgae tribe.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Roman Empire"
+      ]
+    },
+    {
+      "year": 306,
+      "label": "306 CE",
+      "text": "Under Emperor Constantine I, Christians in Venta Belgarum come under frequent attack from Belgae warriors. The Hidden One Beatha is sent from the local bureau to carry a message to Constantine.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Beatha",
+        "Constantine I",
+        "Venta Belgarum bureau"
+      ]
+    },
+    {
+      "year": 383,
+      "circa": true,
+      "label": "c. 383",
+      "text": "Magnus Maximus takes most of the Roman troops to Gaul to usurp Gratian. Marcellus orders the Venta Belgarum bureau evacuated.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Magnus Maximus",
+        "Gratian",
+        "Marcellus"
+      ]
+    },
+    {
+      "year": 875,
+      "circa": true,
+      "label": "c. 875",
+      "text": "||The Maegester Fulke learns of Alfred's dealings with the Poor-Fellow Soldier and orders Ealhferth, Selwyn and Hilda to see the king burned to ash.||",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Fulke",
+        "Alfred the Great",
+        "Ealhferth",
+        "Selwyn",
+        "Hilda"
+      ]
+    },
+    {
+      "year": 877,
+      "label": "877",
+      "text": "Eivor arrives, meets Alfred at the Old Minster and frees Goodwin from the Wincestre Garrison. ||She kills Selwyn, Hilda and Ealhferth in turn and is then banished for refusing to convert.||",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Eivor Varinsdottir",
+        "Alfred the Great",
+        "Goodwin",
+        "Selwyn",
+        "Hilda",
+        "Ealhferth",
+        "The Old Minster",
+        "Wincestre Garrison",
+        "Witan Hall"
+      ]
+    },
+    {
+      "year": 878,
+      "label": "878",
+      "text": "||@Assassin's Creed: Valhalla: With the Order's English members dead, Eivor receives the key to Alfred's secret study at the Old Minster and finds his plans for a new order.||",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Eivor Varinsdottir",
+        "Alfred the Great",
+        "The Old Minster"
+      ]
+    },
+    {
+      "year": 889,
+      "circa": true,
+      "label": "c. 889",
+      "text": "||@The Last Chapter: Eivor meets Alfred in the Old Minster courtyard, turns down his invitation to join his Order and says she will leave England.||",
+      "media": [
+        "The Last Chapter"
+      ],
+      "refs": [
+        "Eivor Varinsdottir",
+        "Alfred the Great",
+        "The Old Minster"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "England",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Hampshire",
+      "kind": "located-in",
+      "label": "county of which it is the county town"
+    },
+    {
+      "to": "Wessex",
+      "kind": "part-of",
+      "label": "capital of",
+      "note": "The Kingdom of Wessex ruled it from about 450 to 927, and it was that kingdom's capital."
+    },
+    {
+      "to": "Roman Empire",
+      "kind": "owned-by",
+      "label": "Roman rule",
+      "from": 70,
+      "until": 410
+    },
+    {
+      "to": "Kingdom of England",
+      "kind": "owned-by",
+      "label": "ruled by England from 927",
+      "from": 927
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "Capital of Wessex, where Eivor takes on the Order of the Ancients on King Alfred's behalf."
+    },
+    {
+      "media": "The Last Chapter",
+      "role": "setting",
+      "note": "Eivor meets Alfred for the last time in the courtyard of the Old Minster."
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – The Hidden Codex",
+      "role": "setting"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "The game lists Wincestre as a region of its own, separate from the surrounding Hamtunscire, in the same way that Lunden and Jorvik are treated as their own regions."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Winchester",
+      "url": "https://assassinscreed.fandom.com/wiki/Winchester",
+      "site": "acwiki"
+    }
+  ]
+}

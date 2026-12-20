@@ -1,0 +1,234 @@
+{
+  "id": "taharqa",
+  "type": "character",
+  "wiki_title": "Taharqa",
+  "name": "Taharqa",
+  "tagline": "Nubian-born grand planner of Sais and steward of the desert city of Letopolis",
+  "summary": "Taharqa was a Nubian official of the Ptolemaic Kingdom in the first century BCE. He was grand planner of Sais and steward of Letopolis, the city he set out to win back from the desert. He is a major figure in *Assassin's Creed: Origins*, where Bayek's search for answers brings him to Letopolis.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -82,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -82,
+      "circa": true,
+      "label": "c. 82 BCE"
+    },
+    "died": {
+      "year": -48,
+      "label": "48 BCE",
+      "place": "Letopolis",
+      "cause": "assassination",
+      "killer": "Bayek"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Nubian",
+    "occupations": [
+      "grand planner of Sais",
+      "steward of Letopolis"
+    ],
+    "affiliations": [
+      {
+        "group": "Order of the Ancients"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "Steward of Letopolis",
+      "media": [
+        "Assassin's Creed: Origins",
+        "The Hidden Ones (DLC)"
+      ],
+      "body": "Taharqa was a man of Nubian descent who rose in the [[Ptolemaic Kingdom]] of the first century BCE to become grand planner of [[Sais]] and steward of [[Letopolis]]. In Sais he worked alongside the governor [[Sefetu]]. His public cause was Letopolis itself, an ancient city half buried by sand, which he set out to recover from the desert. He gave homes to people who first helped him dig them out. He married a woman named [[Maharet]], and they had a son, [[Kawab]].\n\nTaharqa also travelled to the [[Sinai]] after the legend of the [[Shards from a Star]], a sacred rock said to have fallen from the sky into [[Egypt]]. He hoped to recover fragments of it to honour [[Amenmesse]], a pharaoh of the Nineteenth Dynasty, but gave up the search."
+    },
+    {
+      "heading": "The Scarab",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "body": "He was the Scarab, a member of the [[Order of the Ancients]] and the driving force of its power in the [[Nile Delta]]. Letopolis was meant to become the Order's city and a base from which he could gather more strength. After finding a number of [[silica]] beneath the city, he sent them to [[Khaliset]], a fellow Ancient who had grown distant from the Order. He also told her of the men he had placed in [[Giza]], [[Memphis]] and [[Yamu]] to build influence there.\n\nOpponents were mutilated, or buried to the neck in the desert and left to die of thirst. He reportedly mocked the victims by filling a cup with water before them and spilling it.\n\nHis father-in-law, [[Ghupa]], was unknowingly spying on him for [[Harkhuf]], an informant of [[Apollodorus]]. Around 48 BCE Ghupa found a generous payment Taharqa had made to a local captain for his loyalty, and Taharqa had him beaten and his tongue cut out. He then fetched Ghupa home after the soldiers left him for dead, which kept suspicion away from himself."
+    },
+    {
+      "heading": "Bayek at Letopolis",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 48 BCE the [[Medjay]] [[Bayek]] of [[Siwa]] came to Sais in search of the Scarab, and Maharet and Kawab sent him on to Letopolis. Bayek asked the steward for help. Taharqa was called away by a raid of the [[Disciples of the Lioness]], bandits who used the city's sandstorms as cover, and promised answers in return for Bayek's aid. Bayek killed the bandits at their [[Plesionhudor Hideout|hideout]], and Taharqa invited him to dinner with his family, saying he would speak of the Scarab there.\n\n||Taharqa drugged Bayek's drink. Bayek understood who he was from his smile and a snake-shaped ring, just before he passed out. Soldiers buried him in the desert up to his neck, with orders to strip his gear and ship it to Sefetu at [[Fort Nikiou]]. Bayek got free with the help of his [[horse]] and [[Senu]], recovered his equipment from a nearby [[Camp Achlys|military camp]] and returned to Letopolis. He killed Taharqa from above while the steward prayed to the goddess [[Nut]] in the [[Temple of Horus]].||\n\n||Dying, Taharqa said he regretted some of what he had done, but that everyone labours for higher powers and cannot escape them. He was sure the Order would remember him as a bringer of waters and a builder of cities. Bayek dropped a small scarab on the ground and told him that his works would turn to dust and his name be forgotten.||"
+    },
+    {
+      "heading": "Kawab's revenge",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "spoiler": "minor",
+      "body": "Kawab tracked Bayek across Egypt to avenge his father, and reached the Sinai in 38 BCE. He hired two [[Mercenary|mercenaries]] to patrol the peninsula and kill Bayek, but they were hunted down themselves. Bayek found Kawab and beat him in unarmed combat, then persuaded him to abandon his father's path and join the [[Hidden Ones]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -82,
+      "circa": true,
+      "label": "c. 82 BCE",
+      "text": "Taharqa is born.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Taharqa has Ghupa tortured and his tongue cut out, then brings him home to avert suspicion.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "certainty": "canon",
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek comes to Letopolis seeking the Scarab, and Taharqa asks for his help against the Disciples of the Lioness.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Letopolis",
+      "refs": [
+        "Bayek"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Taharqa drugs Bayek at dinner and has him buried in the desert. Bayek escapes and kills him in the Temple of Horus.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Letopolis",
+      "refs": [
+        "Bayek",
+        "Temple of Horus"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Kawab hunts Bayek to the Sinai, is beaten, and joins the Hidden Ones.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "place": "Sinai",
+      "refs": [
+        "Kawab",
+        "Hidden Ones"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "secret member",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Maharet",
+      "kind": "spouse-of",
+      "label": "wife"
+    },
+    {
+      "to": "Kawab",
+      "kind": "parent-of",
+      "label": "son",
+      "note": "Kawab later hunted Bayek to avenge him."
+    },
+    {
+      "to": "Ghupa",
+      "kind": "relative-of",
+      "label": "father-in-law",
+      "note": "Taharqa had Ghupa tortured and his tongue cut out.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Sefetu",
+      "kind": "ally-of",
+      "label": "governor of Sais",
+      "note": "Taharqa worked with him and had Bayek's gear sent to him."
+    },
+    {
+      "to": "Khaliset",
+      "kind": "ally-of",
+      "label": "fellow Ancient",
+      "note": "He sent her the silica found beneath Letopolis.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Bayek",
+      "kind": "enemy-of",
+      "label": "pursuer",
+      "note": "Bayek came to him for answers about the Scarab."
+    },
+    {
+      "to": "Bayek",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Letopolis",
+      "kind": "ruled",
+      "label": "steward of the city"
+    },
+    {
+      "to": "Sais",
+      "kind": "lived-in",
+      "label": "grand planner of the city"
+    },
+    {
+      "to": "Letopolis",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "antagonist",
+      "note": "Steward of Letopolis, who drugs Bayek during a dinner invitation."
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "mentioned",
+      "note": "His son Kawab seeks revenge, and his search for the Shards from a Star is recalled."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Taharqa shares his name with a pharaoh of the Twenty-fifth Dynasty of Egypt.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Taharqa",
+      "url": "https://assassinscreed.fandom.com/wiki/Taharqa",
+      "site": "acwiki"
+    }
+  ]
+}

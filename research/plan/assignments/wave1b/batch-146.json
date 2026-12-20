@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 146,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "palace-of-westminster",
+      "title": "Palace of Westminster",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pa/palace-of-westminster.wiki",
+      "source_chars": 2329,
+      "wikipedia": null,
+      "output": "data/entities/location/palace-of-westminster.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Where Jacob assassinates the Earl of Cardigan"
+        }
+      ]
+    },
+    {
+      "id": "arctic-temple",
+      "title": "Arctic Temple",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ar/arctic-temple.wiki",
+      "source_chars": 2144,
+      "wikipedia": null,
+      "output": "data/entities/location/arctic-temple.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Arctic Precursor temple where Liam dies and the Piece is destroyed."
+        }
+      ]
+    },
+    {
+      "id": "principe",
+      "title": "Príncipe",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pr/principe.wiki",
+      "source_chars": 2079,
+      "wikipedia": null,
+      "output": "data/entities/location/principe.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Portuguese island where Roberts is found"
+        }
+      ]
+    },
+    {
+      "id": "cappadocia",
+      "title": "Cappadocia",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ca/cappadocia.wiki",
+      "source_chars": 1972,
+      "wikipedia": null,
+      "output": "data/entities/location/cappadocia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Region of Derinkuyu and Ezio's Cappadocia arc"
+        }
+      ]
+    }
+  ]
+}

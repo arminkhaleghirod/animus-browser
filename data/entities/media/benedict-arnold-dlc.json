@@ -1,0 +1,210 @@
+{
+  "id": "benedict-arnold-dlc",
+  "type": "media",
+  "wiki_title": "Benedict Arnold (DLC)",
+  "name": "Benedict Arnold",
+  "aliases": [],
+  "tagline": "Single-player Assassin's Creed III expansion set at the fort of West Point in 1780",
+  "summary": "Benedict Arnold is a downloadable expansion for *Assassin's Creed III*, released by Ubisoft in October 2012. It adds West Point as an area to explore and four memories in which Connor is sent to protect the fort's commander from British spies. It can be started once the player has passed sequence 8 of the main game.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1780,
+    "end": 1780,
+    "label": "New York, September 1780"
+  },
+  "facts": {
+    "kind": "dlc",
+    "released": {
+      "year": 2012,
+      "month": 10,
+      "day": 30,
+      "label": "30 October 2012 (PlayStation 3, North America)"
+    },
+    "developer": "Ubisoft Montreal",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 3",
+      "Microsoft Windows",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "setting": {
+      "start": 1780,
+      "end": 1780,
+      "places": [
+        "West Point",
+        "New York City"
+      ]
+    },
+    "protagonists": [
+      "Ratonhnhaké:ton"
+    ],
+    "series_role": "expansion",
+    "expands": "Assassin's Creed III",
+    "modern_day": {
+      "extent": "none",
+      "playable": false,
+      "note": "The four memories are relived by Desmond Miles in 2012 through the Animus 3.0, but the expansion has no present-day section."
+    },
+    "play": {
+      "style": "action-adventure",
+      "structure": "four linear memories in one new area",
+      "standalone": "It cannot be played alone: it needs Assassin's Creed III, and it opens once the player has passed sequence 8 of that game, although the story sits between sequences 10 and 11.",
+      "known_for": [
+        "the fort of West Point as a new area"
+      ]
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "The expansion tells the story of ||@Assassin's Creed III: Benedict Arnold's offer to hand West Point to the British, and shows Connor at the capture of the officer John Anderson, who is John André||."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "What the expansion adds",
+      "body": "*Benedict Arnold* is a single-player expansion for [[Assassin's Creed III]]. It adds [[West Point]] as an explorable area and four memories of [[Ratonhnhaké:ton]], called Connor, whom [[Desmond Miles]] relives in 2012 through the Animus 3.0. In order, the memories are called Traitor in Our Midst, A Spy Among Us, and the Battle of West Point, with Showing Traitors the Way between the first two.\n\nThe player can start it at any point after sequence 8 of the main game. In the story's own order it falls between sequences 10 and 11. It first came out on PlayStation 3 and for Windows, and reached PlayStation 4, Xbox One and Nintendo Switch in 2019.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "heading": "A request in New York",
+      "body": "In September 1780 [[George Washington]] called Connor to [[New York City|New York]]. The [[Culper Ring]] had found [[United Kingdom|British]] spies at West Point, who were thought to be there to murder the fort's commander, Major General Benedict Arnold. Washington feared that losing Arnold would badly damage the [[Patriots|Patriot]] cause, and Connor reluctantly agreed to investigate.\n\n||@Assassin's Creed III: Connor was still bitter over the [[Broken Trust|revelation]] of Washington's part in the death of his mother, [[Kaniehtí:io]], and told Washington this would be the last favor he did for him.||",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "heading": "The spies and the powder",
+      "body": "||@Assassin's Creed III: At West Point Connor identified four British spies and killed them all, the last in front of Arnold.|| Connor explained the secret mission from Washington, and Arnold asked for his help, supposedly to strengthen the fort against a British attack.\n\nArnold's orders did not match that purpose. Connor was told to escort soldiers who carried half of the fort's [[gunpowder]] away from West Point. On the way he caught a soldier who was trying to desert. Back at the fort he found Arnold in talks with an officer named [[John André|John Anderson]], and Arnold had him carry several powder kegs to the magazine. Arnold then spoke of a secret plan with Anderson. Connor, [[Eavesdropping|eavesdropping]], thought the talk suspicious and followed Anderson, who changed out of his [[Continental Army]] uniform and into a British one.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "heading": "The letter and the attack",
+      "body": "||@Assassin's Creed III: Soldiers stopped Anderson as he tried to leave West Point and were about to shoot him until Connor advised them to search him first. They found a letter to the British Lieutenant-General [[Henry Clinton]] in which Arnold offered to surrender the fort for twenty thousand pounds. Anderson was arrested. Connor confronted Arnold with the letter, and Arnold denied betraying the Continental Army and called it a British plot to ruin his name.||\n\nAt that moment Redcoats attacked West Point, and Connor left Arnold to help defend it. ||@Assassin's Creed III: Washington's army arrived in time and the British were driven off, but Arnold used the confusion to board a [[ship]] and sail away. Washington, watching with Connor, asked whom they could trust if Patriot heroes turned traitor. Connor answered, \"You reap what you sow\", and left.||",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1780,
+      "month": 9,
+      "label": "September 1780",
+      "text": "Washington asks Connor to go to West Point to stop a plot against its commander, Benedict Arnold, and Connor agrees to one last favor.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "New York City",
+      "refs": [
+        "George Washington",
+        "Ratonhnhaké:ton",
+        "Culper Ring"
+      ]
+    },
+    {
+      "year": 1780,
+      "month": 9,
+      "day": 23,
+      "label": "23 September 1780",
+      "text": "||@Assassin's Creed III: Soldiers stop John Anderson and find Arnold's letter to Henry Clinton offering to give up West Point for twenty thousand pounds.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "West Point",
+      "refs": [
+        "John André",
+        "Henry Clinton"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1780,
+      "month": 9,
+      "day": 24,
+      "label": "24 September 1780",
+      "text": "||@Assassin's Creed III: The British attack West Point and are repelled by Washington's army, and Arnold sails away on a ship.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "West Point",
+      "refs": [
+        "Battle of West Point (memory)",
+        "Benedict Arnold"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "day": 30,
+      "label": "30 October 2012",
+      "text": "The expansion is released on PlayStation 3 in the United States, followed by Europe on 31 October and Windows on 22 November.",
+      "media": [
+        "Benedict Arnold (DLC)"
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "day": 29,
+      "label": "29 March 2019",
+      "text": "The expansion is released for PlayStation 4 and Xbox One, and for Nintendo Switch on 22 May 2019.",
+      "media": [
+        "Benedict Arnold (DLC)"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed III",
+      "kind": "related-to",
+      "label": "base game",
+      "note": "The expansion adds West Point and four memories to the game and is told between its sequences 10 and 11."
+    },
+    {
+      "to": "Assassin's Creed III downloadable content",
+      "kind": "part-of",
+      "label": "downloadable content",
+      "note": "One of the expansions released for Assassin's Creed III."
+    }
+  ],
+  "appearances": [],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Benedict Arnold (DLC) (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Benedict_Arnold_(DLC)",
+      "site": "acwiki"
+    },
+    {
+      "title": "Traitor in Our Midst (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Traitor_in_Our_Midst",
+      "site": "acwiki"
+    },
+    {
+      "title": "Showing Traitors the Way (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Showing_Traitors_the_Way",
+      "site": "acwiki"
+    },
+    {
+      "title": "A Spy Among Us (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/A_Spy_Among_Us",
+      "site": "acwiki"
+    },
+    {
+      "title": "Battle of West Point (memory) (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Battle_of_West_Point_(memory)",
+      "site": "acwiki"
+    }
+  ]
+}

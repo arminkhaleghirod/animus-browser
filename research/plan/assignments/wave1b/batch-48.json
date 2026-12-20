@@ -1,0 +1,131 @@
+{
+  "assignment": "wave1b",
+  "batch": 48,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "apples-of-eden",
+      "title": "Apples of Eden",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ap/apples-of-eden.wiki",
+      "source_chars": 46698,
+      "wikipedia": null,
+      "output": "data/entities/artifact/apples-of-eden.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "The Apples of Eden as a whole class of artifact"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "The wider Apple series that Ezio's Apple belongs to."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "The Apples whose power drives Altaïr's downfall"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Pieces of Eden the Assassins seek and Shay believes are structures."
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "The Apple class of artifacts the Order hunts."
+        },
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Isu artifact family appearing in the wider game"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Isu artifacts that the game's present-day and Isu threads turn on."
+        }
+      ]
+    },
+    {
+      "id": "precursor-box",
+      "title": "Precursor box",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pr/precursor-box.wiki",
+      "source_chars": 31380,
+      "wikipedia": null,
+      "output": "data/entities/artifact/precursor-box.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Wooden box that reveals the locations of Pieces of Eden."
+        }
+      ]
+    },
+    {
+      "id": "piece-of-eden",
+      "title": "Piece of Eden",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pi/piece-of-eden.wiki",
+      "source_chars": 27531,
+      "wikipedia": null,
+      "output": "data/entities/artifact/piece-of-eden.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Relic Altaïr chases; its map marks the other Pieces worldwide"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Crystal sphere through which Juno contacts Connor"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Precursor relics Abstergo's project is built to locate"
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Relic Nehal researches and the Hidden Ones and Order both seek."
+        }
+      ]
+    },
+    {
+      "id": "apple-of-eden-2",
+      "title": "Apple of Eden 2",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ap/apple-of-eden-2.wiki",
+      "source_chars": 26076,
+      "wikipedia": null,
+      "output": "data/entities/artifact/apple-of-eden-2.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Altaïr's Apple, a near match to the Apple"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Masyaf Apple of Eden used in Altaïr's and Ezio's memories"
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Golden orb that opens the vault and enthralls Cyrene."
+        }
+      ]
+    }
+  ]
+}

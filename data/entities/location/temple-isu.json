@@ -1,0 +1,184 @@
+{
+  "id": "temple-isu",
+  "type": "location",
+  "wiki_title": "Temple (Isu)",
+  "name": "Temple (Isu)",
+  "aliases": [
+    "Vault",
+    "Isu vault"
+  ],
+  "tagline": "Underground Isu research sites built to find a way to survive the First Disaster",
+  "summary": "The Temples, also called Vaults, are underground sites that Isu who turned away from the war with humanity built to study how to protect the Earth from a catastrophe. They are scattered across the globe and range widely in size, and Desmond Miles enters two of them in 2012.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "temple",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "Purpose and design",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "The Temples were built by [[Isu]] who turned away from the [[Human-Isu War]]. Their aim was to find a way to protect the [[Earth]] from the [[Great Catastrophe|First Disaster]] and any [[Second Disaster|recurrence]]. They were dug underground, away from the war on the surface and as a safeguard in case the research failed, and many were covered in [[Isu script]]. Each researched a different method and sent its findings to the [[Grand Temple]], beneath an Isu municipality in what is now New York. There [[Jupiter]], [[Juno]] and [[Minerva]] sorted the proposals and tried [[Six methods of salvation|six]] in turn, each showing more promise than the one before. None worked, and a [[Great Catastrophe|solar flare]] nearly wiped out the Isu and humanity before any more could be tried."
+    },
+    {
+      "heading": "Known Temples",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "*Assassin's Creed: Odyssey* places many in Greece, among them the [[Gateway to the Lost City]] under Thera, the [[Ancient Forge|Forge of Hephaistos]] on Andros and the [[Labyrinth of Lost Souls]]. *Origins* has several in Egypt, and *Valhalla* has tombs and caves across Britain and the [[Yggdrasil]] chamber in Norway. In Italy the [[Colosseum Vault]], [[Vatican Vault]] and [[Pythagorean Vault]] are all in Rome. Others include the [[Alamut Temple]], the [[Jerusalem Vault]] and the [[Forgotten Temple (Isu)|Forgotten Temple]] at Angkor.\n\nThe Grand Temple, the Gateway, the Colosseum Vault, the Yggdrasil chamber and the Angkor temple are intact and active. The Jamaican [[Observatory (Isu)|Observatory]] is buried and the [[Loch Ness Temple]] is flooded. ||@Assassin's Creed: Rogue: Destruction took the [[Arctic Temple]], [[Port-au-Prince Temple]] and [[Lisbon Temple]].|| ||@Assassin's Creed: Rebellion: [[The Forge (Isu)|The Forge]] in Spain collapsed as well.||"
+    },
+    {
+      "heading": "Desmond and the Temples",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed III"
+      ],
+      "body": "In 2012 [[Desmond Miles]] relived the memories of his ancestor [[Ezio Auditore da Firenze|Ezio]] in the [[Animus]]. When Ezio opened the [[Vatican Vault]] under the [[Sistine Chapel]] in 1499, Minerva spoke to Desmond about the catastrophe that had destroyed her people and would return, and told him to guard against the Templars, whom she called \"the cross\".\n\nOn 10 October 2012 Desmond and his team reached the Colosseum Vault in Rome, where Juno spoke to him as he made his way to the central [[Vault pedestal|pedestal]]. ||@Assassin's Creed: Brotherhood: When he activated the Apple of Eden there, Juno took control of him and made him stab [[Lucy Stillman]] with his [[Hidden Blade]].|| After he used a [[Synch Nexus]], Jupiter appeared and sent him to the Grand Temple, though he admitted he did not know whether the Temples could prevent the disaster.\n\nThe Assassins found the Grand Temple near [[Turin, New York]], restored its power with batteries and a key, and found the [[global aurora borealis device]], which could shield the planet from the flare. ||@Assassin's Creed III: Minerva told Desmond that Juno had tampered with the device to free her consciousness, which had been trapped in the Temple. He activated it anyway, saving the planet at the cost of his life.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Ezio opens the Vatican Vault beneath the Sistine Chapel, and Minerva speaks to Desmond through him about the earlier catastrophe and the Temples.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Vatican Vault",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Minerva",
+        "Desmond Miles"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Jupiter speaks to Desmond after he uses a Synch Nexus, and sends him to the Grand Temple.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Jupiter",
+        "Synch Nexus",
+        "Grand Temple"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "10 October 2012",
+      "text": "Desmond and his team reach the Colosseum Vault in Rome. Juno takes control of him through the Apple of Eden and he stabs Lucy Stillman.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Revelations"
+      ],
+      "month": 10,
+      "day": 10,
+      "place": "Colosseum Vault",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood",
+      "refs": [
+        "Juno",
+        "Lucy Stillman"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "The Assassins restore power to the Grand Temple near Turin, New York, and Desmond activates the global aurora borealis device, saving the planet at the cost of his life.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Grand Temple",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III",
+      "refs": [
+        "Desmond Miles",
+        "global aurora borealis device"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "builders",
+      "note": "Built by Isu who avoided the war against humans."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "setting",
+      "note": "Minerva tells Ezio and Desmond that the Temples were built to save the world, and Ezio enters the Vatican Vault."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "setting",
+      "note": "The Colosseum Vault in Rome."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Jupiter explains the Temples' purpose to Desmond."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "setting",
+      "note": "The Grand Temple near Turin, New York."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "setting",
+      "note": "Temples at Chichen Itza."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting",
+      "note": "The Arctic, Port-au-Prince and Lisbon Temples."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting",
+      "note": "The Observatory in Jamaica."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Several Temples in Egypt."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "Temples across Greece."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "Tombs and caves in Britain and the Yggdrasil chamber in Norway."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "The Alamut Temple and vaults in Iraq, including the Northern Oasis vault."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Temple (Isu)",
+      "url": "https://assassinscreed.fandom.com/wiki/Temple_(Isu)",
+      "site": "acwiki"
+    }
+  ]
+}

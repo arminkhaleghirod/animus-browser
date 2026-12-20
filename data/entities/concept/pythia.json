@@ -1,0 +1,146 @@
+{
+  "id": "pythia",
+  "type": "concept",
+  "wiki_title": "Pythia",
+  "name": "Pythia",
+  "aliases": [
+    "Oracle of Delphi"
+  ],
+  "tagline": "High priestess of Apollo at Delphi, whose prophecies shaped the decisions of Greek rulers",
+  "summary": "Pythia was the title of the high priestess of the Temple of Apollo at Delphi, the woman who gave prophecies to those who visited her. Greeks regarded the office as sacred, and its counsel carried great political weight. *Assassin's Creed: Odyssey* shows the oracle receiving Leonidas, Kassandra's mother Myrrine and Kassandra herself.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -625,
+    "end": -431,
+    "label": "Late 7th century BCE to 431 BCE"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The oracle of Delphi",
+      "body": "Pythia was a title held by whichever woman filled the role at a given time. She was the high priestess of the [[Temple of Apollo, Delphi|Temple]] of [[Apollo]] in the [[Sanctuary of Delphi]], and she delivered prophecies to all who came. Greeks across [[Greece]] held the position sacred, and through the first millennium BCE their faith in her link to Apollo gave her counsel enormous social and political influence.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "heading": "Prophecies of myth and colonization",
+      "body": "In the myth of [[Perseus]], King [[Akrisios]] of [[Argos]] asked the Pythia about his future and was told his grandson would kill him. His attempts to avoid that fate brought it about. In the late 7th century BCE, [[Battus I of Cyrene|Battus I]] of [[Thera]] asked her advice, among other things about a drought that had left his home without rain for seven years. She told him to go to [[Libya]] and found a city on Apollo's advice. Battus led a group of Therans there and founded [[Cyrene]] and the colony of [[Cyrenaica]].",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "heading": "Delphi and the wars",
+      "body": "||@Assassin's Creed: Odyssey: At least since the [[Greco-Persian Wars]], the [[Cult of Kosmos]] had corrupted the Pythia and fed her false prophecies to pass on. In the [[Sanctuary of Kosmos]] an [[Isu]] [[Pyramid (Isu)|artifact]] gave the oracles glimpses of the future, which the Cult used for its own ends.|| ||@Assassin's Creed: Odyssey: The Pythia of 431 BCE says that most visitors ask about love or death and hear what they want, but that she is paid very well to tell those asking about war or politics \"what the Cult wants them to hear\".||\n\n||@Assassin's Creed: Odyssey: In 480 BCE King [[Leonidas I of Sparta]] consulted the [[Pythia (480 BCE)|Pythia]] about going to war with [[Xerxes I of Persia]], who had begun a second invasion of Greece. The Cult was present, and the Pythia tried to talk Leonidas out of fighting, telling him it would be fruitless. He defied her and led his men to meet Xerxes' army at the [[Hot Gates of Thermopylai]].||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "heading": "Kassandra's family",
+      "body": "[[Myrrine]] took her baby daughter [[Kassandra]] to the acting Pythia, who said the child had promise. When Myrrine's youngest child, [[Alexios]], was born he was brought before the Pythia as well, and the role was then played by [[Praxithea]]. ||@Assassin's Creed: Odyssey: Praxithea, following the Cult's orders, declared that Myrrine's youngest child had to die to prevent the fall of [[Sparta]]. The plan failed: Alexios and Kassandra both survived, and [[Nikolaos]] dropped Kassandra when she tried to stop it.||\n\nPraxithea later stepped down, and another [[Pythia (431 BCE)|oracle]] succeeded her. ||@Assassin's Creed: Odyssey: Guilt over the false prophecies led Praxithea to confess to her grandchildren [[Lykaon]] and [[Agave]], who each wanted to take matters into their own hands and bring her to justice.|| In 431 BCE, during the [[Peloponnesian War]], Kassandra visited the Pythia on the suggestion of [[Barnabas]], captain of the ''[[Adrestia]]''.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -625,
+      "circa": true,
+      "label": "Late 7th century BCE",
+      "text": "Battus I of Thera consults the Pythia during a seven-year drought and is told to found a city in Libya. He founds Cyrene and Cyrenaica.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Sanctuary of Delphi",
+      "refs": [
+        "Battus I of Cyrene",
+        "Cyrene",
+        "Cyrenaica"
+      ]
+    },
+    {
+      "year": -480,
+      "label": "480 BCE",
+      "text": "Leonidas I of Sparta asks the Pythia about fighting Xerxes I. She tells him the effort will fail, and he marches to the Hot Gates of Thermopylai anyway.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sanctuary of Delphi",
+      "refs": [
+        "Leonidas I of Sparta",
+        "Xerxes I of Persia",
+        "Pythia (480 BCE)"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Kassandra visits the Pythia on Barnabas's advice.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sanctuary of Delphi",
+      "refs": [
+        "Kassandra",
+        "Barnabas",
+        "Pythia (431 BCE)"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sanctuary of Delphi",
+      "kind": "based-in",
+      "label": "seat of the oracle"
+    },
+    {
+      "to": "Apollo",
+      "kind": "served",
+      "label": "god of the temple"
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "betrayed-by",
+      "label": "manipulator",
+      "note": "The Cult fed the oracle false prophecies.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "mentioned",
+      "note": "Battus I consults the Pythia before founding Cyrene."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Leonidas, Myrrine, Praxithea and Kassandra each deal with the Pythia."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "supporting"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Pythia",
+      "url": "https://assassinscreed.fandom.com/wiki/Pythia",
+      "site": "acwiki"
+    }
+  ]
+}

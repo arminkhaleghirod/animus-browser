@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 54,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "hunayn-ibn-ishaq",
+      "title": "Hunayn ibn Ishaq",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/hu/hunayn-ibn-ishaq.wiki",
+      "source_chars": 3807,
+      "wikipedia": null,
+      "output": "data/entities/character/hunayn-ibn-ishaq.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Scholar forced to translate the Voynich manuscript."
+        }
+      ]
+    },
+    {
+      "id": "archidamos-of-sparta",
+      "title": "Archidamos of Sparta",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ar/archidamos-of-sparta.wiki",
+      "source_chars": 3786,
+      "wikipedia": null,
+      "output": "data/entities/character/archidamos-of-sparta.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Spartan king who restores Kassandra's citizenship"
+        }
+      ]
+    },
+    {
+      "id": "hypatos-bodyguard",
+      "title": "Hypatos (bodyguard)",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/hy/hypatos-bodyguard.wiki",
+      "source_chars": 3757,
+      "wikipedia": null,
+      "output": "data/entities/character/hypatos-bodyguard.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Rudjek's bodyguard who ambushes Bayek at Siwa."
+        }
+      ]
+    }
+  ]
+}

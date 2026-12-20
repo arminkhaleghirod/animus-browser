@@ -1,0 +1,1249 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "count": 136,
+  "chains": [
+    [
+      {
+        "title": "The Lord's Favor",
+        "slug": "the-lord-s-favor",
+        "path": "research/cache/acwiki/text/th/the-lord-s-favor.wiki",
+        "date": "8 March 1581",
+        "location": "Kyoto, Yamashiro, Japan",
+        "source": "Yasuke",
+        "length": 13669
+      },
+      {
+        "title": "Spirit of a Warrior",
+        "slug": "spirit-of-a-warrior",
+        "path": "research/cache/acwiki/text/sp/spirit-of-a-warrior.wiki",
+        "date": "30 September 1581",
+        "location": "Iga, Japan",
+        "source": "Yasuke",
+        "length": 3307
+      },
+      {
+        "title": "Flames of War",
+        "slug": "flames-of-war",
+        "path": "research/cache/acwiki/text/fl/flames-of-war.wiki",
+        "date": "30 September 1581",
+        "location": "Iga, Japan",
+        "source": "Yasuke",
+        "length": 3251
+      },
+      {
+        "title": "Fight of the Kakushiba Ikki",
+        "slug": "fight-of-the-kakushiba-ikki",
+        "path": "research/cache/acwiki/text/fi/fight-of-the-kakushiba-ikki.wiki",
+        "date": "30 September 1581",
+        "location": "Iga, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 14584
+      },
+      {
+        "title": "The Onryo Samurai",
+        "slug": "the-onryo-samurai",
+        "path": "research/cache/acwiki/text/th/the-onryo-samurai.wiki",
+        "date": "Late September 1581",
+        "location": "Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 11511
+      },
+      {
+        "title": "An Unpayable Debt",
+        "slug": "an-unpayable-debt",
+        "path": "research/cache/acwiki/text/an/an-unpayable-debt.wiki",
+        "date": "Late 1581 – Early 1582",
+        "location": "Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 17369
+      },
+      {
+        "title": "From Spark to Flame",
+        "slug": "from-spark-to-flame",
+        "path": "research/cache/acwiki/text/fr/from-spark-to-flame.wiki",
+        "date": "Early 1582",
+        "location": "Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 10854
+      },
+      {
+        "title": "The Fatherless Monk",
+        "slug": "the-fatherless-monk",
+        "path": "research/cache/acwiki/text/th/the-fatherless-monk.wiki",
+        "date": "Early 1582",
+        "location": "Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 7195
+      },
+      {
+        "title": "The Killing Field",
+        "slug": "the-killing-field",
+        "path": "research/cache/acwiki/text/th/the-killing-field.wiki",
+        "date": "Early 1582",
+        "location": "Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 3057
+      },
+      {
+        "title": "Heads Will Roll (Shadows)",
+        "slug": "heads-will-roll-shadows",
+        "path": "research/cache/acwiki/text/he/heads-will-roll-shadows.wiki",
+        "date": "Early 1582",
+        "location": "Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 9084
+      },
+      {
+        "title": "Searching Sakai",
+        "slug": "searching-sakai",
+        "path": "research/cache/acwiki/text/se/searching-sakai.wiki",
+        "date": "Early 1582",
+        "location": "Sakai, Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 10748
+      },
+      {
+        "title": "The Perfect Gift",
+        "slug": "the-perfect-gift",
+        "path": "research/cache/acwiki/text/th/the-perfect-gift.wiki",
+        "date": "Early 1582",
+        "location": "Sakai, Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 7218
+      },
+      {
+        "title": "The Tea Ceremony",
+        "slug": "the-tea-ceremony",
+        "path": "research/cache/acwiki/text/th/the-tea-ceremony.wiki",
+        "date": "Early 1582",
+        "location": "Sakai, Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 13307
+      },
+      {
+        "title": "Drive the Point Home",
+        "slug": "drive-the-point-home",
+        "path": "research/cache/acwiki/text/dr/drive-the-point-home.wiki",
+        "date": "Early 1582",
+        "location": "Sakai, Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 4429
+      },
+      {
+        "title": "Friend of My Enemy",
+        "slug": "friend-of-my-enemy",
+        "path": "research/cache/acwiki/text/fr/friend-of-my-enemy.wiki",
+        "date": "June 1582",
+        "location": "Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 7038
+      },
+      {
+        "title": "Belly of the Beast",
+        "slug": "belly-of-the-beast",
+        "path": "research/cache/acwiki/text/be/belly-of-the-beast.wiki",
+        "date": "June 1582",
+        "location": "Kyoto, Yamashiro, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 3529
+      },
+      {
+        "title": "Temple of the Horseman",
+        "slug": "temple-of-the-horseman",
+        "path": "research/cache/acwiki/text/te/temple-of-the-horseman.wiki",
+        "date": "21 June 1582",
+        "location": "Yamashiro, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 9307
+      },
+      {
+        "title": "Lightning and Thunder",
+        "slug": "lightning-and-thunder",
+        "path": "research/cache/acwiki/text/li/lightning-and-thunder.wiki",
+        "date": "21 June 1582",
+        "location": "Yamashiro, Japan",
+        "source": "Fujibayashi NaoeYasuke",
+        "length": 15487
+      },
+      {
+        "title": "Mibuno Showdown",
+        "slug": "mibuno-showdown",
+        "path": "research/cache/acwiki/text/mi/mibuno-showdown.wiki",
+        "date": "30 September 1581",
+        "location": "Iga, Japan",
+        "source": "Yasuke",
+        "length": 4498
+      }
+    ],
+    [
+      {
+        "title": "Raise a Cup",
+        "slug": "raise-a-cup",
+        "path": "research/cache/acwiki/text/ra/raise-a-cup.wiki",
+        "date": "Late June 1582",
+        "location": "Tomiko's Homestead, Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe / Yasuke",
+        "length": 4043
+      },
+      {
+        "title": "Eyes on the Future",
+        "slug": "eyes-on-the-future",
+        "path": "research/cache/acwiki/text/ey/eyes-on-the-future.wiki",
+        "date": "Late June 1582",
+        "location": "Makinoodera Temple, Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 3312
+      },
+      {
+        "title": "A Different Kind of Samurai",
+        "slug": "a-different-kind-of-samurai",
+        "path": "research/cache/acwiki/text/a-/a-different-kind-of-samurai.wiki",
+        "date": "Late June 1582",
+        "location": "Izumi Settsu, Japan",
+        "source": "Yasuke",
+        "length": 3620
+      },
+      {
+        "title": "Soup for Sorin",
+        "slug": "soup-for-sorin",
+        "path": "research/cache/acwiki/text/so/soup-for-sorin.wiki",
+        "date": "",
+        "location": "Yuasa, Kii, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 3697
+      },
+      {
+        "title": "The Pilgrimage",
+        "slug": "the-pilgrimage",
+        "path": "research/cache/acwiki/text/th/the-pilgrimage.wiki",
+        "date": "",
+        "location": "Seiganto-ji, Kii, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 4901
+      },
+      {
+        "title": "Leaving a Mark",
+        "slug": "leaving-a-mark",
+        "path": "research/cache/acwiki/text/le/leaving-a-mark.wiki",
+        "date": "",
+        "location": "Tomiko's Homestead, Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe / Yasuke",
+        "length": 3159
+      }
+    ],
+    [
+      {
+        "title": "Wake Up Call",
+        "slug": "wake-up-call",
+        "path": "research/cache/acwiki/text/wa/wake-up-call.wiki",
+        "date": "6 October 1579",
+        "location": "Iga, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 15018
+      },
+      {
+        "title": "Shinobi Warfare",
+        "slug": "shinobi-warfare",
+        "path": "research/cache/acwiki/text/sh/shinobi-warfare.wiki",
+        "date": "6 October 1579",
+        "location": "Iga, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 13764
+      },
+      {
+        "title": "Mind and Body",
+        "slug": "mind-and-body",
+        "path": "research/cache/acwiki/text/mi/mind-and-body.wiki",
+        "date": "November 1579",
+        "location": "Iga, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 6474
+      },
+      {
+        "title": "A True Igan",
+        "slug": "a-true-igan",
+        "path": "research/cache/acwiki/text/a-/a-true-igan.wiki",
+        "date": "November 1579 – September 1581",
+        "location": "Iga, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 6087
+      },
+      {
+        "title": "Traditions",
+        "slug": "traditions",
+        "path": "research/cache/acwiki/text/tr/traditions.wiki",
+        "date": "30 September 1581",
+        "location": "Iga, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 13890
+      }
+    ],
+    [
+      {
+        "title": "Before the Fall",
+        "slug": "before-the-fall",
+        "path": "research/cache/acwiki/text/be/before-the-fall.wiki",
+        "date": "",
+        "location": "Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 1007
+      },
+      {
+        "title": "Wolves and Foxes",
+        "slug": "wolves-and-foxes",
+        "path": "research/cache/acwiki/text/wo/wolves-and-foxes.wiki",
+        "date": "Late June 1582",
+        "location": "Yamashiro Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 8075
+      },
+      {
+        "title": "Secrets of the Blade",
+        "slug": "secrets-of-the-blade",
+        "path": "research/cache/acwiki/text/se/secrets-of-the-blade.wiki",
+        "date": "Early 1582",
+        "location": "Izumi Settsu, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 7253
+      },
+      {
+        "title": "The Meaning of the Blade",
+        "slug": "the-meaning-of-the-blade",
+        "path": "research/cache/acwiki/text/th/the-meaning-of-the-blade.wiki",
+        "date": "Late 1582",
+        "location": "Yamato, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 15950
+      }
+    ],
+    [
+      {
+        "title": "Ambush Interrupted",
+        "slug": "ambush-interrupted",
+        "path": "research/cache/acwiki/text/am/ambush-interrupted.wiki",
+        "date": "",
+        "location": "West of Kashiwara Village, Iga, Japan",
+        "source": "Yasuke",
+        "length": 4200
+      },
+      {
+        "title": "Homecoming (Shadows)",
+        "slug": "homecoming-shadows",
+        "path": "research/cache/acwiki/text/ho/homecoming-shadows.wiki",
+        "date": "",
+        "location": "Near Hijiyama Fort, Iga, Japan",
+        "source": "Yasuke",
+        "length": 4915
+      },
+      {
+        "title": "Putting Down Roots",
+        "slug": "putting-down-roots",
+        "path": "research/cache/acwiki/text/pu/putting-down-roots.wiki",
+        "date": "",
+        "location": "Tomiko's Homestead, Izumi Settsu, Japan",
+        "source": "Yasuke",
+        "length": 2703
+      }
+    ],
+    [
+      {
+        "title": "Past and Present",
+        "slug": "past-and-present",
+        "path": "research/cache/acwiki/text/pa/past-and-present.wiki",
+        "date": "",
+        "location": "Ikuno, Tamba, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 4168
+      },
+      {
+        "title": "Path and Purpose",
+        "slug": "path-and-purpose",
+        "path": "research/cache/acwiki/text/pa/path-and-purpose.wiki",
+        "date": "",
+        "location": "Ikuno, Tamba, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 4918
+      },
+      {
+        "title": "A Blade in the Light",
+        "slug": "a-blade-in-the-light",
+        "path": "research/cache/acwiki/text/a-/a-blade-in-the-light.wiki",
+        "date": "",
+        "location": "Chasuriyama Kofun, Tamba, Japan",
+        "source": "Fujibayashi Naoe",
+        "length": 3917
+      }
+    ],
+    [
+      {
+        "title": "The Peasant Who Would Be King",
+        "slug": "the-peasant-who-would-be-king",
+        "path": "research/cache/acwiki/text/th/the-peasant-who-would-be-king.wiki",
+        "date": "1 July 1582",
+        "location": "Yamashiro, Japan",
+        "source": "Fujibayashi Naoe / Yasuke",
+        "length": 2511
+      },
+      {
+        "title": "Topple the Traitor",
+        "slug": "topple-the-traitor",
+        "path": "research/cache/acwiki/text/to/topple-the-traitor.wiki",
+        "date": "2 July 1582",
+        "location": "Yamashiro, Japan",
+        "source": "Fujibayashi Naoe / Yasuke",
+        "length": 8088
+      },
+      {
+        "title": "The Man Behind the Mask",
+        "slug": "the-man-behind-the-mask",
+        "path": "research/cache/acwiki/text/th/the-man-behind-the-mask.wiki",
+        "date": "July 1582",
+        "location": "Yamashiro, Japan",
+        "source": "Fujibayashi Naoe and Yasuke",
+        "length": 6895
+      }
+    ],
+    [
+      {
+        "title": "Sweet Lies",
+        "slug": "sweet-lies",
+        "path": "research/cache/acwiki/text/sw/sweet-lies.wiki",
+        "date": "",
+        "location": "Tsuruga, Wakasa, Japan",
+        "source": "Fujibayashi Naoe / Yasuke",
+        "length": 5882
+      }
+    ]
+  ],
+  "loose": [
+    {
+      "title": "A Chance Encounter",
+      "slug": "a-chance-encounter",
+      "path": "research/cache/acwiki/text/a-/a-chance-encounter.wiki",
+      "date": "Late June 1582",
+      "location": "Yamato, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 8265
+    },
+    {
+      "title": "A Garrison to Dismantle",
+      "slug": "a-garrison-to-dismantle",
+      "path": "research/cache/acwiki/text/a-/a-garrison-to-dismantle.wiki",
+      "date": "",
+      "location": "Sumoto Castle, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 2640
+    },
+    {
+      "title": "A Long Lost Key",
+      "slug": "a-long-lost-key",
+      "path": "research/cache/acwiki/text/a-/a-long-lost-key.wiki",
+      "date": "",
+      "location": "Okunoin Sasayama Shrine, Awaji, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 1520
+    },
+    {
+      "title": "A Peculiar Guest",
+      "slug": "a-peculiar-guest",
+      "path": "research/cache/acwiki/text/a-/a-peculiar-guest.wiki",
+      "date": "Late June 1582",
+      "location": "Harima, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 8317
+    },
+    {
+      "title": "A Prayer for Omi",
+      "slug": "a-prayer-for-omi",
+      "path": "research/cache/acwiki/text/a-/a-prayer-for-omi.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Yasuke",
+      "length": 9311
+    },
+    {
+      "title": "A Promise",
+      "slug": "a-promise",
+      "path": "research/cache/acwiki/text/a-/a-promise.wiki",
+      "date": "Late June 1582",
+      "location": "Japan",
+      "source": "Yasuke",
+      "length": 1072
+    },
+    {
+      "title": "A Shinobi on Awaji",
+      "slug": "a-shinobi-on-awaji",
+      "path": "research/cache/acwiki/text/a-/a-shinobi-on-awaji.wiki",
+      "date": "",
+      "location": "Sumoto, Awaji, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 4704
+    },
+    {
+      "title": "A Snake in the Shrine",
+      "slug": "a-snake-in-the-shrine",
+      "path": "research/cache/acwiki/text/a-/a-snake-in-the-shrine.wiki",
+      "date": "",
+      "location": "Izanagi Shrine, Awaji, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 9154
+    },
+    {
+      "title": "A Sour Defeat",
+      "slug": "a-sour-defeat",
+      "path": "research/cache/acwiki/text/a-/a-sour-defeat.wiki",
+      "date": "",
+      "location": "Sumoto, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 5095
+    },
+    {
+      "title": "A Talk With a Lady",
+      "slug": "a-talk-with-a-lady",
+      "path": "research/cache/acwiki/text/a-/a-talk-with-a-lady.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Yasuke",
+      "length": 5270
+    },
+    {
+      "title": "A Voice in Anger",
+      "slug": "a-voice-in-anger",
+      "path": "research/cache/acwiki/text/a-/a-voice-in-anger.wiki",
+      "date": "Late June 1582",
+      "location": "Harima, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 9809
+    },
+    {
+      "title": "Against the Koga-ryu",
+      "slug": "against-the-koga-ryu",
+      "path": "research/cache/acwiki/text/ag/against-the-koga-ryu.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 9544
+    },
+    {
+      "title": "All That We Leave Behind",
+      "slug": "all-that-we-leave-behind",
+      "path": "research/cache/acwiki/text/al/all-that-we-leave-behind.wiki",
+      "date": "",
+      "location": "Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 7365
+    },
+    {
+      "title": "Alone At Last",
+      "slug": "alone-at-last",
+      "path": "research/cache/acwiki/text/al/alone-at-last.wiki",
+      "date": "",
+      "location": "Sumoto, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 3082
+    },
+    {
+      "title": "An Education",
+      "slug": "an-education",
+      "path": "research/cache/acwiki/text/an/an-education.wiki",
+      "date": "Late June 1582",
+      "location": "Azuchi Castle, Ōmi, Japan",
+      "source": "Yasuke",
+      "length": 2448
+    },
+    {
+      "title": "An Evening in Otsu",
+      "slug": "an-evening-in-otsu",
+      "path": "research/cache/acwiki/text/an/an-evening-in-otsu.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Yasuke",
+      "length": 6871
+    },
+    {
+      "title": "Astray",
+      "slug": "astray",
+      "path": "research/cache/acwiki/text/as/astray.wiki",
+      "date": "Late June 1582",
+      "location": "Harima, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 6986
+    },
+    {
+      "title": "Broken Horn",
+      "slug": "broken-horn",
+      "path": "research/cache/acwiki/text/br/broken-horn.wiki",
+      "date": "Late June 1582",
+      "location": "Harima, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 15493
+    },
+    {
+      "title": "Brothers in Arms (Shadows)",
+      "slug": "brothers-in-arms-shadows",
+      "path": "research/cache/acwiki/text/br/brothers-in-arms-shadows.wiki",
+      "date": "Late June 1582",
+      "location": "Harima, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 12522
+    },
+    {
+      "title": "Chef Hong",
+      "slug": "chef-hong",
+      "path": "research/cache/acwiki/text/ch/chef-hong.wiki",
+      "date": "Late June 1582",
+      "location": "Wakasa, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 7424
+    },
+    {
+      "title": "Dark Waves, Black Ships",
+      "slug": "dark-waves-black-ships",
+      "path": "research/cache/acwiki/text/da/dark-waves-black-ships.wiki",
+      "date": "Late June 1582",
+      "location": "Wakasa, Japan",
+      "source": "Yasuke",
+      "length": 4079
+    },
+    {
+      "title": "Darkness Falls",
+      "slug": "darkness-falls",
+      "path": "research/cache/acwiki/text/da/darkness-falls.wiki",
+      "date": "Late June 1582",
+      "location": "Yamato, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 7540
+    },
+    {
+      "title": "Dismantling One by One",
+      "slug": "dismantling-one-by-one",
+      "path": "research/cache/acwiki/text/di/dismantling-one-by-one.wiki",
+      "date": "",
+      "location": "Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 4677
+    },
+    {
+      "title": "Dress for Success",
+      "slug": "dress-for-success",
+      "path": "research/cache/acwiki/text/dr/dress-for-success.wiki",
+      "date": "Early 1582",
+      "location": "Sakai, Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 4237
+    },
+    {
+      "title": "Fighting for the Cause",
+      "slug": "fighting-for-the-cause",
+      "path": "research/cache/acwiki/text/fi/fighting-for-the-cause.wiki",
+      "date": "Late June 1582",
+      "location": "Japan",
+      "source": "Yasuke",
+      "length": 17596
+    },
+    {
+      "title": "Finding New Allies",
+      "slug": "finding-new-allies",
+      "path": "research/cache/acwiki/text/fi/finding-new-allies.wiki",
+      "date": "Early 1582",
+      "location": "Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 1856
+    },
+    {
+      "title": "Home of a Killer",
+      "slug": "home-of-a-killer",
+      "path": "research/cache/acwiki/text/ho/home-of-a-killer.wiki",
+      "date": "",
+      "location": "Derelict House, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 2653
+    },
+    {
+      "title": "Hunting the Hunter (Shadows)",
+      "slug": "hunting-the-hunter-shadows",
+      "path": "research/cache/acwiki/text/hu/hunting-the-hunter-shadows.wiki",
+      "date": "",
+      "location": "Yura, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 2890
+    },
+    {
+      "title": "Iga Assassin Outpost",
+      "slug": "iga-assassin-outpost",
+      "path": "research/cache/acwiki/text/ig/iga-assassin-outpost.wiki",
+      "date": "Early 1582",
+      "location": "Iga, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 2883
+    },
+    {
+      "title": "Inside Help",
+      "slug": "inside-help",
+      "path": "research/cache/acwiki/text/in/inside-help.wiki",
+      "date": "Late June 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi NaoeYasuke",
+      "length": 5185
+    },
+    {
+      "title": "Kii Assassin Outpost",
+      "slug": "kii-assassin-outpost",
+      "path": "research/cache/acwiki/text/ki/kii-assassin-outpost.wiki",
+      "date": "Early 1582",
+      "location": "Kii, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 3395
+    },
+    {
+      "title": "Lady of Whispers",
+      "slug": "lady-of-whispers",
+      "path": "research/cache/acwiki/text/la/lady-of-whispers.wiki",
+      "date": "Late June 1582",
+      "location": "Azuchi Castle, Ōmi, Japan",
+      "source": "Yasuke",
+      "length": 9399
+    },
+    {
+      "title": "Letter From Katsuhime",
+      "slug": "letter-from-katsuhime",
+      "path": "research/cache/acwiki/text/le/letter-from-katsuhime.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 3741
+    },
+    {
+      "title": "Lords of Azuchi",
+      "slug": "lords-of-azuchi",
+      "path": "research/cache/acwiki/text/lo/lords-of-azuchi.wiki",
+      "date": "Autumn 1581Late June 1582",
+      "location": "Azuchi Castle, Ōmi, Japan",
+      "source": "Yasuke",
+      "length": 17839
+    },
+    {
+      "title": "Losing Hand",
+      "slug": "losing-hand",
+      "path": "research/cache/acwiki/text/lo/losing-hand.wiki",
+      "date": "Late June 1582",
+      "location": "Harima, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 6857
+    },
+    {
+      "title": "Lost Honor",
+      "slug": "lost-honor",
+      "path": "research/cache/acwiki/text/lo/lost-honor.wiki",
+      "date": "Late June 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi NaoeYasuke",
+      "length": 7852
+    },
+    {
+      "title": "Missing Missive",
+      "slug": "missing-missive",
+      "path": "research/cache/acwiki/text/mi/missing-missive.wiki",
+      "date": "Late June 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi NaoeYasuke",
+      "length": 8985
+    },
+    {
+      "title": "My Name is Yasuke",
+      "slug": "my-name-is-yasuke",
+      "path": "research/cache/acwiki/text/my/my-name-is-yasuke.wiki",
+      "date": "Late June 1582",
+      "location": "Wakasa, Japan",
+      "source": "Yasuke",
+      "length": 6116
+    },
+    {
+      "title": "Nagahama Black Powder",
+      "slug": "nagahama-black-powder",
+      "path": "research/cache/acwiki/text/na/nagahama-black-powder.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Yasuke",
+      "length": 5350
+    },
+    {
+      "title": "Nobutsuna Sensei",
+      "slug": "nobutsuna-sensei",
+      "path": "research/cache/acwiki/text/no/nobutsuna-sensei.wiki",
+      "date": "Spring 1581",
+      "location": "Azuchi Castle, Ōmi, Japan",
+      "source": "Yasuke",
+      "length": 21523
+    },
+    {
+      "title": "Not Alone in this World",
+      "slug": "not-alone-in-this-world",
+      "path": "research/cache/acwiki/text/no/not-alone-in-this-world.wiki",
+      "date": "",
+      "location": "Sumoto, Awaji, Japan",
+      "source": "Yasuke",
+      "length": 3886
+    },
+    {
+      "title": "Of My Enemy",
+      "slug": "of-my-enemy",
+      "path": "research/cache/acwiki/text/of/of-my-enemy.wiki",
+      "date": "Late June 1582",
+      "location": "Harima, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 5894
+    },
+    {
+      "title": "Omi Assassin Outpost",
+      "slug": "omi-assassin-outpost",
+      "path": "research/cache/acwiki/text/om/omi-assassin-outpost.wiki",
+      "date": "Early 1582",
+      "location": "Omi, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 3093
+    },
+    {
+      "title": "Origin of a Killer",
+      "slug": "origin-of-a-killer",
+      "path": "research/cache/acwiki/text/or/origin-of-a-killer.wiki",
+      "date": "",
+      "location": "Hunter's Lodge, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 3893
+    },
+    {
+      "title": "Out of the Shadows",
+      "slug": "out-of-the-shadows",
+      "path": "research/cache/acwiki/text/ou/out-of-the-shadows.wiki",
+      "date": "",
+      "location": "Japan",
+      "source": "Fujibayashi Naoe and Yasuke",
+      "length": 11143
+    },
+    {
+      "title": "Prison Break (Shadows)",
+      "slug": "prison-break-shadows",
+      "path": "research/cache/acwiki/text/pr/prison-break-shadows.wiki",
+      "date": "",
+      "location": "Sumoto Castle, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 6997
+    },
+    {
+      "title": "Red Walls",
+      "slug": "red-walls",
+      "path": "research/cache/acwiki/text/re/red-walls.wiki",
+      "date": "Late June 1582",
+      "location": "Wakasa, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 9695
+    },
+    {
+      "title": "Requiem for Rokkaku",
+      "slug": "requiem-for-rokkaku",
+      "path": "research/cache/acwiki/text/re/requiem-for-rokkaku.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 3776
+    },
+    {
+      "title": "Restless Spirits",
+      "slug": "restless-spirits",
+      "path": "research/cache/acwiki/text/re/restless-spirits.wiki",
+      "date": "Late June 1582",
+      "location": "Yamato, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 3751
+    },
+    {
+      "title": "Revenge (memory)",
+      "slug": "revenge-memory",
+      "path": "research/cache/acwiki/text/re/revenge-memory.wiki",
+      "date": "Late June 1582",
+      "location": "Wakasa, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 7540
+    },
+    {
+      "title": "Showdown in Sakamoto",
+      "slug": "showdown-in-sakamoto",
+      "path": "research/cache/acwiki/text/sh/showdown-in-sakamoto.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 10655
+    },
+    {
+      "title": "Silencing the Teppo",
+      "slug": "silencing-the-teppo",
+      "path": "research/cache/acwiki/text/si/silencing-the-teppo.wiki",
+      "date": "",
+      "location": "Military Harbor, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 2050
+    },
+    {
+      "title": "Smuggler's Gambit",
+      "slug": "smuggler-s-gambit",
+      "path": "research/cache/acwiki/text/sm/smuggler-s-gambit.wiki",
+      "date": "Late June 1582",
+      "location": "Wakasa, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 8900
+    },
+    {
+      "title": "Smuggler's Run",
+      "slug": "smuggler-s-run",
+      "path": "research/cache/acwiki/text/sm/smuggler-s-run.wiki",
+      "date": "Early 1582",
+      "location": "Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 977
+    },
+    {
+      "title": "Spring and Fall",
+      "slug": "spring-and-fall",
+      "path": "research/cache/acwiki/text/sp/spring-and-fall.wiki",
+      "date": "Late June 1582",
+      "location": "Harima, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 16315
+    },
+    {
+      "title": "Stolen Faith",
+      "slug": "stolen-faith",
+      "path": "research/cache/acwiki/text/st/stolen-faith.wiki",
+      "date": "Early 1582",
+      "location": "Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 5502
+    },
+    {
+      "title": "Story of a Samurai",
+      "slug": "story-of-a-samurai",
+      "path": "research/cache/acwiki/text/st/story-of-a-samurai.wiki",
+      "date": "Late June 1582",
+      "location": "Japan",
+      "source": "Yasuke",
+      "length": 1292
+    },
+    {
+      "title": "Story of a Shinobi",
+      "slug": "story-of-a-shinobi",
+      "path": "research/cache/acwiki/text/st/story-of-a-shinobi.wiki",
+      "date": "Late June 1582",
+      "location": "Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 1318
+    },
+    {
+      "title": "Story of a Young Boy",
+      "slug": "story-of-a-young-boy",
+      "path": "research/cache/acwiki/text/st/story-of-a-young-boy.wiki",
+      "date": "Late June 1582",
+      "location": "Japan",
+      "source": "Fujibayashi Naoe and Yasuke",
+      "length": 1340
+    },
+    {
+      "title": "Temple Stories",
+      "slug": "temple-stories",
+      "path": "research/cache/acwiki/text/te/temple-stories.wiki",
+      "date": "Late June 1582",
+      "location": "Yamato, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 8025
+    },
+    {
+      "title": "The Bad Brother",
+      "slug": "the-bad-brother",
+      "path": "research/cache/acwiki/text/th/the-bad-brother.wiki",
+      "date": "Late June 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi NaoeYasuke",
+      "length": 4317
+    },
+    {
+      "title": "The Bad Sleep Well",
+      "slug": "the-bad-sleep-well",
+      "path": "research/cache/acwiki/text/th/the-bad-sleep-well.wiki",
+      "date": "",
+      "location": "Sumoto, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 2771
+    },
+    {
+      "title": "The Contact",
+      "slug": "the-contact",
+      "path": "research/cache/acwiki/text/th/the-contact.wiki",
+      "date": "",
+      "location": "Sumoto, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 2186
+    },
+    {
+      "title": "The Diary of Lady Rokkaku",
+      "slug": "the-diary-of-lady-rokkaku",
+      "path": "research/cache/acwiki/text/th/the-diary-of-lady-rokkaku.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 4699
+    },
+    {
+      "title": "The Final Assault",
+      "slug": "the-final-assault",
+      "path": "research/cache/acwiki/text/th/the-final-assault.wiki",
+      "date": "",
+      "location": "Iwaya Castle, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 9085
+    },
+    {
+      "title": "The Godai Shinobi",
+      "slug": "the-godai-shinobi",
+      "path": "research/cache/acwiki/text/th/the-godai-shinobi.wiki",
+      "date": "1582",
+      "location": "Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 11952
+    },
+    {
+      "title": "The Lost Envoys",
+      "slug": "the-lost-envoys",
+      "path": "research/cache/acwiki/text/th/the-lost-envoys.wiki",
+      "date": "Late June 1582",
+      "location": "Yamato, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 7257
+    },
+    {
+      "title": "The Music",
+      "slug": "the-music",
+      "path": "research/cache/acwiki/text/th/the-music.wiki",
+      "date": "Late June 1582",
+      "location": "Wakasa, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 12068
+    },
+    {
+      "title": "The Path He Walks",
+      "slug": "the-path-he-walks",
+      "path": "research/cache/acwiki/text/th/the-path-he-walks.wiki",
+      "date": "Late June 1582",
+      "location": "Kyoto, Yamashiro, Japan",
+      "source": "Yasuke",
+      "length": 5283
+    },
+    {
+      "title": "The Performer (memory)",
+      "slug": "the-performer-memory",
+      "path": "research/cache/acwiki/text/th/the-performer-memory.wiki",
+      "date": "Late June 1582",
+      "location": "Wakasa, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 17774
+    },
+    {
+      "title": "The Price of Rice",
+      "slug": "the-price-of-rice",
+      "path": "research/cache/acwiki/text/th/the-price-of-rice.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Yasuke",
+      "length": 9890
+    },
+    {
+      "title": "The Puppet Show",
+      "slug": "the-puppet-show",
+      "path": "research/cache/acwiki/text/th/the-puppet-show.wiki",
+      "date": "",
+      "location": "Nishinomiya Shrine, Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 7349
+    },
+    {
+      "title": "The Regalia",
+      "slug": "the-regalia",
+      "path": "research/cache/acwiki/text/th/the-regalia.wiki",
+      "date": "",
+      "location": "Myoshoji Temple, Awaji, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 4934
+    },
+    {
+      "title": "The Rengakai",
+      "slug": "the-rengakai",
+      "path": "research/cache/acwiki/text/th/the-rengakai.wiki",
+      "date": "Late June 1582",
+      "location": "Harima, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 13730
+    },
+    {
+      "title": "The Reunion",
+      "slug": "the-reunion",
+      "path": "research/cache/acwiki/text/th/the-reunion.wiki",
+      "date": "",
+      "location": "Sumoto Castle, Awaji, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 4236
+    },
+    {
+      "title": "The Rising Tide",
+      "slug": "the-rising-tide",
+      "path": "research/cache/acwiki/text/th/the-rising-tide.wiki",
+      "date": "Late June 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi NaoeYasuke",
+      "length": 5204
+    },
+    {
+      "title": "The Scent of War",
+      "slug": "the-scent-of-war",
+      "path": "research/cache/acwiki/text/th/the-scent-of-war.wiki",
+      "date": "Late June 1582",
+      "location": "Harima, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 6822
+    },
+    {
+      "title": "The Silver Queen",
+      "slug": "the-silver-queen",
+      "path": "research/cache/acwiki/text/th/the-silver-queen.wiki",
+      "date": "Late June 1582",
+      "location": "Japan",
+      "source": "Yasuke",
+      "length": 9411
+    },
+    {
+      "title": "The Spy at Rest",
+      "slug": "the-spy-at-rest",
+      "path": "research/cache/acwiki/text/th/the-spy-at-rest.wiki",
+      "date": "",
+      "location": "Samurai Quarters, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 3839
+    },
+    {
+      "title": "The Tale of Genin",
+      "slug": "the-tale-of-genin",
+      "path": "research/cache/acwiki/text/th/the-tale-of-genin.wiki",
+      "date": "Late June 1582",
+      "location": "Wakasa, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 6579
+    },
+    {
+      "title": "The Twisted Tree",
+      "slug": "the-twisted-tree",
+      "path": "research/cache/acwiki/text/th/the-twisted-tree.wiki",
+      "date": "Late June 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi NaoeYasuke",
+      "length": 11704
+    },
+    {
+      "title": "The Visitor",
+      "slug": "the-visitor",
+      "path": "research/cache/acwiki/text/th/the-visitor.wiki",
+      "date": "",
+      "location": "Yura, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 2766
+    },
+    {
+      "title": "The Way of the Kosode",
+      "slug": "the-way-of-the-kosode",
+      "path": "research/cache/acwiki/text/th/the-way-of-the-kosode.wiki",
+      "date": "",
+      "location": "Bandit Camp, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 1547
+    },
+    {
+      "title": "The Wheel Unmasked",
+      "slug": "the-wheel-unmasked",
+      "path": "research/cache/acwiki/text/th/the-wheel-unmasked.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 14281
+    },
+    {
+      "title": "Tipping the Balance",
+      "slug": "tipping-the-balance",
+      "path": "research/cache/acwiki/text/ti/tipping-the-balance.wiki",
+      "date": "",
+      "location": "Sumoto, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 2772
+    },
+    {
+      "title": "To Catch a Spy",
+      "slug": "to-catch-a-spy",
+      "path": "research/cache/acwiki/text/to/to-catch-a-spy.wiki",
+      "date": "",
+      "location": "Sumoto, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 2396
+    },
+    {
+      "title": "Trouble with the Regalia",
+      "slug": "trouble-with-the-regalia",
+      "path": "research/cache/acwiki/text/tr/trouble-with-the-regalia.wiki",
+      "date": "",
+      "location": "Iwaya Castle, Awaji, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 4289
+    },
+    {
+      "title": "Turning the Tables (Shadows)",
+      "slug": "turning-the-tables-shadows",
+      "path": "research/cache/acwiki/text/tu/turning-the-tables-shadows.wiki",
+      "date": "",
+      "location": "Sannomiya Shrine, Awaji, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 3187
+    },
+    {
+      "title": "Way of the Blacksmith",
+      "slug": "way-of-the-blacksmith",
+      "path": "research/cache/acwiki/text/wa/way-of-the-blacksmith.wiki",
+      "date": "Early 1582",
+      "location": "Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 4571
+    },
+    {
+      "title": "Way of the Bo",
+      "slug": "way-of-the-bo",
+      "path": "research/cache/acwiki/text/wa/way-of-the-bo.wiki",
+      "date": "",
+      "location": "Near Kannoji Temple, Awaji, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 3644
+    },
+    {
+      "title": "Worse Men",
+      "slug": "worse-men",
+      "path": "research/cache/acwiki/text/wo/worse-men.wiki",
+      "date": "Late June 1582",
+      "location": "Wakasa, Japan",
+      "source": "Yasuke",
+      "length": 1127
+    },
+    {
+      "title": "Yamato Assassin Outpost",
+      "slug": "yamato-assassin-outpost",
+      "path": "research/cache/acwiki/text/ya/yamato-assassin-outpost.wiki",
+      "date": "Early 1582",
+      "location": "Yamato, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 3058
+    }
+  ]
+}

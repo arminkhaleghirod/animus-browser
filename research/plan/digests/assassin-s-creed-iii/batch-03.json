@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "batch": 3,
+  "of": 12,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-iii/03.md",
+  "pages": [
+    {
+      "title": "The Braddock Expedition (memory)",
+      "slug": "the-braddock-expedition-memory",
+      "path": "research/cache/acwiki/text/th/the-braddock-expedition-memory.wiki",
+      "date": "9 - 13 July 1755",
+      "location": "Near Fort Duquesne, Pennsylvania, British America",
+      "source": "Haytham Kenway",
+      "length": 23885
+    },
+    {
+      "title": "Hide and Seek (III)",
+      "slug": "hide-and-seek-iii",
+      "path": "research/cache/acwiki/text/hi/hide-and-seek-iii.wiki",
+      "date": "2 November 1760",
+      "location": "Kanatahséton, Kanièn:keh Nation Territory",
+      "source": "Ratonhnhaké:ton",
+      "length": 9806
+    },
+    {
+      "title": "Feathers and Trees",
+      "slug": "feathers-and-trees",
+      "path": "research/cache/acwiki/text/fe/feathers-and-trees.wiki",
+      "date": "4 October 1769",
+      "location": "Kanièn:keh Nation Territory",
+      "source": "Ratonhnhaké:ton",
+      "length": 5564
+    },
+    {
+      "title": "Hunting Lessons",
+      "slug": "hunting-lessons",
+      "path": "research/cache/acwiki/text/hu/hunting-lessons.wiki",
+      "date": "4 October 1769",
+      "location": "Kanièn:keh Nation Territory",
+      "source": "Ratonhnhaké:ton",
+      "length": 5635
+    },
+    {
+      "title": "Something to Remember",
+      "slug": "something-to-remember",
+      "path": "research/cache/acwiki/text/so/something-to-remember.wiki",
+      "date": "4 October 1769",
+      "location": "Kanatahséton, Kanièn:keh Nation Territory",
+      "source": "Ratonhnhaké:ton",
+      "length": 8866
+    }
+  ]
+}

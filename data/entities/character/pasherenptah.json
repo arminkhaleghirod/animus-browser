@@ -1,0 +1,235 @@
+{
+  "id": "pasherenptah",
+  "type": "character",
+  "wiki_title": "Pasherenptah",
+  "name": "Pasherenptah",
+  "aliases": [],
+  "tagline": "High Priest of Ptah at Memphis who backed Bayek's campaign against the Order of the Ancients",
+  "summary": "Pasherenptah was an Egyptian of the 1st century BCE who was High Priest of Ptah at the Temple of Ptah in Memphis from 76 BCE. When Memphis fell under a series of curses, he asked Cleopatra and her follower Apollodorus for help, and so came to know the Medjay Bayek and his wife Aya in *Assassin's Creed: Origins*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -90,
+    "end": -41,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -90,
+      "month": 11,
+      "day": 4,
+      "label": "4 November 90 BCE",
+      "place": "Ptolemaic Kingdom"
+    },
+    "died": {
+      "year": -41,
+      "month": 7,
+      "day": 13,
+      "label": "13 or 14 July 41 BCE",
+      "place": "Ptolemaic Kingdom"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "High Priest of Ptah"
+    ],
+    "affiliations": [
+      {
+        "group": "Temple of Ptah",
+        "role": "High Priest",
+        "from": -76,
+        "to": -41
+      },
+      {
+        "group": "Egyptian Brotherhood of Assassins",
+        "from": -47
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "High Priest of Ptah in Memphis",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Pasherenptah was born on 4 November 90 BCE in the Ptolemaic Kingdom and held the office of High Priest of [[Ptah]] at the [[Temple of Ptah]] in [[Memphis]] from 76 BCE. His wife was [[Taimhotep]], from a noble family of Memphis. The couple hoped for children who would continue their traditions and inherit his office, but Taimhotep suffered several miscarriages and feared for his reputation.\n\nFrom the middle of the century, a run of 'curses' struck Memphis, his own household included. ||Every one of them had been started in secret by [[Hetepi]], a Priest of [[Anubis]] who sat among his counsellors.|| Pasherenptah asked Pharaoh [[Cleopatra]] and her follower [[Apollodorus]] for help."
+    },
+    {
+      "heading": "Help against the Order of the Ancients",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 48 BCE Pasherenptah met Apollodorus and Cleopatra at Apollodorus' [[Apollodorus' Estate|estate]] in [[Kanopos Nome]]. There he was introduced to [[Amunet|Aya]] of [[Alexandria]] and her husband [[Bayek]], a [[Medjay]] from [[Siwa]]. The group told them of the [[Order of the Ancients]], which held power over several regions of [[Egypt]], and of one member, called the Lizard, who was gathering power in Memphis. The Lizard had cast a spell over the city, and even the [[Apis]] Bull felt its effects. Pasherenptah and the others asked Bayek to help destroy the Order, and he agreed.\n\nBayek came back to him after ||killing the [[Taharqa|Scarab]] and the [[Khaliset|Hyena]]||. Pasherenptah, after a short quarrel with Taimhotep, admitted how bad things had become and asked Bayek to look into a set of apparently unrelated incidents. ||All of them traced back to the Lizard.|| ||Once Bayek had named the Lizard as Hetepi, he met Pasherenptah and Cleopatra at the [[Palace of Apries]]. Pasherenptah, stunned to learn the Lizard was one of his closest advisers, agreed that Hetepi must die and blessed Bayek's task.||"
+    },
+    {
+      "heading": "Alexandria in 47 BCE",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 47 BCE Cleopatra became sole pharaoh of Egypt. ||She had allied herself with [[Gaius Julius Caesar]] and, apparently, with [[Flavius Metellus]] and [[Lucius Septimius]], both of them members of the Order of the Ancients. Pasherenptah met Aya, Bayek and others in a tavern in Alexandria, and they shared their disgust at her choice of allies. He remarked that the Order was stronger now that it had Rome, and the group agreed to found the [[Hidden Ones]] to fight the Order's influence and protect the free will of the people.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -90,
+      "month": 11,
+      "day": 4,
+      "label": "4 November 90 BCE",
+      "text": "Born in the Ptolemaic Kingdom.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "year": -76,
+      "label": "76 BCE",
+      "text": "Became High Priest of Ptah at the Temple of Ptah in Memphis.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Memphis",
+      "refs": [
+        "Temple of Ptah"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Met Bayek and Aya at Apollodorus' estate in Kanopos Nome and asked for their help against the Lizard and the Order of the Ancients.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Kanopos Nome",
+      "refs": [
+        "Bayek",
+        "Amunet",
+        "Apollodorus",
+        "Cleopatra"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Met Aya, Bayek and others in a tavern in Alexandria, where they agreed to form the Hidden Ones.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "spoiler": "major",
+      "refs": [
+        "Bayek",
+        "Amunet",
+        "Hidden Ones"
+      ]
+    },
+    {
+      "year": -41,
+      "month": 7,
+      "day": 13,
+      "label": "13 or 14 July 41 BCE",
+      "text": "Died in the Ptolemaic Kingdom.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Taimhotep",
+      "kind": "spouse-of",
+      "label": "wife"
+    },
+    {
+      "to": "Bayek",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "Asked Bayek to help break the Order's hold on Memphis."
+    },
+    {
+      "to": "Amunet",
+      "kind": "ally-of",
+      "label": "ally"
+    },
+    {
+      "to": "Apollodorus",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "Introduced to Bayek and Aya at Apollodorus' estate."
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "ally-of",
+      "label": "Pharaoh",
+      "note": "Appealed to her for help against the curses on Memphis."
+    },
+    {
+      "to": "Hetepi",
+      "kind": "served-by",
+      "label": "counsellor",
+      "note": "A Priest of Anubis among his counsellors.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Hetepi",
+      "kind": "betrayed-by",
+      "label": "the Lizard",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of",
+      "label": "enemy"
+    },
+    {
+      "to": "Temple of Ptah",
+      "kind": "based-in",
+      "label": "temple"
+    },
+    {
+      "to": "Ptolemaic Kingdom",
+      "kind": "born-in",
+      "label": "birthplace"
+    },
+    {
+      "to": "Egyptian Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "early member",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "High Priest of Memphis who helps unmask the Lizard."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "His name, written p3-šrỉ-n-ptḥ, means 'the son of Ptah'."
+    },
+    {
+      "kind": "history",
+      "text": "The historical Pasherenptah belonged to a line of priests: his father Pedubast III held the high priesthood before him and his son Imhotep-Pedupast later succeeded him. He had five children, among them a daughter from before his marriage, three daughters born early in it, and a son born in 46 BCE after he prayed to [[Imhotep]]."
+    },
+    {
+      "kind": "history",
+      "text": "He is said to have become High Priest at 14. Taimhotep was in her early teens when she married him and he was in his early 30s, whereas the game shows the two as being of similar age."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pasherenptah",
+      "url": "https://assassinscreed.fandom.com/wiki/Pasherenptah",
+      "site": "acwiki"
+    }
+  ]
+}

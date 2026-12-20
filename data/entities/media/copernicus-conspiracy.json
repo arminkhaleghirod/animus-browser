@@ -1,0 +1,226 @@
+{
+  "id": "copernicus-conspiracy",
+  "type": "media",
+  "wiki_title": "Copernicus Conspiracy",
+  "name": "Copernicus Conspiracy",
+  "aliases": [],
+  "tagline": "Free Brotherhood pack in which Ezio shields the astronomer Copernicus from Borgia guards in Rome",
+  "summary": "Copernicus Conspiracy is a free downloadable pack of eight memories for *Assassin's Creed: Brotherhood*, developed by Ubisoft Montreal. It is set in Rome in May 1500, where Ezio Auditore da Firenze protects the astronomer Nicolaus Copernicus from soldiers sent to silence the city's scholars. It first came out on PlayStation 3 and reached other platforms years later.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1500,
+    "end": 1500,
+    "label": "Rome, May 1500, relived in 2012"
+  },
+  "facts": {
+    "kind": "dlc",
+    "released": {
+      "year": 2010,
+      "month": 11,
+      "day": 9,
+      "label": "9 November 2010 (US, PlayStation 3)"
+    },
+    "developer": "Ubisoft Montreal",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 3",
+      "PlayStation 4",
+      "Xbox One",
+      "Microsoft Windows",
+      "Nintendo Switch"
+    ],
+    "setting": {
+      "start": 1500,
+      "end": 1500,
+      "places": [
+        "Rome"
+      ]
+    },
+    "protagonists": [
+      "Ezio Auditore da Firenze"
+    ],
+    "series_role": "expansion",
+    "expands": "Assassin's Creed: Brotherhood",
+    "modern_day": {
+      "extent": "none",
+      "playable": false,
+      "note": "The eight memories are relived by Desmond Miles in 2012 through the Animus. The player controls Ezio in all of them."
+    },
+    "play": {
+      "style": "action-adventure",
+      "structure": "eight linear memories in Rome",
+      "standalone": "It needs Assassin's Creed: Brotherhood to run and follows Ezio's work in Rome, so play the base game first.",
+      "known_for": [
+        "the astronomer Nicolaus Copernicus as a protected ally",
+        "an eclipse watched at the end of the story"
+      ]
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "Nicolaus Copernicus appears as a man who had been a Templar until the day before the story begins and left them because they wanted his findings kept hidden."
+      },
+      {
+        "kind": "canon-status",
+        "text": "It was a free pack, first exclusive to PlayStation 3, and later reached other platforms through a PC patch in 2017 and The Ezio Collection."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Copernicus in Rome",
+      "media": [
+        "Copernicus Conspiracy",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "In May 1500, [[Nicolaus Copernicus]] lectures a crowd near the [[Palazzo Senatorio]] in [[Rome]], telling them to question the old astronomy of [[Ptolemy]]. He had been a member of the [[Templars]] until the previous day and left them because they wanted his findings hidden. Soldiers of the [[House of Borgia]] arrive with orders to silence every scholar in the city by nightfall. [[Ezio Auditore da Firenze]] drives them off, leads Copernicus to a hideout near the [[Colosseum]] and agrees to carry his letters of warning to the other scholars. ||@Copernicus Conspiracy: One of them is killed by an [[Arquebusiers|arquebusier]] before Ezio reaches him||, and the rest decide to leave Rome.\n\nCopernicus then names the likely author of the purge: the [[Master of the Sacred Palace]], a Dominican appointed by the Pope to keep the city's religious philosophy pure. Ezio finds a [[Cardinals|cardinal]] near [[Castel Sant'Angelo]] and follows him to a meeting, where he overhears that the Master has sent his best guards after the scholars. He kills all five executioners before they reach their targets.\n\nCopernicus refuses to let the threat stop his work and says he will be in public that night to record a lunar eclipse. Ezio goes after the Master. ||@Copernicus Conspiracy: He kills him, and the Master says with his last words that a man has already been sent for Copernicus||. Ezio reaches the astronomer in time and kills the guards. The two watch the eclipse together. Copernicus tells Ezio he believes the [[Sun]] is the centre of the universe and the [[Earth]] is not, and that people will one day travel into space."
+    },
+    {
+      "heading": "Memories and availability",
+      "media": [
+        "Copernicus Conspiracy",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: The Ezio Collection"
+      ],
+      "body": "The pack holds eight memories, played in this order: [[False Censorship]], [[Out of Orbit]], [[Intelligentsia]], [[Honorary Degree]], [[Expedited Post]], [[Man in Red]], [[Sitting Ducks]] and [[Close the Book]]. [[Desmond Miles]] relives all of them in 2012 through the [[Animus]].\n\nIt was released free for the PlayStation 3 version of *Assassin's Creed: Brotherhood* on 9 November 2010 in the United States and 17 November 2010 in the United Kingdom. A patch brought it to the PC version on Steam and Uplay on 23 May 2017. It is also part of *Assassin's Creed: The Ezio Collection*, which came out for PlayStation 4 and Xbox One on 18 November 2016 in the United Kingdom and in the United States on 16 November, though the collection's own page gives 15 November, and for Nintendo Switch on 17 February 2022."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1500,
+      "month": 5,
+      "label": "May 1500",
+      "text": "Copernicus lectures in Rome, and Borgia soldiers try to kill him. Ezio defends him and takes him to a hideout near the Colosseum.",
+      "media": [
+        "Copernicus Conspiracy"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Nicolaus Copernicus",
+        "Ezio Auditore da Firenze",
+        "House of Borgia"
+      ]
+    },
+    {
+      "year": 1500,
+      "month": 5,
+      "day": 13,
+      "label": "13 May 1500",
+      "text": "Ezio ends the purge and watches the lunar eclipse with Copernicus.",
+      "media": [
+        "Copernicus Conspiracy"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Nicolaus Copernicus",
+        "Master of the Sacred Palace"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Copernicus Conspiracy"
+    },
+    {
+      "year": 2010,
+      "month": 11,
+      "day": 9,
+      "label": "9 November 2010",
+      "text": "The pack is released in the United States for PlayStation 3. The United Kingdom release follows on 17 November 2010.",
+      "media": [
+        "Copernicus Conspiracy"
+      ]
+    },
+    {
+      "year": 2016,
+      "month": 11,
+      "day": 16,
+      "label": "16 November 2016",
+      "text": "The pack is released in the United States for PlayStation 4 and Xbox One inside The Ezio Collection. The pack's page gives 16 November and the collection's page gives 15 November. In the United Kingdom it follows on 18 November 2016.",
+      "media": [
+        "Assassin's Creed: The Ezio Collection"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 2017,
+      "month": 5,
+      "day": 23,
+      "label": "23 May 2017",
+      "text": "A patch makes the pack playable on PC through Steam and Uplay.",
+      "media": [
+        "Copernicus Conspiracy"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 2,
+      "day": 17,
+      "label": "17 February 2022",
+      "text": "The Ezio Collection, with this pack, is released for Nintendo Switch.",
+      "media": [
+        "Assassin's Creed: The Ezio Collection"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Brotherhood",
+      "kind": "related-to",
+      "label": "base game",
+      "note": "The pack is downloadable content for Brotherhood and is set in Rome during the same years."
+    },
+    {
+      "to": "Assassin's Creed: The Ezio Collection",
+      "kind": "part-of",
+      "label": "collection",
+      "note": "The remastered Brotherhood in the collection includes the pack."
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "In Man in Red, the monk Giuliano uses the character model of the Master of the Sacred Palace because of a glitch.",
+      "kind": "development"
+    },
+    {
+      "text": "In Close the Book, the assassin sent after Copernicus can be found and killed before the final fight.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Copernicus Conspiracy (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Copernicus_Conspiracy",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Brotherhood downloadable content (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Brotherhood_downloadable_content",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: The Ezio Collection (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_The_Ezio_Collection",
+      "site": "acwiki"
+    },
+    {
+      "title": "False Censorship (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/False_Censorship",
+      "site": "acwiki"
+    },
+    {
+      "title": "Out of Orbit (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Out_of_Orbit",
+      "site": "acwiki"
+    },
+    {
+      "title": "Man in Red (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Man_in_Red",
+      "site": "acwiki"
+    },
+    {
+      "title": "Close the Book (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Close_the_Book",
+      "site": "acwiki"
+    }
+  ]
+}

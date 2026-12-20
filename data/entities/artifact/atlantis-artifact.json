@@ -1,0 +1,131 @@
+{
+  "id": "atlantis-artifact",
+  "type": "artifact",
+  "wiki_title": "Atlantis artifact",
+  "name": "Atlantis artifacts",
+  "aliases": [],
+  "tagline": "Isu relics that turned humans into the monsters of Greek myth",
+  "summary": "The Atlantis artifacts were Isu devices that transmuted humans who touched them into hybrid beasts. Juno and Aita used four in the Olympos Project, and the creatures became the Cyclopes, gorgons, Sphinx and Minotaur of Greek myth. They appear in *Assassin's Creed: Odyssey*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -422,
+    "label": "The Peloponnesian War"
+  },
+  "facts": {
+    "kind": "isu-technology",
+    "made_by": "Isu",
+    "powers": [
+      "Transmutes humans into hybrid beasts",
+      "Possesses humans",
+      "Seals off Atlantis"
+    ],
+    "status": "Sealed alongside Atlantis"
+  },
+  "sections": [
+    {
+      "heading": "The Olympos Project",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "The Fate of Atlantis: Judgment of Atlantis"
+      ],
+      "body": "The [[Isu]] created the Atlantis artifacts, which can transmute humans into hybrid beasts. [[Juno]] and her husband [[Aita]] used four of them in the [[Olympos Project]], an effort to build living weapons that would frighten the humans who were rebelling against the Isu in the [[Human-Isu War]]. A fifth artifact was identified later that seems to have had no part in the Project.\n\nA human who touched one was transmuted into a hybrid with great superhuman powers and energy-based abilities. An active artifact glowed as a part of the creature's body. These hybrids became the monsters of Greek myth: the Cyclopes [[Brontes]], [[Steropes]] and [[Arges]], the [[gorgon]]s, the [[Sphinx]] and the [[Minotaur]]. Because the artifacts kept transforming whoever touched them, the monsters seemed to outlive their mythological deaths."
+    },
+    {
+      "heading": "Effects on the body",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "When a hybrid was killed, the artifact's power left it and the corpse dried out. That could mean the artifacts stretched human lifespan far beyond its normal limit. The last [[Writhing Dread]], [[Ligeia]], had been possessed for a relatively short time and her body dried out the same way. ||@Assassin's Creed: Odyssey: [[Kassandra]] could resist the artifacts through her Isu heritage as a descendant of her Spartan grandfather, King [[Leonidas I of Sparta|Leonidas I]], an Isu-human [[hybrid]].||"
+    },
+    {
+      "heading": "Kassandra and the gateway, 5th century BCE",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In the fifth century BCE the *misthios* Kassandra found and killed the hybrids and took their artifacts: the [[Prize of the Medusa]], the [[Prize of the Sphinx]], the [[Prize of the Cyclops]] and the [[Prize of the Minotaur]]. ||@Assassin's Creed: Odyssey: She took them to [[Atlantis]] on behalf of her father [[Pythagoras]].|| Pythagoras told her in 422 BCE that the artifacts \"corrupt the minds of lesser people and possess a will to defend themselves.\" At Atlantis she used them to seal the [[Gateway to the Lost City]], and doing so activated [[Aletheia]]'s prerecorded messages. The artifacts stay sealed inside Atlantis."
+    }
+  ],
+  "moments": [
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "Pythagoras describes the artifacts to Kassandra, who takes the four she recovered from the hybrids to Atlantis and seals the Gateway to the Lost City.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Atlantis",
+      "refs": [
+        "Pythagoras",
+        "Kassandra",
+        "Atlantis",
+        "Gateway to the Lost City"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "makers"
+    },
+    {
+      "to": "Juno",
+      "kind": "owned-by",
+      "label": "Isu user",
+      "note": "She and Aita used four of them in the Olympos Project."
+    },
+    {
+      "to": "Aita",
+      "kind": "owned-by",
+      "label": "Isu user",
+      "note": "He and Juno used four of them in the Olympos Project."
+    },
+    {
+      "to": "Kassandra",
+      "kind": "owned-by",
+      "label": "collector",
+      "note": "She took four from the slain hybrids and used them to seal Atlantis."
+    },
+    {
+      "to": "Olympos Project",
+      "kind": "part-of",
+      "label": "Isu weapons program"
+    },
+    {
+      "to": "Atlantis",
+      "kind": "located-in",
+      "label": "sealed inside"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "First appearance."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor",
+      "note": "In Forging History."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "The artifacts look like the Apples of Eden seen across the series, but the games do not identify them as Pieces of Eden. The second edition of *Assassin's Creed: The Essential Guide* does classify them that way."
+    },
+    {
+      "kind": "continuity",
+      "text": "In *Torment of Hades* Kassandra takes the Prize of Cerberos from the slain Cerberos inside Aletheia's simulation of the Underworld. In *Judgment of Atlantis* she takes the Prize of the Hekatonchires from the slain Hekatonchires inside a simulation of Atlantis. Both beasts were simulations, so it is unknown whether similar creatures belonged to the Olympos Project or whether their Prizes were real Atlantis artifacts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Atlantis artifact",
+      "url": "https://assassinscreed.fandom.com/wiki/Atlantis_artifact",
+      "site": "acwiki"
+    }
+  ]
+}

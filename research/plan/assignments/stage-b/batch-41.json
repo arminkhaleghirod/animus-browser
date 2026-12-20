@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 41,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "kleon",
+      "title": "Kleon",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/kl/kleon.wiki",
+      "source_chars": 9148,
+      "wikipedia": null,
+      "output": "data/entities/character/kleon.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Cult-aligned Athenian leader; killed at Amphipolis"
+        }
+      ]
+    },
+    {
+      "id": "pothinus",
+      "title": "Pothinus",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/po/pothinus.wiki",
+      "source_chars": 9106,
+      "wikipedia": null,
+      "output": "data/entities/character/pothinus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "The Scorpion, a royal guard leader killed by Bayek."
+        }
+      ]
+    },
+    {
+      "id": "kimura-kei",
+      "title": "Kimura Kei",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ki/kimura-kei.wiki",
+      "source_chars": 8576,
+      "wikipedia": null,
+      "output": "data/entities/character/kimura-kei.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "antagonist",
+          "note": "Japanese Templar daimyo building a secret army against Japan."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "tomiko",
+  "type": "character",
+  "wiki_title": "Tomiko",
+  "name": "Tomiko",
+  "aliases": [],
+  "tagline": "Keeper of a homestead in Izumi Settsu that becomes the Kakushiba ikki's headquarters",
+  "summary": "Tomiko (とみこ) was a Japanese woman who owned a homestead in Izumi Settsu in the late 16th century. A friend of the Iga jonin Fujibayashi Nagato and of his daughter Naoe, she gave Naoe the homestead as a base, and it became the headquarters of the league the Kakushiba ikki.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1581,
+    "end": 1582,
+    "label": "Sengoku-period Japan"
+  },
+  "facts": {
+    "gender": "female",
+    "species": "human",
+    "nationality": "Japanese",
+    "occupations": [
+      "homestead owner"
+    ],
+    "affiliations": [
+      {
+        "group": "Japanese Brotherhood of Assassins",
+        "role": "member of the Kakushiba ikki",
+        "from": 1582
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Shadows"
+  },
+  "sections": [
+    {
+      "heading": "A homestead keeper's past",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "As a young woman Tomiko visited [[Sakai]] with her parents and met a boy named [[Heiji]], whose parents ||had just been executed|| by [[Oda Nobunaga]]'s forces for refusing to make weapons for them. Soldiers were hunting the boy, and Tomiko risked her life by hiding him with her family. Heiji owed her a favor from then on, and she remembered it for years.\n\nAt some point [[Fujibayashi Nagato]] saved her life. He became a close friend, and she tried to repay him through acts of kindness. She married, but in a fight over control of her land ||soldiers burned her homestead and killed everyone they found, her whole family among them||. Tomiko survived. The attack left her bitter and convinced that those in power cared nothing for ordinary people, yet she kept helping anyone in need, which she saw as the only purpose she had left. Her attempts to rebuild the homestead mostly failed.\n\nShe also befriended a Portuguese man named [[Rufino]], who visited the homestead several times before the two lost touch."
+    },
+    {
+      "heading": "Shelter for Naoe",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "On 30 September 1581, while Oda Nobunaga's army was invading [[Iga]] in the [[Tenshō Iga War]], Nagato arrived at the homestead with his wounded daughter [[Fujibayashi Naoe]]. An arrow had hit him in the back and he collapsed. Tomiko took both in and treated their wounds. When Naoe woke she wanted to leave to recover a valuable box. She found a samurai's mask her father had taken, and Tomiko, who recognized it, sent her to [[Katano]] for clues.\n\nSome months later Naoe came back and told her that masked men, whom Naoe called the Onryo, ||had killed Nagato and stolen the box she was supposed to guard||. Tomiko understood her grief completely and handed Naoe full control of the homestead as a hideout from which to hunt them. The place slowly grew into a community as Naoe brought allies to it: the young monk-in-training [[Junjiro]], her former neighbors from Iga [[Monta]] and [[Shinobu]], and Heiji, whom Tomiko recommended because of his debt to her and his skill as a blacksmith."
+    },
+    {
+      "heading": "Founding the league",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "In June 1582 the homestead's spies intercepted a letter in which Nobunaga's general [[Akechi Mitsuhide]] asked for Naoe in person. Tomiko told her that Mitsuhide wanted to meet at [[Katano Castle]]. ||Naoe went, and was manipulated into helping Mitsuhide assassinate Nobunaga, whom he falsely accused of leading the [[Shinbakufu]], the group behind Nagato's death.|| When she returned, ||Tomiko was pleased to hear that Nobunaga was dead|| since she thought him a monster, and she ||urged Naoe to take revenge on Mitsuhide for deceiving her||.\n\nNaoe left again for Katano Castle to look for clues, and Junjiro secretly followed. Tomiko noticed he was missing and scolded him when he came back with Naoe and her new ally, the samurai [[Yasuke]]. She later joined the other three in a ceremony that formed a league against the Shinbakufu and other threats to Japan. They named it the [[Japanese Brotherhood of Assassins|Kakushiba ikki]]. Her homestead became its headquarters, and she helped Naoe and Yasuke find recruits."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1581,
+      "month": 9,
+      "day": 30,
+      "label": "30 September 1581",
+      "text": "Nagato brings his wounded daughter Naoe to Tomiko's homestead during the invasion of Iga, and Tomiko treats them both.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Tomiko's Homestead",
+      "refs": [
+        "Fujibayashi Nagato",
+        "Fujibayashi Naoe",
+        "Tenshō Iga War"
+      ]
+    },
+    {
+      "year": 1582,
+      "month": 6,
+      "label": "June 1582",
+      "text": "Tomiko tells Naoe that Akechi Mitsuhide wants to meet her at Katano Castle, and later joins the ceremony that forms the Kakushiba ikki at the homestead.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Tomiko's Homestead",
+      "refs": [
+        "Akechi Mitsuhide",
+        "Katano Castle",
+        "Japanese Brotherhood of Assassins"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Fujibayashi Nagato",
+      "kind": "friend-of",
+      "label": "close friend",
+      "note": "He saved her life and she tried to repay him with acts of compassion."
+    },
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "ally-of",
+      "label": "friend and ally",
+      "note": "Treated Naoe's wounds, then gave her the homestead as a hideout."
+    },
+    {
+      "to": "Yasuke",
+      "kind": "ally-of",
+      "label": "fellow member of the Kakushiba ikki"
+    },
+    {
+      "to": "Junjiro",
+      "kind": "ally-of",
+      "label": "young monk of the homestead",
+      "note": "Scolded him for following Naoe to Katano Castle."
+    },
+    {
+      "to": "Heiji",
+      "kind": "rescued",
+      "label": "boy she hid",
+      "note": "Hid him from soldiers in Sakai and later recommended him as a blacksmith for the homestead."
+    },
+    {
+      "to": "Rufino",
+      "kind": "friend-of",
+      "label": "Portuguese friend",
+      "note": "He visited the homestead several times before they lost contact."
+    },
+    {
+      "to": "Monta",
+      "kind": "ally-of",
+      "label": "resident of the homestead"
+    },
+    {
+      "to": "Shinobu",
+      "kind": "ally-of",
+      "label": "resident of the homestead"
+    },
+    {
+      "to": "Oni-yuri",
+      "kind": "ally-of",
+      "label": "recruit",
+      "note": "Oni-yuri dodges her chores and Tomiko withholds food or sweets in return."
+    },
+    {
+      "to": "Oda Nobunaga",
+      "kind": "enemy-of",
+      "label": "regarded him as a monster",
+      "note": "His forces executed Heiji's parents, and she was glad to hear of his death.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Akechi Mitsuhide",
+      "kind": "enemy-of",
+      "label": "encouraged revenge against him",
+      "note": "She urged Naoe to avenge his deception.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Shinbakufu",
+      "kind": "enemy-of",
+      "label": "foe of the league"
+    },
+    {
+      "to": "Japanese Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "Kakushiba ikki",
+      "from": 1582
+    },
+    {
+      "to": "Tomiko's Homestead",
+      "kind": "owner-of",
+      "label": "homestead",
+      "note": "Became the league's headquarters."
+    },
+    {
+      "to": "Izumi Settsu",
+      "kind": "lived-in",
+      "label": "home province"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "major",
+      "note": "Keeper of the homestead that becomes the Brotherhood's base."
+    },
+    {
+      "media": "Assassin's Creed Shadows One-Shot",
+      "role": "minor",
+      "note": "Non-canon appearance."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Tomiko",
+      "url": "https://assassinscreed.fandom.com/wiki/Tomiko",
+      "site": "acwiki"
+    }
+  ]
+}

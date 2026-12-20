@@ -1,0 +1,82 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "batch": 9,
+  "of": 12,
+  "group": "chain 2 of 3",
+  "output": "research/digests/assassin-s-creed-iii/09.md",
+  "pages": [
+    {
+      "title": "Awaken",
+      "slug": "awaken",
+      "path": "research/cache/acwiki/text/aw/awaken.wiki",
+      "date": "",
+      "location": "Frontier, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 9880
+    },
+    {
+      "title": "Warn the Village",
+      "slug": "warn-the-village",
+      "path": "research/cache/acwiki/text/wa/warn-the-village.wiki",
+      "date": "",
+      "location": "Frontier, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 9721
+    },
+    {
+      "title": "Sky World Journey (Infamy)",
+      "slug": "sky-world-journey-infamy",
+      "path": "research/cache/acwiki/text/sk/sky-world-journey-infamy.wiki",
+      "date": "",
+      "location": "Frontier, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 6090
+    },
+    {
+      "title": "One-Man Wolf Pack",
+      "slug": "one-man-wolf-pack",
+      "path": "research/cache/acwiki/text/on/one-man-wolf-pack.wiki",
+      "date": "",
+      "location": "Frontier, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 6693
+    },
+    {
+      "title": "Path of Revenge",
+      "slug": "path-of-revenge",
+      "path": "research/cache/acwiki/text/pa/path-of-revenge.wiki",
+      "date": "",
+      "location": "Frontier, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 4644
+    },
+    {
+      "title": "Justice Served",
+      "slug": "justice-served",
+      "path": "research/cache/acwiki/text/ju/justice-served.wiki",
+      "date": "",
+      "location": "Frontier, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 7303
+    },
+    {
+      "title": "Prison Break",
+      "slug": "prison-break",
+      "path": "research/cache/acwiki/text/pr/prison-break.wiki",
+      "date": "",
+      "location": "Boston, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 8815
+    },
+    {
+      "title": "Sky World Journey (Betrayal)",
+      "slug": "sky-world-journey-betrayal",
+      "path": "research/cache/acwiki/text/sk/sky-world-journey-betrayal.wiki",
+      "date": "",
+      "location": "Boston, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 3510
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 91,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "patriots",
+      "title": "Patriots",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pa/patriots.wiki",
+      "source_chars": 1143,
+      "wikipedia": null,
+      "output": "data/entities/faction/patriots.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Colonial rebels whose cause Connor tangles with"
+        }
+      ]
+    },
+    {
+      "id": "order-of-the-sacred-garter",
+      "title": "Order of the Sacred Garter",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/or/order-of-the-sacred-garter.wiki",
+      "source_chars": 1046,
+      "wikipedia": null,
+      "output": "data/entities/faction/order-of-the-sacred-garter.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Order that knights the twins after the Queen's Ball"
+        }
+      ]
+    },
+    {
+      "id": "ptolemaic-dynasty",
+      "title": "Ptolemaic dynasty",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pt/ptolemaic-dynasty.wiki",
+      "source_chars": 1040,
+      "wikipedia": null,
+      "output": "data/entities/faction/ptolemaic-dynasty.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Royal line whose succession fight drives the plot."
+        }
+      ]
+    },
+    {
+      "id": "apollodorus-informants",
+      "title": "Apollodorus' informants",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ap/apollodorus-informants.wiki",
+      "source_chars": 877,
+      "wikipedia": null,
+      "output": "data/entities/faction/apollodorus-informants.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Network feeding Bayek intelligence on the Order."
+        }
+      ]
+    }
+  ]
+}

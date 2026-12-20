@@ -1,0 +1,189 @@
+{
+  "id": "jacques-de-molay-s-advisor",
+  "type": "character",
+  "wiki_title": "Jacques de Molay's advisor",
+  "name": "Jacques de Molay's advisor",
+  "aliases": [],
+  "tagline": "Templar of the French Rite and close friend of Grand Master Jacques de Molay",
+  "summary": "The advisor was a Templar who served under his friend, the Grand Master Jacques de Molay, in Paris in 1307. On the day of the raids ordered by King Philip IV, de Molay gave him a Sword of Eden and a codex to hide. Centuries later, Abstergo used his memories of that day to promote the Helix Navigator.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1307,
+    "end": 1307,
+    "label": "Templar raids in Paris"
+  },
+  "facts": {
+    "died": {
+      "year": 1307,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1307",
+      "place": "Temple, Paris"
+    },
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "advisor to the Grand Master",
+      "Templar"
+    ],
+    "affiliations": [
+      {
+        "group": "Templars",
+        "role": "advisor to the Grand Master"
+      },
+      {
+        "group": "Parisian Rite of the Templar Order",
+        "from": 1307,
+        "to": 1307
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Unity"
+  },
+  "sections": [
+    {
+      "heading": "The raid on the Temple",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The advisor belonged to the [[Templars|Templar Order]] and served under the Grand Master, [[Jacques de Molay]], who was also his close friend. On 13 October 1307, the day King [[Philip IV of France]] sent his forces against the order in the [[Persecution of the Templars|Friday 13 raids]], de Molay gave him two things to save: a [[Swords of Eden|Sword of Eden]] and the [[Codex Pater Intellectus]].\n\nThe task was set at the [[Temple (Paris)|Temple]] in [[Paris]]. The French Assassin Mentor [[Thomas de Carneillon]] came after the advisor there, and the advisor drew the Sword against him. He then recovered the Codex and the Sword and placed the Sword on a statue, which completed his orders. ||He did not live long afterwards: Thomas seemingly killed him shortly after.|| ||It was Thomas who had pressed the king into ordering the raid.||"
+    },
+    {
+      "heading": "Memories in the Helix Navigator",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "By 2014 [[Abstergo Industries]] held a sample of the advisor's DNA. It built his memories of the raid into the launch material for the [[Helix|Helix Navigator]], where they showed off the virtual experience the technology offered.\n\nAn [[Helix initiate|Assassin initiate]] explored the advisor's recreated memories in the Helix. From there the initiate moved on to the memories of [[Arno Dorian]], guided by [[Bishop]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1307,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1307",
+      "text": "Jacques de Molay tells his advisor to hide a Sword of Eden and the Codex Pater Intellectus as the king's forces attack the Temple. The advisor hides both.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Temple (Paris)",
+      "refs": [
+        "Jacques de Molay",
+        "Swords of Eden",
+        "Codex Pater Intellectus",
+        "Persecution of the Templars"
+      ]
+    },
+    {
+      "year": 1307,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1307",
+      "text": "||Thomas de Carneillon seemingly kills the advisor shortly after the Sword and Codex are hidden.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Temple (Paris)",
+      "refs": [
+        "Thomas de Carneillon"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 2014,
+      "label": "2014",
+      "text": "Abstergo Industries uses the advisor's memories of the raid as launch material for the Helix Navigator. An Assassin initiate explores them before moving to Arno Dorian's memories.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Abstergo Industries",
+        "Helix",
+        "Arno Dorian",
+        "Bishop"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Templars",
+      "kind": "member-of",
+      "label": "order"
+    },
+    {
+      "to": "Parisian Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "French Rite"
+    },
+    {
+      "to": "Jacques de Molay",
+      "kind": "served",
+      "label": "Grand Master",
+      "note": "He was de Molay's advisor and close friend."
+    },
+    {
+      "to": "Jacques de Molay",
+      "kind": "friend-of",
+      "label": "close friend"
+    },
+    {
+      "to": "Swords of Eden",
+      "kind": "wielded",
+      "label": "Sword of Eden",
+      "note": "He used a Sword of Eden against Thomas de Carneillon before hiding it."
+    },
+    {
+      "to": "Codex Pater Intellectus",
+      "kind": "owner-of",
+      "label": "codex",
+      "note": "De Molay entrusted it to him to hide."
+    },
+    {
+      "to": "Persecution of the Templars",
+      "kind": "participated-in",
+      "label": "Friday 13 raids"
+    },
+    {
+      "to": "Thomas de Carneillon",
+      "kind": "enemy-of",
+      "label": "French Assassin Mentor"
+    },
+    {
+      "to": "Thomas de Carneillon",
+      "kind": "killed-by",
+      "label": "killer",
+      "note": "He was seemingly killed by Thomas shortly after hiding the Sword.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Temple (Paris)",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "supporting",
+      "note": "Hides the Sword and Codex in the 1307 prologue; his memories open the Helix in the modern day."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "The advisor is one of three Templars playable in the main campaigns of the series, with Haytham Kenway and Shay Cormac."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jacques de Molay's advisor",
+      "url": "https://assassinscreed.fandom.com/wiki/Jacques_de_Molay's_advisor",
+      "site": "acwiki"
+    }
+  ]
+}

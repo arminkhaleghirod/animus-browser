@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed",
+  "title": "Assassin's Creed",
+  "batch": 5,
+  "of": 10,
+  "group": "chain 5 of 10",
+  "output": "research/digests/assassin-s-creed/05.md",
+  "pages": [
+    {
+      "title": "Knowledge (Jubair al Hakim)",
+      "slug": "knowledge-jubair-al-hakim",
+      "path": "research/cache/acwiki/text/kn/knowledge-jubair-al-hakim.wiki",
+      "date": "August 1191",
+      "location": "Damascus, Ayyubid Empire",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 4173
+    },
+    {
+      "title": "Assassination (Jubair al Hakim)",
+      "slug": "assassination-jubair-al-hakim",
+      "path": "research/cache/acwiki/text/as/assassination-jubair-al-hakim.wiki",
+      "date": "August 1191",
+      "location": "Damascus, Ayyubid Sultanate",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 9027
+    }
+  ]
+}

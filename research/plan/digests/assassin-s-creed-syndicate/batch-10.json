@@ -1,0 +1,19 @@
+{
+  "game": "assassin-s-creed-syndicate",
+  "title": "Assassin's Creed: Syndicate",
+  "batch": 10,
+  "of": 15,
+  "group": "chain 5 of 10",
+  "output": "research/digests/assassin-s-creed-syndicate/10.md",
+  "pages": [
+    {
+      "title": "Gang War (Lambeth)",
+      "slug": "gang-war-lambeth",
+      "path": "research/cache/acwiki/text/ga/gang-war-lambeth.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye/Evie Frye",
+      "length": 2060
+    }
+  ]
+}

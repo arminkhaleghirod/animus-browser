@@ -1,0 +1,107 @@
+{
+  "id": "letopolis",
+  "type": "location",
+  "wiki_title": "Letopolis",
+  "name": "Letopolis",
+  "aliases": [
+    "Λητοῦς Πόλις"
+  ],
+  "tagline": "Old Kingdom city on the Nile, half buried by the desert and under renovation in 48 BCE",
+  "summary": "Letopolis was an ancient Egyptian city under the patronage of Horus, on the western bank of the Nile in the Sapi-Res Nome. It dated to the Old Kingdom and had largely been given up to the desert by the end of the Ptolemaic period.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -49,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Sapi-Res Nome",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The city given to Sekhmet",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Long before 49 BCE Letopolis was home to a cult of [[Sekhmet]], goddess of war who also stood for fire and healing. Egypt was suffering desertification, which people blamed on hubris. The priests called on Sekhmet as the personification of the desert and gave her the city, hoping that the Nile and the rest of the country would be spared. ||They paid with their own lives||. Over the following years the sands claimed large parts of the city, including a [[Temple of a Million Years|temple]] built for Sekhmet."
+    },
+    {
+      "heading": "Taharqa's renovation, 48 BCE",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The city planner of [[Sais]], [[Taharqa]], became steward of Letopolis and set out to win it back from the desert. He restored Horus as patron god and built the [[Temple of Horus]] by the Nile. ||Taharqa was secretly a member of the [[Order of the Ancients]] and was the Scarab||.\n\nIn 48 BCE the [[Medjay]] [[Bayek]] of [[Siwa]] came looking for Taharqa, hoping he knew something about the Scarab. The crier [[Ramessu]] welcomed him and offered a home in the city. Bayek declined and was sent to [[Nehi]], a newcomer from [[Yamu]]. In the temple and the [[Old Library]] under the new Temple of Horus he pieced together the city's history. ||He came to doubt that Taharqa's project would last beyond Taharqa himself||."
+    }
+  ],
+  "moments": [
+    {
+      "year": -49,
+      "circa": true,
+      "label": "Before 49 BCE",
+      "text": "The priests of Sekhmet give the city to the goddess in an invocation made at the cost of their own lives.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Sekhmet"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek of Siwa travels to Letopolis in search of Taharqa and meets Ramessu and Nehi.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Taharqa",
+        "Ramessu",
+        "Nehi"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Egypt",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Sapi-Res Nome",
+      "kind": "located-in",
+      "label": "nome"
+    },
+    {
+      "to": "Horus",
+      "kind": "owned-by",
+      "label": "patron god",
+      "note": "The city was under his patronage, restored by Taharqa."
+    },
+    {
+      "to": "Taharqa",
+      "kind": "owned-by",
+      "label": "steward",
+      "note": "He oversaw the renovation of the city."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Bayek seeks Taharqa here and learns the history of the half-buried city."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Letopolis",
+      "url": "https://assassinscreed.fandom.com/wiki/Letopolis",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 103,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "paros-island",
+      "title": "Paros Island",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pa/paros-island.wiki",
+      "source_chars": 4190,
+      "wikipedia": null,
+      "output": "data/entities/location/paros-island.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Island where Kassandra kills Silanos"
+        }
+      ]
+    },
+    {
+      "id": "vaticano-district",
+      "title": "Vaticano District",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/va/vaticano-district.wiki",
+      "source_chars": 4124,
+      "wikipedia": null,
+      "output": "data/entities/location/vaticano-district.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Rome district holding the Vault's entrance"
+        }
+      ]
+    },
+    {
+      "id": "palace-of-the-green-dome",
+      "title": "Palace of the Green Dome",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pa/palace-of-the-green-dome.wiki",
+      "source_chars": 4093,
+      "wikipedia": null,
+      "output": "data/entities/location/palace-of-the-green-dome.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Caliphal Palace where Qabiha is confronted and killed."
+        }
+      ]
+    },
+    {
+      "id": "harbor-of-theodosius",
+      "title": "Harbor of Theodosius",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ha/harbor-of-theodosius.wiki",
+      "source_chars": 3959,
+      "wikipedia": null,
+      "output": "data/entities/location/harbor-of-theodosius.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Where Ezio storms Ahmet's Templar men after Yusuf's death"
+        }
+      ]
+    }
+  ]
+}

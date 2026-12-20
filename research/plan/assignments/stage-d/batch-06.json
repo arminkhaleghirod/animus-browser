@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 6,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "benedict-arnold-dlc",
+      "title": "Benedict Arnold (DLC)",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/be/benedict-arnold-dlc.wiki",
+      "source_chars": 4754,
+      "wikipedia": null,
+      "output": "data/entities/media/benedict-arnold-dlc.json",
+      "appears_in": []
+    }
+  ]
+}

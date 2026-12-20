@@ -1,0 +1,143 @@
+{
+  "id": "tahirids",
+  "type": "faction",
+  "wiki_title": "Tahirids",
+  "name": "Tahirids",
+  "aliases": [
+    "Tahirid dynasty"
+  ],
+  "tagline": "Persian dynasty that governed Khorasan for the Abbasid Caliphate from 821 to 873",
+  "summary": "The Tahirids were a dynasty of Persian nobles who ruled Khorasan as autonomous governors from 821 to 873, vassals of the Abbasid Caliphate. Alamut, the stronghold of the Hidden Ones, lay in the region they governed. They appear in *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 821,
+    "end": 873,
+    "label": "Tahirid rule, 821 to 873"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 821,
+      "label": "821"
+    },
+    "dissolved": {
+      "year": 873,
+      "label": "873"
+    },
+    "parent": "Abbasid Caliphate"
+  },
+  "sections": [
+    {
+      "heading": "Governors of Khorasan",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The Tahirids were Persian nobles who governed Khorasan on their own authority from 821 to 873 while owing allegiance to the [[Abbasid Caliphate]]. The stronghold of the [[Assassins|Hidden Ones]], [[Alamut]], stood inside their territory, and they struck a deal with the Hidden Ones to protect it from the [[Order of the Ancients]], the Hidden Ones' enemies."
+    },
+    {
+      "heading": "Alamut and the Abbasid court",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "||In the 860s the Order of the Ancients had worked its way into the Abbasid court and began leaning on the Tahirids, since the Hidden Ones were supporting the rebels of [[Ali ibn Muhammad]] in the [[Zanj Rebellion]].||\n\n||After [[Muhammad ibn Tahir]] became governor of [[Baghdad]], he bargained with the Order to end the bid of [[Al-Mu'tazz|Abu 'Abdallah]] for the Abbasid throne. In return he told the Order where Alamut was and made his cousin [[Ubaydallah ibn Abdallah ibn Tahir|Abdallah ibn Tahir]] lift the Tahirid protection. The Order then attacked Alamut with a Caliphate force commanded by [[Kabeer Al-Jund]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 821,
+      "label": "821",
+      "text": "The Tahirids begin to govern Khorasan as autonomous governors under the Abbasid Caliphate.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Abbasid Caliphate"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "By the 860s",
+      "text": "||The Order of the Ancients has infiltrated the Abbasid court and begins to pressure the Tahirids over the Hidden Ones' support for the Zanj rebels.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Order of the Ancients",
+        "Zanj Rebellion",
+        "Ali ibn Muhammad"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "Tahirid governance of Khorasan ends.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "served",
+      "label": "suzerain",
+      "note": "The Tahirids governed Khorasan as its vassals."
+    },
+    {
+      "to": "Alamut",
+      "kind": "ruled",
+      "label": "territory holding the stronghold",
+      "note": "Alamut lay in the region the Tahirids governed."
+    },
+    {
+      "to": "Assassins",
+      "kind": "ally-of",
+      "label": "protected Hidden Ones",
+      "note": "The Tahirids agreed to protect Alamut from the Order of the Ancients."
+    },
+    {
+      "to": "Assassins",
+      "kind": "betrayed",
+      "label": "Hidden Ones of Alamut",
+      "note": "Muhammad ibn Tahir gave the Order the location of Alamut and had the protection withdrawn.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "ally-of",
+      "label": "Order of the Ancients",
+      "note": "Muhammad ibn Tahir struck a deal with the Order.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "ruled",
+      "label": "governorship of Baghdad",
+      "note": "Muhammad ibn Tahir governed the city."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "supporting",
+      "note": "Governing dynasty of the region that holds Alamut."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Tahirids",
+      "url": "https://assassinscreed.fandom.com/wiki/Tahirids",
+      "site": "acwiki"
+    }
+  ]
+}

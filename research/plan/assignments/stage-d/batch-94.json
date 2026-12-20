@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 94,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-les-deux-royaumes-comics",
+      "title": "Assassin's Creed (Les Deux Royaumes comics)",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-les-deux-royaumes-comics.wiki",
+      "source_chars": 8393,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-les-deux-royaumes-comics.json",
+      "appears_in": []
+    }
+  ]
+}

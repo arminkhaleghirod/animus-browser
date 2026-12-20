@@ -1,0 +1,195 @@
+{
+  "id": "malcolm-millner",
+  "type": "character",
+  "wiki_title": "Malcolm Millner",
+  "name": "Malcolm Millner",
+  "aliases": [],
+  "tagline": "London omnibus owner who ran his company in the pay of the Templar Order",
+  "summary": "Malcolm Millner was a Victorian businessman from Southwark who owned the Millner Company, an omnibus firm, and belonged to the British Rite of the Templars. He used sabotage against his competitors and had the backing of Crawford Starrick. He is an antagonist in *Assassin's Creed: Syndicate*, where he is a business rival of Pearl Attaway.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1833,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "born": {
+      "year": 1833,
+      "month": 8,
+      "day": 11,
+      "label": "11 August 1833",
+      "place": "London"
+    },
+    "died": {
+      "year": 1868,
+      "label": "1868",
+      "place": "London",
+      "cause": "assassinated",
+      "killer": "Jacob Frye"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "British",
+    "occupations": [
+      "businessman",
+      "omnibus company owner"
+    ],
+    "affiliations": [
+      {
+        "group": "Templars",
+        "role": "member of the British Rite"
+      },
+      {
+        "group": "Millner Company",
+        "role": "owner"
+      }
+    ],
+    "voice": "Craig Warnock",
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "Early life",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Millner was born in London on 11 August 1833, the first of five children. His parents, a carpenter and a housemaker in [[Southwark]], had high hopes for him. The other children became bank clerks, crewmen and teachers, but Malcolm was dyslexic and amounted to little in their eyes. The pressure made him violent at school, and he later left home."
+    },
+    {
+      "heading": "The Millner Company and the Templars",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "By 1864 Millner owned the [[Millner Company]], an omnibus firm. He sabotaged his competitors, and the efforts brought investigations for arson, for assault and for murder, which stopped after the Templar [[Grand Master of the Templar Order|Grand Master]] [[Crawford Starrick]] intervened. The [[Templars]] bought the company in 1867. Millner, a member of the [[British Rite of the Templar Order|British Rite]], then did Starrick's bidding.\n\nStarrick's fiercest competitor was [[Attaway Transport]], owned by [[Pearl Attaway]]. Millner worked to cut it off from business and often sent his workers to damage its omnibuses.\n\nIn 1868 the Assassin [[Jacob Frye]], allied with Attaway, broke into Millner's storage yard and destroyed his omnibuses. His business and profits fell quickly. Jacob and Attaway then went after his internal combustion engine to take it for themselves, and Millner fell back on a ferry on the [[River Thames]], the only business he had left.\n\n||Attaway wanted him finished and ordered Jacob to kill him. At the Thames harbour Jacob wrecked Millner's contraband, then closed in and assassinated him. With his last words Millner told Jacob that Attaway and Starrick were cousins and allies, and that he regretted becoming involved in Starrick's businesses.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1833,
+      "month": 8,
+      "day": 11,
+      "label": "11 August 1833",
+      "text": "Born in London, the eldest of five children of a carpenter and a housekeeper from Southwark.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1864,
+      "label": "By 1864",
+      "text": "Known as the owner of the Millner Company.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Millner Company"
+      ]
+    },
+    {
+      "year": 1867,
+      "label": "1867",
+      "text": "The Templars buy the Millner Company.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Millner Company",
+        "Templars"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob Frye infiltrates Millner's storage yard and destroys his omnibuses, working with Pearl Attaway.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Jacob Frye",
+        "Pearl Attaway"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob Frye assassinates Millner at the Thames harbour on Attaway's order.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "River Thames",
+      "refs": [
+        "Jacob Frye",
+        "Pearl Attaway"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "born-in"
+    },
+    {
+      "to": "London",
+      "kind": "died-in",
+      "spoiler": "major"
+    },
+    {
+      "to": "Templars",
+      "kind": "member-of",
+      "label": "British Rite member"
+    },
+    {
+      "to": "Crawford Starrick",
+      "kind": "served",
+      "label": "Grand Master",
+      "note": "Starrick stopped the investigations into his sabotage."
+    },
+    {
+      "to": "Millner Company",
+      "kind": "owner-of",
+      "label": "company"
+    },
+    {
+      "to": "Pearl Attaway",
+      "kind": "enemy-of",
+      "label": "business rival",
+      "note": "He tried to shut Attaway Transport out of business and had her omnibuses damaged."
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "enemy-of",
+      "label": "Assassin who wrecked his business"
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "antagonist",
+      "note": "Omnibus rival whose company Jacob destroys."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "His image in the Helix database shows him bald, while in the game he has hair.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Malcolm Millner",
+      "url": "https://assassinscreed.fandom.com/wiki/Malcolm_Millner",
+      "site": "acwiki"
+    }
+  ]
+}

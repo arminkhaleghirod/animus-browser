@@ -1,0 +1,304 @@
+{
+  "id": "world-war-ii",
+  "type": "event",
+  "wiki_title": "World War II",
+  "name": "World War II",
+  "aliases": [
+    "Second World War"
+  ],
+  "tagline": "The global war of 1939 to 1945, which the Templars are said to have engineered",
+  "summary": "World War II ran from 1 September 1939 to 2 September 1945 and drew in most of the world's nations. In the Assassin's Creed story the Templars started it to clear the way for a world government and a single monetary system, and members of both orders fought in it.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1939,
+    "end": 1945,
+    "label": "Second World War"
+  },
+  "facts": {
+    "start": {
+      "year": 1939,
+      "month": 9,
+      "day": 1,
+      "label": "1 September 1939",
+      "place": "Poland"
+    },
+    "end": {
+      "year": 1945,
+      "month": 9,
+      "day": 2,
+      "label": "2 September 1945",
+      "place": "Japan"
+    },
+    "place": "Europe",
+    "outcome": "The Allies won, and the Templars' influence grew through Abstergo Industries."
+  },
+  "sections": [
+    {
+      "heading": "Visions of the war before it came",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "body": "When the [[Medjay]] [[Bayek]] of [[Siwa]] visited the [[Eeyoo Sekedoo Aat]] complex in [[Haueris Nome]] during the 1st century BCE, he set off an encoded message that he could not hear. It came from an [[Khnum and Hequet messenger|unidentified]] female [[Isu]] and foretold later history, including families cowering as V-2 rockets vaporized their homes.\n\nIn 1725 the Visayan chief [[Rajah]], holding a [[Crescent amulet|crescent-shaped Piece of Eden]], had a [[Calculations|vision]] of the [[Philippines]] ravaged in the war. He tried to head it off by winning the islands' independence through a violent revolution. ||@Assassin's Creed: Forgotten Temple: The British Assassin [[Edward Kenway]] defeated him before he could succeed.||"
+    },
+    {
+      "heading": "The war itself",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "The war began on 1 September 1939 with the [[Germany|German]] invasion of [[Poland]]. The [[Soviet Union|USSR]] invaded on 17 September, and [[France]] and most of the [[British Empire]] declared war on Germany. Germany surrendered on 8 May 1945 after the fall of [[Berlin]]. In early August the [[United States]] dropped atomic bombs on Hiroshima and on [[Nagasaki]], and [[Japan]] surrendered unconditionally on 2 September 1945. Between 50 and 80 million people died, making it the deadliest war in human history."
+    },
+    {
+      "heading": "The Templar design",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "The [[Templars]] began the war to create the chaos needed to install an international monetary system, the one later proposed at the [[Bretton Woods Conference]], as a step toward a [[New World Order|world government]]. They worked through [[Winston Churchill]], [[Joseph Stalin]], [[Franklin D. Roosevelt]] and [[Adolf Hitler]], and gave [[Apple of Eden|Apples of Eden]] to Roosevelt and Hitler. In 1944 a Templar agent told the order worldwide that the turmoil and fear it needed had been delivered and that it must now move fast to keep development on course.\n\nThe plan for the war's end had Hitler execute his body double in the [[Führerbunker]], then slip out of besieged Berlin to meet Churchill. ||@Assassin's Creed II: The Assassins killed Hitler as he left the bunker, and [[Apple of Eden 4|his Apple]] was reported missing.|| Afterwards the Templars widened their global reach through the front company [[Abstergo Industries]], while Assassin influence faded over the following decades."
+    },
+    {
+      "heading": "Assassins at war",
+      "media": [
+        "Assassin's Creed: Conspiracies",
+        "Assassin's Creed: Bloodstone",
+        "Assassin's Creed: The Official Movie Novelization"
+      ],
+      "body": "Members of both orders fought in the war, on both sides, to bring about a quick end and restore peace. The [[Assassins]] had members on the American and British sides. [[Eddie Gorm]], a veteran of [[World War I]] and a British docker, joined to avenge his brother's family, who died in [[The Blitz]]. ||@Assassin's Creed: Conspiracies: He took his own life.|| [[Julia Dusk]], an American lieutenant and spy, was an Assassin alongside [[Boris Pash]], a colonel and CIA agent who led the Alsos Mission and ran interrogation projects built on mind control, such as [[Project BLUEBIRD]]. Those projects were a front for studying the powers of the Apple.\n\n[[Callum Lynch]] had an Assassin ancestor who fought as an American soldier around 1943."
+    }
+  ],
+  "moments": [
+    {
+      "year": -50,
+      "circa": true,
+      "label": "1st century BCE",
+      "text": "Bayek triggers an encoded Isu message at Eeyoo Sekedoo Aat that foretells V-2 rockets destroying homes.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Haueris Nome",
+      "refs": [
+        "Bayek",
+        "Eeyoo Sekedoo Aat"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Holding a Piece of Eden, the Visayan chief Rajah has a vision of the Philippines ravaged in the war and plans a revolution to prevent it.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Philippines",
+      "refs": [
+        "Rajah"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "||Edward Kenway defeats Rajah before the revolution can succeed.||",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Philippines",
+      "refs": [
+        "Edward Kenway",
+        "Rajah"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Forgotten Temple"
+    },
+    {
+      "year": 1939,
+      "month": 9,
+      "day": 1,
+      "label": "1 September 1939",
+      "text": "Germany invades Poland and the war begins.",
+      "place": "Poland",
+      "refs": [
+        "Germany",
+        "Poland"
+      ]
+    },
+    {
+      "year": 1939,
+      "month": 9,
+      "day": 17,
+      "label": "17 September 1939",
+      "text": "The USSR invades Poland. France and most of the British Empire and Commonwealth declare war on Germany after the German invasion.",
+      "place": "Poland",
+      "refs": [
+        "Soviet Union",
+        "France",
+        "British Empire"
+      ]
+    },
+    {
+      "year": 1943,
+      "circa": true,
+      "label": "c. 1943",
+      "text": "An Assassin ancestor of Callum Lynch fights as a soldier in the American army.",
+      "media": [
+        "Assassin's Creed: The Official Movie Novelization"
+      ],
+      "refs": [
+        "Callum Lynch"
+      ]
+    },
+    {
+      "year": 1944,
+      "label": "1944",
+      "text": "A Templar agent addresses Templars worldwide and says the turmoil and fear they needed has been delivered.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Templars"
+      ]
+    },
+    {
+      "year": 1945,
+      "month": 5,
+      "day": 8,
+      "label": "8 May 1945",
+      "text": "Germany surrenders after the fall of Berlin and the collapse of its lines.",
+      "place": "Berlin",
+      "refs": [
+        "Berlin"
+      ]
+    },
+    {
+      "year": 1945,
+      "month": 8,
+      "label": "Early August 1945",
+      "text": "The United States drops atomic bombs on Hiroshima and Nagasaki.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Nagasaki",
+      "refs": [
+        "United States",
+        "Nagasaki"
+      ]
+    },
+    {
+      "year": 1945,
+      "month": 9,
+      "day": 2,
+      "label": "2 September 1945",
+      "text": "Japan surrenders unconditionally and the war ends.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Japan"
+      ]
+    },
+    {
+      "year": 1945,
+      "label": "1945",
+      "text": "||Assassins kill Adolf Hitler as he leaves the Führerbunker, and his Apple of Eden is reported missing.||",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Führerbunker",
+      "refs": [
+        "Adolf Hitler",
+        "Führerbunker",
+        "Apple of Eden 4"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Spanish Civil War",
+      "kind": "successor-of",
+      "label": "Spanish Civil War"
+    },
+    {
+      "to": "Cold War",
+      "kind": "predecessor-of",
+      "label": "Cold War"
+    },
+    {
+      "to": "Europe",
+      "kind": "occurred-at",
+      "label": "Europe"
+    },
+    {
+      "to": "Africa",
+      "kind": "occurred-at",
+      "label": "Africa"
+    },
+    {
+      "to": "Asia",
+      "kind": "occurred-at",
+      "label": "Asia"
+    },
+    {
+      "to": "Pacific Ocean",
+      "kind": "occurred-at",
+      "label": "Pacific Ocean"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "minor",
+      "note": "Described in the Glyphs puzzle text."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "minor",
+      "note": "First appearance; concept art shows Paris under German occupation."
+    },
+    {
+      "media": "Assassin's Creed: Templars",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Official Movie Novelization",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Conspiracies",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Bloodstone",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "minor",
+      "note": "Rajah has a vision of the war."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "World War II",
+      "url": "https://assassinscreed.fandom.com/wiki/World_War_II",
+      "site": "acwiki"
+    }
+  ]
+}

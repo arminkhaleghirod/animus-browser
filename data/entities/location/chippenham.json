@@ -1,0 +1,96 @@
+{
+  "id": "chippenham",
+  "type": "location",
+  "wiki_title": "Chippenham",
+  "name": "Chippenham",
+  "aliases": [
+    "Chepeham",
+    "Cippanhamm"
+  ],
+  "tagline": "English village where Guthrum's Great Heathen Army fought Alfred's Wessex in 878",
+  "summary": "Chippenham, called Cippanhamm in Old English and Chepeham in some spellings, is a village in England. In 878 the Great Heathen Army under Guthrum fought the forces of King Alfred of Wessex there.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 878,
+    "end": 878,
+    "label": "Viking Age England"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "England",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The battle of 878",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "In 878 the [[Battle of Chippenham]] was fought in the village. The [[Vikings]] of the [[Great Heathen Army]], led by [[Guthrum]], faced the forces of [[Alfred the Great]] of [[Wessex]]. ||The Vikings won, and Alfred retreated and kept out of public view for a time. He took refuge with a farming couple in the village of [[Athelnay]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 878,
+      "label": "878",
+      "text": "The Great Heathen Army under Guthrum fights the forces of Alfred the Great at Chippenham. ||The Vikings win, and Alfred withdraws to Athelnay.||",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "England",
+      "refs": [
+        "Battle of Chippenham",
+        "Guthrum",
+        "Alfred the Great",
+        "Athelnay"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "relations": [
+    {
+      "to": "England",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Battle of Chippenham",
+      "kind": "occurred-at",
+      "label": "Battle of Chippenham",
+      "note": "The battle of 878 was fought in the village."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "The Great Heathen Army defeats Alfred's forces here in 878."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "setting"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "setting"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Chippenham (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Chippenham",
+      "site": "acwiki"
+    }
+  ]
+}

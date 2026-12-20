@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 48,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "john-cockram",
+      "title": "John Cockram",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/jo/john-cockram.wiki",
+      "source_chars": 5283,
+      "wikipedia": null,
+      "output": "data/entities/character/john-cockram.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Portuguese camp captain assassinated while Edward hunts Roberts"
+        }
+      ]
+    },
+    {
+      "id": "ned-wynert",
+      "title": "Ned Wynert",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ne/ned-wynert.wiki",
+      "source_chars": 5276,
+      "wikipedia": null,
+      "output": "data/entities/character/ned-wynert.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Engineer the twins meet at the Train Hideout"
+        }
+      ]
+    },
+    {
+      "id": "anthousa",
+      "title": "Anthousa",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/an/anthousa.wiki",
+      "source_chars": 5222,
+      "wikipedia": null,
+      "output": "data/entities/character/anthousa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Korinthian heteara who trades Myrrine leads for help"
+        }
+      ]
+    }
+  ]
+}

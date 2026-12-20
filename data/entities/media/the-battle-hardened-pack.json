@@ -1,0 +1,54 @@
+{
+  "id": "the-battle-hardened-pack",
+  "type": "media",
+  "wiki_title": "The Battle Hardened Pack",
+  "name": "The Battle Hardened Pack",
+  "aliases": [],
+  "tagline": "Multiplayer add-on for Assassin's Creed III with three avatars and three maps",
+  "summary": "The Battle Hardened Pack is a downloadable content pack for the multiplayer mode of *Assassin's Creed III*. It adds three Animi avatars and three simulated maps, and it carries four achievements.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "dlc",
+    "series_role": "expansion",
+    "expands": "Assassin's Creed III"
+  },
+  "sections": [
+    {
+      "heading": "What the pack adds",
+      "body": "The pack is an add-on for the [[Multiplayer/ACIII|multiplayer]] mode of *Assassin's Creed III*. It brings three new [[Animi Avatars (AC3)|Animi avatars]]: the [[Coyote Man]], the [[Governor]] and the [[Highlander]].\n\nIt also adds three simulated maps built around the new personas: [[Charlestown]], [[Fort St-Mathieu]] and [[Saint Pierre]]. Four [[Assassin's Creed III achievements|achievements]] can be earned with the pack.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Assassin's Creed III",
+      "kind": "related-to",
+      "label": "base game",
+      "note": "The pack is downloadable content for the multiplayer mode of this game."
+    },
+    {
+      "to": "Assassin's Creed III downloadable content",
+      "kind": "part-of",
+      "label": "downloadable content"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "major",
+      "note": "The game the pack is made for."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "The Battle Hardened Pack",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Battle_Hardened_Pack",
+      "site": "acwiki"
+    }
+  ]
+}

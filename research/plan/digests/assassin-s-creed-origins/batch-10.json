@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "batch": 10,
+  "of": 13,
+  "group": "chain 2 of 3",
+  "output": "research/digests/assassin-s-creed-origins/10.md",
+  "pages": [
+    {
+      "title": "A Pharaoh's Heart and Name",
+      "slug": "a-pharaoh-s-heart-and-name",
+      "path": "research/cache/acwiki/text/a-/a-pharaoh-s-heart-and-name.wiki",
+      "date": "34 BCE",
+      "location": "Thebes, Ptolemaic KingdomYebu Nome, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 2142
+    },
+    {
+      "title": "A Pharaoh's Hemset",
+      "slug": "a-pharaoh-s-hemset",
+      "path": "research/cache/acwiki/text/a-/a-pharaoh-s-hemset.wiki",
+      "date": "34 BCE",
+      "location": "Heb Sed",
+      "source": "Bayek",
+      "length": 1819
+    },
+    {
+      "title": "A Pharaoh's Ka",
+      "slug": "a-pharaoh-s-ka",
+      "path": "research/cache/acwiki/text/a-/a-pharaoh-s-ka.wiki",
+      "date": "34 BCE",
+      "location": "Heb Sed",
+      "source": "Bayek",
+      "length": 2043
+    }
+  ]
+}

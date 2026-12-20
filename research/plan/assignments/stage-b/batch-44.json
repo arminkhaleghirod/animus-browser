@@ -1,0 +1,64 @@
+{
+  "assignment": "stage-b",
+  "batch": 44,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "helix-initiate",
+      "title": "Helix Initiate",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/he/helix-initiate.wiki",
+      "source_chars": 7742,
+      "wikipedia": null,
+      "output": "data/entities/character/helix-initiate.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "The player's present-day avatar, watching Arno's memories through the Helix."
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "protagonist",
+          "note": "Present-day playable Initiate investigating the Shroud"
+        }
+      ]
+    },
+    {
+      "id": "antonio-de-ulloa",
+      "title": "Antonio de Ulloa",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/an/antonio-de-ulloa.wiki",
+      "source_chars": 7647,
+      "wikipedia": null,
+      "output": "data/entities/character/antonio-de-ulloa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "antagonist",
+          "note": "Templar Spanish governor who runs the covert slave trade"
+        }
+      ]
+    },
+    {
+      "id": "al-mutawakkil",
+      "title": "Al-Mutawakkil",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/al-mutawakkil.wiki",
+      "source_chars": 7117,
+      "wikipedia": null,
+      "output": "data/entities/character/al-mutawakkil.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Caliph threatened by the Order; killed in the Winter Palace theft."
+        }
+      ]
+    }
+  ]
+}

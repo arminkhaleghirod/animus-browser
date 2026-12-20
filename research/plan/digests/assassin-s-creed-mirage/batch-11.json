@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-mirage",
+  "title": "Assassin's Creed: Mirage",
+  "batch": 11,
+  "of": 13,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-mirage/11.md",
+  "pages": [
+    {
+      "title": "Contact the Rebels",
+      "slug": "contact-the-rebels",
+      "path": "research/cache/acwiki/text/co/contact-the-rebels.wiki",
+      "date": "860s",
+      "location": "Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 6368
+    },
+    {
+      "title": "Follow the Fiery Trail",
+      "slug": "follow-the-fiery-trail",
+      "path": "research/cache/acwiki/text/fo/follow-the-fiery-trail.wiki",
+      "date": "860s",
+      "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 11480
+    },
+    {
+      "title": "In Pursuit of Truth",
+      "slug": "in-pursuit-of-truth",
+      "path": "research/cache/acwiki/text/in/in-pursuit-of-truth.wiki",
+      "date": "860s",
+      "location": "Alamut",
+      "source": "Basim ibn Ishaq",
+      "length": 23552
+    },
+    {
+      "title": "Judge and Executioner",
+      "slug": "judge-and-executioner",
+      "path": "research/cache/acwiki/text/ju/judge-and-executioner.wiki",
+      "date": "860s",
+      "location": "Round City, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 12401
+    },
+    {
+      "title": "Like Father, Like Son",
+      "slug": "like-father-like-son",
+      "path": "research/cache/acwiki/text/li/like-father-like-son.wiki",
+      "date": "860s",
+      "location": "Jarjaraya, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 5311
+    }
+  ]
+}

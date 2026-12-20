@@ -1,0 +1,310 @@
+{
+  "id": "shinbakufu",
+  "type": "faction",
+  "wiki_title": "Shinbakufu",
+  "name": "Shinbakufu",
+  "aliases": [
+    "Hyakkishū",
+    "Onryō"
+  ],
+  "tagline": "Sengoku-period organization that schemes to steal Japan's Imperial Regalia and depose Oda Nobunaga",
+  "summary": "The Shinbakufu, whose name means \"the real shogunate\", was an organization of the late Sengoku period. It aimed to steal Japan's three Imperial Regalia and depose Oda Nobunaga. It is the enemy that Fujibayashi Naoe and Yasuke pursue in *Assassin's Creed Shadows*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1573,
+    "end": 1582,
+    "label": "Late Sengoku period"
+  },
+  "facts": {
+    "kind": "order",
+    "founded": {
+      "year": 1573,
+      "circa": true,
+      "label": "c. 1573"
+    },
+    "dissolved": {
+      "year": 1582,
+      "label": "1582"
+    },
+    "leaders": [
+      {
+        "who": "Ashikaga Yoshiaki",
+        "from": 1573
+      }
+    ],
+    "creed": "Steal the three Imperial Regalia and depose Oda Nobunaga to restore the Ashikaga shogunate."
+  },
+  "sections": [
+    {
+      "heading": "Names and aims",
+      "media": [
+        "Assassin's Creed: Shadows",
+        "Echoes of History"
+      ],
+      "body": "The name Shinbakufu is written with the characters for \"real\" and \"shogunate\". The organization was also called the Hyakkishū, \"crowd of one hundred demons\", and [[Fujibayashi Naoe]] calls it the Onryō, the vengeful ghosts. It operated in [[Japan]] in the late [[Sengoku period]] with two main aims: to steal the three [[Imperial Regalia of Japan]] and to depose [[Oda Nobunaga]].\n\nIts founding followed the collapse of the [[Ashikaga shogunate]] after the [[Ōnin War]]. ||@Assassin's Creed: Shadows: [[Ashikaga Yoshiaki]], the shogun who wanted his family's old power back, tried to overthrow his benefactor Nobunaga in 1573. Nobunaga marched on [[Kyoto]] and expelled him. With that plan failed, Yoshiaki founded the Shinbakufu and led it.||"
+    },
+    {
+      "heading": "The regalia and the Templars",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "||Yoshiaki sold information about the regalia to the [[Portuguese Rite of the Templar Order|Portuguese Templars]], who wanted the artifacts for their own purposes, and meant to hold the regalia as insurance in exchange for money and power to fund his plans.||\n\nThe [[Japanese Brotherhood of Assassins|Kakushiba ikki]], an Assassin branch in [[Iga]], stood against the organization. Emperor [[Tomohito|Go-Nara]] had charged it with protecting the regalia. ||The Shinbakufu stole two of the regalia and devastated the Kakushiba ikki. During the [[Tenshō Iga War]] it came back to Iga for the third.||"
+    },
+    {
+      "heading": "Naoe, Yasuke and the end of the organization",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "||Back in Iga the Shinbakufu met renewed opposition from the Iga kunoichi Fujibayashi Naoe and the samurai [[Yasuke]], who formed a league against it. In 1582 Naoe and Yasuke hunted down most of the members and their Templar backers, which ended the organization's brief hold over Japan.||\n\nIts members are known by epithets such as The Horseman, The Ox, The Fool and The Two-Faced. ||Its circle included [[Akechi Mitsuhide]], [[Oichi]], who defected, and several people it used without their knowledge, among them Naoe, Yasuke, [[Hattori Hanzō]] and [[Hosokawa Tama]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1573,
+      "label": "1573",
+      "text": "Ashikaga Yoshiaki tries to overthrow Oda Nobunaga. Nobunaga marches on Kyoto and expels him.",
+      "media": [
+        "Assassin's Creed: Shadows",
+        "Echoes of History"
+      ],
+      "place": "Kyoto",
+      "refs": [
+        "Ashikaga Yoshiaki",
+        "Oda Nobunaga"
+      ]
+    },
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Naoe and Yasuke hunt down most of the Shinbakufu and its Templar backers.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Fujibayashi Naoe",
+        "Yasuke"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ashikaga Yoshiaki",
+      "kind": "created-by",
+      "label": "founder and leader",
+      "note": "Known within the group as The Horseman and The Tatsu.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Ashikaga Yoshiaki",
+      "kind": "commanded-by",
+      "label": "leader",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows",
+      "from": 1573
+    },
+    {
+      "to": "Akechi Kagemitsu",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Member known as The Naginata.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Akechi Mitsuhide",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Member known as The Two-Faced.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Bessho Harumasa",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Member known as The Ox.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Ido Yoshihiro",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Member known as The Onryo Samurai.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Ise Sadaoki",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Member known as The Fool.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Hara Joken",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Member known as The Wise.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Oichi",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Member known as The Mourner and The Wheel. Later defected.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Takeda Motoaki",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Member known as The Fox and The Performer.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Ukita Naoie",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Member known as The Noble.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Wada Koretake",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Member known as The Wounded.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Yaita Wakasa",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Member known as The Golden Teppo.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Oda Nobunaga",
+      "kind": "enemy-of",
+      "label": "target",
+      "note": "Deposing him was one of its two main aims."
+    },
+    {
+      "to": "Japanese Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "Kakushiba ikki",
+      "note": "The Iga Assassin branch guarding the Imperial Regalia."
+    },
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "enemy-of",
+      "label": "hunter",
+      "note": "She and Yasuke formed a league against it, after it had used her unwittingly.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Yasuke",
+      "kind": "enemy-of",
+      "label": "hunter",
+      "note": "He and Naoe hunted most of its members down in 1582, after it had used him unwittingly.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Hattori Hanzō",
+      "kind": "ally-of",
+      "label": "unwitting ally",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Hosokawa Tama",
+      "kind": "ally-of",
+      "label": "unwitting ally",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Portuguese Rite of the Templar Order",
+      "kind": "ally-of",
+      "label": "buyer of its information",
+      "note": "Yoshiaki sold them information on the Imperial Regalia.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Templars",
+      "kind": "ally-of",
+      "label": "benefactors",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Nuno Caro",
+      "kind": "ally-of",
+      "label": "Templar ally",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Duarte de Melo",
+      "kind": "ally-of",
+      "label": "Templar ally",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Godai Shinobi",
+      "kind": "ally-of",
+      "label": "ally",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "The Hunters of Kyonyo",
+      "kind": "ally-of",
+      "label": "ally",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Kurai Eikyou",
+      "kind": "ally-of",
+      "label": "ally",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Japan",
+      "kind": "based-in",
+      "label": "country of operation"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "antagonist",
+      "note": "Ashikaga Yoshiaki's organization, which Naoe and Yasuke fight."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Shinbakufu",
+      "url": "https://assassinscreed.fandom.com/wiki/Shinbakufu",
+      "site": "acwiki"
+    }
+  ]
+}

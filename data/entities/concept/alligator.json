@@ -1,0 +1,109 @@
+{
+  "id": "alligator",
+  "type": "concept",
+  "wiki_title": "Alligator",
+  "name": "Alligator",
+  "aliases": [
+    "Alligators"
+  ],
+  "tagline": "Territorial reptiles of the Louisiana Bayou and China, hunted for meat and collected as eggs",
+  "summary": "Alligators are reptiles native to the lower United States and to China, and belong to the same group of reptiles as crocodiles. American alligators live throughout the Louisiana Bayou and turn aggressive when they feel threatened. Characters in several releases hunt them, gather their eggs or keep them stuffed.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1725,
+    "end": 1776,
+    "label": "18th century"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The animal",
+      "body": "Alligators are reptiles from the lower regions of the [[United States]] and from [[China]], and are close relatives of the [[crocodile]]. The American alligator is found across the [[Louisiana Bayou]]. It is very territorial and becomes aggressive when threatened. Its meat can be eaten as an exotic food.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "Alligators in the stories",
+      "body": "In 1725 [[Edward Kenway]] and [[John Young]] took shelter in [[Zhang's village]]. In thanks, Edward hunted two alligators in the nearby swamp to feed the villagers.\n\nLater in the 18th century [[Aveline de Grandpré]] collected American [[alligator eggs]] scattered through the Bayou. In 1776, while exploring the abandoned [[Edinburgh Castle]], [[Ratonhnhaké:ton]] came across [[Lewis Hutchinson]]'s collection of taxidermied alligators.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple",
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed III"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Edward Kenway hunts two alligators in the swamp near Zhang's village to feed the villagers who sheltered him and John Young.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Zhang's village",
+      "refs": [
+        "Edward Kenway",
+        "John Young",
+        "Zhang's village"
+      ]
+    },
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "Ratonhnhaké:ton sees Lewis Hutchinson's taxidermied alligators while exploring the abandoned Edinburgh Castle.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Edinburgh Castle",
+      "refs": [
+        "Ratonhnhaké:ton",
+        "Lewis Hutchinson",
+        "Edinburgh Castle"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Louisiana Bayou",
+      "kind": "lived-in",
+      "label": "home of the American alligator"
+    },
+    {
+      "to": "Lewis Hutchinson",
+      "kind": "owned-by",
+      "label": "collector of stuffed specimens"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "minor",
+      "note": "Bayou predators; Aveline gathers their eggs."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "minor",
+      "note": "Edward Kenway hunts two for a village feast."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "cameo",
+      "note": "Stuffed specimens in Hutchinson's castle."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Alligator",
+      "url": "https://assassinscreed.fandom.com/wiki/Alligator",
+      "site": "acwiki"
+    },
+    {
+      "title": "Alligator",
+      "url": "https://en.wikipedia.org/wiki/Alligator",
+      "site": "wikipedia"
+    }
+  ]
+}

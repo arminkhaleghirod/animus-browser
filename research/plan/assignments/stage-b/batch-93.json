@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 93,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "arctic-temple",
+      "title": "Arctic Temple",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ar/arctic-temple.wiki",
+      "source_chars": 2144,
+      "wikipedia": null,
+      "output": "data/entities/location/arctic-temple.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Arctic Precursor temple where Liam dies and the Piece is destroyed."
+        }
+      ]
+    },
+    {
+      "id": "principe",
+      "title": "Príncipe",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pr/principe.wiki",
+      "source_chars": 2079,
+      "wikipedia": null,
+      "output": "data/entities/location/principe.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Portuguese island where Roberts is found"
+        }
+      ]
+    },
+    {
+      "id": "cappadocia",
+      "title": "Cappadocia",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ca/cappadocia.wiki",
+      "source_chars": 1972,
+      "wikipedia": null,
+      "output": "data/entities/location/cappadocia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Region of Derinkuyu and Ezio's Cappadocia arc"
+        }
+      ]
+    },
+    {
+      "id": "lambeth",
+      "title": "Lambeth",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/la/lambeth.wiki",
+      "source_chars": 1836,
+      "wikipedia": null,
+      "output": "data/entities/location/lambeth.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Borough hit by counterfeit tonics; Lambeth Asylum base"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 50,
+  "of": 61,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-odyssey/50.md",
+  "pages": [
+    {
+      "title": "A Bloody Feast",
+      "slug": "a-bloody-feast",
+      "path": "research/cache/acwiki/text/a-/a-bloody-feast.wiki",
+      "date": "Summer 425 BCE",
+      "location": "Sparta, Lakonia, Greece",
+      "source": "Kassandra",
+      "length": 26262
+    },
+    {
+      "title": "A Complete Education",
+      "slug": "a-complete-education",
+      "path": "research/cache/acwiki/text/a-/a-complete-education.wiki",
+      "date": "c. 422 BCE",
+      "location": "Atlantis",
+      "source": "Kassandra",
+      "length": 1821
+    },
+    {
+      "title": "A Growing Perception",
+      "slug": "a-growing-perception",
+      "path": "research/cache/acwiki/text/a-/a-growing-perception.wiki",
+      "date": "c. 422 BCE",
+      "location": "Minos' Faith, Elysium Asphodel Fields, Elysium Pheraia's Retreat, Elysium",
+      "source": "Kassandra",
+      "length": 1868
+    },
+    {
+      "title": "A Heart for a Head",
+      "slug": "a-heart-for-a-head",
+      "path": "research/cache/acwiki/text/a-/a-heart-for-a-head.wiki",
+      "date": "430 BCE",
+      "location": "Argolis, Greece",
+      "source": "Kassandra",
+      "length": 5323
+    },
+    {
+      "title": "A Herald of Murder",
+      "slug": "a-herald-of-murder",
+      "path": "research/cache/acwiki/text/a-/a-herald-of-murder.wiki",
+      "date": "430 BCE",
+      "location": "Argolis, Greece",
+      "source": "Kassandra",
+      "length": 9212
+    },
+    {
+      "title": "A Venomous Encounter",
+      "slug": "a-venomous-encounter",
+      "path": "research/cache/acwiki/text/a-/a-venomous-encounter.wiki",
+      "date": "May 431 BCE",
+      "location": "Athens, Attika, Greece",
+      "source": "Kassandra",
+      "length": 9033
+    }
+  ]
+}

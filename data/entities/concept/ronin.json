@@ -1,0 +1,67 @@
+{
+  "id": "ronin",
+  "type": "concept",
+  "wiki_title": "Rōnin",
+  "name": "Rōnin",
+  "aliases": [],
+  "tagline": "Masterless samurai of feudal Japan",
+  "summary": "Rōnin (浪人) is the Japanese term for a samurai with no lord to serve. In *Assassin's Creed: Shadows* they appear as lordless enemy fighters who wander the roads of Sengoku-period Japan.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1185,
+    "end": 1868,
+    "label": "Feudal Japan"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Masterless samurai",
+      "body": "The word means \"wandering man\" and was used in feudal [[Japan]] (1185 to 1868) for a [[samurai]] who had no lord. Most men became rōnin after their master was killed. Others left service by choice.\n\n||@Assassin's Creed: Shadows: [[Yasuke]] became a rōnin when his lord, [[Oda Nobunaga]], died.|| [[Ibuki]] chose to be a rōnin.\n\nDuring the [[Sengoku period]] many rōnin roamed the land, and some attacked anyone they judged a worthy opponent. In *Assassin's Creed: Shadows* they are enemy fighters on the open-world roads, lightly armored and carrying sought-after loot.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Samurai",
+      "kind": "part-of",
+      "label": "samurai",
+      "note": "A rōnin is a samurai who has no lord."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Ming Storm",
+      "role": "minor",
+      "note": "Non-canon release."
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "supporting",
+      "note": "Lordless samurai who appear as enemy fighters on the roads."
+    },
+    {
+      "media": "Assassin's Creed: Shadows – Tales of Iga",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Rōnin",
+      "url": "https://assassinscreed.fandom.com/wiki/R%C5%8Dnin",
+      "site": "acwiki"
+    }
+  ]
+}

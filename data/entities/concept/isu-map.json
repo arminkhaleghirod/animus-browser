@@ -1,0 +1,306 @@
+{
+  "id": "isu-map",
+  "type": "concept",
+  "wiki_title": "Isu map",
+  "name": "Isu map",
+  "aliases": [],
+  "tagline": "Holographic and drawn world maps that point to Isu temples and vaults",
+  "summary": "An Isu map is a map projected by a Precursor relic or drawn from Precursor knowledge. Many of them mark the temples and vaults where the Isu left their artifacts, and over the centuries Assassins and Templars used them to find Pieces of Eden.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -422,
+    "end": 2012,
+    "label": "Antiquity to the modern day"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Maps of the ancient world",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Origins",
+        "The Fate of Atlantis: Judgment of Atlantis",
+        "Assassin's Creed Crossover Stories"
+      ],
+      "body": "The earliest maps in the record are from Greece and Egypt. In the simulated city of [[Atlantis]], inside [[Aletheia's simulations|Aletheia's simulation]], [[Kassandra]] met many [[Precursor box]]es that projected maps while she trained with the [[Staff of Hermes Trismegistus]], though she did not grasp what they showed. Around 422 BCE, beneath [[Thera]], she placed four [[Atlantis artifact]]s into their pillars at the [[Gateway to the Lost City]], and the pillars projected a globe while Aletheia spoke. In 420 BCE, in the [[Tomb of Phaiax]] on [[Korfu]], the Staff showed Kassandra a map of vaults holding at least one Isu artifact each. Aletheia gave her the task of finding them and keeping the artifacts from the wrong hands.\n\nIn 47 BCE the [[Siwa Vault]] under the [[Temple of Amun|temple of Amun]] held a projection of the globe. [[Flavius Metellus]] and [[Lucius Septimius]] of the [[Order of the Ancients]] opened it with [[Alexander the Great]]'s Staff of Eden and an Apple taken from [[Apollodorus]], saw the map, and went on to [[Cyrene]] and [[Alexandria]]. [[Bayek]] and [[Amunet|Aya]] arrived soon after, having followed them, and saw it too."
+    },
+    {
+      "heading": "The Apple and Altaïr's Codex",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed II"
+      ],
+      "body": "In September 1191, [[Altaïr Ibn-La'Ahad]] ||@Assassin's Creed: killed his Mentor, [[Al Mualim]], and by doing so set off an [[Apple of Eden 2|Apple of Eden]]|| that projected a holographic map of the world in Mercator projection. The [[Templars]] running [[Abstergo Industries]] saw it again in 2012, when they put [[Desmond Miles]] in the [[Animus]] to record Altaïr's memories.\n\nAltaïr hid a copy in [[Altaïr Ibn-La'Ahad's Codex|his Codex]]. It appears only when all thirty pages are laid in a grid of six by five and viewed with [[Eagle Vision]]. The pages were lost at sea in the 14th century. [[Ezio Auditore da Firenze]] recovered them in the Renaissance, and in 1499 used the map to locate the [[Vatican Vault]] and several other vaults around the world."
+    },
+    {
+      "heading": "Boxes and a manuscript in the 18th and 19th centuries",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Brahman",
+        "Assassin's Creed Chronicles: India"
+      ],
+      "body": "In July 1754 [[Hope Jensen]] and [[Shay Cormac]] helped [[Benjamin Franklin]] pass electricity into a Precursor box. On the third attempt it projected a world map showing several [[Seismic Temple]]s, among them those at [[Port-au-Prince]] and [[Lisbon]]. The process needed perfect storm conditions and much scientific equipment, so the Assassins noted the locations at once. By October 1759 they could repeat the experiment, and the box showed a third temple in the Arctic.\n\nThe [[Voynich manuscript]], written in the [[Isu script]], held a map to the [[Koh-i-Noor]], a Piece of Eden guarded in [[Amritsar]] by the Sikh Maharaja [[Ranjit Singh]]. In June 1839 the Indian Mentor [[Hamid (Amritsar)|Hamid]] sent [[Arbaaz Mir]] to recover it before the British Templars could reach the diamond. In 1841, after stealing the Koh-i-Noor, the Templar [[William Sleeman]] used it with a Precursor box in the [[Tosha Khana]] temple under Ranjit Singh's summer palace. The box projected a map that pointed to a temple at [[Herat]]. ||@Assassin's Creed Chronicles: India: When Arbaaz confronted him, Sleeman's shot missed and disturbed the complex, which was destroyed.||"
+    },
+    {
+      "heading": "Abstergo's collection",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 2012 Abstergo gave Templar agents in the second stage of the [[Animi Training Program]] several maps of Isu sites. They included one drawn by [[Piri Reis]], the Becker-Hagens planetary grid, and a cylindrical equal-area map of possible Isu vaults."
+    }
+  ],
+  "moments": [
+    {
+      "year": -422,
+      "circa": true,
+      "label": "c. 422 BCE",
+      "text": "Kassandra activates the projection at the Gateway to the Lost City beneath Thera, after placing four Atlantis artifacts in their pillars.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Thera",
+      "refs": [
+        "Kassandra",
+        "Aletheia"
+      ]
+    },
+    {
+      "year": -420,
+      "label": "420 BCE",
+      "text": "In the Tomb of Phaiax on Korfu, Aletheia triggers the Staff of Hermes Trismegistus, which displays for Kassandra a map of vaults holding Isu artifacts.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Korfu",
+      "refs": [
+        "Kassandra",
+        "Aletheia"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Flavius Metellus and Lucius Septimius open the Siwa Vault and see its projected globe, and Bayek and Aya see it shortly afterward.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa Vault",
+      "refs": [
+        "Flavius Metellus",
+        "Lucius Septimius",
+        "Bayek",
+        "Amunet"
+      ]
+    },
+    {
+      "year": 1191,
+      "month": 9,
+      "label": "September 1191",
+      "text": "The Apple of Eden projects a world map after Altaïr kills Al Mualim.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Al Mualim"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Ezio Auditore uses the map hidden in Altaïr's Codex to locate the Vatican Vault and other vaults.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Vatican Vault"
+      ]
+    },
+    {
+      "year": 1754,
+      "month": 7,
+      "label": "July 1754",
+      "text": "Hope Jensen and Shay Cormac help Benjamin Franklin power a Precursor box, which reveals temples including those at Port-au-Prince and Lisbon.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Hope Jensen",
+        "Shay Cormac",
+        "Benjamin Franklin"
+      ]
+    },
+    {
+      "year": 1759,
+      "month": 10,
+      "label": "October 1759",
+      "text": "The Assassins repeat Franklin's experiment and the box shows a third temple in the Arctic.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Arctic Temple"
+      ]
+    },
+    {
+      "year": 1839,
+      "month": 6,
+      "label": "June 1839",
+      "text": "Hamid sends Arbaaz Mir to recover the Voynich manuscript and its map to the Koh-i-Noor.",
+      "media": [
+        "Assassin's Creed: Brahman"
+      ],
+      "place": "Amritsar",
+      "refs": [
+        "Hamid (Amritsar)",
+        "Arbaaz Mir",
+        "Voynich manuscript"
+      ]
+    },
+    {
+      "year": 1841,
+      "label": "1841",
+      "text": "William Sleeman uses the Koh-i-Noor with a Precursor box in the Tosha Khana temple and learns of a temple at Herat.",
+      "media": [
+        "Assassin's Creed Chronicles: India"
+      ],
+      "place": "Amritsar",
+      "refs": [
+        "William Sleeman",
+        "Herat Temple"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Abstergo hands out Isu maps to agents in the Animi Training Program, and watches Altaïr's map through Desmond's Animus session.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Abstergo Industries",
+        "Piri Reis"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Apple of Eden 2",
+      "kind": "created-by",
+      "label": "Apple of Eden",
+      "note": "The Apple projected the first map seen in the series."
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "created-by",
+      "label": "hid a copy in his Codex",
+      "note": "He placed a projection of the globe in the pages of his Codex."
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad's Codex",
+      "kind": "located-in",
+      "label": "Codex map"
+    },
+    {
+      "to": "Siwa Vault",
+      "kind": "located-in",
+      "label": "Siwa projection"
+    },
+    {
+      "to": "Gateway to the Lost City",
+      "kind": "located-in",
+      "label": "Atlantis projection"
+    },
+    {
+      "to": "Staff of Hermes Trismegistus",
+      "kind": "created-by",
+      "label": "projecting staff",
+      "note": "It displayed a map of the globe for Kassandra."
+    },
+    {
+      "to": "Precursor box",
+      "kind": "created-by",
+      "label": "projecting boxes",
+      "note": "Boxes projected maps when powered up."
+    },
+    {
+      "to": "Voynich manuscript",
+      "kind": "located-in",
+      "label": "Koh-i-Noor map"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "major",
+      "note": "The Apple projects the map in Masyaf, and Abstergo sees it in 2012."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "major",
+      "note": "The map in Altaïr's Codex reveals vault locations."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "minor",
+      "note": "Abstergo files list Isu maps given to Templar trainees."
+    },
+    {
+      "media": "Assassin's Creed: Brahman",
+      "role": "major",
+      "note": "The Voynich manuscript holds a map to the Koh-i-Noor."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "major",
+      "note": "Franklin's experiment makes a Precursor box project a map."
+    },
+    {
+      "media": "Assassin's Creed Chronicles: India",
+      "role": "major",
+      "note": "Sleeman reveals a map in Tosha Khana."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "major",
+      "note": "The Siwa Vault holds a globe projection."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Atlantis boxes, the Gateway and the Staff of Hermes Trismegistus project maps."
+    },
+    {
+      "media": "The Fate of Atlantis: Judgment of Atlantis",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed Crossover Stories",
+      "role": "major",
+      "note": "The Staff of Hermes Trismegistus shows a map in A Message Delivered."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned",
+      "note": "Appears in Story Drops."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Isu map",
+      "url": "https://assassinscreed.fandom.com/wiki/Isu_map",
+      "site": "acwiki"
+    }
+  ]
+}

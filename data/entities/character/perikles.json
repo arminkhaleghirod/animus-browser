@@ -1,0 +1,234 @@
+{
+  "id": "perikles",
+  "type": "character",
+  "wiki_title": "Perikles",
+  "name": "Perikles",
+  "aliases": [
+    "Pericles"
+  ],
+  "tagline": "Athenian politician and general who led the city into the Peloponnesian War",
+  "summary": "Perikles was the leading statesman of Athens during its Golden Age and the first years of the war with Sparta. His policy of waiting behind the city walls made him unpopular with a frightened public. In *Assassin's Creed: Odyssey* he sets the misthios Kassandra a series of errands before he will admit her to his circle.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -495,
+    "end": -429,
+    "label": "Classical Athens"
+  },
+  "facts": {
+    "born": {
+      "year": -495,
+      "circa": true,
+      "label": "c. 495 BCE",
+      "place": "Athens"
+    },
+    "died": {
+      "year": -429,
+      "circa": true,
+      "label": "c. 429 BCE",
+      "place": "Athens"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Athenian",
+    "occupations": [
+      "politician",
+      "general"
+    ],
+    "affiliations": [
+      {
+        "group": "Athens",
+        "role": "leader"
+      },
+      {
+        "group": "Periklean Circle"
+      }
+    ],
+    "historical": true,
+    "voice": "Chris Pavlo",
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Holding Athens behind its walls",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Perikles was a Greek politician and general who led [[Athens]] through the [[Peloponnesian War]]'s opening years. He presided over what is now called the Golden Age of Athens, the high point of Athenian democracy and thought, and when war with [[Sparta]] broke out in 431 BCE the defence of the city was his to organise. He kept the army inside the walls and refused battle. Anxious Athenians read his composure as apathy.\n\nBehind the policy was a private motive: he wanted to protect his partner [[Aspasia]], a [[Courtesan|hetaera]], as much as the city itself. His chief opponent was the general [[Kleon]], who argued against the strategy at the [[Pnyx]] and who was ||secretly a [[Sage (Cult of Kosmos)|Sage]] of the [[Cult of Kosmos]]||. The two debated in front of the citizens again and again, each competing for their support.\n\nPerikles also asked his friend, the historian [[Herodotos]], to put a question to the [[Pythia (431 BCE)|Pythia]] at [[Delphi]] about how the war might be ended."
+    },
+    {
+      "heading": "Kassandra and the symposium",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "With the Spartans gathering around Athens, Perikles and Kleon held another debate at the Pnyx. Perikles' speech went badly and the crowd cheered Kleon. Afterwards Herodotos, newly returned, brought the misthios [[Kassandra]] to him. Perikles offered to let her into the symposium he was holding that night if she first helped several of his friends and colleagues.\n\nKassandra aided the sculptor [[Phidias]], saved the politician [[Metiochos]] and arranged for the philosopher [[Anaxagoras]] to be exiled from Athens for his own protection. She then went to the symposium at [[Perikles' Residence]] and met the guests, Aspasia among them. Perikles had left early and was found on the balcony, where Herodotos and Kassandra told him of the Cult of Kosmos and their fear that it would target him and Athens next. He thanked them and said he would increase his security."
+    },
+    {
+      "heading": "Athens in 429 BCE",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "body": "By 429 BCE panic had taken hold of Athens: the war strained tempers, and a deadly [[Plague of Athens|plague]] moved through the streets. Perikles sensed his influence fading, and with his health failing he understood that he would not live long. His chief worry was that Kleon, the more warlike of the two, was best placed to take power afterwards.\n\nAfter a short meeting with Kassandra he went to the [[Parthenon]], where he was attacked and murdered by the Cult's enforcer, [[Alexios|Deimos]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -495,
+      "circa": true,
+      "label": "c. 495 BCE",
+      "text": "Born in Athens.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens"
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "The Peloponnesian War breaks out and Perikles chooses to hold the army inside Athens; he and Kleon debate the policy at the Pnyx.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Peloponnesian War",
+        "Kleon",
+        "Pnyx"
+      ]
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Perikles holds a symposium at his residence, where Herodotos and Kassandra warn him of the Cult of Kosmos.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Perikles' Residence",
+      "refs": [
+        "Herodotos",
+        "Kassandra",
+        "Cult of Kosmos"
+      ]
+    },
+    {
+      "year": -429,
+      "circa": true,
+      "label": "c. 429 BCE",
+      "text": "||Murdered at the Parthenon by Deimos, the Cult of Kosmos's enforcer, as the plague rages in Athens.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Parthenon",
+      "refs": [
+        "Alexios",
+        "Plague of Athens"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Aspasia",
+      "kind": "partner-of",
+      "label": "partner",
+      "note": "Her protection is behind his defensive policy; a companion book calls her his wife."
+    },
+    {
+      "to": "Herodotos",
+      "kind": "friend-of",
+      "label": "friend and historian",
+      "note": "He secretly asked Herodotos to consult the Pythia at Delphi about ending the war."
+    },
+    {
+      "to": "Kleon",
+      "kind": "rival-of",
+      "label": "political opponent",
+      "note": "Their debates at the Pnyx decided the citizens' support for or against the war."
+    },
+    {
+      "to": "Kassandra",
+      "kind": "ally-of",
+      "label": "misthios he sends on errands",
+      "note": "She helps his friends and colleagues in return for admission to his symposium."
+    },
+    {
+      "to": "Periklean Circle",
+      "kind": "member-of",
+      "label": "leading figure"
+    },
+    {
+      "to": "Athens",
+      "kind": "leader-of",
+      "label": "city he led"
+    },
+    {
+      "to": "Athens",
+      "kind": "born-in"
+    },
+    {
+      "to": "Athens",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Peloponnesian War",
+      "kind": "participated-in",
+      "label": "war he led Athens through"
+    },
+    {
+      "to": "Alexios",
+      "kind": "killed-by",
+      "label": "Deimos, enforcer of the Cult of Kosmos",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "First appearance; voiced by Chris Pavlo."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Where's the Assassin?",
+      "role": "cameo",
+      "note": "Non-canonical appearance."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "*The Art of Assassin's Creed: Odyssey* calls Aspasia his wife, where the game and its character page call her his partner."
+    },
+    {
+      "kind": "development",
+      "text": "His pendant shows the owl of Athena, which was stamped on Athenian coins and was also the city's emblem."
+    },
+    {
+      "kind": "history",
+      "text": "||@Assassin's Creed: Odyssey: In real life he died of the Plague of Athens, as did several of his relatives. In the game Deimos murders him.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Perikles",
+      "url": "https://assassinscreed.fandom.com/wiki/Perikles",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "talal",
+  "type": "character",
+  "wiki_title": "Talal",
+  "name": "Talal",
+  "aliases": [],
+  "tagline": "Jerusalem slaver and Levantine Templar who preyed on the city's poor",
+  "summary": "Talal was a slave trader who ran a gang from a warehouse in Jerusalem during the Third Crusade. He was a member of the Levantine Templars and one of the nine men the Assassin Altaïr was sent to remove. He worked with a herald who lured the destitute, and called his captives people he was saving.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1157,
+    "end": 1191,
+    "label": "Third Crusade, Jerusalem"
+  },
+  "facts": {
+    "born": {
+      "year": 1157,
+      "circa": true,
+      "label": "c. 1157"
+    },
+    "died": {
+      "year": 1191,
+      "month": 7,
+      "label": "July 1191",
+      "place": "Jerusalem",
+      "cause": "Hidden Blade",
+      "killer": "Altaïr Ibn-La'Ahad"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Saracen",
+    "occupations": [
+      "slaver",
+      "bandit leader",
+      "archer"
+    ],
+    "affiliations": [
+      {
+        "group": "Levantine Rite of the Templar Order"
+      },
+      {
+        "group": "Saracens",
+        "role": "apparently a former soldier"
+      }
+    ],
+    "historical": false,
+    "voice": "Jake Eberle",
+    "first_appearance": "Assassin's Creed"
+  },
+  "sections": [
+    {
+      "heading": "Slaver of the rich district",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "Talal was born around 1157 and became a slave trader in [[Jerusalem]] during the [[Third Crusade]]. He was apparently a former soldier of the [[Saracens|Saracen]] army. He came back to the city and gathered a gang of men whose loyalty to him was unquestioned, and he was a member of the [[Levantine Rite of the Templar Order|Levantine Templars]]. His business was based in the rich district, in an old warehouse in the north of the city near the barbican. [[Al Mualim]] named him one of the nine men [[Altaïr Ibn-La'Ahad]] was to kill in the [[Hunt for the Nine]].\n\nHis method was deceit. A herald near the city gates promised work, comforts and rewards to the poor and desperate, and those who believed him were locked in the warehouse until they could be sent on to [[Acre]]. Many of them were destined to become subjects of [[Garnier de Naplouse]]'s experiments. The city guards knew what he was doing, but he paid them a tribute to look away and kept to the shadows himself."
+    },
+    {
+      "heading": "Manner and belief",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "Talal was a master archer. He carried a bow and quiver and a sword he used little, and he liked to shoot from high ground. Rumor called him a coward who fled at the first sign of trouble. He defended the abductions by saying that beggars, prostitutes, addicts and lepers were too unfit for even the most menial work to count as slaves, and that he was saving them and preparing them for a journey. Like other Templars he had lost faith in God, and he thought the people he took in had been abandoned too. He was of average height, with a goatee and braided hair, and wore a dark gray tunic with yellow stripes."
+    },
+    {
+      "heading": "The warehouse and the chase",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "Altaïr followed Talal's movements to the warehouse. The doors were barred behind him, and Talal taunted him from the upper floor, claiming that he had arranged the meeting and cleared the way himself. A ceiling hatch opened and let in a ray of light. When Altaïr stepped into it, Talal ordered his men to surround and kill him. Altaïr overcame them, and Talal fled through another hatch. His followers got in Altaïr's way in the streets so that their master could keep running.\n\nTalal kept looking over his shoulder and tried to talk his pursuer out of the kill. ||@Assassin's Creed: The Secret Crusade: He ran into a woman carrying clay jugs and fell, and Altaïr stabbed him with the [[Hidden Blade]] before he could get up.|| ||@Assassin's Creed: As he died he said that Al Mualim was not the only man with plans for the Holy Land, that God had abandoned him and the outcasts he took in, and that he had meant to save them.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1157,
+      "circa": true,
+      "label": "c. 1157",
+      "text": "Talal is born.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 1191,
+      "month": 7,
+      "label": "July 1191",
+      "text": "Altaïr Ibn-La'Ahad kills Talal in Jerusalem after a chase from his warehouse.",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "killed-by",
+      "label": "assassin",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "enemy-of",
+      "label": "target",
+      "note": "Altaïr was sent to kill him as one of the nine."
+    },
+    {
+      "to": "Al Mualim",
+      "kind": "enemy-of",
+      "label": "Mentor who named him a target"
+    },
+    {
+      "to": "Levantine Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Templar rite"
+    },
+    {
+      "to": "Saracens",
+      "kind": "member-of",
+      "label": "former army",
+      "note": "He was apparently a soldier before turning slaver.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Garnier de Naplouse",
+      "kind": "ally-of",
+      "label": "recipient of captives",
+      "certainty": "inferred",
+      "note": "Many of the people Talal held were destined for Garnier's experiments in Acre, though no source says the two met."
+    },
+    {
+      "to": "Hunt for the Nine",
+      "kind": "participated-in",
+      "label": "one of the nine targets"
+    },
+    {
+      "to": "Jerusalem",
+      "kind": "based-in",
+      "label": "base of his slave trade"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "One of the nine targets, in the rich district of Jerusalem."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "minor",
+      "note": "His death is told in the novel."
+    },
+    {
+      "media": "Assassin's Creed (mobile game)",
+      "role": "minor",
+      "note": "Appears as Tallal, a slave master in Templar armor."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Talal was shown in the E3 2007 gameplay trailer, where Altaïr breaks into the slave trader's den and chases him, ||@Assassin's Creed: and kills him||."
+    },
+    {
+      "kind": "continuity",
+      "text": "He was one of four targets who could be stopped by vigilantes while escaping, with Sibrand, Abu'l Nuqoud and Jubair al Hakim. He was one of five targets with personal bodyguards, with Tamir, Abu'l Nuqoud, Majd Addin and Jubair al Hakim, and his guards could still be found in Jerusalem ||@Assassin's Creed: after his death||."
+    },
+    {
+      "kind": "development",
+      "text": "Ṭalāl is an Arabic name meaning admirable or nice."
+    },
+    {
+      "kind": "continuity",
+      "certainty": "disputed",
+      "text": "In the mobile adaptation of *Assassin's Creed* his name is spelled Tallal. He is still a slave master but has no tie to the Saracens and wears the heavy armor of the Knights Templar. ||@Assassin's Creed (mobile game): Altaïr fires a crossbow bolt at a lantern above Tallal and two other Templars, and the lantern falls into a puddle of oil and burns them.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Talal",
+      "url": "https://assassinscreed.fandom.com/wiki/Talal",
+      "site": "acwiki"
+    }
+  ]
+}

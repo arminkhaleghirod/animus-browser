@@ -1,0 +1,339 @@
+{
+  "id": "niccolo-polo",
+  "type": "character",
+  "wiki_title": "Niccolò Polo",
+  "name": "Niccolò Polo",
+  "aliases": [],
+  "tagline": "Venetian merchant and explorer inducted into the Assassins at Masyaf in 1257",
+  "summary": "Niccolò Polo was a Venetian merchant, brother of Maffeo Polo and father of Marco Polo. He and Maffeo set up a trading post in Constantinople, were trained as Assassins by Altaïr Ibn-La'Ahad at Masyaf in 1257, and were charged with founding Assassin guilds in the west. He kept a journal of Altaïr's life, which he titled *The Secret Crusade*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1230,
+    "end": 1294,
+    "label": "Medieval Venice and the Levant"
+  },
+  "facts": {
+    "born": {
+      "year": 1230,
+      "circa": true,
+      "label": "c. 1230",
+      "place": "Venice"
+    },
+    "died": {
+      "year": 1294,
+      "circa": true,
+      "label": "c. 1294",
+      "place": "Venice"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Venetian",
+    "occupations": [
+      "merchant",
+      "explorer",
+      "Assassin",
+      "diarist"
+    ],
+    "affiliations": [
+      {
+        "group": "Levantine Brotherhood of Assassins",
+        "from": 1257
+      },
+      {
+        "group": "Italian Brotherhood of Assassins"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: The Secret Crusade"
+  },
+  "sections": [
+    {
+      "heading": "Merchant brothers of Venice",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "Niccolò and his brother [[Maffeo Polo|Maffeo]] were born in [[Venice]] around 1230. In the 1250s they moved to [[Constantinople]], hoping to profit from the Latin occupation of the city, and set up a trading post there. They also traveled between Constantinople and [[Florence]]. Niccolò's son [[Marco Polo|Marco]] was born in Venice in 1254, and the brothers soon went back east, leaving Marco to grow up with his mother.\n\nIn 1255 they met and befriended [[Darim Ibn-La'Ahad]], a high-ranking Levantine Assassin. Darim invited them to [[Masyaf]], and in 1256 they sailed to [[Acre]], reaching Masyaf around January 1257."
+    },
+    {
+      "heading": "Training under Altaïr",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "At Masyaf the brothers met Darim's father, [[Altaïr Ibn-La'Ahad]], Mentor of the Levantine Assassins. In July 1257 Altaïr and Darim trained them as Assassins, and Niccolò met Altaïr often to hear his life story. He retold it to Maffeo, who had disliked Masyaf at first and was won over to the cause. Niccolò began a journal of these talks and his own, which he later called *The Secret Crusade*.\n\nIn August 1257 the [[Mongol Empire|Mongols]] under [[Hülegü Khan]] attacked Masyaf, after destroying several Assassin fortresses in the [[Levant]] the year before. Niccolò and Maffeo prepared to leave with several of Altaïr's books. On the castle wall Altaïr handed Niccolò his personal [[Altaïr Ibn-La'Ahad's Codex|Codex]] and told the brothers to found [[Assassins Guilds|guilds]] around the world. He then escorted them out, driving off the Mongols with his [[Apple of Eden 2|Apple of Eden]], and at the gate gave Niccolò five [[Memory Seals]] that he had made into [[Masyaf Keys|keys]] to his [[library of Altaïr Ibn-La'Ahad|library]]."
+    },
+    {
+      "heading": "Guilds and the Codex",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed II"
+      ],
+      "body": "||@Assassin's Creed: The Secret Crusade: Two days after leaving Masyaf the brothers were attacked by a Mongol party, who took the Codex and left them barely alive.|| They reached Constantinople some weeks later. Niccolò finished his journal on 1 January 1258, and the two began building an Assassin guild that drew Greeks, Turks, Albanians, Jews, Genoese and Arabs. It was running by 1259. The brothers hid the five Memory Seals in secret locations around Constantinople and scattered Altaïr's books among its landmarks.\n\nIn 1259 they set out for the Mongol Empire. ||@Assassin's Creed: The Secret Crusade: They went to recover the Codex, and after nearly a decade of travel they returned to Venice in 1269 without it.|| Niccolò met Marco again when the boy was about fifteen, trained him as an Assassin, and with Maffeo started a guild in Venice. Two years later the three traveled through [[Asia]]. ||@Assassin's Creed II: Marco won back the Codex from [[Kublai Khan]], and the Polos carried it to Italy in 1294. Niccolò died the same year, aged about 64.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1230,
+      "circa": true,
+      "label": "c. 1230",
+      "text": "Born in Venice.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Venice"
+    },
+    {
+      "year": 1254,
+      "label": "1254",
+      "text": "His son Marco is born in Venice; Niccolò and Maffeo return to Constantinople soon after.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Marco Polo",
+        "Maffeo Polo"
+      ]
+    },
+    {
+      "year": 1255,
+      "label": "1255",
+      "text": "Meets and befriends the Assassin Darim Ibn-La'Ahad, who invites the brothers to Masyaf.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Darim Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1256,
+      "label": "1256",
+      "text": "Sails south to Acre with Maffeo, then continues to Masyaf.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Acre"
+    },
+    {
+      "year": 1257,
+      "month": 1,
+      "circa": true,
+      "label": "c. January 1257",
+      "text": "Arrives at Masyaf.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf"
+    },
+    {
+      "year": 1257,
+      "month": 7,
+      "label": "July 1257",
+      "text": "Altaïr and Darim train Niccolò and Maffeo as Assassins.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Darim Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1257,
+      "month": 8,
+      "label": "August 1257",
+      "text": "As the Mongols attack Masyaf, Altaïr gives Niccolò his Codex and five Memory Seals, and sends the Polos out of the fortress.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad's Codex",
+        "Memory Seals"
+      ]
+    },
+    {
+      "year": 1257,
+      "month": 8,
+      "label": "c. August 1257",
+      "text": "A Mongol party takes the Codex from the brothers two days after they leave Masyaf.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "spoiler": "major",
+      "circa": true
+    },
+    {
+      "year": 1258,
+      "month": 1,
+      "day": 1,
+      "label": "1 January 1258",
+      "text": "Finishes his journal in Constantinople.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Constantinople"
+    },
+    {
+      "year": 1259,
+      "label": "1259",
+      "text": "The Constantinople guild is fully running. The brothers hide the Memory Seals and scatter Altaïr's books around the city, then leave for the Mongol Empire.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Assassins Guilds"
+      ]
+    },
+    {
+      "year": 1269,
+      "label": "1269",
+      "text": "Returns to Venice, trains his son Marco as an Assassin and starts a guild there with Maffeo.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Venice"
+    },
+    {
+      "year": 1271,
+      "circa": true,
+      "label": "c. 1271",
+      "text": "Sets out for Asia with Maffeo and Marco, two years after the return to Venice.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Kublai Khan"
+      ],
+      "certainty": "inferred"
+    },
+    {
+      "year": 1294,
+      "label": "1294",
+      "text": "Returns to Italy with the recovered Codex and dies the same year.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Maffeo Polo",
+      "kind": "sibling-of",
+      "label": "brother",
+      "note": "They traded and served the Brotherhood together."
+    },
+    {
+      "to": "Marco Polo",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Marco Polo",
+      "kind": "mentor-of",
+      "label": "student",
+      "note": "Trained him as an Assassin after returning to Venice in 1269."
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "student-of",
+      "label": "Mentor",
+      "note": "Trained him at Masyaf in 1257 and gave him his Codex."
+    },
+    {
+      "to": "Darim Ibn-La'Ahad",
+      "kind": "friend-of",
+      "label": "friend",
+      "note": "Befriended him in 1255."
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "Brotherhood"
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "Brotherhood"
+    },
+    {
+      "to": "Assassins Guilds",
+      "kind": "founder-of",
+      "label": "guilds in Constantinople and Venice",
+      "note": "Founded with Maffeo."
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad's Codex",
+      "kind": "owner-of",
+      "label": "Codex",
+      "note": "Held it from August 1257."
+    },
+    {
+      "to": "Venice",
+      "kind": "born-in",
+      "label": "birthplace"
+    },
+    {
+      "to": "Constantinople",
+      "kind": "lived-in",
+      "label": "trading post and guild"
+    },
+    {
+      "to": "Masyaf",
+      "kind": "lived-in",
+      "label": "trained there in 1257"
+    },
+    {
+      "to": "Venice",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "major",
+      "note": "First appearance, as the author of the journal."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "supporting",
+      "note": "Seen in flashbacks."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Niccolò Polo",
+      "url": "https://assassinscreed.fandom.com/wiki/Niccol%C3%B2_Polo",
+      "site": "acwiki"
+    }
+  ]
+}

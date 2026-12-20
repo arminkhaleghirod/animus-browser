@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 90,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "charles-gabriel-sivert",
+      "title": "Charles Gabriel Sivert",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ch/charles-gabriel-sivert.wiki",
+      "source_chars": 8406,
+      "wikipedia": null,
+      "output": "data/entities/character/charles-gabriel-sivert.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "antagonist",
+          "note": "Templar who frames Arno for the murder and is assassinated at Notre-Dame."
+        }
+      ]
+    },
+    {
+      "id": "george-davidson",
+      "title": "George Davidson",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ge/george-davidson.wiki",
+      "source_chars": 8229,
+      "wikipedia": null,
+      "output": "data/entities/character/george-davidson.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "supporting",
+          "note": "Escaped slave Aveline helps north, later a Loyalist officer"
+        }
+      ]
+    },
+    {
+      "id": "roi-des-thunes",
+      "title": "Roi des Thunes",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ro/roi-des-thunes.wiki",
+      "source_chars": 8101,
+      "wikipedia": null,
+      "output": "data/entities/character/roi-des-thunes.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "antagonist",
+          "note": "Cour des Miracles crime lord and Sivert's accomplice, killed by Arno."
+        }
+      ]
+    }
+  ]
+}

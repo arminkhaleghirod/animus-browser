@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 149,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "sharqiyah",
+      "title": "Sharqiyah",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sh/sharqiyah.wiki",
+      "source_chars": 916,
+      "wikipedia": null,
+      "output": "data/entities/location/sharqiyah.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Zanj rebel territory with the Great Garrison executions."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "assignment": "stage-b",
+  "batch": 6,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "george-washington",
+      "title": "George Washington",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ge/george-washington.wiki",
+      "source_chars": 47204,
+      "wikipedia": null,
+      "output": "data/entities/character/george-washington.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "major",
+          "note": "Continental commander who orders the tribal removals"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Credited Kenway-saga figure appearing in the colonial campaign."
+        }
+      ]
+    },
+    {
+      "id": "adewale",
+      "title": "Adéwalé",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ad/adewale.wiki",
+      "source_chars": 44909,
+      "wikipedia": null,
+      "output": "data/entities/character/adewale.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "major",
+          "note": "Fellow prisoner turned quartermaster; Freedom Cry's protagonist"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Former Jackdaw quartermaster and Shay's victim; Shay regrets it."
+        }
+      ]
+    },
+    {
+      "id": "sigurd-styrbjornsson",
+      "title": "Sigurd Styrbjornsson",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/si/sigurd-styrbjornsson.wiki",
+      "source_chars": 44605,
+      "wikipedia": null,
+      "output": "data/entities/character/sigurd-styrbjornsson.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "major",
+          "note": "Raven Clan ally and Eivor's closest companion in England."
+        }
+      ]
+    }
+  ]
+}

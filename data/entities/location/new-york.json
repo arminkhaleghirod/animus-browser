@@ -1,0 +1,295 @@
+{
+  "id": "new-york",
+  "type": "location",
+  "wiki_title": "New York",
+  "name": "New York",
+  "aliases": [
+    "State of New York"
+  ],
+  "tagline": "American colony and state where Connor fought in the Revolution and Desmond hid in 2003",
+  "summary": "New York is a state in the northeastern United States and was one of the thirteen colonies that left British rule in the American Revolution. The Kanien'kehá:ka guarded the Grand Temple in its Mohawk valley, and Connor fought there during the war. In the modern day Desmond Miles lived there and the Assassins returned to it in 2012.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1614,
+    "end": 2013,
+    "label": "Colonial New York to the modern day"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "United States",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The Mohawk valley and the Grand Temple",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "New York is a state in the northeast of the [[United States]], bordered by [[New Jersey]] and [[Pennsylvania]] to the south and by [[Connecticut]], [[Massachusetts]] and [[Vermont]] to the east. The Dutch Republic held the territory from 1614 to 1667 and again from 1673 to 1674, Britain from 1664 to 1776. It became the eleventh state of the Union on 26 July 1788.\n\nThe [[Grand Temple]] stood in the state. The [[Kanien'kehá:ka]] guarded it after they settled the valley around the Mohawk River. As the easternmost members of the [[Iroquois]], they had the most contact with European settlers. During the [[French and Indian War]] the river was a strategic route to [[Quebec]] and the area was raided regularly, as happened to the neutral village of [[Kanatahséton]] in 1760."
+    },
+    {
+      "heading": "Boundary lines and Sir William Johnson",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "King [[George III of the United Kingdom|George III]] rewarded the Iroquois who sided with Britain by fixing a boundary line against colonists settling on their land. Five years later the disputes continued, and the Confederacy met Sir [[William Johnson]] to draw a new line. The treaty at Fort Stanwix gave the British even more land than before. The Board of Trade asked Johnson to reconsider, and he refused.\n\n||Six years after the treaty, [[Ratonhnhaké:ton|Connor]] assassinated Johnson at [[Johnson Hall]], where Johnson was threatening the Iroquois chiefs to make them sell their territory.||"
+    },
+    {
+      "heading": "New York City in 1776",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "In 1776 the [[Continental Army]] occupied [[New York City]]. [[Thomas Hickey]] tried to assassinate its commander, [[George Washington]], and Connor stopped him. Washington left but had to return at once to hold the city against the troops of [[William Howe]]. Connor sent his [[Assassin apprentices|recruits]] to help the [[Patriots]] evacuate Long Island. After the defeat at Kip's Bay he raised morale by telling the soldiers what insulting things the British were saying about them, which helped them win the Battle of Harlem Heights. His recruits also silenced soldiers who called for [[Charles Lee]] to take command from Washington. The Patriots were still forced to retreat, and the British held the city for the rest of the war."
+    },
+    {
+      "heading": "From the Great Fire to the Sullivan Expedition",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "In 1777 Connor came to New York to help civilians after the [[Great Fire of New York]] and recruited [[Deborah Carter]], [[Jamie Colley]] and [[Jacob Zenger]] into the Order. They helped [[John Stark]] win the Battle of Bennington by ||@Assassin's Creed III: assassinating the Loyalist leader [[Friedrich Baum]]||. In the same year the Assassin [[Aveline de Grandpré]] of [[New Orleans]] headed north to the New York frontier, where she met Connor while looking for the Templar [[George Davidson|Officer Davidson]]. They found him at a [[Forts|fort]] in the countryside.\n\nIn 1778 Washington ordered an attack on Kanatahséton after Lee had ||@Assassin's Creed III: manipulated its people into joining the British side, which caused a rift between Washington and Connor||. A year later he sent [[John Sullivan]] to lead an expedition against Iroquois troops who were massacring civilians. Sullivan burned forty Iroquois villages, salted the land and left people to burn alive in their cabins. He also attacked the neutral Onondaga, who then sided with the British. The [[Sullivan Expedition]] forced many villages to move, won Washington the name \"Town Destroyer\" and kept the violence between Patriots and natives going. In 1780 Connor reluctantly helped Washington after warning him of a plot to infiltrate [[West Point]]. After the war the area the Kanien'kehá:ka had guarded was settled as [[Turin, New York]]."
+    },
+    {
+      "heading": "The modern day",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In 2003 [[Desmond Miles]], the son of the [[Mentor]] [[William Miles]], escaped from [[South Dakota]] to New York, believing his parents to be conspiracy cranks. He found work as a bartender at [[Bad Weather]]. In 2012 an Assassin cell of William and Desmond Miles, [[Shaun Hastings]] and [[Rebecca Crane]] arrived in the state to look for a way to prevent a catastrophe like the [[Second Disaster]] that destroyed the [[Isu]].\n\nOn 20 November 2013 the hacktivist group [[Erudito]] removed more than $10 million from a New York bank. The money was not moved anywhere and simply disappeared. The case went to Captain [[George Perez]] of Lewis County and was then passed to the [[Federal Bureau of Investigation|FBI]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1614,
+      "label": "1614",
+      "text": "Dutch rule over the territory begins, lasting to 1667 and again from 1673 to 1674.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 1664,
+      "label": "1664",
+      "text": "British rule over the territory begins and lasts until 1776.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "British Empire"
+      ]
+    },
+    {
+      "year": 1760,
+      "label": "1760",
+      "text": "The neutral village of Kanatahséton is raided during the French and Indian War.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Kanatahséton",
+      "refs": [
+        "Kanatahséton",
+        "French and Indian War"
+      ]
+    },
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "The Continental Army occupies New York City. Connor stops Thomas Hickey's attempt on Washington's life, and the Patriots later retreat and lose the city to the British.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "New York City",
+      "refs": [
+        "Connor",
+        "Thomas Hickey",
+        "George Washington",
+        "William Howe"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Connor helps civilians after the Great Fire of New York and recruits Deborah Carter, Jamie Colley and Jacob Zenger.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "New York City",
+      "refs": [
+        "Great Fire of New York",
+        "Deborah Carter",
+        "Jamie Colley",
+        "Jacob Zenger"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Aveline de Grandpré travels north from New Orleans, meets Connor and finds the Templar Officer Davidson at a fort in the countryside.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Aveline de Grandpré",
+        "George Davidson"
+      ]
+    },
+    {
+      "year": 1778,
+      "label": "1778",
+      "text": "Washington orders an attack on Kanatahséton. ||Charles Lee had manipulated its people into siding with the British, and Connor and Washington fall out.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Kanatahséton",
+      "refs": [
+        "Charles Lee",
+        "George Washington"
+      ]
+    },
+    {
+      "year": 1779,
+      "label": "1779",
+      "text": "John Sullivan leads the Sullivan Expedition against the Iroquois and burns forty villages.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Sullivan Expedition",
+        "John Sullivan"
+      ]
+    },
+    {
+      "year": 1780,
+      "label": "1780",
+      "text": "Connor warns Washington of a plot to infiltrate West Point.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "West Point"
+      ]
+    },
+    {
+      "year": 2003,
+      "label": "2003",
+      "text": "Desmond Miles escapes from South Dakota to New York and works as a bartender at Bad Weather.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Bad Weather"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "William and Desmond Miles, Shaun Hastings and Rebecca Crane arrive in New York to look for a way to prevent a new catastrophe.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "William Miles",
+        "Desmond Miles",
+        "Shaun Hastings",
+        "Rebecca Crane"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "day": 20,
+      "label": "20 November 2013",
+      "text": "Erudito removes more than $10 million from a New York bank. The case goes to Captain George Perez of Lewis County, then to the FBI.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Erudito",
+        "George Perez"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "United States",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "American Revolution",
+      "kind": "participated-in",
+      "label": "one of the thirteen colonies"
+    },
+    {
+      "to": "Sullivan Expedition",
+      "kind": "participated-in",
+      "label": "1779 campaign against the Iroquois"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "main-setting",
+      "note": "Connor operates in New York City and the Mohawk valley, and the modern-day Assassins arrive there in 2012."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "An Abstergo data entry reports the Erudito bank theft of 20 November 2013."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "setting",
+      "note": "Aveline travels to the New York frontier in 1777 to find Officer Davidson."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed (film)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Locus",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "[[Albany]] was the site of the [[Albany Congress]], which [[Benjamin Franklin]] discussed with [[Haytham Kenway]].",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "New York",
+      "url": "https://assassinscreed.fandom.com/wiki/New_York",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Rogue",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin%27s_Creed:_Rogue",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Last Descendants",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin%27s_Creed:_Last_Descendants",
+      "site": "acwiki"
+    }
+  ]
+}

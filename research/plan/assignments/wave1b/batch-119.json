@@ -1,0 +1,91 @@
+{
+  "assignment": "wave1b",
+  "batch": 119,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "parisian-brotherhood-of-assassins",
+      "title": "Parisian Brotherhood of Assassins",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pa/parisian-brotherhood-of-assassins.wiki",
+      "source_chars": 74493,
+      "wikipedia": null,
+      "output": "data/entities/faction/parisian-brotherhood-of-assassins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "French Assassins guarding the Precursor box."
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "The Paris cell Arno is inducted into."
+        }
+      ]
+    },
+    {
+      "id": "levantine-brotherhood-of-assassins",
+      "title": "Levantine Brotherhood of Assassins",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/le/levantine-brotherhood-of-assassins.wiki",
+      "source_chars": 39710,
+      "wikipedia": null,
+      "output": "data/entities/faction/levantine-brotherhood-of-assassins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Regional Assassin branch that Altaïr serves in the Holy Land"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Altaïr's Assassin brotherhood in Masyaf"
+        }
+      ]
+    },
+    {
+      "id": "japanese-rite-of-the-templar-order",
+      "title": "Japanese Rite of the Templar Order",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ja/japanese-rite-of-the-templar-order.wiki",
+      "source_chars": 38919,
+      "wikipedia": null,
+      "output": "data/entities/faction/japanese-rite-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Japanese Templars who oppose the rebuilt Brotherhood."
+        }
+      ]
+    },
+    {
+      "id": "assassin-council",
+      "title": "Assassin Council",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-council.wiki",
+      "source_chars": 15019,
+      "wikipedia": null,
+      "output": "data/entities/faction/assassin-council.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Governing council that gives Arno his targets."
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Crawley council that orders the twins to stay put"
+        }
+      ]
+    }
+  ]
+}

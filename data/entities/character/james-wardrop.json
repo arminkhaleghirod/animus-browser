@@ -1,0 +1,283 @@
+{
+  "id": "james-wardrop",
+  "type": "character",
+  "wiki_title": "James Wardrop",
+  "name": "James Wardrop",
+  "aliases": [],
+  "tagline": "Colonial merchant and Templar who guarded the Voynich manuscript",
+  "summary": "James Wardrop was born around 1705 into a Templar family in British America and joined the Templar Order in 1720. A merchant and official, he built the Order's land holdings and trade network in the colonies and was given the Voynich manuscript to decipher. He appears in *Assassin's Creed: Rogue* as an opponent of Shay Cormac.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1705,
+    "end": 1754,
+    "label": "Colonial British America"
+  },
+  "facts": {
+    "born": {
+      "year": 1705,
+      "circa": true,
+      "label": "c. 1705",
+      "place": "British America"
+    },
+    "died": {
+      "year": 1754,
+      "month": 7,
+      "label": "July 1754",
+      "place": "Albany",
+      "cause": "assassination",
+      "killer": "Shay Cormac"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "British American",
+    "occupations": [
+      "merchant",
+      "politician",
+      "Templar"
+    ],
+    "affiliations": [
+      {
+        "group": "Templars",
+        "role": "British Rite member, later de facto leader in the colonies",
+        "from": 1720,
+        "to": 1754
+      },
+      {
+        "group": "British Army"
+      }
+    ],
+    "voice": "Vincent Hoss-Desmarais",
+    "first_appearance": "Assassin's Creed: Rogue"
+  },
+  "sections": [
+    {
+      "heading": "A Templar family and the land trade",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "James Wardrop was born around 1705 in the British American colonies, into a Templar family, and followed his father into the [[Templars|Templar Order]] in 1720. His task was to gather land and money, slowly laying the foundation for the [[American Rite of the Templar Order|Colonial Rite]]. In 1744 he began building a trade network for the Order that ran from the colonies to the [[Caribbean|West Indies]], and by 1750 he was working with [[Christopher Gist]] to acquire North American land.\n\nThe Assassin [[Kesegowaase]] said the land deals drove many native tribes off their ancestral territory, and that the Brotherhood held proof Wardrop was behind numerous massacres. Another Assassin, [[Liam O'Brien]], described him as a ruthless bureaucrat who had lawmakers rewrite the rules whenever the law stood in his way. Wardrop wanted the young colonies to stay loyal to the [[British Empire]], and he used his official position to make profit for himself. Gist remarked that he could not hold his liquor and that he got on badly with fellow Templar [[Jack Weeks]]."
+    },
+    {
+      "heading": "The manuscript at Mount Vernon",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "During the [[1751 Port-au-Prince earthquake]], [[Lawrence Washington]], [[Master Templar]] of the Northern Colonies, took a [[Precursor boxes|Precursor box]] and the [[Voynich manuscript]], a [[Isu|First Civilization]] artifact, from the Assassin [[Mentor]] [[François Mackandal]]. The box was entrusted to [[Samuel Smith]], while Wardrop was set to work interpreting the manuscript's language.\n\nIn July 1752 Wardrop, Smith and Weeks met Washington at his home at [[Mount Vernon]]. Washington was dying, and the Templars promised to keep his brother [[George Washington|George]] out of the Order's business. Wardrop reported that he was close to understanding the manuscript. ||As the three left, the Assassin [[Shay Cormac]] killed Washington, and with Shay occupied by that, Wardrop, Smith and Weeks escaped.||"
+    },
+    {
+      "heading": "Albany, July 1754",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "||Wardrop became the de facto leader of the Templars in the colonies after Washington's death.|| In July 1754 he was in [[Albany]] for the [[Albany Congress]]. ||Smith had been killed and the box taken from him||, so Wardrop, afraid for his own life, stayed at [[Fort Frederick]] and gave orders to the garrison.\n\nHis fellow Templar [[William Johnson]] meant to hand the box and manuscript to the scientist [[Benjamin Franklin]] for experiments. Wardrop refused, judging the risk too great, and sent a captain to say so. Johnson, enraged, sent the captain back with a demand that Wardrop surrender the manuscript.\n\n||Shay, who was at the Congress, killed the captain, slipped into Fort Frederick and assassinated Wardrop. Shay took the manuscript, and Wardrop argued that only the Templars held the colonies together as they drifted into the [[Seven Years' War]] with [[France]]. Unmoved, he left Wardrop to die. Cowardly as he was, Wardrop still handled a sword and pistol with some skill against Shay.||"
+    },
+    {
+      "heading": "The list of British Templars",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 2015 the Templar [[Isabelle Ardant]] kept a list of known British Templars with Wardrop's name on it. The Assassins [[Rebecca Crane]] and [[Shaun Hastings]] found it when they infiltrated her office to plant a bug."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1705,
+      "circa": true,
+      "label": "c. 1705",
+      "text": "Wardrop is born into a Templar family in British America.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "British America"
+    },
+    {
+      "year": 1720,
+      "label": "1720",
+      "text": "Following his father, Wardrop is inducted into the Templar Order.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Templars"
+      ]
+    },
+    {
+      "year": 1744,
+      "label": "1744",
+      "text": "He starts building a trade network for the Order from the American colonies to the West Indies.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Caribbean"
+      ]
+    },
+    {
+      "year": 1750,
+      "label": "1750",
+      "text": "He works with Christopher Gist to acquire North American land for the Order.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Christopher Gist"
+      ]
+    },
+    {
+      "year": 1751,
+      "label": "1751",
+      "text": "After the Port-au-Prince earthquake, Lawrence Washington takes the Precursor box and the Voynich manuscript from François Mackandal; Wardrop is given the manuscript to interpret.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "1751 Port-au-Prince earthquake",
+        "Lawrence Washington",
+        "Voynich manuscript"
+      ]
+    },
+    {
+      "year": 1752,
+      "month": 7,
+      "label": "July 1752",
+      "text": "Wardrop, Smith and Weeks meet Lawrence Washington at Mount Vernon and Wardrop reports he is close to reading the manuscript.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Mount Vernon",
+      "refs": [
+        "Samuel Smith",
+        "Jack Weeks"
+      ]
+    },
+    {
+      "year": 1754,
+      "month": 7,
+      "label": "July 1754",
+      "text": "Wardrop is in Albany during the Albany Congress and refuses William Johnson's plan to hand the manuscript to Benjamin Franklin.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Albany",
+      "refs": [
+        "Albany Congress",
+        "William Johnson",
+        "Benjamin Franklin"
+      ]
+    },
+    {
+      "year": 1754,
+      "month": 7,
+      "label": "July 1754",
+      "text": "||Shay Cormac assassinates Wardrop at Fort Frederick and takes the manuscript.||",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Fort Frederick",
+      "refs": [
+        "Shay Cormac"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2015,
+      "label": "2015",
+      "text": "Isabelle Ardant's list of known British Templars, including Wardrop, is found by Rebecca Crane and Shaun Hastings.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Isabelle Ardant"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Templars",
+      "kind": "member-of",
+      "label": "Templar, British Rite",
+      "note": "Inducted in 1720."
+    },
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "British Rite"
+    },
+    {
+      "to": "Christopher Gist",
+      "kind": "ally-of",
+      "label": "land partner",
+      "note": "They acquired North American land for the Order from 1750."
+    },
+    {
+      "to": "Jack Weeks",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "Gist said the two got on badly."
+    },
+    {
+      "to": "Samuel Smith",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "Smith held the Precursor box while Wardrop worked on the manuscript."
+    },
+    {
+      "to": "Lawrence Washington",
+      "kind": "ally-of",
+      "label": "Master Templar",
+      "note": "Washington took the manuscript from Mackandal and gave it to Wardrop to interpret."
+    },
+    {
+      "to": "William Johnson",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "Johnson demanded the manuscript at the Albany Congress."
+    },
+    {
+      "to": "Voynich manuscript",
+      "kind": "owner-of",
+      "label": "custodian"
+    },
+    {
+      "to": "Albany Congress",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "enemy-of",
+      "label": "Assassin opponent"
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned",
+      "note": "His name is on Isabelle Ardant's list of British Templars."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Wardrop was created for Assassin's Creed: Rogue (2014), where he is played by Canadian actor Vincent Hoss-Desmarais.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "James Wardrop",
+      "url": "https://assassinscreed.fandom.com/wiki/James_Wardrop",
+      "site": "acwiki"
+    }
+  ]
+}

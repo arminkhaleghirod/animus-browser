@@ -1,0 +1,233 @@
+{
+  "id": "frederic-rouille",
+  "type": "character",
+  "wiki_title": "Frédéric Rouille",
+  "name": "Frédéric Rouille",
+  "aliases": [],
+  "tagline": "Revolutionary army captain and Templar of the Parisian Rite",
+  "summary": "Frédéric Rouille was the son of a poor cobbler who rose to captain in the French Revolution's National Guard. Recruited by Grand Master François-Thomas Germain, he used his men and his talent for torture in the Templars' service. He is an antagonist of *Assassin's Creed: Unity*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1789,
+    "end": 1792,
+    "label": "French Revolution"
+  },
+  "facts": {
+    "died": {
+      "year": 1792,
+      "month": 9,
+      "day": 2,
+      "label": "2 September 1792",
+      "place": "Grand Châtelet",
+      "cause": "assassination",
+      "killer": "Arno Dorian"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "army captain",
+      "Templar",
+      "torturer"
+    ],
+    "affiliations": [
+      {
+        "group": "French Army",
+        "role": "Régiment des Gardes françaises, then captain in the National Guard",
+        "from": 1789,
+        "to": 1792
+      },
+      {
+        "group": "Parisian Rite of the Templar Order",
+        "from": 1789,
+        "to": 1792
+      },
+      {
+        "group": "Jacobins"
+      }
+    ],
+    "voice": "James Loye",
+    "first_appearance": "Assassin's Creed: Unity"
+  },
+  "sections": [
+    {
+      "heading": "A cobbler's son joins the Gardes Françaises",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Rouille was the son of a poor [[France|French]] cobbler. He left no writings and was probably illiterate. In 1789 he joined the Régiment des Gardes françaises, where his origins shut him out of the aristocratic officer corps. When the Revolution broke out he became a fervent believer in its ideals.\n\nIn June 1789 he was at the royal session where [[Honoré Gabriel Riqueti, comte de Mirabeau|Mirabeau]] answered the Tennis Court Oath. Rouille admired Mirabeau's determination and tried to shake his hand, but was brushed aside. There he met [[François-Thomas Germain]], who invited him into a radical wing of the [[Templars]], and Rouille agreed. Like most of the Gardes Françaises he later joined the [[National Guard (France)|National Guard]], where his birth held him back less, and he rose to captain.\n\nHis admiration for public speakers gave way to revolutionary fervor. He grew violent and cruel, and took pleasure in killing anyone he judged an enemy of the Revolution."
+    },
+    {
+      "heading": "Captain of the Templar cause",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "On 31 March 1791 Rouille went to the [[Hôtel de Beauvais]] for a Templar meeting. Shortly before it began he tortured a prisoner in a separate room and, when the man had talked, threw him out of a window. [[Aloys la Touche]] then called him in, and he told Germain that [[Louis XVI of France|Louis XVI]] was secretly plotting against the Revolution. Rouille wanted the king simply murdered, but Germain preferred that Louis die a condemned man in a public execution.\n\nThey also discussed [[Élise de la Serre]], who was rallying the Templars' conservative faction. Germain told him she would be dealt with soon. Germain had met the Assassin [[Arno Dorian]] that same day, so Rouille promised to tighten security around him.\n\nOn 10 August 1792 Rouille and Antoine Joseph Santerre led thousands of armed extremists in the [[10 August|storming]] of the [[Tuileries Palace]]. Rouille's task was to seize the king and the letters he had exchanged with Mirabeau, which could let the Order expose and purge the [[Assassins]]' agents across France. Louis and his family had already left, and when Rouille reached the king's office his men searched in vain, because Arno had destroyed the letters moments earlier. [[Napoleon Bonaparte]] later tried to have Rouille posted to a remote garrison, but Templar influence kept him in [[Paris]]."
+    },
+    {
+      "heading": "The September Massacres",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "spoiler": "major",
+      "body": "On 2 September 1792 Rouille and his men marched on the [[Grand Châtelet]] and killed guards and prisoners alike in the [[September Massacres]]. They seized the prison warden, and Rouille taunted him with the head of the warden's brother, which sat on his pike.\n\nArno assassinated him at the top of the prison. Through Rouille's memories Arno learned that another Templar, [[Marie Lévesque]], was hoarding grain to starve the people of Paris."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1789,
+      "label": "June 1789",
+      "month": 6,
+      "text": "Hears Mirabeau's speech at the royal session after the Tennis Court Oath and is recruited by François-Thomas Germain.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "François-Thomas Germain",
+        "Honoré Gabriel Riqueti, comte de Mirabeau"
+      ]
+    },
+    {
+      "year": 1791,
+      "month": 3,
+      "day": 31,
+      "label": "31 March 1791",
+      "text": "Tortures a prisoner at the Hôtel de Beauvais, then reports to Germain at the Templar meeting.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Hôtel de Beauvais",
+      "refs": [
+        "François-Thomas Germain",
+        "Aloys la Touche"
+      ]
+    },
+    {
+      "year": 1792,
+      "month": 8,
+      "day": 10,
+      "label": "10 August 1792",
+      "text": "Storms the Tuileries Palace and searches the king's office for Mirabeau's letters.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Tuileries Palace",
+      "refs": [
+        "10 August",
+        "Louis XVI of France",
+        "Arno Dorian"
+      ]
+    },
+    {
+      "year": 1792,
+      "month": 9,
+      "day": 2,
+      "label": "2 September 1792",
+      "text": "Leads the killing of prisoners at the Grand Châtelet. ||Arno Dorian assassinates him there.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Grand Châtelet",
+      "refs": [
+        "September Massacres",
+        "Arno Dorian"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "François-Thomas Germain",
+      "kind": "served",
+      "label": "Grand Master",
+      "note": "Germain recruited him in June 1789."
+    },
+    {
+      "to": "Aloys la Touche",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "La Touche summoned him to the 1791 meeting."
+    },
+    {
+      "to": "Parisian Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "National Guard (France)",
+      "kind": "member-of",
+      "label": "captain"
+    },
+    {
+      "to": "French Army",
+      "kind": "member-of"
+    },
+    {
+      "to": "Jacobins",
+      "kind": "member-of"
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "enemy-of",
+      "label": "Assassin who destroyed the king's letters"
+    },
+    {
+      "to": "Napoleon Bonaparte",
+      "kind": "rival-of",
+      "note": "Napoleon tried to have him sent to a remote garrison."
+    },
+    {
+      "to": "10 August",
+      "kind": "participated-in",
+      "label": "leader of the attack"
+    },
+    {
+      "to": "September Massacres",
+      "kind": "participated-in",
+      "label": "leader at the Grand Châtelet"
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "killed-by",
+      "label": "assassin",
+      "spoiler": "major"
+    },
+    {
+      "to": "Grand Châtelet",
+      "kind": "died-in",
+      "spoiler": "major"
+    },
+    {
+      "to": "Paris",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "antagonist",
+      "note": "Captain executing prisoners at the Grand Châtelet; voiced by James Loye."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Rouille is a supporting antagonist and one of Arno Dorian's main targets in the game, yet the *Assassin's Creed: Unity* tie-in novel never mentions him."
+    },
+    {
+      "kind": "continuity",
+      "text": "The Abstergo database entry on Rouille wrongly places ||his death at the Conciergerie. It happened at the Grand Châtelet.||"
+    },
+    {
+      "kind": "development",
+      "text": "Frédéric is a French form of the Germanic Fridric, from frid, 'peace', and ric, 'ruler'. His surname is the French word for rust."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Frédéric Rouille",
+      "url": "https://assassinscreed.fandom.com/wiki/Frédéric_Rouille",
+      "site": "acwiki"
+    }
+  ]
+}

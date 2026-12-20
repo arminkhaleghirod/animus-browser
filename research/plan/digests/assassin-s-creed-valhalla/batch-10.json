@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 10,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/10.md",
+  "pages": [
+    {
+      "title": "Kingmaker",
+      "slug": "kingmaker",
+      "path": "research/cache/acwiki/text/ki/kingmaker.wiki",
+      "date": "873 CE",
+      "location": "Kingdom of East Anglia",
+      "source": "Eivor Varinsdottir",
+      "length": 20741
+    },
+    {
+      "title": "The Measure of a Norseman",
+      "slug": "the-measure-of-a-norseman",
+      "path": "research/cache/acwiki/text/th/the-measure-of-a-norseman.wiki",
+      "date": "873 CE",
+      "location": "Kingdom of East Anglia",
+      "source": "Eivor Varinsdottir",
+      "length": 16751
+    },
+    {
+      "title": "A Triumphant Return",
+      "slug": "a-triumphant-return",
+      "path": "research/cache/acwiki/text/a-/a-triumphant-return.wiki",
+      "date": "873 CE",
+      "location": "Kingdom of East Anglia",
+      "source": "Eivor Varinsdottir",
+      "length": 21006
+    }
+  ]
+}

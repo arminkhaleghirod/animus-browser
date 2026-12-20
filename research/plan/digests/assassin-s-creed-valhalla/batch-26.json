@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 26,
+  "of": 93,
+  "group": "chain 2 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/26.md",
+  "pages": [
+    {
+      "title": "Strangers Bearing Gifts",
+      "slug": "strangers-bearing-gifts",
+      "path": "research/cache/acwiki/text/st/strangers-bearing-gifts.wiki",
+      "date": "886",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 11654
+    },
+    {
+      "title": "To Francia",
+      "slug": "to-francia",
+      "path": "research/cache/acwiki/text/to/to-francia.wiki",
+      "date": "886",
+      "location": "Ravensthorpe, Ledecestrescire, Danish MerciaMelunois, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 2421
+    },
+    {
+      "title": "Warlord of Melun",
+      "slug": "warlord-of-melun",
+      "path": "research/cache/acwiki/text/wa/warlord-of-melun.wiki",
+      "date": "886",
+      "location": "Melunois, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 14242
+    }
+  ]
+}

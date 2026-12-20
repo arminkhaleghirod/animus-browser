@@ -1,0 +1,425 @@
+{
+  "id": "abbasid-caliphate",
+  "type": "faction",
+  "wiki_title": "Abbasid Caliphate",
+  "name": "Abbasid Caliphate",
+  "aliases": [
+    "Arabian Empire",
+    "Black Arabs"
+  ],
+  "tagline": "Third Islamic caliphate, founded in 750 after the overthrow of the Umayyads",
+  "summary": "The Abbasid Caliphate was the third caliphate, an Islamic state regarded as the successor to the prophet Muhammad. It took power in 750 after a revolution against the Umayyads and ruled the Islamic world from capitals that included Anbar, Baghdad, Samarra and Cairo. It is the political setting of *Assassin's Creed: Mirage*, set in 861 and 862, and appears in *Assassin's Creed: Dynasty* in the 8th century.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 750,
+    "end": 1517,
+    "label": "Abbasid rule, 750 to 1517"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 750,
+      "label": "750"
+    },
+    "dissolved": {
+      "year": 1517,
+      "label": "1517"
+    },
+    "headquarters": "Baghdad",
+    "leaders": [
+      {
+        "who": "al-Saffah",
+        "from": 750
+      },
+      {
+        "who": "al-Mutawakkil",
+        "to": 861
+      },
+      {
+        "who": "al-Muntasir",
+        "from": 861,
+        "to": 862
+      },
+      {
+        "who": "al-Musta'in",
+        "from": 862,
+        "to": 866
+      },
+      {
+        "who": "Al-Mu'tazz",
+        "from": 866,
+        "to": 869
+      }
+    ],
+    "creed": "Rule the Islamic world as the caliph and successor to the prophet Muhammad."
+  },
+  "sections": [
+    {
+      "heading": "Revolution and the first caliph",
+      "media": [
+        "Assassin's Creed: Dynasty",
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The Abbasids traced their descent to Abbas ibn Abd al-Muttalib, an uncle of the prophet [[Muhammad]]. That lineage and a strong army carried them through the [[Abbasid Revolution]] of 747 to 750, which overthrew the [[Umayyad Caliphate]] and made [[al-Saffah]] the first caliph. *Assassin's Creed: Dynasty* also calls the state the Arabian Empire, and the Tang court named its people the Black Arabs after their black banners. Soon after taking the throne al-Saffah purged his own supporters, and the [[Assassins|Hidden Ones]] gave him the epithet \"Bloodshedder\".\n\nIn 751 the Abbasids met the [[Tang dynasty|Tang]] at the [[Battle of Talas]], where [[Karluk]] mercenaries serving the Tang turned on their employers and gave the Abbasids a decisive victory. A band of Hidden Ones led by [[Éléna]], the [[Hidden Ones of the Great Desert]], arrived too late to change the outcome, but they saved a Tang crossbowman named [[Li E]] and recruited him. ||@Assassin's Creed: Dynasty: By 754 al-Saffah had wiped out the Hidden Ones in the region by assaulting their headquarters, and Li E escaped as the only survivor.||"
+    },
+    {
+      "heading": "Baghdad in the Golden Age",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The caliphate's seat moved between [[Anbar]], [[Baghdad]], [[Samarra]] and, in its last centuries, [[Cairo]]. Its long rule is often remembered as the [[Islamic Golden Age]]. The astronomers, mathematicians and engineers of the period included [[Muhammad ibn Musa al-Khwarizmi|al-Khwarizmi]], [[Al-Mahani]], [[Hunayn ibn Ishaq]] and the three Banu Musa brothers, [[Abu Jafar Muhammad ibn Musa|Abu Jafar]], [[Ahmad ibn Musa|Ahmad]] and [[Al-Hasan ibn Musa|Al-Hasan]]. Writers such as [[Arib Al-Ma'muniyya]] and [[Al-Jahiz]] made their names in Baghdad, and the [[House of Wisdom]] drew scholars from across the Islamic world.\n\nBy the reign of [[al-Mutawakkil]] in the mid-9th century, ||the [[Order of the Ancients]], the enemies of the Hidden Ones, held sway over the court. Its members held key posts: the warlord [[Wasif al-Turki]] commanded the [[Turkic Army]], and al-Mutawakkil's favorite concubine [[Qabiha]] led the Order as its [[Ra's Al-Af'a]].||"
+    },
+    {
+      "heading": "The Anarchy at Samarra",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "||In 861 a young thief, [[Basim Ibn Ishaq]], killed al-Mutawakkil at Anbar while trying to steal an artifact the caliph guarded for the Order.|| The Order lost its puppet, and the caliphate entered a decade of instability called the [[Anarchy at Samarra]]. Al-Mutawakkil's son and successor [[al-Muntasir]] ||died in early 862||, and [[al-Musta'in]] took the throne with the support of the Turkic Army. His cousin, al-Mutawakkil's other son [[Al-Mu'tazz|Abu 'Abdallah]], opposed the accession and was placed under house arrest. He gathered civilian support all the same and began a civil war, in the manner of the earlier [[Fourth Fitna]] between [[al-Amin]] and [[al-Ma'mun]].\n\nAt the same time the [[Zanj Rebellion]] broke out under [[Ali ibn Muhammad]], a former Abbasid dignitary who wanted to free the caliphate's enslaved people. The [[Hidden Ones of Alamut]] aided the rebels in secret to loosen the Order's hold on Baghdad. ||Over several months Basim assassinated the Order's leaders in the capital. Qabiha answered by striking a deal with Baghdad's governor, [[Muhammad ibn Tahir]]: he would ask his cousin [[Ubaydallah ibn Abdallah ibn Tahir|Abdallah ibn Tahir]], whose Tahirid family governed the province that held Alamut, to withdraw his protection from the Hidden Ones' stronghold. In return Qabiha would make her son Abu 'Abdallah give up his claim to the throne and swear loyalty to al-Musta'in. The Hidden Ones assassinated her soon after, and the war went on.||\n\nAl-Musta'in abdicated in 866 and Abu 'Abdallah took the throne as al-Mu'tazz. The Turkic Army overthrew him in 869 and ||he died in prison||. The accession of al-Mu'tamid by 870 ended the Anarchy, and the Zanj Rebellion was put down about ten years later."
+    },
+    {
+      "heading": "Decline and end",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "body": "Abbasid power shrank until, by the time of the [[Crusades]], the caliphs controlled little beyond the land around Baghdad, though they kept their spiritual prestige. In 1258 [[Hülegü Khan]] of the [[Mongol Empire]] [[Sack of Baghdad|sacked the city]]. Its philosophers and scientists were killed and its libraries and academies destroyed.\n\nThe line of caliphs survived for a time in [[Egypt]] under the protection of the [[Mamluk Sultanate]], with almost none of its former authority; its main task was crowning each new sultan. The Mamluks fell to the [[Ottoman Empire]] in 1517, and the Ottoman sultans claimed the caliphate for themselves. Al-Mutawakkil III was the last Abbasid caliph."
+    }
+  ],
+  "moments": [
+    {
+      "year": 750,
+      "label": "750",
+      "text": "The Abbasids overthrow the Umayyad Caliphate and install al-Saffah as the first caliph, ending the revolution that began in 747.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "al-Saffah",
+        "Umayyad Caliphate",
+        "Abbasid Revolution"
+      ]
+    },
+    {
+      "year": 751,
+      "label": "751",
+      "text": "The Abbasids defeat the Tang at the Battle of Talas after Karluk mercenaries betray the Tang side. Hidden Ones led by Éléna arrive too late but rescue the crossbowman Li E.",
+      "media": [
+        "Assassin's Creed: Dynasty"
+      ],
+      "place": "Talas",
+      "refs": [
+        "Battle of Talas",
+        "Karluk",
+        "Éléna",
+        "Li E"
+      ]
+    },
+    {
+      "year": 754,
+      "label": "754",
+      "text": "Al-Saffah assaults the Hidden Ones' headquarters and eradicates them in the region. Li E escapes as the sole survivor.",
+      "media": [
+        "Assassin's Creed: Dynasty"
+      ],
+      "refs": [
+        "al-Saffah",
+        "Li E",
+        "Hidden Ones of the Great Desert"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Dynasty"
+    },
+    {
+      "year": 861,
+      "label": "861",
+      "text": "Al-Mutawakkil is killed at Anbar by the thief Basim Ibn Ishaq, who was trying to steal an artifact the caliph kept for the Order of the Ancients. The Anarchy at Samarra begins.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Anbar",
+      "refs": [
+        "al-Mutawakkil",
+        "Basim Ibn Ishaq",
+        "Anarchy at Samarra"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 862,
+      "label": "Early 862",
+      "text": "Al-Muntasir dies and al-Musta'in takes the caliphate with the backing of the Turkic Army. His cousin Abu 'Abdallah is placed under house arrest.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Samarra",
+      "refs": [
+        "al-Muntasir",
+        "al-Musta'in",
+        "Al-Mu'tazz"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 866,
+      "label": "866",
+      "text": "Al-Musta'in abdicates in favor of Abu 'Abdallah, who rules as al-Mu'tazz.",
+      "refs": [
+        "al-Musta'in",
+        "Al-Mu'tazz"
+      ]
+    },
+    {
+      "year": 869,
+      "label": "869",
+      "text": "The Turkic Army overthrows al-Mu'tazz, who dies in imprisonment.",
+      "refs": [
+        "Al-Mu'tazz",
+        "Turkic Army"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Mirage",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "year": 870,
+      "label": "870",
+      "text": "Al-Mu'tamid has taken the throne and the Anarchy at Samarra is over.",
+      "refs": [
+        "Anarchy at Samarra"
+      ]
+    },
+    {
+      "year": 880,
+      "circa": true,
+      "label": "c. 880",
+      "text": "The Zanj Rebellion, about ten years after the Anarchy ended, is put down and order returns to the caliphate.",
+      "refs": [
+        "Zanj Rebellion"
+      ]
+    },
+    {
+      "year": 1258,
+      "label": "1258",
+      "text": "Hülegü Khan of the Mongol Empire sacks Baghdad, destroying its libraries and academies and killing its scholars.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Hülegü Khan",
+        "Sack of Baghdad",
+        "Mongol Empire"
+      ]
+    },
+    {
+      "year": 1517,
+      "label": "1517",
+      "text": "The Mamluk Sultanate, which had sheltered the Abbasid caliphs in Egypt, falls to the Ottoman Empire, and the Ottoman sultans claim the caliphate.",
+      "place": "Egypt",
+      "refs": [
+        "Mamluk Sultanate",
+        "Ottoman Empire"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "al-Saffah",
+      "kind": "created-by",
+      "label": "first caliph and founder",
+      "note": "Installed as the first caliph after the Abbasid Revolution."
+    },
+    {
+      "to": "Umayyad Caliphate",
+      "kind": "successor-of",
+      "label": "previous caliphate",
+      "note": "Overthrown by the Abbasids in the revolution of 747 to 750."
+    },
+    {
+      "to": "al-Mutawakkil",
+      "kind": "commanded-by",
+      "label": "caliph in the mid-9th century"
+    },
+    {
+      "to": "al-Musta'in",
+      "kind": "commanded-by",
+      "label": "caliph from 862 to 866"
+    },
+    {
+      "to": "Al-Mu'tazz",
+      "kind": "commanded-by",
+      "label": "caliph from 866 to 869"
+    },
+    {
+      "to": "Wasif al-Turki",
+      "kind": "served-by",
+      "label": "commander of the Turkic Army",
+      "note": "A warlord at al-Mutawakkil's court.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Qabiha",
+      "kind": "served-by",
+      "label": "favorite concubine of al-Mutawakkil",
+      "note": "Held influence at court as the leader of the Order of the Ancients.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of",
+      "label": "power behind the court",
+      "note": "Its members held posts in the court of al-Mutawakkil.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "enemy-of",
+      "label": "Hidden One",
+      "note": "Killed al-Mutawakkil in 861 and later assassinated the Order's leaders in Baghdad.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Hidden Ones of Alamut",
+      "kind": "enemy-of",
+      "label": "Hidden One stronghold",
+      "note": "Aided the Zanj rebels in secret."
+    },
+    {
+      "to": "Hidden Ones of the Great Desert",
+      "kind": "enemy-of",
+      "label": "Hidden Ones in the region",
+      "note": "Al-Saffah attacked their headquarters by 754.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Dynasty"
+    },
+    {
+      "to": "Tang dynasty",
+      "kind": "enemy-of",
+      "label": "rival empire",
+      "note": "Fought the Abbasids at the Battle of Talas in 751."
+    },
+    {
+      "to": "Zanj Rebellion",
+      "kind": "participated-in",
+      "label": "slave revolt",
+      "note": "Began under Ali ibn Muhammad during the Anarchy at Samarra."
+    },
+    {
+      "to": "Anarchy at Samarra",
+      "kind": "participated-in",
+      "label": "decade of instability",
+      "note": "Began with the death of al-Mutawakkil in 861 and ended by 870."
+    },
+    {
+      "to": "Sack of Baghdad",
+      "kind": "participated-in",
+      "label": "Mongol sack of 1258"
+    },
+    {
+      "to": "Mamluk Sultanate",
+      "kind": "ally-of",
+      "label": "protector in Egypt",
+      "note": "Sheltered the surviving caliphs until 1517."
+    },
+    {
+      "to": "Ottoman Empire",
+      "kind": "predecessor-of",
+      "label": "claimants of the caliphate",
+      "note": "The Ottoman sultans claimed the caliphate after conquering the Mamluks in 1517."
+    },
+    {
+      "to": "Baghdad",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Anbar",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Samarra",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Cairo",
+      "kind": "based-in",
+      "label": "capital in the last centuries"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Dynasty",
+      "role": "major",
+      "note": "Al-Saffah's Abbasids defeat the Tang at Talas and later destroy the Hidden Ones in the region."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "mentioned",
+      "note": "Referred to as Serkland."
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "The episode on the figures of Baghdad."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "major",
+      "note": "The caliphate in 861 and 862, during the Anarchy at Samarra."
+    },
+    {
+      "media": "The Forty Thieves",
+      "role": "supporting"
+    },
+    {
+      "media": "Valley of Memory",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Mirage – Daughter of No One",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Mirage – A Soar of Eagles",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Abbasid Caliphate",
+      "url": "https://assassinscreed.fandom.com/wiki/Abbasid_Caliphate",
+      "site": "acwiki"
+    }
+  ]
+}

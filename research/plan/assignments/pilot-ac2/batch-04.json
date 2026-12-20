@@ -1,0 +1,74 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 4,
+  "of": 14,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "leonardo-da-vinci",
+      "title": "Leonardo da Vinci",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/le/leonardo-da-vinci.wiki",
+      "source_chars": 52129,
+      "wikipedia": null,
+      "output": "data/entities/character/leonardo-da-vinci.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "major",
+          "note": "Translates Altaïr's Codex and supplies Ezio's new gear"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "major",
+          "note": "Ezio's friend who supplies upgrades and suggests testing the Apple."
+        }
+      ]
+    },
+    {
+      "id": "niccolo-machiavelli",
+      "title": "Niccolò Machiavelli",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ni/niccolo-machiavelli.wiki",
+      "source_chars": 45059,
+      "wikipedia": null,
+      "output": "data/entities/character/niccolo-machiavelli.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "major",
+          "note": "Assassin ally who inducts Ezio into the Order"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "major",
+          "note": "Ally who shows Ezio Rome's Borgia problem and names him Mentor."
+        }
+      ]
+    },
+    {
+      "id": "claudia-auditore-da-firenze",
+      "title": "Claudia Auditore da Firenze",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/cl/claudia-auditore-da-firenze.wiki",
+      "source_chars": 31713,
+      "wikipedia": null,
+      "output": "data/entities/character/claudia-auditore-da-firenze.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Ezio's sister, sheltered at the Monteriggioni villa"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "major",
+          "note": "Ezio's sister, inducted as an Assassin and leads the Courtesans."
+        }
+      ]
+    }
+  ]
+}

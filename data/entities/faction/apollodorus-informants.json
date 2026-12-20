@@ -1,0 +1,135 @@
+{
+  "type": "faction",
+  "canon": "canon",
+  "tier": "B",
+  "trivia": [],
+  "id": "apollodorus-informants",
+  "wiki_title": "Apollodorus' informants",
+  "name": "Apollodorus' informants",
+  "aliases": [],
+  "tagline": "Greek and Egyptian informants who spied on Rome for Apollodorus",
+  "summary": "Apollodorus' informants were Greeks and Egyptians who gathered intelligence for Apollodorus across Lower Egypt and Cyrenaica in the 1st century BCE. They reported on Roman forces and on the local Egyptians.",
+  "era": {
+    "start": -100,
+    "end": -1,
+    "label": "1st century BCE"
+  },
+  "facts": {
+    "kind": "gang"
+  },
+  "sections": [
+    {
+      "heading": "A network across Lower Egypt and Cyrenaica",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The informants were [[Greece|Greek]] and [[Egypt]]ian civilians who worked for [[Apollodorus]] throughout Lower Egypt and [[Cyrenaica]] in the 1st century BCE. They told him where [[Rome|Roman]] forces came and went and what the local Egyptians were doing. The Romans hunted them down and executed them whenever they had the chance.\n\nFifteen members are named: [[Antion]], [[Damastes]], [[Davi]], [[Gupta]], [[Harkhuf]], [[Hotephres]], [[Ilamesu]], [[Iuseneb]], [[Khati]], [[Machus]], [[Mered]], [[Nefertani]], [[Nikmeth]], [[Patmose]] and [[Setefu]]."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Apollodorus",
+      "kind": "served",
+      "label": "spymaster they reported to"
+    },
+    {
+      "to": "Antion",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Damastes",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Davi",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Gupta",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Harkhuf",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Hotephres",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Ilamesu",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Iuseneb",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Khati",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Machus",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Mered",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Nefertani",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Nikmeth",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Patmose",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Setefu",
+      "kind": "served-by",
+      "label": "informant"
+    },
+    {
+      "to": "Rome",
+      "kind": "enemy-of",
+      "label": "hunted informants",
+      "note": "Roman forces executed them whenever they could."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apollodorus' informants",
+      "url": "https://assassinscreed.fandom.com/wiki/Apollodorus'_informants",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-a",
+  "batch": 39,
+  "of": 46,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-unity",
+      "title": "Assassin's Creed: Unity",
+      "type": "media",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-unity.wiki",
+      "source_chars": 48306,
+      "wikipedia": "research/cache/wikipedia/text/as/assassin-s-creed-unity.wiki",
+      "output": "data/entities/media/assassin-s-creed-unity.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "the release itself"
+        }
+      ]
+    }
+  ]
+}

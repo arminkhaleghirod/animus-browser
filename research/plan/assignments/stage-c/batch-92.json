@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-c",
+  "batch": 92,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "queen-s-guard",
+      "title": "Queen's Guard",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/qu/queen-s-guard.wiki",
+      "source_chars": 481,
+      "wikipedia": null,
+      "output": "data/entities/faction/queen-s-guard.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Royal Guard uniform Jacob uses to smuggle weapons"
+        }
+      ]
+    }
+  ]
+}

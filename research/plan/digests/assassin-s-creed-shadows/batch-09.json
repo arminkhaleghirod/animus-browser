@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "batch": 9,
+  "of": 23,
+  "group": "chain 6 of 8",
+  "output": "research/digests/assassin-s-creed-shadows/09.md",
+  "pages": [
+    {
+      "title": "Past and Present",
+      "slug": "past-and-present",
+      "path": "research/cache/acwiki/text/pa/past-and-present.wiki",
+      "date": "",
+      "location": "Ikuno, Tamba, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 4168
+    },
+    {
+      "title": "Path and Purpose",
+      "slug": "path-and-purpose",
+      "path": "research/cache/acwiki/text/pa/path-and-purpose.wiki",
+      "date": "",
+      "location": "Ikuno, Tamba, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 4918
+    },
+    {
+      "title": "A Blade in the Light",
+      "slug": "a-blade-in-the-light",
+      "path": "research/cache/acwiki/text/a-/a-blade-in-the-light.wiki",
+      "date": "",
+      "location": "Chasuriyama Kofun, Tamba, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 3917
+    }
+  ]
+}

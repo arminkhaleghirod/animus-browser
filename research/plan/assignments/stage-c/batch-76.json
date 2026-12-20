@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 76,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "fall-of-masyaf",
+      "title": "Fall of Masyaf",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fa/fall-of-masyaf.wiki",
+      "source_chars": 7250,
+      "wikipedia": null,
+      "output": "data/entities/event/fall-of-masyaf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Collapse of Altaïr's fortress after his final exile"
+        }
+      ]
+    },
+    {
+      "id": "project-siren",
+      "title": "Project Siren",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pr/project-siren.wiki",
+      "source_chars": 7248,
+      "wikipedia": null,
+      "output": "data/entities/event/project-siren.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Abstergo effort to take the Apple that led to Lucy's death"
+        }
+      ]
+    },
+    {
+      "id": "battle-of-chippenham",
+      "title": "Battle of Chippenham",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ba/battle-of-chippenham.wiki",
+      "source_chars": 7069,
+      "wikipedia": null,
+      "output": "data/entities/event/battle-of-chippenham.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Alfred's Wessex campaign that the Norse clans fight in 878."
+        }
+      ]
+    },
+    {
+      "id": "persecution-of-the-templars",
+      "title": "Persecution of the Templars",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pe/persecution-of-the-templars.wiki",
+      "source_chars": 6625,
+      "wikipedia": null,
+      "output": "data/entities/event/persecution-of-the-templars.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "The 1307 prologue assault on the Paris Temple."
+        }
+      ]
+    }
+  ]
+}

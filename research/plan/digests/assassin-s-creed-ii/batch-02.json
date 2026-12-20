@@ -1,0 +1,100 @@
+{
+  "game": "assassin-s-creed-ii",
+  "title": "Assassin's Creed II",
+  "batch": 2,
+  "of": 8,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-ii/02.md",
+  "pages": [
+    {
+      "title": "Last Man Standing",
+      "slug": "last-man-standing",
+      "path": "research/cache/acwiki/text/la/last-man-standing.wiki",
+      "date": "29 December 1476",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4999
+    },
+    {
+      "title": "Fitting In",
+      "slug": "fitting-in",
+      "path": "research/cache/acwiki/text/fi/fitting-in.wiki",
+      "date": "29 December 1476",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4928
+    },
+    {
+      "title": "Ace Up My Sleeve",
+      "slug": "ace-up-my-sleeve",
+      "path": "research/cache/acwiki/text/ac/ace-up-my-sleeve.wiki",
+      "date": "30 December 1476",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 8706
+    },
+    {
+      "title": "Judge, Jury, Executioner",
+      "slug": "judge-jury-executioner",
+      "path": "research/cache/acwiki/text/ju/judge-jury-executioner.wiki",
+      "date": "31 December 1476",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 7687
+    },
+    {
+      "title": "Laying Low",
+      "slug": "laying-low",
+      "path": "research/cache/acwiki/text/la/laying-low.wiki",
+      "date": "January 1477",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 2274
+    },
+    {
+      "title": "Arrivederci",
+      "slug": "arrivederci",
+      "path": "research/cache/acwiki/text/ar/arrivederci.wiki",
+      "date": "January 1477",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4353
+    },
+    {
+      "title": "Roadside Assistance",
+      "slug": "roadside-assistance",
+      "path": "research/cache/acwiki/text/ro/roadside-assistance.wiki",
+      "date": "January 1477",
+      "location": "Monteriggioni,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3985
+    },
+    {
+      "title": "Casa Dolce Casa",
+      "slug": "casa-dolce-casa",
+      "path": "research/cache/acwiki/text/ca/casa-dolce-casa.wiki",
+      "date": "January 1477",
+      "location": "Monteriggioni,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 5174
+    },
+    {
+      "title": "Practice Makes Perfect",
+      "slug": "practice-makes-perfect",
+      "path": "research/cache/acwiki/text/pr/practice-makes-perfect.wiki",
+      "date": "January 1477 - April 1478",
+      "location": "Monteriggioni,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 7744
+    },
+    {
+      "title": "What Goes Around",
+      "slug": "what-goes-around",
+      "path": "research/cache/acwiki/text/wh/what-goes-around.wiki",
+      "date": "14 April 1478",
+      "location": "San Gimignano, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 8943
+    }
+  ]
+}

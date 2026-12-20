@@ -1,0 +1,209 @@
+{
+  "id": "lagos",
+  "type": "character",
+  "wiki_title": "Lagos",
+  "name": "Lagos",
+  "aliases": [
+    "Lagos the Archon"
+  ],
+  "tagline": "Arkadian farm owner and archon who kept the Peloponnese's breadbasket full",
+  "summary": "Lagos was an Arkadian farm owner who rose to lead his region in the 5th century BCE, with his wife Philonoe and son Niloxenos at his side. He was a friend of the Spartan general Brasidas and is met in *Assassin's Creed: Odyssey* during the Peloponnesian War.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -428,
+    "label": "Classical Greece"
+  },
+  "facts": {
+    "died": {
+      "year": -428,
+      "circa": true,
+      "label": "c. 428 BCE",
+      "place": "Fort Samikon"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Greek",
+    "occupations": [
+      "farm owner",
+      "archon of Arkadia",
+      "politician"
+    ],
+    "affiliations": [
+      {
+        "group": "Peloponnesian League (Cult of Kosmos)",
+        "role": "reluctant member",
+        "to": -428
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Archon of Arkadia",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Lagos owned a farm in [[Arkadia]] and rose to become leader of the region, with his wife [[Philonoe]] and his son [[Niloxenos]] beside him. Arkadia was the breadbasket of the [[Peloponnese]], and he kept it full. He was thought a benevolent pacifist, and people respected him. A rumor held that he had sold his soul to [[Demeter]] to secure the region's prosperity.\n\nHe was a friend of the Spartan general [[Brasidas]]. When soldiers under Brasidas were starving, Lagos got supplies to them, and Brasidas still spoke of it years later during the [[Peloponnesian War]]. The two stayed in touch and grew close, and Brasidas called him a dear friend. Lagos told [[Kassandra]] that she reminded him of Brasidas at her age."
+    },
+    {
+      "heading": "The Cult's hold on his family",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "||Before the war the [[Cult of Kosmos]] approached him because of his influence. He first took them for business partners. Then [[Pausanias of Sparta]], the [[Sage (Cult of Kosmos)|Sage]] of the [[Peloponnesian League (Cult of Kosmos)|Peloponnesian League]] branch, threatened his family with torture and death unless he obeyed, and gave him a ring as proof of where his loyalty belonged.||\n\n||Around 431 BCE the Cult met in the [[Sanctuary of Kosmos]] beneath the [[Sanctuary of Delphi]] in [[Phokis]]. Lagos was there, and Pausanias reminded him of his duty while Kassandra overheard, not yet knowing either man. Afterwards Pausanias had Lagos' family guarded and taken to a hideout in the [[Golden Fields]]. A servant was separated from them and brought to the [[Scorched Tree]].||\n\nOther Greeks heard rumors about him and the Cult. One bounty on a [[Followers of Ares|Follower of Ares]] was posted because, its backers said, nobody was safe from zealots if a man like Lagos could be manipulated through his family."
+    },
+    {
+      "heading": "Fort Samikon",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "body": "||@Assassin's Creed: Odyssey: Around 428 BCE Brasidas came to Arkadia with [[Myrrine]] and her daughter Kassandra, hoping to free Lagos from the Cult. Rumors had spread of an Eagle-Bearer hunting Cultists, and Lagos shut himself in [[Fort Samikon]] and put bounties on Kassandra and Myrrine.|| Kassandra got past the bounty hunters, infiltrated the fort and confronted him. He told her he wanted what was best for Arkadia. ||@Assassin's Creed: Odyssey: He said he would face death as Spartans do.||\n\n||@Assassin's Creed: Odyssey: What follows depends on the player. If the [[The Monger|Monger]] was killed in the [[Sacred Cave]] as Brasidas asked, Lagos gives up decisive evidence on the Sage and leaves the Cult. If the Monger died at the theater, he refuses to believe Kassandra and fights to the death. A spared Lagos wanders the city of Arkadia armed with shield and spear, and can be killed there like any Cultist.||\n\n||@Assassin's Creed: Odyssey (novel): Myrrine kills him, the 36th of 42 Cultists to die.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -431,
+      "circa": true,
+      "label": "c. 431 BCE",
+      "text": "Attends a meeting of the Cult of Kosmos in the Sanctuary of Kosmos beneath Delphi; Pausanias reminds him of his duty and Kassandra overhears.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sanctuary of Kosmos",
+      "refs": [
+        "Pausanias of Sparta",
+        "Kassandra"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -428,
+      "circa": true,
+      "label": "c. 428 BCE",
+      "text": "Brasidas comes to Arkadia with Myrrine and Kassandra, hoping to free Lagos from the Cult; Lagos locks himself in Fort Samikon.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Fort Samikon",
+      "refs": [
+        "Brasidas",
+        "Myrrine",
+        "Kassandra"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -428,
+      "circa": true,
+      "label": "c. 428 BCE",
+      "text": "Dies at Fort Samikon.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "place": "Fort Samikon",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "certainty": "disputed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Philonoe",
+      "kind": "spouse-of",
+      "label": "wife"
+    },
+    {
+      "to": "Niloxenos",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Brasidas",
+      "kind": "friend-of",
+      "label": "dear friend",
+      "note": "Lagos once got supplies to Brasidas' starving soldiers."
+    },
+    {
+      "to": "Kassandra",
+      "kind": "enemy-of",
+      "label": "hunter",
+      "note": "He put a bounty on her while she hunted the Cult.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Myrrine",
+      "kind": "enemy-of",
+      "label": "hunter",
+      "note": "He put a bounty on her as well.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "member-of",
+      "label": "coerced member",
+      "note": "He belonged to its Peloponnesian League branch.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Pausanias of Sparta",
+      "kind": "served",
+      "label": "coercer",
+      "note": "Pausanias held Lagos' family hostage to force obedience.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Myrrine",
+      "kind": "killed-by",
+      "label": "killer in the novel",
+      "note": "In the novel Myrrine kills him; in the game the outcome depends on the player.",
+      "certainty": "disputed",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey (novel)"
+    },
+    {
+      "to": "Arkadia",
+      "kind": "ruled"
+    },
+    {
+      "to": "Fort Samikon",
+      "kind": "based-in",
+      "label": "refuge"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting",
+      "note": "Arkadian archon and reluctant Cult member."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "The name Lagos comes from a Greek word meaning hare, and so colloquially coward."
+    },
+    {
+      "kind": "development",
+      "text": "||@Assassin's Creed: Odyssey: A letter sent to Stentor, Nikolaos' adopted son, gives an alternate clue to the Sage's identity.||"
+    },
+    {
+      "kind": "continuity",
+      "text": "Before the quest \"Gluten Free\" is done, Lagos can be found wandering Fort Samikon. After it, he is locked behind a door and cannot be approached without triggering the cutscene."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lagos",
+      "url": "https://assassinscreed.fandom.com/wiki/Lagos",
+      "site": "acwiki"
+    }
+  ]
+}

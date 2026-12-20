@@ -1,0 +1,130 @@
+{
+  "id": "palace-of-the-green-dome",
+  "type": "location",
+  "wiki_title": "Palace of the Green Dome",
+  "name": "Palace of the Green Dome",
+  "aliases": [
+    "Caliphal Palace",
+    "Palace of the Golden Gate"
+  ],
+  "tagline": "Residence of the Abbasid caliphs at the center of Baghdad's Round City",
+  "summary": "The Palace of the Green Dome was the residence of the Abbasid caliph and his family in Baghdad. It stood at the center of the Round City, among gardens and a complex of official and military buildings. In the 860s Zanj rebels planned to attack it, and the Hidden One Basim Ibn Ishaq entered it during their assault.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 750,
+    "end": 941,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Baghdad",
+    "real_world": true,
+    "status": "Destroyed on 9 March 941"
+  },
+  "sections": [
+    {
+      "heading": "The caliph's residence",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Echoes of History"
+      ],
+      "body": "The Palace of the Green Dome was the residence of the [[Abbasid Caliphate|Abbasid]] [[caliph]] and the royal family in [[Baghdad]]. It went up in the 8th century at the center of the [[Round City]]. Gardens surrounded it, and official and military buildings filled the complex around it. The game calls it the Caliphal Palace, and the *Echoes of History* Baghdad Soundwalks give its other name, the Palace of the Golden Gate."
+    },
+    {
+      "heading": "The Zanj attack",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In the 860s the [[Zanj Rebellion|Zanj rebels]] under [[Ali ibn Muhammad]] planned to attack the palace. The caliphate was unstable because [[Al-Mu'tazz|Abu 'Abdallah]] and [[al-Musta'in]] were fighting over the throne. The Hidden One [[Basim Ibn Ishaq]] had a separate aim: to kill [[Qabiha]], the concubine of the late caliph [[al-Mutawakkil]]. ||She led the [[Order of the Ancients]] in Baghdad as its [[Ra's Al-Af'a|leader]].||\n\nAs the rebels stormed the complex, Basim opened the gates for them and used the disorder to get close to Qabiha. In the palace Abu 'Abdallah pointed him toward her, and he tracked her servant [[Makira]] to Qabiha's study. Basim opened the way into her hideout, faced her and pursued her to the palace bathhouse.\n\n||Qabiha showed that she knew Basim's [[Isu incarnation|true nature]]. Basim hesitated, and his master [[Roshan]], who had followed him in secret, killed Qabiha.|| The two argued, and Roshan left the palace after telling Basim to stay away from the [[Alamut Temple|temple]] at [[Alamut]] that Qabiha had spoken of. Basim got out too, with [[Soldier|guards]] on his trail because Abu 'Abdallah had raised the alarm."
+    }
+  ],
+  "moments": [
+    {
+      "year": 750,
+      "circa": true,
+      "label": "8th century",
+      "text": "The palace is built at the center of the Round City.",
+      "place": "Baghdad",
+      "refs": [
+        "Round City"
+      ]
+    },
+    {
+      "year": 812,
+      "label": "812 to 813",
+      "text": "The palace is badly damaged in the Siege of Baghdad and stops being used as a royal residence.",
+      "place": "Baghdad"
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Zanj rebels attack the palace. Basim opens the gates for them, reaches Qabiha in the bathhouse and escapes after Roshan kills her.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Qabiha",
+        "Roshan",
+        "Zanj Rebellion"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 941,
+      "month": 3,
+      "day": 9,
+      "label": "9 March 941",
+      "text": "The palace is destroyed after heavy rain, and possibly a thunderbolt, brings it down.",
+      "place": "Baghdad"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Baghdad",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Round City",
+      "kind": "located-in",
+      "label": "city center",
+      "note": "The palace stood at the center of the Round City."
+    },
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "owned-by",
+      "label": "caliph's residence",
+      "note": "It housed the caliph and the royal family."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "Basim infiltrates the palace during the Zanj attack to reach Qabiha."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "Episode 8 of the Baghdad Soundwalks is titled The Palace of the Golden Gate."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Historically the palace was badly damaged in the Siege of Baghdad of 812 to 813, stopped being a royal residence and was neglected. It collapsed in 941 after heavy rain and possibly a lightning strike.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Palace of the Green Dome",
+      "url": "https://assassinscreed.fandom.com/wiki/Palace_of_the_Green_Dome",
+      "site": "acwiki"
+    }
+  ]
+}

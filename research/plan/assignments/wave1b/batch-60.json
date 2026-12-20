@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 60,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "benjamin-franklin",
+      "title": "Benjamin Franklin",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/be/benjamin-franklin.wiki",
+      "source_chars": 25890,
+      "wikipedia": null,
+      "output": "data/entities/character/benjamin-franklin.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Helps Shay locate the Lisbon Piece of Eden."
+        }
+      ]
+    },
+    {
+      "id": "alan-rikkin",
+      "title": "Alan Rikkin",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/alan-rikkin.wiki",
+      "source_chars": 25289,
+      "wikipedia": null,
+      "output": "data/entities/character/alan-rikkin.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "antagonist",
+          "note": "High-ranking Templar who orders Desmond killed"
+        }
+      ]
+    },
+    {
+      "id": "louis-xvi-of-france",
+      "title": "Louis XVI of France",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lo/louis-xvi-of-france.wiki",
+      "source_chars": 25136,
+      "wikipedia": null,
+      "output": "data/entities/character/louis-xvi-of-france.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "King executed in the Revolution; the Templar plot targets his death."
+        }
+      ]
+    }
+  ]
+}

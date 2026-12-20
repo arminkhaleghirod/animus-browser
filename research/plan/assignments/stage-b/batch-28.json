@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 28,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "donatien-alphonse-francois-marquis-de-sade",
+      "title": "Donatien Alphonse François, Marquis de Sade",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/do/donatien-alphonse-francois-marquis-de-sade.wiki",
+      "source_chars": 13932,
+      "wikipedia": null,
+      "output": "data/entities/character/donatien-alphonse-francois-marquis-de-sade.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Informant who guides Arno through Paris and Saint-Denis."
+        }
+      ]
+    },
+    {
+      "id": "kesegowaase",
+      "title": "Kesegowaase",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ke/kesegowaase.wiki",
+      "source_chars": 13881,
+      "wikipedia": null,
+      "output": "data/entities/character/kesegowaase.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "antagonist",
+          "note": "Shay's former tutor, killed by Shay at Fort William Henry."
+        }
+      ]
+    },
+    {
+      "id": "chretien-lafreniere",
+      "title": "Chrétien Lafrenière",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ch/chretien-lafreniere.wiki",
+      "source_chars": 13268,
+      "wikipedia": null,
+      "output": "data/entities/character/chretien-lafreniere.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "antagonist",
+          "note": "Gunpowder plotter named as the pin's buyer, killed at Holy Innocents'."
+        }
+      ]
+    }
+  ]
+}

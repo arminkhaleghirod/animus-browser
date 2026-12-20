@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "batch": 6,
+  "of": 13,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-origins/06.md",
+  "pages": [
+    {
+      "title": "The Battle of the Nile",
+      "slug": "the-battle-of-the-nile",
+      "path": "research/cache/acwiki/text/th/the-battle-of-the-nile.wiki",
+      "date": "February 47 BCE",
+      "location": "Nile Delta, Ptolemaic KingdomAlexandria, Ptolemaic Kingdom",
+      "source": "BayekAya",
+      "length": 11999
+    },
+    {
+      "title": "The Aftermath",
+      "slug": "the-aftermath",
+      "path": "research/cache/acwiki/text/th/the-aftermath.wiki",
+      "date": "47 BCE",
+      "location": "Alexandria, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 9620
+    },
+    {
+      "title": "The Final Weighing",
+      "slug": "the-final-weighing",
+      "path": "research/cache/acwiki/text/th/the-final-weighing.wiki",
+      "date": "47 BCE",
+      "location": "Siwa, Ptolemaic KingdomCyrenaica, Roman Republic",
+      "source": "Bayek",
+      "length": 26607
+    },
+    {
+      "title": "Last of the Medjay",
+      "slug": "last-of-the-medjay",
+      "path": "research/cache/acwiki/text/la/last-of-the-medjay.wiki",
+      "date": "46 BCE",
+      "location": "Alexandria, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 6826
+    }
+  ]
+}

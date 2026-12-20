@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 24,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "juan-borgia-the-elder",
+      "title": "Juan Borgia the Elder",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ju/juan-borgia-the-elder.wiki",
+      "source_chars": 9397,
+      "wikipedia": null,
+      "output": "data/entities/character/juan-borgia-the-elder.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "antagonist",
+          "note": "Cesare's banker, assassinated by Ezio to cut Borgia funding."
+        }
+      ]
+    },
+    {
+      "id": "thomas-de-carneillon",
+      "title": "Thomas de Carneillon",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/thomas-de-carneillon.wiki",
+      "source_chars": 9308,
+      "wikipedia": null,
+      "output": "data/entities/character/thomas-de-carneillon.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Assassin who fights de Molay's advisor during the 1307 Temple attack."
+        }
+      ]
+    },
+    {
+      "id": "aloys-la-touche",
+      "title": "Aloys la Touche",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/al/aloys-la-touche.wiki",
+      "source_chars": 9210,
+      "wikipedia": null,
+      "output": "data/entities/character/aloys-la-touche.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "antagonist",
+          "note": "Roi des Thunes' lieutenant who hosts executions in Versailles."
+        }
+      ]
+    }
+  ]
+}

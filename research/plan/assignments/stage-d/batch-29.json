@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 29,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "deluxe-pack-shadows",
+      "title": "Deluxe Pack (Shadows)",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/de/deluxe-pack-shadows.wiki",
+      "source_chars": 579,
+      "wikipedia": null,
+      "output": "data/entities/media/deluxe-pack-shadows.json",
+      "appears_in": []
+    }
+  ]
+}

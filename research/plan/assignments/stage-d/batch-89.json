@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 89,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-origins-comic",
+      "title": "Assassin's Creed: Origins (comic)",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-origins-comic.wiki",
+      "source_chars": 4016,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-origins-comic.json",
+      "appears_in": []
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "project-anthropos",
+  "type": "concept",
+  "wiki_title": "Project Anthropos",
+  "name": "Project Anthropos",
+  "tagline": "Isu programme to engineer humanity as an obedient workforce",
+  "summary": "Project Anthropos was an Isu scientific programme to create the human race as a servant workforce. It was commissioned around 2161 Isu Era under three of the Isu's senior figures, and it ran alongside the work on the Apples of Eden.",
+  "canon": "canon",
+  "tier": "A",
+  "facts": {},
+  "sections": [
+    {
+      "heading": "A servant species",
+      "body": "Project Anthropos was an [[Isu]] scientific programme whose goal was to make the [[human]] race a workforce of [[Slavery|slaves]]. Work began around 2161 [[Isu Era]], supervised by the [[Father of Understanding]] [[Yaldabaoth]], the [[Mother of Wisdom]] [[Saklas]] and the [[Sacred Voice]] [[Samael]]. The Isu wanted a species made in their own image that could take hard use and would never disobey.\n\nThe first breakthrough belonged to the Isu scientist [[Phanes]], who rewrote the DNA of a species that already existed and drove it through a fast evolution into the desired form. Obedience was still a problem, and the [[Isu Authority in Eden|Isu Authority]] in [[Eden]] threatened to shut the project down.",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Odyssey",
+        "The Fate of Atlantis: Judgment of Atlantis",
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "heading": "Control through the Apples",
+      "body": "A separate effort ran alongside it to build the [[adamant]]-powered [[Apples of Eden]]. The Isu placed a [[neurotransmitter]] in the brains of the project's humans, and it made them submit to the Apples.\n\n||@The Fate of Atlantis: Judgment of Atlantis: Phanes fell in love with a human and had her neurotransmitter removed by surgery. He was exiled from Eden and fled to [[Atlantis]], and the Isu erased his name from their histories. The removal led to the birth of [[Eve]], the first [[hybrid]].|| The project was nonetheless considered a success at first.",
+      "media": [
+        "The Fate of Atlantis: Judgment of Atlantis",
+        "Assassin's Creed: Odyssey"
+      ]
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "creators",
+      "note": "The Isu ran the programme to build a servant species."
+    },
+    {
+      "to": "Yaldabaoth",
+      "kind": "created-by",
+      "label": "overseer",
+      "note": "Father of Understanding when the project was commissioned."
+    },
+    {
+      "to": "Saklas",
+      "kind": "created-by",
+      "label": "overseer",
+      "note": "Mother of Wisdom when the project was commissioned."
+    },
+    {
+      "to": "Samael",
+      "kind": "created-by",
+      "label": "overseer",
+      "note": "Sacred Voice when the project was commissioned."
+    },
+    {
+      "to": "Phanes",
+      "kind": "created-by",
+      "label": "scientist",
+      "note": "Achieved the project's first success by altering the DNA of an existing species."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Bloodlines",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned"
+    },
+    {
+      "media": "Legacy of the First Blade: Bloodline",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Fate of Atlantis: Judgment of Atlantis",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The name comes from the Greek word anthropos, meaning 'human'.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Project Anthropos",
+      "url": "https://assassinscreed.fandom.com/wiki/Project_Anthropos",
+      "site": "acwiki"
+    }
+  ]
+}

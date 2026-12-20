@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 21,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/21.md",
+  "pages": [
+    {
+      "title": "Salve for a Fresh Wound",
+      "slug": "salve-for-a-fresh-wound",
+      "path": "research/cache/acwiki/text/sa/salve-for-a-fresh-wound.wiki",
+      "date": "c. 875",
+      "location": "Lincolnscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 17484
+    },
+    {
+      "title": "Where the Stone Falls",
+      "slug": "where-the-stone-falls",
+      "path": "research/cache/acwiki/text/wh/where-the-stone-falls.wiki",
+      "date": "c. 875",
+      "location": "Lincoln, Lincolnscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 21371
+    }
+  ]
+}

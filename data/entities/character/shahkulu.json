@@ -1,0 +1,247 @@
+{
+  "id": "shahkulu",
+  "type": "character",
+  "wiki_title": "Shahkulu",
+  "name": "Shahkulu",
+  "aliases": [
+    "The Renegade"
+  ],
+  "tagline": "Turkmen Templar and leader of the Qizilbash uprising against the Ottoman Empire",
+  "summary": "Shahkulu was a Turkmen orphan from eastern Anatolia who joined the Byzantine Rite of the Templar Order and led the Qizilbash rebellion against the Ottomans by 1511. He partnered with the Byzantine heir Manuel Palaiologos. In 2012 Abstergo used his genetic memories as the Renegade, an Animi Avatar in *Assassin's Creed: Revelations*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1511,
+    "end": 1512,
+    "label": "Ottoman Empire"
+  },
+  "facts": {
+    "died": {
+      "year": 1512,
+      "month": 3,
+      "label": "March 1512",
+      "place": "Derinkuyu",
+      "killer": "Ezio Auditore da Firenze"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Turkmen",
+    "occupations": [
+      "Templar",
+      "rebel leader"
+    ],
+    "affiliations": [
+      {
+        "group": "Byzantine Rite of the Templar Order"
+      },
+      {
+        "group": "Templars"
+      }
+    ],
+    "historical": true,
+    "voice": "Tony Calabretta",
+    "first_appearance": "Assassin's Creed: Revelations"
+  },
+  "sections": [
+    {
+      "heading": "Orphan of the Anatolian frontier",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Shahkulu was born into a Turkmen tribe in eastern Anatolia, on the edge of [[Ottoman Empire]] territory, where the Ottomans oppressed it. An Ottoman ambush on the tribe left him orphaned while he was young. Hungry for revenge and for somewhere to belong, he was taken in by [[Safavid Empire|Safavid]] sympathizers, and later joined the [[Byzantine Rite of the Templar Order|Byzantine Rite]] of the [[Templars|Templar Order]]. His hatred of the Ottoman Turks grew out of what they had done to his people, and it extended to anyone who opposed the Templar ideology.\n\nBy 1511 he led the Shahkulu rebellion, a widespread uprising in Anatolia by the pro-Shia, pro-Safavid [[Qizilbash]] against the Ottomans."
+    },
+    {
+      "heading": "Partnership with Manuel Palaiologos",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Around 1511 he allied with a fellow Templar, [[Manuel Palaiologos]], heir to the fallen [[Byzantine Empire]]. He helped Manuel rebuild the Byzantine remnants, partly in the expectation of a reward if the Empire was restored. The pairing was uneasy, because the Byzantines had been enemies of his people as the Ottomans were.\n\nIn mid-1511 the two met the Janissary captain [[Tarik Barleti]] in [[Constantinople]] to gain access to the [[Harbor of Theodosius|Arsenal]] and check a shipment of weapons Tarik had promised their forces. While inspecting the [[firearm]]s he reminded Manuel of the help he had given, and Manuel assured him the debt would be remembered."
+    },
+    {
+      "heading": "Derinkuyu, 1512",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1512 Shahkulu withdrew to the Templar headquarters at [[Derinkuyu]] in [[Cappadocia]]. Several of Tarik's spies were held there, and since they were Ottoman Turks he personally beat many of them to death. Manuel reprimanded him for it, and he ordered his men to bring the survivors to the chapel for a public torture and execution. A guard said he had no key, and Shahkulu told him to find it.\n\nThe Assassin [[Ezio Auditore da Firenze]] had been spying on the meeting and set out to take the key first. A crowd gathered at the chapel, and Shahkulu began beating a spy named [[Janos]] in the courtyard. [[Dilara]], a fellow spy, had led Ezio there, and he climbed onto a cross above Shahkulu. ||He tried to kill the renegade with his [[Hidden Blade]], but Shahkulu's armor saved him and he grabbed Ezio by the throat. Ezio stabbed him in the chest with his [[Hookblade]], and Shahkulu threw him aside. They fought a duel, with Byzantine troops helping Shahkulu, and Ezio killed him.||"
+    },
+    {
+      "heading": "The Renegade in the Animus",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 2012 [[Abstergo Industries]] used his genetic memories as an Animi Avatar, titled the Renegade, in the second stage of training for its [[Animus]] recruits."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1511,
+      "label": "By 1511",
+      "text": "Leads the Qizilbash uprising in Anatolia against the Ottoman Empire.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 1511,
+      "circa": true,
+      "label": "c. 1511",
+      "text": "Forms a partnership with Manuel Palaiologos.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Manuel Palaiologos"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "Mid-1511",
+      "text": "Meets Manuel and Tarik Barleti in Constantinople to inspect a weapons shipment at the Arsenal.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Manuel Palaiologos",
+        "Tarik Barleti"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Retreats to the Templar headquarters at Derinkuyu and has captured Ottoman spies beaten and held for public execution.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Derinkuyu",
+      "refs": [
+        "Tarik Barleti",
+        "Janos"
+      ]
+    },
+    {
+      "year": 1512,
+      "month": 3,
+      "label": "March 1512",
+      "text": "Fights Ezio Auditore da Firenze in the chapel at Derinkuyu and is killed.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Derinkuyu",
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Abstergo uses his genetic memories as the Renegade Animi Avatar.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Abstergo Industries"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Byzantine Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "Templars",
+      "kind": "member-of"
+    },
+    {
+      "to": "Manuel Palaiologos",
+      "kind": "ally-of",
+      "label": "partner",
+      "note": "An uneasy alliance, since the Byzantines had been enemies of his people."
+    },
+    {
+      "to": "Tarik Barleti",
+      "kind": "ally-of",
+      "note": "Tarik promised the weapons shipment he inspected at the Arsenal."
+    },
+    {
+      "to": "Ottoman Empire",
+      "kind": "enemy-of",
+      "note": "They destroyed his tribe and he led a rebellion against them."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of",
+      "label": "Assassin opponent"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Janos",
+      "kind": "enemy-of",
+      "label": "captive",
+      "note": "He began beating the captured spy to death in the chapel courtyard."
+    },
+    {
+      "to": "Derinkuyu",
+      "kind": "based-in",
+      "note": "The Templar headquarters where he retreated in 1512."
+    },
+    {
+      "to": "Derinkuyu",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Qizilbash",
+      "kind": "ally-of",
+      "note": "He led their uprising in Anatolia."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "antagonist",
+      "note": "Voiced by Tony Calabretta; the Renegade Animi Avatar in the second stage of Animus training."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "The historical Şahkulu (Turkish for 'servant of the shah') ||@Assassin's Creed: Revelations: was killed by the Ottomans in 1511, at the end of his failed rebellion, though how he died is unknown. The game has him die in 1512.||",
+      "certainty": "disputed"
+    },
+    {
+      "kind": "development",
+      "text": "He was introduced in *Assassin's Creed: Revelations* (2011), voiced by Tony Calabretta."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shahkulu",
+      "url": "https://assassinscreed.fandom.com/wiki/Shahkulu",
+      "site": "acwiki"
+    },
+    {
+      "title": "Şahkulu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/%C5%9Eahkulu",
+      "site": "wikipedia"
+    }
+  ]
+}

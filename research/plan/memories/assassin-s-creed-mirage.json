@@ -1,0 +1,499 @@
+{
+  "game": "assassin-s-creed-mirage",
+  "title": "Assassin's Creed: Mirage",
+  "count": 54,
+  "chains": [
+    [
+      {
+        "title": "The Master Thief of Anbar",
+        "slug": "the-master-thief-of-anbar",
+        "path": "research/cache/acwiki/text/th/the-master-thief-of-anbar.wiki",
+        "date": "11 – 12 December 861",
+        "location": "Anbar, Abbasid Caliphate",
+        "source": "Basim ibn Ishaq",
+        "length": 42031
+      },
+      {
+        "title": "A New Beginning",
+        "slug": "a-new-beginning",
+        "path": "research/cache/acwiki/text/a-/a-new-beginning.wiki",
+        "date": "February 862",
+        "location": "Alamut",
+        "source": "Basim ibn Ishaq",
+        "length": 38156
+      },
+      {
+        "title": "Taking Flight",
+        "slug": "taking-flight",
+        "path": "research/cache/acwiki/text/ta/taking-flight.wiki",
+        "date": "862",
+        "location": "Alamut",
+        "source": "Basim Ibn Ishaq",
+        "length": 14386
+      },
+      {
+        "title": "Baghdad Bound",
+        "slug": "baghdad-bound",
+        "path": "research/cache/acwiki/text/ba/baghdad-bound.wiki",
+        "date": "860s",
+        "location": "Outskirts of Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 5000
+      },
+      {
+        "title": "Follow Nur's Lead",
+        "slug": "follow-nur-s-lead",
+        "path": "research/cache/acwiki/text/fo/follow-nur-s-lead.wiki",
+        "date": "860s",
+        "location": "Harbiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 6177
+      },
+      {
+        "title": "Zeroing In",
+        "slug": "zeroing-in",
+        "path": "research/cache/acwiki/text/ze/zeroing-in.wiki",
+        "date": "860s",
+        "location": "Harbiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 5119
+      },
+      {
+        "title": "Jailbreak",
+        "slug": "jailbreak",
+        "path": "research/cache/acwiki/text/ja/jailbreak.wiki",
+        "date": "860s",
+        "location": "Baghdad, Abbasid Caliphate",
+        "source": "Basim ibn Ishaq",
+        "length": 13316
+      },
+      {
+        "title": "A Delicate Alliance",
+        "slug": "a-delicate-alliance",
+        "path": "research/cache/acwiki/text/a-/a-delicate-alliance.wiki",
+        "date": "862",
+        "location": "Baghdad, Abbasid Caliphate Water Mill, Wilderness, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 8255
+      },
+      {
+        "title": "First Order",
+        "slug": "first-order",
+        "path": "research/cache/acwiki/text/fi/first-order.wiki",
+        "date": "860s",
+        "location": "Caravanserai, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 23527
+      },
+      {
+        "title": "Old Wounds (Mirage)",
+        "slug": "old-wounds-mirage",
+        "path": "research/cache/acwiki/text/ol/old-wounds-mirage.wiki",
+        "date": "860s",
+        "location": "Anbar, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 3413
+      },
+      {
+        "title": "Branching Out",
+        "slug": "branching-out",
+        "path": "research/cache/acwiki/text/br/branching-out.wiki",
+        "date": "860s",
+        "location": "Harbiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 4354
+      },
+      {
+        "title": "Fire and Wisdom",
+        "slug": "fire-and-wisdom",
+        "path": "research/cache/acwiki/text/fi/fire-and-wisdom.wiki",
+        "date": "860s",
+        "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 5358
+      },
+      {
+        "title": "House of Wisdom (memory)",
+        "slug": "house-of-wisdom-memory",
+        "path": "research/cache/acwiki/text/ho/house-of-wisdom-memory.wiki",
+        "date": "860s",
+        "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 3173
+      },
+      {
+        "title": "Find the Missing Brother",
+        "slug": "find-the-missing-brother",
+        "path": "research/cache/acwiki/text/fi/find-the-missing-brother.wiki",
+        "date": "860s",
+        "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim ibn Ishaq",
+        "length": 16526
+      },
+      {
+        "title": "Report to the Rafiq",
+        "slug": "report-to-the-rafiq",
+        "path": "research/cache/acwiki/text/re/report-to-the-rafiq.wiki",
+        "date": "860s",
+        "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 3354
+      },
+      {
+        "title": "The Great Symposium",
+        "slug": "the-great-symposium",
+        "path": "research/cache/acwiki/text/th/the-great-symposium.wiki",
+        "date": "860s",
+        "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 30022
+      },
+      {
+        "title": "A Job Well Done",
+        "slug": "a-job-well-done",
+        "path": "research/cache/acwiki/text/a-/a-job-well-done.wiki",
+        "date": "860s",
+        "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 3452
+      },
+      {
+        "title": "Coins and Daggers",
+        "slug": "coins-and-daggers",
+        "path": "research/cache/acwiki/text/co/coins-and-daggers.wiki",
+        "date": "860s",
+        "location": "Karkh, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 8798
+      },
+      {
+        "title": "Coin, Corruption and Tea",
+        "slug": "coin-corruption-and-tea",
+        "path": "research/cache/acwiki/text/co/coin-corruption-and-tea.wiki",
+        "date": "860s",
+        "location": "Karkh, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 14503
+      },
+      {
+        "title": "A Faceless Feather",
+        "slug": "a-faceless-feather",
+        "path": "research/cache/acwiki/text/a-/a-faceless-feather.wiki",
+        "date": "860s",
+        "location": "Karkh, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 5139
+      },
+      {
+        "title": "Gilded Butterflies",
+        "slug": "gilded-butterflies",
+        "path": "research/cache/acwiki/text/gi/gilded-butterflies.wiki",
+        "date": "860s",
+        "location": "Karkh, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 28791
+      },
+      {
+        "title": "A Grand End",
+        "slug": "a-grand-end",
+        "path": "research/cache/acwiki/text/a-/a-grand-end.wiki",
+        "date": "860s",
+        "location": "Karkh, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 2589
+      },
+      {
+        "title": "Blood and Shadows",
+        "slug": "blood-and-shadows",
+        "path": "research/cache/acwiki/text/bl/blood-and-shadows.wiki",
+        "date": "860s",
+        "location": "Sharqiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 6006
+      },
+      {
+        "title": "The Hunter",
+        "slug": "the-hunter",
+        "path": "research/cache/acwiki/text/th/the-hunter.wiki",
+        "date": "860s",
+        "location": "Jarjaraya, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 20575
+      },
+      {
+        "title": "The Raptor and the Demon",
+        "slug": "the-raptor-and-the-demon",
+        "path": "research/cache/acwiki/text/th/the-raptor-and-the-demon.wiki",
+        "date": "862",
+        "location": "Sharqiyah, Karkh, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 6570
+      },
+      {
+        "title": "The Hunt",
+        "slug": "the-hunt",
+        "path": "research/cache/acwiki/text/th/the-hunt.wiki",
+        "date": "862",
+        "location": "Sharqiyah, Karkh, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 5883
+      },
+      {
+        "title": "Bird Trap",
+        "slug": "bird-trap",
+        "path": "research/cache/acwiki/text/bi/bird-trap.wiki",
+        "date": "862",
+        "location": "Sharqiyah, Karkh, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 7117
+      },
+      {
+        "title": "The Chase (Mirage)",
+        "slug": "the-chase-mirage",
+        "path": "research/cache/acwiki/text/th/the-chase-mirage.wiki",
+        "date": "860s",
+        "location": "Sharqiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 2932
+      },
+      {
+        "title": "Den of the Beast",
+        "slug": "den-of-the-beast",
+        "path": "research/cache/acwiki/text/de/den-of-the-beast.wiki",
+        "date": "860s",
+        "location": "Sharqiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim ibn Ishaq",
+        "length": 14924
+      },
+      {
+        "title": "The Return (Mirage)",
+        "slug": "the-return-mirage",
+        "path": "research/cache/acwiki/text/th/the-return-mirage.wiki",
+        "date": "860s",
+        "location": "Sharqiyah, Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 4498
+      },
+      {
+        "title": "The Head of the Snake",
+        "slug": "the-head-of-the-snake",
+        "path": "research/cache/acwiki/text/th/the-head-of-the-snake.wiki",
+        "date": "860s",
+        "location": "Anbar, Abbasid CaliphateBaghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 8728
+      },
+      {
+        "title": "Valley of Memory (memory)",
+        "slug": "valley-of-memory-memory",
+        "path": "research/cache/acwiki/text/va/valley-of-memory-memory.wiki",
+        "date": "860s",
+        "location": "Baghdad, Abbasid CaliphateAl-Ula, Abbasid Caliphate",
+        "source": "Basim ibn Ishaq",
+        "length": 4101
+      },
+      {
+        "title": "The Ones Who Remain",
+        "slug": "the-ones-who-remain",
+        "path": "research/cache/acwiki/text/th/the-ones-who-remain.wiki",
+        "date": "860s",
+        "location": "Southern Wilds, Abbasid Caliphate",
+        "source": "Basim ibn Ishaq",
+        "length": 13815
+      },
+      {
+        "title": "Wares and Shadows",
+        "slug": "wares-and-shadows",
+        "path": "research/cache/acwiki/text/wa/wares-and-shadows.wiki",
+        "date": "860s",
+        "location": "AlUla, Abbasid Caliphate",
+        "source": "Basim ibn Ishaq",
+        "length": 4122
+      },
+      {
+        "title": "The Heart of Corruption",
+        "slug": "the-heart-of-corruption",
+        "path": "research/cache/acwiki/text/th/the-heart-of-corruption.wiki",
+        "date": "860s",
+        "location": "AlUla, Abbasid Caliphate",
+        "source": "Basim ibn Ishaq",
+        "length": 15078
+      },
+      {
+        "title": "House of Memories",
+        "slug": "house-of-memories",
+        "path": "research/cache/acwiki/text/ho/house-of-memories.wiki",
+        "date": "860s",
+        "location": "al-Ula Oasis, Abbasid Caliphate",
+        "source": "Basim ibn Ishaq",
+        "length": 5188
+      },
+      {
+        "title": "Tracks in the Desert",
+        "slug": "tracks-in-the-desert",
+        "path": "research/cache/acwiki/text/tr/tracks-in-the-desert.wiki",
+        "date": "860s",
+        "location": "Ramm Valley, Abbasid Caliphate",
+        "source": "Basim ibn Ishaq",
+        "length": 8460
+      },
+      {
+        "title": "In the Vulture's Nest",
+        "slug": "in-the-vulture-s-nest",
+        "path": "research/cache/acwiki/text/in/in-the-vulture-s-nest.wiki",
+        "date": "860s",
+        "location": "Northern Wilds, Abbasid Caliphate",
+        "source": "Basim ibn Ishaq",
+        "length": 19583
+      }
+    ],
+    [
+      {
+        "title": "A Dance with Thieves",
+        "slug": "a-dance-with-thieves",
+        "path": "research/cache/acwiki/text/a-/a-dance-with-thieves.wiki",
+        "date": "860s",
+        "location": "Baghdad, Abbasid CaliphateWilderness, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 8973
+      },
+      {
+        "title": "Secrets, Spoken and Unspoken",
+        "slug": "secrets-spoken-and-unspoken",
+        "path": "research/cache/acwiki/text/se/secrets-spoken-and-unspoken.wiki",
+        "date": "860s",
+        "location": "Baghdad, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 8477
+      },
+      {
+        "title": "Meet the King",
+        "slug": "meet-the-king",
+        "path": "research/cache/acwiki/text/me/meet-the-king.wiki",
+        "date": "860s",
+        "location": "Wilderness, Abbasid Caliphate",
+        "source": "Basim Ibn Ishaq",
+        "length": 6299
+      }
+    ]
+  ],
+  "loose": [
+    {
+      "title": "Contact the Rebels",
+      "slug": "contact-the-rebels",
+      "path": "research/cache/acwiki/text/co/contact-the-rebels.wiki",
+      "date": "860s",
+      "location": "Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 6368
+    },
+    {
+      "title": "Follow the Fiery Trail",
+      "slug": "follow-the-fiery-trail",
+      "path": "research/cache/acwiki/text/fo/follow-the-fiery-trail.wiki",
+      "date": "860s",
+      "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 11480
+    },
+    {
+      "title": "In Pursuit of Truth",
+      "slug": "in-pursuit-of-truth",
+      "path": "research/cache/acwiki/text/in/in-pursuit-of-truth.wiki",
+      "date": "860s",
+      "location": "Alamut",
+      "source": "Basim ibn Ishaq",
+      "length": 23552
+    },
+    {
+      "title": "Judge and Executioner",
+      "slug": "judge-and-executioner",
+      "path": "research/cache/acwiki/text/ju/judge-and-executioner.wiki",
+      "date": "860s",
+      "location": "Round City, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 12401
+    },
+    {
+      "title": "Like Father, Like Son",
+      "slug": "like-father-like-son",
+      "path": "research/cache/acwiki/text/li/like-father-like-son.wiki",
+      "date": "860s",
+      "location": "Jarjaraya, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 5311
+    },
+    {
+      "title": "Of Toil and Taxes",
+      "slug": "of-toil-and-taxes",
+      "path": "research/cache/acwiki/text/of/of-toil-and-taxes.wiki",
+      "date": "860s",
+      "location": "Karkh, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 12754
+    },
+    {
+      "title": "One Final Counsel",
+      "slug": "one-final-counsel",
+      "path": "research/cache/acwiki/text/on/one-final-counsel.wiki",
+      "date": "860s",
+      "location": "Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 3143
+    },
+    {
+      "title": "The Fox and the Hunter",
+      "slug": "the-fox-and-the-hunter",
+      "path": "research/cache/acwiki/text/th/the-fox-and-the-hunter.wiki",
+      "date": "860s",
+      "location": "Round City, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 7933
+    },
+    {
+      "title": "The Last Journey",
+      "slug": "the-last-journey",
+      "path": "research/cache/acwiki/text/th/the-last-journey.wiki",
+      "date": "860s",
+      "location": "Baghdad, Abbasid CaliphateAnbar, Abbasid CaliphateAlamut",
+      "source": "Basim Ibn Ishaq",
+      "length": 8077
+    },
+    {
+      "title": "The Serpent's Nest",
+      "slug": "the-serpent-s-nest",
+      "path": "research/cache/acwiki/text/th/the-serpent-s-nest.wiki",
+      "date": "860s",
+      "location": "Round City, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 6876
+    },
+    {
+      "title": "The Servant and the Impostor",
+      "slug": "the-servant-and-the-impostor",
+      "path": "research/cache/acwiki/text/th/the-servant-and-the-impostor.wiki",
+      "date": "860s",
+      "location": "Round City, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 14121
+    },
+    {
+      "title": "The Toll of Greed",
+      "slug": "the-toll-of-greed",
+      "path": "research/cache/acwiki/text/th/the-toll-of-greed.wiki",
+      "date": "860s",
+      "location": "Karkh, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 2624
+    },
+    {
+      "title": "To Catch a Demon",
+      "slug": "to-catch-a-demon",
+      "path": "research/cache/acwiki/text/to/to-catch-a-demon.wiki",
+      "date": "860s",
+      "location": "Sharqiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 5419
+    }
+  ]
+}

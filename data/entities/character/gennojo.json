@@ -1,0 +1,160 @@
+{
+  "id": "gennojo",
+  "type": "character",
+  "wiki_title": "Gennojo",
+  "name": "Gennojo",
+  "aliases": [],
+  "tagline": "Charming Kyoto thief and explosives expert of the late Sengoku period",
+  "summary": "Gennojo was a Japanese thief and explosives expert active in the late Sengoku period. He is an ally the kunoichi Fujibayashi Naoe can recruit into her league in *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1582,
+    "end": 1582,
+    "label": "Sengoku-period Japan"
+  },
+  "facts": {
+    "died": {
+      "year": 1582,
+      "label": "1582",
+      "place": "Nijō Castle",
+      "cause": "suicide with a bomb"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Japanese",
+    "occupations": [
+      "thief",
+      "explosives expert"
+    ],
+    "affiliations": [
+      {
+        "group": "Japanese Brotherhood of Assassins",
+        "role": "possible recruit of the Kakushiba ikki"
+      }
+    ],
+    "historical": false,
+    "voice": "Mackenyu",
+    "first_appearance": "Assassin's Creed: Shadows"
+  },
+  "sections": [
+    {
+      "heading": "A thief in Kyoto",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Gennojo (源之丞) was a charming man who drowned his sorrows in alcohol. He lost his parents young. His overseer, the [[samurai]] [[Tatsugoro]], murdered them after Gennojo stole his [[katana]]. The loss turned him against [[daimyō]] rule, and he set out to fight corruption as a thief and explosives expert.\n\nWhen [[Fujibayashi Naoe]] was gathering her newly formed league, the [[Japanese Brotherhood of Assassins|Kakushiba ikki]], she sought him out. He was then trying to feed the starving people of [[Kyoto]] by stealing the rice stored in [[Nijō Castle]] and handing it out. Naoe helped him with the theft, and in return he agreed to join her."
+    },
+    {
+      "heading": "Tatsugoro and the rice store",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows",
+      "body": "On the mission Gennojo met Tatsugoro again. It brought his trauma back and he lost faith in what he was doing. He then killed himself with a bomb, blowing up the same rice store he had meant to rob, and Naoe could not stop him despite her efforts.\n\nThe game's Canon Mode follows this ending, so Gennojo cannot be recruited there. That makes him the one ally who was never recruited by Naoe or [[Yasuke]]. After the story of *Claws of Awaji*, when Yasuke visits [[Fujibayashi Tsuyu|Tsuyu]] at [[Naoe's House|her home]], she asks whether he and Naoe are lovers. If Naoe had romanced Gennojo, Yasuke mentions it as though Gennojo were dead, even if the player kept him alive."
+    },
+    {
+      "heading": "Among the recruits",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "A recruited Gennojo is a possible love interest for Naoe, and the inhabitants of [[Tomiko's Homestead|the homestead]] mostly say she could do much better. If Naoe romances him, he tries to make her jealous by praising [[Rokkaku Katsuhime|Katsuhime]] in front of her, which unsettles both women. He also teases the other recruits. With [[Oni-yuri]] he trades pranks: Oni-yuri leaves a \"little surprise\" in his drink, and he answers by stealing something embarrassing from Oni-yuri and leaving it in plain view. He once takes [[Nagoya Yagoro]]'s [[Hidden Blade]] while Yagoro sleeps, studies it, and puts it straight back.",
+      "certainty": "non-canon"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Gennojo dies at Nijō Castle in Kyoto, blowing up the rice store he had meant to steal from.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Nijō Castle",
+      "refs": [
+        "Fujibayashi Naoe",
+        "Tatsugoro"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "ally-of",
+      "label": "Recruiter",
+      "note": "She sought him out for her league and helped him with the rice theft in return."
+    },
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "partner-of",
+      "label": "Possible love interest",
+      "note": "He can be romanced by Naoe in the game.",
+      "certainty": "non-canon"
+    },
+    {
+      "to": "Japanese Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "Kakushiba ikki",
+      "note": "Naoe's newly formed league. In Canon Mode he is never recruited.",
+      "certainty": "non-canon"
+    },
+    {
+      "to": "Tatsugoro",
+      "kind": "enemy-of",
+      "label": "Samurai overseer",
+      "note": "He murdered Gennojo's parents after Gennojo stole his katana."
+    },
+    {
+      "to": "Oni-yuri",
+      "kind": "friend-of",
+      "label": "Prank rival",
+      "note": "If both are recruited they trade pranks.",
+      "certainty": "non-canon"
+    },
+    {
+      "to": "Nagoya Yagoro",
+      "kind": "friend-of",
+      "label": "Fellow recruit",
+      "note": "He may take Yagoro's Hidden Blade as he sleeps and then return it.",
+      "certainty": "non-canon"
+    },
+    {
+      "to": "Nijō Castle",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Kyoto",
+      "kind": "lived-in",
+      "label": "City he fed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "major",
+      "note": "Thief and explosives expert recruited into the Brotherhood."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Gennojo was created for the 2025 game. American-Japanese actor Mackenyu provided the motion capture and both the English and Japanese voices. His involvement was first announced on 6 February 2025, a month before release.",
+      "kind": "development"
+    },
+    {
+      "text": "Canon Mode makes recruiting him impossible, because ||the canon outcome of his questline is his suicide||.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gennojo",
+      "url": "https://assassinscreed.fandom.com/wiki/Gennojo",
+      "site": "acwiki"
+    }
+  ]
+}

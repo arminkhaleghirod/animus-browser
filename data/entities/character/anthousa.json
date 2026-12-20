@@ -1,0 +1,181 @@
+{
+  "id": "anthousa",
+  "type": "character",
+  "wiki_title": "Anthousa",
+  "name": "Anthousa",
+  "aliases": [],
+  "tagline": "Leader of Korinth's hetaerae who knew Kassandra's mother Myrrine",
+  "summary": "Anthousa was a hetaera who lived near the Porneion in Korinth in the 5th century BCE and led the city's hetaerae. She was an associate of the Athenian Alkibiades, and sheltered Myrrine years before the misthios Kassandra came to Korinth looking for her. She appears in *Assassin's Creed: Odyssey* and its novelization, voiced by Daphne Alexander in the game.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -445,
+    "end": -430,
+    "label": "Classical Greece"
+  },
+  "facts": {
+    "gender": "female",
+    "species": "human",
+    "nationality": "Korinthian",
+    "occupations": [
+      "hetaera",
+      "leader of the Korinthian hetaerae"
+    ],
+    "voice": "Daphne Alexander",
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Leader of the hetaerae",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "From at least the 440s BCE Anthousa led the [[Courtesan|*hetaerai*]] of [[Korinth]]. She once met [[Myrrine]], a wanderer and the daughter of King [[Leonidas I of Sparta]], who had left home after an accident on [[Mount Taygetos]]. Anthousa sheltered her from a downpour and tried to get her to talk about her past, but learned little. Myrrine later left Korinth after winning a ship, the [[Siren Song]], at dice.\n\nAnthousa also knew the Athenian noble [[Alkibiades]], a student of [[Sokrates]], and [[Aspasia]], wife of the statesman [[Perikles]]."
+    },
+    {
+      "heading": "The Monger and the misthios",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "body": "In the 430s BCE Anthousa came into conflict with [[the Monger]], a thug who was ||@Assassin's Creed: Odyssey: secretly a member of the Peloponnesian League branch of the Cult of Kosmos||. With the Cult's help he seized Korinth and Korinthia and left Anthousa and her hetaerae stranded in the [[Akrokorinth]].\n\nSparta, as Korinth's ally, sent the officer [[Brasidas]] to help. The two disagreed on how to deal with the Monger: Anthousa wanted him killed in public, while Brasidas and Sparta wanted a quiet killing.\n\nDuring the [[Peloponnesian War]], a young girl named [[Phoibe]], who worked for Aspasia, told Anthousa that the misthios [[Kassandra]] had arrived. Anthousa watched Kassandra protect worshippers from the Monger's men at the [[Temple of Aphrodite, Korinth|Temple of Aphrodite]], then introduced herself at the [[Spring of Peirene]]. She offered information about Myrrine in exchange for help, and Kassandra aided several of her hetaerae, among them [[Damalis]] and [[Erinna]].\n\n||@Assassin's Creed: Odyssey (novel): Kassandra killed the Monger in his warehouse and put his remains on public show, against Brasidas' wishes.|| Afterwards Anthousa told Kassandra all she knew of Myrrine, including her departure after the dice game, and wished her luck in the search."
+    }
+  ],
+  "moments": [
+    {
+      "year": -440,
+      "circa": true,
+      "label": "440s BCE",
+      "text": "Anthousa is already leader of the Korinthian hetaerae, and shelters the wandering Myrrine.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Korinth",
+      "refs": [
+        "Myrrine"
+      ]
+    },
+    {
+      "year": -435,
+      "circa": true,
+      "label": "430s BCE",
+      "text": "Anthousa comes into conflict with the Monger, who takes over Korinth with the Cult of Kosmos and leaves her and the hetaerae stranded in the Akrokorinth.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Korinth",
+      "refs": [
+        "the Monger",
+        "Akrokorinth",
+        "Brasidas"
+      ]
+    },
+    {
+      "year": -430,
+      "circa": true,
+      "label": "c. 430 BCE",
+      "text": "During the Peloponnesian War Anthousa meets Kassandra at the Spring of Peirene and trades information on Myrrine for her help against the Monger.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Korinth",
+      "refs": [
+        "Kassandra",
+        "Spring of Peirene"
+      ]
+    },
+    {
+      "year": -430,
+      "circa": true,
+      "label": "c. 430 BCE",
+      "text": "||@Assassin's Creed: Odyssey (novel): Kassandra kills the Monger in his warehouse.|| Anthousa then tells her what she knows of Myrrine.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "place": "Korinth",
+      "refs": [
+        "Kassandra",
+        "the Monger"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey (novel)"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Kassandra",
+      "kind": "ally-of",
+      "note": "Anthousa gave information on Myrrine in exchange for Kassandra's help against the Monger."
+    },
+    {
+      "to": "Myrrine",
+      "kind": "friend-of",
+      "note": "Anthousa gave her shelter in Korinth."
+    },
+    {
+      "to": "Alkibiades",
+      "kind": "ally-of",
+      "label": "associate"
+    },
+    {
+      "to": "Aspasia",
+      "kind": "ally-of",
+      "label": "acquaintance"
+    },
+    {
+      "to": "the Monger",
+      "kind": "enemy-of",
+      "label": "thug who seized Korinth"
+    },
+    {
+      "to": "Brasidas",
+      "kind": "ally-of",
+      "label": "Spartan officer sent to help",
+      "note": "They disagreed over how to kill the Monger."
+    },
+    {
+      "to": "Damalis",
+      "kind": "ally-of",
+      "label": "hetaera under her leadership"
+    },
+    {
+      "to": "Erinna",
+      "kind": "ally-of",
+      "label": "hetaera under her leadership"
+    },
+    {
+      "to": "Korinth",
+      "kind": "based-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting",
+      "note": "Korinthian hetaera who trades Myrrine leads for Kassandra's help against the Monger"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "supporting",
+      "note": "Appears in the novelization of the Korinth storyline"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Her name comes from the Greek word ἄνθος (ánthos), 'flower'.",
+      "kind": "development"
+    },
+    {
+      "text": "After the quest \"Follow That Boat\", one of two impact quests about Anthousa opens: \"Rival Lovers\" or \"Competing Admirers\". In them a male politician and a female writer both court her.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anthousa",
+      "url": "https://assassinscreed.fandom.com/wiki/Anthousa",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "great-chain",
+  "type": "location",
+  "wiki_title": "Great Chain",
+  "name": "Great Chain",
+  "aliases": [],
+  "tagline": "Defensive chain between two towers across the mouth of the Golden Horn in Constantinople",
+  "summary": "The Great Chain was a giant chain hung between two large towers at the mouth of the Golden Horn, the harbor inlet of Constantinople. Raised across the entrance, it stopped ships from entering or leaving. It was built around 1000 CE.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1000,
+    "end": 1511,
+    "label": "Byzantine and Ottoman Constantinople"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Constantinople",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Guarding the Golden Horn",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "The chain hung between two large towers at the mouth of the [[Golden Horn]]. Raised across the entrance, it kept ships from passing in or out of the inlet. After it was built, around 1000 CE, it protected the undefended ports of [[Constantinople]] from enemy warships for more than 400 years, and only a few men found a way around it.\n\nIn 1453 Sultan [[Mehmet II]] bypassed the [[Byzantine Empire|Byzantine]] defenses by sliding his warships on greased tracks over the hills of [[Galata District|Galata]] and into the Golden Horn, far upriver from the chain."
+    },
+    {
+      "heading": "The Janissaries raise the chain, 1511",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Revelations – Discover Your Legacy",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "In 1511 the [[Janissaries]] raised the chain ||@Assassin's Creed: Revelations: to catch the killer of their captain, [[Tarik Barleti]], and keep that person from escaping by ship||. ||@Assassin's Creed: Revelations: The Assassin responsible, [[Ezio Auditore da Firenze]], won the help of [[Yusuf Tazim]] and the other [[Ottoman Brotherhood of Assassins|Ottoman Assassins]] to break through. He brought down one of the supporting towers with a powerful [[Bombs|explosive]], destroying the chain, burned through the Ottoman fleet with [[Greek fire]], and escaped on a ship bound for [[Cappadocia]].||\n\n[[Murat Bin Husn]], a Janissary and fellow Assassin, had renovated the chain shortly before."
+    },
+    {
+      "heading": "Murat Bin Husn leaves the city",
+      "media": [
+        "Assassin's Creed: Revelations – Discover Your Legacy"
+      ],
+      "body": "||When word of the chain's destruction reached Murat Bin Husn, he feared punishment and left Constantinople with his family.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1000,
+      "circa": true,
+      "label": "c. 1000",
+      "text": "The Great Chain is built across the mouth of the Golden Horn.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople"
+    },
+    {
+      "year": 1453,
+      "label": "1453",
+      "text": "Mehmet II avoids the chain by sliding his warships over the hills of Galata into the Golden Horn.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Golden Horn",
+      "refs": [
+        "Mehmet II",
+        "Galata District"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "The Janissaries raise the chain. ||Ezio Auditore destroys it with an explosive and sets the Ottoman fleet on fire with Greek fire.||",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Janissaries",
+        "Yusuf Tazim"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Murat Bin Husn, who had recently renovated the chain, ||flees Constantinople with his family, fearing punishment for its destruction.||",
+      "media": [
+        "Assassin's Creed: Revelations – Discover Your Legacy"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Murat Bin Husn"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Constantinople",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Golden Horn",
+      "kind": "located-in",
+      "label": "harbor inlet it guards"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "The Janissaries raise the chain and Ezio brings down a tower to destroy it."
+    },
+    {
+      "media": "Assassin's Creed: Revelations – Discover Your Legacy",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "There is no evidence that the Great Chain was still used after the Byzantine era.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Great Chain",
+      "url": "https://assassinscreed.fandom.com/wiki/Great_Chain",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Revelations – Discover Your Legacy",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Revelations_–_Discover_Your_Legacy",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Rebellion",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Rebellion",
+      "site": "acwiki"
+    }
+  ]
+}

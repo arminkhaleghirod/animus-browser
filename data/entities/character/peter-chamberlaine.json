@@ -1,0 +1,224 @@
+{
+  "id": "peter-chamberlaine",
+  "type": "character",
+  "wiki_title": "Peter Chamberlaine",
+  "name": "Peter Chamberlaine",
+  "aliases": [
+    "The Gruff Commodore"
+  ],
+  "tagline": "Royal Navy commodore sent to the West Indies to put down piracy",
+  "summary": "Peter Chamberlaine was a British commodore who served in the West Indies during the Golden Age of Piracy. He was sent to help Governor Woodes Rogers offer King George's pardon to pirates, a policy he despised. He appears in *Assassin's Creed IV: Black Flag*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1660,
+    "end": 1718,
+    "label": "Golden Age of Piracy"
+  },
+  "facts": {
+    "born": {
+      "year": 1660,
+      "circa": true,
+      "label": "1660s",
+      "place": "Kingdom of England"
+    },
+    "died": {
+      "year": 1718,
+      "month": 7,
+      "day": 22,
+      "label": "22 July 1718",
+      "place": "Nassau",
+      "cause": "stabbed with a Hidden Blade",
+      "killer": "Edward Kenway"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "British",
+    "occupations": [
+      "Royal Navy commodore"
+    ],
+    "affiliations": [
+      {
+        "group": "Royal Navy",
+        "role": "commodore"
+      }
+    ],
+    "historical": false,
+    "voice": "Sean Pertwee",
+    "first_appearance": "Assassin's Creed IV: Black Flag"
+  },
+  "sections": [
+    {
+      "heading": "A commodore against the pirates",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Chamberlaine was a British commodore of the [[Royal Navy]], posted to the West Indies in the early eighteenth century. His orders were to assist [[Woodes Rogers]], Governor of [[the Bahamas]], with his reforms and with the issue of [[George I of Great Britain|King George]]'s pardon, which absolved pirates of their crimes.\n\nHe wanted no part of it. He hated pirates and would sooner have hanged them in numbers than give them another chance, and he made no secret of his contempt for Rogers himself. That contempt sat awkwardly with his fierce loyalty to the king. His brutality and disregard for civilians made him disliked by his superiors and his men, and Rogers, who struggled to rein in his own anger at the pirates, was among those who found him hard to bear."
+    },
+    {
+      "heading": "The parley at Nassau",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "In July 1718 Chamberlaine and Rogers put in at the pirate colony of [[Nassau]]. They offered the pardon to the island's self-styled governors, [[Benjamin Hornigold]], [[Charles Vane]] and [[Edward Thatch]], and met them in the local fort. Rogers framed the offer as an even-handed one. Chamberlaine threatened the pirates with death if they refused, and told them to accept the king's protection or watch the town be razed.\n\nHornigold accepted the pardon. Chamberlaine suspected a revolt, returned to his ship, [[HMS Milford]], and without consulting Rogers had his men [[Blockade of Nassau|blockade the harbor]]. His plan was to destroy every pirate ship at anchor at nightfall so that nobody could escape the island. ||@Assassin's Creed IV: Black Flag: Vane and [[Edward Kenway]] overheard the orders and decided to kill him, since their escape depended on those ships.||"
+    },
+    {
+      "heading": "Night in the harbor",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag",
+      "body": "Kenway followed a party of soldiers to the British encampment and boarded Chamberlaine's ship. The commodore was giving orders and did not see the pirate until Kenway dropped from the rigging and killed him with his Hidden Blades.\n\nIn his last moments Chamberlaine spoke of his hatred for Rogers and asked why Kenway and his kind would fight to protect their squalid [[Republic of Pirates|Pirate Republic]]. When Kenway said King George was no different, the dying man took offense and ordered him to know his place.\n\nThat night Kenway, Vane and [[Jack Rackham]] sent a retrofitted fireship, the [[Royal Phoenix]], into the middle of the blockade, and the pirates escaped. A year later, talking with Hornigold in [[Kingston]], Rogers said he regretted that Chamberlaine had not lived to see his methods clear piracy from Nassau and [[Madagascar]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1718,
+      "month": 7,
+      "label": "July 1718",
+      "text": "Chamberlaine and Woodes Rogers reach Nassau and offer the king's pardon to Hornigold, Vane and Thatch.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Woodes Rogers",
+        "Benjamin Hornigold",
+        "Charles Vane",
+        "Edward Thatch"
+      ]
+    },
+    {
+      "year": 1718,
+      "month": 7,
+      "day": 22,
+      "label": "22 July 1718",
+      "text": "Chamberlaine is killed aboard his ship by Edward Kenway, after ordering the blockade of Nassau's harbor.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Edward Kenway",
+        "Blockade of Nassau"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "year": 1719,
+      "label": "1719",
+      "text": "In Kingston, Rogers tells Hornigold he wishes Chamberlaine had lived to see his methods succeed.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Kingston",
+      "refs": [
+        "Woodes Rogers",
+        "Benjamin Hornigold"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Royal Navy",
+      "kind": "member-of",
+      "label": "navy",
+      "note": "He held the rank of commodore."
+    },
+    {
+      "to": "Woodes Rogers",
+      "kind": "ally-of",
+      "label": "Governor of the Bahamas",
+      "note": "Assigned to assist him, though he hated Rogers and went behind his back."
+    },
+    {
+      "to": "Benjamin Hornigold",
+      "kind": "enemy-of",
+      "label": "pirate leader",
+      "note": "Hornigold accepted the pardon Chamberlaine despised."
+    },
+    {
+      "to": "Charles Vane",
+      "kind": "enemy-of",
+      "label": "pirate leader"
+    },
+    {
+      "to": "Edward Thatch",
+      "kind": "enemy-of",
+      "label": "pirate leader"
+    },
+    {
+      "to": "Jack Rackham",
+      "kind": "enemy-of",
+      "label": "pirate",
+      "note": "Rackham helped launch the fireship that broke the blockade."
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Nassau",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Kingdom of England",
+      "kind": "born-in"
+    },
+    {
+      "to": "Blockade of Nassau",
+      "kind": "participated-in",
+      "label": "blockade he ordered"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "supporting",
+      "note": "Commodore who plans to destroy the pirate ships in Nassau's harbor."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag Resynced",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Peter Chamberlaine is a fictional character, created for *Assassin's Creed IV: Black Flag* (2013) and voiced by the English actor Sean Pertwee.",
+      "kind": "development"
+    },
+    {
+      "text": "||@Assassin's Creed IV: Black Flag: His database entry gives 1719 as his year of death, which contradicts the events at Nassau in 1718.||",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Peter Chamberlaine",
+      "url": "https://assassinscreed.fandom.com/wiki/Peter_Chamberlaine",
+      "site": "acwiki"
+    }
+  ]
+}

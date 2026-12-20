@@ -1,0 +1,197 @@
+{
+  "id": "hassan",
+  "type": "character",
+  "wiki_title": "Hassan",
+  "name": "Hassan",
+  "aliases": [
+    "Al-Azhdaha",
+    "The Doctor"
+  ],
+  "tagline": "Baghdad doctor of the Order of the Ancients who built the Alruh",
+  "summary": "Hassan was a physician at the Great Bimaristan in Baghdad and a member of the Order of the Ancients in the 860s. Under Fazil Fahim al-Kemsa he built the Alruh, a machine meant to decode the Memory Seals, and he experimented on injured workers to make it run. He appears in *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "died": {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "place": "The Great Bimaristan",
+      "cause": "assassination",
+      "killer": "Basim ibn Ishaq"
+    },
+    "species": "human",
+    "nationality": "Abbasid",
+    "occupations": [
+      "doctor",
+      "scientist"
+    ],
+    "affiliations": [
+      {
+        "group": "Order of the Ancients",
+        "role": "member, cryptonym Al-Azhdaha"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "A doctor of the Order",
+      "body": "Hassan worked as a doctor at [[The Great Bimaristan]] in [[Baghdad]] and belonged to the [[Order of the Ancients]]. Inside the Order he went by Al-Azhdaha, the Dragon, and he was also known as the Doctor. He served under [[Fazil Fahim al-Kemsa]] in the [[Abbasiyah]] district.\n\nOn Fazil's instructions he built the [[Alruh]], a machine assembled from [[Piece of Eden|ancient technology]] taken from an [[Excavation Site, Baghdad|excavation site]] overseen by [[Mas'ood Al-Ya'qoob]], another leader of the Order. Fazil held the [[Memory Seals]], and the Alruh was meant to decode them. Each test subject who was exposed to their contents went insane.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "heading": "The excavation and the engineer",
+      "body": "After ||Mas'ood's death||, Hassan took over the dig. His workers found signs of an [[Isu]] vault and recovered a Memory Seal, which was sent to Fazil at the [[House of Wisdom]]. Hassan also started carrying injured workers to the Great Bimaristan so that he could experiment on them.\n\nThe Alruh still failed, and he turned to the engineer [[Ahmad ibn Musa]], a member of the [[Hidden Ones of Alamut]]. Neither man knew the other's allegiance. Ahmad helped him locate several artifacts the machine needed, Hassan had them repaired at the Bimaristan, and he wrote to Fazil that the last components would soon reach the House of Wisdom.\n\nHassan also wrote a love letter to [[Zahra]], a fellow member of the Order, ending with a line from the poet [[Arib Al-Ma'muniyya]]: \"You are my law, You are my Order.\" It lay in the [[Scriptorium]], where [[Basim Ibn Ishaq]] found it while searching the building.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "heading": "Basim's inquiry",
+      "body": "Ahmad stopped contacting the Brotherhood for weeks, and Basim was sent to find out why. Learning of Ahmad's work with Hassan, he went to the Great Bimaristan, broke into Hassan's office and found evidence that the doctor served the Order.\n\n||Basim then slipped into the laboratory upstairs and assassinated Hassan, moments before Ahmad arrived, called there by Hassan himself. Basim told Ahmad the truth about Hassan, and the two Hidden Ones agreed to keep Ahmad's work with him secret.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Hassan builds the Alruh for Fazil Fahim al-Kemsa from technology recovered at the Baghdad excavation site, to decode the Memory Seals.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Alruh",
+        "Memory Seals",
+        "Fazil Fahim al-Kemsa"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "After the death of Mas'ood Al-Ya'qoob, Hassan takes over the excavation site, where his workers find signs of an Isu vault and a Memory Seal.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Excavation Site, Baghdad",
+      "refs": [
+        "Mas'ood Al-Ya'qoob",
+        "Isu"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Hassan recruits the Hidden One engineer Ahmad ibn Musa to finish the Alruh, each man unaware of the other's allegiance.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "The Great Bimaristan",
+      "refs": [
+        "Ahmad ibn Musa"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Basim Ibn Ishaq assassinates Hassan in his laboratory in the Great Bimaristan, moments before Ahmad ibn Musa arrives.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "The Great Bimaristan",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Ahmad ibn Musa"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "Order",
+      "note": "He used the cryptonym Al-Azhdaha."
+    },
+    {
+      "to": "Fazil Fahim al-Kemsa",
+      "kind": "served",
+      "label": "superior",
+      "note": "Fazil ordered him to build the Alruh."
+    },
+    {
+      "to": "Alruh",
+      "kind": "created",
+      "label": "machine",
+      "note": "He built it to decode the Memory Seals."
+    },
+    {
+      "to": "Ahmad ibn Musa",
+      "kind": "ally-of",
+      "label": "engineer",
+      "note": "Ahmad helped him find artifacts for the Alruh, with neither knowing the other's allegiance."
+    },
+    {
+      "to": "Zahra",
+      "kind": "ally-of",
+      "label": "fellow Order member",
+      "note": "He wrote her a love letter."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "The Great Bimaristan",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "supporting",
+      "note": "Doctor of the Order of the Ancients who oversees construction of the Alruh."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "His cryptonym Al-Azhdaha comes from the azhdaha, a dragon-like creature of Persian mythology.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hassan",
+      "url": "https://assassinscreed.fandom.com/wiki/Hassan",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "batch": 4,
+  "of": 23,
+  "group": "chain 1 of 8",
+  "output": "research/digests/assassin-s-creed-shadows/04.md",
+  "pages": [
+    {
+      "title": "Lightning and Thunder",
+      "slug": "lightning-and-thunder",
+      "path": "research/cache/acwiki/text/li/lightning-and-thunder.wiki",
+      "date": "21 June 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi NaoeYasuke",
+      "length": 15487
+    },
+    {
+      "title": "Mibuno Showdown",
+      "slug": "mibuno-showdown",
+      "path": "research/cache/acwiki/text/mi/mibuno-showdown.wiki",
+      "date": "30 September 1581",
+      "location": "Iga, Japan",
+      "source": "Yasuke",
+      "length": 4498
+    }
+  ]
+}

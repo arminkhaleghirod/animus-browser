@@ -1,0 +1,256 @@
+{
+  "id": "thomas-de-carneillon",
+  "type": "character",
+  "wiki_title": "Thomas de Carneillon",
+  "name": "Thomas de Carneillon",
+  "aliases": [],
+  "tagline": "Banker from Metz who became a Master Assassin and Mentor of the French Brotherhood",
+  "summary": "Thomas de Carneillon was born in Metz in 1276 and became a banker, a Master Assassin and later Mentor of the French Brotherhood. In 1307 he took part in the attack on the Paris Temple that brought down the Templars' public order. His robes were kept in a vault beneath Paris, which Arno Dorian opened during the French Revolution. He appears in *Assassin's Creed: Unity*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1276,
+    "end": 1323,
+    "label": "Late Middle Ages"
+  },
+  "facts": {
+    "born": {
+      "year": 1276,
+      "label": "1276",
+      "place": "Metz"
+    },
+    "died": {
+      "year": 1323,
+      "label": "Spring 1323",
+      "place": "Venice",
+      "cause": "unspecified illness"
+    },
+    "gender": "male",
+    "species": "human",
+    "occupations": [
+      "banker",
+      "Master Assassin",
+      "Mentor of the French Brotherhood"
+    ],
+    "affiliations": [
+      {
+        "group": "Parisian Brotherhood of Assassins",
+        "role": "Master Assassin, then Mentor"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Unity"
+  },
+  "sections": [
+    {
+      "heading": "A banker among the Assassins",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Thomas came from the Republic of [[Metz]] and worked as a banker. He joined the French Brotherhood of Assassins and rose to Master Assassin. In his campaigns against Templar influence in [[France]] and elsewhere in [[Europe]] he made friends in the Italian Brotherhood: [[Marco Polo]], [[Dante Alighieri]] and Dante's pupil [[Domenico Auditore|Domenico]].\n\nIn the plot against the Templars, the Mentor [[Guillaume de Nogaret]] persuaded King [[Philip IV of France|Philip IV]] and Pope [[Clement V]] to brand the Templars heretics and arrest their Grand Master, [[Jacques de Molay]]. Thomas took part in the plot but did not share the enthusiasm of the others. His journal of 12 October 1307 records that Dante and Domenico called it a great victory, and asks whether breaking the Templars' public face was \"merely driving them into the shadows\"."
+    },
+    {
+      "heading": "The attack on the Temple",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Thomas supplied King Philip with a contingent of Assassins disguised as Flemish mercenaries and used it in October 1307 to attack the [[Temple (Paris)|Temple]] in Paris. His own aim was to steal de Molay's [[Sword of Eden 1|Sword of Eden]] and the Grand Master's journal, the *[[Codex Pater Intellectus]]*.\n\nA Templar knight, de Molay's advisor, stopped him. ||The advisor drove Thomas back and recovered the Sword, whose power blasted Thomas away. He hid the manuscript and the Sword in a secret vault beneath the Temple, and Thomas killed him when he came round.|| In November 2014 a [[Helix]] user relived this encounter through the advisor's genetic memories."
+    },
+    {
+      "heading": "Later years and the vault",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Heresy"
+      ],
+      "body": "||@Assassin's Creed: Unity: Thomas failed to take the codex and the Sword.|| The campaign still destroyed the Templars' public standing and drove their Order underground. For about ten years he travelled Europe with other Assassins, hunting Templar remnants who still worked openly. He succeeded de Nogaret as Mentor. ||@Assassin's Creed: Unity: He died of an unspecified illness in Venice in the spring of 1323.||\n\nThe French Assassins remembered him. In the 16th century a vault was built in the Parisian underground to hold his Assassin robes, guarded by puzzles devised by [[Nostradamus]]. The tradition was that the armor went to an Assassin who had done France and the Brotherhood a great service, but the three keys had been lost about two centuries before [[Arno Dorian]] found the vault during the French Revolution. In 1791 [[Hervé Quemar]] told Arno its story. Arno recovered the keys and claimed the robes.\n\nThe Abstergo database entry on Thomas called him and his associates simple bankers. After the Helix user joined the Assassins, [[Shaun Hastings]] rewrote it to show their true allegiance. In October 2016, in *Assassin's Creed: Heresy*, [[Alan Rikkin]] told [[Victoria Bibeau]] that [[Abstergo Industries|Abstergo]] knew of no other French Assassin Mentor of the 14th century. He cleared her to search the memories of [[Gabriel Laxart]], which she was exploring with [[Simon Hathaway]], for any mention of one."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1276,
+      "label": "1276",
+      "text": "Born in Metz.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Metz"
+    },
+    {
+      "year": 1307,
+      "month": 10,
+      "day": 12,
+      "label": "12 October 1307",
+      "text": "Writes in his journal that breaking the Templars in public may drive them into the shadows.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Jacques de Molay",
+        "Guillaume de Nogaret"
+      ]
+    },
+    {
+      "year": 1307,
+      "month": 10,
+      "label": "October 1307",
+      "text": "Brings Assassins disguised as Flemish mercenaries in the attack on the Paris Temple and does not take de Molay's Sword of Eden and codex.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Temple (Paris)",
+      "refs": [
+        "Jacques de Molay",
+        "Sword of Eden 1",
+        "Codex Pater Intellectus"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1323,
+      "label": "Spring 1323",
+      "text": "Dies of an unspecified illness in Venice.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Venice",
+      "spoiler": "major"
+    },
+    {
+      "year": 1791,
+      "label": "1791",
+      "text": "Hervé Quemar tells Arno Dorian about Thomas's robes and the tradition of the vault.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Hervé Quemar",
+        "Arno Dorian"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 11,
+      "label": "November 2014",
+      "text": "A Helix user relives the advisor's memories of the 1307 duel, and Shaun Hastings corrects Thomas's database entry.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Shaun Hastings",
+        "Helix"
+      ]
+    },
+    {
+      "year": 2016,
+      "month": 10,
+      "label": "October 2016",
+      "text": "Alan Rikkin tells Victoria Bibeau that Abstergo knows of no other French Assassin Mentor of the 14th century.",
+      "media": [
+        "Assassin's Creed: Heresy"
+      ],
+      "refs": [
+        "Alan Rikkin",
+        "Victoria Bibeau"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Parisian Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "French Brotherhood"
+    },
+    {
+      "to": "Parisian Brotherhood of Assassins",
+      "kind": "leader-of",
+      "label": "Mentor"
+    },
+    {
+      "to": "Guillaume de Nogaret",
+      "kind": "ally-of",
+      "label": "Mentor and fellow plotter"
+    },
+    {
+      "to": "Guillaume de Nogaret",
+      "kind": "successor-of",
+      "label": "predecessor as Mentor"
+    },
+    {
+      "to": "Marco Polo",
+      "kind": "friend-of"
+    },
+    {
+      "to": "Dante Alighieri",
+      "kind": "friend-of"
+    },
+    {
+      "to": "Domenico Auditore",
+      "kind": "friend-of"
+    },
+    {
+      "to": "Philip IV of France",
+      "kind": "ally-of",
+      "note": "Thomas provided the king with Assassins disguised as mercenaries."
+    },
+    {
+      "to": "Jacques de Molay",
+      "kind": "enemy-of",
+      "label": "Templar Grand Master"
+    },
+    {
+      "to": "Jacques de Molay's advisor",
+      "kind": "enemy-of",
+      "label": "Templar knight"
+    },
+    {
+      "to": "Jacques de Molay's advisor",
+      "kind": "killed",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Persecution of the Templars",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Metz",
+      "kind": "born-in"
+    },
+    {
+      "to": "Venice",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "supporting",
+      "note": "First appearance, in the opening sequence."
+    },
+    {
+      "media": "Assassin's Creed: Heresy",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "His robes look different each time they appear in the game: dark brown with lighter stripes in 1307, dark red with ornate patterns in the Helix database, and dark blue with square patterns when Arno recovers them. They resemble the robes of Levantine Master Assassins of the late 12th century."
+    },
+    {
+      "kind": "continuity",
+      "text": "He has one visible Hidden Blade, under his left arm, yet kills the advisor with his right hand.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thomas de Carneillon",
+      "url": "https://assassinscreed.fandom.com/wiki/Thomas_de_Carneillon",
+      "site": "acwiki"
+    }
+  ]
+}

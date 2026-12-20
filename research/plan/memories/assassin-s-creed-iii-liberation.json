@@ -1,0 +1,416 @@
+{
+  "game": "assassin-s-creed-iii-liberation",
+  "title": "Assassin's Creed III: Liberation",
+  "count": 45,
+  "chains": [
+    [
+      {
+        "title": "Only a Nightmare",
+        "slug": "only-a-nightmare",
+        "path": "research/cache/acwiki/text/on/only-a-nightmare.wiki",
+        "date": "16 January 1765",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 4182
+      },
+      {
+        "title": "New Orleans by Night",
+        "slug": "new-orleans-by-night",
+        "path": "research/cache/acwiki/text/ne/new-orleans-by-night.wiki",
+        "date": "16 January 1765",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 1871
+      },
+      {
+        "title": "A Slave in Trouble",
+        "slug": "a-slave-in-trouble",
+        "path": "research/cache/acwiki/text/a-/a-slave-in-trouble.wiki",
+        "date": "16 January 1765",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 3740
+      },
+      {
+        "title": "The Safe House",
+        "slug": "the-safe-house",
+        "path": "research/cache/acwiki/text/th/the-safe-house.wiki",
+        "date": "16 January 1765",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 3913
+      },
+      {
+        "title": "Taking Care of Business",
+        "slug": "taking-care-of-business",
+        "path": "research/cache/acwiki/text/ta/taking-care-of-business.wiki",
+        "date": "29 January 1765",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 3945
+      },
+      {
+        "title": "Father's Troubles",
+        "slug": "father-s-troubles",
+        "path": "research/cache/acwiki/text/fa/father-s-troubles.wiki",
+        "date": "29 January 1765",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 1833
+      },
+      {
+        "title": "The Key to the Problem",
+        "slug": "the-key-to-the-problem",
+        "path": "research/cache/acwiki/text/th/the-key-to-the-problem.wiki",
+        "date": "4 February 1765",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 3514
+      },
+      {
+        "title": "The Colony's Good",
+        "slug": "the-colony-s-good",
+        "path": "research/cache/acwiki/text/th/the-colony-s-good.wiki",
+        "date": "4 February 1765",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 3765
+      },
+      {
+        "title": "At the Pub",
+        "slug": "at-the-pub",
+        "path": "research/cache/acwiki/text/at/at-the-pub.wiki",
+        "date": "1768",
+        "location": "New Orleans, Spanish Louisiana, New Spain",
+        "source": "Aveline de Grandpré",
+        "length": 3956
+      },
+      {
+        "title": "The Loas Guide You",
+        "slug": "the-loas-guide-you",
+        "path": "research/cache/acwiki/text/th/the-loas-guide-you.wiki",
+        "date": "1766",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 1860
+      },
+      {
+        "title": "The False Mackandal",
+        "slug": "the-false-mackandal",
+        "path": "research/cache/acwiki/text/th/the-false-mackandal.wiki",
+        "date": "1766",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 2405
+      },
+      {
+        "title": "Meet the Smugglers",
+        "slug": "meet-the-smugglers",
+        "path": "research/cache/acwiki/text/me/meet-the-smugglers.wiki",
+        "date": "1766",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 4267
+      },
+      {
+        "title": "A Faithful Acolyte",
+        "slug": "a-faithful-acolyte",
+        "path": "research/cache/acwiki/text/a-/a-faithful-acolyte.wiki",
+        "date": "1766",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 3923
+      },
+      {
+        "title": "The Second Camp",
+        "slug": "the-second-camp",
+        "path": "research/cache/acwiki/text/th/the-second-camp.wiki",
+        "date": "23 June 1766",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 4022
+      },
+      {
+        "title": "Eve of Saint John",
+        "slug": "eve-of-saint-john",
+        "path": "research/cache/acwiki/text/ev/eve-of-saint-john.wiki",
+        "date": "23 June 1766",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 6649
+      },
+      {
+        "title": "The Whole Truth",
+        "slug": "the-whole-truth",
+        "path": "research/cache/acwiki/text/th/the-whole-truth.wiki",
+        "date": "23 June 1766",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 1625
+      },
+      {
+        "title": "Prélude to Rebellion",
+        "slug": "prelude-to-rebellion",
+        "path": "research/cache/acwiki/text/pr/prelude-to-rebellion.wiki",
+        "date": "1768",
+        "location": "New Orleans, Spanish Louisiana, New Spain",
+        "source": "Aveline de Grandpré",
+        "length": 5702
+      },
+      {
+        "title": "Elegant and Deadly",
+        "slug": "elegant-and-deadly",
+        "path": "research/cache/acwiki/text/el/elegant-and-deadly.wiki",
+        "date": "1768",
+        "location": "New Orleans, Spanish Louisiana, New Spain",
+        "source": "Aveline de Grandpré",
+        "length": 4739
+      },
+      {
+        "title": "Vanishing Slaves",
+        "slug": "vanishing-slaves",
+        "path": "research/cache/acwiki/text/va/vanishing-slaves.wiki",
+        "date": "1768",
+        "location": "Louisiana Bayou, Spanish Louisiana, New Spain",
+        "source": "Aveline de Grandpré",
+        "length": 4401
+      },
+      {
+        "title": "Storming the Fort",
+        "slug": "storming-the-fort",
+        "path": "research/cache/acwiki/text/st/storming-the-fort.wiki",
+        "date": "1768",
+        "location": "Louisiana Bayou, Spanish Louisiana, New Spain",
+        "source": "Aveline de Grandpré",
+        "length": 3616
+      },
+      {
+        "title": "In Vino Veritas",
+        "slug": "in-vino-veritas",
+        "path": "research/cache/acwiki/text/in/in-vino-veritas.wiki",
+        "date": "1768",
+        "location": "New Orleans, Spanish Louisiana, New Spain",
+        "source": "Aveline de Grandpré",
+        "length": 6737
+      },
+      {
+        "title": "Getting Ulloa's Attention",
+        "slug": "getting-ulloa-s-attention",
+        "path": "research/cache/acwiki/text/ge/getting-ulloa-s-attention.wiki",
+        "date": "1768",
+        "location": "New Orleans, Spanish Louisiana, New Spain",
+        "source": "Aveline de Grandpré",
+        "length": 2689
+      },
+      {
+        "title": "A Governor No More",
+        "slug": "a-governor-no-more",
+        "path": "research/cache/acwiki/text/a-/a-governor-no-more.wiki",
+        "date": "27 October 1768",
+        "location": "New Orleans, Spanish Louisiana, New Spain",
+        "source": "Aveline de Grandpré",
+        "length": 7363
+      },
+      {
+        "title": "Southbound",
+        "slug": "southbound",
+        "path": "research/cache/acwiki/text/so/southbound.wiki",
+        "date": "1769",
+        "location": "New Orleans, Spanish Louisiana, New Spain",
+        "source": "Aveline de Grandpré",
+        "length": 3675
+      },
+      {
+        "title": "A New Life",
+        "slug": "a-new-life",
+        "path": "research/cache/acwiki/text/a-/a-new-life.wiki",
+        "date": "1769",
+        "location": "Chichen Itza, Mexico,",
+        "source": "Aveline de Grandpré",
+        "length": 4319
+      },
+      {
+        "title": "Gathering Tools",
+        "slug": "gathering-tools",
+        "path": "research/cache/acwiki/text/ga/gathering-tools.wiki",
+        "date": "1769",
+        "location": "Chichen Itza, Mexico,",
+        "source": "Aveline de Grandpré",
+        "length": 1957
+      },
+      {
+        "title": "The Company Man",
+        "slug": "the-company-man",
+        "path": "research/cache/acwiki/text/th/the-company-man.wiki",
+        "date": "1769",
+        "location": "Chichen Itza, Mexico,",
+        "source": "Aveline de Grandpré",
+        "length": 2925
+      },
+      {
+        "title": "Trail of Truth",
+        "slug": "trail-of-truth",
+        "path": "research/cache/acwiki/text/tr/trail-of-truth.wiki",
+        "date": "1769",
+        "location": "Chichen Itza, Mexico,",
+        "source": "Aveline de Grandpré",
+        "length": 2970
+      },
+      {
+        "title": "The Secret of the Cenote",
+        "slug": "the-secret-of-the-cenote",
+        "path": "research/cache/acwiki/text/th/the-secret-of-the-cenote.wiki",
+        "date": "27 August 1769",
+        "location": "Chichen Itza, Mexico,",
+        "source": "Aveline de Grandpré",
+        "length": 3884
+      },
+      {
+        "title": "Prodigal Daughter",
+        "slug": "prodigal-daughter",
+        "path": "research/cache/acwiki/text/pr/prodigal-daughter.wiki",
+        "date": "1771",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 3549
+      },
+      {
+        "title": "Rotten Barracks",
+        "slug": "rotten-barracks",
+        "path": "research/cache/acwiki/text/ro/rotten-barracks.wiki",
+        "date": "1771",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 2195
+      },
+      {
+        "title": "Power of Voodoo",
+        "slug": "power-of-voodoo",
+        "path": "research/cache/acwiki/text/po/power-of-voodoo.wiki",
+        "date": "1771",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 5273
+      },
+      {
+        "title": "The Lighthouse",
+        "slug": "the-lighthouse",
+        "path": "research/cache/acwiki/text/th/the-lighthouse.wiki",
+        "date": "1771",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 2819
+      },
+      {
+        "title": "Stolen Goods (Liberation)",
+        "slug": "stolen-goods-liberation",
+        "path": "research/cache/acwiki/text/st/stolen-goods-liberation.wiki",
+        "date": "1771",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 4606
+      },
+      {
+        "title": "Return to Mexico",
+        "slug": "return-to-mexico",
+        "path": "research/cache/acwiki/text/re/return-to-mexico.wiki",
+        "date": "1772",
+        "location": "Chichen Itza, Mexico,",
+        "source": "Aveline de Grandpré",
+        "length": 3904
+      },
+      {
+        "title": "An Urgent Favor",
+        "slug": "an-urgent-favor",
+        "path": "research/cache/acwiki/text/an/an-urgent-favor.wiki",
+        "date": "1776",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 3346
+      },
+      {
+        "title": "Supplying the Revolution",
+        "slug": "supplying-the-revolution",
+        "path": "research/cache/acwiki/text/su/supplying-the-revolution.wiki",
+        "date": "1776",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 4739
+      },
+      {
+        "title": "The Last Dance",
+        "slug": "the-last-dance",
+        "path": "research/cache/acwiki/text/th/the-last-dance.wiki",
+        "date": "13 October 1776",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 8468
+      },
+      {
+        "title": "A Fool's Errand",
+        "slug": "a-fool-s-errand",
+        "path": "research/cache/acwiki/text/a-/a-fool-s-errand.wiki",
+        "date": "1777",
+        "location": "New York, British America",
+        "source": "Aveline de Grandpré",
+        "length": 6716
+      },
+      {
+        "title": "Abandoning Pretense",
+        "slug": "abandoning-pretense",
+        "path": "research/cache/acwiki/text/ab/abandoning-pretense.wiki",
+        "date": "1777",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 4378
+      },
+      {
+        "title": "Confronting Agaté",
+        "slug": "confronting-agate",
+        "path": "research/cache/acwiki/text/co/confronting-agate.wiki",
+        "date": "1777",
+        "location": "Louisiana Bayou, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 5467
+      },
+      {
+        "title": "Reconciliation",
+        "slug": "reconciliation",
+        "path": "research/cache/acwiki/text/re/reconciliation.wiki",
+        "date": "1777",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 3089
+      },
+      {
+        "title": "Erudito (memory)",
+        "slug": "erudito-memory",
+        "path": "research/cache/acwiki/text/er/erudito-memory.wiki",
+        "date": "1777",
+        "location": "New Orleans, Spanish Louisiana,",
+        "source": "Aveline de Grandpré",
+        "length": 3852
+      }
+    ]
+  ],
+  "loose": [
+    {
+      "title": "Connor's Way",
+      "slug": "connor-s-way",
+      "path": "research/cache/acwiki/text/co/connor-s-way.wiki",
+      "date": "1777",
+      "location": "New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 5227
+    },
+    {
+      "title": "The Escape (Liberation)",
+      "slug": "the-escape-liberation",
+      "path": "research/cache/acwiki/text/th/the-escape-liberation.wiki",
+      "date": "1765",
+      "location": "New Orleans, Spanish Louisiana,",
+      "source": "Aveline de Grandpré",
+      "length": 1594
+    }
+  ]
+}

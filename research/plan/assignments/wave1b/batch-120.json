@@ -1,0 +1,86 @@
+{
+  "assignment": "wave1b",
+  "batch": 120,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "roman-rite-of-the-templar-order",
+      "title": "Roman Rite of the Templar Order",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ro/roman-rite-of-the-templar-order.wiki",
+      "source_chars": 36655,
+      "wikipedia": null,
+      "output": "data/entities/faction/roman-rite-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Italian Templars led by Rodrigo"
+        }
+      ]
+    },
+    {
+      "id": "louisiana-rite-of-the-templar-order",
+      "title": "Louisiana Rite of the Templar Order",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lo/louisiana-rite-of-the-templar-order.wiki",
+      "source_chars": 27508,
+      "wikipedia": null,
+      "output": "data/entities/faction/louisiana-rite-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Louisiana Templar cell that Madeleine secretly leads"
+        }
+      ]
+    },
+    {
+      "id": "knights-templar",
+      "title": "Knights Templar",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/kn/knights-templar.wiki",
+      "source_chars": 26414,
+      "wikipedia": null,
+      "output": "data/entities/faction/knights-templar.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Order hunting the Pieces of Eden for a New World Order"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Opposing order hunting Ezio and holding the keys"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Order that inducts Edward and hunts the Sage"
+        }
+      ]
+    },
+    {
+      "id": "cult-of-kosmos",
+      "title": "Cult of Kosmos",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/cu/cult-of-kosmos.wiki",
+      "source_chars": 25550,
+      "wikipedia": null,
+      "output": "data/entities/faction/cult-of-kosmos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Secret order behind both sides of the Peloponnesian War"
+        }
+      ]
+    }
+  ]
+}

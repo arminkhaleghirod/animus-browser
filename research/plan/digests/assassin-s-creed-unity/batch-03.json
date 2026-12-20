@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-unity",
+  "title": "Assassin's Creed: Unity",
+  "batch": 3,
+  "of": 6,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-unity/03.md",
+  "pages": [
+    {
+      "title": "The Prophet",
+      "slug": "the-prophet",
+      "path": "research/cache/acwiki/text/th/the-prophet.wiki",
+      "date": "31 March 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 6621
+    },
+    {
+      "title": "The Jacobin Club",
+      "slug": "the-jacobin-club",
+      "path": "research/cache/acwiki/text/th/the-jacobin-club.wiki",
+      "date": "31 March 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 14311
+    },
+    {
+      "title": "Templar Ambush",
+      "slug": "templar-ambush",
+      "path": "research/cache/acwiki/text/te/templar-ambush.wiki",
+      "date": "1 April 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 3995
+    },
+    {
+      "title": "A Cautious Alliance",
+      "slug": "a-cautious-alliance",
+      "path": "research/cache/acwiki/text/a-/a-cautious-alliance.wiki",
+      "date": "2 April 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 8076
+    },
+    {
+      "title": "Meeting with Mirabeau",
+      "slug": "meeting-with-mirabeau",
+      "path": "research/cache/acwiki/text/me/meeting-with-mirabeau.wiki",
+      "date": "2 April 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 10583
+    },
+    {
+      "title": "Confrontation",
+      "slug": "confrontation",
+      "path": "research/cache/acwiki/text/co/confrontation.wiki",
+      "date": "2 April 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 9173
+    },
+    {
+      "title": "The Resistance",
+      "slug": "the-resistance",
+      "path": "research/cache/acwiki/text/th/the-resistance.wiki",
+      "date": "1944",
+      "location": "Paris, Occupied France",
+      "source": "",
+      "length": 3765
+    }
+  ]
+}

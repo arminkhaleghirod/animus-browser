@@ -1,0 +1,991 @@
+{
+  "id": "parisian-brotherhood-of-assassins",
+  "type": "faction",
+  "wiki_title": "Parisian Brotherhood of Assassins",
+  "name": "Parisian Brotherhood of Assassins",
+  "aliases": [
+    "French Brotherhood of Assassins"
+  ],
+  "tagline": "French guild of the Assassins, from Roman Gaul to the Paris of the Revolution and after",
+  "summary": "The Parisian Brotherhood of Assassins, also called the French Brotherhood, was the Assassin guild in France. It began as a branch of the Hidden Ones in Roman Gaul and stayed active through the Middle Ages, the Hundred Years' War and the wars of religion. Its best-documented years are the French Revolution, when its Council in Paris shared the city with the Templar Order and Arno Dorian rose through its ranks.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1,
+    "end": 2019,
+    "label": "Roman Gaul to the modern day"
+  },
+  "facts": {
+    "kind": "brotherhood",
+    "founded": {
+      "year": 1,
+      "circa": true,
+      "label": "c. 1st century CE"
+    },
+    "headquarters": "Paris",
+    "parent": "Assassins",
+    "leaders": [
+      {
+        "who": "Guillaume de Nogaret",
+        "from": 1307,
+        "to": 1307
+      },
+      {
+        "who": "Thomas de Carneillon",
+        "to": 1323
+      },
+      {
+        "who": "Yolande of Aragon",
+        "from": 1429,
+        "to": 1429
+      },
+      {
+        "who": "Mireille",
+        "from": 1721,
+        "to": 1721
+      },
+      {
+        "who": "Honoré Gabriel Riqueti, comte de Mirabeau",
+        "to": 1791
+      },
+      {
+        "who": "Sophie Trenet",
+        "from": 1791
+      },
+      {
+        "who": "Michel Moulin",
+        "from": 1870
+      }
+    ],
+    "creed": "Keep France out of Templar control and guard the Pieces of Eden found on its soil."
+  },
+  "sections": [
+    {
+      "heading": "Roman Gaul and the Ankh",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed 1: Desmond",
+        "Assassin's Creed 2: Aquilus",
+        "Assassin's Creed 3: Accipiter"
+      ],
+      "body": "By about the 1st century CE a branch of the [[Assassins|Hidden Ones]] worked in Roman Gaul, with bureaus at [[Lutetia bureau|Lutetia]] and [[Champlieu Ruins|Champlieu]] among others. By the mid-3rd century Gallic members belonged to the [[Liberalis Circulum]], a network founded by [[Lugos]] and based in [[Lugdunum]] under [[Lucius]].\n\nIn 259 CE Lucius's son [[Aquilus]] received the [[Ankh]], a [[Piece of Eden]] that his Alemanni cousin [[Accipiter]] had found. The senator [[Caïus Fulvus Vultur]] was a secret member of the [[Order of the Ancients]]. ||@Assassin's Creed 2: Aquilus: He killed Lucius to take the Ankh, and Aquilus tracked him to Rome, killed him and got it back||. ||@Assassin's Creed 3: Accipiter: The prefect of Lugdunum then had Aquilus executed, and his wife [[Valeria]] hid the Ankh inside an altar to his memory||.\n\nIn 423 the Hidden One [[C. C.]] sealed the Lutetia bureau and ordered the Gallic members to join the Hidden Ones at Cologne. Some stayed in Gaul anyway."
+    },
+    {
+      "heading": "Francia and the Middle Ages",
+      "media": [
+        "Assassin's Creed: The Silk Road",
+        "Assassin's Creed: Valhalla",
+        "The Siege of Paris",
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "After [[Charlemagne]] died in 814 the Hidden Ones hid his sword [[Joyeuse]] in the ruins of the Lutetia bureau. In 870 the Frankish Hidden Ones [[Oisel]] and [[Matthias]] answered a call from [[Basim Ibn Ishaq]] and joined Egyptian Hidden Ones in the Levant against the [[Snake-Eaters]], who were extorting merchants on the [[Silk Road]]. ||@Assassin's Creed: The Silk Road: Their leader [[Dunya]] and all her followers died at Chang'an||. In 886 [[Abbo Cernuus]] killed the guards that [[Isidore Mercator]] sent to open the Lutetia bureau and left [[Eivor Varinsdottir]] a letter saying the Hidden Ones were still active in Francia.\n\nThe Assassins had built a sanctuary under the [[Île de la Cité]] in the 12th century, entered through the [[Sainte-Chapelle]]. Early in the 14th century the Assassins manipulated [[Philip IV of France]] into destroying the Templars. Their Mentor [[Guillaume de Nogaret]] ||@Assassin's Creed: Unity: poisoned [[Benedict XI]]|| and put [[Clement V]] in his place, and on 13 October 1307 the king's forces, joined by Assassins posing as Flemish mercenaries, stormed the Templar stronghold in Paris. [[Thomas de Carneillon]] tried to take the [[Codex Pater Intellectus]] and a [[Sword of Eden 1|Sword of Eden]] from the Grand Master [[Jacques de Molay]]. ||@Assassin's Creed: Unity: A Templar knight hid both and de Carneillon killed him; de Molay burned at the stake on 11 March 1314 with sixty other knights||. ||@Assassin's Creed: Revelations: Nine Templar leaders had gone underground by then||. De Carneillon later became Mentor."
+    },
+    {
+      "heading": "The Hundred Years' War and the Renaissance",
+      "media": [
+        "Assassin's Creed: Heresy",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Fragments – The Witches of the Moors"
+      ],
+      "body": "Around 1429 the Mentor was [[Yolande of Aragon]], who backed her son-in-law [[Charles VII of France|Charles VII]] against the English Templar [[John, Duke of Bedford|John of Bedford]], master of France. The Assassin and noble [[Jean de Metz]] trained a peasant girl, [[Jeanne d'Arc]], and her cousin [[Gabriel Laxart]]. Jeanne's unusually high share of Isu DNA let her wield [[Jacques de Molay]]'s Sword of Eden, which she recovered with the [[Heart]], another Piece of Eden. She led the [[French Army]] to the relief of [[Orléans]] and to Charles's coronation at [[Reims]]. ||@Assassin's Creed: Heresy: The Templars captured her at Compiègne in 1430 and took the sword; the Assassins put her protégée [[Fleur]] in her place, and Jeanne thanked Fleur with the Heart as she went to the stake||.\n\nEarly in the 16th century the guild and apprentices sent from Rome by [[Ezio Auditore da Firenze]] rescued the reformer [[Desiderius Erasmus]] from Templars acting for corrupt ministers of [[Louis XII of France]]. In 1511 the king ordered his army to banish the Assassins from [[Marseille]]; Ottoman Assassins sent by Ezio helped them hinder it without violence, and the Assassins then killed the Templar-influenced advisors.\n\nThe Assassins [[Isaac du Queyran]] and [[Florine]] stole the original [[Shroud of Eden 1|Shroud of Eden]] from the French Templars in 1593. The Master Templar [[Pierre de Lancre]] hunted for it in the [[Labourd witch-hunt of 1609]]. ||@Assassin's Creed: Fragments – The Witches of the Moors: [[Catherine (healer)|Catherine]] the healer and Isaac were burned, the Assassin leader [[Avicenne]] was killed, and [[Fabrizzio Auditore]] and the Templar [[François Ascair]] killed each other in a duel; Florine's daughter [[Margaux]] took the Shroud to the Americas||."
+    },
+    {
+      "heading": "The Enlightenment and the Council",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "body": "By 1721 the leader was [[Mireille]], who recruited her lover [[Louis-Dominique Cartouche]] after ||@Assassin's Creed: Unity: bribing the executioner to fake his death||. By the mid-18th century a Council ran the Brotherhood. It sent [[John de la Tour]] to the Thirteen Colonies, where he met [[Achilles Davenport]] in 1740, and commissioned the flagship [[Aquila]]. In 1759 it acquired the [[Café Théâtre]] as an intelligence front. The Canadian Assassin [[Pierre Bellec]] came to Paris around 1762 and trained [[Charles Dorian]]. [[Honoré Gabriel Riqueti, comte de Mirabeau|Mirabeau]] joined in 1776 and rose to Mentor, sitting on the Council with Bellec, [[Sophie Trenet]], [[Hervé Quemar]] and [[Guillaume Beylier]]. ||@Assassin's Creed: Rogue: In December 1776 the Templar [[Shay Cormac]] killed Charles Dorian at Versailles and took the [[Precursor box]] he had been given||. His son [[Arno Dorian|Arno]] grew up in the household of the Templar Grand Master [[François de la Serre]]."
+    },
+    {
+      "heading": "The French Revolution",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Dead Kings",
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "body": "In 1789 de la Serre proposed a truce at the [[Estates-General of 1789]], and Mirabeau backed it. ||@Assassin's Creed: Unity: The excommunicated Templar [[François-Thomas Germain]] had de la Serre killed and took over the Templar Order; Arno was accused of the murder and jailed in the Bastille||. There Bellec offered him the chance to avenge de la Serre by joining the Assassins, and Arno was inducted after escaping in the storming of the Bastille.\n\nIn 1791 Mirabeau ended the truce and let Arno kill the Templar [[Charles Gabriel Sivert]], and the Council made Arno an Assassin. ||@Assassin's Creed: Unity: Bellec poisoned Mirabeau to stop a new truce with de la Serre's daughter [[Élise de la Serre|Élise]], and Arno killed Bellec; after the execution of [[Louis XVI of France|Louis XVI]] the Council expelled Arno for chasing Germain as a private vendetta||.\n\nGermain and [[Maximilien de Robespierre]] began the [[Reign of Terror]] in September 1793. ||@Assassin's Creed: Unity: On 27 July 1794 Arno killed Germain in the Temple after Germain had mortally wounded Élise, and Robespierre was arrested and executed||. The Council reinstated Arno as a Master Assassin. On 7 August 1794 he gave an Assassin an [[Apple of Eden 1|Apple of Eden]] from the temple under the [[Basilica of Saint-Denis]], to be sent to the Mentor [[Al Mualim (1794)|Al Mualim]] in Cairo and kept from [[Napoleon Bonaparte]]."
+    },
+    {
+      "heading": "The 19th century and after",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+        "Assassin's Creed: The Engine of History – The Resurrection Plot",
+        "Assassin's Creed: Fragments – The Blade of Aizu",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Gold"
+      ],
+      "body": "From 1855 a cell under the Gare de l'Est trained the deserter [[Simeon Price]]. In January 1858, during the [[Orsini affair]], he and [[Pierrette Arnaud]] helped stop a bomb thrown at [[Napoleon III]]. In 1867 it sent [[Jules Brunet]] to the Japanese Assassins, and [[Michel Moulin]] led it through the Franco-Prussian War of 1870. ||@Assassin's Creed: The Engine of History – The Resurrection Plot: The Templar [[Konstanze von Visler]] manipulated the Assassins into planting bombs on the [[Eiffel Tower]] so that they would be taken for terrorists. Price and [[Spider Wallin]] signaled the others from the summit and stopped the explosives at the last moment, and Konstanze fled by glider and died of the neck wound Price had unintentionally given her||.\n\n||@Assassin's Creed: The Fall: In December 2000 the [[Great Purge]] destroyed the Brotherhood||. In October 2014 a team under [[Gavin Banks]] raided the [[Abstergo Industries Paris facility]], ||@Assassin's Creed: Syndicate: destroying the original Shroud of Eden and the body of [[John Standish]]||. [[Eric Cooper]] opened a new Paris headquarters that November."
+    },
+    {
+      "heading": "Methods",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Each Assassin wore a single Hidden Blade and learned to kill two targets with it, and on becoming an Assassin an initiate received the [[Phantom Blade]], a small crossbow built into the blade for bolts or poison darts."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1,
+      "circa": true,
+      "label": "c. 1st century CE",
+      "text": "A branch of the Hidden Ones is established in Roman Gaul with bureaus at Lutetia, Champlieu, Diodurum and Gisacum.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 259,
+      "label": "259 CE",
+      "text": "Aquilus receives the Ankh from his cousin Accipiter and takes it to his father Lucius in Lugdunum.",
+      "media": [
+        "Assassin's Creed 2: Aquilus"
+      ],
+      "place": "Lugdunum",
+      "refs": [
+        "Aquilus",
+        "Accipiter",
+        "Ankh"
+      ]
+    },
+    {
+      "year": 423,
+      "label": "423 CE",
+      "text": "C. C. orders the Gallic Hidden Ones to leave for Cologne and seals the Lutetia bureau.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Paris",
+      "refs": [
+        "C. C."
+      ]
+    },
+    {
+      "year": 814,
+      "label": "After 814 CE",
+      "text": "Following Charlemagne's death the Hidden Ones recover his sword Joyeuse and hide it in the ruins of the Lutetia bureau.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Charlemagne",
+        "Joyeuse"
+      ]
+    },
+    {
+      "year": 870,
+      "label": "870 CE",
+      "text": "Frankish Hidden Ones Oisel and Matthias join the Egyptian Hidden Ones against the Snake-Eaters on the Silk Road.",
+      "media": [
+        "Assassin's Creed: The Silk Road"
+      ],
+      "refs": [
+        "Oisel",
+        "Matthias",
+        "Snake-Eaters"
+      ]
+    },
+    {
+      "year": 886,
+      "label": "886 CE",
+      "text": "Abbo Cernuus kills the guards sent to open the Lutetia bureau and leaves a letter for Eivor.",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "The Siege of Paris"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Abbo Cernuus",
+        "Eivor Varinsdottir",
+        "Isidore Mercator"
+      ]
+    },
+    {
+      "year": 1307,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1307",
+      "text": "French forces storm the Templar stronghold in Paris, with Assassins disguised as Flemish mercenaries.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Thomas de Carneillon",
+        "Philip IV of France",
+        "Guillaume de Nogaret"
+      ]
+    },
+    {
+      "year": 1314,
+      "month": 3,
+      "day": 11,
+      "label": "11 March 1314",
+      "text": "Jacques de Molay is burned at the stake with sixty other knights.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Jacques de Molay"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1429,
+      "circa": true,
+      "label": "c. 1429",
+      "text": "Mentor Yolande of Aragon has Jean de Metz train Jeanne d'Arc and Gabriel Laxart.",
+      "media": [
+        "Assassin's Creed: Heresy"
+      ],
+      "place": "Chinon",
+      "refs": [
+        "Yolande of Aragon",
+        "Jean de Metz",
+        "Jeanne d'Arc"
+      ]
+    },
+    {
+      "year": 1430,
+      "label": "1430",
+      "text": "The Templars capture Jeanne d'Arc at Compiègne, and the Assassins put Fleur in her place.",
+      "media": [
+        "Assassin's Creed: Heresy"
+      ],
+      "place": "Compiègne",
+      "refs": [
+        "Jeanne d'Arc",
+        "Fleur"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Heresy"
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "French and Ottoman Assassins resist King Louis XII's order to banish the Brotherhood from Marseille.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Marseille",
+      "refs": [
+        "Louis XII of France"
+      ]
+    },
+    {
+      "year": 1593,
+      "label": "1593",
+      "text": "The Assassins Isaac du Queyran and Florine steal the original Shroud of Eden from the French Templars.",
+      "media": [
+        "Assassin's Creed: Fragments – The Witches of the Moors"
+      ],
+      "refs": [
+        "Isaac du Queyran",
+        "Florine",
+        "Shroud of Eden 1"
+      ]
+    },
+    {
+      "year": 1609,
+      "label": "1609",
+      "text": "During the Labourd witch-hunt Pierre de Lancre's Templars attack the Assassins and take the Shroud; Margaux carries it to the Americas.",
+      "media": [
+        "Assassin's Creed: Fragments – The Witches of the Moors"
+      ],
+      "refs": [
+        "Pierre de Lancre",
+        "Margaux",
+        "Labourd witch-hunt of 1609"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Fragments – The Witches of the Moors"
+    },
+    {
+      "year": 1690,
+      "circa": true,
+      "label": "c. 1690",
+      "text": "The French Mentor sends four Assassins to recruit Julie d'Aubigny.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Julie d'Aubigny",
+        "French Mentor (1690)"
+      ]
+    },
+    {
+      "year": 1721,
+      "circa": true,
+      "label": "c. 1721",
+      "text": "Mireille leads the Brotherhood and recruits Louis-Dominique Cartouche.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Mireille",
+        "Louis-Dominique Cartouche"
+      ]
+    },
+    {
+      "year": 1740,
+      "label": "1740",
+      "text": "John de la Tour meets Achilles Davenport in the Thirteen Colonies.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "John de la Tour",
+        "Achilles Davenport"
+      ]
+    },
+    {
+      "year": 1745,
+      "label": "1745",
+      "text": "John de la Tour covers Achilles Davenport's escape at the Siege of Louisbourg and later becomes Mentor of the Colonial Brotherhood.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "John de la Tour",
+        "Siege of Louisbourg (1745)"
+      ]
+    },
+    {
+      "year": 1749,
+      "label": "1749",
+      "text": "Nicolas de Saint-Prix writes to Achilles that the Aquila is finished.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Nicolas de Saint-Prix",
+        "Aquila"
+      ]
+    },
+    {
+      "year": 1759,
+      "label": "1759",
+      "text": "The Assassins acquire the Café Théâtre on the Île Saint-Louis.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Café Théâtre"
+      ]
+    },
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "Mirabeau joins the Brotherhood.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Honoré Gabriel Riqueti, comte de Mirabeau"
+      ]
+    },
+    {
+      "year": 1776,
+      "month": 12,
+      "label": "December 1776",
+      "text": "Shay Cormac assassinates Charles Dorian after a meeting at Versailles and takes the Precursor box.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Palace of Versailles",
+      "refs": [
+        "Charles Dorian",
+        "Shay Cormac",
+        "Precursor box"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "year": 1789,
+      "label": "1789",
+      "text": "Grand Master de la Serre and Mirabeau agree a truce between Templars and Assassins at the Estates-General.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Versailles",
+      "refs": [
+        "François de la Serre",
+        "Estates-General of 1789"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 1789",
+      "text": "Assassins protect Théroigne de Méricourt during the Women's March on Versailles.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Palace of Versailles",
+      "refs": [
+        "Théroigne de Méricourt"
+      ]
+    },
+    {
+      "year": 1791,
+      "label": "1791",
+      "text": "The Council ends the truce; Bellec poisons Mirabeau and Arno kills Bellec. Sophie Trenet takes over the guild.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Pierre Bellec",
+        "Honoré Gabriel Riqueti, comte de Mirabeau",
+        "Sophie Trenet",
+        "Arno Dorian"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1792,
+      "month": 8,
+      "day": 10,
+      "label": "10 August 1792",
+      "text": "Arno burns Mirabeau's correspondence with Louis XVI during the storming of the Tuileries Palace.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Tuileries Palace",
+      "refs": [
+        "Arno Dorian",
+        "Napoleon Bonaparte"
+      ]
+    },
+    {
+      "year": 1793,
+      "month": 9,
+      "label": "September 1793",
+      "text": "Germain and Robespierre begin the Reign of Terror.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Reign of Terror",
+        "François-Thomas Germain",
+        "Maximilien de Robespierre"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 4,
+      "day": 5,
+      "label": "5 April 1794",
+      "text": "Georges Danton goes to the guillotine after refusing rescue by the Assassins.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Georges Danton"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1794,
+      "month": 7,
+      "day": 27,
+      "label": "27 July 1794",
+      "text": "Arno kills Germain in the Temple and Robespierre is arrested and executed.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "François-Thomas Germain",
+        "Maximilien de Robespierre",
+        "Arno Dorian"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1794,
+      "month": 8,
+      "day": 7,
+      "label": "7 August 1794",
+      "text": "Arno gives an Apple of Eden from the temple under the Basilica of Saint-Denis to an Assassin, to be sent to the Mentor in Cairo.",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Basilica of Saint-Denis",
+      "refs": [
+        "Apple of Eden 1",
+        "Arno Dorian"
+      ]
+    },
+    {
+      "year": 1800,
+      "month": 12,
+      "day": 24,
+      "label": "24 December 1800",
+      "text": "Assassins rescue Napoleon Bonaparte from a royalist assassination attempt and kill its leader, François-Joseph Carbon.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Napoleon Bonaparte",
+        "François-Joseph Carbon"
+      ]
+    },
+    {
+      "year": 1855,
+      "label": "1855",
+      "text": "Simeon Price joins the Gare de l'Est cell and is inducted by Amira Benyamina.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Simeon Price",
+        "Amira Benyamina"
+      ]
+    },
+    {
+      "year": 1858,
+      "month": 1,
+      "day": 14,
+      "label": "14 January 1858",
+      "text": "Price and Pierrette Arnaud help stop a bomb thrown at Napoleon III outside the opera.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Napoleon III",
+        "Pierrette Arnaud",
+        "Orsini affair"
+      ]
+    },
+    {
+      "year": 1867,
+      "label": "1867",
+      "text": "The Brotherhood sends Jules Brunet to help the Japanese Assassins defend the Tokugawa shogunate.",
+      "media": [
+        "Assassin's Creed: Fragments – The Blade of Aizu"
+      ],
+      "refs": [
+        "Jules Brunet"
+      ]
+    },
+    {
+      "year": 1870,
+      "month": 10,
+      "day": 27,
+      "label": "27 October 1870",
+      "text": "Price and the Assassins briefly take Le Bourget from the Prussians.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "place": "Le Bourget",
+      "refs": [
+        "Michel Moulin",
+        "Simeon Price"
+      ]
+    },
+    {
+      "year": 1889,
+      "label": "1889",
+      "text": "Konstanze von Visler manipulates the Assassins into a plot to bomb the Eiffel Tower, meant to frame them as terrorists.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "place": "Eiffel Tower",
+      "refs": [
+        "Konstanze von Visler",
+        "Eiffel Tower",
+        "Simeon Price"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: The Engine of History – The Resurrection Plot"
+    },
+    {
+      "year": 1944,
+      "label": "1944",
+      "text": "Paris Assassins receive a Piece of Eden recovered from Cologne Cathedral by Miriam Kurtz.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Miriam Kurtz",
+        "Cologne Cathedral"
+      ]
+    },
+    {
+      "year": 2000,
+      "month": 12,
+      "label": "December 2000",
+      "text": "The Templars' Great Purge destroys the Parisian Brotherhood.",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Great Purge"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Fall"
+    },
+    {
+      "year": 2014,
+      "month": 10,
+      "label": "October 2014",
+      "text": "Gavin Banks's team raids Abstergo's Paris laboratory.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Gavin Banks",
+        "Abstergo Industries Paris facility"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 11,
+      "label": "November 2014",
+      "text": "Eric Cooper sets up a new Assassin headquarters in Paris.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Eric Cooper"
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "day": 15,
+      "label": "15 April 2019",
+      "text": "Gavin Banks's hideout in Notre-Dame is destroyed in the cathedral fire.",
+      "media": [
+        "Assassin's Creed: Gold"
+      ],
+      "place": "Notre-Dame",
+      "refs": [
+        "Gavin Banks",
+        "Notre-Dame"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassins",
+      "kind": "part-of",
+      "label": "Assassin Brotherhood",
+      "note": "The French branch of the Hidden Ones, then of the Assassins."
+    },
+    {
+      "to": "Templars",
+      "kind": "enemy-of",
+      "label": "Templar Order",
+      "note": "The Brotherhood broke the order publicly in 1307."
+    },
+    {
+      "to": "Parisian Rite of the Templar Order",
+      "kind": "enemy-of",
+      "label": "French Templars",
+      "note": "Its Grand Masters de la Serre and Germain dominated Paris in the Revolution."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of",
+      "label": "Templar predecessor",
+      "note": "Roman and Frankish Hidden Ones opposed its agents, among them Vultur and the Snake-Eaters."
+    },
+    {
+      "to": "Egyptian Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Egyptian branch",
+      "note": "Fought the Snake-Eaters beside the French Hidden Ones in 870."
+    },
+    {
+      "to": "Ottoman Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Constantinople branch",
+      "note": "Sent help to Marseille in 1511."
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Italian branch",
+      "note": "Ezio's apprentices helped the French guild in Paris."
+    },
+    {
+      "to": "American Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Colonial Brotherhood",
+      "note": "The French Council sent de la Tour to found it and paid for the Aquila."
+    },
+    {
+      "to": "Japanese Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Japanese branch",
+      "note": "Jules Brunet went to Japan as the French liaison in 1867."
+    },
+    {
+      "to": "Thomas de Carneillon",
+      "kind": "commanded-by",
+      "label": "Mentor",
+      "note": "Mentor after the fall of the Templars."
+    },
+    {
+      "to": "Guillaume de Nogaret",
+      "kind": "commanded-by",
+      "label": "Mentor",
+      "note": "Mentor and councilor of Philip IV in 1307."
+    },
+    {
+      "to": "Yolande of Aragon",
+      "kind": "commanded-by",
+      "label": "Mentor",
+      "note": "Mentor around 1429."
+    },
+    {
+      "to": "Mireille",
+      "kind": "commanded-by",
+      "label": "leader",
+      "note": "Led the guild around 1721."
+    },
+    {
+      "to": "Honoré Gabriel Riqueti, comte de Mirabeau",
+      "kind": "commanded-by",
+      "label": "Mentor",
+      "note": "Mentor during the early Revolution.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity",
+      "until": 1791
+    },
+    {
+      "to": "Sophie Trenet",
+      "kind": "commanded-by",
+      "label": "leader",
+      "note": "Led the guild from 1791.",
+      "from": 1791
+    },
+    {
+      "to": "Michel Moulin",
+      "kind": "commanded-by",
+      "label": "leader",
+      "note": "Led the guild from about 1870.",
+      "from": 1870
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "served-by",
+      "label": "Master Assassin"
+    },
+    {
+      "to": "Charles Dorian",
+      "kind": "served-by",
+      "label": "Assassin",
+      "note": "Father of Arno."
+    },
+    {
+      "to": "Pierre Bellec",
+      "kind": "betrayed-by",
+      "label": "Master Assassin who poisoned Mirabeau",
+      "note": "Poisoned the Mentor to stop a truce with the Templars.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Jeanne d'Arc",
+      "kind": "served-by",
+      "label": "trained Assassin",
+      "note": "Trained by Jean de Metz to fight the English and the Templars."
+    },
+    {
+      "to": "Jean de Metz",
+      "kind": "served-by",
+      "label": "Assassin"
+    },
+    {
+      "to": "Julie d'Aubigny",
+      "kind": "served-by",
+      "label": "recruit"
+    },
+    {
+      "to": "Louis-Dominique Cartouche",
+      "kind": "served-by",
+      "label": "highwayman and Assassin"
+    },
+    {
+      "to": "Simeon Price",
+      "kind": "served-by",
+      "label": "British-born Assassin",
+      "note": "Trained in the Gare de l'Est cell."
+    },
+    {
+      "to": "John de la Tour",
+      "kind": "served-by",
+      "label": "Assassin sent to the colonies"
+    },
+    {
+      "to": "Paris",
+      "kind": "based-in",
+      "label": "headquarters"
+    },
+    {
+      "to": "Chinon",
+      "kind": "based-in",
+      "label": "bureau"
+    },
+    {
+      "to": "Café Théâtre",
+      "kind": "owner-of",
+      "label": "front and entrance to the sanctuary"
+    },
+    {
+      "to": "Persecution of the Templars",
+      "kind": "participated-in",
+      "label": "public disbanding of 1307"
+    },
+    {
+      "to": "Hundred Years' War",
+      "kind": "participated-in",
+      "label": "training of Jeanne d'Arc"
+    },
+    {
+      "to": "Labourd witch-hunt of 1609",
+      "kind": "participated-in",
+      "label": "fight over the Shroud of Eden"
+    },
+    {
+      "to": "Estates-General of 1789",
+      "kind": "participated-in",
+      "label": "truce with the Templars"
+    },
+    {
+      "to": "Reign of Terror",
+      "kind": "participated-in",
+      "label": "campaign against Germain and Robespierre"
+    },
+    {
+      "to": "Great Purge",
+      "kind": "participated-in",
+      "label": "destroyed in December 2000",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Fall"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "supporting",
+      "note": "Paris contracts to rescue Erasmus and a captured Assassin."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting",
+      "note": "Sends de la Tour to the colonies; Charles Dorian attends his last meeting."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "major",
+      "note": "The Council and Arno's rise through the Revolution."
+    },
+    {
+      "media": "Dead Kings",
+      "role": "major",
+      "note": "Arno's work in the Basilica of Saint-Denis."
+    },
+    {
+      "media": "Assassin's Creed: Unity (novel)",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Heresy",
+      "role": "major",
+      "note": "The Assassins train Jeanne d'Arc."
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "role": "supporting",
+      "note": "Jules Brunet is sent to Japan."
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "mentioned",
+      "note": "Abbo Cernuus and the Lutetia bureau."
+    },
+    {
+      "media": "Assassin's Creed: The Silk Road",
+      "role": "major",
+      "note": "Oisel and Matthias against the Snake-Eaters."
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Witches of the Moors",
+      "role": "major",
+      "note": "The theft and defense of the Shroud of Eden."
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "major",
+      "note": "Simeon Price and the Gare de l'Est cell."
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "major",
+      "note": "The 1870 war and the 1889 Eiffel Tower plot."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Parisian Brotherhood of Assassins",
+      "url": "https://assassinscreed.fandom.com/wiki/Parisian_Brotherhood_of_Assassins",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-a",
+  "batch": 27,
+  "of": 46,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "roshan",
+      "title": "Roshan",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ro/roshan.wiki",
+      "source_chars": 55180,
+      "wikipedia": null,
+      "output": "data/entities/character/roshan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Hidden One mentor who recruits Basim, then opposes him at Alamut."
+        }
+      ]
+    }
+  ]
+}

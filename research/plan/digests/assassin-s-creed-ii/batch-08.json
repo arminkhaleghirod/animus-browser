@@ -1,0 +1,82 @@
+{
+  "game": "assassin-s-creed-ii",
+  "title": "Assassin's Creed II",
+  "batch": 8,
+  "of": 8,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-ii/08.md",
+  "pages": [
+    {
+      "title": "Surgical Strike",
+      "slug": "surgical-strike",
+      "path": "research/cache/acwiki/text/su/surgical-strike.wiki",
+      "date": "1497",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3017
+    },
+    {
+      "title": "Hitting the Hay",
+      "slug": "hitting-the-hay",
+      "path": "research/cache/acwiki/text/hi/hitting-the-hay.wiki",
+      "date": "1497",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3122
+    },
+    {
+      "title": "Arch Nemesis",
+      "slug": "arch-nemesis",
+      "path": "research/cache/acwiki/text/ar/arch-nemesis.wiki",
+      "date": "1497",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3034
+    },
+    {
+      "title": "Doomsday",
+      "slug": "doomsday",
+      "path": "research/cache/acwiki/text/do/doomsday.wiki",
+      "date": "1497",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3772
+    },
+    {
+      "title": "Power to the People",
+      "slug": "power-to-the-people",
+      "path": "research/cache/acwiki/text/po/power-to-the-people.wiki",
+      "date": "8 April 1498",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3985
+    },
+    {
+      "title": "Mob Justice",
+      "slug": "mob-justice",
+      "path": "research/cache/acwiki/text/mo/mob-justice.wiki",
+      "date": "23 May 1498",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4711
+    },
+    {
+      "title": "X Marks the Spot",
+      "slug": "x-marks-the-spot",
+      "path": "research/cache/acwiki/text/x-/x-marks-the-spot.wiki",
+      "date": "December 1499",
+      "location": "Monteriggioni, , Italy",
+      "source": "Ezio Auditore da Firenze",
+      "length": 5432
+    },
+    {
+      "title": "In Bocca al Lupo",
+      "slug": "in-bocca-al-lupo",
+      "path": "research/cache/acwiki/text/in/in-bocca-al-lupo.wiki",
+      "date": "28 December 1499",
+      "location": "Rome, , Italy",
+      "source": "Ezio Auditore da Firenze",
+      "length": 20082
+    }
+  ]
+}

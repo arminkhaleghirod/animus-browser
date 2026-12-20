@@ -1,0 +1,60 @@
+{
+  "id": "fixture-s-creed-brotherhood-of-stubs",
+  "type": "media",
+  "wiki_title": "Fixture's Creed: Brotherhood of Stubs",
+  "name": "Fixture's Creed: Brotherhood of Stubs",
+  "tagline": "Invented expansion about the Order of Stubs",
+  "summary": "Brotherhood of Stubs is an invented expansion. It continues the story of [[Fixture's Creed]].",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "dlc",
+    "released": {
+      "year": 2010,
+      "month": 3,
+      "day": 2,
+      "label": "2 March 2010"
+    },
+    "series_role": "expansion",
+    "expands": "Fixture's Creed",
+    "modern_day": {
+      "extent": "none",
+      "playable": false,
+      "note": "The expansion has no present-day scenes."
+    },
+    "play": {
+      "style": "stealth-action",
+      "standalone": "It needs the base game to run."
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Fixture Weekly",
+          "score": "7/10"
+        }
+      ],
+      "critics": "Reviewers called it short but polished.",
+      "players": "Players wanted more missions.",
+      "standing": "Fans regard it as a pleasant extra."
+    },
+    "lore_notes": [
+      {
+        "kind": "canon-status",
+        "text": "The expansion sits inside the main continuity."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Premise",
+      "body": "The expansion follows the Order after the senator's death."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

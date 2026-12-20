@@ -1,0 +1,109 @@
+{
+  "id": "tuileries-palace",
+  "type": "location",
+  "wiki_title": "Tuileries Palace",
+  "name": "Tuileries Palace",
+  "aliases": [
+    "Palais des Tuileries"
+  ],
+  "tagline": "Royal palace on the right bank of the Seine in Paris, residence of French monarchs",
+  "summary": "The Tuileries Palace was a royal palace in Paris on the right bank of the Seine. French monarchs lived there from Henry IV to Napoleon, until the Paris Commune burned it in 1871. In *Assassin's Creed: Unity* it is the setting of the storming of 10 August 1792.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1564,
+    "end": 1871,
+    "label": "Royal Paris"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Paris",
+    "real_world": true,
+    "status": "burned by the Paris Commune on 23 May 1871"
+  },
+  "sections": [
+    {
+      "heading": "From Catherine de' Medici to the Commune",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "[[Catherine de' Medici]] had the palace built because she found the [[Louvre]] too small as a royal residence. [[Henry IV of France|Henry IV]] later joined the two buildings. Construction ran from 1564 into the 1860s, with Philibert de l'Orme as architect. Its gardens came to resemble an amusement park, and in 1783 [[Jacques Charles]] launched the first hydrogen balloon there. French monarchs lived in the palace until [[Napoleon Bonaparte|Napoleon]], and the [[Paris Commune (1871)|Paris Commune]] burned it on 23 May 1871.",
+      "certainty": "canon"
+    },
+    {
+      "heading": "The storming of 10 August 1792",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "At the height of the [[French Revolution]], on [[10 August|10 August 1792]], a Parisian mob stormed the palace. King [[Louis XVI of France|Louis XVI]] and his family fled and took shelter in the [[National Assembly]].\n\nWhile the palace was being ransacked, the [[Assassins|Assassin]] [[Arno Dorian]] slipped in for the [[Assassin Council]]. His task was to recover the king's correspondence with [[Honoré Gabriel Riqueti, comte de Mirabeau|Honoré de Mirabeau]], the Assassin [[Mentor]]. Napoleon Bonaparte, then a lieutenant in the [[French Army]], was inside too. He was looking for the king's secret chamber to find an [[Isu]] [[Saint-Denis Temple key|key]]. The two joined forces to get out past the revolutionaries.",
+      "certainty": "canon"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1783,
+      "label": "1783",
+      "text": "Jacques Charles launches the world's first hydrogen-filled balloon from the Tuileries gardens.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Jacques Charles"
+      ]
+    },
+    {
+      "year": 1792,
+      "month": 8,
+      "day": 10,
+      "label": "10 August 1792",
+      "text": "A mob storms the palace and Louis XVI flees to the National Assembly. Arno Dorian recovers the king's correspondence with Mirabeau, and meets Napoleon Bonaparte, who is searching for the king's secret chamber.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Arno Dorian",
+        "Napoleon Bonaparte",
+        "Louis XVI of France",
+        "Honoré Gabriel Riqueti, comte de Mirabeau"
+      ]
+    },
+    {
+      "year": 1871,
+      "month": 5,
+      "day": 23,
+      "label": "23 May 1871",
+      "text": "The Paris Commune burns the palace.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Paris Commune (1871)"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Paris",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "setting",
+      "note": "Where Arno recovers Mirabeau's correspondence and meets Napoleon."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Tuileries Palace",
+      "url": "https://assassinscreed.fandom.com/wiki/Tuileries_Palace",
+      "site": "acwiki"
+    }
+  ]
+}

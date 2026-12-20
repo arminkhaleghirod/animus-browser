@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-revelations",
+  "title": "Assassin's Creed: Revelations",
+  "batch": 5,
+  "of": 5,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-revelations/05.md",
+  "pages": [
+    {
+      "title": "Passing the Torch",
+      "slug": "passing-the-torch",
+      "path": "research/cache/acwiki/text/pa/passing-the-torch.wiki",
+      "date": "12 August 1257",
+      "location": "Masyaf, Assassin territory",
+      "source": "Ezio Auditore da Firenze (indirectly Altaïr Ibn-La'Ahad)",
+      "length": 4329
+    },
+    {
+      "title": "Discovery (memory)",
+      "slug": "discovery-memory",
+      "path": "research/cache/acwiki/text/di/discovery-memory.wiki",
+      "date": "April 1512",
+      "location": "Constantinople, Ottoman Empire",
+      "source": "Ezio Auditore da Firenze",
+      "length": 6008
+    },
+    {
+      "title": "The Exchange",
+      "slug": "the-exchange",
+      "path": "research/cache/acwiki/text/th/the-exchange.wiki",
+      "date": "25 April 1512",
+      "location": "Constantinople, Ottoman Empire",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4865
+    },
+    {
+      "title": "End of the Road",
+      "slug": "end-of-the-road",
+      "path": "research/cache/acwiki/text/en/end-of-the-road.wiki",
+      "date": "25 April 1512",
+      "location": "Outside Constantinople, Ottoman Empire",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4225
+    },
+    {
+      "title": "A Homecoming",
+      "slug": "a-homecoming",
+      "path": "research/cache/acwiki/text/a-/a-homecoming.wiki",
+      "date": "May 1512",
+      "location": "Masyaf, Mamluk Sultanate",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4926
+    },
+    {
+      "title": "Lost Legacy (memory)",
+      "slug": "lost-legacy-memory",
+      "path": "research/cache/acwiki/text/lo/lost-legacy-memory.wiki",
+      "date": "12 August 1257",
+      "location": "Masyaf, Levant",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4534
+    },
+    {
+      "title": "The Message",
+      "slug": "the-message",
+      "path": "research/cache/acwiki/text/th/the-message.wiki",
+      "date": "May 1512",
+      "location": "Masyaf, Mamluk Sultanate",
+      "source": "Ezio Auditore da Firenze",
+      "length": 5744
+    }
+  ]
+}

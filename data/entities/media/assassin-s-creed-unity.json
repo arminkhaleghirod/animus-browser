@@ -1,0 +1,727 @@
+{
+  "id": "assassin-s-creed-unity",
+  "type": "media",
+  "wiki_title": "Assassin's Creed: Unity",
+  "name": "Assassin's Creed: Unity",
+  "aliases": [
+    "Assassin's Creed Unity",
+    "ACU"
+  ],
+  "tagline": "Open-world action-adventure set in Paris during the French Revolution, with campaign co-op",
+  "summary": "Assassin's Creed: Unity is a 2014 action-adventure game from Ubisoft Montreal and the sequel to Assassin's Creed IV: Black Flag. A player who has joined the Assassins as a Helix initiate relives the memories of Arno Dorian, a French Assassin who investigates the murder of his adoptive father in Paris between 1789 and 1794. It was the first game in the series with campaign co-op, and it launched with serious technical problems.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": 1776,
+    "end": 1808,
+    "label": "Revolutionary France, with a 2014 frame"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2014,
+      "month": 11,
+      "day": 11,
+      "label": "11 November 2014 (North America; Europe 13 November, United Kingdom 14 November)"
+    },
+    "developer": "Ubisoft Montreal",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 4",
+      "Xbox One",
+      "Microsoft Windows",
+      "Google Stadia"
+    ],
+    "setting": {
+      "start": 1776,
+      "end": 1808,
+      "places": [
+        "Paris",
+        "Versailles",
+        "Saint-Denis"
+      ]
+    },
+    "protagonists": [
+      "Arno Dorian",
+      "Élise de la Serre"
+    ],
+    "antagonists": [
+      "François-Thomas Germain"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "framing",
+      "playable": false,
+      "lead": "Helix Initiate",
+      "note": "Bishop and Shaun Hastings guide an unseen Helix initiate through Arno's memories by voice and video. Between memories the player runs short server sweeps and linear levels in other eras of Paris."
+    },
+    "play": {
+      "style": "action-adventure",
+      "structure": "open world",
+      "standalone": "Arno's story starts in 1776 and is told from the beginning, but the 2014 frame draws on Black Flag and his backstory on Rogue. Dead Kings is a free epilogue to play after the main story.",
+      "known_for": [
+        "1:1 revolutionary Paris",
+        "crowds in the thousands",
+        "four-player story co-op",
+        "black box assassinations",
+        "launch bugs"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "Xbox One",
+          "score": "72/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PC",
+          "score": "70/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 4",
+          "score": "70/100"
+        },
+        {
+          "source": "Game Informer",
+          "score": "8/10"
+        },
+        {
+          "source": "IGN",
+          "score": "7.8/10"
+        },
+        {
+          "source": "GameSpot",
+          "score": "7/10"
+        },
+        {
+          "source": "Eurogamer",
+          "score": "7/10"
+        },
+        {
+          "source": "Destructoid",
+          "score": "7/10"
+        },
+        {
+          "source": "GamesRadar",
+          "score": "4/5"
+        },
+        {
+          "source": "GameTrailers",
+          "score": "8/10"
+        },
+        {
+          "source": "VideoGamer",
+          "score": "8/10"
+        },
+        {
+          "source": "Official Xbox Magazine UK",
+          "score": "8/10"
+        },
+        {
+          "source": "Polygon",
+          "score": "6.5/10"
+        },
+        {
+          "source": "PC Gamer (US)",
+          "score": "65/100"
+        },
+        {
+          "source": "Joystiq",
+          "score": "2.5/5"
+        },
+        {
+          "source": "Giant Bomb",
+          "score": "2/5"
+        }
+      ],
+      "sales": "10 million shipped as of 31 December 2014, combined with Assassin's Creed: Rogue; Ubisoft reported over 10 million units sold by March 2020",
+      "awards": [
+        "18th D.I.C.E. Awards: nominated for Animation, Art Direction and Sound Design"
+      ],
+      "critics": "Metacritic rated it \"mixed or average\". Reviewers praised the recreation of Paris, the crowds, the character customization and the free-running, and faulted the technical problems, the predictable story and the mission design. IGN called it a gorgeous proof of concept for the new consoles but not a revolution, and PC Gamer called it a failed revolution in its launch state.",
+      "players": "Players met crashes, graphical glitches, frame-rate drops and connection failures at launch. Fans petitioned Ubisoft over the all-male co-op avatars.",
+      "standing": "The launch problems still define its reputation. Later patches improved it, and a Game Informer feature a year after release called it surprisingly playable. Retrospective writing reassesses it more kindly, and a GamesRadar headline quotes a lead from the team calling it one of the most underestimated games in the series."
+    },
+    "lore_notes": [
+      {
+        "kind": "departure",
+        "text": "The 2014 frame has an unidentified, unseen protagonist: a Helix initiate guided by Bishop and Shaun Hastings, while Abstergo sells Helix to the public as a game."
+      },
+      {
+        "kind": "departure",
+        "text": "It is the first game in the series with campaign co-op, and the first without competitive multiplayer since Brotherhood introduced it."
+      },
+      {
+        "kind": "departure",
+        "text": "Time anomalies and server sweeps take the story out of the Revolution into the Belle Époque and the Second World War occupation of Paris, and bring in the Eiffel Tower and the Statue of Liberty, neither of which existed in the 1790s."
+      },
+      {
+        "kind": "departure",
+        "text": "French characters speak with English accents, a choice the creative director explained by the player already knowing they are French."
+      },
+      {
+        "kind": "introduced",
+        "text": "||@Assassin's Creed: Unity: Jacques de Molay's Sword of Eden lies in a Templar vault beneath the Paris Temple, and François-Thomas Germain, who wields it, is a Sage.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "Dead Kings places an Apple of Eden in a Precursor temple under Saint-Denis. In series lore Napoleon's later Egyptian campaign aimed to recover it.",
+        "certainty": "canon"
+      },
+      {
+        "kind": "canon-status",
+        "text": "Arno's backstory depends on Assassin's Creed: Rogue, released the same day: ||@Assassin's Creed: Rogue: Shay Patrick Cormac kills Arno's father Charles Dorian at the end of that game.||"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "The Helix frame",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The present-day layer is set in 2014. [[Abstergo Entertainment]] has put its [[Helix]] software on sale to the public as a game, and the player is a [[Helix Initiate]] who is never named or shown. During a memory of [[Jacques de Molay]] on 13 October 1307, as the forces of [[Philip IV of France|Philip the Fair]] attack the [[Temple (Paris)|Temple]] in [[Paris]], an Assassin called [[Bishop]] cuts in and recruits the initiate, with [[Shaun Hastings]] helping.\n\nA stolen Abstergo video explains the [[Phoenix Project]]: triple-helix DNA from [[Sage|Sages]] could let Abstergo map the Pieces of Eden. The Assassins want the remains of a Sage whom [[Arno Dorian]] met before Abstergo gets them. ||The game ends with Bishop relieved that the bones Arno and [[Napoleon Bonaparte]] buried in 1808 will be hard for Abstergo to find.||"
+    },
+    {
+      "heading": "Arno and Élise in revolutionary Paris",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "In 1776 eight-year-old Arno, son of [[Charles Dorian]], meets [[Élise de la Serre]] at [[Versailles]] and ||finds his father dead||. The Templar Grand Master [[François de la Serre]] takes him in. In 1789 Arno fails to deliver an urgent letter to François and goes to find Élise at a party in the palace, where ||François falls dead||, and [[Charles Gabriel Sivert]] frames Arno. In the [[Bastille]] the prisoner [[Pierre Bellec]], whose father was an Assassin, trains him, and they escape when revolutionaries storm the prison. Élise, who blames him, gives him the letter, a warning of betrayal inside the Templars, and Arno joins the [[Parisian Brotherhood of Assassins]].\n\n||Arno kills Sivert in [[Notre-Dame]] and the [[Roi des Thunes]] in the sewers, and learns from the [[Donatien Alphonse François, Marquis de Sade|Marquis de Sade]] that the silversmith [[François-Thomas Germain]] made the pin that killed François. He kills [[Chrétien Lafrenière]] as the man behind it, then learns that Lafrenière had tried to warn François and that Germain, a Templar banished by François, has seized the Order. Mirabeau, the Brotherhood's Mentor, hopes to broker peace, but Bellec murders him, and Arno kills his teacher in a duel.|| In the [[Tuileries Palace]] he meets the young Napoleon.\n\n||Arno kills [[Marie Lévesque]] and [[Louis-Michel le Peletier]] with Napoleon's and Élise's help, and he and Élise become lovers.|| At Louis XVI's execution on 21 January 1793 Arno shields Élise instead of chasing Germain, and she cuts off contact; the Council expels him. In 1794, during the Terror, ||Arno kills [[Aloys la Touche]] and discredits [[Maximilien de Robespierre]], whom Germain had set to keep France in chaos. Élise shoots Robespierre in the jaw to learn Germain's hiding place. In the vault under the Temple Germain wields de Molay's [[Sword of Eden 1|Sword of Eden]], it explodes while Élise fights him alone, and she dies. Arno kills the mortally wounded Germain, who admits he is the Sage.||"
+    },
+    {
+      "heading": "The story from other releases",
+      "media": [
+        "Assassin's Creed: Unity (novel)",
+        "Dead Kings",
+        "Assassin's Creed Unity: Arno's Chronicles",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "Oliver Bowden's novel, published on 20 November 2014 in the UK, retells the story through Élise's journal, which Arno reads on 12 September 1794. It adds a trip to London in 1788, where Élise goes under a false name to [[Jennifer Scott]] for letters of [[Haytham Kenway]]; Jennifer gives her them and asks her to end the war between the Orders. It dates her Templar induction to 5 May 1789.\n\n[[Dead Kings]] (Ubisoft Montpellier, 13 January 2015) begins a month after Élise's death. Arno hides in Franciade, the Revolution's name for [[Saint-Denis]], and the Marquis de Sade offers him a ship to Egypt for a manuscript. Captain Philippe Rose, a subordinate of Napoleon, is raiding the tombs for an Apple of Eden. ||@Dead Kings: Rose betrays Napoleon and ambushes Arno in the temple; Arno kills him and has the Brotherhood send the Apple to Egypt, and Napoleon is arrested for desertion and treason.||\n\n*Arno's Chronicles*, a 2D platformer for Huawei Honor phones (June 2017), is set in France. [[Assassin's Creed: Rogue]], released the same day as *Unity*, explains Arno's father: ||@Assassin's Creed: Rogue: [[Shay Patrick Cormac]] kills Charles Dorian at the end of that game.||"
+    },
+    {
+      "heading": "How it plays",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Paris is built at roughly 1:1 scale in seven districts, with Versailles beyond it and the catacombs below, and crowds in the thousands. Assassinations are open-ended \"black box\" missions, counter kills are gone, and Arno has a skill tree, about 200 gear choices and the Phantom Blade, a Hidden Blade that doubles as a silent crossbow. The [[Café Théâtre]] is his base and the game's economy. Up to four players can take on co-op missions, each as a customized Arno; the main story missions are single-player only."
+    },
+    {
+      "heading": "Development",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Work began in 2010 as [[Assassin's Creed: Brotherhood|Brotherhood]] wrapped up. [[Alexandre Amancio]] was creative director, back from an advertising job in June 2012. Ubisoft Montreal led, with nine other studios helping. [[Travis Stout]] wrote the main story, [[Ceri Young]] the co-op and [[Russell Lees]] the side missions, where most historical figures sit. Characters speak with English accents because players already know they are French. The title leaked on 19 March 2014, and on 28 August the release moved from 28 October to 11 November."
+    },
+    {
+      "heading": "Launch and afterlife",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The game shipped with widespread bugs and connection problems. Ubisoft Montreal's CEO Yannis Mallat apologized, the season pass was withdrawn, and *Dead Kings* became free; season pass holders also got a free Ubisoft game. The studio's explanation that female co-op avatars would need about 8,000 more animations, an estimate from level designer Bruno St-André, drew criticism, including from Jonathan Cooper. The French Left Party called its portrayal of the Revolution propaganda. Producer Antoine Vimal du Monteil called it a mainstream game."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1307,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1307",
+      "text": "The Temple in Paris is attacked by the forces of Philip the Fair. Jacques de Molay tells his advisor to hide the Sword of Eden and the Codex Pater Intellectus, and the Assassin Thomas de Carneillon fights the advisor.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Jacques de Molay",
+        "Thomas de Carneillon",
+        "Codex Pater Intellectus"
+      ]
+    },
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "Eight-year-old Arno meets Élise de la Serre at Versailles and finds his father Charles Dorian dead; François de la Serre takes him in.",
+      "spoiler": "minor",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Versailles",
+      "refs": [
+        "Arno Dorian",
+        "Charles Dorian",
+        "Élise de la Serre",
+        "François de la Serre"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 5,
+      "day": 5,
+      "label": "5 May 1789",
+      "text": "Élise is inducted into the Templar Order at the time of the Estates-General, and a party follows at Versailles.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "place": "Versailles",
+      "refs": [
+        "Élise de la Serre"
+      ]
+    },
+    {
+      "year": 1789,
+      "label": "1789",
+      "text": "Arno is framed for the murder of François de la Serre and imprisoned in the Bastille, where Pierre Bellec begins to train him.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Bastille",
+      "refs": [
+        "Arno Dorian",
+        "Pierre Bellec",
+        "Charles Gabriel Sivert"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1789,
+      "month": 7,
+      "day": 14,
+      "label": "14 July 1789",
+      "text": "The Bastille is stormed, and Arno and Bellec escape.",
+      "media": [
+        "Assassin's Creed: Unity (novel)",
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Bastille",
+      "refs": [
+        "Arno Dorian",
+        "Pierre Bellec"
+      ]
+    },
+    {
+      "year": 1791,
+      "month": 4,
+      "day": 1,
+      "label": "1 April 1791",
+      "text": "Arno and Élise appear before the Assassin Council, where Mirabeau welcomes them.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Honoré Gabriel Riqueti, comte de Mirabeau"
+      ]
+    },
+    {
+      "year": 1792,
+      "month": 8,
+      "day": 10,
+      "label": "10 August 1792",
+      "text": "An insurrection takes place while Arno searches the Tuileries Palace for Mirabeau's letters to the king; he meets Napoleon Bonaparte there.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Tuileries Palace",
+      "refs": [
+        "Napoleon Bonaparte"
+      ]
+    },
+    {
+      "year": 1793,
+      "month": 1,
+      "day": 21,
+      "label": "21 January 1793",
+      "text": "Louis XVI is executed. Arno chooses to protect Élise instead of killing Germain, and she cuts off contact with him.",
+      "media": [
+        "Assassin's Creed: Unity (novel)",
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Louis XVI of France",
+        "François-Thomas Germain"
+      ]
+    },
+    {
+      "year": 1793,
+      "month": 11,
+      "day": 10,
+      "label": "10 November 1793",
+      "text": "Weatherall tells Élise that the Assassins have banished Arno.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "refs": [
+        "Arno Dorian"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 6,
+      "day": 8,
+      "label": "8 June 1794",
+      "text": "Arno and Élise discredit Robespierre at the Festival of the Supreme Being by drugging his wine so that he rambles in front of the crowd.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Maximilien de Robespierre"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 7,
+      "day": 27,
+      "label": "27 July 1794",
+      "text": "Élise shoots Robespierre to force him to name Germain's hiding place, the Temple.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Maximilien de Robespierre",
+        "Élise de la Serre"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1794,
+      "label": "1794",
+      "text": "Élise dies in the Temple vault when the Sword of Eden explodes; Arno kills Germain.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Élise de la Serre",
+        "François-Thomas Germain",
+        "Sword of Eden 1"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1794,
+      "month": 9,
+      "day": 12,
+      "label": "12 September 1794",
+      "text": "Arno reads Élise's journal and the letter she left for him.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "refs": [
+        "Arno Dorian",
+        "Élise de la Serre"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1808,
+      "label": "1808",
+      "text": "Arno and Napoleon find Germain's decayed body in the Temple and bury the bones in the catacombs.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Napoleon Bonaparte",
+        "Catacombs of Paris"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2010,
+      "label": "2010",
+      "text": "Development begins as Brotherhood finishes.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 6,
+      "label": "June 2012",
+      "text": "Alexandre Amancio returns to Ubisoft to direct Unity.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Alexandre Amancio"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 3,
+      "day": 19,
+      "label": "19 March 2014",
+      "text": "Early screenshots and the title leak; Ubisoft confirms the game on 21 March.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 6,
+      "label": "June 2014",
+      "text": "Campaign co-op for up to four players is shown at E3, and the decision against female co-op avatars becomes a public dispute.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 8,
+      "day": 28,
+      "label": "28 August 2014",
+      "text": "The release is delayed from 28 October to 11 November.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 11,
+      "day": 11,
+      "label": "11 November 2014",
+      "text": "Released in North America for PlayStation 4, Xbox One and Windows; Europe follows on 13 November and the United Kingdom on 14 November.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 11,
+      "day": 12,
+      "label": "12 November 2014",
+      "text": "The companion app is released.",
+      "media": [
+        "Assassin's Creed: Unity companion app"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 11,
+      "day": 20,
+      "label": "20 November 2014",
+      "text": "The novel is published in the UK; the US edition follows on 2 December.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ]
+    },
+    {
+      "year": 2015,
+      "month": 1,
+      "day": 13,
+      "label": "13 January 2015",
+      "text": "Dead Kings is released in the US, free to all players; the PlayStation 4 release in Europe is on 14 January.",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Saint-Denis"
+    },
+    {
+      "year": 2015,
+      "month": 2,
+      "label": "February 2015",
+      "text": "A patch removes the companion app requirement for chests; the app closes on 19 February.",
+      "media": [
+        "Assassin's Creed: Unity companion app"
+      ]
+    },
+    {
+      "year": 2016,
+      "month": 2,
+      "label": "February 2016",
+      "text": "Ubisoft announces no new Assassin's Creed game for the year and says it has learned from Unity's problems.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 2017,
+      "month": 6,
+      "label": "June 2017",
+      "text": "Arno's Chronicles, a 2D mobile platformer, is released for Huawei Honor phones.",
+      "media": [
+        "Assassin's Creed Unity: Arno's Chronicles"
+      ],
+      "place": "France"
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "day": 17,
+      "label": "17 to 25 April 2019",
+      "text": "Ubisoft gives the PC version away and donates 500,000 euros to the restoration of Notre-Dame after the fire of 15 April.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris"
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "day": 15,
+      "label": "15 December 2020",
+      "text": "Released on Google Stadia.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "label": "March 2026",
+      "text": "An update brings 4K at 60 frames per second to PlayStation 5 and Xbox Series X and S.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed IV: Black Flag",
+      "kind": "successor-of",
+      "label": "previous mainline game",
+      "note": "The sequel to 2013's Black Flag; Bishop's briefing refers to the Sage captured there."
+    },
+    {
+      "to": "Assassin's Creed: Rogue",
+      "kind": "related-to",
+      "label": "same-day release",
+      "note": "Arno's father dies at the end of Rogue, released the same day on older consoles.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "to": "Assassin's Creed: Syndicate",
+      "kind": "predecessor-of",
+      "label": "next game",
+      "note": "Continues the modern-day story, with its main plot in Victorian London."
+    },
+    {
+      "to": "Dead Kings",
+      "kind": "predecessor-of",
+      "label": "free expansion",
+      "note": "An epilogue to the base story, made free after the launch problems."
+    },
+    {
+      "to": "Assassin's Creed: Unity (novel)",
+      "kind": "related-to",
+      "label": "novel",
+      "note": "Tells the story from Élise's side and continues after the game."
+    },
+    {
+      "to": "Assassin's Creed Unity: Arno's Chronicles",
+      "kind": "related-to",
+      "label": "mobile spin-off",
+      "note": "A 2D platformer set in France."
+    },
+    {
+      "to": "Assassin's Creed: Unity companion app",
+      "kind": "related-to",
+      "label": "companion app",
+      "note": "Second-screen app that unlocked chests until early 2015."
+    },
+    {
+      "to": "Paris",
+      "kind": "occurred-at",
+      "label": "main setting",
+      "note": "Revolutionary Paris from 1789 to 1794."
+    },
+    {
+      "to": "Versailles",
+      "kind": "occurred-at",
+      "label": "secondary setting"
+    },
+    {
+      "to": "Saint-Denis",
+      "kind": "occurred-at",
+      "label": "Dead Kings setting"
+    },
+    {
+      "to": "French Revolution",
+      "kind": "occurred-at",
+      "label": "historical backdrop"
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "Amancio named Ico and Passage as games that put a romance at the centre of play, and said Unity aimed at a love story that did not become a secondary plot.",
+      "kind": "development"
+    },
+    {
+      "text": "The Unity trailer at E3 2014 used Lorde's cover of \"Everybody Wants to Rule the World\". A separate animated trailer for San Diego Comic-Con was produced by Rob Zombie.",
+      "kind": "development"
+    },
+    {
+      "text": "Former animation director Jonathan Cooper answered the studio's 8,000-animation figure by estimating a day or two of work, and said Aveline de Grandpré shares more animations with Ratonhnhaké:ton than Edward Kenway does. Insomniac Games answered the controversy by showing a female player character dressed as Ezio in a Sunset Overdrive video.",
+      "kind": "reception"
+    },
+    {
+      "text": "The game is written in an estimated 15.5 million lines of C++ and five million lines of C#.",
+      "kind": "development"
+    },
+    {
+      "text": "Rumours after the 2019 fire that Ubisoft held scans accurate enough to rebuild Notre-Dame are unsubstantiated, and people who worked on the game say their model is not historically accurate. The cathedral model took more than a year to make.",
+      "kind": "history"
+    },
+    {
+      "text": "The time anomalies show the Eiffel Tower and the Statue of Liberty in Paris, although neither existed during the Revolution.",
+      "kind": "history"
+    },
+    {
+      "text": "The Assassin's Creed Wiki counts nine studios besides Montreal on the game, and Wikipedia lists six as additional contributors.",
+      "kind": "development",
+      "certainty": "disputed"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed: Unity (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Unity",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Unity (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Unity",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Dead Kings (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Dead_Kings",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Unity (novel) (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Unity_(novel)",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Unity companion app (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Unity_companion_app",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Unity: Arno's Chronicles (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed_Unity:_Arno's_Chronicles",
+      "site": "acwiki"
+    },
+    {
+      "title": "One year later: the surprisingly playable Assassin's Creed Unity (Game Informer)",
+      "url": "https://gameinformer.com/b/features/archive/2015/10/11/one-year-later-the-surprisingly-playable-assassins-creed-unity",
+      "site": "press"
+    },
+    {
+      "title": "Famously buggy Assassin's Creed Unity is one of the most underestimated games in the series (GamesRadar, headline)",
+      "url": "https://www.gamesradar.com/games/assassin-s-creed/famously-buggy-assassins-creed-unity-is-one-of-the-most-underestimated-games-in-the-series-says-lead-who-admits-its-launch-was-a-huge-challenge/",
+      "site": "press"
+    }
+  ]
+}

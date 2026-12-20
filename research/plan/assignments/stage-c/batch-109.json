@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 109,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "atlantic-ocean",
+      "title": "Atlantic Ocean",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/at/atlantic-ocean.wiki",
+      "source_chars": 2831,
+      "wikipedia": null,
+      "output": "data/entities/location/atlantic-ocean.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "North Atlantic naval theatre of the main missions."
+        }
+      ]
+    },
+    {
+      "id": "westminster",
+      "title": "Westminster",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/we/westminster.wiki",
+      "source_chars": 2774,
+      "wikipedia": null,
+      "output": "data/entities/location/westminster.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Borough the twins fight through in the Templar campaign"
+        }
+      ]
+    },
+    {
+      "id": "theatre-of-pompey",
+      "title": "Theatre of Pompey",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/theatre-of-pompey.wiki",
+      "source_chars": 2643,
+      "wikipedia": null,
+      "output": "data/entities/location/theatre-of-pompey.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Rome venue where Aya kills Caesar."
+        }
+      ]
+    },
+    {
+      "id": "krokodilopolis-arena",
+      "title": "Krokodilopolis Arena",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/kr/krokodilopolis-arena.wiki",
+      "source_chars": 2591,
+      "wikipedia": null,
+      "output": "data/entities/location/krokodilopolis-arena.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Gladiator arena where Bayek hunts the Crocodile."
+        }
+      ]
+    }
+  ]
+}

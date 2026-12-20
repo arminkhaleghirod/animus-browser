@@ -1,0 +1,116 @@
+{
+  "id": "eden",
+  "type": "location",
+  "wiki_title": "Eden",
+  "name": "Eden",
+  "aliases": [
+    "Garden of Eden"
+  ],
+  "tagline": "Ancient city of the Isu, remembered in myth as the Garden of Eden",
+  "summary": "Eden was a city built and governed by the Isu, the ancient civilization that preceded humanity. Human myth later turned it into the Garden of Eden. It is shown in the Isu video file \"The Truth\" in *Assassin's Creed II* and referred to in several later releases.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "label": "Isu civilization"
+  },
+  "facts": {
+    "kind": "city",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "An Isu city",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Eden was the home of [[Phanes]], a senior scientist in [[Project Anthropos]], the Isu programme to develop a docile human workforce, enslaved by means of the [[Pieces of Eden]]. According to [[Azaes]], the city was an enemy of [[Atlantis]] and to the [[Sister Realms]] of the [[Underworld]] and [[Elysium]]. In the footage that survives, its roofs are planted with greenery and a mountain rises behind it."
+    },
+    {
+      "heading": "Adam and Eve, and the myth",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed",
+        "Assassin's Creed: Forgotten Temple",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "||@Assassin's Creed II: [[Adam]] and [[Eve]], two of the first human-Isu [[hybrid]]s, stole an [[Apples of Eden|Apple of Eden]] and tried to flee Eden by [[freerunning]]. An unknown force stopped them.|| The theft was later told as an act of disobedience against God, the fall of man from the Garden of Eden.\n\nIn 1191 [[Al Mualim]], Mentor of the [[Levantine Brotherhood of Assassins|Levantine Assassins]], briefly referred to that story when he explained the power of another Apple to [[Altaïr Ibn-La'Ahad]]. [[Edward Kenway]], under the influence of a [[crescent amulet]] in 1725, saw Adam and Eve in the garden among several visions of past and future.\n\nThen in 2012 [[Clay Kaczmarek]], a distant descendant of Adam, showed [[Desmond Miles]] the escape in a video file called [[The Truth]], which gave glimpses of Eden. ||@Assassin's Creed: Brotherhood: Later, in the Animus's virtual training programme, a virtual copy of Clay told Desmond to find Eve in Eden, since her DNA was the key.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Al Mualim refers to the story of Adam and Eve to explain the power of an Apple of Eden to Altaïr.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Under the influence of a crescent-shaped Piece of Eden, Edward Kenway sees Adam and Eve in the Garden of Eden among several visions.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Clay Kaczmarek reveals the escape of Adam and Eve to Desmond Miles in the video file \"The Truth\".",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "builders and rulers"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "setting",
+      "note": "Adam and Eve are shown trying to escape the garden in the video \"The Truth\"."
+    },
+    {
+      "media": "Assassin's Creed",
+      "role": "mentioned",
+      "note": "Al Mualim refers to the story of Adam and Eve."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned",
+      "note": "A virtual copy of Clay Kaczmarek tells Desmond to find Eve in Eden."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned",
+      "note": "Isu codex entries in The Fate of Atlantis: Judgment of Atlantis mention the city."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "setting",
+      "note": "Edward Kenway sees Adam and Eve in the garden in a vision."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Garden of Eden appears in the Bible, the Talmud and the Quran as the primeval garden where God settled the first two humans. The name is thought to come from an Aramaic root meaning fruitful or well-watered.",
+      "kind": "history"
+    },
+    {
+      "text": "The mountain behind Eden in the footage looks much like Mount Kilimanjaro in eastern Africa.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eden",
+      "url": "https://assassinscreed.fandom.com/wiki/Eden",
+      "site": "acwiki"
+    }
+  ]
+}

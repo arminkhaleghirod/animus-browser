@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 39,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "abu-jafar-muhammad-ibn-musa",
+      "title": "Abu Jafar Muhammad ibn Musa",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ab/abu-jafar-muhammad-ibn-musa.wiki",
+      "source_chars": 6631,
+      "wikipedia": null,
+      "output": "data/entities/character/abu-jafar-muhammad-ibn-musa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Banu Musa inventor who upgrades Basim's tools at bureaus."
+        }
+      ]
+    },
+    {
+      "id": "genghis-khan",
+      "title": "Genghis Khan",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ge/genghis-khan.wiki",
+      "source_chars": 6618,
+      "wikipedia": null,
+      "output": "data/entities/character/genghis-khan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "antagonist",
+          "note": "Mongol ruler whose army Altaïr defeats in 1228"
+        }
+      ]
+    },
+    {
+      "id": "oia-ner",
+      "title": "Oiá:ner",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/oi/oia-ner.wiki",
+      "source_chars": 6512,
+      "wikipedia": null,
+      "output": "data/entities/character/oia-ner.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Village elder who reveals the Grand Temple's purpose"
+        }
+      ]
+    }
+  ]
+}

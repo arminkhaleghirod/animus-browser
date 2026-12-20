@@ -1,0 +1,148 @@
+{
+  "id": "honno-ji",
+  "type": "location",
+  "wiki_title": "Honnō-ji",
+  "name": "Honnō-ji",
+  "aliases": [],
+  "tagline": "Nichiren Buddhist temple in Kyoto, Japan",
+  "summary": "Honnō-ji is a Nichiren Buddhist temple in Kyoto, Japan, built in 1415. In *Assassin's Creed: Shadows* the warlord Oda Nobunaga receives Jesuit visitors there in 1581, and the temple is the setting of the Honnō-ji incident the following year.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1415,
+    "end": 1591,
+    "label": "Sengoku-period Kyoto"
+  },
+  "facts": {
+    "kind": "temple",
+    "parent": "Kyoto",
+    "real_world": true,
+    "status": "burned in 1582; rebuilt in 1591 in a different part of Kyoto"
+  },
+  "sections": [
+    {
+      "heading": "The Jesuits' audience",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "On 8 March 1581 the [[Jesuits|Jesuit]] priests [[Alessandro Valignano]] and [[Luís Fróis]] travelled to the temple with their swordbearer, [[Yasuke|Diogo]]. They wanted an audience with [[Oda Nobunaga]] and permission for the Jesuits to move freely in Japan. They first met his retainers, among them [[Akechi Mitsuhide]] and [[Mori Ranmaru]], and Lady [[Nene]], wife of the general [[Toyotomi Hideyoshi|Hashiba Hideyoshi]]. Nobunaga then arrived and received them. He took an interest in Diogo, asked to speak with him in private, and granted the request on the condition that Diogo enter his service."
+    },
+    {
+      "heading": "The Honnō-ji incident",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "On 21 June 1582 Mitsuhide's army attacked Nobunaga's forces at the temple. ||Mitsuhide had planned the betrayal in advance. He had sent the kunoichi [[Fujibayashi Naoe]] to kill Nobunaga, after persuading her that the daimyo led the [[Shinbakufu]] and had ordered the death of her father, [[Fujibayashi Nagato|Nagato]].|| As Mitsuhide's men set the temple on fire, Naoe hid in a delivery cart to get inside and made her way to Nobunaga's chamber.\n\nNobunaga learned of the attack and sent Diogo, by then known as Yasuke, to reinforce his men, while Ranmaru took the women and Fróis to safety. ||Nobunaga, alone, fought Naoe and lost. Yasuke returned and stopped her from killing him, but refused the order to execute her once he saw her [[Hidden Blade]]. Nobunaga told them he had no tie to the Shinbakufu and that Mitsuhide had deceived everyone, then took his own life by seppuku with Yasuke's help while Naoe escaped.|| Mitsuhide left Yasuke, now a rōnin, in Fróis's care, and Yasuke chose to seek revenge and left after saying goodbye to Fróis.\n\nAfterwards Naoe went back to the burned ruins and collected four lost pages scattered around the temple."
+    },
+    {
+      "heading": "After the fire",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Hideyoshi ordered the temple rebuilt in 1591, in a different part of Kyoto because of how it had been destroyed."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1415,
+      "label": "1415",
+      "text": "Honnō-ji is built.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Kyoto"
+    },
+    {
+      "year": 1581,
+      "month": 3,
+      "day": 8,
+      "label": "8 March 1581",
+      "text": "Valignano, Fróis and Diogo come to the temple, and Nobunaga grants the Jesuits' request on condition that Diogo enter his service.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Honnō-ji",
+      "refs": [
+        "Alessandro Valignano",
+        "Luís Fróis",
+        "Yasuke",
+        "Oda Nobunaga"
+      ]
+    },
+    {
+      "year": 1582,
+      "month": 6,
+      "day": 21,
+      "label": "21 June 1582",
+      "text": "Akechi Mitsuhide's army attacks Nobunaga at the temple and sets it ablaze, and Nobunaga dies there.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Honnō-ji",
+      "refs": [
+        "Akechi Mitsuhide",
+        "Oda Nobunaga",
+        "Honnō-ji incident",
+        "Fujibayashi Naoe",
+        "Yasuke"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "year": 1591,
+      "label": "1591",
+      "text": "Hideyoshi has the temple rebuilt in a different part of Kyoto.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Kyoto",
+      "refs": [
+        "Toyotomi Hideyoshi"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Kyoto",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Japan",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Honnō-ji incident",
+      "kind": "occurred-at",
+      "label": "event at the temple",
+      "note": "The attack on Nobunaga took place here.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "setting"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "main-setting",
+      "note": "Nobunaga receives the Jesuits here in 1581 and is attacked in 1582."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Honnō-ji",
+      "url": "https://assassinscreed.fandom.com/wiki/Honnō-ji",
+      "site": "acwiki"
+    }
+  ]
+}

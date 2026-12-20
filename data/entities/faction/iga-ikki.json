@@ -1,0 +1,196 @@
+{
+  "id": "iga-ikki",
+  "type": "faction",
+  "wiki_title": "Iga ikki",
+  "name": "Iga ikki",
+  "aliases": [
+    "Iga sōkoku ikki"
+  ],
+  "tagline": "Autonomous league of shinobi in Iga province during the Sengoku period",
+  "summary": "The Iga ikki was a military confederation of shinobi based in Iga province, Japan, during the Sengoku era. The league recognized no daimyo as overlord and drove out the military governor that the Ashikaga shogunate had appointed. Its mountain home and its habit of training the whole community for war kept it independent for a long time.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1494,
+    "end": 1581,
+    "label": "Sengoku-period Japan"
+  },
+  "facts": {
+    "kind": "military",
+    "founded": {
+      "year": 1494,
+      "label": "1494"
+    },
+    "dissolved": {
+      "year": 1581,
+      "month": 10,
+      "day": 8,
+      "label": "8 October 1581"
+    },
+    "headquarters": "Iga",
+    "creed": "Keep Iga independent of every daimyo and keep order in the province against bandits and neighboring lords."
+  },
+  "sections": [
+    {
+      "heading": "A league of Iga communities",
+      "media": [
+        "Echoes of History",
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "The Iga ikki (伊賀惣国一揆) was a confederation of [[Ninja|shinobi]] in [[Iga]] province, in the [[Sengoku period]]. It came out of the collapse of central power after the [[Ōnin War]], when Iga's people decided to write their own rules for an unstable age. In 1494 two documents set those rules. The first was an agreement on conduct and territorial limits, signed by 350 commoners. The second was signed by 46 representatives of Iga's notable families, who promised not to fight over taxes, to stop the peasants beneath them from defying authority, and to defend the province. Together the two groups held local order against internal disorder and against outsiders such as [[bandit]]s and neighboring [[daimyō]].\n\nThe ikki acknowledged no daimyo and had thrown out the military governor sent by the [[Ashikaga shogunate]]. It outlasted most other ikki of its time. The mountains of Iga made it hard for outsiders to enter, its members had long practice in guerrilla warfare, and it folded ordinary villagers into the organization, giving them military training so that the whole community could be mobilized against a threat."
+    },
+    {
+      "heading": "The Tenshō Iga War",
+      "media": [
+        "Echoes of History"
+      ],
+      "body": "The [[Oda clan]] took the expulsion of the governor as a pretext for invasion. In 1578 [[Oda Nobukatsu]] sent [[Takigawa Kazumasu]] to build a castle as a staging point, but Takigawa and his men had withdrawn by November. In October 1579 Nobukatsu tried again, and the ikki's guerrilla tactics cost his army heavy losses and forced another retreat.\n\n||Nobukatsu's father, [[Oda Nobunaga]], was furious at his son's failure. On 30 September 1581 he attacked with a large army that outnumbered the defenders about four to one and came from six directions, so the ikki could not concentrate against any one of them. The defenders fell back to two castles, one in the north and one in the south, and surrendered on 8 October. Nobunaga destroyed the league, though some individual shinobi were spared.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1494,
+      "label": "1494",
+      "text": "Two documents set the rules for life in Iga: a code of conduct signed by 350 commoners and a pact signed by 46 representatives of notable families.",
+      "media": [
+        "Echoes of History"
+      ],
+      "place": "Iga"
+    },
+    {
+      "year": 1578,
+      "month": 11,
+      "label": "November 1578",
+      "text": "Takigawa Kazumasu, sent by Oda Nobukatsu to build a castle as a staging point for invasion, is forced to retreat from Iga.",
+      "media": [
+        "Echoes of History"
+      ],
+      "place": "Iga",
+      "refs": [
+        "Takigawa Kazumasu",
+        "Oda Nobukatsu"
+      ]
+    },
+    {
+      "year": 1579,
+      "month": 10,
+      "label": "October 1579",
+      "text": "Oda Nobukatsu invades Iga again and is driven back with heavy losses by the ikki's guerrilla tactics.",
+      "media": [
+        "Echoes of History"
+      ],
+      "place": "Iga",
+      "refs": [
+        "Oda Nobukatsu"
+      ]
+    },
+    {
+      "year": 1581,
+      "month": 9,
+      "day": 30,
+      "label": "30 September 1581",
+      "text": "||Oda Nobunaga invades Iga with a force that outnumbers the defenders about four to one, attacking from six directions.||",
+      "media": [
+        "Echoes of History"
+      ],
+      "place": "Iga",
+      "refs": [
+        "Oda Nobunaga"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1581,
+      "month": 10,
+      "day": 8,
+      "label": "8 October 1581",
+      "text": "||The ikki surrenders after retreating to two castles and is destroyed.||",
+      "media": [
+        "Echoes of History"
+      ],
+      "place": "Iga",
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Iga",
+      "kind": "based-in",
+      "label": "home province"
+    },
+    {
+      "to": "Ashikaga shogunate",
+      "kind": "enemy-of",
+      "label": "expelled its governor",
+      "note": "The ikki drove out the military governor the shogunate had appointed."
+    },
+    {
+      "to": "Oda clan",
+      "kind": "enemy-of",
+      "label": "invader",
+      "note": "The clan invaded Iga in 1579 and 1581."
+    },
+    {
+      "to": "Oda Nobukatsu",
+      "kind": "enemy-of",
+      "label": "first invader",
+      "note": "He launched the invasions of 1578 and 1579."
+    },
+    {
+      "to": "Takigawa Kazumasu",
+      "kind": "enemy-of",
+      "label": "castle builder",
+      "note": "He was sent to build the staging castle in 1578."
+    },
+    {
+      "to": "Oda Nobunaga",
+      "kind": "enemy-of",
+      "label": "destroyed the league",
+      "note": "He overran the ikki in 1581.",
+      "spoiler": "major",
+      "spoiler_media": "Echoes of History"
+    },
+    {
+      "to": "Tenshō Iga War",
+      "kind": "participated-in",
+      "label": "war"
+    },
+    {
+      "to": "Ninja",
+      "kind": "member-of",
+      "label": "shinobi"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "major",
+      "note": "The Shadows episode on the Tenshō Iga War tells the ikki's history."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "major"
+    },
+    {
+      "media": "Claws of Awaji",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows – Tales of Iga",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Iga ikki",
+      "url": "https://assassinscreed.fandom.com/wiki/Iga_ikki",
+      "site": "acwiki"
+    },
+    {
+      "title": "Iga ikki",
+      "url": "https://en.wikipedia.org/wiki/Iga_ikki",
+      "site": "wikipedia"
+    }
+  ]
+}

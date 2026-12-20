@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 57,
+  "of": 61,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-odyssey/57.md",
+  "pages": [
+    {
+      "title": "Portion Control",
+      "slug": "portion-control",
+      "path": "research/cache/acwiki/text/po/portion-control.wiki",
+      "date": "431 BCE",
+      "location": "Megaris, Greece",
+      "source": "Kassandra",
+      "length": 10534
+    },
+    {
+      "title": "Prodigal",
+      "slug": "prodigal",
+      "path": "research/cache/acwiki/text/pr/prodigal.wiki",
+      "date": "420s BCE",
+      "location": "Achaia, Greece",
+      "source": "Kassandra",
+      "length": 11257
+    },
+    {
+      "title": "Rebel Scum",
+      "slug": "rebel-scum",
+      "path": "research/cache/acwiki/text/re/rebel-scum.wiki",
+      "date": "c. 422 BCE",
+      "location": "Porimos Ring, Atlantis",
+      "source": "Kassandra",
+      "length": 7190
+    },
+    {
+      "title": "Revealing the Recruiter",
+      "slug": "revealing-the-recruiter",
+      "path": "research/cache/acwiki/text/re/revealing-the-recruiter.wiki",
+      "date": "c. 429 BCE",
+      "location": "Makedonia, Greece",
+      "source": "Kassandra",
+      "length": 14110
+    },
+    {
+      "title": "Safe Passage (Odyssey)",
+      "slug": "safe-passage-odyssey",
+      "path": "research/cache/acwiki/text/sa/safe-passage-odyssey.wiki",
+      "date": "420s BCE",
+      "location": "Achaia, Greece",
+      "source": "Kassandra",
+      "length": 10771
+    }
+  ]
+}

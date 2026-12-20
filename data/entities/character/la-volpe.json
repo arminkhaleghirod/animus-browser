@@ -1,0 +1,336 @@
+{
+  "id": "la-volpe",
+  "type": "character",
+  "wiki_title": "La Volpe",
+  "name": "La Volpe",
+  "aliases": [
+    "Gilberto",
+    "The Fox",
+    "Tagliagole"
+  ],
+  "tagline": "Leader of the thieves' guilds of Florence and Rome and an Italian Assassin",
+  "summary": "La Volpe, \"the Fox\", led the thieves' guilds of Florence and later Rome and belonged to the Italian Brotherhood of Assassins. Rumor made him a myth, and little of his past is known. He helps Ezio Auditore in *Assassin's Creed II* and *Assassin's Creed: Brotherhood*, and the novels give his first name as Gilberto.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1467,
+    "end": 1500,
+    "label": "Renaissance Italy"
+  },
+  "facts": {
+    "gender": "male",
+    "species": "human",
+    "nationality": "Italian",
+    "occupations": [
+      "thief",
+      "guild leader",
+      "Assassin"
+    ],
+    "affiliations": [
+      {
+        "group": "Italian Brotherhood of Assassins"
+      },
+      {
+        "group": "Thief",
+        "role": "leader of the thieves' guilds of Florence and Rome"
+      }
+    ],
+    "voice": "Vito DeFilippo",
+    "first_appearance": "Assassin's Creed II"
+  },
+  "sections": [
+    {
+      "heading": "The Fox of Florence",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Renaissance",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "body": "La Volpe's origins are unknown, and rumor filled the gap. He was said to have robbed a papal carriage without the guards or the [[Papacy|Pope]] inside noticing, and in 1467 to have been seen on the roofs of the [[Palazzo della Signoria]], the [[Palazzo Medici]] and the [[Basilica of Santa Croce]] all at the same time. The novels give his name as Gilberto, though he preferred La Volpe.\n\nIn 1478 [[Leonardo da Vinci]] sent [[Ezio Auditore da Firenze]], who was in Florence to kill the Templar [[Francesco de' Pazzi]], to find La Volpe in the [[Mercato Vecchio]]. A thief picked Ezio's pocket, and La Volpe returned the money and agreed to help if Ezio could match his freerunning. He led Ezio to [[Basilica di Santa Maria Novella|Santa Maria Novella]], where the Pazzi conspirators were to meet. Told that the Templars meant to kill the [[House of Medici|Medici]] at High Mass, he warned that losing [[Lorenzo de' Medici]], an ally of the Assassins, would be a disaster."
+    },
+    {
+      "heading": "Venice, Florence and the Vault",
+      "media": [
+        "Assassin's Creed II",
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "body": "In 1488 La Volpe was among the Assassins who met in [[Venice]] to take an [[Apple of Eden 6|Apple of Eden]] from [[Rodrigo Borgia]]. He joined Ezio's fight with Rodrigo and then Ezio's induction.\n\nIn 1497 [[Niccolò Machiavelli]] called on La Volpe and [[Paola]], an Assassin who led Florence's courtesans, to help free the city from [[Girolamo Savonarola]]. They rallied the citizens at the [[Palazzo Pitti]]. ||@Bonfire of the Vanities (DLC): Ezio knocked the Apple from Savonarola's hand with a thrown knife, then killed him with his Hidden Blade before the flames reached him.||\n\nIn 1499 La Volpe joined the Assassins at the [[Villa Auditore]] in Monteriggioni, where the [[Altaïr Ibn-La'Ahad's Codex|Codex]] pages placed a [[Vatican Vault|Vault]] in Rome. In Rome he helped draw off the Borgia forces so that Ezio could enter the [[Sistine Chapel]]."
+    },
+    {
+      "heading": "The thieves of Rome",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "||After Cesare Borgia killed [[Mario Auditore]] at the [[Siege of Monteriggioni]] in January 1500,|| La Volpe and other Assassins went to Rome to break Borgia influence. Ezio found him leading the Roman thieves' guild, and with Ezio's money they set up [[La Volpe Addormentata]], an inn used for the guild's base.\n\nLa Volpe refused to work with Machiavelli, whom he called a traitor for an attack on the Roman thieves and for leaving Monteriggioni the night before the siege. He agreed to help the Assassins once Ezio saved some of his men from Borgia guards. His suspicion grew when Ezio's attempt on [[Cesare Borgia]] and Rodrigo failed. Later Ezio and La Volpe rescued hunted guild members, which left the guild unable to help against [[Micheletto Corella]]'s plot to murder [[Pietro Rossi]].\n\n||Ezio found that the real traitor was Paganino, a Venetian thief who had stayed behind at Monteriggioni.|| He reached La Volpe as he was about to kill Machiavelli, and a document showed La Volpe his mistake. He greeted Machiavelli as a friend, and attended [[Claudia Auditore da Firenze]]'s induction."
+    },
+    {
+      "heading": "Character",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "La Volpe could outrun a younger Ezio, and worked so far in shadow that many took him for a myth. He was wary of anyone who had not earned his trust, but trusted Ezio fully."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1467,
+      "label": "1467",
+      "text": "Said to have been seen on the roofs of the Palazzo della Signoria, the Palazzo Medici and Santa Croce all at the same time.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence"
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Meets Ezio in the Mercato Vecchio and leads him to the Pazzi conspirators' meeting at Santa Maria Novella.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Pazzi conspiracy"
+      ]
+    },
+    {
+      "year": 1488,
+      "label": "1488",
+      "text": "Joins the Assassins in Venice who recover the Apple of Eden from Rodrigo Borgia and induct Ezio.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Rodrigo Borgia"
+      ]
+    },
+    {
+      "year": 1497,
+      "label": "1497",
+      "text": "Contacted by Machiavelli with Paola to help liberate Florence from Savonarola.",
+      "media": [
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Niccolò Machiavelli",
+        "Paola",
+        "Girolamo Savonarola"
+      ]
+    },
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Gathers with the Assassins at the Villa Auditore, where the Codex pages place the Vault in Rome, then goes with them to Rome.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Villa Auditore",
+        "Vatican Vault"
+      ]
+    },
+    {
+      "year": 1500,
+      "label": "After 2 January 1500",
+      "text": "Goes to Rome after the siege of Monteriggioni to fight Borgia influence, and founds La Volpe Addormentata with Ezio.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "La Volpe Addormentata",
+        "Siege of Monteriggioni"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "Assassin ally",
+      "note": "He helped Ezio in Florence in 1478 and trusted him fully after working with him on several occasions."
+    },
+    {
+      "to": "Niccolò Machiavelli",
+      "kind": "rival-of",
+      "label": "suspected traitor",
+      "note": "La Volpe distrusted him in Rome until Ezio proved the real traitor was Paganino.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Niccolò Machiavelli",
+      "kind": "ally-of",
+      "label": "fellow Assassin",
+      "note": "Afterwards he greeted Machiavelli as a friend."
+    },
+    {
+      "to": "Paola",
+      "kind": "ally-of",
+      "label": "fellow Assassin",
+      "note": "They rallied Florence's citizens against Savonarola in 1497."
+    },
+    {
+      "to": "Paganino",
+      "kind": "enemy-of",
+      "label": "traitor",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "enemy-of",
+      "label": "Templar Grand Master"
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "enemy-of",
+      "label": "Borgia commander"
+    },
+    {
+      "to": "Girolamo Savonarola",
+      "kind": "enemy-of",
+      "label": "tyrant of Florence"
+    },
+    {
+      "to": "Claudia Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "fellow Assassin",
+      "note": "He attended her induction."
+    },
+    {
+      "to": "Leonardo da Vinci",
+      "kind": "ally-of",
+      "label": "go-between",
+      "note": "Leonardo told Ezio that La Volpe could help him."
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "member-of"
+    },
+    {
+      "to": "Thief",
+      "kind": "leader-of",
+      "label": "thieves' guilds",
+      "note": "Led the guilds of Florence and Rome."
+    },
+    {
+      "to": "Florence",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Rome",
+      "kind": "based-in",
+      "note": "Ran the thieves' guild from La Volpe Addormentata."
+    },
+    {
+      "to": "La Volpe Addormentata",
+      "kind": "owner-of",
+      "label": "guild base"
+    },
+    {
+      "to": "La Volpe's Bite",
+      "kind": "owner-of",
+      "label": "personal sword",
+      "note": "He kept it for a long time before giving it to Ezio, but never used it in combat."
+    },
+    {
+      "to": "Butcher Knife",
+      "kind": "wielded",
+      "note": "His primary weapon in the fight against Rodrigo Borgia."
+    },
+    {
+      "to": "Pazzi conspiracy",
+      "kind": "participated-in",
+      "note": "He helped Ezio find the conspirators' meeting."
+    },
+    {
+      "to": "Liberation of Rome",
+      "kind": "participated-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "First appearance; voiced by Vito DeFilippo."
+    },
+    {
+      "media": "Bonfire of the Vanities (DLC)",
+      "role": "supporting",
+      "note": "Helps Machiavelli free Florence from Savonarola."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "supporting",
+      "note": "Named Gilberto; uses a crossbow."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "supporting",
+      "note": "Leads the Roman thieves' guild."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "supporting",
+      "note": "Named Gilberto."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor",
+      "note": "Shown in the game's artwork."
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor",
+      "note": "Appears in the character menu."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "In La Volpe's name, la agrees with volpe, the feminine Italian word for fox. It does not mean vixen. The novels *Renaissance* and *Brotherhood* give his first name as Gilberto."
+    },
+    {
+      "kind": "development",
+      "text": "Vito DeFilippo voices La Volpe in *Assassin's Creed II* and again in *Brotherhood*."
+    },
+    {
+      "kind": "continuity",
+      "text": "In *Brotherhood* La Volpe looks no older than in *Assassin's Creed II*, and has fewer wrinkles."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "La Volpe is the only Assassin besides Ezio with a hood in *Assassin's Creed II*, though it is neither white nor shaped like an eagle's beak. Il Lupo shares his cloak and hood style and the format of his name."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "The rumor that La Volpe stood on top of the Palazzo Medici credits him with a feat Ezio cannot match, since that roof is one of the few he cannot reach."
+    }
+  ],
+  "sources": [
+    {
+      "title": "La Volpe",
+      "url": "https://assassinscreed.fandom.com/wiki/La_Volpe",
+      "site": "acwiki"
+    },
+    {
+      "title": "Siege of Monteriggioni",
+      "url": "https://assassinscreed.fandom.com/wiki/Siege_of_Monteriggioni",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "assignment": "stage-a",
+  "batch": 5,
+  "of": 46,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "desmond-miles",
+      "title": "Desmond Miles",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/de/desmond-miles.wiki",
+      "source_chars": 79529,
+      "wikipedia": "research/cache/wikipedia/text/de/desmond-miles.wiki",
+      "output": "data/entities/character/desmond-miles.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "protagonist",
+          "note": "Present-day bartender whose Animus memories frame the story"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "protagonist",
+          "note": "Present-day lead reliving Ezio's memories through the Animus 2.0"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "protagonist",
+          "note": "Modern-day Animus subject reliving Ezio's memories to find the Apple."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "protagonist",
+          "note": "Frame protagonist; the Synch Nexus and Grand Temple turn on him"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "protagonist",
+          "note": "Present-day lead; Grand Temple chapters end his arc"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "major",
+          "note": "Descendant whose DNA powers Abstergo's Sample 17 Project"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "major",
+          "note": "Present-day Assassin who becomes The Reader inside the Grey."
+        }
+      ]
+    }
+  ]
+}

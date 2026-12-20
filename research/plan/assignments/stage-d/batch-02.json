@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 2,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "bonfire-of-the-vanities-dlc",
+      "title": "Bonfire of the Vanities (DLC)",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/bo/bonfire-of-the-vanities-dlc.wiki",
+      "source_chars": 5860,
+      "wikipedia": null,
+      "output": "data/entities/media/bonfire-of-the-vanities-dlc.json",
+      "appears_in": []
+    }
+  ]
+}

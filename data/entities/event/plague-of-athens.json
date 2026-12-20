@@ -1,0 +1,115 @@
+{
+  "id": "plague-of-athens",
+  "type": "event",
+  "wiki_title": "Plague of Athens",
+  "name": "Plague of Athens",
+  "aliases": [],
+  "tagline": "Epidemic that struck Athens during the Peloponnesian War, 430 to 426 BCE",
+  "summary": "The Plague of Athens was an epidemic that devastated the polis of Athens during the Peloponnesian War, from 430 to 426 BCE. In *Assassin's Creed: Odyssey* the misthios Kassandra returns to a plague-struck city in 429 BCE.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -430,
+    "end": -426,
+    "label": "Classical Greece"
+  },
+  "facts": {
+    "start": {
+      "year": -430,
+      "label": "430 BCE"
+    },
+    "end": {
+      "year": -426,
+      "label": "426 BCE"
+    },
+    "place": "Athens",
+    "outcome": "75,000 to 100,000 people killed, about a quarter of the city's population",
+    "part_of": "Peloponnesian War"
+  },
+  "sections": [
+    {
+      "heading": "The epidemic",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The plague began in 430 BCE and lasted until 426 BCE. It killed around a quarter of the population of [[Athens]], between 75,000 and 100,000 people, and weakened the city so badly that any chance of winning the [[Peloponnesian War]] was ruined.\n\n[[Perikles]], the de facto leader of Athens, caught the disease and stayed in [[Perikles' Residence|his residence]] for much of the outbreak. His rival [[Kleon]] used the time to rally the people behind him. ||@Assassin's Creed: Odyssey: Kleon was a secret [[Sage (Cult of Kosmos)|Sage]] of the [[Cult of Kosmos]], and the Cult's champion [[Alexios|Deimos]] secretly murdered Perikles so that Kleon could take control of the polis.|| Perikles' partner [[Aspasia]] escaped the city with the help of the misthios [[Kassandra]]."
+    },
+    {
+      "heading": "Hippokrates and the funeral fires",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The healer [[Hippokrates]], who was based in Athens, worked out that the sickness spread through the feces of the infected. He set out to burn the bodies of the dead. The [[Followers of Ares]] saw cremation as sacrilege and tried to stop him, but Kassandra protected and assisted him, and together they halted the spread of the epidemic."
+    }
+  ],
+  "moments": [
+    {
+      "year": -430,
+      "label": "430 BCE",
+      "text": "The plague begins in Athens during the Peloponnesian War.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens"
+    },
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "Kassandra returns to plague-struck Athens, helps Aspasia escape, and protects Hippokrates while he burns the bodies of the dead.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Kassandra",
+        "Aspasia",
+        "Hippokrates"
+      ]
+    },
+    {
+      "year": -426,
+      "label": "426 BCE",
+      "text": "The plague ends.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Peloponnesian War",
+      "kind": "part-of",
+      "label": "Peloponnesian War"
+    },
+    {
+      "to": "Athens",
+      "kind": "occurred-at",
+      "label": "Athens"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Plague during Kassandra's return to Athens in 429 BCE."
+    },
+    {
+      "media": "The Fate of Atlantis: Torment of Hades",
+      "role": "minor",
+      "note": "Appears in simulation only."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Plague of Athens",
+      "url": "https://assassinscreed.fandom.com/wiki/Plague_of_Athens",
+      "site": "acwiki"
+    }
+  ]
+}

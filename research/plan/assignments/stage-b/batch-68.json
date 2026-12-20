@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-b",
+  "batch": 68,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "parisian-brotherhood-of-assassins",
+      "title": "Parisian Brotherhood of Assassins",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pa/parisian-brotherhood-of-assassins.wiki",
+      "source_chars": 74493,
+      "wikipedia": null,
+      "output": "data/entities/faction/parisian-brotherhood-of-assassins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "French Assassins guarding the Precursor box."
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "The Paris cell Arno is inducted into."
+        }
+      ]
+    },
+    {
+      "id": "japanese-rite-of-the-templar-order",
+      "title": "Japanese Rite of the Templar Order",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ja/japanese-rite-of-the-templar-order.wiki",
+      "source_chars": 38919,
+      "wikipedia": null,
+      "output": "data/entities/faction/japanese-rite-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Japanese Templars who oppose the rebuilt Brotherhood."
+        }
+      ]
+    },
+    {
+      "id": "roman-rite-of-the-templar-order",
+      "title": "Roman Rite of the Templar Order",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ro/roman-rite-of-the-templar-order.wiki",
+      "source_chars": 36655,
+      "wikipedia": null,
+      "output": "data/entities/faction/roman-rite-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Italian Templars led by Rodrigo"
+        }
+      ]
+    },
+    {
+      "id": "byzantine-empire",
+      "title": "Byzantine Empire",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/by/byzantine-empire.wiki",
+      "source_chars": 14143,
+      "wikipedia": null,
+      "output": "data/entities/faction/byzantine-empire.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Remnant empire whose heir and Templars plot against Ezio"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "heart-of-the-brotherhood",
+  "type": "artifact",
+  "wiki_title": "Heart of the Brotherhood",
+  "name": "Heart of the Brotherhood",
+  "aliases": [],
+  "tagline": "Silver locket of Isu make, kept by Jeanne and later her daughter Aveline",
+  "summary": "The Heart of the Brotherhood is an oval silver locket that opens to show a small portrait of Jeanne. It is an Isu artifact, and its only known use is to activate the Prophecy Disk. In *Assassin's Creed III: Liberation* it passes from the Saint-Domingue Assassins to Jeanne and then to her daughter Aveline de Grandpré.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1730,
+    "end": 1777,
+    "label": "Saint-Domingue and Louisiana, 1730s to 1777"
+  },
+  "facts": {
+    "kind": "piece-of-eden",
+    "made_by": "Isu",
+    "powers": [
+      "activating the Prophecy Disk"
+    ],
+    "status": "unknown"
+  },
+  "sections": [
+    {
+      "heading": "From Saint-Domingue to New Orleans",
+      "body": "In the early 18th century the [[Saint-Domingue Brotherhood of Assassins|Saint-Domingue Assassins]] kept the locket in [[Haiti]]. [[Jeanne]], an African slave who had refused an earlier invitation to join the Brotherhood, stole it. Soon afterward she was sold to the Louisianan businessman [[Philippe de Grandpré]], and she brought the locket to [[New Orleans]].\n\nThere she became his placee and bore a daughter, [[Aveline de Grandpré|Aveline]]. Philippe's wife, [[Madeleine de L'Isle]], told Jeanne that [[François Mackandal]] had reportedly been seen boarding a ship for Louisiana. With Madeleine's help Jeanne left New Orleans for [[Chichen Itza]] in [[Mexico]]. She left the locket with Aveline, who had no idea what it really was and treasured it as a reminder of her mother. Jeanne wrote in her diary in 1757 that she had left it with her daughter for safe keeping.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "The Prophecy Disk",
+      "body": "During the [[Templars]]' excavation of the Isu ruins at Chichen Itza, Jeanne found fragments of the [[Prophecy Disk]]. She saw that they resembled the locket and hid them from the Templars.\n\n[[Aveline de Grandpré|Aveline]] had become an Assassin. She travelled to Chichen Itza twice, found both halves of the Disk, and brought them to New Orleans in 1777. ||She placed the Heart in the Disk to activate it, and it played a hologram of the election of [[Eve]] as leader of the human rebellion against the Isu.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1730,
+      "circa": true,
+      "label": "1730s",
+      "text": "Jeanne steals the locket from the Saint-Domingue Assassins in Haiti.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Haiti",
+      "refs": [
+        "Jeanne",
+        "Saint-Domingue Brotherhood of Assassins"
+      ]
+    },
+    {
+      "year": 1757,
+      "label": "1757",
+      "text": "Jeanne leaves New Orleans for Chichen Itza and leaves the locket with her daughter Aveline.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Jeanne",
+        "Aveline de Grandpré"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Aveline brings the two halves of the Prophecy Disk to New Orleans and uses the Heart to activate it.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré",
+        "Prophecy Disk",
+        "Eve"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "makers"
+    },
+    {
+      "to": "Saint-Domingue Brotherhood of Assassins",
+      "kind": "owned-by",
+      "label": "owners in the 1730s"
+    },
+    {
+      "to": "Jeanne",
+      "kind": "owned-by",
+      "label": "holder from the 1730s to 1757",
+      "note": "She stole it from the Saint-Domingue Assassins."
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "owned-by",
+      "label": "holder from 1757",
+      "note": "Her mother left it with her."
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "wielded-by",
+      "label": "user of the locket on the Prophecy Disk",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "major"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Heart of the Brotherhood",
+      "url": "https://assassinscreed.fandom.com/wiki/Heart_of_the_Brotherhood",
+      "site": "acwiki"
+    }
+  ]
+}

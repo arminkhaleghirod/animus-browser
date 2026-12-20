@@ -1,0 +1,311 @@
+{
+  "id": "antonio-de-ulloa",
+  "type": "character",
+  "wiki_title": "Antonio de Ulloa",
+  "name": "Antonio de Ulloa",
+  "aliases": [
+    "Antonio de Ulloa y de la Torre-Girault"
+  ],
+  "tagline": "Spanish scientist and Templar adviser who became the first Spanish governor of Louisiana",
+  "summary": "Antonio de Ulloa y de la Torre-Girault was a Spanish general and prominent scientist who also worked as a colonial administrator, born in 1716. He advised the Louisiana Rite of the Templar Order on science and in 1766 became the first Spanish governor of Louisiana. He is the antagonist of *Assassin's Creed III: Liberation* and is mentioned in *Freedom Cry* and *Rogue*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1716,
+    "end": 1795,
+    "label": "Colonial Louisiana"
+  },
+  "facts": {
+    "born": {
+      "year": 1716,
+      "month": 1,
+      "day": 12,
+      "label": "12 January 1716",
+      "place": "Seville"
+    },
+    "died": {
+      "year": 1795,
+      "month": 7,
+      "day": 3,
+      "label": "3 July 1795",
+      "place": "Isla de León"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Spanish",
+    "occupations": [
+      "scientist",
+      "general",
+      "colonial administrator",
+      "Governor of Huancavelica",
+      "Governor of Louisiana",
+      "naval officer"
+    ],
+    "affiliations": [
+      {
+        "group": "Templars",
+        "role": "scientific adviser"
+      },
+      {
+        "group": "Louisiana Rite of the Templar Order",
+        "role": "scientific adviser",
+        "from": 1746,
+        "to": 1768
+      },
+      {
+        "group": "Spanish Navy",
+        "from": 1776
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed III: Liberation"
+  },
+  "sections": [
+    {
+      "heading": "Scientist and Templar adviser",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Freedom Cry",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "Antonio de Ulloa was born in [[Seville]] on 12 January 1716 and became a noted scientist and intellectual. In 1735 he joined the [[French Geodesic Mission]] to [[Peru]], travelling from [[Port-au-Prince]] with the French astronomer [[Louis Godin]]. The mission aimed to measure the earth's circumference exactly, a result that would help French and Spanish navigators. During his time in [[South America]] he and a fellow researcher, Jorge Juan y Santacilia, discovered platinum.\n\nOn his return to Spain the British captured him. [[Reginald Birch]] secured his release by offering to introduce him to the Templar Order. De Ulloa was then made a Fellow of the Royal Society of London, and went on to found a museum of natural history, the first metallurgical laboratory in Spain and the observatory of Cadiz. Within the [[Louisiana Rite of the Templar Order|Louisiana Rite]] of the [[Templars]] he served mainly as a scientific adviser. By 1756 the [[American Brotherhood of Assassins|Colonial Assassins]] had noticed his activity, and the manor at the [[Davenport Homestead]] listed him, with several other high-ranking Templars, as a target."
+    },
+    {
+      "heading": "Governor of Louisiana",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "After about six years as governor of Huancavelica in Peru, de Ulloa became the first Spanish governor of [[Louisiana]] in 1766. He let the French flag stay over [[New Orleans]] and left the running of the territory to French Creole officials, while he and his family hid at [[La Balize]]. In secret he shipped [[Slavery|slaves]] and vagrants to a Templar [[Chichen Itza|work site]] in [[Mexico]], where the Order was investigating Mayan artifacts. In 1768 he imposed trade restrictions that benefited the Templars, and plantation owners were close to rioting over them.\n\nHis two-year tenure was marked by unrest, and a [[Louisiana Rebellion|rebellion]] rose among the French Creole population."
+    },
+    {
+      "heading": "Aveline's campaign against the governor",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "The Assassin [[Aveline de Grandpré]] began investigating the disappearing slaves without his knowledge, and infiltrated [[Fort Saint-Jean]], where he kept captives before they were shipped to Mexico. To force him out of hiding she caused as much disturbance in the city as she could: she incited a riot, intercepted a gunpowder delivery and destroyed a Spanish [[Ships|military vessel]].\n\nThe chaos drove de Ulloa out of La Balize to negotiate for peace, but Aveline ambushed his carriage in the streets of New Orleans. After his [[Soldier|guards]] fell, she confronted him, meaning to kill him. ||He bargained for his life and for that of his pregnant wife, and gave her a map to the work site in Mexico and suggested that the workers there might be excavating relics important to the Templars. He also gave her a special decoding lens for encrypted documents. Aveline spared him and told him to take his family off the continent, and reminded him that the Templars would punish his betrayal sooner or later.||"
+    },
+    {
+      "heading": "Later years",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation",
+      "body": "De Ulloa fled New Orleans and gave up public life and his place among the Templars. He spent the rest of his days as a naval officer and died peacefully in 1795, aged 79."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1716,
+      "month": 1,
+      "day": 12,
+      "label": "12 January 1716",
+      "text": "Born in Seville, in the Kingdom of Spain.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Seville"
+    },
+    {
+      "year": 1735,
+      "label": "1735",
+      "text": "Joins the French Geodesic Mission to Peru from Port-au-Prince, accompanying the astronomer Louis Godin.",
+      "media": [
+        "Freedom Cry",
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Peru",
+      "refs": [
+        "French Geodesic Mission",
+        "Louis Godin"
+      ]
+    },
+    {
+      "year": 1746,
+      "label": "1746",
+      "text": "Begins his membership of the Louisiana Rite of the Templar Order.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Louisiana Rite of the Templar Order"
+      ]
+    },
+    {
+      "year": 1756,
+      "label": "By 1756",
+      "text": "Listed as a target, among other high-ranking Templars, in the manor of the Davenport Homestead.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Davenport Homestead",
+      "refs": [
+        "Davenport Homestead",
+        "American Brotherhood of Assassins"
+      ]
+    },
+    {
+      "year": 1766,
+      "label": "1766",
+      "text": "Becomes the first Spanish governor of Louisiana, after about six years as governor of Huancavelica.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Louisiana"
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "Imposes trade restrictions that favor the Templars, and faces the Louisiana Rebellion.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Louisiana Rebellion"
+      ]
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "Ambushed by Aveline de Grandpré in New Orleans, he gives her a map to the Mexican work site and a decoding lens in return for his life, and leaves Louisiana.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "Begins service in the Spanish Navy, in which he remains until his death.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation",
+      "refs": [
+        "Spanish Navy"
+      ]
+    },
+    {
+      "year": 1795,
+      "month": 7,
+      "day": 3,
+      "label": "3 July 1795",
+      "text": "Dies at Isla de León, aged 79.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Templars",
+      "kind": "member-of",
+      "label": "scientific adviser"
+    },
+    {
+      "to": "Louisiana Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "scientific adviser",
+      "note": "Member from 1746 to 1768."
+    },
+    {
+      "to": "Reginald Birch",
+      "kind": "rescued-by",
+      "label": "sponsor",
+      "note": "Birch had him released from British capture and offered to introduce him to the Templar Order."
+    },
+    {
+      "to": "Louis Godin",
+      "kind": "ally-of",
+      "label": "fellow expedition member",
+      "note": "He accompanied the French astronomer on the French Geodesic Mission to Peru."
+    },
+    {
+      "to": "French Geodesic Mission",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "enemy-of",
+      "label": "Assassin who hunted him"
+    },
+    {
+      "to": "Louisiana",
+      "kind": "ruled",
+      "label": "first Spanish governor",
+      "note": "Governor from 1766 to 1768."
+    },
+    {
+      "to": "Seville",
+      "kind": "born-in"
+    },
+    {
+      "to": "La Balize",
+      "kind": "based-in",
+      "note": "He and his family hid there while French Creole officials ran New Orleans."
+    },
+    {
+      "to": "Templars",
+      "kind": "betrayed",
+      "note": "He gave Aveline the Mexican map and a decoding lens; she warned that the Templars would punish him.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Spanish Navy",
+      "kind": "member-of",
+      "label": "naval officer",
+      "note": "Served from 1776 until his death.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "antagonist",
+      "note": "Templar Spanish governor who runs the covert slave trade."
+    },
+    {
+      "media": "Freedom Cry",
+      "role": "mentioned",
+      "note": "Scientists discuss him in 1735."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Named in the War Letters and on the Davenport Homestead target list."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "The in-game database entry for him in *Assassin's Creed III: Liberation* leaves out any mention of his Templar ties and says he tried to end corruption in New Orleans, although he imposed trade restrictions that favored Templar interests."
+    },
+    {
+      "kind": "development",
+      "text": "In the original Vita version of *Liberation* his wife can briefly be seen beside him during the interrogation. The HD remake omits her."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Antonio de Ulloa",
+      "url": "https://assassinscreed.fandom.com/wiki/Antonio_de_Ulloa",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Encyclopedia",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed_Encyclopedia",
+      "site": "acwiki"
+    }
+  ]
+}

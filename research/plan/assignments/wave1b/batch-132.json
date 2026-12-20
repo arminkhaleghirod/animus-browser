@@ -1,0 +1,81 @@
+{
+  "assignment": "wave1b",
+  "batch": 132,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "norway",
+      "title": "Norway",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/no/norway.wiki",
+      "source_chars": 13501,
+      "wikipedia": null,
+      "output": "data/entities/location/norway.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Eivor's homeland, left behind after the clan's expulsion."
+        }
+      ]
+    },
+    {
+      "id": "acre",
+      "title": "Acre",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ac/acre.wiki",
+      "source_chars": 13245,
+      "wikipedia": null,
+      "output": "data/entities/location/acre.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Crusader port city and one of the three Hunt cities"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Altaïr's city, seen in Desmond's hallucination"
+        }
+      ]
+    },
+    {
+      "id": "observatory-isu",
+      "title": "Observatory (Isu)",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ob/observatory-isu.wiki",
+      "source_chars": 12667,
+      "wikipedia": null,
+      "output": "data/entities/location/observatory-isu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Precursor site that locates anyone with a vial of blood"
+        }
+      ]
+    },
+    {
+      "id": "havana",
+      "title": "Havana",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ha/havana.wiki",
+      "source_chars": 12437,
+      "wikipedia": null,
+      "output": "data/entities/location/havana.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Torres's seat; Edward's Templar induction and governor's mansion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 64,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "toyotomi-hideyoshi",
+      "title": "Toyotomi Hideyoshi",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/to/toyotomi-hideyoshi.wiki",
+      "source_chars": 2213,
+      "wikipedia": null,
+      "output": "data/entities/character/toyotomi-hideyoshi.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "supporting",
+          "note": "Oda retainer who rises to power after Honnō-ji."
+        }
+      ]
+    },
+    {
+      "id": "duchesneau",
+      "title": "Duchesneau",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/du/duchesneau.wiki",
+      "source_chars": 2193,
+      "wikipedia": null,
+      "output": "data/entities/character/duchesneau.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Accomplice Arno impersonates in the Notre-Dame confessional."
+        }
+      ]
+    },
+    {
+      "id": "mered",
+      "title": "Mered",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/me/mered.wiki",
+      "source_chars": 2173,
+      "wikipedia": null,
+      "output": "data/entities/character/mered.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Merchant who trades the Hyena's name for Bayek's horse."
+        }
+      ]
+    }
+  ]
+}

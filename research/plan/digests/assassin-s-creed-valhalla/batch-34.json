@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 34,
+  "of": 93,
+  "group": "chain 3 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/34.md",
+  "pages": [
+    {
+      "title": "Crystal Cave",
+      "slug": "crystal-cave",
+      "path": "research/cache/acwiki/text/cr/crystal-cave.wiki",
+      "date": "",
+      "location": "Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 5131
+    },
+    {
+      "title": "Finding Fritjof",
+      "slug": "finding-fritjof",
+      "path": "research/cache/acwiki/text/fi/finding-fritjof.wiki",
+      "date": "",
+      "location": "Gullnámar, Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 27597
+    },
+    {
+      "title": "The Scholar and the Sunstone",
+      "slug": "the-scholar-and-the-sunstone",
+      "path": "research/cache/acwiki/text/th/the-scholar-and-the-sunstone.wiki",
+      "date": "",
+      "location": "Hreidmar Palace, Gullnámar, Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 21681
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "ktesos",
+  "type": "character",
+  "wiki_title": "Ktesos",
+  "name": "Ktesos",
+  "aliases": [
+    "The Ram"
+  ],
+  "tagline": "Officer of Ptolemy XIII's royal guard in Alexandria, known as The Ram",
+  "summary": "Ktesos was an officer in the royal guard of the Pharaoh Ptolemy XIII in Alexandria in 48 BCE, and a member of the Order of the Ancients. He is one of the targets Bayek and Aya pursue in *Assassin's Creed: Origins*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "died": {
+      "year": -48,
+      "label": "48 BCE",
+      "place": "Alexandria",
+      "killer": "Aya"
+    },
+    "gender": "male",
+    "species": "human",
+    "occupations": [
+      "royal guard officer"
+    ],
+    "affiliations": [
+      {
+        "group": "Ptolemaic Kingdom"
+      },
+      {
+        "group": "Order of the Ancients"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "An officer of the royal guard",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Ktesos served in the royal guard of the Pharaoh [[Ptolemy XIII]] and was active in [[Alexandria]] in 48 BCE. He belonged to the [[Order of the Ancients]], and his Order name was The Ram. His friend [[Actaeon]] was a fellow member."
+    },
+    {
+      "heading": "The hunt for the masked five",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "||The [[Medjay]] [[Bayek]] and his wife [[Amunet|Aya]] came after Ktesos because they believed he was one of the five masked Order members who caused the death of their son [[Khemu]] during a failed attempt to open an [[Isu]] [[Siwa Vault|vault]] at [[Siwa]]. They were wrong about him.|| ||Aya assassinated Actaeon in Alexandria, and Ktesos tracked her down to [[Aya's Home]]. She killed him there, then had to go into hiding in [[The Den]] to escape reprisals from the city's [[Phylakitai]]. When Bayek later went to the abandoned house to look for his wife, he found Ktesos' body inside. In time every mark of the violence was cleaned away.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek and Aya set out to kill Ktesos, wrongly believing he was one of the five masked Order members behind Khemu's death.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Bayek",
+        "Amunet",
+        "Khemu"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "||Aya kills Ktesos in her home after he tracks her there. She goes into hiding to avoid the Phylakitai.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Aya's Home",
+      "refs": [
+        "Amunet",
+        "Phylakitai"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "||Bayek finds Ktesos' corpse in Aya's abandoned home.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Aya's Home",
+      "refs": [
+        "Bayek"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of"
+    },
+    {
+      "to": "Ptolemy XIII",
+      "kind": "served",
+      "label": "Pharaoh",
+      "note": "He was an officer of the Pharaoh's royal guard."
+    },
+    {
+      "to": "Actaeon",
+      "kind": "friend-of",
+      "label": "fellow Order member"
+    },
+    {
+      "to": "Amunet",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Amunet",
+      "kind": "enemy-of",
+      "label": "hunter",
+      "note": "She hunted him with Bayek, who wrongly took him for one of the masked five.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Bayek",
+      "kind": "enemy-of",
+      "label": "hunter",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Alexandria",
+      "kind": "based-in"
+    },
+    {
+      "to": "Aya's Home",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "antagonist",
+      "note": "Target of Bayek and Aya in Alexandria."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "In the target menu the portraits and names of Ktesos and Actaeon are swapped, so Ktesos is labelled The Vulture and Actaeon The Ram. ||The target descriptions show the error: the Vulture is said to have died wearing his Order mask, which does not match the corpse in Aya's home, and the Ram is the one who tracked Aya down.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ktesos",
+      "url": "https://assassinscreed.fandom.com/wiki/Ktesos",
+      "site": "acwiki"
+    }
+  ]
+}

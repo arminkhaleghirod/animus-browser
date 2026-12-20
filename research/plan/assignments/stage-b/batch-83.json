@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 83,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "winchester",
+      "title": "Winchester",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/wi/winchester.wiki",
+      "source_chars": 8106,
+      "wikipedia": null,
+      "output": "data/entities/location/winchester.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Wessex's seat of power, where Alfred's rule is held."
+        }
+      ]
+    },
+    {
+      "id": "siwa",
+      "title": "Siwa",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/si/siwa.wiki",
+      "source_chars": 8085,
+      "wikipedia": null,
+      "output": "data/entities/location/siwa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Oasis where the story opens and Bayek's Medjay post stands."
+        }
+      ]
+    },
+    {
+      "id": "nassau",
+      "title": "Nassau",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/na/nassau.wiki",
+      "source_chars": 7490,
+      "wikipedia": null,
+      "output": "data/entities/location/nassau.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Pirate haven and Royal Navy blockade site"
+        }
+      ]
+    },
+    {
+      "id": "memphis",
+      "title": "Memphis",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/me/memphis.wiki",
+      "source_chars": 6879,
+      "wikipedia": null,
+      "output": "data/entities/location/memphis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Site of the Apis festival and Hetepi's curse."
+        }
+      ]
+    }
+  ]
+}

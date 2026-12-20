@@ -1,0 +1,210 @@
+{
+  "id": "osaka",
+  "type": "location",
+  "wiki_title": "Osaka",
+  "name": "Osaka",
+  "aliases": [],
+  "tagline": "Japanese port city, home of Osaka Castle and a modern Assassin cell",
+  "summary": "Osaka is the third largest city in Japan and a major financial centre in the Kansai region. In the 1580s Naoe and Yasuke work there in *Assassin's Creed: Shadows*, and in the 21st century it is home to an Assassin cell and an Abstergo facility.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1582,
+    "end": 2023,
+    "label": "Sengoku Japan to the present day"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Japan",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Osaka in the Sengoku period",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "In the [[Sengoku period]] Osaka was the largest city in the region of [[Izumi Settsu]]. In 1582 the *kunoichi* [[Fujibayashi Naoe]] came to the city and broke up a child-abduction ring led by [[Kacho]]. She and the samurai [[Yasuke]] later went to the [[Nishinomaru Garden]], where ||they killed [[Akane]]||, a soldier in the unit of the former Bessho clan commander [[Genzaburo]]. Near the [[Temple of Osaka]], ||Naoe killed [[Ember]]||, one of the *kabukimono* rōnin terrorising the region, and set up a hideout for her league, the [[Japanese Brotherhood of Assassins|Kakushiba]] *ikki*.\n\nIn 1583 [[Toyotomi Hideyoshi]] ordered [[Osaka Castle]] built on the site of the Ishiyama Hongan-ji. Naoe and Yasuke broke into it while it was still going up, looting its chest and recovering a painting by [[Kanō Eitoku]]. A city grew around the castle and became a trading hub. Hideyoshi moved leading merchants there from [[Sakai]] and [[Kyoto]], and after his death in 1598 the castle passed to his son [[Toyotomi Hideyori|Hideyori]]. The Tokugawa besieged it in 1614 and 1615, destroying the Toyotomi clan and securing the [[Tokugawa shogunate]]. By the 17th century Osaka was called the \"kitchen of the empire\" and gave rise to Genroku culture."
+    },
+    {
+      "heading": "The Osaka Brotherhood",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "In September 2012 a cell of [[Assassins]] lived in Osaka, hunted by agents of [[Abstergo Industries]]. ||@Assassin's Creed: Initiates: A yakuza faction, the [[Onmoraki-Gumi]], took those agents out in December 2013. After her husband [[Kenichi Mochizuki|Kenichi]] died, [[Saeko Mochizuki]] became the cell's Mentor and took over the gang, using it to hide the Assassins in the city.||\n\nThe crew of the *[[Altaïr II]]* came to find out what had happened to the Osaka Brotherhood after contact with Kenichi was lost. At the gang's new headquarters [[Gavin Banks]] got into a fight with a guard, [[Kiyoshi Takakura]], before both sides realised they were Assassins. Gavin and his crew then traded information, weapons and supplies with Saeko. The *Altaïr II* left on 15 January 2014, when Gavin judged the Assassin presence in Japan secure. An Abstergo facility stood near Osaka in December 2013, sharing duties with the offices in [[Kobe]], and the Japanese Assassins stole an [[Animus]] headset from it for the crew."
+    },
+    {
+      "heading": "The Genetic Research Lab in 2023",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "body": "In 2023 [[Noa Kim]] came to Osaka to rescue [[Shimazu Sei]] from Abstergo's [[Abstergo Genetic Research Lab|genetic research lab]] in the city, where Sei was being used against her will as an Animus test subject in a search for a [[Piece of Eden]]. Noa broke in with a team of Assassins and the [[DedSec]] hackers. ||They found Sei, leapt from the building onto an air cushion laid out by [[Nathan Zhang]]'s men, who were posing as firefighters, and drove back to the [[Zhawang Corporation]] headquarters in [[Jakarta]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Naoe visits Osaka and breaks up Kacho's child-abduction ring. She and Yasuke later kill Akane, and Naoe kills Ember.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Fujibayashi Naoe",
+        "Yasuke",
+        "Kacho"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1583,
+      "label": "1583",
+      "text": "Toyotomi Hideyoshi commissions Osaka Castle on the site of the Ishiyama Hongan-ji.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Toyotomi Hideyoshi",
+        "Osaka Castle"
+      ]
+    },
+    {
+      "year": 1598,
+      "label": "1598",
+      "text": "Hideyoshi dies, and Osaka Castle becomes the home of his son Hideyori and close relatives.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Toyotomi Hideyori"
+      ]
+    },
+    {
+      "year": 1614,
+      "label": "1614 to 1615",
+      "text": "The Tokugawa besiege Osaka Castle, destroying the Toyotomi clan.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Siege of Osaka",
+        "Tokugawa shogunate"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "label": "September 2012",
+      "text": "An Assassin cell is living in Osaka, pursued by Abstergo agents.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Abstergo Industries"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 12,
+      "label": "December 2013",
+      "text": "The Onmoraki-Gumi, a yakuza faction, take out the agents pursuing the Assassins. Saeko Mochizuki, who leads the gang after her husband's death, uses it to hide the cell.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Onmoraki-Gumi",
+        "Saeko Mochizuki"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2014,
+      "month": 1,
+      "day": 15,
+      "label": "15 January 2014",
+      "text": "The Altaïr II leaves Osaka.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Altaïr II",
+        "Gavin Banks"
+      ]
+    },
+    {
+      "year": 2023,
+      "label": "2023",
+      "text": "Noa Kim rescues Shimazu Sei from the Abstergo Genetic Research Lab in Osaka.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "refs": [
+        "Noa Kim",
+        "Shimazu Sei"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Japan",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Izumi Settsu",
+      "kind": "located-in",
+      "label": "Sengoku-era region"
+    },
+    {
+      "to": "Onmoraki-Gumi",
+      "kind": "based-in",
+      "label": "yakuza gang"
+    },
+    {
+      "to": "Japanese Brotherhood of Assassins",
+      "kind": "based-in",
+      "label": "Assassin cell"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned",
+      "note": "An email notes Abstergo's pursuit of the Osaka cell."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "main-setting",
+      "note": "The Altaïr II crew meets the Osaka Brotherhood and Saeko Mochizuki."
+    },
+    {
+      "media": "Assassin's Creed (film)",
+      "role": "mentioned",
+      "note": "Appears in promotional material."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "setting",
+      "note": "Naoe and Yasuke work in the city in 1582 and 1583."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "setting",
+      "note": "Noa Kim rescues Shimazu Sei from Abstergo's lab."
+    },
+    {
+      "media": "Assassin's Creed: Shadows – Tales of Iga",
+      "role": "setting"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Osaka",
+      "url": "https://assassinscreed.fandom.com/wiki/Osaka",
+      "site": "acwiki"
+    }
+  ]
+}

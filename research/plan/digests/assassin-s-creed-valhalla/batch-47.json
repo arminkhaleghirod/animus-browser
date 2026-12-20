@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 47,
+  "of": 93,
+  "group": "chain 13 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/47.md",
+  "pages": [
+    {
+      "title": "Oskoreia Festival",
+      "slug": "oskoreia-festival",
+      "path": "research/cache/acwiki/text/os/oskoreia-festival.wiki",
+      "date": "",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 4653
+    },
+    {
+      "title": "Hunting for Honor",
+      "slug": "hunting-for-honor",
+      "path": "research/cache/acwiki/text/hu/hunting-for-honor.wiki",
+      "date": "",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1418
+    },
+    {
+      "title": "A Measure of Respect",
+      "slug": "a-measure-of-respect",
+      "path": "research/cache/acwiki/text/a-/a-measure-of-respect.wiki",
+      "date": "",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2824
+    }
+  ]
+}

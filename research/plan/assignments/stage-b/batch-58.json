@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 58,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "honno-ji-incident",
+      "title": "Honnō-ji incident",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ho/honno-ji-incident.wiki",
+      "source_chars": 11851,
+      "wikipedia": null,
+      "output": "data/entities/event/honno-ji-incident.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Mitsuhide's attack that kills Nobunaga in 1582."
+        }
+      ]
+    },
+    {
+      "id": "siege-of-viana",
+      "title": "Siege of Viana",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/si/siege-of-viana.wiki",
+      "source_chars": 11816,
+      "wikipedia": null,
+      "output": "data/entities/event/siege-of-viana.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "March 1507 battle where Ezio finally kills Cesare."
+        }
+      ]
+    },
+    {
+      "id": "golden-age-of-piracy",
+      "title": "Golden Age of Piracy",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/go/golden-age-of-piracy.wiki",
+      "source_chars": 11750,
+      "wikipedia": null,
+      "output": "data/entities/event/golden-age-of-piracy.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Early eighteenth-century piracy boom the whole game sits in"
+        }
+      ]
+    },
+    {
+      "id": "assassination-of-julius-caesar",
+      "title": "Assassination of Julius Caesar",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassination-of-julius-caesar.wiki",
+      "source_chars": 11676,
+      "wikipedia": null,
+      "output": "data/entities/event/assassination-of-julius-caesar.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Aya kills Caesar in Rome in 44 BCE."
+        }
+      ]
+    }
+  ]
+}

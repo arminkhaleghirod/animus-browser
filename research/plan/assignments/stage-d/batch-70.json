@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 70,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-odyssey-novel",
+      "title": "Assassin's Creed: Odyssey (novel)",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-odyssey-novel.wiki",
+      "source_chars": 2311,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-odyssey-novel.json",
+      "appears_in": []
+    }
+  ]
+}

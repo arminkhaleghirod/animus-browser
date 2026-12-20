@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 14,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "philippe-de-grandpre",
+      "title": "Philippe de Grandpré",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ph/philippe-de-grandpre.wiki",
+      "source_chars": 12825,
+      "wikipedia": null,
+      "output": "data/entities/character/philippe-de-grandpre.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "supporting",
+          "note": "Aveline's father; his death is reported, not shown"
+        }
+      ]
+    },
+    {
+      "id": "olivier-garneau",
+      "title": "Olivier Garneau",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ol/olivier-garneau.wiki",
+      "source_chars": 12812,
+      "wikipedia": null,
+      "output": "data/entities/character/olivier-garneau.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Abstergo Chief Creative Officer who goes missing"
+        }
+      ]
+    },
+    {
+      "id": "caroline-scott-kenway",
+      "title": "Caroline Scott-Kenway",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ca/caroline-scott-kenway.wiki",
+      "source_chars": 12521,
+      "wikipedia": null,
+      "output": "data/entities/character/caroline-scott-kenway.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Edward's wife; her passing reaches him near the Observatory"
+        }
+      ]
+    }
+  ]
+}

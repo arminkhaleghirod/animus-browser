@@ -1,0 +1,118 @@
+{
+  "game": "assassin-s-creed-ii",
+  "title": "Assassin's Creed II",
+  "batch": 4,
+  "of": 8,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-ii/04.md",
+  "pages": [
+    {
+      "title": "Come Out and Play",
+      "slug": "come-out-and-play",
+      "path": "research/cache/acwiki/text/co/come-out-and-play.wiki",
+      "date": "3 May 1479",
+      "location": "San Gimignano, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4128
+    },
+    {
+      "title": "The Cowl Does Not Make the Monk",
+      "slug": "the-cowl-does-not-make-the-monk",
+      "path": "research/cache/acwiki/text/th/the-cowl-does-not-make-the-monk.wiki",
+      "date": "1479",
+      "location": "Tuscany, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4288
+    },
+    {
+      "title": "With Friends Like These",
+      "slug": "with-friends-like-these",
+      "path": "research/cache/acwiki/text/wi/with-friends-like-these.wiki",
+      "date": "3 January 1480",
+      "location": "San Gimignano, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 5364
+    },
+    {
+      "title": "Road Trip",
+      "slug": "road-trip",
+      "path": "research/cache/acwiki/text/ro/road-trip.wiki",
+      "date": "1480",
+      "location": "Florence, Republic of Florence",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3104
+    },
+    {
+      "title": "Romagna Holiday",
+      "slug": "romagna-holiday",
+      "path": "research/cache/acwiki/text/ro/romagna-holiday.wiki",
+      "date": "1480",
+      "location": "Apennine Mountains, Italy",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4936
+    },
+    {
+      "title": "Tutti a Bordo",
+      "slug": "tutti-a-bordo",
+      "path": "research/cache/acwiki/text/tu/tutti-a-bordo.wiki",
+      "date": "3 March 1481",
+      "location": "Romagna,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4885
+    },
+    {
+      "title": "Benvenuto",
+      "slug": "benvenuto",
+      "path": "research/cache/acwiki/text/be/benvenuto.wiki",
+      "date": "1481",
+      "location": "Venice, Republic of Venice",
+      "source": "Ezio Auditore da Firenze",
+      "length": 5847
+    },
+    {
+      "title": "That's Gonna Leave a Mark",
+      "slug": "that-s-gonna-leave-a-mark",
+      "path": "research/cache/acwiki/text/th/that-s-gonna-leave-a-mark.wiki",
+      "date": "1481",
+      "location": "Venice, Republic of Venice",
+      "source": "Ezio Auditore da Firenze",
+      "length": 7708
+    },
+    {
+      "title": "Building Blocks",
+      "slug": "building-blocks",
+      "path": "research/cache/acwiki/text/bu/building-blocks.wiki",
+      "date": "1481",
+      "location": "Venice, Republic of Venice",
+      "source": "Ezio Auditore da Firenze",
+      "length": 2812
+    },
+    {
+      "title": "Breakout",
+      "slug": "breakout",
+      "path": "research/cache/acwiki/text/br/breakout.wiki",
+      "date": "1481 – 1485",
+      "location": "Venice, Republic of Venice",
+      "source": "Ezio Auditore da Firenze",
+      "length": 2862
+    },
+    {
+      "title": "Clothes Make the Man",
+      "slug": "clothes-make-the-man",
+      "path": "research/cache/acwiki/text/cl/clothes-make-the-man.wiki",
+      "date": "1481 - 1485",
+      "location": "Venice, Republic of Venice",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3071
+    },
+    {
+      "title": "Cleaning House",
+      "slug": "cleaning-house",
+      "path": "research/cache/acwiki/text/cl/cleaning-house.wiki",
+      "date": "1481 - 1485",
+      "location": "Venice, Republic of Venice",
+      "source": "Ezio Auditore da Firenze",
+      "length": 2072
+    }
+  ]
+}

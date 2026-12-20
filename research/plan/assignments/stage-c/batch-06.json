@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 6,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "antonio-de-magianis",
+      "title": "Antonio de Magianis",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/an/antonio-de-magianis.wiki",
+      "source_chars": 19691,
+      "wikipedia": null,
+      "output": "data/entities/character/antonio-de-magianis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Venetian Thieves Guild leader and Italian Assassin"
+        }
+      ]
+    },
+    {
+      "id": "duncan-walpole",
+      "title": "Duncan Walpole",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/du/duncan-walpole.wiki",
+      "source_chars": 18445,
+      "wikipedia": null,
+      "output": "data/entities/character/duncan-walpole.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Identity Edward borrows to claim Torres's reward"
+        }
+      ]
+    },
+    {
+      "id": "charles-vane",
+      "title": "Charles Vane",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ch/charles-vane.wiki",
+      "source_chars": 18378,
+      "wikipedia": null,
+      "output": "data/entities/character/charles-vane.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Pirate who sails with Edward; left deranged in Port Royal"
+        }
+      ]
+    }
+  ]
+}

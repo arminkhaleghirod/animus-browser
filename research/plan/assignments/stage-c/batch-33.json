@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 33,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "peter-chamberlaine",
+      "title": "Peter Chamberlaine",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pe/peter-chamberlaine.wiki",
+      "source_chars": 7652,
+      "wikipedia": null,
+      "output": "data/entities/character/peter-chamberlaine.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Commodore planning to destroy Nassau's pirate ships; assassinated"
+        }
+      ]
+    },
+    {
+      "id": "tahira",
+      "title": "Tahira",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ta/tahira.wiki",
+      "source_chars": 7651,
+      "wikipedia": null,
+      "output": "data/entities/character/tahira.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Recruit who cuts off her ring finger to prove devotion."
+        }
+      ]
+    },
+    {
+      "id": "adam",
+      "title": "Adam",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ad/adam.wiki",
+      "source_chars": 7639,
+      "wikipedia": null,
+      "output": "data/entities/character/adam.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Figure in the Subject 16 video escaping Eden"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "assignment": "wave1b",
+  "batch": 123,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "anglo-saxons",
+      "title": "Anglo-Saxons",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/an/anglo-saxons.wiki",
+      "source_chars": 8052,
+      "wikipedia": null,
+      "output": "data/entities/faction/anglo-saxons.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The English kingdoms the Vikings must conquer or resist."
+        }
+      ]
+    },
+    {
+      "id": "rooks",
+      "title": "Rooks",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ro/rooks.wiki",
+      "source_chars": 7322,
+      "wikipedia": null,
+      "output": "data/entities/faction/rooks.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Jacob's gang that takes over the boroughs"
+        }
+      ]
+    },
+    {
+      "id": "house-of-borgia",
+      "title": "House of Borgia",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ho/house-of-borgia.wiki",
+      "source_chars": 7042,
+      "wikipedia": null,
+      "output": "data/entities/faction/house-of-borgia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Rodrigo's family and the conspiracy's backbone"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Templar family ruling Rome and the story's main target."
+        }
+      ]
+    },
+    {
+      "id": "turkic-army",
+      "title": "Turkic Army",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/tu/turkic-army.wiki",
+      "source_chars": 5121,
+      "wikipedia": null,
+      "output": "data/entities/faction/turkic-army.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Mercenary force that executes rebels in Sharqiyah."
+        }
+      ]
+    }
+  ]
+}

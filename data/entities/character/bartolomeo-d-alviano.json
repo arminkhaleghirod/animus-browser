@@ -1,0 +1,505 @@
+{
+  "id": "bartolomeo-d-alviano",
+  "type": "character",
+  "wiki_title": "Bartolomeo d'Alviano",
+  "name": "Bartolomeo d'Alviano",
+  "aliases": [],
+  "tagline": "Mercenary captain of the Italian Assassins who fought beside Ezio in Venice and Rome",
+  "summary": "Bartolomeo d'Alviano, born in 1455, was a condottiero and member of the Italian Brotherhood of Assassins, born in the Papal States. He led mercenaries in Venice and later Rome, and fought for Venice, Spain and France in the Italian Wars. He is a friend and ally of Ezio Auditore, and his story runs through *Assassin's Creed II*, *Brotherhood* and several spin-offs.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1455,
+    "end": 1515,
+    "label": "Renaissance Italy"
+  },
+  "facts": {
+    "born": {
+      "year": 1455,
+      "label": "1455",
+      "place": "Alviano"
+    },
+    "died": {
+      "year": 1515,
+      "month": 10,
+      "day": 7,
+      "label": "7 October 1515",
+      "place": "Ghedi"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Italian",
+    "occupations": [
+      "condottiero",
+      "mercenary leader",
+      "Assassin",
+      "general"
+    ],
+    "affiliations": [
+      {
+        "group": "Italian Brotherhood of Assassins"
+      },
+      {
+        "group": "Republic of Venice",
+        "from": 1507
+      },
+      {
+        "group": "House of Orsini"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed II"
+  },
+  "sections": [
+    {
+      "heading": "Captain of the Castello District",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "Bartolomeo was born in 1455 at Alviano, son of Francesco d'Alviano and Isabella degli Atti, and was cousin to [[Fabio Orsini]] and [[Niccolò di Pitigliano]]. He joined the Assassins and led the mercenaries of the [[Castello District]] in [[Venice]].\n\nBy 1486 the Templar [[Silvio Barbarigo]] had taken the district and captured Bartolomeo and most of his men. [[Ezio Auditore da Firenze]] freed him, and together they retook his quarters, where he found his sword Bianca. At his request Ezio rescued captured mercenaries and posted others to start an uprising. Dante Moro and Silvio's men were getting the better of Bartolomeo when Ezio joined in, and Dante fled to the [[Arsenale di Venezia|Arsenal]]. ||@Assassin's Creed II: Ezio followed and killed Dante and Silvio as they tried to board a ship for [[Cyprus]].||\n\nTwo years later Bartolomeo and other Assassins went after the Apple of Eden held by [[Rodrigo Borgia]], found Ezio already fighting, and inducted him into the Order on a tower."
+    },
+    {
+      "heading": "Rome and the Borgia",
+      "media": [
+        "Assassin's Creed: Rebellion",
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Around 1493 Bartolomeo set up a mercenary guild in Rome that ran the city's fight clubs and arenas, and recruited the gladiator [[Corvo Antonelli]]. In 1496 he fought beside the Orsini against the [[House of Borgia|Borgia]], who reduced him to three fortresses. [[Cesare Borgia]] cut off his supplies until Carlo Orsini arrived to relieve him. ||@Assassin's Creed: Brotherhood: In 1497 his first wife, [[Bartolomea Orsini]], died in a Borgia assault.|| He then married [[Pantasilea Baglioni]]. In 1499 his men drew off the [[Papal Guard]] while Ezio entered the [[Vatican]].\n\nBartolomeo and Pantasilea moved into the [[Caserma di Alviano]] in 1500. Pressed by the Borgia and by the French army of Baron [[Octavian de Valois]], he got Ezio's help to free the surrounding region. In 1503 Octavian kidnapped Pantasilea and demanded surrender. Ezio's plan was to pass the mercenaries off as a French escort bringing Bartolomeo to the [[Castra Praetoria]] as a prisoner. ||@Assassin's Creed: Brotherhood: Ezio killed Octavian and freed Pantasilea.||"
+    },
+    {
+      "heading": "Soldier of the Italian Wars",
+      "media": [
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "body": "In late 1503 [[Ferdinand II of Aragon|Ferdinand II]] hired him, and he decided the Battle of Garigliano against the French. Venice rehired him in 1507, and in 1508 he beat the army of [[Maximilian I]] and took Gorizia and Trieste.\n\nIn 1509 he and [[Niccolò di Pitigliano|Pitigliano]] led Venetian forces against the French at [[Agnadello]], where the Italian Assassins kept a Shroud of Eden. By one account he attacked without the authorization of Orsini, the captain-general, and was badly wounded. ||@Assassin's Creed: Project Legacy: The French overran his men and took him prisoner.|| In May 1510 the *Revelations* novel has him escort Ezio from Ostia to Bari. Under the French commander Louis de la Trémoille he lost at Vicenza in 1513 to the Spanish viceroy of Naples, Ramón de Cardona, and he helped France win Marignano in September 1515. ||@Assassin's Creed II: He died that October besieging Ghedi, and was buried in Santo Stefano in Venice.||"
+    },
+    {
+      "heading": "Temperament and arms",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Bartolomeo was proud and aggressive, and he mocked Ezio's sneaking. He believed in fair fights and was angry that Octavian took his wife hostage. He fought with whatever was at hand but preferred Bianca, a heavy sword like a Scottish claymore."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1455,
+      "label": "1455",
+      "text": "Born at Alviano in the Papal States, son of Francesco d'Alviano and Isabella degli Atti.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ]
+    },
+    {
+      "year": 1486,
+      "label": "1486",
+      "text": "Silvio Barbarigo seizes the Castello District and captures Bartolomeo; Ezio frees him and helps retake the district.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Castello District",
+      "refs": [
+        "Silvio Barbarigo",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1486,
+      "label": "1486",
+      "text": "Ezio kills Dante Moro and Silvio Barbarigo as they flee for a ship bound for Cyprus.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Silvio Barbarigo",
+        "Dante Moro"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1488,
+      "label": "c. 1488",
+      "circa": true,
+      "text": "Joins other Assassins in the attempt to take the Apple from Rodrigo Borgia and inducts Ezio into the Order.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Rodrigo Borgia",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1493,
+      "circa": true,
+      "label": "c. 1493",
+      "text": "Founds a mercenary guild in Rome that manages its fight clubs and arenas, and recruits the gladiator Corvo Antonelli.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Corvo Antonelli"
+      ]
+    },
+    {
+      "year": 1496,
+      "label": "1496",
+      "text": "Fights with the Orsini against the Borgia; Carlo Orsini relieves him and wounds Cesare Borgia in the face.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Cesare Borgia",
+        "House of Borgia"
+      ]
+    },
+    {
+      "year": 1497,
+      "label": "1497",
+      "text": "His first wife Bartolomea Orsini dies in a Borgia assault; he then marries Pantasilea Baglioni.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Bartolomea Orsini",
+        "Pantasilea Baglioni"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Creates diversions across Rome so Ezio can infiltrate the Vatican and confront Rodrigo Borgia.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Vatican",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Rodrigo Borgia"
+      ]
+    },
+    {
+      "year": 1500,
+      "label": "1500",
+      "text": "Moves with Pantasilea into the Caserma di Alviano in Rome and fights the Borgia and the French.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Caserma di Alviano",
+      "refs": [
+        "Pantasilea Baglioni",
+        "Octavian de Valois"
+      ]
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Ezio rescues Pantasilea from Octavian de Valois in the Castra Praetoria, using Bartolomeo's mercenaries disguised as French soldiers.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Castra Praetoria",
+      "refs": [
+        "Octavian de Valois",
+        "Pantasilea Baglioni"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1503,
+      "label": "Late 1503",
+      "text": "Hired by Ferdinand II of Spain, he decides the Battle of Garigliano against the French; his cousin Fabio Orsini dies there of a head wound.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Ferdinand II of Aragon",
+        "Fabio Orsini"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Stands with the Assassins at the gates of Rome against Cesare Borgia's last followers and sees Fabio Orsini arrest Cesare.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Cesare Borgia",
+        "Fabio Orsini"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1507,
+      "label": "1507",
+      "text": "Rehired by the Republic of Venice together with Nicolò Orsini.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Venice"
+      ]
+    },
+    {
+      "year": 1508,
+      "label": "1508",
+      "text": "Defeats the army of Maximilian I at Cadore, Mauria and Pontebba, takes Gorizia and Trieste; Venice assigns him Pordenone.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Maximilian I"
+      ]
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "Leads Venetian forces with Niccolò di Pitigliano at Agnadello; the French defeat the Venetians and capture him.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Agnadello",
+      "refs": [
+        "Battle of Agnadello",
+        "Niccolò di Pitigliano"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Project Legacy"
+    },
+    {
+      "year": 1510,
+      "month": 5,
+      "label": "May 1510",
+      "text": "Meets Ezio at Ostia and travels with him to Bari, where they part ways.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 1513,
+      "label": "1513",
+      "text": "Fights under Louis de la Trémoille and is defeated at Vicenza by Ramón de Cardona.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Project Legacy"
+    },
+    {
+      "year": 1515,
+      "month": 9,
+      "label": "September 1515",
+      "text": "Helps the French win at Marignano, attacking the Swiss mercenaries with 300 knights.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 1515,
+      "month": 10,
+      "day": 7,
+      "label": "7 October 1515",
+      "text": "Dies besieging Ghedi after taking Bergamo; he is buried in Santo Stefano in Venice.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "friend-of",
+      "label": "friend and fellow Assassin",
+      "note": "He fought beside Ezio in Venice and Rome and escorted him to Bari in 1510."
+    },
+    {
+      "to": "Pantasilea Baglioni",
+      "kind": "spouse-of",
+      "label": "second wife",
+      "note": "She was kidnapped by Octavian de Valois in 1503."
+    },
+    {
+      "to": "Bartolomea Orsini",
+      "kind": "spouse-of",
+      "label": "first wife",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Fabio Orsini",
+      "kind": "relative-of",
+      "label": "cousin"
+    },
+    {
+      "to": "Niccolò di Pitigliano",
+      "kind": "relative-of",
+      "label": "cousin",
+      "note": "They led the Venetian forces at Agnadello."
+    },
+    {
+      "to": "Carlo Orsini",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "He relieved Bartolomeo in 1496."
+    },
+    {
+      "to": "Prospero Colonna",
+      "kind": "ally-of",
+      "label": "fellow commander at Garigliano"
+    },
+    {
+      "to": "Silvio Barbarigo",
+      "kind": "enemy-of",
+      "label": "Templar who took the Castello District"
+    },
+    {
+      "to": "Dante Moro",
+      "kind": "enemy-of",
+      "label": "Silvio's lieutenant"
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "enemy-of",
+      "label": "Borgia Pope"
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "enemy-of",
+      "label": "Borgia commander"
+    },
+    {
+      "to": "Octavian de Valois",
+      "kind": "enemy-of",
+      "label": "French commander in Rome"
+    },
+    {
+      "to": "Maximilian I",
+      "kind": "enemy-of",
+      "label": "Holy Roman Emperor",
+      "note": "Bartolomeo defeated his army in 1508."
+    },
+    {
+      "to": "Corvo Antonelli",
+      "kind": "commanded",
+      "label": "recruit",
+      "note": "A gladiator he took into his mercenary company."
+    },
+    {
+      "to": "Ferdinand II of Aragon",
+      "kind": "served",
+      "label": "employer in 1503"
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "member-of"
+    },
+    {
+      "to": "Republic of Venice",
+      "kind": "served",
+      "label": "employer from 1507"
+    },
+    {
+      "to": "Castello District",
+      "kind": "based-in",
+      "label": "Venetian base"
+    },
+    {
+      "to": "Caserma di Alviano",
+      "kind": "based-in",
+      "label": "Roman barracks"
+    },
+    {
+      "to": "Battle of Agnadello",
+      "kind": "participated-in",
+      "label": "lost the battle"
+    },
+    {
+      "to": "Liberation of Rome",
+      "kind": "participated-in",
+      "label": "fought for the city's liberation from the Borgia"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "First appearance."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "supporting",
+      "note": "The first chapter of the Italian Wars set follows his memories, including Agnadello."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "The *Revelations* novel has Bartolomeo accompany Ezio to Bari in May 1510, but historically he was a prisoner of the French from 1509 to 1513."
+    },
+    {
+      "kind": "development",
+      "text": "In *Project Legacy*, Bartolomeo's memories are drawn by Abstergo Industries from one of his descendants and relived in 2012 through a DDS Animus prototype. Bianca was an exclusive item in the set, unlockable for 15 Uplay points, and gave a better chance of winning a skirmish."
+    },
+    {
+      "kind": "continuity",
+      "text": "In *Brotherhood*, Bianca has a golden guard and lacks an emblem. Completing all of Ezio's mercenary guild quests in Rome earns Bartolomeo's Axe, which is nearly identical to the Labrys."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bartolomeo d'Alviano",
+      "url": "https://assassinscreed.fandom.com/wiki/Bartolomeo_d'Alviano",
+      "site": "acwiki"
+    }
+  ]
+}

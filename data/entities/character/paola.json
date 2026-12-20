@@ -1,0 +1,288 @@
+{
+  "id": "paola",
+  "type": "character",
+  "wiki_title": "Paola",
+  "name": "Paola",
+  "aliases": [],
+  "tagline": "Florentine courtesan leader and Assassin who owned La Rosa Colta and taught Ezio to blend in",
+  "summary": "Paola, born in Florence in 1438, was the leader of the city's courtesans, the owner of the brothel La Rosa Colta and a member of the Italian Brotherhood of Assassins. In 1476 she sheltered the Auditore family and taught the young Ezio Auditore how to move through Florence unseen. She appears in *Assassin's Creed II* and its expansion, in two retellings of its story, and in a later novel.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1438,
+    "end": 1512,
+    "label": "Renaissance Italy"
+  },
+  "facts": {
+    "born": {
+      "year": 1438,
+      "label": "1438",
+      "place": "Florence"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Florentine",
+    "occupations": [
+      "courtesan",
+      "brothel owner",
+      "Assassin"
+    ],
+    "affiliations": [
+      {
+        "group": "La Rosa Colta",
+        "role": "owner"
+      },
+      {
+        "group": "Italian Brotherhood of Assassins"
+      },
+      {
+        "group": "Assassin Council"
+      }
+    ],
+    "first_appearance": "Assassin's Creed II"
+  },
+  "sections": [
+    {
+      "heading": "From the streets to La Rosa Colta",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "Paola was born in [[Florence]] in 1438. When she was eight her parents were killed at sea, leaving her and her sister [[Annetta]] without anyone to care for them. Offered a place in either a nunnery or a brothel, she chose the streets instead. After some twenty years of that life she was arrested for killing a city guard. [[Giovanni Auditore da Firenze]], a member of the Assassin Order, defended her in court and won the case on a plea of self-defence. Paola then became an Assassin herself and founded the brothel [[La Rosa Colta]] to help other women forced onto the streets. Annetta became the live-in servant of the [[House of Auditore|Auditore]] family."
+    },
+    {
+      "heading": "Sheltering Ezio",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "||In 1476 the Templars executed Giovanni and two of his sons on a false charge of treason.|| Annetta took Giovanni's widow [[Maria Auditore da Firenze|Maria]] and daughter [[Claudia Auditore da Firenze|Claudia]] to Paola's house for safety, and his remaining son [[Ezio Auditore da Firenze|Ezio]] arrived shortly after. Paola taught him to stay unseen by the city guards, since he meant to avenge his family on [[Uberto Alberti]], who had arranged the executions. She also sent him to [[Leonardo da Vinci]], who could repair Giovanni's broken Hidden Blade. ||When Ezio had killed Uberto with the repaired blade,|| he came back to her, and she told him how to turn the guards' suspicion away from himself. He then took Maria and Claudia to [[Monteriggioni]]."
+    },
+    {
+      "heading": "Venice, Florence and Rome",
+      "media": [
+        "Assassin's Creed II",
+        "Bonfire of the Vanities (DLC)",
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "body": "In 1488 Paola was among the Assassins who gathered in [[Venice]] to seize the [[Apple of Eden 6|Apple of Eden]] that the Templars were bringing to the city. [[Rodrigo Borgia]], Grand Master of the Italian Templars, was to collect it from his men. The Assassins found Ezio already fighting Rodrigo and his guards. Paola, [[Teodora Contanto]] and [[Niccolò Machiavelli]] held back while the other Assassins joined Ezio's fight. Rodrigo fled and Ezio took the Apple, and Machiavelli then told him that all of them were Assassins. That night they initiated Ezio into the Order, and all of them leapt from a tower.\n\nIn 1497 ||@Bonfire of the Vanities (DLC): [[Girolamo Savonarola]], who held Florence with the Apple he had obtained from Ezio six years before,|| staged the [[Bonfire of the Vanities]]. Machiavelli found Paola and told her that Ezio was going after Savonarola's lieutenants while the citizens had to be pushed into revolt. Paola and [[La Volpe]] rallied the people. With all nine lieutenants dead, she stood with Ezio, La Volpe and Machiavelli as a crowd massed outside the [[Palazzo Pitti]] to take Savonarola prisoner. She was also at his burning, ||@Bonfire of the Vanities (DLC): where Ezio killed him before the fire reached him||.\n\nIn 1499 she went to the [[Villa Auditore]] to plan ||@Assassin's Creed II: the assassination of Rodrigo Borgia||, and in Rome she and the others distracted the city guard while Ezio entered the [[Sistine Chapel]]. She stayed in touch with the Auditores and became a close friend of Claudia. In the novel of *Assassin's Creed: Revelations*, Claudia says in 1512 that Paola is alive and a leader of the Assassins."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1438,
+      "label": "1438",
+      "text": "Born in Florence.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence"
+    },
+    {
+      "year": 1446,
+      "circa": true,
+      "label": "c. 1446",
+      "text": "Her parents are killed at sea when she is eight, leaving her and Annetta uncared for.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Annetta"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Shelters Maria and Claudia Auditore and then Ezio after the Templars execute Giovanni and two of his sons, and teaches Ezio to avoid the city guards.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Maria Auditore da Firenze",
+        "Claudia Auditore da Firenze",
+        "Leonardo da Vinci"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1488,
+      "label": "1488",
+      "text": "Gathers with the Assassins in Venice to take the Apple of Eden from Rodrigo Borgia, then takes part in Ezio's initiation.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Rodrigo Borgia",
+        "Niccolò Machiavelli",
+        "Teodora Contanto"
+      ]
+    },
+    {
+      "year": 1497,
+      "label": "1497",
+      "text": "Helps La Volpe rally Florence's citizens against Savonarola and is present at his burning.",
+      "media": [
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "place": "Florence",
+      "refs": [
+        "La Volpe",
+        "Girolamo Savonarola",
+        "Bonfire of the Vanities"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Bonfire of the Vanities (DLC)"
+    },
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Travels to the Villa Auditore to help plan the attack on Rodrigo Borgia, and distracts the guard in Rome while Ezio enters the Sistine Chapel.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Villa Auditore",
+        "Sistine Chapel"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Claudia mentions that Paola is still alive and a leader of the Assassins.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "refs": [
+        "Claudia Auditore da Firenze"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Annetta",
+      "kind": "sibling-of",
+      "label": "sister"
+    },
+    {
+      "to": "Giovanni Auditore da Firenze",
+      "kind": "rescued-by",
+      "label": "defender in court",
+      "note": "He represented her in court and won her case on a self-defence plea."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "mentor-of",
+      "label": "pupil",
+      "note": "She taught him to blend into crowds and lower his notoriety."
+    },
+    {
+      "to": "Maria Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "refugee",
+      "note": "She gave Maria shelter in 1476."
+    },
+    {
+      "to": "Claudia Auditore da Firenze",
+      "kind": "friend-of",
+      "note": "She sheltered Claudia in 1476 and they became close friends."
+    },
+    {
+      "to": "Leonardo da Vinci",
+      "kind": "ally-of",
+      "note": "She sent Ezio to him to have the Hidden Blade repaired."
+    },
+    {
+      "to": "Niccolò Machiavelli",
+      "kind": "ally-of",
+      "note": "Fellow Assassin who worked with her during the revolt against Savonarola."
+    },
+    {
+      "to": "La Volpe",
+      "kind": "ally-of",
+      "note": "Together they rallied Florence's citizens in 1497."
+    },
+    {
+      "to": "Teodora Contanto",
+      "kind": "ally-of",
+      "note": "Both stood aside while the other Assassins helped Ezio in Venice in 1488."
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "enemy-of",
+      "note": "She helped the Assassins take the Apple from him in 1488."
+    },
+    {
+      "to": "Girolamo Savonarola",
+      "kind": "enemy-of",
+      "note": "She helped lead the revolt against his rule in 1497."
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "member-of"
+    },
+    {
+      "to": "Assassin Council",
+      "kind": "member-of"
+    },
+    {
+      "to": "La Rosa Colta",
+      "kind": "founder-of",
+      "label": "brothel"
+    },
+    {
+      "to": "Florence",
+      "kind": "born-in"
+    },
+    {
+      "to": "Bonfire of the Vanities",
+      "kind": "participated-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "First appearance."
+    },
+    {
+      "media": "Bonfire of the Vanities (DLC)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "certainty": "disputed",
+      "text": "The Animus database compiled by Shaun Hastings supposedly dates the death of Paola's parents to 1446 or 1447, although Annetta was born in 1457."
+    },
+    {
+      "kind": "continuity",
+      "text": "The novel *Assassin's Creed: Renaissance* describes the scars on Paola's arm as long, dark and crisscrossing, whereas in the game they look more like burn marks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Paola",
+      "url": "https://assassinscreed.fandom.com/wiki/Paola",
+      "site": "acwiki"
+    }
+  ]
+}

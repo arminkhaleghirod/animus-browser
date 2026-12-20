@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 63,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-underworld",
+      "title": "Assassin's Creed: Underworld",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-underworld.wiki",
+      "source_chars": 13975,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-underworld.json",
+      "appears_in": []
+    }
+  ]
+}

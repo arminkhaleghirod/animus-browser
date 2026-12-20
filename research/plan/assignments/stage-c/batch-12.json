@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 12,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "jack-weeks",
+      "title": "Jack Weeks",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/jack-weeks.wiki",
+      "source_chars": 14261,
+      "wikipedia": null,
+      "output": "data/entities/character/jack-weeks.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Credited cast member tied to the Colonial and naval story."
+        }
+      ]
+    },
+    {
+      "id": "james-brudenell-7th-earl-of-cardigan",
+      "title": "James Brudenell, 7th Earl of Cardigan",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/james-brudenell-7th-earl-of-cardigan.wiki",
+      "source_chars": 13607,
+      "wikipedia": null,
+      "output": "data/entities/character/james-brudenell-7th-earl-of-cardigan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Templar-aligned earl Jacob assassinates at Westminster"
+        }
+      ]
+    },
+    {
+      "id": "garnier-de-naplouse",
+      "title": "Garnier de Naplouse",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ga/garnier-de-naplouse.wiki",
+      "source_chars": 13400,
+      "wikipedia": null,
+      "output": "data/entities/character/garnier-de-naplouse.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Acre Hospitalier Grand Master and secret Templar, Hunt target"
+        }
+      ]
+    }
+  ]
+}

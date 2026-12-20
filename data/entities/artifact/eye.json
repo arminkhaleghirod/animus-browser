@@ -1,0 +1,282 @@
+{
+  "id": "eye",
+  "type": "artifact",
+  "wiki_title": "Eye",
+  "name": "Eye",
+  "aliases": [],
+  "tagline": "Isu device built by Minerva to calculate the future and send messages to the people in it",
+  "summary": "An Eye was a set of Isu technology that let its users foretell the future by calculating innumerable possibilities. The Isu scientist Minerva built the first one, and the results were exact enough for her to record messages that answered the replies of people not yet born. Humans later took one component for an ancient Greek invention, and Assassins and Templars hunted for further Eyes in the 19th century.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -75000,
+    "end": 2018,
+    "label": "Isu Era to 2018"
+  },
+  "facts": {
+    "kind": "isu-technology",
+    "made_by": "Minerva",
+    "powers": [
+      "Calculating the future from innumerable possibilities",
+      "Recording messages that anticipate a future listener's exact replies"
+    ],
+    "status": "One component was found by humans and named the Antikythera mechanism; no other Eye is accounted for"
+  },
+  "sections": [
+    {
+      "heading": "What an Eye does",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "[[Minerva]] described the Eye as \"divination by numbers\". It worked through [[Calculations|calculations]] of innumerable possibilities, and its results were precise enough that a user could foresee the exact replies a recording would draw in the future. Its users could therefore address people in the future as if speaking live, and shape what those people did.\n\nHumans found one component of an Eye, wrongly credited its making to the ancient [[Greece|Greeks]] and called it the [[Antikythera mechanism]]."
+    },
+    {
+      "heading": "Isu Era",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed II"
+      ],
+      "body": "In 75,000 BCE Minerva was working with [[Juno]] and [[Jupiter]] on the coming [[Great Catastrophe|catastrophe]]. She used the first Eye to look for a way to save the [[Earth|world]] from the [[Second Disaster]], which she had calculated would strike in 2012 CE, and it named [[Desmond Miles]] as the person most likely to prevent it.\n\nShe knew Desmond would one day relive the genetic memories of his ancestor [[Ezio Auditore da Firenze|Ezio Auditore]] in an [[Animus]]. So she used the Eye to appear before Ezio in the [[Vatican Vault]] on 28 December 1499 with a warning about the solar flare, meant for his descendant. ||@Assassin's Creed III: Juno later began to tamper with the device, and Minerva and Jupiter destroyed it and imprisoned Juno inside the [[Grand Temple]].||"
+    },
+    {
+      "heading": "A vision in the Viking Age",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "In the 870s [[Eivor Varinsdottir]] of the [[Raven Clan]] had visions of a past life, brought on by herbal concoctions. ||@Assassin's Creed: Valhalla: Eivor had inherited the genetic memories of [[Odin]] through the \"[[Mead of poetry|seventh solution]]\", and in one vision, as Havi, she met Minerva and watched her use the Eye to contact Ezio.||"
+    },
+    {
+      "heading": "The hunt for an Eye in the 19th century",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+      ],
+      "body": "In the mid-19th century the Irish Assassin [[Oscar Kane]] told his apprentice [[Simeon Price]] that an Eye probably lay in Assyria, where excavations had so far found nothing. He added that the [[Templars]] knew of another, and that he had paid for the dig at the site where it was most likely buried.\n\nBy 1858 an Eye was believed to be hidden in [[Paris]], and the [[Parisian Brotherhood of Assassins|French Assassins]] set out to retrieve it with Kane's help. ||@Assassin's Creed: The Engine of History – The Magus Conspiracy: Once the artifact was found, Kane seized it and escaped before either the Assassins or the Templars could stop him.|| By 1861 an Eye was said to be on show in the [[British Museum]] in [[London]], ||@Assassin's Creed: The Engine of History – The Magus Conspiracy: until Kane stole that one too||.\n\nAround then the Templar countess [[Konstanze von Visler]] abducted Price's apprentice [[Pierrette Arnaud]] and forced her to decipher [[Ada Lovelace]]'s notes on another Eye, which placed it in a temple beneath [[Bath, Somerset|Bath]]. Kane worked out the same location by his own investigation. When he reached the temple the artifact had long gone, taken by the Templars or by someone else."
+    },
+    {
+      "heading": "Minerva's second Eye",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III",
+      "body": "After Juno was imprisoned, Minerva built a second Eye. On 21 December 2012 she used it to ask Desmond whether he had found a way to stop the Second Disaster. She learned that Juno, whose consciousness was stored digitally in the Grand Temple, had been manipulating him. Minerva urged him not to use the [[global aurora borealis device]], which would save the world from the solar flare but also free Juno, and she said the world's destruction was better than Juno's release. Desmond chose to save the world, trusting that humanity could counter Juno."
+    },
+    {
+      "heading": "Later study",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "By 2013 [[Abstergo Industries]] had researched the Eyes and concluded that they would have been very hard to use, because events so far ahead would have needed hundreds of thousands of trials to calculate.\n\nIn 2018 the Assassin [[Layla Hassan]] and her assistant [[Alannah Ryan]] mistook the global aurora borealis device for the Eye in their research notes on [[Aletheia]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -75000,
+      "circa": true,
+      "label": "c. 75,000 BCE",
+      "text": "Minerva uses the first Eye to search for a way to prevent the Second Disaster she has calculated for 2012 CE, and identifies Desmond Miles as the likeliest person to prevent it.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Minerva",
+        "Desmond Miles",
+        "Second Disaster",
+        "Great Catastrophe"
+      ]
+    },
+    {
+      "year": 1499,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1499",
+      "text": "Minerva uses the Eye to appear before Ezio Auditore in the Vatican Vault with a message for Desmond.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Vatican Vault",
+      "refs": [
+        "Minerva",
+        "Ezio Auditore da Firenze",
+        "Vatican Vault"
+      ]
+    },
+    {
+      "year": 870,
+      "circa": true,
+      "label": "870s",
+      "text": "In a herb-induced vision, Eivor, as Havi, sees Minerva use the Eye to contact Ezio.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Eivor Varinsdottir",
+        "Minerva",
+        "Raven Clan"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 1850,
+      "circa": true,
+      "label": "Mid-19th century",
+      "text": "Oscar Kane tells his apprentice Simeon Price that an Eye likely lies in Assyria and that the Templars know of another.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+      ],
+      "refs": [
+        "Oscar Kane",
+        "Simeon Price",
+        "Templars"
+      ]
+    },
+    {
+      "year": 1858,
+      "label": "1858",
+      "text": "An Eye is believed to be hidden in Paris, and the French Assassins try to retrieve it with Kane's help. Kane seizes it once it is found.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Oscar Kane",
+        "Parisian Brotherhood of Assassins"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+    },
+    {
+      "year": 1861,
+      "label": "1861",
+      "text": "An Eye is reported in the British Museum until Kane steals it. Pierrette Arnaud deciphers Ada Lovelace's notes on another Eye, placing it beneath Bath, and Kane finds the temple empty.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+      ],
+      "place": "London",
+      "refs": [
+        "British Museum",
+        "Oscar Kane",
+        "Pierrette Arnaud",
+        "Konstanze von Visler",
+        "Ada Lovelace",
+        "Bath, Somerset"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "day": 21,
+      "label": "21 December 2012",
+      "text": "Minerva uses a second Eye to speak to Desmond and urges him not to use the global aurora borealis device. Desmond decides to save the world.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Minerva",
+        "Desmond Miles",
+        "Juno",
+        "Global aurora borealis device"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 2013,
+      "label": "2013",
+      "text": "Abstergo Industries concludes that the Eyes would have been very difficult to use.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Abstergo Industries"
+      ]
+    },
+    {
+      "year": 2018,
+      "label": "2018",
+      "text": "Layla Hassan and Alannah Ryan mistakenly identify the global aurora borealis device as the Eye in their research notes on Aletheia.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Layla Hassan",
+        "Alannah Ryan",
+        "Aletheia"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Minerva",
+      "kind": "created-by",
+      "label": "Isu scientist"
+    },
+    {
+      "to": "Minerva",
+      "kind": "wielded-by",
+      "label": "Isu scientist",
+      "note": "She used it to find Desmond Miles and to speak to Ezio Auditore."
+    },
+    {
+      "to": "Oscar Kane",
+      "kind": "owned-by",
+      "label": "Irish Assassin",
+      "note": "He took Eyes in 1858 and 1861.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "minor",
+      "note": "Minerva uses an Eye to appear before Ezio in the Vatican Vault."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "major",
+      "note": "First appearance. Minerva's Eyes and her talks with Desmond."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "Abstergo files connect an Eye to the Antikythera mechanism."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned",
+      "note": "Layla's notes mistake the global aurora borealis device for the Eye."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "minor",
+      "note": "Eivor sees Minerva use an Eye in a vision."
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "mentioned",
+      "note": "Assassins, Templars and Oscar Kane hunt for Eyes."
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Eye",
+      "url": "https://assassinscreed.fandom.com/wiki/Eye",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "hunayn-ibn-ishaq",
+  "type": "character",
+  "wiki_title": "Hunayn ibn Ishaq",
+  "name": "Hunayn ibn Ishaq",
+  "aliases": [
+    "Hunayn ibn Ishaq al-Ibadi"
+  ],
+  "tagline": "Baghdad scholar and translator of the Abbasid Caliphate",
+  "summary": "Hunayn ibn Ishaq al-Ibadi (808 to 873) was a scholar who worked in the House of Wisdom in Baghdad. He read Arabic, Syriac, Greek and Persian and translated over a hundred medical and scientific works. In *Assassin's Creed: Mirage* he is a translator held against his will in the 860s.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 808,
+    "end": 873,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "born": {
+      "year": 808,
+      "label": "808",
+      "place": "Mesopotamia"
+    },
+    "died": {
+      "year": 873,
+      "label": "873",
+      "place": "Baghdad"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Arab",
+    "historical": true,
+    "occupations": [
+      "scholar",
+      "scientist",
+      "translator"
+    ],
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "A translator of the Golden Age",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Hunayn ibn Ishaq al-Ibadi was born in 808 in Al-Hirah, in Mesopotamia, then part of the [[Abbasid Caliphate]], and died in [[Baghdad]] in 873. He lived through the [[Islamic Golden Age]] as a scholar and scientist. He mastered Arabic, Syriac, Greek and Persian, and translated more than a hundred works, most of them medical and scientific.\n\nThe Dhimmi entry in the *Mirage* database adds that his fees were large, as much as the pay of provincial governors."
+    },
+    {
+      "heading": "The manuscript in the Scriptorium",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In the 860s Hunayn was working at the [[House of Wisdom]] when he was seized and taken to the [[Scriptorium]]. There [[Zahra]], a scholar of the [[Order of the Ancients]], made him work on a [[Voynich manuscript|manuscript]] written in an [[Isu script|unknown script]]. He had never seen the language and could not read it. To stay alive and gain time he lied to Zahra about how far he had got, but the building was locked and he could not leave.\n\nThe Hidden One [[Basim Ibn Ishaq]] opened the building and found him. Hunayn took Basim for one of Zahra's guards and begged for more time. Basim told him he had not come to kill him and asked what he was trying to decipher. Hunayn showed him the book, and Basim could not identify the language either. Asked where Zahra was, Hunayn said he had no idea and only wanted to go home. Basim told him to reach safety before the guards came back."
+    },
+    {
+      "heading": "Back among the books",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "A few days later Hunayn was again at the House of Wisdom, where Basim met him during a symposium led by [[Fazil Fahim al-Kemsa]]. Asked why he had come back so soon after the Scriptorium, he said he could not keep away from his books."
+    }
+  ],
+  "moments": [
+    {
+      "year": 808,
+      "label": "808",
+      "text": "Hunayn ibn Ishaq is born in Al-Hirah, in Mesopotamia.",
+      "place": "Mesopotamia"
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Hunayn is captured at the House of Wisdom and forced by Zahra to translate an unreadable manuscript in the Scriptorium. Basim finds him there and sends him to safety.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Zahra",
+        "Basim Ibn Ishaq",
+        "Scriptorium"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Days later Hunayn is back at the House of Wisdom and meets Basim at a symposium led by Fazil Fahim al-Kemsa.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Fazil Fahim al-Kemsa",
+        "House of Wisdom"
+      ]
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "Hunayn ibn Ishaq dies in Baghdad.",
+      "place": "Baghdad"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Zahra",
+      "kind": "enemy-of",
+      "label": "captor",
+      "note": "She forced him to translate the manuscript and kept him locked in the Scriptorium."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "rescued-by",
+      "label": "Hidden One who found him",
+      "note": "Basim opened the Scriptorium, spared him and told him to flee before the guards returned.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "House of Wisdom",
+      "kind": "based-in",
+      "label": "place of work"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "died-in"
+    },
+    {
+      "to": "Follow the Fiery Trail",
+      "kind": "participated-in",
+      "label": "memory where Basim finds him"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "supporting",
+      "note": "Scholar forced to translate the Voynich manuscript."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Hunayn ibn Ishaq",
+      "url": "https://assassinscreed.fandom.com/wiki/Hunayn_ibn_Ishaq",
+      "site": "acwiki"
+    }
+  ]
+}

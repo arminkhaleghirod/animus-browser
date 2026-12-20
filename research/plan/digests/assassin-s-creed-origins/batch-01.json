@@ -1,0 +1,82 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "batch": 1,
+  "of": 13,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-origins/01.md",
+  "pages": [
+    {
+      "title": "The Heron Assassination",
+      "slug": "the-heron-assassination",
+      "path": "research/cache/acwiki/text/th/the-heron-assassination.wiki",
+      "date": "49 BCE48 BCE",
+      "location": "Siwa, Ptolemaic KingdomBent Pyramid, Saqqara Nome, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 2941
+    },
+    {
+      "title": "Homecoming (Origins)",
+      "slug": "homecoming-origins",
+      "path": "research/cache/acwiki/text/ho/homecoming-origins.wiki",
+      "date": "48 BCE",
+      "location": "Outskirts of Siwa, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 3540
+    },
+    {
+      "title": "The Oasis",
+      "slug": "the-oasis",
+      "path": "research/cache/acwiki/text/th/the-oasis.wiki",
+      "date": "48 BCE",
+      "location": "Outskirts of Siwa, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 9909
+    },
+    {
+      "title": "The False Oracle",
+      "slug": "the-false-oracle",
+      "path": "research/cache/acwiki/text/th/the-false-oracle.wiki",
+      "date": "48 BCE",
+      "location": "Siwa, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 16333
+    },
+    {
+      "title": "May Amun Walk Beside You",
+      "slug": "may-amun-walk-beside-you",
+      "path": "research/cache/acwiki/text/ma/may-amun-walk-beside-you.wiki",
+      "date": "48 BCE",
+      "location": "Siwa, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 2124
+    },
+    {
+      "title": "Aya (memory)",
+      "slug": "aya-memory",
+      "path": "research/cache/acwiki/text/ay/aya-memory.wiki",
+      "date": "48 BCE",
+      "location": "Alexandria, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 11474
+    },
+    {
+      "title": "Gennadios the Phylakitai",
+      "slug": "gennadios-the-phylakitai",
+      "path": "research/cache/acwiki/text/ge/gennadios-the-phylakitai.wiki",
+      "date": "48 BCE",
+      "location": "Alexandria, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 2636
+    },
+    {
+      "title": "End of the Snake",
+      "slug": "end-of-the-snake",
+      "path": "research/cache/acwiki/text/en/end-of-the-snake.wiki",
+      "date": "48 BCE",
+      "location": "Alexandria, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 7110
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "kephallonia",
+  "type": "location",
+  "wiki_title": "Kephallonia",
+  "name": "Kephallonia",
+  "aliases": [],
+  "tagline": "Greek island home of Odysseus and the place Kassandra grew up",
+  "summary": "Kephallonia is a Greek island in the west of the Korinthian Gulf, remembered as the home region of Odysseus. In the 5th century BCE it was thinly populated and in economic decline. It is where Kassandra is raised in *Assassin's Creed: Odyssey* and where an Isu dagger was once hidden.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -450,
+    "end": -431,
+    "label": "Peloponnesian War era"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Greece",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The island",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Kephallonia lies in the west of the [[Korinthian Gulf]] and is known as the home region of [[Odysseus]], hero of [[Homer]]'s epic. With [[Ithaka]] it formed the [[Kephallonia Islands]]. It had once been wealthy, but its timber-based economy had declined badly by the time of the [[Peloponnesian War]]. In the 5th century BCE the island was sparsely populated and varied in landscape, from the peaks of [[Mount Ainos]] to the sands of [[Myrtos Beach]].\n\nIt had five regions: the [[Ancient Ruins of Kranioi]], the [[Coast of Koliadai]], the [[Cursed Valley of Pali]], Mount Ainos and the [[Pronnoi Peninsula]]."
+    },
+    {
+      "heading": "The vault and the dagger",
+      "media": [
+        "Assassin's Creed: Escape Room Puzzle Book"
+      ],
+      "body": "In the 5th century BCE [[Ianthe]], leading a party of the [[Order of the Ancients]], searched for an [[Isu]] [[Vejovis' dagger|dagger]] said to lie in the [[Kephallonia vault]]. They could not open the chamber, so Ianthe hired [[Markos]] and the [[mercenary]] [[Cadmus]] to fetch its treasure. ||@Assassin's Creed: Escape Room Puzzle Book: When Cadmus found the dagger, Ianthe took it and left him trapped inside.||\n\nCadmus escaped and followed the Ancients to a nearby town. ||@Assassin's Creed: Escape Room Puzzle Book: He killed Ianthe and took the dagger back, but it broke in two while he fought off the rest. One Ancient fled with a half. Cadmus kept the other and left the island to keep it safe.||"
+    },
+    {
+      "heading": "Kassandra's home",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In the mid-440s BCE a young [[Kassandra]], who had fled from [[Sparta]], washed up on the shore. Markos found her, took her in and raised her to be a *misthios*. She ran errands for him over the years and became close to [[Phoibe]]. She also clashed with the [[Cyclops of Kephallonia]], a thug who extorted much of the local population.\n\nKassandra later [[Kephallonian hovel|settled]] among the ruins of Kranioi with Phoibe. When the Peloponnesian War began in 431 BCE, Kephallonian merchants were hired to make and forge gear for the [[Athenian military]]. ||@Assassin's Creed: Odyssey: Kassandra killed the Cyclops at his hideout in [[Kleptous Bay]].|| She then sailed on the [[Adrestia]] with [[Barnabas]] to carry out an assassination contract from [[Elpenor|Elpenor of Kirrha]], ||@Assassin's Creed: Odyssey: a secret member of the [[Cult of Kosmos]]||. Phoibe and Markos later left the island as well."
+    }
+  ],
+  "moments": [
+    {
+      "year": -450,
+      "circa": true,
+      "label": "5th century BCE",
+      "text": "Ianthe's party of the Order of the Ancients searches for an Isu dagger in the Kephallonia vault and hires Markos and Cadmus to enter it.",
+      "media": [
+        "Assassin's Creed: Escape Room Puzzle Book"
+      ],
+      "refs": [
+        "Ianthe",
+        "Markos",
+        "Cadmus",
+        "Kephallonia vault"
+      ]
+    },
+    {
+      "year": -445,
+      "circa": true,
+      "label": "Mid-440s BCE",
+      "text": "The young Kassandra washes up on the island after fleeing Sparta, and Markos takes her in.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Kassandra",
+        "Markos"
+      ]
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "The Peloponnesian War begins, and Kephallonian merchants are hired to produce gear for the Athenian military.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Peloponnesian War"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Greece",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Kephallonia Islands",
+      "kind": "part-of",
+      "label": "island group",
+      "note": "It formed the group together with Ithaka."
+    },
+    {
+      "to": "Korinthian Gulf",
+      "kind": "located-in",
+      "label": "gulf",
+      "note": "The island lies in the west of the gulf."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "main-setting",
+      "note": "Markos raises Kassandra here until she leaves to carry out an assassination contract."
+    },
+    {
+      "media": "Legacy of the First Blade",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed Crossover Stories",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Escape Room Puzzle Book",
+      "role": "setting",
+      "note": "Ianthe and Cadmus search the Kephallonia vault for an Isu dagger."
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned",
+      "note": "Names the island as the home of Odysseus."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Kephallonia",
+      "url": "https://assassinscreed.fandom.com/wiki/Kephallonia",
+      "site": "acwiki"
+    }
+  ]
+}

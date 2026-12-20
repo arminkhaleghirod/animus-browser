@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 78,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-dynasty",
+      "title": "Assassin's Creed: Dynasty",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-dynasty.wiki",
+      "source_chars": 12831,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-dynasty.json",
+      "appears_in": []
+    }
+  ]
+}

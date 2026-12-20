@@ -1,0 +1,285 @@
+{
+  "id": "juan-borgia-the-elder",
+  "type": "character",
+  "wiki_title": "Juan Borgia the Elder",
+  "name": "Juan Borgia the Elder",
+  "aliases": [
+    "Joan Borgia",
+    "Giovanni Borgia"
+  ],
+  "tagline": "Cardinal, nephew of Pope Alexander VI and Templar general in Cesare Borgia's circle",
+  "summary": "Juan Borgia the Elder was a Valencian-born cardinal of the House of Borgia and a member of the Roman Rite of the Templar Order. He was the first of the cardinal-nephews raised by Pope Alexander VI and one of the three generals who held Rome for his cousin Cesare Borgia. He appears in *Assassin's Creed: Brotherhood*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1446,
+    "end": 1503,
+    "label": "Borgia Rome"
+  },
+  "facts": {
+    "born": {
+      "year": 1446,
+      "label": "1446",
+      "place": "Valencia"
+    },
+    "died": {
+      "year": 1503,
+      "month": 8,
+      "day": 1,
+      "label": "1 August 1503",
+      "place": "Rome",
+      "cause": "assassinated",
+      "killer": "Ezio Auditore da Firenze"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Spanish",
+    "occupations": [
+      "cardinal",
+      "banker",
+      "Templar general"
+    ],
+    "affiliations": [
+      {
+        "group": "House of Borgia"
+      },
+      {
+        "group": "Roman Rite of the Templar Order",
+        "role": "general under Cesare Borgia"
+      }
+    ],
+    "historical": true,
+    "voice": "Harry Standjofski",
+    "first_appearance": "Assassin's Creed: Brotherhood"
+  },
+  "sections": [
+    {
+      "heading": "A cardinal in the Borgia court",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Juan was born in [[Valencia]] in 1446, in the [[Crown of Aragon]]. He was a cousin of [[Cesare Borgia]] and [[Lucrezia Borgia]] and the first of the ten nephews whom [[Rodrigo Borgia|Pope Alexander VI]] made cardinals, so he was the first Cardinal-nephew of the pontificate. He belonged to the [[Roman Rite of the Templar Order|Roman Rite]] of the [[Templars]] and was one of Cesare's three generals, with [[Octavian de Valois]] and [[Micheletto Corella]].\n\nIn 1499 he helped Cesare negotiate an alliance with Octavian, impressing the young Captain General with his knowledge of French taste. Cesare's poor relations with the papal banker [[Agostino Chigi]], and Juan's cruelty, led him to hand Juan the finances of Rome by degrees. ||Juan became the secret Banker of the Borgia, handling Cesare's military funds and paying for the campaigns to subdue Italy for the Templars.|| He also spent the city's tax money on lavish, often sexual, public parties.\n\nOn 2 January 1500 Juan rode with Cesare, Lucrezia, Octavian and Micheletto to besiege [[Monteriggioni]] and the [[Villa Auditore]]. Inside the town he held [[Caterina Sforza]] captive, and the party returned to Rome with her and an [[Apple of Eden 6|Apple of Eden]]. In June 1501 the four met at the [[Castel Sant'Angelo]], where Cesare, about to besiege [[Urbino]], left Rome in their hands."
+    },
+    {
+      "heading": "Rome, 1503",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "spoiler": "major",
+      "body": "By 1503 [[Ezio Auditore da Firenze]] had decided that the Borgia could be broken only by cutting off Cesare's money, which meant finding and killing the Banker. The Banker was Juan. His sister [[Claudia Auditore da Firenze|Claudia]] pointed him to [[Egidio Troche]], a senator in the Banker's debt. Ezio saved Egidio from Borgia guards, paid the debt for him, and learned that the Banker would attend a Pagan party.\n\nOn 1 August 1503 Ezio followed Egidio to the [[Pantheon]], where the Banker's guards counted the payment, and killed their captain from the roof, [[Luigi Torcelli]]. In Luigi's uniform he carried the chest into the party and followed the courier to the Banker, whose name he learned when the Cardinal introduced himself to a [[Courtesans|courtesan]]. Juan told her that plucking an apple from a tree made him feel superior.\n\nCesare opened the party and left after a quarrel with the Pope. Juan strangled the courtesan to show his power and moved on with a [[Seekers|Seeker]] bodyguard. Ezio waited on a bench by his path and killed him as he passed. Dying, Juan said he regretted none of his indulgences and had given the people what they wanted. Ezio replied that this was why he fell."
+    },
+    {
+      "heading": "Other versions of the hunt",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood (novel)",
+        "Assassin's Creed: Brotherhood (mobile game)"
+      ],
+      "certainty": "disputed",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood",
+      "body": "The *Brotherhood* novel has Juan die in a private room: when he tries to raise the alarm, Ezio cuts off three of his fingers and kills him with the [[Hidden Blade]].\n\nThe non-canon mobile adaptation moves the hunt to [[Florence]]. It dates the killing to 1486, like all that version's missions, yet places it after the [[Siege of Monteriggioni]]. Juan flees on horseback and Ezio gives chase on a guard's horse, then loses it and brings Juan down with a ballista bolt that impales both man and mount."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1446,
+      "label": "1446",
+      "text": "Born in Valencia, in the Crown of Aragon.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Valencia"
+    },
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Helps Cesare Borgia negotiate an alliance with Octavian de Valois and wins Cesare's regard.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Cesare Borgia",
+        "Octavian de Valois"
+      ]
+    },
+    {
+      "year": 1500,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1500",
+      "text": "Takes part in the Borgia siege of Monteriggioni and holds Caterina Sforza captive.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Caterina Sforza",
+        "Siege of Monteriggioni"
+      ]
+    },
+    {
+      "year": 1501,
+      "month": 6,
+      "label": "June 1501",
+      "text": "Meets Cesare and the other generals in the stable courtyard of the Castel Sant'Angelo before Cesare leaves to besiege Urbino.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Castel Sant'Angelo"
+    },
+    {
+      "year": 1503,
+      "month": 8,
+      "day": 1,
+      "label": "1 August 1503",
+      "text": "Killed by Ezio Auditore at a Pagan party in Rome.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1486,
+      "label": "1486",
+      "text": "In the mobile adaptation, Ezio hunts him down in Florence and shoots him with a ballista.",
+      "media": [
+        "Assassin's Creed: Brotherhood (mobile game)"
+      ],
+      "place": "Florence",
+      "certainty": "non-canon",
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "House of Borgia",
+      "kind": "member-of"
+    },
+    {
+      "to": "Roman Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Roman Rite"
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "relative-of",
+      "label": "cousin"
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "commanded-by",
+      "label": "Captain General",
+      "note": "Juan was one of Cesare's three generals and managed his money."
+    },
+    {
+      "to": "Lucrezia Borgia",
+      "kind": "relative-of",
+      "label": "cousin"
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "relative-of",
+      "label": "uncle",
+      "note": "Pope Alexander VI made him the first Cardinal-nephew."
+    },
+    {
+      "to": "Octavian de Valois",
+      "kind": "ally-of",
+      "label": "fellow general"
+    },
+    {
+      "to": "Micheletto Corella",
+      "kind": "ally-of",
+      "label": "fellow general"
+    },
+    {
+      "to": "Caterina Sforza",
+      "kind": "enemy-of",
+      "label": "captive",
+      "note": "He held her captive during the siege of Monteriggioni."
+    },
+    {
+      "to": "Siege of Monteriggioni",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Luigi Torcelli",
+      "kind": "served-by",
+      "label": "captain of his guards",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of",
+      "label": "Assassin"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "killed-by",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Valencia",
+      "kind": "born-in"
+    },
+    {
+      "to": "Rome",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "antagonist",
+      "note": "First appearance, voiced by Harry Standjofski."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "supporting",
+      "note": "Novelization of the game."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (mobile game)",
+      "role": "antagonist",
+      "note": "Non-canon adaptation set in Florence."
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "His portrait in the Tiber Island hideout gives his name in the Catalan form, Joan Borgia. With Italian subtitles on, he introduces himself to the courtesan as Giovanni Borgia."
+    },
+    {
+      "kind": "development",
+      "text": "Some concept art shows Juan holding the Papal Staff. Nothing in the games has him owning it."
+    },
+    {
+      "kind": "history",
+      "text": "A portrait of 1483 shows the real Juan with black hair, facial hair and a slighter build than the games give him."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Juan Borgia the Elder",
+      "url": "https://assassinscreed.fandom.com/wiki/Juan_Borgia_the_Elder",
+      "site": "acwiki"
+    }
+  ]
+}

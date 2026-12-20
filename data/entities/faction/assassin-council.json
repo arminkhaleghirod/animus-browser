@@ -1,0 +1,444 @@
+{
+  "id": "assassin-council",
+  "type": "faction",
+  "wiki_title": "Assassin Council",
+  "name": "Assassin Council",
+  "aliases": [
+    "Council of the Brotherhood"
+  ],
+  "tagline": "Governing body that several Assassin branches kept, from Alamut to Victorian Cairo",
+  "summary": "An Assassin Council was the governing body that a branch of the Assassins adopted, usually under its Mentor. The practice began with the Hidden Ones of the Levant and later appears in Renaissance Italy, revolutionary Paris, Victorian London and Cairo. Councils judged recruits, chose leaders and approved the branch's major decisions.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 860,
+    "end": 1869,
+    "label": "From Alamut to the Industrial Revolution"
+  },
+  "facts": {
+    "kind": "government",
+    "parent": "Assassins",
+    "leaders": [
+      {
+        "who": "Rayhan"
+      },
+      {
+        "who": "Abbas Sofian",
+        "from": 1225
+      },
+      {
+        "who": "Mario Auditore",
+        "to": 1500
+      },
+      {
+        "who": "Ezio Auditore da Firenze",
+        "from": 1503,
+        "to": 1513
+      },
+      {
+        "who": "Honoré Gabriel Riqueti, comte de Mirabeau",
+        "to": 1791
+      },
+      {
+        "who": "Sophie Trenet",
+        "from": 1791
+      }
+    ],
+    "creed": "Oversee the Brotherhood, judge its members and approve its direction."
+  },
+  "sections": [
+    {
+      "heading": "Origins in the Levant",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "The Hidden Ones of the [[Levant]] wrote a Council into their founding statutes. It was to judge whether members were ready for missions, meet to discuss action against the [[Order of the Ancients]], and run the Brotherhood when no suitable [[Mentor]] could be appointed. A chapter's Mentor could dissolve it. When [[Hassan-i Sabbāh]] reformed the Hidden Ones and organized the [[Levantine Brotherhood of Assassins|Levantine Brotherhood]], these rules stayed.\n\nBy the 860s the Council at [[Alamut]] held the Mentor [[Rayhan]], the Eagle Master [[Fuladh Al Haami]] and the Master Assassin [[Roshan]], and it inducted recruits once their training was complete. ||@Assassin's Creed: Mirage: Roshan later left the Brotherhood and so the Council||. In a letter of 873 Rayhan told the Acolyte [[Hytham]] that the Council approved of [[Basim Ibn Ishaq]]'s plan to hunt the Order of the Ancients in [[England]]. ||@Assassin's Creed: Valhalla: Basim then tried to kill [[Eivor Varinsdottir]] and [[Sigurd Styrbjornsson]] in Norway and ended trapped in the Yggdrasil supercomputer, and Hytham reported this betrayal to Rayhan||. In 879 Fuladh, by then a Mentor in the Justanid region of Persia, prepared to host a council at the new fortress of Alamut, and Rayhan asked Hytham to attend and be promoted."
+    },
+    {
+      "heading": "Abbas and the Levantine Council",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "The next notable Council came nearly 140 years after Hassan reorganized the order in 1090. [[Altaïr Ibn-La'Ahad]] had left [[Masyaf]] to face the [[Mongol Empire]], and the interim Mentor [[Malik Al-Sayf]] sat in prison on a false murder charge. Under the statutes the Assassins convened a council, which Altaïr's rival [[Abbas Sofian]] headed.\n\nAbbas's council numbered ten, among them [[Farim]], whom Altaïr counted among the order's most weak-minded and scheming. When Altaïr returned in 1228 and reported that he had [[Assassination of Genghis Khan|assassinated]] [[Genghis Khan]], the statutes would normally have let him resume command and dissolve the council. Abbas had altered them so that the council could stay and Altaïr, declared too compromised to lead, could not. ||@Assassin's Creed: The Secret Crusade: Altaïr took back the order by killing Abbas in 1247 and chose not to keep the Council, though he kept several trusted advisers||. The Levantine Brotherhood's own history differs on the ending: there Abbas dissolves the council himself and rules as sole Mentor."
+    },
+    {
+      "heading": "The Italian Council",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood (novel)",
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "body": "In the Renaissance the [[Italian Brotherhood of Assassins|Italian Assassins]] had a Council of several notable Master Assassins, usually under the Mentor. It chose the branch's leader and ratified decisions about its direction.\n\nIn 1500 members including the leader [[Mario Auditore]] and [[Niccolò Machiavelli]] met at the [[Villa Auditore]] in [[Monteriggioni]] to hear [[Ezio Auditore da Firenze]] describe his clash with [[Rodrigo Borgia]] and the [[Vatican Vault]] beneath the [[Sistine Chapel]]. ||@Assassin's Creed: Brotherhood: After [[Cesare Borgia]]'s attack on Monteriggioni killed Mario, Ezio and Machiavelli were made joint chiefs of the Council||. The Council ratified Ezio as Mentor in 1503. During his tenure it included Machiavelli, [[Bartolomeo d'Alviano]], [[Rosa]], [[La Volpe]], [[Paola]] and [[Claudia Auditore da Firenze|Claudia Auditore]], each offering the Mentor aid, intelligence and advice. When Ezio stepped down in 1513 and named [[Lodovico Ariosto]] his successor, the Council ratified the choice."
+    },
+    {
+      "heading": "The French Council",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The French Council was active by the middle of the 18th century. It sent [[John de la Tour]] to the British colonies in America, where around 1746 he helped found the Colonial Brotherhood. ||@Assassin's Creed: Rogue: De la Tour died at the battle of Louisbourg, leaving the Colonial Assassins to the Mentor [[Achilles Davenport]]||. In 1748 [[Gaspar Velasquez]] and his associates in [[Spain]] drew up plans for a brig but could not build it under the threat of the [[British Rite of the Templar Order|British Templars]]. In 1749 the plans went to the French Council, which had the ship, the [[Aquila]], built in [[Brest]] and delivered to the Colonial Brotherhood.\n\nBy 1789 the Council was led by the Mentor [[Honoré Gabriel Riqueti, comte de Mirabeau|Mirabeau]] and met in the sanctuary beneath the [[Sainte-Chapelle]] in [[Paris]]. Its four other members were the Master Assassins [[Pierre Bellec]], [[Sophie Trenet]], [[Hervé Quemar]] and [[Guillaume Beylier]]. In July 1789 it inducted [[Arno Dorian]], and when the Revolution broke out it sought a peaceful settlement.\n\n||@Assassin's Creed: Unity: In 1791 Bellec poisoned Mirabeau for trying to make peace with the Templar [[Élise de la Serre]], whom her own Order had betrayed. Arno uncovered the crime and Bellec died in their fight, which left the Council two members short||. Sophie Trenet then chaired it. ||@Assassin's Creed: Unity: She led the Council in expelling Arno for killing targets without its consent in pursuit of a personal vendetta, though it did not punish him further, and it took him back years later||."
+    },
+    {
+      "heading": "British and Egyptian councils",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "body": "By 1868 the British Brotherhood was overseen by a Council that would not move against the Templars who controlled [[London]]. Its chosen course was patience, and the young Assassins [[Jacob Frye|Jacob]] and [[Evie Frye]] went to London against its orders to help [[Jayadeep Mir|Henry Green]], who led the city's remaining Assassins. In 1869 the Egyptian Brotherhood was led by a Council in [[Cairo]] whose members included [[Mustafa Hussein]] and the French Assassin [[Amira Benyamina]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 873,
+      "label": "873",
+      "text": "Rayhan writes to the Acolyte Hytham that the Alamut Council approves of Basim's hunt for the Order of the Ancients in England.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Alamut",
+      "refs": [
+        "Rayhan",
+        "Hytham",
+        "Basim Ibn Ishaq"
+      ]
+    },
+    {
+      "year": 879,
+      "label": "879",
+      "text": "Fuladh Al Haami, a Mentor in Persia, prepares to host a council at the newly built fortress of Alamut and Rayhan invites Hytham to attend.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Alamut",
+      "refs": [
+        "Fuladh Al Haami",
+        "Rayhan",
+        "Hytham"
+      ]
+    },
+    {
+      "year": 1090,
+      "label": "1090",
+      "text": "Hassan-i Sabbāh formally reorganizes the Hidden Ones as the Levantine Brotherhood and keeps the older rules on Councils.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "refs": [
+        "Hassan-i Sabbāh",
+        "Levantine Brotherhood of Assassins"
+      ]
+    },
+    {
+      "year": 1228,
+      "label": "1228",
+      "text": "Altaïr returns to Masyaf and meets Abbas Sofian's ten-man council, which has rewritten the statutes to stay in power.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Abbas Sofian"
+      ]
+    },
+    {
+      "year": 1247,
+      "label": "1247",
+      "text": "Altaïr kills Abbas, retakes the Levantine Brotherhood and does not continue the Council. Another account has Abbas dissolve it earlier.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Abbas Sofian"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade",
+      "certainty": "disputed"
+    },
+    {
+      "year": 1500,
+      "label": "1500",
+      "text": "Mario Auditore, Niccolò Machiavelli and other Council members meet at the Villa Auditore to hear Ezio's account of the Vatican Vault.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Mario Auditore",
+        "Niccolò Machiavelli",
+        "Ezio Auditore da Firenze",
+        "Vatican Vault"
+      ]
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "The Italian Council ratifies Ezio Auditore's rise to Mentor.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1513,
+      "label": "1513",
+      "text": "Ezio steps down as Mentor and names Lodovico Ariosto his successor, and the Council ratifies the choice.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Lodovico Ariosto"
+      ]
+    },
+    {
+      "year": 1746,
+      "circa": true,
+      "label": "c. 1746",
+      "text": "John de la Tour, sent by the French Council, helps establish the Colonial Brotherhood in America.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "John de la Tour",
+        "American Brotherhood of Assassins"
+      ]
+    },
+    {
+      "year": 1749,
+      "label": "1749",
+      "text": "Plans for a new brig reach the French Council, which has the Aquila built at Brest and delivered to the Colonial Brotherhood.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Brest",
+      "refs": [
+        "Aquila",
+        "Gaspar Velasquez"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 7,
+      "label": "July 1789",
+      "text": "The French Council inducts Arno Dorian into the Brotherhood.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Arno Dorian",
+        "Sainte-Chapelle"
+      ]
+    },
+    {
+      "year": 1791,
+      "label": "1791",
+      "text": "Council member Pierre Bellec poisons the Mentor Mirabeau for seeking peace with Élise de la Serre, and dies fighting Arno.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Pierre Bellec",
+        "Honoré Gabriel Riqueti, comte de Mirabeau",
+        "Élise de la Serre",
+        "Arno Dorian"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "The British Council, unwilling to challenge the Templars in London, is defied by Jacob and Evie Frye.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye",
+        "Jayadeep Mir"
+      ]
+    },
+    {
+      "year": 1869,
+      "label": "1869",
+      "text": "A Council in Cairo, including Mustafa Hussein and Amira Benyamina, leads the Egyptian Brotherhood.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "Mustafa Hussein",
+        "Amira Benyamina"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassins",
+      "kind": "part-of",
+      "label": "Assassin Brotherhood",
+      "note": "Several regional branches adopted a Council as their governing body."
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "part-of",
+      "label": "Levantine branch",
+      "note": "The practice began with the Hidden Ones of the Levant."
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "part-of",
+      "label": "Italian branch",
+      "note": "Led by the Mentor with several local Master Assassins."
+    },
+    {
+      "to": "Parisian Brotherhood of Assassins",
+      "kind": "part-of",
+      "label": "French branch"
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "part-of",
+      "label": "British branch"
+    },
+    {
+      "to": "Egyptian Brotherhood of Assassins",
+      "kind": "part-of",
+      "label": "Egyptian branch"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of",
+      "label": "Council's long-time target",
+      "note": "The Levantine Council's statutes made action against the Order one of its duties."
+    },
+    {
+      "to": "Rayhan",
+      "kind": "commanded-by",
+      "label": "Mentor at Alamut"
+    },
+    {
+      "to": "Abbas Sofian",
+      "kind": "commanded-by",
+      "label": "head of the Levantine Council"
+    },
+    {
+      "to": "Mario Auditore",
+      "kind": "commanded-by",
+      "label": "Italian leader"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "commanded-by",
+      "label": "Mentor and chief of the Italian Council"
+    },
+    {
+      "to": "Niccolò Machiavelli",
+      "kind": "served-by",
+      "label": "Italian councillor",
+      "note": "Joint chief with Ezio after the attack on Monteriggioni."
+    },
+    {
+      "to": "Honoré Gabriel Riqueti, comte de Mirabeau",
+      "kind": "commanded-by",
+      "label": "Mentor of the French Council"
+    },
+    {
+      "to": "Sophie Trenet",
+      "kind": "commanded-by",
+      "label": "chair of the French Council after 1791"
+    },
+    {
+      "to": "Pierre Bellec",
+      "kind": "served-by",
+      "label": "French councillor"
+    },
+    {
+      "to": "Roshan",
+      "kind": "served-by",
+      "label": "Alamut councillor"
+    },
+    {
+      "to": "Fuladh Al Haami",
+      "kind": "served-by",
+      "label": "Alamut councillor"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major",
+      "note": "First appearance: the Italian Council."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "major",
+      "note": "Describes the Italian Council's duties and its chiefs."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "major",
+      "note": "Abbas Sofian's council and the statutes behind it."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "The French Council sends de la Tour and builds the Aquila."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "major",
+      "note": "The French Council inducts and later expels Arno."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned",
+      "note": "Rayhan's letters to Hytham."
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Highlands Children",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "minor",
+      "note": "The Egyptian Council in Cairo."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "major",
+      "note": "The Alamut Council at Basim's initiation."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Assassin Council",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin_Council",
+      "site": "acwiki"
+    }
+  ]
+}

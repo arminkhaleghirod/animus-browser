@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-syndicate",
+  "title": "Assassin's Creed: Syndicate",
+  "batch": 1,
+  "of": 15,
+  "group": "chain 1 of 10",
+  "output": "research/digests/assassin-s-creed-syndicate/01.md",
+  "pages": [
+    {
+      "title": "Overdose",
+      "slug": "overdose",
+      "path": "research/cache/acwiki/text/ov/overdose.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob FryeCrawford Starrick",
+      "length": 12181
+    },
+    {
+      "title": "A Room with a View",
+      "slug": "a-room-with-a-view",
+      "path": "research/cache/acwiki/text/a-/a-room-with-a-view.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 7641
+    },
+    {
+      "title": "Friendly Competition",
+      "slug": "friendly-competition",
+      "path": "research/cache/acwiki/text/fr/friendly-competition.wiki",
+      "date": "August 1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 6011
+    },
+    {
+      "title": "Breaking News",
+      "slug": "breaking-news",
+      "path": "research/cache/acwiki/text/br/breaking-news.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye/Evie Frye",
+      "length": 10998
+    },
+    {
+      "title": "The Lady with the Lamp",
+      "slug": "the-lady-with-the-lamp",
+      "path": "research/cache/acwiki/text/th/the-lady-with-the-lamp.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 5113
+    },
+    {
+      "title": "Research and Development",
+      "slug": "research-and-development",
+      "path": "research/cache/acwiki/text/re/research-and-development.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 4782
+    },
+    {
+      "title": "Survival of the Fittest",
+      "slug": "survival-of-the-fittest",
+      "path": "research/cache/acwiki/text/su/survival-of-the-fittest.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 5663
+    }
+  ]
+}

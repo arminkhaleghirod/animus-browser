@@ -1,0 +1,294 @@
+{
+  "id": "francesco-de-pazzi",
+  "type": "character",
+  "wiki_title": "Francesco de' Pazzi",
+  "name": "Francesco de' Pazzi",
+  "aliases": [],
+  "tagline": "Florentine banker of the House of Pazzi and a leader of the 1478 plot against the Medici",
+  "summary": "Francesco de' Pazzi was born in Florence in 1444 into the banking family of the Pazzi. A member of the Roman Rite of the Templar Order, he resented the rise of the Medici and plotted with Rodrigo Borgia to destroy them. He is the antagonist of *Assassin's Creed II*, where Ezio Auditore da Firenze hunts him.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1444,
+    "end": 1478,
+    "label": "Renaissance Florence"
+  },
+  "facts": {
+    "born": {
+      "year": 1444,
+      "month": 1,
+      "day": 28,
+      "label": "28 January 1444",
+      "place": "Florence"
+    },
+    "died": {
+      "year": 1478,
+      "month": 4,
+      "day": 26,
+      "label": "26 April 1478",
+      "place": "Florence",
+      "cause": "assassinated",
+      "killer": "Ezio Auditore da Firenze"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Florentine",
+    "occupations": [
+      "banker",
+      "nobleman",
+      "Templar"
+    ],
+    "affiliations": [
+      {
+        "group": "House of Pazzi"
+      },
+      {
+        "group": "Roman Rite of the Templar Order"
+      }
+    ],
+    "historical": true,
+    "voice": "Andreas Apergis",
+    "first_appearance": "Assassin's Creed II"
+  },
+  "sections": [
+    {
+      "heading": "A banker's grudge",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "Francesco was raised in [[Florence]] as a noble of the [[House of Pazzi]], taught to despise the middle class and anyone who climbed above their station, the [[House of Medici|Medici]] above all. He watched the Medici bank overtake his own and his family's influence in the city's government fade. [[Rodrigo Borgia]], Grand Master of the Templars, offered him a way out that suited them both: kill the Medici. Francesco agreed.\n\nHe was the nephew of [[Jacopo de' Pazzi]], and the father of [[Vieri de' Pazzi|Vieri]] and [[Viola de' Pazzi]]. A letter from [[Giovanni Giocondo|Fra Giocondo]] says Vieri acted brashly and rigged contests in his own favour to win his father's notice, which suggests Francesco paid him little attention. Francesco was proud and violent, and ran when cornered.\n\nIn December 1476 [[Giovanni Auditore da Firenze]] arrested him over the murder of [[Galeazzo Maria Sforza]], Duke of Milan. ||Giovanni was betrayed by the Templar ally [[Uberto Alberti]], who had Giovanni and his sons [[Federico Auditore da Firenze|Federico]] and [[Petruccio Auditore da Firenze|Petruccio]] executed for treason. With the evidence gone, Francesco was cleared.||"
+    },
+    {
+      "heading": "The Pazzi conspiracy",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "In 1478 Francesco, Jacopo and Vieri met Rodrigo Borgia at the southern gate of [[San Gimignano]] to plan the overthrow of the Medici and the installation of the Templars as Florence's government. Francesco was to organise the Templar forces in the city and send word when the time came. Vieri stayed behind in Florence. [[Mario Auditore]] learned of it and told [[Ezio Auditore da Firenze|Ezio]]. ||Mario led his mercenaries into the city while Ezio found and assassinated Vieri.||\n\nLater that year the conspirators met again in the catacombs beneath [[Basilica di Santa Maria Novella|Santa Maria Novella]]: Francesco, Jacopo, Rodrigo, [[Bernardo Baroncelli]] and [[Stefano da Bagnone]]. Francesco assured Rodrigo that the Medici were too arrogant and too stupid to notice, and Rodrigo left for [[Rome]].\n\nThe next morning, at high mass in the Duomo, ||Francesco and Bernardo stabbed [[Giuliano de' Medici]] to death, Francesco continuing to strike the corpse.|| Stefano wounded [[Lorenzo de' Medici]], but Ezio fought Francesco's men off, and Francesco fled while Ezio took Lorenzo to the [[Palazzo Auditore]]. Francesco then led a battalion behind the [[Palazzo della Signoria]]. He ordered his men to kill Ezio, who crossed the rooftops and cut through the guards. Francesco leapt from the ramparts into a hay cart and ran through the streets, calling for help. ||Ezio caught and assassinated him, and Francesco's last words were that the plot had failed. Medici supporters hung his body from the Palazzo della Signoria, and the sight sent Jacopo fleeing the city.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1444,
+      "month": 1,
+      "day": 28,
+      "label": "28 January 1444",
+      "text": "Born in Florence.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence"
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "label": "December 1476",
+      "text": "Arrested by Giovanni Auditore for his part in the murder of Galeazzo Maria Sforza. ||Giovanni is betrayed by Uberto Alberti and executed, and Francesco is cleared.||",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Giovanni Auditore da Firenze",
+        "Galeazzo Maria Sforza",
+        "Uberto Alberti"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Meets Jacopo, Vieri and Rodrigo Borgia at the southern gate of San Gimignano to plan the overthrow of the Medici.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "San Gimignano",
+      "refs": [
+        "Jacopo de' Pazzi",
+        "Vieri de' Pazzi",
+        "Rodrigo Borgia"
+      ]
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Meets Jacopo, Rodrigo, Bernardo Baroncelli and Stefano da Bagnone in the catacombs under Santa Maria Novella to finalise the plan.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Bernardo Baroncelli",
+        "Stefano da Bagnone",
+        "Basilica di Santa Maria Novella"
+      ]
+    },
+    {
+      "year": 1478,
+      "month": 4,
+      "day": 26,
+      "label": "26 April 1478",
+      "text": "||Killed by Ezio Auditore in Florence after the failed attack on the Medici.||",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Pazzi conspiracy"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "relations": [
+    {
+      "to": "House of Pazzi",
+      "kind": "member-of",
+      "label": "Pazzi noble"
+    },
+    {
+      "to": "Roman Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Templar"
+    },
+    {
+      "to": "Jacopo de' Pazzi",
+      "kind": "relative-of",
+      "label": "uncle"
+    },
+    {
+      "to": "Vieri de' Pazzi",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Viola de' Pazzi",
+      "kind": "parent-of",
+      "label": "daughter"
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "note": "Rodrigo offered him the plan to kill the Medici."
+    },
+    {
+      "to": "Bernardo Baroncelli",
+      "kind": "ally-of",
+      "label": "fellow conspirator"
+    },
+    {
+      "to": "Stefano da Bagnone",
+      "kind": "ally-of",
+      "label": "fellow conspirator"
+    },
+    {
+      "to": "Uberto Alberti",
+      "kind": "ally-of",
+      "label": "secret Templar ally",
+      "note": "Uberto's betrayal of Giovanni cleared Francesco of the charges.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Lorenzo de' Medici",
+      "kind": "enemy-of",
+      "note": "He despised Lorenzo's rise and wanted the whole Medici family dead."
+    },
+    {
+      "to": "Giovanni Auditore da Firenze",
+      "kind": "enemy-of",
+      "note": "Giovanni arrested him in 1476."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Pazzi conspiracy",
+      "kind": "participated-in",
+      "label": "conspirator"
+    },
+    {
+      "to": "Florence",
+      "kind": "born-in"
+    },
+    {
+      "to": "Giuliano de' Medici",
+      "kind": "killed",
+      "label": "victim",
+      "note": "He and Bernardo Baroncelli stabbed Giuliano at the Duomo.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Florence",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "antagonist",
+      "note": "Assassination target of Ezio."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "antagonist",
+      "note": "Novel adaptation of the second game."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned",
+      "note": "||@Assassin's Creed: Revelations: Ezio sings of his death and Vieri's in The Prince's Banquet.||"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "Vieri's birth date makes Francesco fifteen when his son was born. The novelization calls him twenty years older than Ezio."
+    },
+    {
+      "kind": "history",
+      "text": "Historically Francesco was reputed to have stabbed himself in the thigh by accident while ||@Assassin's Creed II: killing Giuliano de' Medici|| in a frenzy. The game omits this, but the novel adaptation *Assassin's Creed: Renaissance* includes it."
+    },
+    {
+      "kind": "continuity",
+      "text": "His leap into a haystack is the first Leap of Faith by a Templar in the series."
+    },
+    {
+      "kind": "continuity",
+      "text": "Ezio sings about ||@Assassin's Creed: Revelations: the deaths of Francesco and Vieri|| while disguised as a minstrel in *Assassin's Creed: Revelations*."
+    },
+    {
+      "kind": "continuity",
+      "text": "In the mobile adaptation of *Assassin's Creed II* he captures Lorenzo at a ball, and ||@Assassin's Creed II (mobile game): Ezio kills him from the crowd|| after rescuing Lorenzo.",
+      "certainty": "non-canon"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Francesco de' Pazzi",
+      "url": "https://assassinscreed.fandom.com/wiki/Francesco_de'_Pazzi",
+      "site": "acwiki"
+    }
+  ]
+}

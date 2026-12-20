@@ -1,0 +1,115 @@
+{
+  "game": "assassin-s-creed-revelations",
+  "title": "Assassin's Creed: Revelations",
+  "setting": {
+    "start": 1190,
+    "end": 1512,
+    "places": "Masyaf (Syria), Constantinople and Cappadocia (Ottoman Turkey), with present-day New York in the Animus"
+  },
+  "characters": [
+    { "title": "Ezio Auditore da Firenze", "tier": "S", "role": "protagonist", "why": "Playable lead; aged Ezio reliving his final memories in Constantinople" },
+    { "title": "Altaïr Ibn-La'Ahad", "tier": "S", "role": "protagonist", "why": "Playable through his memories; the Masyaf library and Apple story" },
+    { "title": "Desmond Miles", "tier": "S", "role": "protagonist", "why": "Frame protagonist; the Synch Nexus and Grand Temple turn on him" },
+    { "title": "Shaun Hastings", "tier": "A", "role": "supporting", "why": "Present-day Abstergo team member supporting Desmond" },
+    { "title": "Rebecca Crane", "tier": "A", "role": "supporting", "why": "Present-day team member monitoring Desmond's Animus coma" },
+    { "title": "Clay Kaczmarek", "tier": "A", "role": "supporting", "why": "Virtual Black Room construct guiding Desmond; sacrifices himself" },
+    { "title": "William Miles", "tier": "A", "role": "supporting", "why": "Desmond's father; re-places him in the Animus" },
+    { "title": "Jupiter", "tier": "A", "role": "major", "why": "Isu voice in the Synch Nexus revealing the Great Catastrophe" },
+    { "title": "Al Mualim", "tier": "A", "role": "major", "why": "Altaïr's mentor whose pyre and fall drive the memories" },
+    { "title": "Abbas Sofian", "tier": "A", "role": "antagonist", "why": "Usurps Masyaf command and rebels against Altaïr" },
+    { "title": "Darim Ibn-La'Ahad", "tier": "A", "role": "supporting", "why": "Altaïr's son; central to his exile and final farewell" },
+    { "title": "Yusuf Tazim", "tier": "A", "role": "supporting", "why": "Constantinople guild leader; Ezio's ally, later murdered" },
+    { "title": "Sofia Sartor", "tier": "A", "role": "supporting", "why": "Book shop owner; Ezio's love interest and hostage" },
+    { "title": "Suleiman I", "tier": "A", "role": "supporting", "why": "Ottoman prince allied with Ezio against Ahmet" },
+    { "title": "Ahmet", "tier": "A", "role": "antagonist", "why": "Ottoman prince and Byzantine Templar leader" },
+    { "title": "Manuel Palaiologos", "tier": "A", "role": "antagonist", "why": "Byzantine heir plotting with the Templars; killed by Ezio" },
+    { "title": "Selim I", "tier": "A", "role": "antagonist", "why": "Ottoman sultan who murders Ahmet and threatens Ezio" },
+    { "title": "Maria Thorpe", "tier": "B", "role": "supporting", "why": "Altaïr's wife; dies in his rage over the Apple" },
+    { "title": "Leandros", "tier": "B", "role": "antagonist", "why": "Templar captain who captures Ezio at Masyaf" },
+    { "title": "Tarik Barleti", "tier": "B", "role": "antagonist", "why": "Janissary captain and assassination target; sends Ezio onward" },
+    { "title": "Sef Ibn-La'Ahad", "tier": "B", "role": "supporting", "why": "Altaïr's murdered son; a key 1228 memory" },
+    { "title": "Genghis Khan", "tier": "B", "role": "antagonist", "why": "Mongol ruler whose army Altaïr defeats in 1228" },
+    { "title": "Haras", "tier": "B", "role": "antagonist", "why": "Traitor Assassin whose 1190 attack Altaïr repels" },
+    { "title": "Shahkulu", "tier": "B", "role": "antagonist", "why": "Palaiologos partner holding Dilara in Derinkuyu" },
+    { "title": "Dilara", "tier": "B", "role": "supporting", "why": "Tarik's informant who aids Ezio in Cappadocia" },
+    { "title": "Piri Reis", "tier": "B", "role": "supporting", "why": "Navigator who joins Ezio and helps break the Great Chain" },
+    { "title": "Niccolò Polo", "tier": "B", "role": "supporting", "why": "Receives Altaïr's Codex and guild support in Constantinople" },
+    { "title": "Maffeo Polo", "tier": "B", "role": "supporting", "why": "Co-recipient of Altaïr's parting gift and Constantinople guild" },
+    { "title": "Minerva", "tier": "B", "role": "supporting", "why": "Isu voice in the Synch Nexus charging Desmond" },
+    { "title": "Juno", "tier": "B", "role": "supporting", "why": "Isu voice in the Synch Nexus charging Desmond" },
+    { "title": "Warren Vidic", "tier": "B", "role": "antagonist", "why": "Abstergo figure running the multiplayer training arc" },
+    { "title": "Laetitia England", "tier": "B", "role": "supporting", "why": "Abstergo agent in the multiplayer story arc" },
+    { "title": "Daniel Cross", "tier": "B", "role": "supporting", "why": "Abstergo agent who implants Berg with a tracker" },
+    { "title": "Juhani Otso Berg", "tier": "B", "role": "supporting", "why": "Multiplayer recruit whose arc sends agents after William Miles" }
+  ],
+  "locations": [
+    { "title": "Constantinople", "tier": "A", "why": "Main Ottoman-Byzantine setting of Ezio's guild and Templar war" },
+    { "title": "Masyaf", "tier": "A", "why": "Altaïr's fortress and the library Ezio enters" },
+    { "title": "Library of Altaïr Ibn-La'Ahad", "tier": "A", "why": "Hidden library behind the five Masyaf keys" },
+    { "title": "Derinkuyu", "tier": "A", "why": "Underground Cappadocian city where the story's Ottoman plot unfolds" },
+    { "title": "Cappadocia", "tier": "A", "why": "Region of Derinkuyu and Ezio's Cappadocia arc" },
+    { "title": "Grand Temple", "tier": "A", "why": "Isu temple in New York revealed through the Synch Nexus" },
+    { "title": "New York City", "tier": "A", "why": "Present-day Desmond storyline and Abstergo base city" },
+    { "title": "Topkapı Palace", "tier": "B", "why": "Ottoman palace where the first key was hidden" },
+    { "title": "Galata Tower", "tier": "B", "why": "Site of Ezio's confrontation with Ahmet" },
+    { "title": "Harbor of Theodosius", "tier": "B", "why": "Where Ezio storms Ahmet's Templar men after Yusuf's death" },
+    { "title": "Yerebatan Cistern", "tier": "B", "why": "Hiding place of the first Masyaf key" },
+    { "title": "Atlas Village", "tier": "B", "why": "Where Ezio finally kills Leandros after a long chase" },
+    { "title": "Book shop", "tier": "B", "why": "Sofia's book shop, former Polo trading post" },
+    { "title": "The Farm", "tier": "B", "why": "Desmond's childhood community in his recollection" },
+    { "title": "Bad Weather", "tier": "B", "why": "New York bar where Desmond worked before capture" },
+    { "title": "Great Chain", "tier": "B", "why": "Constantinople harbor chain Ezio destroys" },
+    { "title": "Rhodes", "tier": "B", "why": "Apprentice-posting city in the Mediterranean campaign" },
+    { "title": "Animus Project laboratory", "tier": "B", "why": "Abstergo lab housing the Animus in the present day" },
+    { "title": "Hippodrome of Constantinople", "tier": "B", "why": "Constantinople arena in the Ottoman-Byzantine conflict" }
+  ],
+  "factions": [
+    { "title": "Assassins", "tier": "A", "why": "Core order whose creed and mentors drive the memories" },
+    { "title": "Knights Templar", "tier": "A", "why": "Opposing order hunting Ezio and holding the keys" },
+    { "title": "Ottoman Empire", "tier": "A", "why": "Sultan's court and Janissaries shape Constantinople's politics" },
+    { "title": "Byzantine Empire", "tier": "A", "why": "Remnant empire whose heir and Templars plot against Ezio" },
+    { "title": "Levantine Brotherhood of Assassins", "tier": "B", "why": "Altaïr's Assassin brotherhood in Masyaf" },
+    { "title": "Janissary", "tier": "B", "why": "Ottoman soldiers serving Tarik and Selim" },
+    { "title": "Mongol Empire", "tier": "B", "why": "Invaders threatening Masyaf and Altaïr's exile" },
+    { "title": "Animi Training Program", "tier": "B", "why": "Abstergo program framing the multiplayer arc" },
+    { "title": "Byzantine Rite of the Templar Order", "tier": "B", "why": "Templar branch backing Ahmet and Manuel" },
+    { "title": "Inner Sanctum of the Templar Order", "tier": "B", "why": "Templar inner circle Berg is admitted to" }
+  ],
+  "artifacts": [
+    { "title": "Apple of Eden 2", "tier": "A", "why": "Masyaf Apple of Eden used in Altaïr's and Ezio's memories" },
+    { "title": "Masyaf Key", "tier": "A", "why": "Five keys that unlock the Masyaf library" },
+    { "title": "Synch Nexus", "tier": "A", "why": "Digital space where Desmond finally awakes" },
+    { "title": "Apples of Eden", "tier": "B", "why": "The Apples whose power drives Altaïr's downfall" }
+  ],
+  "events": [
+    { "title": "Great Catastrophe", "tier": "A", "why": "Isu-era calamity the temples tried to avert" },
+    { "title": "Destruction of the Great Chain", "tier": "A", "why": "Ezio's breach of Constantinople's harbor defence" },
+    { "title": "Animus Project", "tier": "B", "why": "Abstergo program whose scheduled deletion ends the Animus Island" },
+    { "title": "Fight for the Masyaf Keys", "tier": "B", "why": "Search for the five keys across the Ottoman world" },
+    { "title": "Assault on Masyaf", "tier": "B", "why": "Attack on the fortress that threatens Altaïr's library" },
+    { "title": "Fall of Masyaf", "tier": "B", "why": "Collapse of Altaïr's fortress after his final exile" }
+  ],
+  "concepts": [
+    { "title": "Altaïr Ibn-La'Ahad's Codex", "tier": "A", "why": "Altaïr's Codex passed to the Polo brothers" },
+    { "title": "The Secret Crusade", "tier": "A", "why": "The book that points Ezio to the Masyaf keys" },
+    { "title": "Initiation into the Assassin Order", "tier": "B", "why": "Assassin initiation Ezio goes through in Constantinople" },
+    { "title": "Abstergo Files", "tier": "B", "why": "Abstergo records underpinning the present-day Animus storyline" }
+  ],
+  "modern_day": {
+    "extent": "moderate",
+    "playable": true,
+    "lead": "Desmond Miles",
+    "characters": ["Desmond Miles", "Clay Kaczmarek", "Shaun Hastings", "Rebecca Crane", "William Miles"],
+    "note": "Desmond is played in the Animus Island's first-person puzzle sections between Ezio's memories. He reaches the Grand Temple in New York at the end."
+  },
+  "expansions": [
+    { "title": "The Lost Archive", "story": true, "why": "Single-player expansion following Clay in the Black Room" }
+  ],
+  "threads": [
+    { "idea": "Altaïr's Codex passes from Altaïr to the Polo brothers, linking the Masyaf story to Venetian and Mongol-era figures.", "titles": ["Altaïr Ibn-La'Ahad's Codex", "Niccolò Polo", "Maffeo Polo", "Altaïr Ibn-La'Ahad"] },
+    { "idea": "The Apple of Eden used by Altaïr at Masyaf ties the Ezio memories to the Apple lore carried across the series.", "titles": ["Apple of Eden 2", "Apples of Eden", "Synch Nexus"] },
+    { "idea": "Desmond's ancestral memory chain runs from Altaïr through Ezio to Desmond, the bloodline that carries the series' present-day arc.", "titles": ["Altaïr Ibn-La'Ahad", "Ezio Auditore da Firenze", "Desmond Miles"] },
+    { "idea": "The Great Catastrophe and Grand Temple revealed by Jupiter connect this game's Isu plot to the wider Isu history.", "titles": ["Great Catastrophe", "Jupiter", "Grand Temple"] },
+    { "idea": "The Animi Training Program and Abstergo's multiplayer arc carry Vidic, Berg and Cross's Abstergo storyline forward.", "titles": ["Animi Training Program", "Warren Vidic", "Juhani Otso Berg", "Daniel Cross"] }
+  ]
+}

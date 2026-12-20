@@ -1,0 +1,175 @@
+{
+  "id": "louis-mills",
+  "type": "character",
+  "wiki_title": "Louis Mills",
+  "name": "Louis Mills",
+  "aliases": [],
+  "tagline": "Brighton-born sailor aboard the Providence in 1754",
+  "summary": "Louis Mills was a sailor from Brighton, the son of a sailor, who joined the crew of the merchant ship *Providence* in 1752. He had a reputation as a reliable, level-headed hand. He appears in *Assassin's Creed III* and is named in *Assassin's Creed: Syndicate*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1752,
+    "end": 1754,
+    "label": "Colonial era voyage"
+  },
+  "facts": {
+    "died": {
+      "year": 1754,
+      "month": 5,
+      "day": 21,
+      "label": "21 May 1754",
+      "place": "Atlantic Ocean",
+      "cause": "killed in a sword duel",
+      "killer": "Haytham Kenway"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "English",
+    "occupations": [
+      "sailor"
+    ],
+    "affiliations": [
+      {
+        "group": "British Brotherhood of Assassins"
+      },
+      {
+        "group": "Providence",
+        "role": "crewman",
+        "from": 1752,
+        "to": 1754
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed III"
+  },
+  "sections": [
+    {
+      "heading": "A sailor's son",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Mills was born in Brighton, on the south-east coast of England, to a sailor, and was helping on boats by the age of ten. His first voyage was aboard the *Windward*, from [[London]] to [[Boston]]. He kept to merchant ships afterwards and built a name as a dependable, level-headed seaman. In 1752 he joined the crew of the *[[Providence]]*."
+    },
+    {
+      "heading": "The voyage of 1754",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "On the second day out, Mills stood on the upper deck with crewmates [[Hector Graves]] and Mr. Quill. [[Haytham Kenway]] had come on deck and tried, unsuccessfully, to stop a fight. When [[Samuel Smythe]] arrived, Mills passed it off as sport.\n\nOn the twenty-eighth day he was drinking below deck near the crew's festivities and talked briefly with Haytham, mostly about the two crewmates. He said the crew disliked the captain for his cost-cutting and that he was trying to hold off a mutiny. That night ||@Assassin's Creed III: Mills threw painted cargo overboard unseen||. ||@Assassin's Creed III: He was a member of the [[British Brotherhood of Assassins]] who had been assigned to follow Haytham after he killed [[Miko]] and took his [[Grand Temple Key|amulet]] in the [[Theatre Royal|Royal Opera House]] at Covent Garden, and the paint marked a trail for the *[[Aquila]]* to follow.||\n\nOn the thirty-third day the *Providence* was attacked and Haytham was sent below. ||@Assassin's Creed III: Mills met him there, admitted his allegiance and promised honorable treatment if Haytham surrendered. Haytham asked for a sword instead, Mills gave him one, and Haytham, the more experienced fighter, killed him in the duel on 21 May 1754.||\n\n||@Assassin's Creed: Syndicate: In 2015 the Templar [[Isabelle Ardant]] kept Mills' name on a list of known British Assassins, which [[Rebecca Crane]] and [[Shaun Hastings]] saw when they broke into her office to plant a bug.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1752,
+      "label": "1752",
+      "text": "Joins the crew of the Providence.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 1754,
+      "label": "Second day of the voyage, 1754",
+      "text": "On the Providence's upper deck, Mills tells Samuel Smythe that a brawl on deck is only sport.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Samuel Smythe",
+        "Hector Graves",
+        "Haytham Kenway"
+      ]
+    },
+    {
+      "year": 1754,
+      "label": "Twenty-eighth day of the voyage, 1754",
+      "text": "Talks with Haytham below deck about the crew's dislike of the captain, then throws painted cargo overboard unseen.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Haytham Kenway"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1754,
+      "month": 5,
+      "day": 21,
+      "label": "21 May 1754",
+      "text": "Mills duels Haytham below deck and is killed.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Atlantic Ocean",
+      "refs": [
+        "Haytham Kenway"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 2015,
+      "label": "2015",
+      "text": "Isabelle Ardant lists Mills among known British Assassins.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Isabelle Ardant"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Haytham Kenway",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "Assassin in secret",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Providence",
+      "kind": "part-of",
+      "label": "ship's crew"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "Crewman Haytham talks with aboard the Providence, ||secretly an Assassin sent to follow him||."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned",
+      "note": "Named on a list of known British Assassins in 2015."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The database entry says Mills began to doubt a sailor's life in 1755, a year after the date on which he was killed.",
+      "kind": "continuity",
+      "certainty": "disputed"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Louis Mills",
+      "url": "https://assassinscreed.fandom.com/wiki/Louis_Mills",
+      "site": "acwiki"
+    }
+  ]
+}

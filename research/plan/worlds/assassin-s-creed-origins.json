@@ -1,0 +1,119 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "setting": {
+    "start": -49,
+    "end": -43,
+    "places": "Egypt (Siwa, Alexandria, Memphis, Giza, Sais, Letopolis) with Cyrene in Libya, and Rome"
+  },
+  "characters": [
+    { "title": "Bayek", "tier": "S", "role": "protagonist", "why": "Siwa Medjay who avenges his son and founds the Hidden Ones." },
+    { "title": "Amunet", "tier": "S", "role": "protagonist", "why": "Bayek's wife Aya, who later founds the Roman Hidden Ones." },
+    { "title": "Layla Hassan", "tier": "S", "role": "protagonist", "why": "Present-day Abstergo researcher whose Animus frames the story." },
+    { "title": "Khemu", "tier": "A", "role": "supporting", "why": "Bayek's son, whose death in 49 BCE starts the revenge." },
+    { "title": "Cleopatra", "tier": "A", "role": "major", "why": "Deposed queen who allies with Bayek, then turns to Caesar." },
+    { "title": "Ptolemy XIII", "tier": "A", "role": "antagonist", "why": "Pharaoh manipulated by the Order; dies fleeing crocodiles." },
+    { "title": "Gaius Julius Caesar", "tier": "A", "role": "major", "why": "Roman general who backs Cleopatra and brings Rome into Egypt." },
+    { "title": "Flavius Metellus", "tier": "A", "role": "antagonist", "why": "Caesar's lieutenant and the Order's leader in Egypt, the Lion." },
+    { "title": "Lucius Septimius", "tier": "A", "role": "antagonist", "why": "The Jackal, Ptolemy's guard who hunts Order artifacts." },
+    { "title": "Apollodorus", "tier": "A", "role": "supporting", "why": "Informant who guides Bayek and dies warning of the Order." },
+    { "title": "Eudoros", "tier": "A", "role": "antagonist", "why": "Royal scribe who is the Snake, the first Order target." },
+    { "title": "Taharqa", "tier": "A", "role": "antagonist", "why": "The Scarab, who poisons Bayek during a dinner invitation." },
+    { "title": "Berenike", "tier": "A", "role": "antagonist", "why": "The Crocodile, behind the arena gladiators and Shadya's death." },
+    { "title": "Pothinus", "tier": "A", "role": "antagonist", "why": "The Scorpion, a royal guard leader killed by Bayek." },
+    { "title": "William Miles", "tier": "A", "role": "supporting", "why": "Assassin mentor who recruits Layla in the present day." },
+    { "title": "Deanna Geary", "tier": "A", "role": "supporting", "why": "Layla's present-day colleague, apparently shot by Abstergo." },
+    { "title": "Hepzefa", "tier": "A", "role": "supporting", "why": "Bayek's friend in Siwa, killed by Metellus and Septimius." },
+    { "title": "Rudjek", "tier": "B", "role": "antagonist", "why": "The Heron, first target, killed inside the Bent Pyramid." },
+    { "title": "Medunamun", "tier": "B", "role": "antagonist", "why": "The Ibis, a Siwa priest who tortured villagers for the vault." },
+    { "title": "Hypatos (bodyguard)", "tier": "B", "role": "supporting", "why": "Rudjek's bodyguard who ambushes Bayek at Siwa." },
+    { "title": "Khaliset", "tier": "B", "role": "antagonist", "why": "The Hyena, abducting people for silica experiments." },
+    { "title": "Hetepi", "tier": "B", "role": "antagonist", "why": "The Lizard, a Memphis priest who cursed the city." },
+    { "title": "Actaeon", "tier": "B", "role": "antagonist", "why": "The Vulture, already killed by Aya before Bayek's hunt." },
+    { "title": "Ktesos", "tier": "B", "role": "antagonist", "why": "The Ram, already killed by Aya before Bayek's hunt." },
+    { "title": "Hotephres", "tier": "B", "role": "supporting", "why": "Keeps the ledger that identifies the Crocodile." },
+    { "title": "Shadya", "tier": "B", "role": "supporting", "why": "Hotephres' daughter, killed by the Crocodile's men." },
+    { "title": "Kensa", "tier": "B", "role": "supporting", "why": "Friend who fights alongside Bayek in the Krokodilopolis arena." },
+    { "title": "Mered", "tier": "B", "role": "supporting", "why": "Merchant who trades the Hyena's name for Bayek's horse." },
+    { "title": "Pasherenptah", "tier": "B", "role": "supporting", "why": "High Priest of Memphis who helps unmask the Lizard." },
+    { "title": "Phanos the Younger", "tier": "B", "role": "supporting", "why": "Aya's cousin who helps Bayek find her hideout." },
+    { "title": "Khenut", "tier": "B", "role": "supporting", "why": "Hotephres' wife, whose household Bayek visits for the ledger." },
+    { "title": "Maharet", "tier": "B", "role": "supporting", "why": "Taharqa's wife, who turns against Bayek after his death." },
+    { "title": "Tahira", "tier": "B", "role": "supporting", "why": "Recruit who cuts off her ring finger to prove devotion." },
+    { "title": "Harkhuf", "tier": "B", "role": "supporting", "why": "Apollodorus' informant in Sais who points Bayek to the Scarab." },
+    { "title": "Ghupa", "tier": "B", "role": "supporting", "why": "Investigator kidnapped by the Scarab, rescued by Bayek." },
+    { "title": "Marcus Junius Brutus", "tier": "B", "role": "supporting", "why": "Recruited by Aya; joins the assassination of Caesar." },
+    { "title": "Gaius Cassius Longinus", "tier": "B", "role": "supporting", "why": "Recruited by Aya; joins the assassination of Caesar." },
+    { "title": "Pompey", "tier": "B", "role": "supporting", "why": "Roman general allied with Cleopatra; killed before Bayek can save him." }
+  ],
+  "locations": [
+    { "title": "Egypt", "tier": "A", "why": "Ptolemaic Egypt, the whole main story setting." },
+    { "title": "Siwa", "tier": "A", "why": "Oasis where the story opens and Bayek's Medjay post stands." },
+    { "title": "Alexandria", "tier": "A", "why": "Ptolemaic capital; the siege and Ptolemy's downfall." },
+    { "title": "Memphis", "tier": "A", "why": "Site of the Apis festival and Hetepi's curse." },
+    { "title": "Rome", "tier": "A", "why": "Final act: Caesar's assassination and the Roman Hidden Ones." },
+    { "title": "Cyrene", "tier": "A", "why": "Flavius Metellus enthralls the city with the Apple." },
+    { "title": "Giza", "tier": "A", "why": "Bent Pyramid and Great Pyramid; Rudjek's death." },
+    { "title": "Siwa Vault", "tier": "A", "why": "Vault under the Temple of Amun holding the Isu map." },
+    { "title": "Nile", "tier": "B", "why": "River where Ptolemy XIII meets his end." },
+    { "title": "Sais", "tier": "B", "why": "Village where Bayek tracks the Scarab." },
+    { "title": "Letopolis", "tier": "B", "why": "Ancient city where Taharqa oversees renovations." },
+    { "title": "Krokodilopolis Arena", "tier": "B", "why": "Gladiator arena where Bayek hunts the Crocodile." },
+    { "title": "Krokodilopolis", "tier": "B", "why": "Town housing the Crocodile's gladiator operation." },
+    { "title": "Temple of Amun", "tier": "B", "why": "Temple above the Siwa Vault where the masked men strike." },
+    { "title": "Tomb of Alexander the Great", "tier": "B", "why": "Tomb the Order investigates before the siege." },
+    { "title": "Bent Pyramid", "tier": "B", "why": "Site of Rudjek's killing." },
+    { "title": "Apollodorus' Estate", "tier": "B", "why": "Meeting place where Cleopatra reveals the Order." },
+    { "title": "The Den", "tier": "B", "why": "Aya's hideout in Alexandria." },
+    { "title": "Theatre of Pompey", "tier": "B", "why": "Rome venue where Aya kills Caesar." }
+  ],
+  "factions": [
+    { "title": "Assassins", "tier": "A", "why": "The Hidden Ones founded here become the Assassin Brotherhood." },
+    { "title": "Order of the Ancients", "tier": "A", "why": "Masked antagonists who manipulate Ptolemy and Caesar." },
+    { "title": "Ptolemaic Kingdom", "tier": "A", "why": "Egyptian kingdom torn apart by the succession war." },
+    { "title": "Roman Republic", "tier": "A", "why": "Invading power under Caesar that the Order manipulates." },
+    { "title": "Roman Hidden Ones", "tier": "B", "why": "Aya's new brotherhood founded in Rome." },
+    { "title": "Apollodorus' informants", "tier": "B", "why": "Network feeding Bayek intelligence on the Order." },
+    { "title": "Historical Research Division", "tier": "B", "why": "Abstergo unit that sends Layla into the Animus." },
+    { "title": "Ptolemaic dynasty", "tier": "B", "why": "Royal line whose succession fight drives the plot." }
+  ],
+  "artifacts": [
+    { "title": "Apple of Eden 2", "tier": "A", "why": "Golden orb that opens the vault and enthralls Cyrene." },
+    { "title": "Staves of Eden", "tier": "A", "why": "Alexander's staff used with the orb to open the vault." },
+    { "title": "Scepter of Alexander the Great", "tier": "A", "why": "Alexander's personal scepter taken by the Order." },
+    { "title": "Silica", "tier": "B", "why": "Substance Khaliset tests to resurrect her daughter." },
+    { "title": "Apples of Eden", "tier": "B", "why": "The Apple class of artifacts the Order hunts." }
+  ],
+  "events": [
+    { "title": "Alexandrine war", "tier": "A", "why": "Ptolemy's siege of Alexandria and the Caesar alliance." },
+    { "title": "Assassination of Julius Caesar", "tier": "A", "why": "Aya kills Caesar in Rome in 44 BCE." },
+    { "title": "Animus Project", "tier": "A", "why": "Abstergo program in which Layla relives Bayek's memories." },
+    { "title": "Sigma Team", "tier": "A", "why": "Abstergo paramilitary team that attacks Layla and Deanna." },
+    { "title": "Siege of Alexandria", "tier": "B", "why": "Ptolemy's army besieges Cleopatra and Caesar in Alexandria." }
+  ],
+  "concepts": [
+    { "title": "Medjay", "tier": "A", "why": "Bayek's protector role that anchors the whole story." },
+    { "title": "Bleeding Effect", "tier": "A", "why": "Animus-linked power Layla gains in the present day." },
+    { "title": "Isu map", "tier": "A", "why": "Map found in the vault pointing to more Pieces of Eden." },
+    { "title": "Amun (deity)", "tier": "B", "why": "Deity whose temple hides the vault Bayek is abducted to." },
+    { "title": "Apis", "tier": "B", "why": "The Festival of Apis that Hetepi plans to sabotage." }
+  ],
+  "modern_day": {
+    "extent": "brief",
+    "playable": true,
+    "lead": "Layla Hassan",
+    "characters": ["Layla Hassan", "Deanna Geary", "William Miles"],
+    "note": "Layla's present-day frame opens and closes the game and includes a playable Sigma Team fight. The Animus framing runs throughout, but the present-day sections are short."
+  },
+  "expansions": [
+    { "title": "The Curse of the Pharaohs", "story": true, "why": "Bayek hunts undead pharaohs and mythic creatures in the Valley of the Kings." },
+    { "title": "The Hidden Ones (DLC)", "story": true, "why": "Bayek and the Hidden Ones move against Rome in Sinai years later." }
+  ],
+  "threads": [
+    { "idea": "The Order of the Ancients is the precursor of the Templar Order, whose Roman and Egyptian rites carry its line forward.", "titles": ["Order of the Ancients", "Roman Rite of the Templar Order", "Egyptian Rite of the Templar Order"] },
+    { "idea": "The Apple of Eden and Staves of Eden open the Siwa vault, which reveals the Isu map and the Pieces of Eden it lists.", "titles": ["Apple of Eden 2", "Staves of Eden", "Isu map"] },
+    { "idea": "Abstergo's Animus Project and its Sigma Team carry the present-day Animus frame that later games build on.", "titles": ["Animus Project", "Sigma Team"] },
+    { "idea": "William Miles, the Assassin mentor who recruits Layla, links the present-day Brotherhood to the Miles family.", "titles": ["William Miles", "Miles family"] },
+    { "idea": "The Hidden Ones founded by Bayek and Amunet become the Assassin Brotherhood that later games continue.", "titles": ["Assassins", "Bayek", "Amunet"] }
+  ]
+}

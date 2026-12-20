@@ -1,0 +1,156 @@
+{
+  "id": "baptiste-s-acolytes",
+  "type": "faction",
+  "wiki_title": "Baptiste's Acolytes",
+  "name": "Baptiste's Acolytes",
+  "aliases": [],
+  "tagline": "Cult of former slaves who followed Baptiste through the Louisiana bayou in 1766",
+  "summary": "Baptiste's Acolytes were a cult of former African slaves led by Baptiste, an escaped slave from Saint-Domingue. In 1766 they operated across the Louisiana bayou and tried to overthrow the smuggling ring run by Élise Lafleur and Roussillon. They appear in *Assassin's Creed III: Liberation*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1766,
+    "end": 1766,
+    "label": "Louisiana, 1766"
+  },
+  "facts": {
+    "kind": "cult",
+    "headquarters": "Louisiana Bayou",
+    "leaders": [
+      {
+        "who": "Baptiste"
+      }
+    ],
+    "creed": "Avenge the enslaved of New Orleans by killing its nobles and seizing the bayou from the smugglers."
+  },
+  "sections": [
+    {
+      "heading": "A cult in the bayou",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "The Acolytes were African-born former [[Slavery|slaves]] who followed [[Baptiste]], a runaway from [[Haiti|Saint-Domingue]]. They moved through the [[Louisiana Bayou]] and opposed the local smuggling ring, which was run by [[Élise Lafleur]] and Roussillon. In 1766 they were also interfering with the ring's operations in the bayou.\n\nThey planned to kill the nobles of [[New Orleans]] as vengeance for the city's slaves. ||Baptiste had been a follower of the Assassin Mentor [[François Mackandal]]. When Mackandal died in 1758, his brother [[Agaté]] left Saint-Domingue for [[Louisiana]]. Baptiste felt betrayed, left the Brotherhood, and founded his own [[Maroons|Maroon]] community, where he passed himself off as Mackandal.||"
+    },
+    {
+      "heading": "Baptiste's plans",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "||By 1766 Baptiste had struck an alliance with the [[Templars]] in Louisiana, hoping to be admitted to their order. His followers were deceived into working for Templar ends. He also wanted to locate Agaté, whom he knew to be hiding in the bayou, and deliver him to the Templars.||"
+    },
+    {
+      "heading": "Aveline and the Acolytes",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "||During a ceremony on the Eve of Saint John, the Assassin [[Aveline de Grandpré]], a student of Agaté, killed Baptiste, and the cult fell apart. Some survivors kept operating in the bayou until Aveline wiped them out, following Roussillon's advice.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1758,
+      "label": "1758",
+      "text": "||Mentor François Mackandal dies, and his brother Agaté leaves Saint-Domingue for Louisiana.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Haiti",
+      "refs": [
+        "François Mackandal",
+        "Agaté",
+        "Louisiana"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1766,
+      "label": "1766",
+      "text": "||Baptiste, posing as Mackandal, has allied with the Templars in Louisiana, and his followers plot against the nobles of New Orleans and the smugglers of the bayou.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Louisiana Bayou",
+      "refs": [
+        "Baptiste",
+        "Templars",
+        "New Orleans"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1766,
+      "label": "1766",
+      "text": "||Aveline de Grandpré kills Baptiste at the Eve of Saint John ceremony, and the cult disbands. Surviving holdouts are later hunted down.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Louisiana Bayou",
+      "refs": [
+        "Aveline de Grandpré",
+        "Eve of Saint John",
+        "Baptiste"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Baptiste",
+      "kind": "commanded-by",
+      "label": "leader",
+      "note": "The cult followed him in the belief that he was Mackandal.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Élise Lafleur",
+      "kind": "enemy-of",
+      "label": "smuggler leader",
+      "note": "The Acolytes tried to overthrow the smuggling ring she headed."
+    },
+    {
+      "to": "Louisiana Bayou",
+      "kind": "based-in",
+      "label": "home territory"
+    },
+    {
+      "to": "Templars",
+      "kind": "ally-of",
+      "label": "secret ally",
+      "note": "Baptiste's alliance with the order left his followers serving its goals.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Agaté",
+      "kind": "enemy-of",
+      "label": "hunted Assassin",
+      "note": "Baptiste sought him in the bayou for the Templars.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "enemy-of",
+      "label": "destroyer of the cult",
+      "note": "She killed Baptiste and later hunted down the remaining followers.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "antagonist",
+      "note": "Followers of Baptiste's cult, hunted in the bayou."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Baptiste's Acolytes",
+      "url": "https://assassinscreed.fandom.com/wiki/Baptiste's_Acolytes",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "oichi",
+  "type": "character",
+  "wiki_title": "Oichi",
+  "name": "Oichi",
+  "tagline": "Younger sister of Oda Nobunaga, married to the Ōmi warlord Azai Nagamasa",
+  "summary": "Oichi was born in 1547, the younger sister of the warlord Oda Nobunaga. Her brother arranged her marriage to Azai Nagamasa, who ruled Ōmi, and she is a historical figure in *Assassin's Creed: Shadows*, where she crosses paths with Yasuke. She is also named in the *Echoes of History* series.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1547,
+    "end": 1583,
+    "label": "Sengoku-period Japan"
+  },
+  "facts": {
+    "born": {
+      "year": 1547,
+      "label": "1547",
+      "place": "Owari"
+    },
+    "died": {
+      "year": 1583,
+      "month": 6,
+      "day": 15,
+      "label": "15 June 1583",
+      "place": "Ōmi"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Japanese",
+    "historical": true,
+    "affiliations": [
+      {
+        "group": "Oda clan"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Shadows"
+  },
+  "sections": [
+    {
+      "heading": "Birth and marriage",
+      "media": [
+        "Assassin's Creed: Shadows",
+        "Echoes of History"
+      ],
+      "body": "Oichi was born in 1547 at Nagoya Castle in [[Owari]], the younger sister of [[Oda Nobunaga]]. Nobunaga arranged her marriage to the warlord [[Azai Nagamasa]], who ruled the province of [[Ōmi]], and the match gave him a way to the capital, [[Kyoto]]. The wedding is dated 1567 in one account of her life and 1564 in another. She and Nagamasa had three daughters."
+    },
+    {
+      "heading": "Years in Ōmi",
+      "media": [
+        "Assassin's Creed: Shadows",
+        "Echoes of History"
+      ],
+      "body": "||@Assassin's Creed: Shadows: In 1570 Nagamasa turned on his brother-in-law, attacking Nobunaga's army at [[Kanegasaki Castle]] in support of the Asakura clan, his family's old ally.|| ||@Assassin's Creed: Shadows: Nobunaga later had him executed, burned [[Odani|Odani Castle]] and killed the whole Azai clan.|| ||@Assassin's Creed: Shadows: Oichi, who was angry at her brother for her husband's death, joined the [[Shinbakufu]], a secret group working against Nobunaga, and went by the names The Wheel and The Mourner. Nobunaga and his closest followers never knew.||"
+    },
+    {
+      "heading": "Later years in Ōmi",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "||Nobunaga died in the [[Honnō-ji incident]] of 21 June 1582, when his vassal [[Akechi Mitsuhide]] attacked him in Kyoto. Oichi mourned her brother as well as her husband and lost her belief in the Shinbakufu's aims, yet she kept serving it in Ōmi, reluctantly. She also met [[Yasuke]] to honour Nobunaga's memory and told him what Nobunaga had done to Nagamasa, after [[Tominaga|Kuma]] had told Yasuke of his old loyalty to the Azai.|| ||[[Fujibayashi Naoe]] and Yasuke found out who she was and chose to spare her. Grateful, she left the Shinbakufu to start a new life.||"
+    },
+    {
+      "heading": "Yasuke",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "With Canon Mode switched off, Oichi can become one of Yasuke's love interests. ||The subplot ends with both accepting that they cannot be together. After an emotional parting, Yasuke wakes the next morning in a room with a [[cat]] and Oichi is gone, so how their last moments went is left unclear.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1547,
+      "label": "1547",
+      "text": "Born at Nagoya Castle in Owari.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Owari"
+    },
+    {
+      "year": 1567,
+      "label": "1567",
+      "text": "Marries Azai Nagamasa at Nobunaga's arrangement. Another account of Nagamasa's life dates the marriage to 1564.",
+      "media": [
+        "Assassin's Creed: Shadows",
+        "Echoes of History"
+      ],
+      "place": "Ōmi",
+      "refs": [
+        "Azai Nagamasa",
+        "Oda Nobunaga"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 1573,
+      "month": 9,
+      "day": 26,
+      "label": "26 September 1573",
+      "text": "||Azai Nagamasa dies at Odani, executed on Nobunaga's orders.||",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Odani",
+      "refs": [
+        "Azai Nagamasa",
+        "Oda Nobunaga"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1582,
+      "month": 6,
+      "day": 21,
+      "label": "21 June 1582",
+      "text": "||Oda Nobunaga dies in the Honnō-ji incident.||",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Kyoto",
+      "refs": [
+        "Honnō-ji incident",
+        "Oda Nobunaga",
+        "Akechi Mitsuhide"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1583,
+      "month": 6,
+      "day": 15,
+      "label": "15 June 1583",
+      "text": "||Oichi dies at Kitanosho Castle in Nagahama, Ōmi.||",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Ōmi",
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Oda Nobunaga",
+      "kind": "sibling-of",
+      "label": "older brother"
+    },
+    {
+      "to": "Azai Nagamasa",
+      "kind": "spouse-of",
+      "label": "husband",
+      "note": "Nobunaga arranged the marriage."
+    },
+    {
+      "to": "Oda Nobunaga",
+      "kind": "enemy-of",
+      "label": "brother she sought revenge on",
+      "note": "She wanted revenge for her husband's execution.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Shinbakufu",
+      "kind": "member-of",
+      "label": "secret member",
+      "note": "She was known as The Wheel and The Mourner.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Oda clan",
+      "kind": "member-of",
+      "label": "clan"
+    },
+    {
+      "to": "Yasuke",
+      "kind": "rescued-by",
+      "label": "spared by",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "rescued-by",
+      "label": "spared by",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Yasuke",
+      "kind": "partner-of",
+      "label": "possible love interest",
+      "note": "Only when Canon Mode is disabled."
+    },
+    {
+      "to": "Ōmi",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Owari",
+      "kind": "born-in"
+    },
+    {
+      "to": "Ōmi",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "Named in the episode on Oda Nobunaga."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "supporting",
+      "note": "Nobunaga's sister, met by Yasuke in Ōmi."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "Oichi is a historical figure. She was born in 1547 and ||died on 15 June 1583||.",
+      "spoiler": "major"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oichi",
+      "url": "https://assassinscreed.fandom.com/wiki/Oichi",
+      "site": "acwiki"
+    },
+    {
+      "title": "Azai Nagamasa",
+      "url": "https://assassinscreed.fandom.com/wiki/Azai_Nagamasa",
+      "site": "acwiki"
+    },
+    {
+      "title": "Honnō-ji incident",
+      "url": "https://assassinscreed.fandom.com/wiki/Honnō-ji_incident",
+      "site": "acwiki"
+    },
+    {
+      "title": "Shinbakufu",
+      "url": "https://assassinscreed.fandom.com/wiki/Shinbakufu",
+      "site": "acwiki"
+    }
+  ]
+}

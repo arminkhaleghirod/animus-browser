@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 3,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "sword-of-eden-1",
+      "title": "Sword of Eden 1",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sw/sword-of-eden-1.wiki",
+      "source_chars": 8336,
+      "wikipedia": null,
+      "output": "data/entities/artifact/sword-of-eden-1.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Piece of Eden hidden in 1307, wielded by Germain, and it kills Élise."
+        }
+      ]
+    },
+    {
+      "id": "synch-nexus",
+      "title": "Synch Nexus",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sy/synch-nexus.wiki",
+      "source_chars": 7416,
+      "wikipedia": null,
+      "output": "data/entities/artifact/synch-nexus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Digital space where Desmond finally awakes"
+        }
+      ]
+    },
+    {
+      "id": "eye",
+      "title": "Eye",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ey/eye.wiki",
+      "source_chars": 6709,
+      "wikipedia": null,
+      "output": "data/entities/artifact/eye.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Pedestal Desmond must activate, ending the solar threat"
+        }
+      ]
+    },
+    {
+      "id": "pyramid-isu",
+      "title": "Pyramid (Isu)",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/py/pyramid-isu.wiki",
+      "source_chars": 6122,
+      "wikipedia": null,
+      "output": "data/entities/artifact/pyramid-isu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Cult pyramid whose vision reveals the Assassin-Templar conflict"
+        }
+      ]
+    }
+  ]
+}

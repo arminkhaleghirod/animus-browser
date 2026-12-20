@@ -1,0 +1,317 @@
+{
+  "id": "thomas-hickey",
+  "type": "character",
+  "wiki_title": "Thomas Hickey",
+  "name": "Thomas Hickey",
+  "aliases": [],
+  "tagline": "Irish-born soldier and Colonial Rite Templar who served in the British and Continental armies",
+  "summary": "Thomas Hickey was an Irish-born soldier who came to the American colonies in 1752 and joined the Colonial Rite of the Templar Order for the money. He served in the British Army in the French and Indian War, ran a counterfeiting ring in New York, and later joined the Continental Army. He is a real historical figure, voiced by Allen Leech in *Assassin's Creed III*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1752,
+    "end": 1776,
+    "label": "Colonial America and the Revolution"
+  },
+  "facts": {
+    "died": {
+      "year": 1776,
+      "month": 6,
+      "day": 28,
+      "label": "28 June 1776",
+      "place": "New York City",
+      "cause": "tomahawk strike",
+      "killer": "Ratonhnhaké:ton"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Irish",
+    "historical": true,
+    "occupations": [
+      "soldier",
+      "spy",
+      "counterfeiter",
+      "bodyguard"
+    ],
+    "affiliations": [
+      {
+        "group": "Templars",
+        "role": "Colonial Rite member",
+        "from": 1752,
+        "to": 1776
+      },
+      {
+        "group": "American Rite of the Templar Order"
+      },
+      {
+        "group": "British Army"
+      },
+      {
+        "group": "Continental Army",
+        "role": "officer, then member of the Life Guard",
+        "to": 1776
+      }
+    ],
+    "voice": "Allen Leech",
+    "first_appearance": "Assassin's Creed III"
+  },
+  "sections": [
+    {
+      "heading": "Soldier and Templar",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Hickey was an Irish-born soldier of the [[British Army]]. He came to the colonies in 1752, was stationed in [[Boston]] as an assistant to the Templar [[William Johnson]], and joined the Order soon after. He served under Johnson when the French and Indian War began in 1754.\n\nThat year [[Haytham Kenway]] recruited Hickey and Johnson to find a [[Grand Temple|Precursor site]]. Hickey's spies found nothing, so Johnson sent him to recover his stolen research on the [[Kanien'kehá:ka]] from a bandit compound, where he, Haytham and [[Charles Lee]] took it back. Hickey then suggested killing [[Silas Thatcher]], who was enslaving Kanien'kehá:ka people, and at [[Southgate Fort]] he helped ambush a slave cart and posed as one of its guards.\n\nIn 1755 Hickey helped attack [[Edward Braddock]]'s expedition. ||Haytham killed the general.||"
+    },
+    {
+      "heading": "Counterfeiter and guard",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Forsaken"
+      ],
+      "body": "In November 1760 Hickey, Lee, Johnson and [[Benjamin Church]] searched for the site again. In the forest they met a boy, [[Ratonhnhaké:ton]]. Hickey stood by while Lee assaulted the boy, and left after Johnson knocked him out. The Templars failed to win over the elders of [[Kanatahséton]], and ||@Assassin's Creed III: a British regiment then burned the village on [[George Washington]]'s orders.||\n\nHickey left the army after repeated write-ups for disorderly conduct. For years he ran a Templar black market, forging money and passing on information. In January 1774 he attended a Templar meeting at the [[Restless Ghost]] in Boston.\n\nWhen the war began he joined the [[Continental Army]] as an officer in the [[Connecticut]] militia. ||@Assassin's Creed III: He became a member of Washington's personal guard, probably through Templar influence,|| and ran his counterfeiting from [[New York City]]."
+    },
+    {
+      "heading": "New York, 1776",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III",
+      "body": "Haytham tasked Hickey with killing Washington so that Lee could take over the army. The Assassin Ratonhnhaké:ton, now called Connor, learned of the plot, and from [[Benjamin Tallmadge]] of Hickey's counterfeiting ring. Connor followed one of Hickey's men to his hideout. Hickey recognized an Assassin, thinking the Colonial Brotherhood wiped out, and ran, but Connor caught him and both men were arrested and sent to [[Bridewell Prison]].\n\nHaytham and Lee scolded Hickey, who could not be freed because of Tallmadge's inquiry, and he was moved to a private cell. When Connor, helped by [[Mason Weems]], went to kill him, he found the warden murdered. Hickey and Lee ambushed him: Connor would be tried for the warden's death and for plotting against Washington, who would attend the execution, where Hickey could strike.\n\nHickey escorted Connor to the gallows. [[Achilles Davenport]] and his recruits, and Haytham, saved Connor from the hanging. Hickey ran at Washington, and Connor killed him with his tomahawk. Dying, Hickey would tell him nothing and mocked his motives. [[Israel Putnam]]'s help cleared Connor, and Hickey was recorded as executed for sedition."
+    },
+    {
+      "heading": "Character",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Hickey was lazy, self-indulgent and lecherous, often drinking in taverns and reprimanded for reckless conduct. He cared nothing for the Templars' [[New World Order]] and served for the pay, but ||he never betrayed the Order as Church did.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1752,
+      "label": "1752",
+      "text": "Arrives in the colonies, is stationed in Boston as William Johnson's assistant and joins the Templars.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "William Johnson"
+      ]
+    },
+    {
+      "year": 1754,
+      "label": "1754",
+      "text": "Recruited by Haytham Kenway with Johnson to find a Precursor site, and takes part in the raid on Southgate Fort.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Southgate Fort",
+      "refs": [
+        "Haytham Kenway",
+        "Silas Thatcher"
+      ]
+    },
+    {
+      "year": 1755,
+      "label": "1755",
+      "text": "Helps attack Edward Braddock's expedition.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Edward Braddock",
+        "Braddock Expedition"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1760,
+      "month": 11,
+      "label": "November 1760",
+      "text": "Joins Lee, Johnson and Church in the search for Kanatahséton and meets the boy Ratonhnhaké:ton.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Kanatahséton",
+      "refs": [
+        "Ratonhnhaké:ton",
+        "Charles Lee"
+      ]
+    },
+    {
+      "year": 1774,
+      "month": 1,
+      "label": "January 1774",
+      "text": "Attends a Templar meeting at the Restless Ghost in Boston.",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Restless Ghost"
+      ]
+    },
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "Ordered by Haytham to assassinate Washington, and arrested with Connor for counterfeiting.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "New York City",
+      "refs": [
+        "George Washington",
+        "Ratonhnhaké:ton"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1776,
+      "month": 6,
+      "day": 28,
+      "label": "28 June 1776",
+      "text": "Killed by Connor at the gallows in New York City while rushing at Washington.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "New York City",
+      "refs": [
+        "Ratonhnhaké:ton"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "William Johnson",
+      "kind": "served",
+      "label": "superior",
+      "note": "Hickey was his assistant in Boston from 1752."
+    },
+    {
+      "to": "Haytham Kenway",
+      "kind": "served",
+      "label": "Templar leader",
+      "note": "Haytham recruited him in 1754 and tasked him with the plot in 1776."
+    },
+    {
+      "to": "Charles Lee",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "Benjamin Church",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "John Pitcairn",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "killed-by",
+      "label": "killer",
+      "note": "Struck down by Connor's tomahawk.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "enemy-of",
+      "label": "Assassin he mocked and framed"
+    },
+    {
+      "to": "George Washington",
+      "kind": "betrayed",
+      "label": "commander he guarded",
+      "note": "A member of Washington's guard, he was set to assassinate him.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Templars",
+      "kind": "member-of"
+    },
+    {
+      "to": "American Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "British Army",
+      "kind": "member-of"
+    },
+    {
+      "to": "Continental Army",
+      "kind": "member-of"
+    },
+    {
+      "to": "Boston",
+      "kind": "lived-in",
+      "note": "Stationed there from 1752."
+    },
+    {
+      "to": "New York City",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Braddock Expedition",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Seven Years' War",
+      "kind": "participated-in"
+    },
+    {
+      "to": "American Revolutionary War",
+      "kind": "participated-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "First appearance; voiced by Allen Leech."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor",
+      "note": "Attends the Templar meeting at the Restless Ghost in 1774."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor",
+      "note": "Shown in the game's artwork."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "The historical Hickey was executed for mutiny and sedition, and was the first person executed for treason against the future United States. In the game Connor kills him."
+    },
+    {
+      "kind": "development",
+      "text": "Hickey was Irish, but Allen Leech gives him a strong Cockney accent in the game."
+    },
+    {
+      "kind": "continuity",
+      "text": "Of all the targets Connor kills, Hickey is the only one who receives no last rites."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thomas Hickey",
+      "url": "https://assassinscreed.fandom.com/wiki/Thomas_Hickey",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "souk-al-silaah",
+  "type": "location",
+  "wiki_title": "Souk Al-Silaah",
+  "name": "Souk Al-Silaah",
+  "aliases": [
+    "Market of weapons"
+  ],
+  "tagline": "Largest marketplace in twelfth-century Damascus, owned by the arms dealer Tamir",
+  "summary": "The Souk Al-Silaah, \"Market of weapons\", was the largest commercial centre of Damascus in 1191, in the northeast of the Poor District. The arms merchant [[Tamir]] owned it during the Third Crusade, and it is where Altaïr Ibn-La'Ahad closes in on him in *Assassin's Creed*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1191,
+    "end": 1191,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Damascus"
+  },
+  "sections": [
+    {
+      "heading": "A market under Tamir",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "By 1191, the height of the Third Crusade, the souk was the greatest centre of trade in [[Damascus]]. Oils, perfumes, fruit, bread, vegetables, pottery and weapons changed hands there every day. The market belonged to the black arms trader [[Tamir]], who was thought to serve [[Saladin]] by making weapons for the Sultan of [[Egypt]] and [[Syria]]. ||@Assassin's Creed: His true loyalty was to the [[Templars|Templar Order]].|| He ruled the merchant guild harshly, expected a great deal of his workers and was known to execute defiers in public.\n\nThat year [[Robert de Sablé]] asked him for weapons for at least a thousand men, in a very short time. His smiths could not meet the order even working overtime. Tamir called the guild to the souk and berated one of its merchants, and when the old man answered that the demand was unreasonable, Tamir killed him in the central courtyard, pushing him into the fountain and leaving the body there as a warning."
+    },
+    {
+      "heading": "Altaïr in the souk",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "[[Altaïr Ibn-La'Ahad]] had marked Tamir as a target in the [[Hunt for the Nine|hunt for the Nine]]. ||Tamir was walking the stalls and scolding each trader in turn when Altaïr killed him from behind.|| Altaïr had earlier learned the layout of the beams in the roof and the position of the [[vigilantes]] near the southeastern entrance, and he used both to get away across the arcades while Tamir's [[guards]] failed to catch him."
+    },
+    {
+      "heading": "Layout",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "The souk was a fully roofed trading hall of intersecting vaulted arcades, with shops along both sides of each arcade. The five public entrances opened off those arcades. Only the central courtyard lay open to the sky. It had stalls on its northeastern and southwestern sides and in its southeastern corner, and a pergola over a small fountain at its middle. From above, the courtyard looked like a ragged hole in the crowded, run-down buildings of the Poor District."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Robert de Sablé orders weapons for at least a thousand men from Tamir, whose smiths cannot fill the order in time.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Souk Al-Silaah",
+      "refs": [
+        "Robert de Sablé",
+        "Tamir"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Tamir kills an elderly merchant in the courtyard for arguing that the order is unreasonable.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Tamir"
+      ],
+      "place": "Souk Al-Silaah"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Altaïr assassinates Tamir in the souk and escapes across the roof beams with the help of nearby vigilantes.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Tamir",
+        "vigilantes"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed",
+      "place": "Souk Al-Silaah"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Damascus",
+      "kind": "located-in",
+      "label": "city",
+      "note": "It lies in the northeast of the Poor District."
+    },
+    {
+      "to": "Tamir",
+      "kind": "owned-by",
+      "label": "arms merchant",
+      "note": "He owned the market during the Third Crusade.",
+      "from": 1191,
+      "until": 1191
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "setting",
+      "note": "Tamir's market, where Altaïr eavesdrops, picks a pocket and finally assassinates him."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "setting",
+      "note": "Describes the souk as the greatest trade centre of Damascus under Tamir's oversight."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Souk Al-Silaah",
+      "url": "https://assassinscreed.fandom.com/wiki/Souk_Al-Silaah",
+      "site": "acwiki"
+    }
+  ]
+}

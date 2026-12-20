@@ -1,0 +1,64 @@
+{
+  "assignment": "wave1b",
+  "batch": 66,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "loki",
+      "title": "Loki",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lo/loki.wiki",
+      "source_chars": 19859,
+      "wikipedia": null,
+      "output": "data/entities/character/loki.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "major",
+          "note": "Trickster god whose schemes shape the mythological plot."
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "major",
+          "note": "Basim's past Isu life; his imprisonment and memories drive the reveal."
+        }
+      ]
+    },
+    {
+      "id": "fuladh-al-haami",
+      "title": "Fuladh Al Haami",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fu/fuladh-al-haami.wiki",
+      "source_chars": 19720,
+      "wikipedia": null,
+      "output": "data/entities/character/fuladh-al-haami.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Hidden One who travels with Basim and Roshan to Baghdad."
+        }
+      ]
+    },
+    {
+      "id": "jennifer-scott",
+      "title": "Jennifer Scott",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/je/jennifer-scott.wiki",
+      "source_chars": 19696,
+      "wikipedia": null,
+      "output": "data/entities/character/jennifer-scott.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "major",
+          "note": "Edward's daughter, met at Great Inagua and taken to England"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+[package]
+name = "zigcc"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Runs `zig cc` as a C compiler for wasm32-unknown-unknown (cc-rs passes a target triple zig does not know)."
+
+[workspace]

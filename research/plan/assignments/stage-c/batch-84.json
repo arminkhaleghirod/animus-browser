@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-c",
+  "batch": 84,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "mongol-empire",
+      "title": "Mongol Empire",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/mo/mongol-empire.wiki",
+      "source_chars": 7640,
+      "wikipedia": null,
+      "output": "data/entities/faction/mongol-empire.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Invaders threatening Masyaf and Altaïr's exile"
+        }
+      ]
+    },
+    {
+      "id": "janissary",
+      "title": "Janissary",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/janissary.wiki",
+      "source_chars": 7251,
+      "wikipedia": null,
+      "output": "data/entities/faction/janissary.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Ottoman soldiers serving Tarik and Selim"
+        }
+      ]
+    },
+    {
+      "id": "french-army",
+      "title": "French Army",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fr/french-army.wiki",
+      "source_chars": 7188,
+      "wikipedia": null,
+      "output": "data/entities/faction/french-army.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "French forces whose anger at Ulloa fuels the uprising"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Enemy forces across the colonial campaign."
+        }
+      ]
+    },
+    {
+      "id": "achaemenid-empire",
+      "title": "Achaemenid Empire",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ac/achaemenid-empire.wiki",
+      "source_chars": 7106,
+      "wikipedia": null,
+      "output": "data/entities/faction/achaemenid-empire.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Persian empire led by Xerxes in the opening battle"
+        }
+      ]
+    }
+  ]
+}

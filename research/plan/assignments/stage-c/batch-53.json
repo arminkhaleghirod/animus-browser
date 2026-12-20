@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 53,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "zahra",
+      "title": "Zahra",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/za/zahra.wiki",
+      "source_chars": 4035,
+      "wikipedia": null,
+      "output": "data/entities/character/zahra.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Ancient who abducted Hunayn to force translation of the manuscript."
+        }
+      ]
+    },
+    {
+      "id": "silas-thatcher",
+      "title": "Silas Thatcher",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/si/silas-thatcher.wiki",
+      "source_chars": 4018,
+      "wikipedia": null,
+      "output": "data/entities/character/silas-thatcher.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Slave trader Haytham kills in Boston"
+        }
+      ]
+    },
+    {
+      "id": "madonna-solari",
+      "title": "Madonna Solari",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ma/madonna-solari.wiki",
+      "source_chars": 3990,
+      "wikipedia": null,
+      "output": "data/entities/character/madonna-solari.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Courtesan leader Ezio reconnects with to restore the guild network."
+        }
+      ]
+    }
+  ]
+}

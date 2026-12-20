@@ -1,0 +1,86 @@
+{
+  "assignment": "stage-c",
+  "batch": 82,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "inner-sanctum-of-the-templar-order",
+      "title": "Inner Sanctum of the Templar Order",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/in/inner-sanctum-of-the-templar-order.wiki",
+      "source_chars": 14702,
+      "wikipedia": null,
+      "output": "data/entities/faction/inner-sanctum-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Templar inner circle Berg is admitted to"
+        },
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Templar leadership that commissions Caro's operations."
+        }
+      ]
+    },
+    {
+      "id": "crusaders",
+      "title": "Crusaders",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/cr/crusaders.wiki",
+      "source_chars": 13181,
+      "wikipedia": null,
+      "output": "data/entities/faction/crusaders.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Western armies of the Third Crusade, allied with Robert's plot"
+        }
+      ]
+    },
+    {
+      "id": "portuguese-rite-of-the-templar-order",
+      "title": "Portuguese Rite of the Templar Order",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/po/portuguese-rite-of-the-templar-order.wiki",
+      "source_chars": 13100,
+      "wikipedia": null,
+      "output": "data/entities/faction/portuguese-rite-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Portuguese Templar cell exploiting Japanese trade and slaves."
+        }
+      ]
+    },
+    {
+      "id": "papacy",
+      "title": "Papacy",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pa/papacy.wiki",
+      "source_chars": 12778,
+      "wikipedia": null,
+      "output": "data/entities/faction/papacy.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Church office Rodrigo wins and uses"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "The Pope's office, which passes from Rodrigo to Julius II."
+        }
+      ]
+    }
+  ]
+}

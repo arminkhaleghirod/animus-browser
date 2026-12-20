@@ -1,0 +1,365 @@
+/* The session: lab ground, one scrolling stage, and a single nav capsule floating above it. */
+
+.shell {
+  position: relative;
+  height: 100%;
+}
+
+.stage {
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: calc(var(--capsule-height) + var(--s4) + var(--s6)) var(--frame-pad) var(--s9);
+  scroll-padding-top: calc(var(--capsule-height) + var(--s4) + var(--s5));
+}
+
+/* ---------- Nav capsule ---------- */
+
+.capsule {
+  position: fixed;
+  z-index: 40;
+  top: var(--s4);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: var(--capsule-height);
+  padding: 0 0.4rem 0 0.5rem;
+  background: var(--sheet);
+  border: 1px solid var(--sheet-edge);
+  border-radius: var(--radius-capsule);
+  box-shadow: var(--shadow-float);
+  white-space: nowrap;
+}
+
+.capsule__mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  height: 2.125rem;
+  padding: 0 0.7rem 0 0.4rem;
+  border-radius: var(--radius-capsule);
+  color: var(--ink);
+}
+
+.capsule__mark svg {
+  flex: none;
+  width: 1.375rem;
+  height: 1.375rem;
+}
+
+.capsule__mark:hover {
+  background: var(--cyan-wash);
+}
+
+.capsule__sep {
+  width: 1px;
+  height: 1.25rem;
+  margin: 0 0.35rem;
+  background: var(--rule);
+}
+
+.capsule__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 2.125rem;
+  padding: 0 0.8rem;
+  border-radius: var(--radius-capsule);
+  font-size: var(--text-ui);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--ink-2);
+  transition:
+    background-color var(--t-state) var(--ease-out),
+    color var(--t-state) var(--ease-out);
+}
+
+.capsule__item svg {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+}
+
+.capsule__item:hover {
+  background: var(--cyan-wash);
+  color: var(--ink);
+}
+
+.capsule__item.is-current,
+.capsule__item[aria-current="page"] {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.capsule__item[aria-pressed="true"] {
+  background: var(--cyan-wash);
+  color: var(--ink);
+}
+
+.capsule__search {
+  justify-content: space-between;
+  min-width: 14rem;
+  padding: 0 0.5rem 0 0.8rem;
+  border: 1px solid var(--rule);
+  color: var(--ink-3);
+  font-weight: 400;
+}
+
+.capsule__search:hover {
+  border-color: var(--steel);
+}
+
+.kbd {
+  font-family: var(--font-form);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 0.15rem 0.4rem;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  color: var(--ink-3);
+  background: var(--sheet-sunk);
+}
+
+.capsule__scope {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2.125rem;
+  max-width: 17rem;
+  padding: 0 0.35rem 0 0.8rem;
+  border-radius: var(--radius-capsule);
+  background: var(--cyan-wash);
+  color: var(--ink);
+  font-size: var(--text-ui);
+  font-weight: 500;
+}
+
+.capsule__scope-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.capsule__scope button {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  color: var(--ink-2);
+}
+
+.capsule__scope button:hover {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.capsule__scope svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+.capsule__sync {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  height: 2.125rem;
+  padding: 0 0.8rem;
+  border-radius: var(--radius-capsule);
+  color: var(--ink-3);
+  line-height: 2.125rem;
+}
+
+.capsule__sync b {
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.capsule__sync:hover {
+  background: var(--cyan-wash);
+}
+
+@media (max-width: 1240px) {
+  .capsule__item span.capsule__word {
+    display: none;
+  }
+
+  .capsule__search {
+    min-width: 11rem;
+  }
+}
+
+/* ---------- The story bar: the reader's place in the saga, docked to the foot of the window ---------- */
+
+.storybar {
+  position: fixed;
+  z-index: 30;
+  left: 50%;
+  bottom: var(--s4);
+  transform: translateX(-50%);
+  width: min(var(--sheet-width), calc(100vw - 2rem));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: stretch;
+  background: var(--sheet);
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-paper);
+  box-shadow: var(--shadow-float);
+}
+
+.storybar__turn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.15rem;
+  min-width: 0;
+  padding: 0.55rem var(--s5);
+  transition: background-color var(--t-state) var(--ease-out);
+}
+
+a.storybar__turn:hover {
+  background: var(--cyan-wash);
+}
+
+.storybar__turn--next {
+  text-align: right;
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.storybar__turn--next .form-label {
+  color: inherit;
+  opacity: 0.72;
+}
+
+a.storybar__turn--next:hover {
+  background: var(--ink-2);
+}
+
+.storybar__turn--none {
+  color: var(--ink-3);
+}
+
+.storybar__title {
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  font-weight: 650;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.storybar__where {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.2rem;
+  padding: 0.5rem var(--s5);
+  border-left: 1px solid var(--rule);
+  border-right: 1px solid var(--rule);
+}
+
+.storybar__where select {
+  max-width: 19rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  color: var(--ink);
+  background: var(--sheet);
+  border: 0;
+  border-bottom: 1px solid var(--ink-3);
+  border-radius: 0;
+  padding: 0.1rem 0.1rem 0.15rem;
+  cursor: pointer;
+}
+
+.storybar__where select:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+/* Outside the saga: one line that leads back to the memory the reader left. */
+.storybar--return {
+  /* At the sheet's left edge, under the margin notes, where it covers the least reading text. */
+  left: max(1rem, calc(50% - var(--sheet-width) / 2));
+  transform: none;
+  width: auto;
+  max-width: min(30rem, calc(100vw - 2rem));
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.storybar__away {
+  appearance: none;
+  background: none;
+  border: 0;
+  border-left: 1px solid var(--rule);
+  padding: 0 var(--s4);
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink-3);
+  cursor: pointer;
+}
+
+.storybar__away:hover {
+  color: var(--ink);
+  background: var(--sheet-sunk);
+}
+
+.storybar__away:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: -2px;
+}
+
+/* Leave room under the last line of a file so the bar never sits on it. */
+.shell:has(.storybar) .file {
+  margin-bottom: 6.5rem;
+}
+
+/* ---------- The first-run question: one slip over everything, asked once ---------- */
+
+.firstrun {
+  width: min(40rem, calc(100vw - 2rem));
+  margin: auto;
+  padding: var(--s6) var(--s6) var(--s5);
+  color: var(--ink);
+  background: var(--sheet);
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-paper);
+  box-shadow: var(--shadow-sheet);
+}
+
+.firstrun::backdrop {
+  background: rgb(6 13 20 / 0.55);
+}
+
+.firstrun h2 {
+  margin: var(--s2) 0 var(--s3);
+  font-family: var(--font-text);
+  font-size: var(--text-h2);
+  font-weight: 650;
+  line-height: var(--leading-tight);
+}
+
+.firstrun__lead {
+  max-width: 34rem;
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.firstrun .choice__name {
+  font-family: var(--font-form);
+  font-size: var(--text-ui);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.firstrun__foot {
+  margin-top: var(--s4);
+}

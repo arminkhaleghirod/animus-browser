@@ -1,0 +1,195 @@
+{
+  "id": "deanna-geary",
+  "type": "character",
+  "wiki_title": "Deanna Geary",
+  "name": "Deanna Geary",
+  "aliases": [],
+  "tagline": "Abstergo nurse from the Philadelphia facility and a friend of Layla Hassan",
+  "summary": "Deanna Geary was a nurse on the medical team at the Lineage Discovery and Acquisition facility that Abstergo Industries ran in Philadelphia. She befriended fellow employee Layla Hassan and monitored her remotely during a 2017 trip to Egypt. She appears in *Assassin's Creed: Initiates* and *Assassin's Creed: Origins*, and is mentioned in a later expansion to *Assassin's Creed: Odyssey*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 2013,
+    "end": 2017,
+    "label": "Abstergo Industries, 2013 to 2017"
+  },
+  "facts": {
+    "died": {
+      "year": 2017,
+      "month": 10,
+      "label": "October 2017",
+      "place": "Egypt",
+      "killer": "Sigma Team"
+    },
+    "gender": "female",
+    "species": "human",
+    "occupations": [
+      "nurse"
+    ],
+    "affiliations": [
+      {
+        "group": "Abstergo Industries",
+        "role": "nurse, Medical Team"
+      },
+      {
+        "group": "Lineage Discovery and Acquisition",
+        "role": "member of the Medical Team"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Initiates"
+  },
+  "sections": [
+    {
+      "heading": "Nurse at the Philadelphia facility",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "Deanna Geary worked on the Medical Team of the [[Lineage Discovery and Acquisition]] division, based at the [[Abstergo Philadelphia Facility]] in [[Philadelphia, United States|Philadelphia]]. On 16 December 2013 she was assigned to extract the DNA of [[Milton Jones]]. She did it by putting his blood into a [[Blood vial|blood vial]], which was later found to hold the [[Genetic memory|genetic memories]] of [[Adéwalé]], an eighteenth-century pirate who became an Assassin."
+    },
+    {
+      "heading": "Egypt, 2017",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Odyssey",
+        "The Fate of Atlantis: Judgment of Atlantis"
+      ],
+      "body": "Over her career Deanna became friends with [[Layla Hassan]]. In October 2017 the two were sent to [[Egypt]] to find an artifact or a person of importance to Abstergo. Deanna stayed in a hotel room and monitored Layla remotely while Layla travelled to the [[Qattara Depression]].\n\nLayla failed to make regular contact with Abstergo. ||@Assassin's Creed: Origins: The company sent [[Sigma Team]] to terminate both women. The operatives stormed Deanna's hotel room, and Layla heard gunshots over the comm-link before Deanna's side went dark.||\n\n||@The Fate of Atlantis: Judgment of Atlantis: About a year later, in the Throne Room of [[Atlantis]], the [[Master Templar]] [[Juhani Otso Berg]] confirmed to Layla that his men had killed Deanna.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 2013,
+      "month": 12,
+      "day": 16,
+      "label": "16 December 2013",
+      "text": "Deanna Geary is assigned to extract the DNA of Milton Jones with a blood vial. The vial later proves to contain Adéwalé's genetic memories.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Abstergo Philadelphia Facility",
+      "refs": [
+        "Milton Jones",
+        "Blood vial",
+        "Adéwalé"
+      ]
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "label": "October 2017",
+      "text": "Deanna monitors Layla Hassan from a hotel room in Egypt while Layla travels to the Qattara Depression.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "Layla Hassan",
+        "Qattara Depression"
+      ]
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "label": "October 2017",
+      "text": "Sigma Team storms Deanna's hotel room. Layla hears gunshots through the comm-link before it goes dark.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Egypt",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins",
+      "refs": [
+        "Sigma Team",
+        "Layla Hassan"
+      ]
+    },
+    {
+      "year": 2018,
+      "circa": true,
+      "label": "c. 2018",
+      "text": "In the Throne Room of Atlantis, Juhani Otso Berg tells Layla that his men killed Deanna.",
+      "media": [
+        "The Fate of Atlantis: Judgment of Atlantis"
+      ],
+      "place": "Atlantis",
+      "spoiler": "major",
+      "spoiler_media": "The Fate of Atlantis: Judgment of Atlantis",
+      "refs": [
+        "Juhani Otso Berg",
+        "Layla Hassan"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abstergo Industries",
+      "kind": "member-of",
+      "label": "employer"
+    },
+    {
+      "to": "Lineage Discovery and Acquisition",
+      "kind": "member-of",
+      "label": "division",
+      "note": "She served on its Medical Team."
+    },
+    {
+      "to": "Layla Hassan",
+      "kind": "friend-of",
+      "label": "friend and colleague",
+      "note": "The two were sent to Egypt together in October 2017."
+    },
+    {
+      "to": "Sigma Team",
+      "kind": "killed-by",
+      "label": "killers",
+      "note": "Sigma Team was sent to terminate her and Layla.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Juhani Otso Berg",
+      "kind": "killed-by",
+      "label": "commander of her killers",
+      "note": "Berg confirmed that his men had killed her.",
+      "spoiler": "major",
+      "spoiler_media": "The Fate of Atlantis: Judgment of Atlantis"
+    },
+    {
+      "to": "Abstergo Philadelphia Facility",
+      "kind": "lived-in",
+      "label": "workplace"
+    },
+    {
+      "to": "Egypt",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "minor",
+      "note": "Extracts Milton Jones's blood in the surveillance entry \"The Look of Love\"."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Layla's present-day colleague. ||Abstergo sends Sigma Team after her, and she goes silent over the comm-link.||"
+    },
+    {
+      "media": "The Fate of Atlantis: Judgment of Atlantis",
+      "role": "mentioned",
+      "note": "||Berg confirms his men killed her.||"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Deanna Geary",
+      "url": "https://assassinscreed.fandom.com/wiki/Deanna_Geary",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 55,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-the-engine-of-history-the-magus-conspiracy",
+      "title": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-the-engine-of-history-the-magus-conspiracy.wiki",
+      "source_chars": 61722,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-the-engine-of-history-the-magus-conspiracy.json",
+      "appears_in": []
+    }
+  ]
+}

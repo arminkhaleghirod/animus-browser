@@ -1,0 +1,177 @@
+{
+  "id": "boston-massacre",
+  "type": "event",
+  "wiki_title": "Boston Massacre",
+  "name": "Boston Massacre",
+  "aliases": [
+    "Incident on King Street"
+  ],
+  "tagline": "British soldiers fire on a Boston crowd outside the Old State House, 5 March 1770",
+  "summary": "On 5 March 1770 British soldiers shot into a crowd of protesters in front of the Old State House on King Street in Boston, killing five. In *Assassin's Creed III* the young Assassin trainee Connor goes to Boston that day and is caught up in the aftermath, which brings him together with Samuel Adams.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1770,
+    "end": 1770,
+    "label": "Colonial Boston"
+  },
+  "facts": {
+    "start": {
+      "year": 1770,
+      "month": 3,
+      "day": 5,
+      "label": "5 March 1770",
+      "place": "Boston"
+    },
+    "end": {
+      "year": 1770,
+      "month": 3,
+      "day": 5,
+      "label": "5 March 1770",
+      "place": "Boston"
+    },
+    "place": "Boston",
+    "outcome": "Five colonists died, and the Patriots won the propaganda contest over how the shooting was remembered.",
+    "part_of": "American Revolution"
+  },
+  "sections": [
+    {
+      "heading": "Tension over taxes",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "British colonists across North America had resented Parliament's tax acts since the end of the [[French and Indian War]] in 1763. Parliament passed them to fill an empty treasury, and the colonists called them oppressive, since nobody in Parliament spoke for them. Colonial protest had already forced the repeal of the Stamp Act, and Bostonians took that as a reason to keep pushing back.\n\nOn 5 March 1770 the spark was an argument over a wig-maker's bill. A mob took to the streets, and hundreds of colonists converged on the [[Old State House]], where eight British soldiers were trapped in front of the entrance. The crowd threw snowballs and stones and shouted its grievances, while colonists and soldiers fought in the nearby streets. The soldiers' commander, Captain [[Thomas Preston]], tried to talk the crowd down. He admitted that the muskets were loaded, and the protesters dared him to fire."
+    },
+    {
+      "heading": "The Templars on the rooftops",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The [[Templars]] saw an opening in the standoff. ||Their Grand Master, [[Haytham Kenway]], posted men with muskets on the rooftops around the square.|| [[Achilles Davenport]], Mentor of the [[American Brotherhood of Assassins|Colonial Brotherhood]], spotted them and told his pupil [[Ratonhnhaké:ton]], called Connor, to trail the man he had watched receiving orders from Haytham.\n\nConnor tracked him to a roof on the south side of the square and ||killed him before he could shoot. The dying man pointed to a second Templar on the opposite roof, Haytham's protégé [[Charles Lee]], who fired a pistol into the air.|| The soldiers below heard the shot and thought they were about to be slaughtered. Private Hugh Montgomery shouted \"Damn you, fire!\" and the soldiers opened fire against their orders, killing three at once and wounding several more. ||Haytham had seen Connor on the roof and pointed him out to a soldier as the man who had started the shooting.||"
+    },
+    {
+      "heading": "Propaganda and trials",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Two more of the wounded died afterward. Patriot propaganda, most famously an engraving by [[Paul Revere]] of an orderly line of soldiers firing into unarmed civilians, called the shooting a massacre. The British called it the Incident on King Street, and the American name won out. The event became a symbol of British oppression and a founding event of the American Revolution.\n\nAll eight soldiers were arrested. Six, Preston among them, were acquitted. The other two were convicted of manslaughter, and their punishment was reduced from death to branding on the thumb. The wig-maker at the center of the original quarrel cut his prices, while the Patriots used the dead to draw in more supporters."
+    },
+    {
+      "heading": "Connor in Boston",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Achilles left Connor to his predicament as a lesson in social stealth. [[Samuel Adams]], a Patriot leader, sent a messenger to help him, and the two met that night at [[Faneuil Hall]]. Adams showed him how to tear down wanted posters and bribe heralds, then introduced him to the tunnels the [[Freemasons]] had dug under Boston. Through them they reached a printer's shop, where Adams arranged a revised printing to clear Connor's name. Connor left Boston by ship and returned to the [[Davenport Homestead]].\n\nThe meeting began a friendship between the [[Sons of Liberty]] and the Assassins. Connor later took part in the battles of [[Battle of Bunker Hill|Bunker Hill]], [[Battle of Monmouth|Monmouth]] and [[Battle of the Chesapeake|the Chesapeake]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1770,
+      "month": 3,
+      "day": 5,
+      "label": "5 March 1770",
+      "text": "Soldiers guarding the Old State House on King Street fire into a crowd of protesters, killing three at once and wounding several more.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Thomas Preston",
+        "Old State House"
+      ]
+    },
+    {
+      "year": 1770,
+      "month": 3,
+      "day": 5,
+      "label": "5 March 1770",
+      "text": "Charles Lee fires a pistol into the air, and the panicked soldiers open fire. Haytham then names Connor as the instigator.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Charles Lee",
+        "Haytham Kenway",
+        "Ratonhnhaké:ton"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1770,
+      "month": 3,
+      "day": 5,
+      "label": "5 March 1770",
+      "text": "Connor meets Samuel Adams at Faneuil Hall, and Adams has the press revise its account to clear him before Connor leaves Boston by ship.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Samuel Adams",
+        "Faneuil Hall",
+        "Ratonhnhaké:ton"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Boston",
+      "kind": "occurred-at",
+      "label": "city"
+    },
+    {
+      "to": "American Revolutionary War",
+      "kind": "part-of",
+      "label": "wider conflict",
+      "note": "The shooting became a founding event of the American Revolution."
+    },
+    {
+      "to": "Louisiana Rebellion",
+      "kind": "successor-of",
+      "label": "previous event",
+      "note": "The previous entry in the wiki's timeline."
+    },
+    {
+      "to": "Boston Tea Party",
+      "kind": "predecessor-of",
+      "label": "next event"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "major",
+      "note": "The whole of the memory A Trip to Boston."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Corey May, the scriptwriter of Assassin's Creed III, said in The Art of Assassin's Creed III that the cause of the shooting is unclear in the historical record, so the Templars were written in as the hidden hand behind it.",
+      "kind": "development"
+    },
+    {
+      "text": "Apart from the Templar plot, the game follows the history closely. Shaun Hastings's database entry says a soldier struck by a stone dropped his musket and the shooting followed. In reality that soldier was Hugh Montgomery, the same man who shouted the order to fire. In the memory Montgomery shouts it the moment he hears Lee's pistol, with no stone thrown, and the game never says the two are one man.",
+      "kind": "history"
+    },
+    {
+      "text": "Only men were shot in the real event, and one of the dead was the sailor Crispus Attucks, who was of African and Nipmuc descent. The memory shows a random number of bodies, some of them women, and none of them is Attucks.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boston Massacre",
+      "url": "https://assassinscreed.fandom.com/wiki/Boston_Massacre",
+      "site": "acwiki"
+    }
+  ]
+}

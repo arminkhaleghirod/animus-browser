@@ -1,0 +1,62 @@
+{
+  "id": "abbasiyah",
+  "type": "location",
+  "wiki_title": "Abbasiyah",
+  "name": "Abbasiyah",
+  "aliases": [],
+  "tagline": "Southwestern district of Baghdad and the city's main center of learning",
+  "summary": "Abbasiyah was the southwestern district of Baghdad and the city's main cultural hub. It was home to the House of Wisdom, where scholars gathered and passed on knowledge from the Abbasid Caliphate and beyond. It is a district of *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad, 860s"
+  },
+  "facts": {
+    "kind": "district",
+    "parent": "Baghdad",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A district of scholars",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Abbasiyah lay in the southwest of [[Baghdad]]. In the 860s, [[Tabid Al-Nubi]] described it to [[Basim Ibn Ishaq]] as the heart of learning in the city, where the world's knowledge could be found.\n\nIt held the [[House of Wisdom]], where intellectuals from the [[Abbasid Caliphate]] and beyond gathered and passed on what they knew. The district divided into three areas. [[Haylanah]] held the [[Dome of the Ass]], the [[The Great Bimaristan|Great Bimaristan]] and a hammam. The [[Suburb of Kahtabah]] held the [[The Four Markets|Four Markets]] and the [[Scholar's Estate]]. [[Yasiriyah]] held the House of Wisdom, an observatory and a scriptorium."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Baghdad",
+      "kind": "part-of",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "Tabid Al-Nubi describes the district to Basim Ibn Ishaq."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "setting"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Abbasiyah",
+      "url": "https://assassinscreed.fandom.com/wiki/Abbasiyah",
+      "site": "acwiki"
+    },
+    {
+      "title": "Database: Abbasiyah",
+      "url": "https://assassinscreed.fandom.com/wiki/Database:_Abbasiyah",
+      "site": "acwiki"
+    }
+  ]
+}

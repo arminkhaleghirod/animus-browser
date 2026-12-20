@@ -1,0 +1,84 @@
+{
+  "assignment": "lexicon",
+  "batch": 15,
+  "of": 16,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "synchronization",
+      "title": "Synchronization",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sy/synchronization.wiki",
+      "source_chars": 18944,
+      "wikipedia": null,
+      "output": "data/entities/concept/synchronization.json",
+      "appears_in": []
+    },
+    {
+      "id": "initiation-into-the-assassin-order",
+      "title": "Initiation into the Assassin Order",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/in/initiation-into-the-assassin-order.wiki",
+      "source_chars": 18544,
+      "wikipedia": null,
+      "output": "data/entities/concept/initiation-into-the-assassin-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Ezio's induction into the Order after the Apple duel"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Ceremony that brings Claudia and apprentices into the Order."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Assassin initiation Ezio goes through in Constantinople"
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Arno's induction into the Brotherhood after he leaves the Templars."
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Basim's induction into the Hidden Ones at Alamut."
+        }
+      ]
+    },
+    {
+      "id": "helix",
+      "title": "Helix",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/he/helix.wiki",
+      "source_chars": 10996,
+      "wikipedia": null,
+      "output": "data/entities/concept/helix.json",
+      "appears_in": []
+    },
+    {
+      "id": "phoenix-project",
+      "title": "Phoenix Project",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ph/phoenix-project.wiki",
+      "source_chars": 9694,
+      "wikipedia": null,
+      "output": "data/entities/concept/phoenix-project.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Abstergo's Isu-genome project, targeted by Bishop's Initiates in the present day."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 138,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "haiti",
+      "title": "Haiti",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ha/haiti.wiki",
+      "source_chars": 6550,
+      "wikipedia": null,
+      "output": "data/entities/location/haiti.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Origin of the Precursor box and the 1751 earthquake."
+        }
+      ]
+    },
+    {
+      "id": "new-york",
+      "title": "New York",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ne/new-york.wiki",
+      "source_chars": 6534,
+      "wikipedia": null,
+      "output": "data/entities/location/new-york.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Northern frontier where Aveline meets Connor and tracks George"
+        }
+      ]
+    },
+    {
+      "id": "buckingham-palace",
+      "title": "Buckingham Palace",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/bu/buckingham-palace.wiki",
+      "source_chars": 6128,
+      "wikipedia": null,
+      "output": "data/entities/location/buckingham-palace.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Site of the Queen's Ball and Starrick's final stand"
+        }
+      ]
+    },
+    {
+      "id": "saint-denis",
+      "title": "Saint-Denis",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sa/saint-denis.wiki",
+      "source_chars": 5914,
+      "wikipedia": null,
+      "output": "data/entities/location/saint-denis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Second area and the Dead Kings tomb-raiding grounds."
+        }
+      ]
+    }
+  ]
+}

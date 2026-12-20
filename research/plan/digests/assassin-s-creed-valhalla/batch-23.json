@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 23,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/23.md",
+  "pages": [
+    {
+      "title": "Old Wounds",
+      "slug": "old-wounds",
+      "path": "research/cache/acwiki/text/ol/old-wounds.wiki",
+      "date": "c. 875",
+      "location": "Essex, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 21674
+    },
+    {
+      "title": "Taken",
+      "slug": "taken",
+      "path": "research/cache/acwiki/text/ta/taken.wiki",
+      "date": "c. 875",
+      "location": "Essex, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 9776
+    },
+    {
+      "title": "Twists and Turns",
+      "slug": "twists-and-turns",
+      "path": "research/cache/acwiki/text/tw/twists-and-turns.wiki",
+      "date": "c. 875",
+      "location": "Essexe, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 14470
+    },
+    {
+      "title": "Reporting on Essexe",
+      "slug": "reporting-on-essexe",
+      "path": "research/cache/acwiki/text/re/reporting-on-essexe.wiki",
+      "date": "c. 875",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1708
+    }
+  ]
+}

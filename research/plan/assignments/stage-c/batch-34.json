@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 34,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "john-elliotson",
+      "title": "John Elliotson",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/jo/john-elliotson.wiki",
+      "source_chars": 7621,
+      "wikipedia": null,
+      "output": "data/entities/character/john-elliotson.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Creator of Starrick's Soothing Syrup, killed by Jacob"
+        }
+      ]
+    },
+    {
+      "id": "david-brewster",
+      "title": "David Brewster",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/da/david-brewster.wiki",
+      "source_chars": 7604,
+      "wikipedia": null,
+      "output": "data/entities/character/david-brewster.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Croydon laboratory Templar killed by Evie"
+        }
+      ]
+    },
+    {
+      "id": "hetepi",
+      "title": "Hetepi",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/he/hetepi.wiki",
+      "source_chars": 7471,
+      "wikipedia": null,
+      "output": "data/entities/character/hetepi.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "The Lizard, a Memphis priest who cursed the city."
+        }
+      ]
+    }
+  ]
+}

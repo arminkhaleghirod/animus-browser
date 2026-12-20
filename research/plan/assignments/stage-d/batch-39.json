@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 39,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-pirates",
+      "title": "Assassin's Creed: Pirates",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-pirates.wiki",
+      "source_chars": 25558,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-pirates.json",
+      "appears_in": []
+    }
+  ]
+}

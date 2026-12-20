@@ -1,0 +1,206 @@
+{
+  "id": "tower-of-london",
+  "type": "location",
+  "wiki_title": "Tower of London",
+  "name": "Tower of London",
+  "aliases": [
+    "Her Majesty's Royal Palace and Fortress"
+  ],
+  "tagline": "Royal fortress and prison on the north bank of the Thames",
+  "summary": "The Tower of London, formally Her Majesty's Royal Palace and Fortress, is a castle in the City of London built between 1078 and 1399. It was a royal residence and a prison, and it houses the Crown Jewels. It is a main setting of *Assassin's Creed: Syndicate* and its Last Maharaja expansion.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1078,
+    "end": 1916,
+    "label": "Medieval fortress to the First World War"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "City of London",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The fortress",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The Tower of London stands in the [[City of London]] on the north bank of the [[River Thames]]. Its construction ran from 1078 to 1399. The [[Queen's Guard|Royal Guard]] protects it, under a constable.\n\nThe White Tower, at the middle of the fortress, was planned as a home for royalty. Over the centuries it took on other uses, above all as a prison, and today it guards the British Crown Jewels."
+    },
+    {
+      "heading": "Prisoners, a cache and a stolen diamond",
+      "media": [
+        "Assassin's Creed: Gold",
+        "Assassin's Creed: Syndicate",
+        "The Last Maharaja"
+      ],
+      "body": "During the [[Great Recoinage of 1696|Great Recoinage]] of 1696, the counterfeiter [[William Chaloner]] was held in the Tower after the [[British Brotherhood of Assassins|British Assassin]] [[Omar Khaled]] and Sir [[Isaac Newton]] exposed his crimes.\n\nIn the 1720s or 1730s, the British Assassin leader [[Edward Kenway]] hid a cache in the Tower that held a [[Shroud of Eden 2|Shroud of Eden]]. In 1847 Queen [[Victoria]]'s husband, Prince Albert, found the cache and moved it to a vault beneath [[Buckingham Palace]].\n\nMen under the [[British Rite of the Templar Order|British Templar]] [[Lucy Thorne]] overran the Tower in 1868. She was looking for the Shroud, which she knew of from [[Edward Kenway's journal]], and she did not know it had been moved. The Assassin [[Evie Frye]] infiltrated the Tower to stop her. She killed the Templars dressed as Royal Guardsmen, freed the garrison's constable, [[Miller]], and passed herself off as a prisoner. ||@Assassin's Creed: Syndicate: She then assassinated Thorne and fled as the Royal Guard retook the Tower.||\n\nLater that year the last Maharaja of the [[Sikh Empire]], [[Duleep Singh]], planned with Evie and her twin brother [[Jacob Frye]] to take the [[Koh-i-Noor]] diamond, said to be kept in the Tower, so that it could be returned to [[India]]. At a party in the Tower, Templars of the [[East India Company|British Indian Company]] stole the diamond and planted it on Singh, hoping to frame him and damage relations between India and Britain. Jacob got the stone back before the guards could search Singh and handed it to Evie, who carried it out of the Tower."
+    },
+    {
+      "heading": "The Tower in the First World War",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "By the late 19th century the Tower had little left to do except draw visitors. In the [[World War I|First World War]] the [[British Army]] drilled recruits there and kept prisoners of war. Twelve German spies were shot there by firing squad between 1914 and 1915, the first execution in the building for over 150 years. ||The first to die, [[Carl Hans Lody]], reportedly wrote a note of thanks for his captors' hospitality and shook the hand of every man in the firing squad.||\n\nIn 1916 a spy known as the Magpie was a prisoner in the Tower. He was about to reveal the existence of the Brotherhood, and ||the Assassin [[Lydia Frye]] infiltrated the Tower and killed him||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1078,
+      "label": "1078 to 1399",
+      "text": "The Tower is built in stages over more than three centuries.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1696,
+      "label": "1696",
+      "text": "William Chaloner is held in the Tower during the Great Recoinage, after Omar Khaled and Isaac Newton expose his counterfeiting.",
+      "media": [
+        "Assassin's Creed: Gold"
+      ],
+      "refs": [
+        "William Chaloner",
+        "Omar Khaled",
+        "Isaac Newton",
+        "Great Recoinage of 1696"
+      ]
+    },
+    {
+      "year": 1725,
+      "circa": true,
+      "label": "1720s or 1730s",
+      "text": "Edward Kenway hides a cache containing a Shroud of Eden in the Tower.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "Shroud of Eden 2"
+      ]
+    },
+    {
+      "year": 1847,
+      "label": "1847",
+      "text": "Prince Albert finds the cache and moves it to a vault beneath Buckingham Palace.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Albert of Saxe-Coburg and Gotha",
+        "Buckingham Palace vault"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Lucy Thorne's men take the Tower in search of the Shroud. Evie Frye infiltrates it, rescues the constable Miller and assassinates Thorne.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Lucy Thorne",
+        "Evie Frye",
+        "Miller"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "At a party in the Tower, Templars steal the Koh-i-Noor and plant it on Duleep Singh. Jacob Frye recovers it and Evie Frye smuggles it out.",
+      "media": [
+        "The Last Maharaja"
+      ],
+      "refs": [
+        "Duleep Singh",
+        "Koh-i-Noor",
+        "Jacob Frye",
+        "Evie Frye"
+      ]
+    },
+    {
+      "year": 1914,
+      "label": "1914 to 1915",
+      "text": "Twelve German spies are shot by firing squad at the Tower, the first executions there in more than 150 years.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Carl Hans Lody"
+      ]
+    },
+    {
+      "year": 1916,
+      "label": "1916",
+      "text": "The spy called the Magpie is held in the Tower. Lydia Frye infiltrates it and kills him before he can reveal the Brotherhood.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Lydia Frye"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "City of London",
+      "kind": "located-in",
+      "label": "district"
+    },
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "River Thames",
+      "kind": "located-in",
+      "label": "river",
+      "note": "It stands on the north bank."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned",
+      "note": "Shown in a picture only."
+    },
+    {
+      "media": "Assassin's Creed: Brahman",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "main-setting",
+      "note": "Evie Frye hunts the Shroud of Eden in the Tower and assassinates Lucy Thorne there."
+    },
+    {
+      "media": "The Last Maharaja",
+      "role": "setting",
+      "note": "Site of the party at which the Koh-i-Noor is stolen and recovered."
+    },
+    {
+      "media": "Assassin's Creed: The Official Movie Novelization",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Gold",
+      "role": "setting",
+      "note": "William Chaloner is held there in 1696."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Tower of London",
+      "url": "https://assassinscreed.fandom.com/wiki/Tower_of_London",
+      "site": "acwiki"
+    }
+  ]
+}

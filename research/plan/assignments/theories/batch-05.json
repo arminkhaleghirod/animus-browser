@@ -1,0 +1,160 @@
+{
+  "assignment": "theories",
+  "batch": 5,
+  "of": 5,
+  "theories": [
+    {
+      "id": "theory-the-spin-offs-are-canon",
+      "output": "data/entities/theory/theory-the-spin-offs-are-canon.json",
+      "candidates": [
+        {
+          "title": "Spin-off games like Altair's Chronicles count as canon",
+          "claim": "Side games such as Assassin's Creed: Altair's Chronicles are part of the main canon and their small details should be used when building the wider story.",
+          "status": "open",
+          "status_reason": "The wiki's own treatment (no non-canon tag on the Altair's Chronicles page) and its use as precedent are the only support in the sources; no Ubisoft statement was found.",
+          "popularity": "known",
+          "summary": "Fans and wiki editors argue that handheld and mobile spin-offs carry canon details. Editors cited Altair's Chronicles, The Secret Crusade and other side titles as precedent for integrating spin-off material. They warned that dropping one side game could lead to arbitrary retcons of others.",
+          "evidence_for": [
+            "Editors cite Altair's Chronicles, The Secret Crusade, the original Assassin's Creed, II and Memories as precedent for integrated side-game material (wiki letter).",
+            "The cached wiki page for Altair's Chronicles carries no non-canon marker, unlike pages such as Shao Jun's non-canon page (wiki cache)."
+          ],
+          "evidence_against": [
+            "No Ubisoft statement was found that formally places Altair's Chronicles in canon; the argument rests on wiki practice and precedent (wiki letter)."
+          ],
+          "entities": [
+            "Altair Ibn-La'Ahad",
+            "Assassin's Creed: Altair's Chronicles",
+            "The Secret Crusade",
+            "Memories",
+            "Chronicles China",
+            "Shao Jun"
+          ],
+          "first_seen": "Wiki editors' 2017 open letter on Discovery's canonicity",
+          "sources": [
+            {
+              "title": "Assassin's Creed Wiki board thread: open letter on Discovery's canon status (2017)",
+              "url": "https://assassinscreedwiki.accesstheanimus.com/wiki/Board_Thread:Series_general_discussion/@comment-18014300-20170331201308",
+              "site": "fansite"
+            }
+          ],
+          "angle": "canon-and-retcons"
+        }
+      ]
+    },
+    {
+      "id": "theory-the-guide-and-the-ego",
+      "output": "data/entities/theory/theory-the-guide-and-the-ego.json",
+      "candidates": [
+        {
+          "title": "The Guide and Ego are Layla and Desmond in the Grey",
+          "claim": "The Guide and Ego are digital forms of Layla Hassan and Desmond Miles, both trapped in the Grey.",
+          "status": "open",
+          "status_reason": "No release names either entity, so the identity question is still unsettled; the theory rests on press and video analysis.",
+          "popularity": "known",
+          "summary": "Fans pair Layla, who stayed in the Grey as a being of light at the end of Valhalla, with Desmond, and ask whether the two Animus voices in Shadows are them. The argument is that both characters changed sides and could have become digital beings there. The WatchMojo piece that raises it calls the idea unlikely, but the question keeps coming back in discussion.",
+          "evidence_for": [
+            "Valhalla: Layla joins the Reader in the Grey and becomes a being of pure light.",
+            "Shadows, via the WatchMojo article: Layla left Abstergo's side and Desmond returned to the Assassins, so both could have changed sides and become digital beings.",
+            "Shadows: the Guide and Ego speak through the Animus as disembodied voices, which fits the idea of digital remains."
+          ],
+          "evidence_against": [
+            "Shadows: the Animus Hub never names the Guide or Ego as Layla or Desmond.",
+            "Valhalla: Layla's arc closes with her deliberate choice to stay with the Reader, which the WatchMojo article says does not fit this reading.",
+            "The source article itself calls the idea unlikely."
+          ],
+          "entities": [
+            "Guide",
+            "Ego",
+            "Layla Hassan",
+            "Desmond Miles",
+            "the Grey",
+            "the Reader"
+          ],
+          "sources": [
+            {
+              "title": "Assassin's Creed Shadows Ending and Theories Explained (WatchMojo article)",
+              "url": "https://www.watchmojo.com/articles/creed-shadows-ending-explained-ending-theories",
+              "site": "press"
+            }
+          ],
+          "angle": "shadows-and-now"
+        },
+        {
+          "title": "The Guide and Ego are rival AIs built by opposing sides",
+          "claim": "The Guide and Ego are AIs, one built by the Templars and the other by the Assassins, and each carries its maker's ideology.",
+          "status": "open",
+          "status_reason": "The Animus Hub has the two argue over morality and free will but never says who built either one.",
+          "popularity": "known",
+          "summary": "Fans read Ego as the Templar voice, pushing control and peace through management, and the Guide as the Assassin voice, pushing choice and freedom. The Rift 4 argument over morality and free will is the main scene cited. The same article that describes this reading says it does not quite make sense, since Ego seems unaware the Guide can interfere with it.",
+          "evidence_for": [
+            "Shadows, Animus Hub Rift 4: the Guide and Ego argue over morality and free will in the Memory Corridor.",
+            "Shadows: Ego is said to subdue the user through the Bleeding Effect, while the Guide warns the user against it.",
+            "Shadows: the Guide says Abstergo's content is designed to soothe, which the article ties to the Templar side."
+          ],
+          "evidence_against": [
+            "Shadows, Animus Hub Rift 4: the Guide says neither of them will control the user's fate, so neither clearly serves a faction.",
+            "The WatchMojo article says Ego appears unaware of the Guide's interference, which undercuts the idea that both are deliberately placed on opposing sides."
+          ],
+          "entities": [
+            "Guide",
+            "Ego",
+            "Templars",
+            "Assassins",
+            "Bleeding Effect"
+          ],
+          "sources": [
+            {
+              "title": "Assassin's Creed Shadows Ending and Theories Explained (WatchMojo article)",
+              "url": "https://www.watchmojo.com/articles/creed-shadows-ending-explained-ending-theories",
+              "site": "press"
+            },
+            {
+              "title": "Animus EGO user (fan wiki)",
+              "url": "https://assassinscreedwiki.accesstheanimus.com/wiki/Animus_EGO_user",
+              "site": "fansite"
+            }
+          ],
+          "angle": "shadows-and-now"
+        }
+      ]
+    },
+    {
+      "id": "theory-apple-resistance-and-isu-blood",
+      "output": "data/entities/theory/theory-apple-resistance-and-isu-blood.json",
+      "candidates": [
+        {
+          "title": "Altaïr and Ezio resist the Apple because of non-human blood",
+          "claim": "Altaïr and Ezio are immune to the Apples' mind control because they carry non-human ancestry, so not every Assassin would be immune.",
+          "status": "partly-confirmed",
+          "status_reason": "The Apple of Eden lore in the cached wiki confirms that people with mixed Isu genes can resist the Apples, citing Altaïr; it does not state the reason was Ezio's blood, and it does not say all Assassins are immune.",
+          "popularity": "known",
+          "summary": "A 2010 Game Informer reader wrote in that Altaïr and Ezio shrug off the Apple because they are partly non-human, so the trait would not be shared by all Assassins. The wiki's Apple lore supports the general mechanism, through mixed Isu genes, though it does not name Ezio as an example of that mechanism.",
+          "evidence_for": [
+            "Assassin's Creed (2007): Altaïr is unmoved and unharmed when Al Mualim holds him with an Apple (per the cached wiki's Apple of Eden lore, drawing on the game)",
+            "Assassin's Creed II: Ezio stands unaffected by the Apple's power during the fight with Rodrigo Borgia (per the cached wiki's Ezio entry)"
+          ],
+          "evidence_against": [
+            "The Apple lore describes resistance as varying: minor resistance for some mixed-gene people and total immunity for others, so the theory's claim that Assassins as a group lack immunity is not stated either way",
+            "Game Informer reader letters from 2010 offered this as a guess, not as something a release says"
+          ],
+          "entities": [
+            "Altaïr Ibn-La'Ahad",
+            "Ezio Auditore da Firenze",
+            "Al Mualim",
+            "Rodrigo Borgia",
+            "Apple of Eden",
+            "Isu"
+          ],
+          "sources": [
+            {
+              "title": "Game Informer: Reader Bytes, Assassin's Creed II theories (2010)",
+              "url": "https://gameinformer.com/blogs/editors/b/gireiner_blog/archive/2010/01/04/reader-bytes-assassin-s-creed-ii-theories",
+              "site": "press"
+            }
+          ],
+          "angle": "altair-ezio"
+        }
+      ]
+    }
+  ]
+}

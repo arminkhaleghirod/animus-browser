@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-b",
+  "batch": 1,
+  "of": 95,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "american-brotherhood-of-assassins",
+      "title": "American Brotherhood of Assassins",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/am/american-brotherhood-of-assassins.wiki",
+      "source_chars": 197757,
+      "wikipedia": null,
+      "output": "data/entities/faction/american-brotherhood-of-assassins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Colonial Brotherhood Shay serves before switching sides."
+        }
+      ]
+    }
+  ]
+}

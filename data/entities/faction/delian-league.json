@@ -1,0 +1,186 @@
+{
+  "id": "delian-league",
+  "type": "faction",
+  "wiki_title": "Delian League",
+  "name": "Delian League",
+  "aliases": [],
+  "tagline": "Athenian-led alliance of Greek city-states formed in 478 BCE against Persia",
+  "summary": "The Delian League was an association of Greek city-states led by Athens, formed in 478 BCE to fight the Achaemenid Empire. By 431 BCE it stood against Sparta's Peloponnesian League in the Peloponnesian War, which the Athenian side's dominance over its own members helped start.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -478,
+    "end": -431,
+    "label": "Classical Greece"
+  },
+  "facts": {
+    "kind": "military",
+    "founded": {
+      "year": -478,
+      "label": "478 BCE"
+    },
+    "headquarters": "Athens",
+    "leaders": [
+      {
+        "who": "Athens"
+      }
+    ],
+    "creed": "Pool money and supplies among Aegean city-states to fight the Achaemenid Empire."
+  },
+  "sections": [
+    {
+      "heading": "Origins against Persia",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Founded in 478 BCE, the League existed to fight the [[Achaemenid Empire]] in the [[Greco-Persian Wars]]. It began with [[Ionia]]n cities and the islands of the [[Aegean Sea]], which paid money and supplied materiel for the joint war effort. [[Athens]] led it from [[Attika]]."
+    },
+    {
+      "heading": "The road to the Peloponnesian War",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Athens dominated its fellow members heavily, and its growing power led to open war with [[Sparta]] and the [[Peloponnesian League]] in 431 BCE. When the [[Peloponnesian War]] broke out, many more city-states joined the Delian League to help Athens.\n\nThe member states in 431 BCE were Attika (Athens), the Silver Islands, the Pirate Islands, the Hephaistos Islands, the Abantis Islands, the Petrified Islands, Paros Island, the Southern Sporades, Pephka, Kythera Island and Messara.\n\n||@Assassin's Creed: Odyssey: Many of the League's more influential leaders were secretly members of the [[Cult of Kosmos]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -478,
+      "label": "478 BCE",
+      "text": "The League is created to fight the Achaemenid Empire. Its first members are Ionian cities and the Aegean islands.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Achaemenid Empire",
+        "Ionia",
+        "Aegean Sea"
+      ]
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Athens' dominance over its fellow members and its rising power lead to war with Sparta's Peloponnesian League. Many more city-states join the Delian League.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Peloponnesian War",
+        "Sparta",
+        "Athens"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Athens",
+      "kind": "based-in",
+      "label": "leading city"
+    },
+    {
+      "to": "Attika",
+      "kind": "based-in",
+      "label": "centre of the League"
+    },
+    {
+      "to": "Peloponnesian League",
+      "kind": "enemy-of",
+      "label": "Spartan rival",
+      "note": "War between the two leagues began in 431 BCE."
+    },
+    {
+      "to": "Sparta",
+      "kind": "enemy-of",
+      "label": "rival leader of the Peloponnesian League"
+    },
+    {
+      "to": "Achaemenid Empire",
+      "kind": "enemy-of",
+      "label": "founding enemy",
+      "note": "The League was formed in 478 BCE to fight it."
+    },
+    {
+      "to": "Peloponnesian War",
+      "kind": "participated-in",
+      "label": "Athenian side"
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "served-by",
+      "label": "secret members among its leaders",
+      "note": "The Cult placed members among the League's leaders.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Silver Islands",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Pirate Islands",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Hephaistos Islands",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Abantis Islands",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Petrified Islands",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Paros Island",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Southern Sporades",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Pephka",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Kythera Island",
+      "kind": "ally-of",
+      "label": "member state"
+    },
+    {
+      "to": "Messara",
+      "kind": "ally-of",
+      "label": "member state"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Athenian alliance in the Peloponnesian War."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned",
+      "note": "Appears in the Helix Rift events Spears for Hire and For Democracy!"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Delian League",
+      "url": "https://assassinscreed.fandom.com/wiki/Delian_League",
+      "site": "acwiki"
+    }
+  ]
+}

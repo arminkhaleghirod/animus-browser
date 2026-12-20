@@ -1,0 +1,204 @@
+{
+  "id": "abu-l-nuqoud",
+  "type": "character",
+  "wiki_title": "Abu'l Nuqoud",
+  "name": "Abu'l Nuqoud",
+  "aliases": [
+    "Merchant King",
+    "Merchant King of Damascus"
+  ],
+  "tagline": "Wealthy Merchant King of Damascus during the Third Crusade",
+  "summary": "Abu'l Nuqoud was the Merchant King of Damascus, the city's wealthiest man, who lived in a palace in the Noble District and was known for feeding and clothing the poor. In 1191 he was the fourth target in the Hunt for the Nine undertaken by Altaïr Ibn-La'Ahad.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1137,
+    "end": 1191,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "born": {
+      "year": 1137,
+      "circa": true,
+      "label": "c. 1137"
+    },
+    "died": {
+      "year": 1191,
+      "month": 8,
+      "label": "August 1191",
+      "place": "Damascus",
+      "cause": "assassinated",
+      "killer": "Altaïr Ibn-La'Ahad"
+    },
+    "gender": "male",
+    "species": "human",
+    "occupations": [
+      "Merchant King of Damascus"
+    ],
+    "affiliations": [
+      {
+        "group": "Levantine Rite of the Templar Order"
+      },
+      {
+        "group": "Saracens"
+      }
+    ],
+    "voice": "Fred Tatasciore",
+    "first_appearance": "Assassin's Creed"
+  },
+  "sections": [
+    {
+      "heading": "The Merchant King of Damascus",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "Abu'l Nuqoud was the wealthiest man in [[Damascus]], called the [[Merchants|Merchant King]], and lived in a palace in the city's Noble District. He had won the loyalty of many citizens by seeming to save the city from ruin: in its worst days he spent his own fortune on food and clothing and on keeping the people warm. A [[herald]] said his generosity had no limit and that he asked for nothing, and every week he opened his doors to the public for a celebration.\n\nPrivately he hated himself and the people he pretended to serve. Ashamed, he shut himself in his quarters and came out only for his parties, to look down on the crowd from a balcony. Despite the laws of his faith he bought great quantities of wine for his feasts.\n\n||He was one of the nine leading members of the [[Levantine Rite of the Templar Order|Levantine Rite]] of the [[Templars]] during the [[Third Crusade]]. While Damascus starved to pay for [[Saladin]]'s war, he embezzled the city's funds to finance the order across the [[Holy Land]]. The money was to pay for [[Tamir]]'s mass production of weapons in Damascus and for secret payments to [[Majd Addin]], regent of [[Jerusalem]], and [[William of Montferrat]], lord of [[Acre]].||"
+    },
+    {
+      "heading": "The feast of 1191",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "spoiler": "major",
+      "body": "[[Al Mualim]] named Abu'l Nuqoud the fourth target in [[Altaïr Ibn-La'Ahad]]'s [[Hunt for the Nine]]. In the summer of 1191 Altaïr entered the palace during one of its grandest feasts and watched from the courtyard as the host appeared on his balcony, welcomed the nobles and invited them to drink from the wine fountain.\n\nHis speech then turned into an attack on their hypocrisy. They judged him, he said, while paying for a war born of fear and hate, and for them compassion and mercy were empty words. As he finished his toast, the guests who had drunk the wine fell dead of poison, and he ordered his guards to cut down anyone who tried to flee the courtyard.\n\nAltaïr chased him into the palace, cornered him and killed him. Abu'l said he could not finance a war for a God who called his nature an abomination, and he hinted that Altaïr already knew his brothers in the order. He was sure the Templars' new world could not be stopped, and he compared the two of them: \"A minor evil, for a greater good?\""
+    },
+    {
+      "heading": "Appearance and manner",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "Abu'l Nuqoud was obese and wore open velvet robes with yellow patterns and leopard-print fur, leaving his stomach bare. His turban carried a feather brooch, and he wore strands of pearls with a coin pendant. His face was marked by severe acne. Isolated by his shame, he thought his own nature an affront to his subjects."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1137,
+      "circa": true,
+      "label": "c. 1137",
+      "text": "Born.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "Summer 1191",
+      "text": "Altaïr infiltrates the Merchant King's palace during a feast where the wine is poisoned; Abu'l Nuqoud flees and is killed by Altaïr in the palace.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Damascus",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Merchant King's Palace"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Levantine Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Levantine Templar",
+      "note": "One of the nine leading members of the rite.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Tamir",
+      "kind": "ally-of",
+      "label": "weapons maker",
+      "note": "His embezzled funds were to pay for Tamir's weapons production.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Majd Addin",
+      "kind": "ally-of",
+      "label": "regent of Jerusalem",
+      "note": "Received secret payments.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "William of Montferrat",
+      "kind": "ally-of",
+      "label": "lord of Acre",
+      "note": "Received secret payments.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Damascus",
+      "kind": "based-in"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "enemy-of",
+      "label": "Assassin sent after him"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Hunt for the Nine",
+      "kind": "participated-in",
+      "label": "fourth target"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "antagonist",
+      "note": "Fourth of Altaïr's targets; hosts a feast in Damascus."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed (mobile game)",
+      "role": "antagonist",
+      "note": "Appears as Vizier Abull Aswad, in a Templar base at Masyaf."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "The name Abu n-Nuqud is Arabic for \"father of the money\" or \"father of the coins\", a kunya of the kind often used as a nom de guerre."
+    },
+    {
+      "kind": "development",
+      "text": "Creative director Patrice Désilets said the appeal of a character like him is the big party where everyone drinks, then everyone dies, and then you reach him and kill him from behind."
+    },
+    {
+      "kind": "continuity",
+      "text": "He is the only target who carries no weapon; he fights only after reaching a guard tower and being given a sword."
+    },
+    {
+      "kind": "continuity",
+      "text": "In the mobile version he is Vizier Abull Aswad, in heavy armour with the Templar red cross. ||His death is set in 1190 at Masyaf, here a secret Templar base, where Altaïr drops an icicle on his head with a grappling hook.||",
+      "certainty": "disputed"
+    },
+    {
+      "kind": "continuity",
+      "text": "Fans infer that he is homosexual from his dress, his speech about people of all kinds living together, his line about a God who calls him an abomination, the way he caresses one of his guards, and the many characters who call him different.",
+      "certainty": "theory"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Abu'l Nuqoud",
+      "url": "https://assassinscreed.fandom.com/wiki/Abu%27l_Nuqoud",
+      "site": "acwiki"
+    }
+  ]
+}

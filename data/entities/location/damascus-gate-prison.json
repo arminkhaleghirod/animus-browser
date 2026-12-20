@@ -1,0 +1,80 @@
+{
+  "id": "damascus-gate-prison",
+  "type": "location",
+  "wiki_title": "Damascus Gate Prison",
+  "name": "Damascus Gate Prison",
+  "aliases": [],
+  "tagline": "Heavily guarded prison in the Harbiyah district of Baghdad",
+  "summary": "The Damascus Gate Prison was a prison in the Harbiyah district of Baghdad, beside the Iron Gate, and was regarded as the most secure in the city. It is a location in *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad, 860s"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Harbiyah",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "A prison by the Iron Gate",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The prison stood in the [[Harbiyah]] district of [[Baghdad]], next to the [[Iron Gate]]. It took its name from the inner [[Damascus Gate]] in the walls of the [[Round City]]. In his youth, [[Fuladh Al Haami]], later a [[Hidden Ones of Alamut|Hidden One]], came here often to fly a kite over the walls, so that his imprisoned father would know he was near. Fuladh never found out whether his father saw it, and he remembered the prison as a harsh place for the rest of his life."
+    },
+    {
+      "heading": "The jailbreak of the 860s",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "By the 860s the guards were corrupt. They supplied prisoners to [[Mas'ood Al-Ya'qoob]], ||a member of the [[Order of the Ancients]]||, who put them to work at the Order's [[Excavation Site, Baghdad|excavation sites]] in the desert.\n\nOne prisoner was [[Ali ibn Muhammad]], leader of the [[Zanj Rebellion]], moved here from the [[Khurasan Gate Guardhouse]]. [[Basim Ibn Ishaq]] came to free him before he was sent to a dig, working from what the rebels told him and a note found at the guardhouse. He broke in, reached the cell and eliminated the jailer who was torturing Ali. The two then went to the warden's office for a book recording the guards' dealings with Mas'ood. Guards found them there. Ali escaped with the book while Basim held the guards back, and Basim then left the prison himself."
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Basim Ibn Ishaq breaks into the prison and frees Ali ibn Muhammad, who escapes with the warden's book.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Ali ibn Muhammad"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Harbiyah",
+      "kind": "located-in",
+      "label": "district"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "Basim rescues Ali ibn Muhammad from the prison."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Damascus Gate Prison",
+      "url": "https://assassinscreed.fandom.com/wiki/Damascus_Gate_Prison",
+      "site": "acwiki"
+    }
+  ]
+}

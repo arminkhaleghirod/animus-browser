@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 25,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/25.md",
+  "pages": [
+    {
+      "title": "Storming the Walls",
+      "slug": "storming-the-walls",
+      "path": "research/cache/acwiki/text/st/storming-the-walls.wiki",
+      "date": "c. 875",
+      "location": "Portcestre, Suthsexe, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 33619
+    },
+    {
+      "title": "Of All That Has Passed...",
+      "slug": "of-all-that-has-passed",
+      "path": "research/cache/acwiki/text/of/of-all-that-has-passed.wiki",
+      "date": "c. 875",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 14240
+    },
+    {
+      "title": "Reporting on Suthsexe",
+      "slug": "reporting-on-suthsexe",
+      "path": "research/cache/acwiki/text/re/reporting-on-suthsexe.wiki",
+      "date": "c. 875",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2790
+    },
+    {
+      "title": "Reap What Was Sown",
+      "slug": "reap-what-was-sown",
+      "path": "research/cache/acwiki/text/re/reap-what-was-sown.wiki",
+      "date": "c. 875",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 4072
+    }
+  ]
+}

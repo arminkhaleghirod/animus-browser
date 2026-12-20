@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 10,
+  "of": 61,
+  "group": "chain 2 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/10.md",
+  "pages": [
+    {
+      "title": "The Keeper and Kyros",
+      "slug": "the-keeper-and-kyros",
+      "path": "research/cache/acwiki/text/th/the-keeper-and-kyros.wiki",
+      "date": "",
+      "location": "Mortal Encampment, Minos' Faith, Elysium",
+      "source": "Kassandra",
+      "length": 10463
+    },
+    {
+      "title": "The Keeper and the Flame",
+      "slug": "the-keeper-and-the-flame",
+      "path": "research/cache/acwiki/text/th/the-keeper-and-the-flame.wiki",
+      "date": "",
+      "location": "Heart of Elysium, Elysium",
+      "source": "Kassandra",
+      "length": 8259
+    },
+    {
+      "title": "The Keeper, a Killer",
+      "slug": "the-keeper-a-killer",
+      "path": "research/cache/acwiki/text/th/the-keeper-a-killer.wiki",
+      "date": "",
+      "location": "Persephone's Lost Outpost, Minos' Faith, Elysium",
+      "source": "Kassandra",
+      "length": 16423
+    },
+    {
+      "title": "Good News",
+      "slug": "good-news",
+      "path": "research/cache/acwiki/text/go/good-news.wiki",
+      "date": "",
+      "location": "Sunken Temple of Pheraia, Pheraia's Retreat, ElysiumPersephone's Broken Daydream, Pheraia's Retreat, Elysium",
+      "source": "Kassandra",
+      "length": 7642
+    },
+    {
+      "title": "Have Another Drink",
+      "slug": "have-another-drink",
+      "path": "research/cache/acwiki/text/ha/have-another-drink.wiki",
+      "date": "",
+      "location": "Sunken Temple of Pheraia, Pheraia's Retreat, ElysiumHypnos' Path, Pheraia's Retreat, ElysiumAdonis' Gardens, Deukalion's Heritage, Elysium",
+      "source": "Kassandra",
+      "length": 10152
+    }
+  ]
+}

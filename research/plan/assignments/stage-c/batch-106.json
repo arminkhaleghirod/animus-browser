@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 106,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "agate-s-hut",
+      "title": "Agaté's Hut",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ag/agate-s-hut.wiki",
+      "source_chars": 3391,
+      "wikipedia": null,
+      "output": "data/entities/location/agate-s-hut.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Mentor's bayou hideout, where Agaté meets his end"
+        }
+      ]
+    },
+    {
+      "id": "ancient-forge",
+      "title": "Ancient Forge",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/an/ancient-forge.wiki",
+      "source_chars": 3279,
+      "wikipedia": null,
+      "output": "data/entities/location/ancient-forge.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Vault where Kassandra upgrades the Spear of Leonidas"
+        }
+      ]
+    },
+    {
+      "id": "turin-new-york",
+      "title": "Turin, New York",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/tu/turin-new-york.wiki",
+      "source_chars": 3205,
+      "wikipedia": null,
+      "output": "data/entities/location/turin-new-york.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Where the Grand Temple is found in a cave"
+        }
+      ]
+    },
+    {
+      "id": "great-chain",
+      "title": "Great Chain",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gr/great-chain.wiki",
+      "source_chars": 3160,
+      "wikipedia": null,
+      "output": "data/entities/location/great-chain.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Constantinople harbor chain Ezio destroys"
+        }
+      ]
+    }
+  ]
+}

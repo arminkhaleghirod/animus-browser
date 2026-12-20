@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 46,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-codename-hexe",
+      "title": "Assassin's Creed: Codename Hexe",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-codename-hexe.wiki",
+      "source_chars": 7436,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-codename-hexe.json",
+      "appears_in": []
+    }
+  ]
+}

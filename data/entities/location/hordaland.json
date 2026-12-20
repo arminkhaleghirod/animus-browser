@@ -1,0 +1,134 @@
+{
+  "id": "hordaland",
+  "type": "location",
+  "wiki_title": "Hordaland",
+  "name": "Hordaland",
+  "aliases": [
+    "Hordafylke"
+  ],
+  "tagline": "Norwegian county, home of Harald Fairhair's Alrekstad and the Yggdrasil Chamber",
+  "summary": "Hordaland, called Hordafylke in Old Norse times, was a county in Norway that bordered Rogaland to the south. In the 9th century it held Alrekstad, the residence of King Harald Fairhair, and deep in its mountains lay an Isu vault. It merged into Vestland on 1 January 2020.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 872,
+    "end": 2020,
+    "label": "Viking Age Norway to the present day"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Norway",
+    "real_world": true,
+    "status": "merged with Sogn og Fjordane into Vestland on 1 January 2020"
+  },
+  "sections": [
+    {
+      "heading": "The Yggdrasil Chamber",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The [[Yggdrasil|Yggdrasil Chamber]] is an [[Isu]] [[Temple (Isu)|vault]] set deep in the mountains of Hordafylke. ||Shortly before the [[Great Catastrophe]], the [[Æsir]] used Yggdrasil to seed their genetic code into the human gene pool, so that they would be reborn as humans millennia later.||"
+    },
+    {
+      "heading": "Alrekstad and the brothers' journey",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "The Last Chapter"
+      ],
+      "body": "In the 9th century Hordafylke held [[Alrekstad]], the residence of [[Harald Fairhair]], the first King of Norway. In December 872 Harald held an *althing* there and announced that he would [[Unification of Norway|unify]] Norway under his rule. [[Gorm Kjotvesson]] and the [[Wolf Clan]] attended and were banished from the country. [[Eivor Varinsdottir]] and [[Sigurd Styrbjornsson]] of the [[Raven Clan]] were present as well. Their father [[Styrbjorn Sigvaldisson|Styrbjorn]] swore fealty to Harald, as did many other *[[jarl]]s*, but the siblings refused to live under him and settled in [[England]].\n\nIn 877 they came back to find the Yggdrasil Chamber, to which Sigurd's visions were guiding him. They stopped briefly at Alrekstad, where Styrbjorn had sunk into depression and drink. Sigurd quarreled with him over his failures as a father and a leader, and the siblings went on to the chamber. After they plugged themselves into Yggdrasil they experienced a simulation of [[Valhalla (afterlife)|Valhalla]]. ||@Assassin's Creed: Valhalla: Eivor grew disillusioned with it and persuaded Sigurd to leave. As they came out, [[Basim Ibn Ishaq]], the Hidden One who had followed them, attacked. He was the reborn [[Loki]] and wanted revenge on Eivor and Sigurd, the reincarnations of [[Odin]] and [[Týr]]. He was defeated and trapped in [[the Grey]].|| Eivor then went back to England.\n\nAround 889 Eivor visited Harald and Sigurd, who had settled in Norway, at the [[longhouse]] in Alrekstad to say goodbye ||@The Last Chapter: before sailing to [[Vinland]]||. Harald offered her the lead of an expedition to [[Iceland]] to supply his friend [[Ingólfr Arnarson]], and she politely declined."
+    },
+    {
+      "heading": "The present day",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "In 2020 the Assassin [[Layla Hassan]] went to the Yggdrasil Chamber. She hoped to use the Isu supercomputer to reverse the strengthening of the [[Earth]]'s magnetic field, which [[Desmond Miles]] had caused in 2012 by activating the [[global aurora borealis device]]. ||After she entered the Grey, Basim's trapped consciousness helped her reach her goal and tricked her into freeing him. Layla chose to stay inside the Grey with \"[[Desmond Miles|the Reader]]\" and help him study countless [[calculations]]. Basim used the [[Staff of Hermes Trismegistus]], which she had dropped, to rejuvenate his body and be reborn in the modern world.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 872,
+      "month": 12,
+      "label": "December 872",
+      "text": "Harald Fairhair holds an althing at Alrekstad and announces his plan to unify Norway.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Alrekstad",
+      "refs": [
+        "Harald Fairhair",
+        "Unification of Norway",
+        "Alrekstad"
+      ]
+    },
+    {
+      "year": 877,
+      "label": "877",
+      "text": "Eivor and Sigurd return to Hordafylke, visit Alrekstad and reach the Yggdrasil Chamber.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Eivor Varinsdottir",
+        "Sigurd Styrbjornsson",
+        "Yggdrasil"
+      ]
+    },
+    {
+      "year": 889,
+      "circa": true,
+      "label": "c. 889",
+      "text": "Eivor visits Harald and Sigurd at Alrekstad ||before sailing to Vinland||, and declines the Iceland expedition.",
+      "media": [
+        "The Last Chapter"
+      ],
+      "place": "Alrekstad",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Harald Fairhair"
+      ]
+    },
+    {
+      "year": 2020,
+      "label": "2020",
+      "text": "Layla Hassan enters the Yggdrasil Chamber. In the same year Hordaland merges into Vestland.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Layla Hassan"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Norway",
+      "kind": "part-of",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "Eivor and Sigurd travel to Alrekstad and the Yggdrasil Chamber, and Layla Hassan enters the chamber in 2020."
+    },
+    {
+      "media": "The Last Chapter",
+      "role": "setting",
+      "note": "Eivor says goodbye to Harald and Sigurd at Alrekstad."
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "setting"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Hordaland",
+      "url": "https://assassinscreed.fandom.com/wiki/Hordaland",
+      "site": "acwiki"
+    }
+  ]
+}

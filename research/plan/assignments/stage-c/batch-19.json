@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 19,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "cristina-vespucci",
+      "title": "Cristina Vespucci",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/cr/cristina-vespucci.wiki",
+      "source_chars": 10768,
+      "wikipedia": null,
+      "output": "data/entities/character/cristina-vespucci.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Ezio's past lover whose repressed memories return as Rome is renovated."
+        }
+      ]
+    },
+    {
+      "id": "niccolo-polo",
+      "title": "Niccolò Polo",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ni/niccolo-polo.wiki",
+      "source_chars": 10670,
+      "wikipedia": null,
+      "output": "data/entities/character/niccolo-polo.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Receives Altaïr's Codex and guild support in Constantinople"
+        }
+      ]
+    },
+    {
+      "id": "george-westhouse",
+      "title": "George Westhouse",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ge/george-westhouse.wiki",
+      "source_chars": 10474,
+      "wikipedia": null,
+      "output": "data/entities/character/george-westhouse.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Crawley Assassin contact who sends the twins to London"
+        }
+      ]
+    }
+  ]
+}

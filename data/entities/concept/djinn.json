@@ -1,0 +1,145 @@
+{
+  "id": "djinn",
+  "type": "concept",
+  "wiki_title": "Djinn",
+  "name": "Djinn",
+  "aliases": [
+    "Jinn",
+    "Genie"
+  ],
+  "tagline": "Invisible shape-shifting beings of Arab and Islamic belief, and the figure in Basim's nightmares",
+  "summary": "A jinn (also djinn or genie) is a class of sentient beings in Arab culture. In the games the word comes up in a remark by Altaïr in 1190 and in the nightmarish visions that torment the young Basim ibn Ishaq in the 9th century.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 850,
+    "end": 1190,
+    "label": "9th century to 1190"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "In Arab and Islamic tradition",
+      "body": "In [[Arabia|Arab]] culture the jinn are a class of sentient beings. [[Islam]] counts them as a third kind of intelligent life beside angels and humans, between the spiritual and the physical, which makes them invisible and able to change shape. Like humans they have free will to be good or evil, which angels lack. Humans are held to be made of clay, the jinn of smokeless fire and scorching winds.\n\nThey appear throughout the Quran and in folklore such as [[One Thousand and One Nights]], including stories of humans capturing and [[Slavery|enslaving]] them. Diseases and disorders of the mind were also blamed on malicious djinn taking possession of the body.",
+      "media": []
+    },
+    {
+      "heading": "In the games",
+      "body": "In 1190 the Levantine Assassin [[Altaïr Ibn-La'Ahad]] alluded to the stories when he told [[Ayman]], a man he was [[Interrogation|interrogating]], that he was no djinn to be ordered around.\n\nIn the 9th century the young [[thief]] [[Basim Ibn Ishaq]], who became a Hidden One of the [[Assassins]], struggled with nightmarish visions of a djinn. ||@Assassin's Creed: Mirage: The visions turn out to be repressed, traumatic [[Genetic memory|memories]] of his past life as the [[Isu]] [[Loki]], of his imprisonment and torture in the [[Alamut Temple]].||",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles",
+        "Assassin's Creed: Mirage"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 850,
+      "circa": true,
+      "label": "9th century",
+      "text": "Basim ibn Ishaq, a thief who becomes a Hidden One, is haunted by nightmarish visions of a djinn.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Basim Ibn Ishaq"
+      ]
+    },
+    {
+      "year": 850,
+      "circa": true,
+      "label": "9th century",
+      "text": "The djinn visions prove to be Basim's repressed memories of his life as the Isu Loki, specifically of his imprisonment and torture in the Alamut Temple.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Alamut Temple",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Loki",
+        "Alamut Temple"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 1190,
+      "label": "1190",
+      "text": "Altaïr tells Ayman, whom he is interrogating, that he is not a djinn to be ordered around.",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles"
+      ],
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Ayman"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Alamut Temple",
+      "kind": "occurred-at",
+      "label": "site of the remembered captivity",
+      "note": "The memories behind the visions are of imprisonment and torture there.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Altaïr's Chronicles",
+      "role": "mentioned",
+      "note": "Altaïr's remark to Ayman."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned",
+      "note": "Mentioned as a genie."
+    },
+    {
+      "media": "Assassin's Creed: The Golden City",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "major",
+      "note": "Basim's recurring visions."
+    },
+    {
+      "media": "Valley of Memory",
+      "role": "minor",
+      "note": "Listed under the Mirage appearances."
+    },
+    {
+      "media": "Assassin's Creed: Mirage – Daughter of No One",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    },
+    {
+      "media": "Animus Hub",
+      "role": "mentioned",
+      "note": "Mentioned as a genie."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Concept sketches, character-model studies and concept art exist for the djinn, including a set showing it in Basim's Memory Corridor.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Djinn",
+      "url": "https://assassinscreed.fandom.com/wiki/Djinn",
+      "site": "acwiki"
+    },
+    {
+      "title": "el-Zein, Amira (2009). Islam, Arabs, and Intelligent World of the Jinn. Syracuse University Press",
+      "url": "https://assassinscreed.fandom.com/wiki/Djinn",
+      "site": "other"
+    }
+  ]
+}

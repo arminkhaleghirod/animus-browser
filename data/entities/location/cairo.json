@@ -1,0 +1,318 @@
+{
+  "id": "cairo",
+  "type": "location",
+  "wiki_title": "Cairo",
+  "name": "Cairo",
+  "aliases": [
+    "Fustat"
+  ],
+  "tagline": "Capital of Egypt, once called Fustat, where Assassins and Templars were active by the 13th century",
+  "summary": "Cairo is the capital of Egypt and the largest city in the Middle East and Africa. It was originally called Fustat, and both the Assassins and the Templars have been active there. Its history appears in *Assassin's Creed: Mirage*, the *Hawk*, *El Cakr* and *Leila* chapters, *The Resurrection Plot* and *Assassin's Creed III*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 800,
+    "end": 2012,
+    "label": "Fustat to modern Cairo"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Egypt",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Fustat and the rulers of Cairo",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Assassin's Creed: Mirage – Daughter of No One"
+      ],
+      "body": "Cairo was originally called Fustat. The Fatimid dynasty is named as its founder, with the year 969. The [[Fatimid Caliphate]] held it until 1171, the [[Ayyubid dynasty]] until 1250, the [[Mamluk Sultanate]] until 1517 and the [[Ottoman Empire]] until 1914.\n\nIn the early 9th century corruption drove Fustat's people to revolt. [[Tabid Al-Nubi]], sent to study there, joined in, was gravely injured and fled when it failed. In 824 the peddler [[Dervis]] and his bookkeeper [[Roshan]] settled in Fustat. Roshan was arrested on a false charge of robbery, and a hooded stranger freed her to join mercenaries on a mission to take a case from the [[Martyrs of Agaunum]]."
+    },
+    {
+      "heading": "The Scepter of Aset",
+      "media": [
+        "Assassin's Creed 4: Hawk",
+        "Assassin's Creed 5: El Cakr",
+        "Assassin's Creed 6: Leila"
+      ],
+      "body": "In 1250 an [[Egyptian Assassin (1250)|Egyptian Assassin]] was sent to bring the [[Scepter of Aset]], a [[Piece of Eden]], to the [[Mamluks]], who were rebelling against the Ayyubids. The [[Assassins]] and the [[Templars]] were active in Cairo by then. ||@Assassin's Creed 4: Hawk: Templar knights attacked him, but the Scepter reached the Mamluks, who overthrew the Ayyubids and established the [[Bahri dynasty]]||.\n\nIn 1340 the Templars stole the Scepter from Sultan [[Al-Nasir Muhammad]], and the [[Egyptian Brotherhood of Assassins|Egyptian Brotherhood]] sent [[Numa Al'Khamsin]] to recover it. ||@Assassin's Creed 5: El Cakr: The following year the Sultan was assassinated by [[Leila]], a servant the Templars had recruited, and the guards threw her into the dungeon||. Numa brought the Scepter back but refused to hand it over until a new Sultan was appointed, and the insulted Mamluks jailed him. ||@Assassin's Creed 6: Leila: They put him in Leila's cell, and the two escaped together. Later Numa slipped away from Leila in the night and left a rose on the bed||."
+    },
+    {
+      "heading": "From Arno's Apple to the Opera House",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "body": "In August 1794 [[Arno Dorian]] sent an [[Apple of Eden 1|Apple of Eden]] from the [[Saint-Denis Temple]] to the [[Mentor]] of the Assassins in Cairo.\n\nIn 1869 the Egyptian Brotherhood tasked the British Assassin [[Pierrette Arnaud]] with infiltrating the [[Khedivial Opera House]] to assassinate the Templar [[Albert Hawkins]]. ||@Assassin's Creed: The Engine of History – The Resurrection Plot: She killed him and learned that he meant to bomb the box of [[Ismail Pasha]] to frighten Empress [[Eugénie de Montijo]]||. [[Amira Benyamina]] of the Cairo [[Assassin Council]] then sent her after [[Art Hennighan]] and the [[Ankh]], a Piece of Eden he had taken from the cave at the end of Hawkins's railroad."
+    },
+    {
+      "heading": "Cairo in 2011 and 2012",
+      "media": [
+        "Assassin's Creed Origins: Official Game Guide",
+        "Assassin's Creed III",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "In January 2011 protests against President Hosni Mubarak broke out across Egypt, centred on Cairo. [[Layla Hassan]], an [[Abstergo Industries]] employee, took part.\n\nIn late 2012 [[William Miles]], leader of the Assassin Order, travelled to Cairo to obtain a [[Power sources|power source]] for the [[Grand Temple]] from the [[Egyptian Museum]], arriving on 9 December. ||@Assassin's Creed III: Two days later the Templars' [[Sigma Team]], led by [[Juhani Otso Berg]], captured him and took him to Abstergo's facility in [[Rome]]||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 800,
+      "circa": true,
+      "label": "Early 9th century",
+      "text": "Fustat's people revolt against their corrupt rulers. Tabid Al-Nubi is gravely injured and flees when the rebellion fails.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "Tabid Al-Nubi"
+      ]
+    },
+    {
+      "year": 824,
+      "label": "824",
+      "text": "Dervis and Roshan settle in Fustat. Roshan is arrested on a false robbery charge and later freed by a hooded stranger who hires her for a mission.",
+      "media": [
+        "Assassin's Creed: Mirage – Daughter of No One"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "Dervis",
+        "Roshan"
+      ]
+    },
+    {
+      "year": 969,
+      "label": "969",
+      "text": "The Fatimid dynasty is named as the city's founder, although Fustat already appears in the 9th century.",
+      "place": "Cairo",
+      "refs": [
+        "Fatimid Caliphate"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 1250,
+      "label": "1250",
+      "text": "An Egyptian Assassin is tasked with bringing the Scepter of Aset to the rebelling Mamluks in Cairo.",
+      "media": [
+        "Assassin's Creed 4: Hawk"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "Scepter of Aset",
+        "Mamluks"
+      ]
+    },
+    {
+      "year": 1250,
+      "label": "1250",
+      "text": "The Mamluks overthrow the Ayyubid dynasty and establish the Bahri dynasty.",
+      "media": [
+        "Assassin's Creed 4: Hawk"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "Bahri dynasty"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1340,
+      "label": "1340",
+      "text": "The Templars steal the Scepter of Aset from Sultan Al-Nasir Muhammad, and the Egyptian Brotherhood sends Numa Al'Khamsin to recover it.",
+      "media": [
+        "Assassin's Creed 5: El Cakr"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "Al-Nasir Muhammad",
+        "Numa Al'Khamsin"
+      ]
+    },
+    {
+      "year": 1341,
+      "label": "1341",
+      "text": "Leila, a servant recruited by the Templars, assassinates the Sultan and is thrown into the dungeon.",
+      "media": [
+        "Assassin's Creed 5: El Cakr"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "Leila",
+        "Al-Nasir Muhammad"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1794,
+      "month": 8,
+      "label": "August 1794",
+      "text": "Arno Dorian sends an Apple of Eden to the Mentor of the Assassins in Cairo.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "Arno Dorian",
+        "Apple of Eden 1"
+      ]
+    },
+    {
+      "year": 1869,
+      "label": "1869",
+      "text": "Pierrette Arnaud infiltrates the Khedivial Opera House and assassinates Albert Hawkins.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "Pierrette Arnaud",
+        "Albert Hawkins"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1873,
+      "circa": true,
+      "label": "Four years after 1869",
+      "text": "Pierrette returns to Cairo to investigate a Templar art ring near the Suez Canal.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "Pierrette Arnaud",
+        "Amira Benyamina"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 1,
+      "label": "January 2011",
+      "text": "Protests against Hosni Mubarak break out, with Cairo as a focal point. Layla Hassan takes part, including in the Tahrir Square demonstrations in February.",
+      "media": [
+        "Assassin's Creed Origins: Official Game Guide"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "Layla Hassan"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "day": 9,
+      "label": "9 December 2012",
+      "text": "William Miles arrives in Cairo to obtain a power source for the Grand Temple from the Egyptian Museum.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "William Miles",
+        "Grand Temple"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "day": 11,
+      "label": "11 December 2012",
+      "text": "Sigma Team, led by Juhani Otso Berg, captures William Miles and takes him to Abstergo's facility in Rome.",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Cairo",
+      "refs": [
+        "William Miles",
+        "Juhani Otso Berg",
+        "Sigma Team"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Egypt",
+      "kind": "located-in",
+      "label": "country",
+      "note": "Cairo is Egypt's capital."
+    },
+    {
+      "to": "Fatimid Caliphate",
+      "kind": "created-by",
+      "label": "founding dynasty",
+      "note": "The Fatimid dynasty founded the city in 969."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned",
+      "note": "First mentioned, with a photo only."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned",
+      "note": "William Miles travels to Cairo for a power source and is captured by Sigma Team."
+    },
+    {
+      "media": "Assassin's Creed 4: Hawk",
+      "role": "main-setting",
+      "note": "An Egyptian Assassin brings the Scepter of Aset to the Mamluks in 1250."
+    },
+    {
+      "media": "Assassin's Creed 5: El Cakr",
+      "role": "main-setting",
+      "note": "Numa Al'Khamsin is sent to recover the Scepter in 1340."
+    },
+    {
+      "media": "Assassin's Creed 6: Leila",
+      "role": "main-setting",
+      "note": "Numa and Leila escape the dungeon together."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "Mentioned, with a photo only."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned",
+      "note": "Arno sends an Apple of Eden to the Mentor in Cairo, in the Dead Kings expansion."
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "main-setting",
+      "note": "Pierrette Arnaud kills Albert Hawkins at the Khedivial Opera House in 1869."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned",
+      "note": "Tabid Al-Nubi took part in a revolt in Fustat."
+    },
+    {
+      "media": "Assassin's Creed: Mirage – Daughter of No One",
+      "role": "main-setting",
+      "note": "Appears as Fustat, 824."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Cairo",
+      "url": "https://assassinscreed.fandom.com/wiki/Cairo",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,1158 @@
+{
+  "id": "bayek",
+  "type": "character",
+  "wiki_title": "Bayek",
+  "name": "Bayek",
+  "aliases": [
+    "Bayek of Siwa",
+    "Amun"
+  ],
+  "tagline": "Last Medjay of Siwa, whose hunt for a band of masked conspirators took him across Ptolemaic Egypt",
+  "summary": "Bayek of Siwa, born around 85 BCE, inherited the office of Medjay, protector of his oasis village, from his father Sabu. In 49 BCE masked men held him and his son Khemu beneath the Temple of Amun at Siwa, and his hunt for them carried him to Alexandria, Memphis and the Faiyum in the last years of Ptolemaic rule. He is the protagonist of *Assassin's Creed: Origins* and its two expansions, and of the prequel novel *Assassin's Creed Origins: Desert Oath*.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": -85,
+    "end": -34,
+    "label": "Ptolemaic and Roman Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -85,
+      "circa": true,
+      "label": "c. 85 BCE",
+      "place": "Siwa"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "Medjay",
+      "Hidden One",
+      "Mentor",
+      "gladiator",
+      "charioteer",
+      "hunter"
+    ],
+    "affiliations": [
+      {
+        "group": "Medjay",
+        "role": "Medjay of Siwa"
+      },
+      {
+        "group": "Cleopatra",
+        "role": "personal Medjay to the queen",
+        "from": -48,
+        "to": -47
+      },
+      {
+        "group": "Prasina Green",
+        "role": "charioteer",
+        "from": -48
+      },
+      {
+        "group": "Assassins",
+        "role": "co-founder and Mentor of the Hidden Ones",
+        "from": -46
+      },
+      {
+        "group": "Egyptian Brotherhood of Assassins",
+        "role": "leader"
+      }
+    ],
+    "historical": false,
+    "voice": "Abubakar Salim",
+    "first_appearance": "Assassin's Creed Origins: Desert Oath"
+  },
+  "sections": [
+    {
+      "heading": "Childhood in Siwa",
+      "media": [
+        "Assassin's Creed Origins: Desert Oath",
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Bayek was born around 85 BCE in [[Siwa]], an oasis village in [[Egypt]], to the [[Medjay]] [[Sabu]] and his wife [[Ahmose]]. When he was small the grave robber [[Menna]] raided the family home; Sabu killed most of the gang, and Ahmose fought to protect her son. His closest friends were [[Hepzefa]], a fellow Siwan, and [[Kensa]], a girl from [[Nubia]] who taught him to hunt. He raced against a boy named Sennefer, who later moved to [[Kanopos]] as [[Claridas]], and the children of [[Menehet]], a priest of [[Sekhmet]] at [[Yamu]], treated him like an uncle."
+    },
+    {
+      "heading": "Following his father, 70 BCE",
+      "media": [
+        "Assassin's Creed Origins: Desert Oath"
+      ],
+      "body": "By 70 BCE Bayek was a teenager in Medjay training and in love with [[Amunet|Aya]], a half-Greek girl from [[Alexandria]]; they often met at the [[Hotep Cavern]] in the [[Qattara Depression]]. [[Sabu]] disapproved, fearing her mixed heritage and her wish to live in Alexandria.\n\nWhen a messenger came, Sabu left [[Siwa]], saying only that the village was safer without him, and Bayek went after him. In [[Zawty]] the street child [[Tuta]] misled him and had his purses stolen, and Tuta's father [[Paneb]] nearly strangled him before Aya, who had followed, knocked Paneb out. With Tuta they fled to [[Thebes]], where [[Kensa]] joined them in hunting down [[Menna]], ||who died when his [[chariot]] crashed||. Word that Sabu was held on [[Yebu|Elephantine]] drew Bayek, Aya and Kensa into a trap there. Once they escaped the guards, Sabu showed himself to them, and a man named [[Bion]] was hurt in the trap and fled."
+    },
+    {
+      "heading": "The last Medjay of Siwa",
+      "media": [
+        "Assassin's Creed Origins: Desert Oath"
+      ],
+      "body": "For several years [[Sabu]] trained Bayek on the move, and Bayek trained [[Amunet|Aya]]. She turned down his proposal, still hoping to become a scholar in [[Alexandria]], and on her way home to a sick [[Herit|aunt]] she unknowingly led [[Bion]] to the Medjay camp. Bion shot Sabu and slashed Bayek's stomach. ||Sabu pushed his son into a river to save him and was killed by Bion.|| Bayek was pulled from the water by people on a boat, who nursed him for four days, and he made his way back to [[Siwa]]. At his mother's house ||[[Ahmose]] wounded Bion fatally, and dying, Bion named [[Raia]] as the man who had paid him to end the Medjay bloodline||.\n\nAya stayed and married Bayek, who became Siwa's protector, and in 56 BCE she bore their son [[Khemu]]. Years later ||Bayek killed Raia in his home in Alexandria||, never learning that Raia belonged to the [[Order of the Ancients]]. Siwa respected its last Medjay, but the powerful elsewhere in Egypt had no use for him."
+    },
+    {
+      "heading": "Siwa, 49 BCE",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Bayek raised [[Khemu]] to be a Medjay, teaching him Egypt's old traditions through the constellations, and shared his days with [[Senu]], a female eagle whose eyes he could see through. In 49 BCE, while the pharaoh [[Ptolemy XIII]] visited [[Siwa]], soldiers seized Khemu's friend [[Chenzira]] after a hunt, and Bayek was beaten unconscious when he fought them.\n\nHe woke under the [[Temple of Amun]], where four more masked men held Khemu. They showed him a [[Apple of Eden 2|relic]] and demanded that he open the [[Siwa Vault|vault]] below, but he knew nothing of it. When the pharaoh arrived, Khemu stole a knife and cut his father free. ||[[Flavius Metellus|One of the men]] turned Bayek's strike so that the blade went into Khemu's heart and killed him.|| The masked men left Bayek for dead."
+    },
+    {
+      "heading": "The Heron and the Ibis",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "||Bayek buried [[Khemu]] at the [[Mountain of the Dead]] and blamed himself for the wound, which in his faith barred his son from the [[Aaru|Field of Reeds]].|| A nightmare of [[Apep]] devouring his heart kept him from sleep. [[Amunet|Aya]] went to her cousin [[Phanos the Younger]] in [[Alexandria]], and [[Hepzefa]] took over Bayek's duties. Bayek spent more than a year tracking the masked men and tattooed their code names on his arm: the Heron, the Ibis, the Vulture, the Ram and the Snake. On the road he met the huntress [[Tahira]], who had been inspired by him and became a protector.\n\nIn 48 BCE he found the Heron, [[Rudjek]], nomarch of the [[Saqqara Nome]], at the [[Bent Pyramid]]. ||Rudjek threw the knife that had killed Khemu; Bayek caught it on Rudjek's mask and drove both into his face.|| Collapsing afterwards, he was treated by [[Nefertari]] at [[Nitria]]. ||Months later Rudjek's bodyguard [[Hypatos (bodyguard)|Hypatos]] attacked him outside [[Siwa]], refused a truce, and died.|| [[Rabiah]] had saved [[Senu]], and Siwa was suffering under the Ibis, the Oracle [[Medunamun]]. ||When Medunamun mocked Khemu's death, Bayek beat him to death with the orb he had been studying.||"
+    },
+    {
+      "heading": "Alexandria and the Snake",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Legacy of the First Blade: Hunted"
+      ],
+      "body": "Following [[Amunet|Aya]]'s one clue, a statue of [[Serapis]] at the [[Library of Alexandria|Great Library]], Bayek found her through [[Phanos the Younger|Phanos]] at [[The Den|her hideout]], and they met again after a year apart. ||@Assassin's Creed: Origins: She had killed the Vulture, [[Actaeon]], and the Ram, [[Ktesos]].|| She had also allied with Ptolemy's exiled sister [[Cleopatra]] and the queen's agent [[Apollodorus]]; Bayek distrusted Cleopatra but trusted his wife. Aya gave him a [[Hidden Blade]], the one [[Darius]] had used to kill [[Xerxes I of Persia|Xerxes I]] centuries before. ||@Assassin's Creed: Origins: He killed [[Gennadios]], the phylakitai hunting her||, which set the [[Phylakes]] of Egypt on his trail.\n\nPapers in the palace tied the royal scribe [[Eudoros]] to [[Medunamun]], and Bayek went for him in the [[Bathhouse of Alexandria|bathhouse]]. Eudoros was strangling him when he triggered the blade, ||@Assassin's Creed: Origins: which took off Bayek's ring finger and killed Eudoros. Dying, Eudoros insisted he had no part in [[Khemu]]'s death and that the Snake would never die.|| Bayek was not convinced the hunt was over. In [[Alexandria]] he also met Sennefer again, racing as [[Claridas]] for the [[Veneta Blue]], and after a drunken brawl with him joined the rival [[Prasina Green]] as a charioteer."
+    },
+    {
+      "heading": "Cleopatra's Medjay",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "At [[Apollodorus' Estate|Apollodorus' estate]] Bayek found [[Amunet|Aya]] in the queen's service and met [[Cleopatra]] and [[Pasherenptah]], High Priest of [[Ptah]] at [[Memphis]]. ||[[Eudoros]] had in fact been the Hippo, Cleopatra said.|| The masked men were the [[Order of the Ancients]], who ruled through [[Ptolemy XIII]] and had driven her into exile. Four more names were known: the Scarab, the Hyena, the Lizard and the Crocodile. Bayek exchanged his old Medjay badge for a gold one as Cleopatra's personal Medjay.\n\nAfter freeing [[Ghupa]], whose tongue had been cut out for asking about the Scarab, Bayek went to Ghupa's son-in-law [[Taharqa]] at [[Letopolis]]. ||Taharqa was the Scarab. He drugged Bayek at dinner and left him buried to the neck in the desert, [[Senu]] and his horse got him out, and Bayek killed Taharqa as he prayed to [[Nut]] in the [[Temple of Horus]].|| ||He left Ghupa to explain it to Taharqa's wife [[Maharet]] and son [[Kawab]].|| ||Taharqa's ally [[Sefetu]], who had ruled [[Sais]] by force, died at Bayek's hands too.|| At [[Giza]] the Hyena, [[Khaliset]], was sacrificing captives beneath the [[Great Pyramid of Giza|Great Pyramid]] to bring back her dead daughter [[Eshe]]. ||Bayek killed her in a sandstorm and wished her a reunion with Eshe in the afterlife.||"
+    },
+    {
+      "heading": "Memphis and the Faiyum",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In [[Memphis]] a curse of rotting mummies and a poisoned [[Apis]] bull was turning people against [[Cleopatra]]. Working with [[Amunet|Aya]], Bayek found that the twin priestesses [[Taous]] and [[Tawe]] had poisoned the bull to save their brother [[Panchrates]], and once freed, Panchrates described a coughing priest of [[Anubis]]. ||[[Pasherenptah]] knew him as his adviser [[Hetepi]], and Bayek killed the Lizard in the [[Temple of Ptah]].|| Aya left again with the queen.\n\nIn the [[Faiyum]], [[Hotephres]] had stolen a ledger naming the Crocodile. ||His daughter [[Shadya]] took it without knowing, and the Crocodile's men drowned her in [[Lake Moeris]] before Bayek could save her.|| The trail led to the [[Krokodilopolis Arena]], where Bayek fought beside [[Kensa]], now a gladiator, until he beat the champions [[Diovicos]] and [[Viridovix]] and made them name their patron. ||It was [[Berenike]], nomarch of the Faiyum. Bayek killed her at the [[Kerkesoucha Granary]] and made sure she died knowing Shadya's name.||"
+    },
+    {
+      "heading": "Caesar and the Nile",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "[[Amunet|Aya]] learned of two more members in Ptolemy's royal guard, the Scorpion and the Jackal. ||Bayek identified the Jackal as [[Lucius Septimius]] but arrived too late to stop him killing [[Pompey]] on 28 September 48 BCE.|| Bayek, Aya and [[Apollodorus]] then smuggled [[Cleopatra]] into the palace rolled in a carpet, and she won over [[Gaius Julius Caesar|Julius Caesar]]. At the [[Battle of the Nile]] in February 47 BCE ||Bayek killed the Scorpion, [[Pothinus]]||, but Caesar stopped him from killing Septimius. ||As Aya watched, [[Ptolemy XIII]] was eaten by crocodiles while fleeing across the [[Nile]]. Once Cleopatra was crowned, Caesar kept Septimius as an adviser and cut ties with Bayek and Aya. Bayek took it as betrayal by both and began gathering allies into a brotherhood against the Order.||"
+    },
+    {
+      "heading": "The vault and Cyrene, 47 BCE",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In the tomb of [[Alexander the Great]] Bayek and [[Amunet|Aya]] found [[Apollodorus]] mortally wounded. He told them that [[Gaius Julius Caesar|Caesar]]'s lieutenant [[Flavius Metellus|Flavius]] was the Lion, leader of the Order, and had taken the orb and [[Scepter of Alexander the Great|Alexander's staff]] to [[Siwa]] with [[Lucius Septimius|Septimius]]. Bayek found the vault open and [[Hepzefa]] killed inside it. He followed Flavius to [[Cyrene]] in [[Cyrenaica]] and killed the man he held responsible for [[Khemu]]'s death, despite the relic's power in Flavius's hands.",
+      "spoiler": "major"
+    },
+    {
+      "heading": "Founding the Hidden Ones",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Around 46 BCE, in [[Alexandria]], [[Amunet|Aya]] introduced Bayek to the Roman senators [[Marcus Junius Brutus]] and [[Gaius Cassius Longinus]]; she was going to [[Rome]] to help them kill [[Gaius Julius Caesar|Caesar]]. On the shore the couple agreed their marriage was over and founded the [[Hidden Ones]] together, to protect free will from the shadows. Bayek opened the first [[Assassin bureau|bureau]] at [[Memphis bureau|Memphis]], while Aya, now Amunet, built the [[Roman Brotherhood of Assassins|Roman branch]].\n\nIn 43 BCE Amunet wrote that Caesar and [[Lucius Septimius|Septimius]] were dead, and at [[Memphis]] [[Tahira]] cut off her ring finger before Bayek as a pledge of loyalty. Around 38 BCE [[Otis]], who owed Aya a debt, helped Bayek stop a Roman general's bribery of Egyptian and Greek officials, and was murdered by that general, [[Gaius Julius Rufio]].",
+      "spoiler": "major"
+    },
+    {
+      "heading": "The Sinai, 38 BCE",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "body": "In 38 BCE [[Tahira]], leading the Hidden Ones in the [[Sinai]], called Bayek to a region in revolt against Rome. With her and the Nabataean rebel [[Gamilat]] he set out to draw out [[Gaius Julius Rufio|Rufio]] by killing three lieutenants: ||[[Tacito]], [[Ampelius]] and the mason [[Ptahmose]]||. Along the way he freed the Hidden One [[Osorkon]], recruited [[Shaqilat]], who had freed children from a slavers' barge, and ||beat [[Kawab]], [[Taharqa]]'s son, who had put a bounty on him to avenge his father||, before persuading him to join.\n\n||Romans then attacked the bureau and crucified Bayek. [[Amunet]], who had heard of the Sinai Hidden Ones even in Rome, saved him, but Tahira died of her wounds in his arms. Bayek killed Rufio at [[Arsinoe]], and when Gamilat refused to stop provoking Roman massacres of villagers to win recruits, Bayek killed him too.|| From this came the first tenet of [[The Creed|the Creed]]: never harm an innocent. The pair rebuilt the bureau north of Arsinoe, planned to reach [[Petra (city)|Petra]] and [[Levant|Judea]], and parted with an embrace; afterwards they wrote only on the brotherhood's business."
+    },
+    {
+      "heading": "The curse of Thebes, 34 BCE",
+      "media": [
+        "The Curse of the Pharaohs"
+      ],
+      "body": "In 34 BCE [[Amunet]] sent Bayek after an [[Pieces of Eden|artifact]] in Upper Egypt. As he reached [[Thebes]] an apparition of Queen [[Nefertiti]] attacked soldiers in the street. Amunet's contact [[Merti]] passed on rumours that a relic stolen from a pharaoh's tomb lay behind the curse, and sent him to the High Priestess [[Isidora]] at [[Karnak]]. The relic from [[Tomb of Queen Nefertiti|Nefertiti's tomb]] had been taken from the looter [[Irsu]] ||by his nephew, the red-haired thief [[Sutekh]]||. Bayek returned it, crossing into the [[Aaru]] to lay Nefertiti to rest, but it was not the artifact he wanted. A hidden sanctuary at Karnak told him that [[Akhenaten]] had found that artifact and worshipped it as the [[Aten]] itself. ||Bayek killed the Greek official [[Tychon]]||, recovered the gold statue of Amun he had stolen, and used its dust to lay Akhenaten's spirit to rest, learning that the artifact had passed to his successor.\n\n||Merti proved to be the Lotus, whose group had once murdered a woman trying to stop their looting. Carvings in the [[Necropolis of the Nobles]] put the artifact with Amun's priests, which meant Isidora, and papers in her quarters showed that [[Tutankhamun]] had passed it to the priesthood. Her mother [[Nitokris]] had been that murdered woman, and Isidora was completing her mother's ritual with the blood of [[Ramesses II]]'s flame-haired descendants. In [[Tomb of Tutankhamun|Tutankhamun's tomb]] Bayek was pulled into the [[Duat]], defeated Tutankhamun, and killed Isidora. He freed Sutekh, whom she was using in the ritual, and gave him the [[Akhenaten's Apple of Eden|Apple of Eden]] to bury where no one would find it.||"
+    },
+    {
+      "heading": "Later years and rediscovery",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Origins",
+        "Assassin's Creed Origins: Desert Oath"
+      ],
+      "body": "Bayek led the Hidden Ones in Egypt for the rest of his life, and his branch grew into the [[Egyptian Brotherhood of Assassins]]. In old age, under a pen name, he warned [[Amunet]] that [[The Magas Codex]] named her as a founder and urged her to destroy its pages, since the brotherhood was meant to stay unseen. That letter, in demotic, ended up with the merchant [[Reda]], who told [[Eivor Varinsdottir]] that his friend Bayek had given it to him for safekeeping. No statue of Bayek stands beside Amunet's in the [[Sanctuary]] beneath [[Monteriggioni]], and by the [[Renaissance]] her fame had already eclipsed his. By modern times the Assassins had forgotten him.\n\nIn 2017 [[Layla Hassan]] of the [[Historical Research Division]] found his mummy in a cave near [[Siwa]], the [[Hotep Cavern]] of his youth with Aya, and relived his [[Genetic memory|genetic memories]] through a portable [[Animus]].",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "heading": "Character and abilities",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Before 49 BCE Bayek was a cheerful, devout father with no patience for greedy priests. Grief made him obsessive, but he kept helping strangers and could pity his targets, ||and he later apologised to [[Kawab]] for killing his father||. He handled weapons from the [[khopesh]] to the spear, and climbed the pyramids and the [[Lighthouse of Alexandria]]. His [[Eagle Vision]] worked through [[Senu]]'s eyes, where [[Altaïr Ibn-La'Ahad]], [[Ezio Auditore da Firenze]] and [[Desmond Miles]] used a heightened sense of their own."
+    }
+  ],
+  "moments": [
+    {
+      "year": -85,
+      "circa": true,
+      "label": "c. 85 BCE",
+      "text": "Bayek is born in Siwa to the Medjay Sabu and his wife Ahmose.",
+      "media": [
+        "Assassin's Creed Origins: Desert Oath"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Sabu",
+        "Ahmose"
+      ]
+    },
+    {
+      "year": -70,
+      "label": "70 BCE",
+      "text": "As a teenager in training as a Medjay and courting Aya, Bayek leaves Siwa to follow his father, travelling through Zawty, Thebes and Elephantine.",
+      "media": [
+        "Assassin's Creed Origins: Desert Oath"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Sabu",
+        "Amunet",
+        "Kensa",
+        "Menna"
+      ]
+    },
+    {
+      "year": -56,
+      "circa": true,
+      "label": "c. 56 BCE",
+      "text": "Bayek marries Aya after the fight with Bion, and becomes the protector of Siwa.",
+      "media": [
+        "Assassin's Creed Origins: Desert Oath"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Amunet"
+      ]
+    },
+    {
+      "year": -56,
+      "label": "56 BCE",
+      "text": "Aya gives birth to their son, Khemu.",
+      "media": [
+        "Assassin's Creed Origins: Desert Oath"
+      ],
+      "refs": [
+        "Khemu",
+        "Amunet"
+      ]
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Ptolemy XIII visits Siwa. Masked men seize Bayek and Khemu and demand that he open the vault beneath the Temple of Amun; Khemu is killed.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Temple of Amun",
+      "refs": [
+        "Khemu",
+        "Ptolemy XIII",
+        "Siwa Vault"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek kills the Heron, Rudjek, at the Bent Pyramid.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Bent Pyramid",
+      "refs": [
+        "Rudjek"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Back in Siwa, Bayek kills the Ibis, Medunamun, in the Temple of Amun.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Temple of Amun",
+      "refs": [
+        "Medunamun",
+        "Apple of Eden 2"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek rejoins Aya in Alexandria after a year apart and receives the Hidden Blade.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Amunet",
+        "Hidden Blade"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek kills Eudoros in the bathhouse of Alexandria and loses his ring finger to the Hidden Blade.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Bathhouse of Alexandria",
+      "refs": [
+        "Eudoros"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "At Apollodorus' estate Bayek meets Cleopatra and becomes her personal Medjay.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Apollodorus' Estate",
+      "refs": [
+        "Cleopatra",
+        "Apollodorus",
+        "Pasherenptah"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek kills the Scarab, Taharqa, in the Temple of Horus at Letopolis.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Letopolis",
+      "refs": [
+        "Taharqa"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek kills the Hyena, Khaliset, outside the Great Pyramid at Giza.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Giza",
+      "refs": [
+        "Khaliset"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek kills the Lizard, Hetepi, in the Temple of Ptah at Memphis.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Memphis",
+      "refs": [
+        "Hetepi",
+        "Amunet"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek kills the Crocodile, Berenike, at the Kerkesoucha Granary in the Faiyum.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Kerkesoucha Granary",
+      "refs": [
+        "Berenike",
+        "Shadya"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "month": 9,
+      "day": 28,
+      "label": "28 September 48 BCE",
+      "text": "Bayek arrives too late to stop Lucius Septimius killing Pompey.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Lucius Septimius",
+        "Pompey"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek, Aya and Apollodorus smuggle Cleopatra into the palace at Alexandria to meet Julius Caesar.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Cleopatra",
+        "Gaius Julius Caesar",
+        "Apollodorus"
+      ]
+    },
+    {
+      "year": -47,
+      "month": 2,
+      "label": "February 47 BCE",
+      "text": "At the Battle of the Nile Bayek kills the Scorpion, Pothinus, and Ptolemy XIII dies fleeing across the river.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Nile",
+      "refs": [
+        "Battle of the Nile",
+        "Pothinus",
+        "Ptolemy XIII"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Bayek finds Hepzefa killed in the opened Siwa Vault, then kills Flavius Metellus at Cyrene.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Cyrene",
+      "refs": [
+        "Flavius Metellus",
+        "Hepzefa",
+        "Siwa Vault"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -46,
+      "circa": true,
+      "label": "c. 46 BCE",
+      "text": "In Alexandria Bayek and Aya end their marriage and found the Hidden Ones; Aya leaves for Rome.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Amunet",
+        "Assassins",
+        "Marcus Junius Brutus",
+        "Gaius Cassius Longinus"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -43,
+      "label": "43 BCE",
+      "text": "At the Memphis bureau Bayek receives Amunet's letter from Rome, and Tahira gives her ring finger as a pledge of loyalty.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Memphis bureau",
+      "refs": [
+        "Amunet",
+        "Tahira"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -38,
+      "circa": true,
+      "label": "c. 38 BCE",
+      "text": "Bayek stops Roman bribes to officials from a camp north of Siwa; his informant Otis is murdered by Gaius Julius Rufio.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Otis",
+        "Gaius Julius Rufio"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Called to the Sinai by Tahira, Bayek kills Rufio's three lieutenants, is crucified and saved by Amunet, and kills Rufio and Gamilat. Tahira dies of her wounds.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "place": "Sinai",
+      "refs": [
+        "Tahira",
+        "Gamilat",
+        "Gaius Julius Rufio",
+        "Amunet"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -34,
+      "label": "34 BCE",
+      "text": "In Thebes Bayek ends the curse, kills Isidora, and gives Akhenaten's Apple of Eden to Sutekh to hide.",
+      "media": [
+        "The Curse of the Pharaohs"
+      ],
+      "place": "Thebes",
+      "refs": [
+        "Isidora",
+        "Sutekh",
+        "Akhenaten's Apple of Eden"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2017,
+      "label": "2017",
+      "text": "Layla Hassan finds Bayek's mummy in a cave near Siwa and relives his memories through a portable Animus.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Hotep Cavern",
+      "refs": [
+        "Layla Hassan"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sabu",
+      "kind": "child-of",
+      "label": "father",
+      "note": "A Medjay who trained his son in the same calling."
+    },
+    {
+      "to": "Sabu",
+      "kind": "student-of",
+      "label": "teacher in the Medjay ways"
+    },
+    {
+      "to": "Ahmose",
+      "kind": "child-of",
+      "label": "mother"
+    },
+    {
+      "to": "Amunet",
+      "kind": "spouse-of",
+      "label": "wife",
+      "note": "Married around 56 BCE.",
+      "from": -56
+    },
+    {
+      "to": "Amunet",
+      "kind": "mentor-of",
+      "label": "trainee",
+      "note": "Bayek trained Aya, with Sabu's approval, in their youth."
+    },
+    {
+      "to": "Amunet",
+      "kind": "rescued-by",
+      "label": "rescuer",
+      "note": "Aya saved him from Paneb in Zawty in 70 BCE."
+    },
+    {
+      "to": "Amunet",
+      "kind": "rescued-by",
+      "label": "rescuer in the Sinai",
+      "note": "Amunet saved him from crucifixion in 38 BCE.",
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    },
+    {
+      "to": "Khemu",
+      "kind": "parent-of",
+      "label": "son",
+      "note": "Born in 56 BCE; Bayek trained him to become a Medjay."
+    },
+    {
+      "to": "Hepzefa",
+      "kind": "friend-of",
+      "label": "childhood friend",
+      "note": "Kept Siwa while Bayek was away."
+    },
+    {
+      "to": "Kensa",
+      "kind": "friend-of",
+      "label": "childhood friend",
+      "note": "Fought beside him in the Krokodilopolis Arena as the Champions of Siwa."
+    },
+    {
+      "to": "Kensa",
+      "kind": "student-of",
+      "label": "hunting teacher"
+    },
+    {
+      "to": "Claridas",
+      "kind": "friend-of",
+      "label": "childhood friend",
+      "note": "Born Sennefer in Siwa; later a charioteer for the Veneta Blue."
+    },
+    {
+      "to": "Menehet",
+      "kind": "friend-of",
+      "label": "friend",
+      "note": "Priest of Sekhmet at Yamu."
+    },
+    {
+      "to": "Rabiah",
+      "kind": "friend-of",
+      "label": "village healer",
+      "note": "Treated his wounds and nursed Senu back to health."
+    },
+    {
+      "to": "Senu",
+      "kind": "friend-of",
+      "label": "eagle companion",
+      "note": "Bayek could see through her eyes."
+    },
+    {
+      "to": "Phanos the Younger",
+      "kind": "ally-of",
+      "label": "Aya's cousin"
+    },
+    {
+      "to": "Tahira",
+      "kind": "ally-of",
+      "label": "fellow Hidden One",
+      "note": "Met him during his hunt and later led the Hidden Ones in the Sinai.",
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "served",
+      "label": "queen",
+      "note": "Bayek was her personal Medjay.",
+      "from": -48,
+      "until": -47
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "betrayed-by",
+      "label": "former patron",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Gaius Julius Caesar",
+      "kind": "betrayed-by",
+      "label": "former ally",
+      "note": "Spared Septimius and cut ties with Bayek and Aya.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Apollodorus",
+      "kind": "ally-of",
+      "label": "Cleopatra's agent"
+    },
+    {
+      "to": "Pasherenptah",
+      "kind": "ally-of",
+      "label": "High Priest of Ptah"
+    },
+    {
+      "to": "Harkhuf",
+      "kind": "ally-of",
+      "label": "informant in Sais"
+    },
+    {
+      "to": "Hotephres",
+      "kind": "ally-of",
+      "label": "ally in the Faiyum"
+    },
+    {
+      "to": "Gamilat",
+      "kind": "ally-of",
+      "label": "Nabataean rebel leader"
+    },
+    {
+      "to": "Marcus Junius Brutus",
+      "kind": "ally-of",
+      "label": "Roman ally"
+    },
+    {
+      "to": "Gaius Cassius Longinus",
+      "kind": "ally-of",
+      "label": "Roman ally"
+    },
+    {
+      "to": "Merti",
+      "kind": "ally-of",
+      "label": "Amunet's contact in Luxor"
+    },
+    {
+      "to": "Sutekh",
+      "kind": "ally-of",
+      "label": "thief who aided him in Thebes"
+    },
+    {
+      "to": "Reda",
+      "kind": "friend-of",
+      "label": "friend",
+      "note": "Reda says Bayek gave him a letter for safekeeping."
+    },
+    {
+      "to": "Shaqilat",
+      "kind": "mentor-of",
+      "label": "recruit",
+      "note": "Bayek persuaded her to join the Hidden Ones in 38 BCE.",
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    },
+    {
+      "to": "Kawab",
+      "kind": "mentor-of",
+      "label": "recruit",
+      "note": "Son of Taharqa, who hunted Bayek for years before joining the Hidden Ones.",
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    },
+    {
+      "to": "Kawab",
+      "kind": "enemy-of",
+      "label": "would-be avenger",
+      "note": "Placed a bounty on Bayek's head in the Sinai.",
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of",
+      "label": "sworn enemy"
+    },
+    {
+      "to": "Medjay",
+      "kind": "member-of",
+      "label": "Medjay of Siwa"
+    },
+    {
+      "to": "Assassins",
+      "kind": "founder-of",
+      "label": "co-founder of the Hidden Ones",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Egyptian Brotherhood of Assassins",
+      "kind": "leader-of",
+      "label": "leader",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Memphis bureau",
+      "kind": "founder-of",
+      "label": "first bureau",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Prasina Green",
+      "kind": "member-of",
+      "label": "chariot racing team"
+    },
+    {
+      "to": "Siwa",
+      "kind": "born-in",
+      "label": "birthplace"
+    },
+    {
+      "to": "Siwa",
+      "kind": "lived-in",
+      "label": "home"
+    },
+    {
+      "to": "Memphis",
+      "kind": "based-in",
+      "label": "seat of his bureau"
+    },
+    {
+      "to": "Hidden Blade",
+      "kind": "wielded",
+      "label": "Hidden Blade",
+      "note": "Given by Aya; once used by Darius to kill Xerxes I."
+    },
+    {
+      "to": "Apple of Eden 2",
+      "kind": "wielded",
+      "label": "Apple of Eden",
+      "note": "He killed Medunamun with it and recovered it from Flavius.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Akhenaten's Apple of Eden",
+      "kind": "owner-of",
+      "label": "Apple of Eden",
+      "note": "Recovered in Thebes in 34 BCE and handed to Sutekh to hide.",
+      "spoiler": "major",
+      "spoiler_media": "The Curse of the Pharaohs"
+    },
+    {
+      "to": "Hunt for the Snake",
+      "kind": "participated-in",
+      "label": "hunt for the masked men"
+    },
+    {
+      "to": "Alexandrine war",
+      "kind": "participated-in",
+      "label": "war"
+    },
+    {
+      "to": "Battle of the Nile",
+      "kind": "participated-in",
+      "label": "battle"
+    },
+    {
+      "to": "Curse of the Pharaohs",
+      "kind": "participated-in",
+      "label": "curse of Thebes"
+    },
+    {
+      "to": "Ghupa",
+      "kind": "rescued",
+      "label": "Taharqa's father-in-law"
+    },
+    {
+      "to": "Panchrates",
+      "kind": "rescued",
+      "label": "hostage in Memphis"
+    },
+    {
+      "to": "Osorkon",
+      "kind": "rescued",
+      "label": "captured Hidden One"
+    },
+    {
+      "to": "Nefertari",
+      "kind": "rescued-by",
+      "label": "healer",
+      "note": "Found him collapsed after the Bent Pyramid and treated him at Nitria."
+    },
+    {
+      "to": "Raia",
+      "kind": "killed",
+      "label": "killed",
+      "note": "Raia had hired Bion to wipe out the Medjay bloodline.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed Origins: Desert Oath"
+    },
+    {
+      "to": "Rudjek",
+      "kind": "killed",
+      "label": "the Heron",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Hypatos (bodyguard)",
+      "kind": "killed",
+      "label": "Rudjek's bodyguard",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Medunamun",
+      "kind": "killed",
+      "label": "the Ibis",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Gennadios",
+      "kind": "killed",
+      "label": "phylakitai hunting Aya",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Eudoros",
+      "kind": "killed",
+      "label": "the Hippo",
+      "note": "Bayek lost his ring finger in the struggle.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Taharqa",
+      "kind": "killed",
+      "label": "the Scarab",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Sefetu",
+      "kind": "killed",
+      "label": "the Scarab's ally",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Khaliset",
+      "kind": "killed",
+      "label": "the Hyena",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Hetepi",
+      "kind": "killed",
+      "label": "the Lizard",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Berenike",
+      "kind": "killed",
+      "label": "the Crocodile",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Pothinus",
+      "kind": "killed",
+      "label": "the Scorpion",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Flavius Metellus",
+      "kind": "killed",
+      "label": "the Lion",
+      "note": "Bayek held him responsible for Khemu's death.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Lucius Septimius",
+      "kind": "enemy-of",
+      "label": "the Jackal",
+      "note": "Caesar stopped Bayek from killing him at the Battle of the Nile.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Tacito",
+      "kind": "killed",
+      "label": "Rufio's lieutenant",
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    },
+    {
+      "to": "Ampelius",
+      "kind": "killed",
+      "label": "Rufio's lieutenant",
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    },
+    {
+      "to": "Ptahmose",
+      "kind": "killed",
+      "label": "Rufio's mason",
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    },
+    {
+      "to": "Gaius Julius Rufio",
+      "kind": "killed",
+      "label": "Roman general",
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    },
+    {
+      "to": "Gamilat",
+      "kind": "killed",
+      "label": "former ally",
+      "note": "Killed for provoking massacres of villagers to win recruits.",
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    },
+    {
+      "to": "Tychon",
+      "kind": "killed",
+      "label": "Greek official",
+      "spoiler": "major",
+      "spoiler_media": "The Curse of the Pharaohs"
+    },
+    {
+      "to": "Isidora",
+      "kind": "killed",
+      "label": "High Priestess of Amun",
+      "note": "She was behind the curse of Thebes.",
+      "spoiler": "major",
+      "spoiler_media": "The Curse of the Pharaohs"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed Origins: Desert Oath",
+      "role": "protagonist",
+      "note": "First appearance; his youth, Sabu's training and his marriage to Aya."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "protagonist",
+      "note": "Hunts the masked men of the Order of the Ancients, 49 to 47 BCE."
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "protagonist",
+      "note": "Leads the Hidden Ones against Rufio in the Sinai, 38 BCE."
+    },
+    {
+      "media": "The Curse of the Pharaohs",
+      "role": "protagonist",
+      "note": "Ends the curse of Thebes, 34 BCE."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "cameo",
+      "note": "Non-canon simulated lieutenant for the Adrestia, unlocked through the Ubisoft Club."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor",
+      "note": "Unlockable character."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "cameo",
+      "note": "Voice only, reading his letter to Amunet in A Brief History of the Hidden Ones."
+    },
+    {
+      "media": "Assassin's Creed: Freerunners",
+      "role": "cameo",
+      "note": "Non-canon."
+    },
+    {
+      "media": "Assassin's Creed: Where's the Assassin?",
+      "role": "cameo",
+      "note": "Non-canon."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "cameo"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    },
+    {
+      "media": "Valley of Memory",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "certainty": "disputed",
+      "text": "*Assassin's Creed Origins: Official Game Guide* gives Bayek's age as 30, which would put his birth around 78 BCE. *Assassin's Creed Origins: Desert Oath* makes him 15 in 70 BCE, which puts his birth around 85 BCE and makes him about 37 during *Assassin's Creed: Origins*."
+    },
+    {
+      "kind": "continuity",
+      "text": "Bayek was the first person to lose a ring finger to the Hidden Blade, by accident and through inexperience with the weapon. The cut later became a deliberate pledge of loyalty to the Creed, kept up until the [[Levantine Brotherhood of Assassins|Levantine Brotherhood]]; ||@Assassin's Creed: Origins: in 43 BCE Tahira made it in front of Bayek||."
+    },
+    {
+      "kind": "continuity",
+      "text": "Bayek has a scar on the right side of his lip in the same place as Desmond Miles's, and the misthios Kassandra has an almost identical one."
+    },
+    {
+      "kind": "development",
+      "text": "The name plays on the Egyptian word bjk, falcon, in keeping with the series' habit of naming protagonists after birds. His alias Amun is the name of the Egyptian god, which can be roughly translated as the Hidden One. Bayek was also the first protagonist whose name appeared in his own people's script in official art, in Egyptian hieroglyphs."
+    },
+    {
+      "kind": "development",
+      "text": "In July 2020 a Bloomberg report by Jason Schreier claimed that Bayek was first meant to be incapacitated or killed early in the story, with Aya taking over as the player character. Senior game writer Jana Sloan van Geest responded that Aya's personality was underdeveloped and confirmed the report."
+    },
+    {
+      "kind": "development",
+      "text": "Bayek was Abubakar Salim's first major acting role. The part was first advertised as an animated television series with motion capture, and Salim learned only after two audition rounds, reading a different character, that he was trying out for the next *Assassin's Creed* protagonist."
+    },
+    {
+      "kind": "reception",
+      "text": "Giant Bomb named Bayek Best New Character of 2017, and he was nominated for Outstanding Achievement in Character at the 21st D.I.C.E. Awards. Salim was nominated for Best Performer at the 14th British Academy Games Awards and named one of BAFTA's Breakthrough Brits for 2019."
+    },
+    {
+      "kind": "reception",
+      "text": "After the character's warm reception, Ubisoft's then chief creative officer Serge Hascoët suggested that Bayek and Aya might appear in a television or film adaptation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bayek",
+      "url": "https://assassinscreed.fandom.com/wiki/Bayek",
+      "site": "acwiki"
+    },
+    {
+      "title": "Bayek of Siwa",
+      "url": "https://en.wikipedia.org/wiki/Bayek_of_Siwa",
+      "site": "wikipedia"
+    },
+    {
+      "title": "The Hidden Ones (DLC)",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Hidden_Ones_(DLC)",
+      "site": "acwiki"
+    },
+    {
+      "title": "Last of the Medjay",
+      "url": "https://assassinscreed.fandom.com/wiki/Last_of_the_Medjay",
+      "site": "acwiki"
+    },
+    {
+      "title": "Birth of the Creed",
+      "url": "https://assassinscreed.fandom.com/wiki/Birth_of_the_Creed",
+      "site": "acwiki"
+    },
+    {
+      "title": "A Brief History of the Hidden Ones",
+      "url": "https://assassinscreed.fandom.com/wiki/A_Brief_History_of_the_Hidden_Ones",
+      "site": "acwiki"
+    },
+    {
+      "title": "Way of the Gabiniani",
+      "url": "https://assassinscreed.fandom.com/wiki/Way_of_the_Gabiniani",
+      "site": "acwiki"
+    },
+    {
+      "title": "Aya: Blade of the Goddess",
+      "url": "https://assassinscreed.fandom.com/wiki/Aya:_Blade_of_the_Goddess",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Battle of the Nile",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Battle_of_the_Nile",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Final Weighing",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Final_Weighing",
+      "site": "acwiki"
+    },
+    {
+      "title": "The False Oracle",
+      "url": "https://assassinscreed.fandom.com/wiki/The_False_Oracle",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Heron Assassination",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Heron_Assassination",
+      "site": "acwiki"
+    },
+    {
+      "title": "Incoming Threat",
+      "url": "https://assassinscreed.fandom.com/wiki/Incoming_Threat",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Curse of the Pharaohs (memory)",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Curse_of_the_Pharaohs_(memory)",
+      "site": "acwiki"
+    }
+  ]
+}

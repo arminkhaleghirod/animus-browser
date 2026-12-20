@@ -1,0 +1,137 @@
+{
+  "type": "faction",
+  "canon": "canon",
+  "tier": "B",
+  "trivia": [],
+  "id": "ptolemaic-dynasty",
+  "wiki_title": "Ptolemaic dynasty",
+  "name": "Ptolemaic dynasty",
+  "aliases": [],
+  "tagline": "Macedonian Greek royal house that ruled Egypt from 305 to 30 BCE",
+  "summary": "The Ptolemaic dynasty was a royal house of Macedonian Greek descent that ruled the Ptolemaic Kingdom in Egypt during the Hellenistic period. It governed from Alexandria for 275 years.",
+  "era": {
+    "start": -305,
+    "end": -30,
+    "label": "Hellenistic Egypt"
+  },
+  "facts": {
+    "kind": "family",
+    "founded": {
+      "year": -305,
+      "label": "305 BCE"
+    },
+    "dissolved": {
+      "year": -30,
+      "label": "30 BCE"
+    },
+    "headquarters": "Alexandria",
+    "parent": "Ptolemaic Kingdom",
+    "leaders": [
+      {
+        "who": "Ptolemy I Soter",
+        "from": -305
+      },
+      {
+        "who": "Cleopatra",
+        "to": -30
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Greek pharaohs of Egypt",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The dynasty was of [[Makedonia|Macedonian]] [[Greece|Greek]] descent. [[Ptolemy I Soter]], a general who had served under [[Alexander the Great]], founded it, and it ruled the [[Ptolemaic Kingdom]] in [[Egypt]] from [[Alexandria]] during the Hellenistic period.\n\nIts rule lasted 275 years, from 305 to 30 BCE, the last and longest of the dynasties of Egypt. [[Cleopatra]] was the kingdom's last ruler, and control of Egypt then passed to the [[Roman Empire]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -305,
+      "label": "305 BCE",
+      "text": "Ptolemy I Soter founds the Ptolemaic dynasty.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "Ptolemy I Soter"
+      ]
+    },
+    {
+      "year": -30,
+      "label": "30 BCE",
+      "text": "The dynasty's rule ends and Egypt falls to the Roman Empire.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "Roman Empire"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ptolemy I Soter",
+      "kind": "commanded-by",
+      "label": "founder"
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "commanded-by",
+      "label": "last ruler of the kingdom"
+    },
+    {
+      "to": "Ptolemaic Kingdom",
+      "kind": "ruled",
+      "label": "realm it governed"
+    },
+    {
+      "to": "Egypt",
+      "kind": "ruled",
+      "label": "land it governed"
+    },
+    {
+      "to": "Alexandria",
+      "kind": "based-in",
+      "label": "headquarters"
+    },
+    {
+      "to": "Roman Empire",
+      "kind": "predecessor-of",
+      "label": "power that took control of Egypt in 30 BCE"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "major"
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "minor"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ptolemaic dynasty",
+      "url": "https://assassinscreed.fandom.com/wiki/Ptolemaic_dynasty",
+      "site": "acwiki"
+    },
+    {
+      "title": "Ptolemaic Kingdom",
+      "url": "https://assassinscreed.fandom.com/wiki/Ptolemaic_Kingdom",
+      "site": "acwiki"
+    }
+  ]
+}

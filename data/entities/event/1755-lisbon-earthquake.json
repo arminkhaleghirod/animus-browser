@@ -1,0 +1,104 @@
+{
+  "id": "1755-lisbon-earthquake",
+  "type": "event",
+  "wiki_title": "1755 Lisbon earthquake",
+  "name": "1755 Lisbon earthquake",
+  "aliases": [],
+  "tagline": "Earthquake that levelled Lisbon on 1 November 1755",
+  "summary": "The 1755 Lisbon earthquake struck the city of Lisbon, Portugal, on 1 November 1755. Thousands of people died or lost their homes, and almost the whole city was flattened.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1755,
+    "end": 1755,
+    "label": "Eighteenth-century Portugal"
+  },
+  "facts": {
+    "start": {
+      "year": 1755,
+      "month": 11,
+      "day": 1,
+      "label": "1 November 1755",
+      "place": "Lisbon"
+    },
+    "place": "Lisbon",
+    "outcome": "Thousands died or lost their homes, and almost all of Lisbon was flattened."
+  },
+  "sections": [
+    {
+      "heading": "The quake",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The earthquake hit [[Lisbon]], [[Portugal]], on 1 November 1755. Thousands of people died or were left homeless, and almost the whole city was flattened.\n\n||The quake began when the mechanism of a [[Seismic Temple]] under the [[Carmo Convent]] was disturbed. The [[American Brotherhood of Assassins|Colonial Assassin]] [[Shay Cormac]] triggered it. His [[Mentor]], [[Achilles Davenport]], had sent him to recover the [[Seismic Pieces of Eden|Piece of Eden]] that was thought to lie in the [[Lisbon Temple|Temple]].||"
+    },
+    {
+      "heading": "Shay's decision",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "||Shay blamed himself and Achilles for the disaster. He feared that other cities would meet the fate of Lisbon, and of [[Haiti]] in a [[1751 Port-au-Prince earthquake|similar event]] some years earlier, if the Assassins went on searching for [[Isu]] sites. The Assassins could not find more [[Temple (Isu)|Temples]] without the [[Voynich manuscript]], so he decided to steal it from the [[Davenport Homestead]].||",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1755,
+      "month": 11,
+      "day": 1,
+      "label": "1 November 1755",
+      "text": "An earthquake flattens most of Lisbon. ||Shay Cormac triggered it by disturbing a Seismic Temple under the Carmo Convent while retrieving a Piece of Eden for Achilles Davenport.||",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Lisbon",
+      "refs": [
+        "Shay Cormac",
+        "Achilles Davenport",
+        "Carmo Convent",
+        "Seismic Temple"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Lisbon",
+      "kind": "occurred-at",
+      "label": "city struck"
+    },
+    {
+      "to": "Carmo Convent",
+      "kind": "occurred-at",
+      "label": "convent above the Temple",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "to": "Seismic Temple",
+      "kind": "occurred-at",
+      "label": "source of the quake",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "major"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "Covered in the Rogue episodes."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "1755 Lisbon earthquake",
+      "url": "https://assassinscreed.fandom.com/wiki/1755_Lisbon_earthquake",
+      "site": "acwiki"
+    }
+  ]
+}

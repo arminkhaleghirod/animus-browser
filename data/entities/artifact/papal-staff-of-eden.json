@@ -1,0 +1,189 @@
+{
+  "id": "papal-staff-of-eden",
+  "type": "artifact",
+  "wiki_title": "Papal Staff of Eden",
+  "name": "Papal Staff of Eden",
+  "aliases": [
+    "Papal Staff",
+    "Staff of Eden",
+    "Isu Staff"
+  ],
+  "tagline": "Isu staff of mind control that Popes carried for centuries",
+  "summary": "A Staff of Eden made by the Isu to control minds and bodies. Its head has a cradle for an Apple of Eden. With one set in it, the Staff opens the Vatican Vault in Rome.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 29,
+    "end": 1499,
+    "label": "From John the Baptist to the Borgia papacy"
+  },
+  "facts": {
+    "kind": "piece-of-eden",
+    "made_by": "Isu",
+    "powers": [
+      "Mind control",
+      "Illusions",
+      "Invisibility",
+      "Levitation",
+      "Opens the Vatican Vault with an Apple of Eden"
+    ],
+    "status": "Underground beneath the Sistine Chapel, near the Vatican Vault"
+  },
+  "sections": [
+    {
+      "heading": "What it does",
+      "body": "The Isu designed the staff to control the minds and bodies of humans. The headpiece has a cradle for an Apple of Eden, which strengthens its effect. With a person carrying enough Isu DNA, the Staff and an Apple together open the Vatican Vault, a small [[Temple (Isu)|Isu temple]] in [[Rome]]. The shaft's lower end is sharpened, and Rodrigo Borgia fought with it as a spear. The holder can also vanish from sight and levitate. Whether these are physical effects or tricks played on the viewer's perception is unsettled.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "heading": "Holders",
+      "body": "[[John the Baptist]] used the Staff around 29 CE to found his ministry. After him it went to [[Saint Peter]], the disciple of [[Jesus of Nazareth]] who became the first [[Papacy|Pope]], and Peter kept it until 67 CE. The wiki assumes it then passed through the Roman Popes for fourteen centuries. [[Rodrigo Borgia]] took it in 1492, the year he became Pope Alexander VI, in order to open the Vault.\n\nOn 28 December 1499 [[Ezio Auditore da Firenze]] fought Rodrigo in the [[Sistine Chapel]], where Rodrigo used it as a spear. Ezio won and opened the Vault with the Staff and his [[Apple of Eden 6|Apple]]. ||@Assassin's Creed: Brotherhood: He tried to pull the Staff from its fixed place in the antechamber floor on the way out. That triggered a mechanism that sank it underground, and he could not get it back.||",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 29,
+      "circa": true,
+      "label": "c. 29 CE",
+      "text": "John the Baptist begins his ministry with the Staff, according to Glyph 5 in Assassin's Creed II.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "John the Baptist"
+      ]
+    },
+    {
+      "year": 30,
+      "label": "30 CE",
+      "text": "The Staff passes to Saint Peter after John the Baptist's death, and Peter founds Christianity.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Saint Peter"
+      ]
+    },
+    {
+      "year": 1492,
+      "label": "1492",
+      "text": "Rodrigo Borgia becomes Pope Alexander VI and takes the Staff so that he can use it to open the Vatican Vault.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Rodrigo Borgia"
+      ]
+    },
+    {
+      "year": 1499,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1499",
+      "text": "Ezio defeats Rodrigo in the Sistine Chapel and opens the Vatican Vault with the Staff and his Apple of Eden.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Sistine Chapel",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Rodrigo Borgia",
+        "Apple of Eden 6"
+      ]
+    },
+    {
+      "year": 1499,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1499",
+      "text": "Ezio tries to take the Staff out of the Vault, and it sinks underground.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Vatican Vault",
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "makers"
+    },
+    {
+      "to": "John the Baptist",
+      "kind": "wielded-by",
+      "label": "first human holder",
+      "note": "He carried it from about 29 to 30 CE."
+    },
+    {
+      "to": "Saint Peter",
+      "kind": "wielded-by",
+      "label": "first Pope",
+      "note": "He held it from 30 to 67 CE."
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "wielded-by",
+      "label": "Pope Alexander VI",
+      "note": "He held it from 1492 to 1499 and fought Ezio with it."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "wielded-by",
+      "label": "Assassin",
+      "note": "He held it briefly on 28 December 1499."
+    },
+    {
+      "to": "Vatican Vault",
+      "kind": "located-in",
+      "label": "resting place",
+      "note": "It sank underground near the Vault after Ezio tried to remove it.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "major",
+      "note": "Rodrigo uses it to open the Vatican Vault."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "supporting",
+      "note": "Ezio's attempt to remove it from the Vault sinks it underground."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "cameo"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The text on the shaft is in Dethek, a rune script from the Forgotten Realms setting of Dungeons & Dragons, and not the later fan-named Isu script. Translated, it reads like a developer's placeholder note that mentions Templars and Assassins.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Papal Staff of Eden",
+      "url": "https://assassinscreed.fandom.com/wiki/Papal_Staff_of_Eden",
+      "site": "acwiki"
+    }
+  ],
+  "lint_ok": [
+    "R8@/trivia/0/text: Forgotten Realms is a proper name"
+  ]
+}

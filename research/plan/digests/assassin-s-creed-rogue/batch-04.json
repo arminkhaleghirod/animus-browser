@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-rogue",
+  "title": "Assassin's Creed: Rogue",
+  "batch": 4,
+  "of": 5,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-rogue/04.md",
+  "pages": [
+    {
+      "title": "Caress of Steel",
+      "slug": "caress-of-steel",
+      "path": "research/cache/acwiki/text/ca/caress-of-steel.wiki",
+      "date": "October 1759",
+      "location": "New York City, New York, British America",
+      "source": "Shay Cormac",
+      "length": 5426
+    },
+    {
+      "title": "No Laws But Our Own",
+      "slug": "no-laws-but-our-own",
+      "path": "research/cache/acwiki/text/no/no-laws-but-our-own.wiki",
+      "date": "October 1759",
+      "location": "Percé, , Anticosti Island, Canada, New France",
+      "source": "Shay Cormac",
+      "length": 7211
+    },
+    {
+      "title": "Cold Fire",
+      "slug": "cold-fire",
+      "path": "research/cache/acwiki/text/co/cold-fire.wiki",
+      "date": "1760",
+      "location": "North Atlantic",
+      "source": "Shay Cormac",
+      "length": 8565
+    },
+    {
+      "title": "Non Nobis Domine",
+      "slug": "non-nobis-domine",
+      "path": "research/cache/acwiki/text/no/non-nobis-domine.wiki",
+      "date": "March 1760",
+      "location": "Arctic Temple, Arctic",
+      "source": "Shay Cormac",
+      "length": 8934
+    }
+  ]
+}

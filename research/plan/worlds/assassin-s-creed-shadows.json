@@ -1,0 +1,97 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "setting": {
+    "start": 1579,
+    "end": 1582,
+    "places": "Japan: Iga province, Izumi Settsu, Kyoto, Sakai and Osaka in the Kansai region"
+  },
+  "characters": [
+    { "title": "Fujibayashi Naoe", "tier": "S", "role": "protagonist", "why": "Iga shinobi seeking revenge, rebuilding the Japanese Assassins." },
+    { "title": "Yasuke", "tier": "S", "role": "protagonist", "why": "African samurai, once Nobunaga's retainer, who becomes Naoe's ally." },
+    { "title": "Oda Nobunaga", "tier": "S", "role": "antagonist", "why": "Warlord whose Iga invasions and Honnō-ji death drive the story." },
+    { "title": "Akechi Mitsuhide", "tier": "A", "role": "antagonist", "why": "Nobunaga's vassal who betrays and kills him at Honnō-ji." },
+    { "title": "Fujibayashi Nagato", "tier": "A", "role": "major", "why": "Naoe's father, murdered at the start, setting off her revenge." },
+    { "title": "Fujibayashi Tsuyu", "tier": "A", "role": "major", "why": "Naoe's mother and first recruit of the Kakushiba ikki." },
+    { "title": "Tomiko", "tier": "A", "role": "major", "why": "Homestead keeper who becomes the Brotherhood's base of operations." },
+    { "title": "Momochi Sandayu", "tier": "A", "role": "major", "why": "Iga ikki leader and Master Assassin who dies in 1581." },
+    { "title": "Ashikaga Yoshiaki", "tier": "A", "role": "major", "why": "Last shogun whose rivalry with Nobunaga shapes the political conflict." },
+    { "title": "Nuno Caro", "tier": "A", "role": "antagonist", "why": "Portuguese Templar slaver exploiting Japan's trade and people." },
+    { "title": "Kimura Kei", "tier": "A", "role": "antagonist", "why": "Japanese Templar daimyo building a secret army against Japan." },
+    { "title": "Alessandro Valignano", "tier": "A", "role": "major", "why": "Italian Templar who held Yasuke after the Jesuits rescued him." },
+    { "title": "Sorin", "tier": "A", "role": "major", "why": "Monk who abandons his vows to join Naoe's Brotherhood." },
+    { "title": "Gennojo", "tier": "A", "role": "major", "why": "Thief and explosives expert recruited into the Brotherhood." },
+    { "title": "Oni-yuri", "tier": "A", "role": "major", "why": "Pirate's daughter who joins the Brotherhood and aids Naoe and Yasuke." },
+    { "title": "Luís Fróis", "tier": "A", "role": "major", "why": "Jesuit whose dealings with Naoe and Yasuke run through the story." },
+    { "title": "Duarte de Melo", "tier": "B", "role": "antagonist", "why": "Portuguese Templar slaver, Nuno Caro's partner in Japan." },
+    { "title": "Toyotomi Hideyoshi", "tier": "B", "role": "supporting", "why": "Oda retainer who rises to power after Honnō-ji." },
+    { "title": "Mori Ranmaru", "tier": "B", "role": "supporting", "why": "Nobunaga's retainer and lover, killed at Honnō-ji." },
+    { "title": "Oichi", "tier": "B", "role": "supporting", "why": "Nobunaga's sister, present in Oda court affairs." },
+    { "title": "Junjiro", "tier": "B", "role": "supporting", "why": "Temple boy Naoe rescues, later a Brotherhood ally." },
+    { "title": "Matsu", "tier": "B", "role": "supporting", "why": "Iga ikki scout and veteran shinobi who aids Naoe." },
+    { "title": "Bessho Harumasa", "tier": "B", "role": "supporting", "why": "Harima retainer who joins the Shinbakufu against Nobunaga." },
+    { "title": "Yaita Wakasa", "tier": "B", "role": "supporting", "why": "Sakai pirate and Shinbakufu merchant." },
+    { "title": "Kyonyo", "tier": "B", "role": "supporting", "why": "Hongan-ji abbot leading ikki resistance against Nobunaga." },
+    { "title": "Wada Koretake", "tier": "B", "role": "supporting", "why": "Nobunaga retainer tasked with crushing Kyonyo's ikki." },
+    { "title": "Niwa Nagahide", "tier": "B", "role": "supporting", "why": "Senior Oda retainer who governs Wakasa." }
+  ],
+  "locations": [
+    { "title": "Japan", "tier": "A", "why": "The whole story unfolds across feudal Japan." },
+    { "title": "Iga", "tier": "A", "why": "Naoe's home province and the Iga ikki stronghold." },
+    { "title": "Kyoto", "tier": "A", "why": "Imperial capital where Nobunaga's power and Honnō-ji fall." },
+    { "title": "Honnō-ji", "tier": "A", "why": "Temple where Nobunaga is attacked and killed in 1582." },
+    { "title": "Tomiko's Homestead", "tier": "A", "why": "Hidden valley base that becomes the Brotherhood's hideout." },
+    { "title": "Izumi Settsu", "tier": "A", "why": "Region containing the hideout and early Brotherhood activity." },
+    { "title": "Sakai", "tier": "A", "why": "Port city where Yasuke arrives and Templar trade is run." },
+    { "title": "Azuchi Castle", "tier": "A", "why": "Nobunaga's castle, the centre of his rule." },
+    { "title": "Osaka", "tier": "B", "why": "Later Osaka Brotherhood seat, tied to the modern Assassins." },
+    { "title": "Itatehyōzu Shrine", "tier": "B", "why": "Shrine desecrated in-game, central to the Shinto controversy." },
+    { "title": "Katano Castle", "tier": "B", "why": "Castle in the Kansai campaigns against Nobunaga's enemies." },
+    { "title": "Miki Castle", "tier": "B", "why": "Bessho clan stronghold tied to Harumasa's rebellion." }
+  ],
+  "factions": [
+    { "title": "Japanese Brotherhood of Assassins", "tier": "A", "why": "Kakushiba ikki that Naoe and Yasuke rebuild." },
+    { "title": "Japanese Rite of the Templar Order", "tier": "A", "why": "Japanese Templars who oppose the rebuilt Brotherhood." },
+    { "title": "Oda clan", "tier": "A", "why": "Nobunaga's clan, which invades Iga and clashes with the Brotherhood." },
+    { "title": "Iga ikki", "tier": "A", "why": "Autonomous shinobi league of Iga that Naoe's family serves." },
+    { "title": "Portuguese Rite of the Templar Order", "tier": "B", "why": "Portuguese Templar cell exploiting Japanese trade and slaves." },
+    { "title": "Inner Sanctum of the Templar Order", "tier": "B", "why": "Templar leadership that commissions Caro's operations." },
+    { "title": "Jesuits", "tier": "B", "why": "Jesuit missionaries who rescued and employed Yasuke." },
+    { "title": "Shinbakufu", "tier": "B", "why": "Shogunal faction Yoshiaki uses against Nobunaga." },
+    { "title": "Ashikaga shogunate", "tier": "B", "why": "Shogunate Yoshiaki claims to lead against Nobunaga." }
+  ],
+  "artifacts": [],
+  "events": [
+    { "title": "Sengoku period", "tier": "A", "why": "Civil-war era in which the whole story takes place." },
+    { "title": "Tenshō Iga War", "tier": "A", "why": "Nobunaga's invasions of Iga that drive Naoe's story." },
+    { "title": "Honnō-ji incident", "tier": "A", "why": "Mitsuhide's attack that kills Nobunaga in 1582." },
+    { "title": "Ishiyama Hongan-ji War", "tier": "B", "why": "Ikki resistance war that Kyonyo continues against Nobunaga." }
+  ],
+  "concepts": [
+    { "title": "Ninja", "tier": "A", "why": "Shinobi tradition at the core of Naoe's identity and skills." },
+    { "title": "Samurai", "tier": "A", "why": "Warrior class that Yasuke joins and the story contests." },
+    { "title": "Slavery", "tier": "A", "why": "Templar slave trade behind Yasuke's past and Caro's plans." },
+    { "title": "Christianity", "tier": "B", "why": "Jesuit mission and Portuguese presence shape the period." },
+    { "title": "Buddhism", "tier": "B", "why": "Temples and ikki tied to Buddhist institutions in the story." },
+    { "title": "Shinto", "tier": "B", "why": "Shrines central to the story and the Shinto controversy." },
+    { "title": "Rōnin", "tier": "B", "why": "Masterless samurai who serve the Brotherhood's enemies." }
+  ],
+  "modern_day": {
+    "extent": "framing",
+    "playable": false,
+    "characters": [],
+    "note": "The present-day layer is the Animus Hub framing, in which the Animus EGO user accesses Naoe and Yasuke's genetic memories. No present-day character is playable."
+  },
+  "expansions": [
+    { "title": "Claws of Awaji", "story": true, "why": "Story expansion; the wiki cites it for Tsuyu and Naoe's family details." },
+    { "title": "Deluxe Pack (Shadows)", "story": false, "why": "Bundles the Sekiryu gear, a hideout pack and a photo filter." },
+    { "title": "Sekiryu Dual Pack", "story": false, "why": "Cosmetic gear, a mount and trinket for both protagonists." }
+  ],
+  "threads": [
+    { "idea": "The Kakushiba ikki founded in Shadows is the same Japanese Brotherhood Kiyoshi Takakura serves in the 21st century.", "titles": ["Japanese Brotherhood of Assassins", "Kiyoshi Takakura", "Fujibayashi Naoe"] },
+    { "idea": "Naoe and Yasuke's memories are accessed through the Animus Hub, the same EGO interface later used for Edward Kenway.", "titles": ["Animus Hub", "Animus EGO user"] },
+    { "idea": "Japan was largely absent from series media until Initiates introduced the Japanese Assassin Kiyoshi Takakura.", "titles": ["Assassin's Creed: Initiates", "Kiyoshi Takakura"] },
+    { "idea": "Claws of Awaji ties Fujibayashi Tsuyu's backstory to Naoe's family and the Brotherhood's origins.", "titles": ["Claws of Awaji", "Fujibayashi Tsuyu", "Fujibayashi Naoe"] },
+    { "idea": "The Japanese Rite of the Templar Order's history runs through both Shadows and Assassin's Creed Fragments: The Blade of Aizu.", "titles": ["Japanese Rite of the Templar Order"] }
+  ]
+}

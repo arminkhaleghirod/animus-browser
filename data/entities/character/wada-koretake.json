@@ -1,0 +1,225 @@
+{
+  "id": "wada-koretake",
+  "type": "character",
+  "wiki_title": "Wada Koretake",
+  "name": "Wada Koretake",
+  "aliases": [
+    "The Wounded",
+    "One-eared demon"
+  ],
+  "tagline": "Samurai retainer of Oda Nobunaga sent to crush the Ikko-ikki of Izumi Settsu",
+  "summary": "Wada Koretake was a samurai in the service of the daimyo Oda Nobunaga in the late 16th century. In 1582 he was put in charge of wiping out Kyonyo's Ikko-ikki in Izumi Settsu, where he earned a name for brutality. He appears in *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1581,
+    "end": 1582,
+    "label": "Sengoku Japan"
+  },
+  "facts": {
+    "died": {
+      "year": 1582,
+      "label": "1582",
+      "place": "Amagasaki Castle",
+      "cause": "stabbed with a Hidden Blade",
+      "killer": "Fujibayashi Naoe"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Japanese",
+    "occupations": [
+      "samurai",
+      "retainer"
+    ],
+    "affiliations": [
+      {
+        "group": "Oda clan",
+        "role": "retainer"
+      },
+      {
+        "group": "Shinbakufu"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Shadows"
+  },
+  "sections": [
+    {
+      "heading": "The theft at Iga",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Wada Koretake was a samurai in the service of [[Oda Nobunaga]]. ||He was also a member of the [[Shinbakufu]], a group of masked conspirators.|| In September 1581, with Nobunaga's [[Tenshō Iga War|siege]] of [[Iga]] as cover, he and a party of masked men travelled there to take the Imperial Regalia piece *Yasakani no Magatama* from the [[Japanese Brotherhood of Assassins|Kakushiba ikki]], who guarded it. Koretake and [[Yaita Wakasa]] were among the first to arrive, and they waited outside [[Katano Castle]] for [[Ido Yoshihiro]], who had stolen the [[Imperial Regalia of Japan|box]] that held it.\n\nAfter [[Fujibayashi Naoe]] assassinated Yoshihiro, Koretake and Wakasa ambushed her outside the castle. Koretake shot her in the abdomen and broke her foot. With the box in their hands, the two argued over which of them would keep it, until Naoe's father, [[Fujibayashi Nagato]], knocked Wakasa down and cut off Koretake's left ear. The rest of the party then arrived. ||They mortally wounded Nagato, and their masked leader, [[Ashikaga Yoshiaki]], agreed to Koretake's demand that Naoe and her father be left to die in pain as payment for his ear.||"
+    },
+    {
+      "heading": "Suppressing the Ikko-ikki",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "In 1582 Koretake was given the task of crushing the [[Ikkō-ikki]] rebellion in [[Izumi Settsu]], led by the monk [[Kyonyo]]. The missing ear made him easy to recognize, and his brutality earned him the name of the one-eared demon. He came close to wiping out what remained of the Ikko-ikki, until Naoe, who had survived her wounds and wanted vengeance for her father and the stolen box, reversed the fighting.\n\nKoretake worked closely with Nobunaga's chief executioner, [[Shindo Hiroshii]]. ||When Naoe killed Shindo she found a note on his body that placed Koretake at [[Amagasaki Castle]].|| She, Kyonyo, [[Yaya]] and [[Mitsumune]] stormed the fortress, and she met Koretake in its courtyard.\n\n||Despite his heavy armor and his guards, Koretake was beaten and left mortally wounded. Naoe demanded to know where the box was. He refused to answer and only laughed. She repeated his own wish that she and her father suffer, and he replied that it was what their kind deserved. Naoe then drove her [[Hidden Blade]] into him and left him to die slowly.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1581,
+      "month": 9,
+      "label": "September 1581",
+      "text": "Travels to Iga with a masked party to take the Yasakani no Magatama from the Kakushiba ikki, and waits outside Katano Castle for Ido Yoshihiro.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Iga",
+      "refs": [
+        "Ido Yoshihiro",
+        "Katano Castle"
+      ]
+    },
+    {
+      "year": 1581,
+      "month": 9,
+      "label": "September 1581",
+      "text": "Shoots Fujibayashi Naoe and breaks her foot, then loses his left ear to Fujibayashi Nagato.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Katano Castle",
+      "refs": [
+        "Fujibayashi Naoe",
+        "Fujibayashi Nagato"
+      ]
+    },
+    {
+      "year": 1581,
+      "month": 9,
+      "label": "September 1581",
+      "text": "Asks that Naoe and Nagato be left to die in pain; Ashikaga Yoshiaki grants it and the Shinbakufu leave with the box.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Iga",
+      "refs": [
+        "Ashikaga Yoshiaki",
+        "Fujibayashi Nagato"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Put in charge of suppressing Kyonyo's Ikko-ikki in Izumi Settsu.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Izumi Settsu",
+      "refs": [
+        "Kyonyo",
+        "Ikkō-ikki"
+      ]
+    },
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Killed by Fujibayashi Naoe in the courtyard of Amagasaki Castle during the assault on the fortress.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Amagasaki Castle",
+      "refs": [
+        "Fujibayashi Naoe",
+        "Amagasaki Castle"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Oda Nobunaga",
+      "kind": "served",
+      "label": "lord"
+    },
+    {
+      "to": "Oda clan",
+      "kind": "member-of",
+      "label": "retainer"
+    },
+    {
+      "to": "Shinbakufu",
+      "kind": "member-of",
+      "label": "member",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Ashikaga Yoshiaki",
+      "kind": "commanded-by",
+      "label": "masked leader of the Shinbakufu",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Yaita Wakasa",
+      "kind": "ally-of",
+      "label": "fellow Shinbakufu member",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Shindo Hiroshii",
+      "kind": "ally-of",
+      "label": "chief executioner",
+      "note": "Shindo worked closely with him."
+    },
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "enemy-of",
+      "label": "avenger",
+      "note": "He shot her at Katano Castle and she later hunted him down."
+    },
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Fujibayashi Nagato",
+      "kind": "enemy-of",
+      "label": "Assassin",
+      "note": "Nagato cut off his left ear."
+    },
+    {
+      "to": "Kyonyo",
+      "kind": "enemy-of",
+      "label": "leader of the Ikko-ikki",
+      "note": "Koretake was sent to destroy his rebellion."
+    },
+    {
+      "to": "Amagasaki Castle",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "supporting",
+      "note": "Nobunaga retainer tasked with crushing Kyonyo's ikki."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "Wada Koretake appears to be an invented character, but the Wada clan is historical, with ties to Settsu province, the Ashikaga shogunate, Oda Nobunaga and Christian missionaries such as Luís Fróis."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wada Koretake",
+      "url": "https://assassinscreed.fandom.com/wiki/Wada_Koretake",
+      "site": "acwiki"
+    }
+  ]
+}

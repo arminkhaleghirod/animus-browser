@@ -1,0 +1,161 @@
+{
+  "type": "faction",
+  "canon": "canon",
+  "tier": "B",
+  "trivia": [],
+  "id": "patriots",
+  "wiki_title": "Patriots",
+  "name": "Patriots",
+  "aliases": [],
+  "tagline": "Colonists of the thirteen British colonies who rebelled against Crown rule",
+  "summary": "The Patriots were the colonists of the thirteen British colonies in North America who rose in arms against British control in the American Revolution. Their rebellion led to the creation of the United States.",
+  "era": {
+    "start": 1773,
+    "end": 1783,
+    "label": "American Revolution"
+  },
+  "facts": {
+    "kind": "military"
+  },
+  "sections": [
+    {
+      "heading": "Rebellion against the Crown",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The Patriots were colonists in the thirteen [[United Kingdom|British]] colonies of [[North America]] who took up arms against British control during the [[American Revolution]]. The [[Boston Tea Party]] of 16 December 1773 set the rebellion off, and it grew into the [[American Revolutionary War]], which began on 19 April 1775.\n\nPatriot delegates sat in the [[Continental Congress]], which created the [[Continental Army]] to fight the forces of the Crown. The colonies went to war with the [[British Army]] over their lack of political representation. In July 1776 the Patriot leadership signed the [[Declaration of Independence]], which opened the way to the founding of the [[United States]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1773,
+      "month": 12,
+      "day": 16,
+      "label": "16 December 1773",
+      "text": "The Boston Tea Party sets off the Patriot rebellion against British control.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Boston Tea Party"
+      ]
+    },
+    {
+      "year": 1775,
+      "month": 4,
+      "day": 19,
+      "label": "19 April 1775",
+      "text": "The American Revolutionary War begins.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "American Revolutionary War"
+      ]
+    },
+    {
+      "year": 1775,
+      "label": "1775",
+      "text": "The Continental Congress, made up of Patriot delegates, creates the Continental Army to fight the Crown's forces.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Continental Congress",
+        "Continental Army"
+      ]
+    },
+    {
+      "year": 1776,
+      "month": 7,
+      "label": "July 1776",
+      "text": "The Patriot leadership signs the Declaration of Independence.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Declaration of Independence"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Continental Congress",
+      "kind": "served-by",
+      "label": "delegates",
+      "note": "Its delegates were Patriots."
+    },
+    {
+      "to": "Continental Army",
+      "kind": "created",
+      "label": "army raised by Congress",
+      "note": "The Continental Congress, made up of Patriot delegates, created it."
+    },
+    {
+      "to": "British Army",
+      "kind": "enemy-of",
+      "label": "British opponent"
+    },
+    {
+      "to": "American Revolutionary War",
+      "kind": "participated-in",
+      "label": "colonial side"
+    },
+    {
+      "to": "American Revolution",
+      "kind": "participated-in",
+      "label": "rebel side"
+    },
+    {
+      "to": "Boston Tea Party",
+      "kind": "participated-in",
+      "label": "rebellion ignited by it"
+    },
+    {
+      "to": "Declaration of Independence",
+      "kind": "created",
+      "label": "signed by Patriot leadership"
+    },
+    {
+      "to": "United States",
+      "kind": "predecessor-of",
+      "label": "nation that followed the revolution"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Patriots",
+      "url": "https://assassinscreed.fandom.com/wiki/Patriots",
+      "site": "acwiki"
+    },
+    {
+      "title": "Boston Tea Party",
+      "url": "https://assassinscreed.fandom.com/wiki/Boston_Tea_Party",
+      "site": "acwiki"
+    },
+    {
+      "title": "American Revolutionary War",
+      "url": "https://assassinscreed.fandom.com/wiki/American_Revolutionary_War",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "wessex",
+  "type": "faction",
+  "wiki_title": "Wessex",
+  "name": "Wessex",
+  "aliases": [
+    "Kingdom of Wessex",
+    "Kingdom of the West Saxons"
+  ],
+  "tagline": "Anglo-Saxon kingdom in the south of Great Britain, ruled from Winchester",
+  "summary": "Wessex, also called the Kingdom of the West Saxons, was an Anglo-Saxon kingdom in the south of Great Britain from 519 until Æthelstan unified England in 927. Its capital was Winchester, in Hampshire. Under Alfred the Great it fought the invading Vikings from the north.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 519,
+    "end": 927,
+    "label": "Anglo-Saxon England"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 519,
+      "label": "519"
+    },
+    "dissolved": {
+      "year": 927,
+      "label": "927"
+    },
+    "headquarters": "Winchester",
+    "leaders": [
+      {
+        "who": "Cerdic of Wessex",
+        "from": 519
+      },
+      {
+        "who": "Alfred the Great"
+      },
+      {
+        "who": "Æthelstan",
+        "to": 927
+      }
+    ],
+    "creed": "Defend the West Saxon kingdom against the Viking invaders from the north."
+  },
+  "sections": [
+    {
+      "heading": "The kingdom of the West Saxons",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Wessex was a monarchy ruled by the [[House of Wessex]], with [[Cerdic of Wessex|Cerdic]] as its founder in 519. Its capital was [[Winchester]], in [[Hampshire]], and the [[Order of the Ancients]] is listed as its affiliation. The kingdom was made up of four counties and one semi-autonomous city: [[Essex]], [[Kent]], [[Sussex]], Hampshire and Winchester itself. The king appointed an [[Ealdorman]] to lead each county.\n\nUnder King [[Alfred the Great]], Wessex fought and defeated the invading [[Vikings]] from the north, which laid the foundation for the [[Kingdom of England]]. The kingdom ended in 927, when [[Æthelstan]], its last ruler, unified [[England]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 519,
+      "label": "519",
+      "text": "Cerdic founds the Kingdom of Wessex.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Cerdic of Wessex"
+      ]
+    },
+    {
+      "year": 927,
+      "label": "927",
+      "text": "Æthelstan unifies England, and the Kingdom of Wessex ends.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Æthelstan"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "House of Wessex",
+      "kind": "commanded-by",
+      "label": "ruling house"
+    },
+    {
+      "to": "Cerdic of Wessex",
+      "kind": "created-by",
+      "label": "founder"
+    },
+    {
+      "to": "Alfred the Great",
+      "kind": "commanded-by",
+      "label": "king who defeated the Vikings"
+    },
+    {
+      "to": "Æthelstan",
+      "kind": "commanded-by",
+      "label": "last king of Wessex",
+      "note": "He unified England in 927."
+    },
+    {
+      "to": "Winchester",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Great Britain",
+      "kind": "located-in",
+      "label": "island"
+    },
+    {
+      "to": "Vikings",
+      "kind": "enemy-of",
+      "label": "invaders from the north"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "ally-of",
+      "label": "affiliation",
+      "certainty": "canon"
+    },
+    {
+      "to": "Kingdom of England",
+      "kind": "predecessor-of",
+      "label": "successor kingdom"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major",
+      "note": "Alfred's kingdom and the main English opposition to the Norse."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "minor"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Sword of the White Horse",
+      "role": "minor"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Wessex",
+      "url": "https://assassinscreed.fandom.com/wiki/Wessex",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Valhalla – The History Behind the Viking Legend",
+      "url": "https://www.ubisoft.com/en-us/game/assassins-creed/valhalla/news-updates/3MqVugCVVB0cLydXLn3Xy3/assassins-creed-valhalla-the-history-behind-the-viking-legend",
+      "site": "ubisoft"
+    }
+  ]
+}

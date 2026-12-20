@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 40,
+  "of": 93,
+  "group": "chain 6 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/40.md",
+  "pages": [
+    {
+      "title": "What Dreams May Come",
+      "slug": "what-dreams-may-come",
+      "path": "research/cache/acwiki/text/wh/what-dreams-may-come.wiki",
+      "date": "",
+      "location": "Cave of Gold, Isle of Skye",
+      "source": "Eivor Varinsdottir",
+      "length": 11056
+    },
+    {
+      "title": "One Last Sleepless Night",
+      "slug": "one-last-sleepless-night",
+      "path": "research/cache/acwiki/text/on/one-last-sleepless-night.wiki",
+      "date": "",
+      "location": "Kiltaraglen, Isle of Skye",
+      "source": "Eivor Varinsdottir",
+      "length": 15411
+    }
+  ]
+}

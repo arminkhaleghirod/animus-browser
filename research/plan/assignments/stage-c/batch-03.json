@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 3,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "galina-voronina",
+      "title": "Galina Voronina",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ga/galina-voronina.wiki",
+      "source_chars": 42185,
+      "wikipedia": null,
+      "output": "data/entities/character/galina-voronina.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Master Assassin in the present-day vault raid"
+        }
+      ]
+    },
+    {
+      "id": "sage",
+      "title": "Sage",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sa/sage.wiki",
+      "source_chars": 40112,
+      "wikipedia": null,
+      "output": "data/entities/character/sage.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Genetic-line figures the Templars and Abstergo hunt; Germain is one."
+        }
+      ]
+    },
+    {
+      "id": "kiyoshi-takakura",
+      "title": "Kiyoshi Takakura",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ki/kiyoshi-takakura.wiki",
+      "source_chars": 34478,
+      "wikipedia": null,
+      "output": "data/entities/character/kiyoshi-takakura.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Present-day Assassin cell member and field operative"
+        }
+      ]
+    }
+  ]
+}

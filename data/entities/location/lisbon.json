@@ -1,0 +1,157 @@
+{
+  "id": "lisbon",
+  "type": "location",
+  "wiki_title": "Lisbon",
+  "name": "Lisbon",
+  "aliases": [
+    "Lisboa"
+  ],
+  "tagline": "Portuguese capital and trading port where Assassins and Templars contested the Age of Discovery",
+  "summary": "Lisbon is the capital of Portugal and was a hub of trade with Africa, India and Brazil during the Age of Discovery. An Assassin guild was based there, and Ezio Auditore's Italian Brotherhood helped it against the local Templars. In the 18th century an Isu Temple lay hidden beneath the Carmo Convent, and the Colonial Assassin Shay Cormac was sent to retrieve a Piece of Eden from it in November 1755.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1511,
+    "end": 1755,
+    "label": "Age of Discovery to the 18th century"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Portugal",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Trade hub and an Assassin guild",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Lisbon is the capital of [[Portugal]]. In the [[Age of Discovery]] it was a hub for commerce with [[Africa]], [[India]] and [[Brazil]], dealing in spices, [[Slavery|slaves]], [[sugar]] and textiles. A guild of [[Assassins]] was based in the city. It received help from the [[Italian Brotherhood of Assassins]] under [[Ezio Auditore da Firenze]] in resisting the influence of the local [[Templars]].\n\nThe Assassins went to Lisbon because King [[Manuel I of Portugal]] might have Templar connections. They [[Interrogation|interrogated]] a member of his council, ||who revealed that Manuel did serve the Templar cause||. They also learned that Manuel was preparing a fleet under [[Vasco da Gama]] to sail to [[Calicut]], and warned their [[Indian Brotherhood of Assassins|brothers]] in India."
+    },
+    {
+      "heading": "Manuel's decree against the Jewish population",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Manuel then forced Lisbon's entire [[Judaism|Jewish]] population to convert to [[Christianity]] or leave, and closed the city borders so that nobody could escape. Those who refused were beaten or killed. The Assassins arranged for three [[ship]]s to carry Jewish citizens out of Lisbon. The ships could not take everyone, and the Assassins had to kill many [[Soldier|guards]] who discovered the plan.\n\nBecause they could not get all the citizens out in time, the Assassins gave them weapons and light [[armor]] and trained them in stealth, surprise, intimidation and shock. The [[civilian]]s were eager to fight their king, and very few accepted the offer of passage to Italy."
+    },
+    {
+      "heading": "The Ottoman Assassins in 1511",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1511 a group of [[Ottoman Brotherhood of Assassins|Ottoman Assassins]], sent from [[Constantinople]] by Ezio, investigated the Templars in Lisbon. The Order had been diverting money that Manuel sent to fund its own \"missionary\" expeditions to [[Asia]]. The Assassins recovered the stolen funds and put the money to other use. They then weakened the Order further by ||killing [[Francisco]], the sea captain in charge of Templar proselytizing in Portugal's colonies, aboard one of his ships in Lisbon's harbor||.\n\nThe [[Portuguese Rite of the Templar Order|Portuguese Templars]] paid explorers large sums for news of their discoveries. The Assassins had less money and obtained the same information by other means. With the Templars' influence reduced, they later set up several [[Assassin Den|Dens]] in the city to run their operations."
+    },
+    {
+      "heading": "The 18th-century capital and the Carmo Convent",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "By the 18th century Portugal's colony in Brazil gave the empire a vast income, and King [[John V of Portugal|John V]] used it to expand Lisbon into one of the largest cities in Europe. Its markets drew visitors from all over Europe and trade from the [[Caribbean|West Indies]]. The royal family at Ribeira Palace had its [[wine]] supplied by the fleet of the [[Piracy|pirate]] [[Edward Kenway]]. Physicians in the city, working against the recent smallpox epidemics, experimented with new cures and ingredients and traded with the same fleet.\n\nIn November 1755 the Colonial Assassin [[Shay Cormac]] was sent to Lisbon by his [[Mentor]], [[Achilles Davenport]], to retrieve a [[Piece of Eden]] from an [[Isu]] [[Temple (Isu)|Temple]] hidden [[Lisbon Temple|beneath]] the [[Carmo Convent]]. ||@Assassin's Creed: Rogue: Shortly after Shay took the Piece from its pedestal it disintegrated and set off [[1755 Lisbon earthquake|an earthquake]]. Shay escaped and sailed back to the Thirteen Colonies, but the quake collapsed many structures and killed countless civilians. The French philosopher [[Voltaire]] later wrote a long poem about the disaster.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Ottoman Assassins sent by Ezio from Constantinople investigate Templar activity in Lisbon and recover the funds the Order diverted from King Manuel.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Lisbon",
+      "refs": [
+        "Ottoman Brotherhood of Assassins",
+        "Manuel I of Portugal"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "||The Ottoman Assassins kill the Templar sea captain Francisco aboard his ship in Lisbon's harbor.||",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Lisbon",
+      "refs": [
+        "Francisco"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1755,
+      "month": 11,
+      "label": "November 1755",
+      "text": "Shay Cormac is sent by Achilles Davenport to take a Piece of Eden from the Isu Temple beneath the Carmo Convent. ||The Piece disintegrates and the 1755 Lisbon earthquake follows.||",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Carmo Convent",
+      "refs": [
+        "Shay Cormac",
+        "Achilles Davenport",
+        "1755 Lisbon earthquake"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Portugal",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "1755 Lisbon earthquake",
+      "kind": "participated-in",
+      "label": "earthquake of 1755",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "setting",
+      "note": "The Assassins interrogate a royal councillor, help Jewish citizens flee King Manuel's decree and train those who stay to fight."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Ottoman Assassins recover Templar funds, ||kill a Templar sea captain|| and open Dens in 1511."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "The Portuguese court and the city's physicians trade with Edward Kenway's fleet."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting",
+      "note": "Shay Cormac retrieves a Piece of Eden from the temple beneath the Carmo Convent in November 1755."
+    },
+    {
+      "media": "Assassin's Creed: The Last Quest of Leonardo da Vinci",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows – Tales of Iga",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Lisbon",
+      "url": "https://assassinscreed.fandom.com/wiki/Lisbon",
+      "site": "acwiki"
+    }
+  ]
+}

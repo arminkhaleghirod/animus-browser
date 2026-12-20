@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed",
+  "title": "Assassin's Creed",
+  "batch": 8,
+  "of": 10,
+  "group": "chain 8 of 10",
+  "output": "research/digests/assassin-s-creed/08.md",
+  "pages": [
+    {
+      "title": "Knowledge (Talal)",
+      "slug": "knowledge-talal",
+      "path": "research/cache/acwiki/text/kn/knowledge-talal.wiki",
+      "date": "July 1191",
+      "location": "Jerusalem, Ayyubid Empire",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 4286
+    },
+    {
+      "title": "Assassination (Talal)",
+      "slug": "assassination-talal",
+      "path": "research/cache/acwiki/text/as/assassination-talal.wiki",
+      "date": "July 1191",
+      "location": "Jerusalem, Ayyubid Empire",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 10756
+    }
+  ]
+}

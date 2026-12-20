@@ -1,0 +1,292 @@
+{
+  "id": "spanish-army",
+  "type": "faction",
+  "wiki_title": "Spanish Army",
+  "name": "Spanish Army",
+  "aliases": [],
+  "tagline": "Land force of Spain, met in the games from the Reconquista to colonial Louisiana",
+  "summary": "The Spanish Army is the land branch of the Spanish armed forces, whose first activity dates to the 15th century under Ferdinand II of Aragon and Isabella I of Castile. In the series its soldiers fight the Moors in Granada, serve the Inquisition, guard Templars in the Caribbean, put down riots in the Philippines and garrison Louisiana. They are enemies of the Assassins in most of these settings.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1492,
+    "label": "Renaissance to the 18th century"
+  },
+  "facts": {
+    "kind": "military",
+    "headquarters": "Madrid"
+  },
+  "sections": [
+    {
+      "heading": "Granada, the Inquisition and Italy",
+      "media": [
+        "Assassin's Creed II: Discovery",
+        "Assassin's Creed: Rebellion",
+        "Assassin's Creed (film)",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Revelations (novel)",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "Soldiers of the newly unified Spain took part in the [[Reconquista]], backed by the Inquisition, and fought the [[Moors]] over [[Granada]]. In *Assassin's Creed II: Discovery*, [[Ezio Auditore da Firenze]] came to Spain to free several [[Spanish Brotherhood of Assassins|Spanish Assassins]] whom the Inquisition had arrested after [[Rodrigo Borgia]] gave Grand Inquisitor [[Tomás de Torquemada]] a list of their names. Ezio fought many guards on the way.\n\nTorquemada was ||@Assassin's Creed: Rebellion: secretly a [[Master Templar]], and he manipulated King Ferdinand II and Queen Isabella I into giving him command of the army||. His enforcer [[Ojeda]] led the soldiers across Spain in search of the pieces of the [[Shattered Staff of Eden]], and they clashed with the Spanish Assassins under [[Aguilar de Nerha]] (*Assassin's Creed: Rebellion*).\n\nIn 1492, as the *Assassin's Creed* film shows it, Spanish soldiers attacked a village where the Brotherhood sheltered Prince [[Ahmed of Granada|Ahmed]], son of Sultan [[Muhammad XII of Granada|Muhammad XII]]. ||@Assassin's Creed (film): They killed the team of Assassins led by the Mentor [[Benedicto]]. Benedicto, Aguilar and [[María]] were taken to [[Seville]] to be burned at the stake, and Aguilar and María escaped. After Muhammad XII surrendered, Torquemada and Ojeda led a regiment to Granada for the Sultan's [[Aguilar's Apple of Eden|Apple of Eden]], but Aguilar and María ambushed them and Aguilar got away with the Apple.||\n\nIn 1507 Spanish forces were in the middle of a civil war. [[Louis de Beaumont]] was defending [[Viana]] against an attack by [[Cesare Borgia]], who led a mainly Spanish army for King [[John III of Navarre]]. Ezio arrived to kill Cesare, and troops on both sides attacked him, taking him for an enemy (*Assassin's Creed: Brotherhood*). ||@Assassin's Creed: Revelations (novel): Ezio killed Cesare and earned Ferdinand's gratitude.||\n\nDuring the [[Age of Discovery]], Spanish *conquistadors* took the New World. The Assassin [[Giovanni Borgia]] served [[Hernán Cortés]] under an assumed name in the conquest of [[Mexico]]. Most conquistadors looted [[gold]] from the [[Aztecs]], while Giovanni obtained a [[Crystal Skulls|Crystal Skull]] (*Assassin's Creed: Project Legacy*)."
+    },
+    {
+      "heading": "The Caribbean and the Philippines",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "body": "In the [[Golden Age of Piracy]] the army served the Templars' work in the [[Caribbean]]. ||@Assassin's Creed IV: Black Flag: The reason was that the Spanish governor of Cuba, [[Laureano de Torres y Ayala]], was also Grand Master of the Caribbean Templars, the [[West Indies Rite of the Templar Order]].|| The Templars sent Spanish and British soldiers to attack the Assassin hideout of [[Tulum]] again and again, and had them guard Templars. Soldiers went with Torres when he visited the [[Observatory (Isu)|Observatory]] in 1722.\n\nThe army also served in the Spanish East Indies in Southeast Asia. In 1725 it was sent to stop a riot in [[Manila]], where the soldiers were overwhelmed because the leader of the revolt, a monk, turned the power of a [[Piece of Eden]] on them. ||@Assassin's Creed: Forgotten Temple: After the monk died, the soldiers put the riot down.|| The same year a riot in [[Cebu]] saw [[Fort San Pedro]] taken over by a native resistance led by the [[Visayans|Visayan]] [[Rajah]]. ||@Assassin's Creed: Forgotten Temple: After Rajah's death the army retook the fortress.||"
+    },
+    {
+      "heading": "Louisiana",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed III"
+      ],
+      "body": "The Spanish Army took over the French colony of [[Louisiana]] after France was beaten by Britain in the [[Seven Years' War]], as the Treaty of Paris required. Local citizens resented the Spanish, and a [[Louisiana Rebellion|rebellion]] began when the soldiers were blamed for disappearances. The Assassin [[Aveline de Grandpré]] provoked them to draw the attention of governor [[Antonio de Ulloa]]. ||@Assassin's Creed III: Liberation: She learned from him that the disappearances were a Templar plot to divert slaves to [[Rafael Joaquín de Ferrer]], who needed labor to excavate ruins at [[Chichen Itza]].||\n\n||@Assassin's Creed III: Liberation: The Templar [[Diego Vázquez]] later bribed some Spanish soldiers to occupy the [[Louisiana Bayou]], in order to eliminate the Assassin Mentor [[Agaté]] and seize the smuggling there. He then used his rogue soldiers to try to cut off Spanish supplies to the [[Patriots]] in British America.|| It did not stop governor [[Bernardo de Gálvez]] from siding with the [[Continental Army]] in the [[American Revolutionary War]] (*Assassin's Creed III*)."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1492,
+      "label": "1492",
+      "text": "Spanish soldiers attack a village that shelters Prince Ahmed of Granada.",
+      "media": [
+        "Assassin's Creed (film)"
+      ],
+      "refs": [
+        "Ahmed of Granada",
+        "Benedicto"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1492,
+      "label": "1492",
+      "text": "After the surrender of Muhammad XII, Torquemada and Ojeda lead a regiment to Granada for the Sultan's Apple of Eden. Aguilar and María ambush them and Aguilar escapes with the Apple.",
+      "media": [
+        "Assassin's Creed (film)"
+      ],
+      "place": "Granada",
+      "refs": [
+        "Tomás de Torquemada",
+        "Ojeda",
+        "Aguilar de Nerha",
+        "María",
+        "Muhammad XII of Granada"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1507,
+      "label": "1507",
+      "text": "Spanish forces are in a civil war. Louis de Beaumont defends Viana against Cesare Borgia's mainly Spanish army, and troops on both sides attack Ezio.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Viana",
+      "refs": [
+        "Siege of Viana",
+        "Cesare Borgia",
+        "Louis de Beaumont",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1722,
+      "label": "1722",
+      "text": "Spanish soldiers accompany Governor Laureano de Torres y Ayala on his visit to the Observatory.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Laureano de Torres y Ayala",
+        "Observatory (Isu)"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "The army is sent against a riot in Manila and is overwhelmed by the Piece of Eden used by the revolt's leader, a monk.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Manila",
+      "refs": [
+        "1725 Manila riot",
+        "Piece of Eden"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "A native resistance led by the Visayan Rajah takes Fort San Pedro in Cebu. The army retakes it after Rajah's death.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Cebu",
+      "refs": [
+        "Fort San Pedro",
+        "Rajah"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1763,
+      "label": "1763",
+      "text": "The Treaty of Paris, which ends the Seven Years' War with a French defeat, sets the terms under which the Spanish Army later occupies the French colony of Louisiana.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Louisiana",
+      "refs": [
+        "Seven Years' War",
+        "Louisiana"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Spain",
+      "kind": "part-of",
+      "label": "land branch of the armed forces",
+      "note": "Its first activity dates to the 15th century."
+    },
+    {
+      "to": "Ferdinand II of Aragon",
+      "kind": "served",
+      "label": "king",
+      "note": "The army's earliest activity was under Ferdinand and Isabella."
+    },
+    {
+      "to": "Isabella I of Castile",
+      "kind": "served",
+      "label": "queen"
+    },
+    {
+      "to": "Tomás de Torquemada",
+      "kind": "commanded-by",
+      "label": "Grand Inquisitor in command",
+      "note": "The monarchs gave him command of the army."
+    },
+    {
+      "to": "Ojeda",
+      "kind": "commanded-by",
+      "label": "enforcer",
+      "note": "Led the soldiers that searched Spain for the pieces of the Shattered Staff of Eden."
+    },
+    {
+      "to": "Laureano de Torres y Ayala",
+      "kind": "commanded-by",
+      "label": "governor of Cuba",
+      "note": "He was also Grand Master of the Caribbean Templars, who sent Spanish soldiers to attack Tulum.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Diego Vázquez",
+      "kind": "ally-of",
+      "label": "bribed some of its soldiers",
+      "note": "He used them to occupy the Louisiana Bayou.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Spanish Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "note": "Soldiers hunted Spanish Assassins under Torquemada and Ojeda."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of",
+      "note": "Guards fought him in Spain and at Viana."
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "enemy-of",
+      "note": "She antagonized the soldiers in New Orleans."
+    },
+    {
+      "to": "Moors",
+      "kind": "enemy-of",
+      "label": "opponents in the Reconquista"
+    },
+    {
+      "to": "West Indies Rite of the Templar Order",
+      "kind": "ally-of",
+      "label": "Caribbean Templars",
+      "note": "The army served the Templars' activities in the Caribbean."
+    },
+    {
+      "to": "British Army",
+      "kind": "ally-of",
+      "label": "partner in the Caribbean",
+      "note": "Spanish and British soldiers were sent together to attack Tulum."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "major",
+      "note": "Guards that Ezio fights in Spain."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "minor",
+      "note": "Troops at the Siege of Viana."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "major",
+      "note": "Occupying force in Louisiana."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed (film)",
+      "role": "supporting",
+      "note": "Soldiers of the Inquisition in 1492."
+    },
+    {
+      "media": "Assassin's Creed: The Official Movie Novelization",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting",
+      "note": "Searches for the Shattered Staff of Eden under Ojeda."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "supporting",
+      "note": "Soldiers in Manila and Cebu in 1725."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Early *Assassin's Creed IV: Black Flag* trailers showed Spanish soldiers in white uniforms with a white collar bow, resembling early British Redcoats. The uniforms were changed to yellow because white was the French Army's main color. In the final game the 'Whitecoats' are officials who can be bribed, and white-uniformed soldiers appear as the French Army in the *Freedom Cry* expansion.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spanish Army",
+      "url": "https://assassinscreed.fandom.com/wiki/Spanish_Army",
+      "site": "acwiki"
+    }
+  ]
+}

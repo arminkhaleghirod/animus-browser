@@ -1,0 +1,693 @@
+{
+  "id": "abstergo-industries",
+  "type": "faction",
+  "wiki_title": "Abstergo Industries",
+  "name": "Abstergo Industries",
+  "aliases": [
+    "Abstergo"
+  ],
+  "tagline": "Multinational corporation that fronts the Templar Order's modern-day work",
+  "summary": "Abstergo Industries is a multinational conglomerate and the main front for the Templar Order in the modern day, officially founded in 1937. Behind its drug, communications and entertainment businesses it hunts the Isu's Pieces of Eden, builds the Animus and fights the Assassin Order. Its history runs from a Templar meeting on Jekyll Island in 1910 to the Phoenix Project of the 2010s.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1910,
+    "end": 2018,
+    "label": "Modern day"
+  },
+  "facts": {
+    "kind": "company",
+    "founded": {
+      "year": 1937,
+      "label": "1937"
+    },
+    "parent": "Templars",
+    "leaders": [
+      {
+        "who": "Alan Rikkin",
+        "from": 2012
+      }
+    ],
+    "creed": "Control humanity through technology, wealth and the Pieces of Eden to build a New World Order."
+  },
+  "sections": [
+    {
+      "heading": "Founding and the war years",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Forgotten Temple",
+        "Assassin's Creed: Conspiracies"
+      ],
+      "body": "On 22 November 1910, in the evening, senior Templars met at the [[Jekyll Island Club]] off the Georgia coast: [[Henry Ford]], [[Ransom Eli Olds]], [[Paul Warburg]], [[Frank A. Vanderlip]], [[Charles Norton]], [[Henry Pomeroy Davison]] and [[Nelson W. Aldrich]]. The \"[[Plan]]\" they discussed aimed at a [[New World Order]] reached through capitalism. Its steps were the [[Federal Reserve System]] (created in 1913), a new Templar front called Abstergo Industries, and a world war in the late 1930s, after which the Templars could remake governments. Abstergo was officially founded in 1937.\n\nOne of its first known operations was the hunt for a crescent amulet, a [[Piece of Eden]] that had been sunk near the [[Strait of Malacca]] about two centuries before. In the early 1940s the [[Ourang Medan|SS *Ourang Medan*]] was sent to recover it and vanished with its whole crew.\n\nDuring [[World War II]] Abstergo kept quiet and watched its Templar puppets \"H\" and \"S\", [[Adolf Hitler]] and [[Joseph Stalin]]. From at least 1942 it helped fund [[Die Glocke]], a project run by the [[German Rite of the Templar Order|German Templar]] and SS officer [[Gero Kramer]], one of Abstergo's founders. Officially it was part of the *[[Uranprojekt]]*, the Nazi atomic program. In fact it was an early [[Animus]] prototype built by [[Nikola Tesla]], whose death the Templars had staged before kidnapping him. The Brotherhood interfered and the project failed, and ||@Assassin's Creed: Conspiracies: the Assassins [[Eddie Gorm]] and [[Julia Dusk]] killed Kramer on 15 July 1943 to take his [[Apple of Eden 4|Apple of Eden]] for [[Boris Pash]]||. Abstergo also paid for [[Project Riese]], seven linked underground structures in occupied [[Poland]] meant for secret superweapons; the weapons did not work. The [[Bretton Woods Conference]] of 1 to 22 July 1944 covered a meeting of the order's economic agents, among them [[John Maynard Keynes]] and [[Harry Dexter White]]."
+    },
+    {
+      "heading": "Influence after the war",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed II",
+        "Assassin's Creed: Bloodstone"
+      ],
+      "body": "||@Assassin's Creed: Brotherhood: In 1948 it had White killed in a way that looked like a heart attack, because he had been passing information to the Soviets||. In 1953 its agents backed the Shah, the strongman [[Sha'baan Ja'fari]] and [[SAVAK]] against Iran's elected prime minister [[Mohammad Mosaddegh]]. Memos stolen in 2012 implicate it, through the [[Central Intelligence Agency|CIA]], in the 1954 overthrow of Guatemala's president [[Jacobo Árbenz]]. Abstergo was also behind the prosecution of the mathematician [[Alan Turing]]; in a June 1954 phone recording two Templars, \"V\" and \"N\", say he must be killed.\n\nIn 1958 Abstergo helped found [[NASA]]. The Templars had learned of an [[Apple of Eden 5|Apple of Eden]] on the Moon and set the agency to fetch it. ||@Assassin's Creed II: When President [[John F. Kennedy]] planned a joint lunar landing with the Soviet Union, they decided to eliminate him||. ||@Assassin's Creed: Bloodstone: They manipulated the Assassin [[Bloodstone Unit]] into killing Kennedy and taking his [[Apple of Eden 3|Apple of Eden]], which the Templar double agent [[William King Harvey]] then recovered||. In July 1969 [[Neil Armstrong]] and [[Buzz Aldrin]] landed on the Moon and retrieved the Piece of Eden. In the 1970s it worked in [[Argentina]] and [[Chile]], and in 1991 it helped [[Boris Yeltsin]] overthrow [[Mikhail Gorbachev]]."
+    },
+    {
+      "heading": "The Animus Project and the Great Purge",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Fall",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "In 1985 Abstergo built its first fully working Animus, and in September of that year [[Warren Vidic]] began the [[Animus Project]]. Its [[Lineage Discovery and Acquisition|Lineage Research and Acquisition]] department found subjects to farm memories, which [[Project Legacy]] later put in front of recruits.\n\nAt the end of the 20th century the Project's Subject 4 was code-named [[Daniel Cross]]. ||@Assassin's Creed: The Fall: He joined the Assassin Order as a sleeper agent and killed its global Mentor, then returned to the [[Abstergo Philadelphia Facility|Philadelphia facility]] and gave up the locations of the Assassins' training camps. Templar teams raided the camps, killing or capturing everyone in them for the Animus Project, and this [[Great Purge]] destroyed most of the Order's modern-day strength||."
+    },
+    {
+      "heading": "2012",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed II",
+        "Assassin's Creed III",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "In early 2012 the head of Abstergo handed the company to [[Alan Rikkin]]. The \"[[New Fluoride]]\" experiment, which had poisoned a town, put the company under United States investigation, and its accounts were due to be frozen. That pushed Abstergo to speed up the launch of the [[Eye-Abstergo]] satellite. A [[DIA satellite accident|satellite accident]] in [[Denver]] had already cost civilian lives and key equipment.\n\nIn September 2012 the Lineage Discovery and Acquisition department captured [[Desmond Miles]], Subject 17, to replace [[Clay Kaczmarek]] in the Animus. Desmond gave Abstergo a holographic map of many Pieces of Eden and then escaped. Vidic also began the [[Animi Training Program]], and its best recruit was [[Juhani Otso Berg]], a former Finnish special forces soldier whom Vidic recruited in 2010. Berg became a [[Master Templar]], joined the [[Inner Sanctum of the Templar Order|Inner Sanctum]] and commanded [[Sigma Team]]. After Desmond's escape he was sent after [[William Miles]], who now led the Assassins.\n\nSigma Team took William in [[Cairo]] and brought him to the Animus Project laboratory in [[Rome]], where Vidic meant to trade him for the Apple Desmond carried. ||@Assassin's Creed III: Desmond stormed the facility, killed Cross in the Animus Training Facility, and used the Apple to make Vidic and his guards kill one another. The Templars had to cancel the Eye-Abstergo launch||."
+    },
+    {
+      "heading": "Aims, structure and products",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: The Essential Guide"
+      ],
+      "body": "Abstergo was the Templars' largest industrial force and shared their belief in order and discipline through power and control. Its mission was to destroy the Assassins, gather the Isu's technology and build the New World Order. Most employees, including scientists, engineers and several chief executives, did not know the Templars existed, while a few senior operatives were Templars themselves. The company also kept hundreds of corporate spies, some of them sleeper agents.\n\nIts divisions include Abstergo Fitness, Historical Research, Lineage Discovery and Acquisition, Future Technology, the [[Abstergo Genetic Research Lab]] and the [[Archaeological Research Department]]. Subsidiaries include [[Abstergo Entertainment]], [[Abstergo Medical]], [[Abstergo Financial Group]], the [[Abstergo Foundation Rehabilitation Center|Abstergo Foundation]], [[MysoreTech]] and [[Skunkworks]]. Abstergo is among the world's largest drug makers, mostly in antidepressants. Its 2012 products included [[Herne+]], the [[Angelus]] baby monitor, the [[Bodyband]] bracelet and a game console with pre-packaged genetic memories. Its [[Akashic Satellite Plexus]], launched in 2008, was to receive the Eye-Abstergo satellite on 21 December 2012. The Assassins thought it would let Abstergo control the world; the company's internal documents denied this. After the plan failed in 2012, the Templars turned to subtler ways of influencing people."
+    },
+    {
+      "heading": "After 2012",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Uprising"
+      ],
+      "body": "On 24 July 2014 the [[Initiates]] claimed that the Baseline Study, a Google genomics project, was secretly run by Abstergo. The [[Phoenix Project]] began in late 2013 under Dr. [[Álvaro Gramática]], who looked for the genetic records of [[Sage]]s to sequence the Isu genome and clone the Isu back into existence. After an Assassin attack on his [[Abstergo Industries Paris facility|Paris laboratory]] in October 2014 he moved to a remote [[Abstergo Industries Australia facility|facility]] in [[Australia]]. By August 2018 he had sequenced the genome with a [[Precursor box]] and a [[Shroud of Eden 2|Shroud of Eden]]. ||@Assassin's Creed: Uprising: The [[Instruments of the First Will]] then took over the research to raise [[Juno]], and she was reborn in the physical world for a short time before she was killed when the Assassins and Berg stormed the facility||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1910,
+      "month": 11,
+      "day": 22,
+      "label": "22 November 1910",
+      "text": "Templars including Henry Ford, Ransom Eli Olds and Paul Warburg meet on Jekyll Island to discuss the Plan, which includes founding Abstergo Industries.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Jekyll Island Club",
+      "refs": [
+        "Henry Ford",
+        "Ransom Eli Olds",
+        "Plan"
+      ]
+    },
+    {
+      "year": 1913,
+      "label": "1913",
+      "text": "The Templars create the Federal Reserve System, as the Plan intended.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Federal Reserve System"
+      ]
+    },
+    {
+      "year": 1937,
+      "label": "1937",
+      "text": "Abstergo Industries is officially founded.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ]
+    },
+    {
+      "year": 1940,
+      "circa": true,
+      "label": "Early 1940s",
+      "text": "The SS Ourang Medan is sent to recover a crescent amulet near the Strait of Malacca and vanishes with its crew.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "refs": [
+        "Ourang Medan",
+        "Strait of Malacca"
+      ]
+    },
+    {
+      "year": 1942,
+      "circa": true,
+      "label": "1942",
+      "text": "At the latest, Abstergo is secretly funding Die Glocke, an early Animus prototype built by Nikola Tesla under Gero Kramer.",
+      "media": [
+        "Assassin's Creed: Conspiracies"
+      ],
+      "refs": [
+        "Die Glocke",
+        "Nikola Tesla",
+        "Gero Kramer"
+      ]
+    },
+    {
+      "year": 1943,
+      "month": 7,
+      "day": 15,
+      "label": "15 July 1943",
+      "text": "The Assassins Eddie Gorm and Julia Dusk kill Gero Kramer to take his Apple of Eden for Boris Pash.",
+      "media": [
+        "Assassin's Creed: Conspiracies"
+      ],
+      "refs": [
+        "Gero Kramer",
+        "Eddie Gorm",
+        "Julia Dusk",
+        "Boris Pash"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Conspiracies"
+    },
+    {
+      "year": 1944,
+      "month": 7,
+      "day": 1,
+      "label": "1 to 22 July 1944",
+      "text": "The Bretton Woods Conference in New Hampshire doubles as a meeting of the Templars' economic agents; Abstergo staff hear a speech on the Plan on the last day.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "New Hampshire",
+      "refs": [
+        "Bretton Woods Conference",
+        "John Maynard Keynes",
+        "Harry Dexter White"
+      ]
+    },
+    {
+      "year": 1948,
+      "label": "1948",
+      "text": "Abstergo has Harry Dexter White killed, in a way that looks like a heart attack, for passing information to the Soviets.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Harry Dexter White"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1953,
+      "label": "1953",
+      "text": "Abstergo agents back the Shah, Sha'baan Ja'fari and SAVAK against Iran's prime minister Mohammad Mosaddegh, who is removed and placed under house arrest.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Iran",
+      "refs": [
+        "Mohammad Mosaddegh",
+        "SAVAK"
+      ]
+    },
+    {
+      "year": 1954,
+      "month": 6,
+      "label": "June 1954",
+      "text": "A phone recording has two Templars, V and N, discuss the need to kill Alan Turing.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Alan Turing"
+      ]
+    },
+    {
+      "year": 1958,
+      "label": "1958",
+      "text": "Abstergo helps establish and fund NASA, to work toward retrieving an Apple of Eden from the Moon.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "NASA",
+        "Apple of Eden 5"
+      ]
+    },
+    {
+      "year": 1969,
+      "month": 7,
+      "label": "July 1969",
+      "text": "Neil Armstrong and Buzz Aldrin land on the Moon and retrieve the Piece of Eden.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Neil Armstrong",
+        "Buzz Aldrin"
+      ]
+    },
+    {
+      "year": 1985,
+      "month": 9,
+      "label": "September 1985",
+      "text": "Abstergo begins the Animus Project under Warren Vidic; that year it also builds its first fully working Animus.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Animus Project",
+        "Warren Vidic",
+        "Animus"
+      ]
+    },
+    {
+      "year": 1991,
+      "label": "1991",
+      "text": "Abstergo helps Boris Yeltsin overthrow Mikhail Gorbachev.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Boris Yeltsin",
+        "Mikhail Gorbachev"
+      ]
+    },
+    {
+      "year": 2000,
+      "circa": true,
+      "label": "c. 2000",
+      "text": "Subject 4, code-named Daniel Cross, kills the Assassin Mentor and betrays the training camps; the resulting Great Purge destroys most of the modern-day Order.",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "refs": [
+        "Daniel Cross",
+        "Great Purge"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Fall"
+    },
+    {
+      "year": 2008,
+      "label": "2008",
+      "text": "Abstergo launches the Akashic Satellite Plexus.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Akashic Satellite Plexus"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 4,
+      "label": "April 2011",
+      "text": "Mr. Jameson discovers Abstergo's hidden surveillance channel on his television, and the company sends agents to deal with him and his son.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Mr. Jameson"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "Early 2012",
+      "text": "Abstergo's head hands control of the company to Alan Rikkin.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Alan Rikkin"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "label": "September 2012",
+      "text": "Abstergo's Lineage Discovery and Acquisition department captures Desmond Miles, Subject 17.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Lineage Discovery and Acquisition"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "day": 21,
+      "label": "21 December 2012",
+      "text": "Planned launch date of the Eye-Abstergo satellite, cancelled after Desmond storms the Rome laboratory.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Eye-Abstergo",
+        "Desmond Miles"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 2013,
+      "circa": true,
+      "label": "Late 2013",
+      "text": "Abstergo launches the Phoenix Project, aimed at sequencing the Isu genome.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Phoenix Project",
+        "Álvaro Gramática"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 7,
+      "day": 24,
+      "label": "24 July 2014",
+      "text": "The Initiates claim that Google's Baseline Study is secretly run by Abstergo.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Initiates"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 10,
+      "label": "October 2014",
+      "text": "After an Assassin attack on his Paris laboratory, Álvaro Gramática moves the Phoenix Project to Australia.",
+      "media": [
+        "Assassin's Creed: Uprising"
+      ],
+      "refs": [
+        "Álvaro Gramática"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 8,
+      "label": "August 2018",
+      "text": "Gramática sequences the Isu genome using a Precursor box and a Shroud of Eden; the Instruments of the First Will then use the work to raise Juno, who is killed soon after.",
+      "media": [
+        "Assassin's Creed: Uprising"
+      ],
+      "place": "Australia",
+      "refs": [
+        "Instruments of the First Will",
+        "Juno"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Uprising"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Templars",
+      "kind": "part-of",
+      "label": "parent order",
+      "note": "Abstergo is the primary front for the Templar Order's modern-day activities."
+    },
+    {
+      "to": "Assassins",
+      "kind": "enemy-of",
+      "label": "Assassin Order",
+      "note": "The Assassins interfere with and sabotage its plans."
+    },
+    {
+      "to": "Henry Ford",
+      "kind": "created-by",
+      "label": "1910 planner",
+      "note": "He took part in the Jekyll Island meeting that set the Plan, which included Abstergo."
+    },
+    {
+      "to": "Ransom Eli Olds",
+      "kind": "created-by",
+      "label": "1910 planner"
+    },
+    {
+      "to": "Gero Kramer",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "German Templar and SS officer who was one of its founders."
+    },
+    {
+      "to": "Alan Rikkin",
+      "kind": "served-by",
+      "label": "chief executive",
+      "note": "Took over the company in early 2012."
+    },
+    {
+      "to": "Warren Vidic",
+      "kind": "served-by",
+      "label": "head of the Animus Project"
+    },
+    {
+      "to": "Juhani Otso Berg",
+      "kind": "served-by",
+      "label": "Master Templar and Sigma Team leader"
+    },
+    {
+      "to": "Álvaro Gramática",
+      "kind": "served-by",
+      "label": "head of the Phoenix Project"
+    },
+    {
+      "to": "Daniel Cross",
+      "kind": "served-by",
+      "label": "Subject 4",
+      "note": "Infiltrated the Assassins as a sleeper agent in the Great Purge.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Fall"
+    },
+    {
+      "to": "Harry Dexter White",
+      "kind": "killed",
+      "label": "Templar economist",
+      "note": "Killed in 1948 for passing information to the Soviets.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Desmond Miles",
+      "kind": "enemy-of",
+      "label": "Subject 17",
+      "note": "Captured him in September 2012; he escaped and later fought through the Rome laboratory."
+    },
+    {
+      "to": "Animus",
+      "kind": "owner-of",
+      "label": "its core technology"
+    },
+    {
+      "to": "Animus Project",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Great Purge",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Phoenix Project",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Bretton Woods Conference",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Assassin-Templar War",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Rome",
+      "kind": "based-in",
+      "label": "Animus Project laboratory"
+    },
+    {
+      "to": "Abstergo Philadelphia Facility",
+      "kind": "based-in",
+      "label": "facility where Daniel Cross reported"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "antagonist",
+      "note": "Runs the Animus and holds Desmond in the Rome laboratory."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "antagonist",
+      "note": "Present-day Templar front holding Desmond; its history surfaces in the glyph puzzles."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "antagonist",
+      "note": "Corporation holding Desmond and running the Animus; Desmond storms its Rome laboratory."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "antagonist",
+      "note": "Released the game as propaganda."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major",
+      "note": "The Rifts show the Plan and Abstergo's postwar interference."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "major",
+      "note": "The Abstergo Files and the Animi Training Program."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major",
+      "note": "Abstergo Entertainment employs the player as a researcher."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "supporting",
+      "note": "Abstergo Entertainment and the Phoenix Project."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "cameo",
+      "note": "The logo appears on the HUD screens that analyze the Yggdrasil computer."
+    },
+    {
+      "media": "Assassin's Creed: Altaïr's Chronicles",
+      "role": "cameo",
+      "note": "The logo appears in many forms."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "supporting",
+      "note": "Abstergo's early search for the crescent amulet."
+    },
+    {
+      "media": "Assassin's Creed: Conspiracies",
+      "role": "supporting",
+      "note": "Funds Die Glocke."
+    },
+    {
+      "media": "Assassin's Creed: Bloodstone",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: The Fall",
+      "role": "major",
+      "note": "Daniel Cross and the Great Purge."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "supporting",
+      "note": "Baseline Study and the Rosenburg Letters."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Uprising",
+      "role": "supporting",
+      "note": "The Phoenix Project in Australia."
+    },
+    {
+      "media": "Assassin's Creed: Heresy",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Templars",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: The Chain",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Gold",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Blade of Shao Jun",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed (Titan Comics)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed (film)",
+      "role": "major",
+      "note": "The Abstergo Foundation appears."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "\"Abstergo\" is a Latin verb meaning \"I cleanse\".",
+      "kind": "development"
+    },
+    {
+      "text": "The Abstergo logo is among the images Minerva projects in the Vatican Vault, and concept art for the vault put a pillar shaped like the logo in the middle of the floor. It also appears among the symbols that surround Desmond when he activates the Apple in the Colosseum Vault.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The Animi room of the Rome facility has a wall with a large window in the shape of the Templar cross.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The logo resembles the impossible Penrose triangle, first drawn by the Swedish artist Oscar Reutersvärd in 1934. A 1969 letter from Dr. Clinton B. Rosenburg to Abstergo's Director shows that the logo is a stylized microscope, and that its three bars are the microscope's base, its arm and its eyepiece.",
+      "kind": "continuity"
+    },
+    {
+      "text": "The logo shows up in *Assassin's Creed: Altaïr's Chronicles*, is projected inside the Eesfet Oon-m'Aa Poo vault in *Assassin's Creed: Origins*, and is used in *Assassin's Creed: Valhalla* as the HUD screens that analyze the Yggdrasil computer and the Aesir.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Abstergo Industries",
+      "url": "https://assassinscreed.fandom.com/wiki/Abstergo_Industries",
+      "site": "acwiki"
+    }
+  ]
+}

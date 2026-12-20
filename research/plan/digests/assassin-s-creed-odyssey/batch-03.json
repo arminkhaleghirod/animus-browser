@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 3,
+  "of": 61,
+  "group": "chain 1 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/03.md",
+  "pages": [
+    {
+      "title": "The Wolf's Fate",
+      "slug": "the-wolf-s-fate",
+      "path": "research/cache/acwiki/text/th/the-wolf-s-fate.wiki",
+      "date": "431 BCE",
+      "location": "Kirrha, Phokis, Greece",
+      "source": "Kassandra",
+      "length": 8650
+    },
+    {
+      "title": "Consulting a Ghost",
+      "slug": "consulting-a-ghost",
+      "path": "research/cache/acwiki/text/co/consulting-a-ghost.wiki",
+      "date": "431 BCE",
+      "location": "Sanctuary of Delphi, Phokis, Greece",
+      "source": "Kassandra",
+      "length": 12883
+    },
+    {
+      "title": "The Truth Will Out",
+      "slug": "the-truth-will-out",
+      "path": "research/cache/acwiki/text/th/the-truth-will-out.wiki",
+      "date": "431 BCE",
+      "location": "Phokis, Greece",
+      "source": "Kassandra",
+      "length": 8591
+    },
+    {
+      "title": "Snake in the Grass",
+      "slug": "snake-in-the-grass",
+      "path": "research/cache/acwiki/text/sn/snake-in-the-grass.wiki",
+      "date": "431 BCE",
+      "location": "Valley of the Nymph, Phokis, Greece",
+      "source": "Kassandra",
+      "length": 3789
+    },
+    {
+      "title": "The Serpent's Lair",
+      "slug": "the-serpent-s-lair",
+      "path": "research/cache/acwiki/text/th/the-serpent-s-lair.wiki",
+      "date": "431 BCE",
+      "location": "Sanctuary of Delphi, Phokis, Greece",
+      "source": "Kassandra",
+      "length": 25253
+    }
+  ]
+}

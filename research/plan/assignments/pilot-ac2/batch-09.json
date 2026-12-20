@@ -1,0 +1,64 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 9,
+  "of": 14,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "forli",
+      "title": "Forlì",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fo/forli.wiki",
+      "source_chars": 11738,
+      "wikipedia": null,
+      "output": "data/entities/location/forli.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Romagna city where Caterina and Riario's fate play out"
+        }
+      ]
+    },
+    {
+      "id": "san-gimignano",
+      "title": "San Gimignano",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sa/san-gimignano.wiki",
+      "source_chars": 7337,
+      "wikipedia": null,
+      "output": "data/entities/location/san-gimignano.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Tuscan town on the Templar conspirators' trail"
+        }
+      ]
+    },
+    {
+      "id": "vatican-vault",
+      "title": "Vatican Vault",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/va/vatican-vault.wiki",
+      "source_chars": 4933,
+      "wikipedia": null,
+      "output": "data/entities/location/vatican-vault.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Hidden vault Rodrigo seeks and Ezio opens"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Where Minerva's warning is delivered and the Apple is first touched."
+        }
+      ]
+    }
+  ]
+}

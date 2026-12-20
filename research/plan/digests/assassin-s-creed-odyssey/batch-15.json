@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 15,
+  "of": 61,
+  "group": "chain 3 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/15.md",
+  "pages": [
+    {
+      "title": "Catching Up",
+      "slug": "catching-up",
+      "path": "research/cache/acwiki/text/ca/catching-up.wiki",
+      "date": "429 BCE",
+      "location": "Naxos Island, Greece",
+      "source": "Kassandra",
+      "length": 12808
+    },
+    {
+      "title": "Death and Disorder",
+      "slug": "death-and-disorder",
+      "path": "research/cache/acwiki/text/de/death-and-disorder.wiki",
+      "date": "429 BCE",
+      "location": "Naxos Island, Greece",
+      "source": "Kassandra",
+      "length": 7957
+    },
+    {
+      "title": "Going Down",
+      "slug": "going-down",
+      "path": "research/cache/acwiki/text/go/going-down.wiki",
+      "date": "429 BCE",
+      "location": "Paros Island, Greece",
+      "source": "Kassandra",
+      "length": 1164
+    },
+    {
+      "title": "Quarry Quandary",
+      "slug": "quarry-quandary",
+      "path": "research/cache/acwiki/text/qu/quarry-quandary.wiki",
+      "date": "429 BCE",
+      "location": "Paros Island, Greece",
+      "source": "Kassandra",
+      "length": 5904
+    },
+    {
+      "title": "The Paros Blockade",
+      "slug": "the-paros-blockade",
+      "path": "research/cache/acwiki/text/th/the-paros-blockade.wiki",
+      "date": "429 BCE",
+      "location": "Naxos Island, Greece",
+      "source": "Kassandra",
+      "length": 5467
+    },
+    {
+      "title": "Unified Front",
+      "slug": "unified-front",
+      "path": "research/cache/acwiki/text/un/unified-front.wiki",
+      "date": "429 BCE",
+      "location": "Aegean Sea, Greece",
+      "source": "Kassandra",
+      "length": 5510
+    },
+    {
+      "title": "Home Sweet Home (Odyssey)",
+      "slug": "home-sweet-home-odyssey",
+      "path": "research/cache/acwiki/text/ho/home-sweet-home-odyssey.wiki",
+      "date": "429 BCE",
+      "location": "Sparta, Lakonia, Greece",
+      "source": "Kassandra",
+      "length": 18375
+    }
+  ]
+}

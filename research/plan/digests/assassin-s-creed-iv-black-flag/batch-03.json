@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-iv-black-flag",
+  "title": "Assassin's Creed IV: Black Flag",
+  "batch": 3,
+  "of": 7,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-iv-black-flag/03.md",
+  "pages": [
+    {
+      "title": "Overrun and Outnumbered",
+      "slug": "overrun-and-outnumbered",
+      "path": "research/cache/acwiki/text/ov/overrun-and-outnumbered.wiki",
+      "date": "1716",
+      "location": "Tulum, Yucatán Peninsula,",
+      "source": "Edward Kenway",
+      "length": 9616
+    },
+    {
+      "title": "The Forts",
+      "slug": "the-forts",
+      "path": "research/cache/acwiki/text/th/the-forts.wiki",
+      "date": "January 1717",
+      "location": "Punta Guarico, Cuba,",
+      "source": "Edward Kenway",
+      "length": 5335
+    },
+    {
+      "title": "Traveling Salesman",
+      "slug": "traveling-salesman",
+      "path": "research/cache/acwiki/text/tr/traveling-salesman.wiki",
+      "date": "26 April 1717",
+      "location": "Kingston, Jamaica",
+      "source": "Edward Kenway",
+      "length": 8623
+    },
+    {
+      "title": "Unmanned",
+      "slug": "unmanned",
+      "path": "research/cache/acwiki/text/un/unmanned.wiki",
+      "date": "27 April 1717",
+      "location": "Kingston, Jamaica",
+      "source": "Edward Kenway",
+      "length": 7099
+    },
+    {
+      "title": "Diving for Medicines",
+      "slug": "diving-for-medicines",
+      "path": "research/cache/acwiki/text/di/diving-for-medicines.wiki",
+      "date": "January 1718",
+      "location": "Nassau, Pirate RepublicFlorida Keys",
+      "source": "Edward Kenway",
+      "length": 7642
+    },
+    {
+      "title": "Devil's Advocate",
+      "slug": "devil-s-advocate",
+      "path": "research/cache/acwiki/text/de/devil-s-advocate.wiki",
+      "date": "April 1718",
+      "location": "West Indies",
+      "source": "Edward Kenway",
+      "length": 7512
+    },
+    {
+      "title": "The Siege of Charles-Towne",
+      "slug": "the-siege-of-charles-towne",
+      "path": "research/cache/acwiki/text/th/the-siege-of-charles-towne.wiki",
+      "date": "28 May 1718",
+      "location": "Charles-Towne, South Carolina, British America",
+      "source": "Edward Kenway",
+      "length": 11362
+    }
+  ]
+}

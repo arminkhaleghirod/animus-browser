@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 4,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "grand-temple-key",
+      "title": "Grand Temple Key",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gr/grand-temple-key.wiki",
+      "source_chars": 6043,
+      "wikipedia": null,
+      "output": "data/entities/artifact/grand-temple-key.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Medallion Haytham steals; needed to open the Temple"
+        }
+      ]
+    },
+    {
+      "id": "scepter-of-alexander-the-great",
+      "title": "Scepter of Alexander the Great",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sc/scepter-of-alexander-the-great.wiki",
+      "source_chars": 5642,
+      "wikipedia": null,
+      "output": "data/entities/artifact/scepter-of-alexander-the-great.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Alexander's personal scepter taken by the Order."
+        }
+      ]
+    },
+    {
+      "id": "heart-of-the-brotherhood",
+      "title": "Heart of the Brotherhood",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/he/heart-of-the-brotherhood.wiki",
+      "source_chars": 3897,
+      "wikipedia": null,
+      "output": "data/entities/artifact/heart-of-the-brotherhood.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Aveline's mother's locket; it reveals the Eve message"
+        }
+      ]
+    },
+    {
+      "id": "prophecy-disk",
+      "title": "Prophecy Disk",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pr/prophecy-disk.wiki",
+      "source_chars": 2861,
+      "wikipedia": null,
+      "output": "data/entities/artifact/prophecy-disk.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Two-part device whose scrambled First Civilization messages Aveline assembles"
+        }
+      ]
+    }
+  ]
+}

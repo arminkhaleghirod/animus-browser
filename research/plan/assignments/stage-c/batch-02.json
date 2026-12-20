@@ -1,0 +1,42 @@
+{
+  "assignment": "stage-c",
+  "batch": 2,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "gungnir",
+      "title": "Gungnir",
+      "type": "artifact",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gu/gungnir.wiki",
+      "source_chars": 5020,
+      "wikipedia": null,
+      "output": "data/entities/artifact/gungnir.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Odin's spear, a relic tied to the god's Valhalla plot."
+        }
+      ]
+    },
+    {
+      "id": "mjolnir",
+      "title": "Mjölnir",
+      "type": "artifact",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/mj/mjolnir.wiki",
+      "source_chars": 3744,
+      "wikipedia": null,
+      "output": "data/entities/artifact/mjolnir.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Thor's hammer, a mythological relic in the Norse plot."
+        }
+      ]
+    }
+  ]
+}

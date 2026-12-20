@@ -1,0 +1,319 @@
+{
+  "id": "mongol-empire",
+  "type": "faction",
+  "wiki_title": "Mongol Empire",
+  "name": "Mongol Empire",
+  "aliases": [],
+  "tagline": "Steppe empire founded by Genghis Khan in 1206, the biggest unbroken land empire on record",
+  "summary": "The Mongol Empire grew out of the tribes of the Mongolian steppe, united by Genghis Khan in 1206. In the 13th century it stretched from the Sea of Japan to the gates of Vienna. In the series it is the great enemy of the Assassins, from Altaïr's Levant to the sieges of China.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1206,
+    "end": 1368,
+    "label": "Mongol conquests and the Yuan dynasty"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 1206,
+      "label": "1206"
+    },
+    "dissolved": {
+      "year": 1260,
+      "label": "1260 (fragmentation of the unified empire); Yuan rule in China ended 1368"
+    },
+    "leaders": [
+      {
+        "who": "Genghis Khan",
+        "from": 1206
+      },
+      {
+        "who": "Möngke Khan",
+        "to": 1259
+      },
+      {
+        "who": "Kublai Khan",
+        "from": 1260
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "From the steppe to the largest empire",
+      "body": "The empire began in 1206, when [[Genghis Khan]] brought a number of separate Mongolian tribes under one rule. It spread out of northern Asia until it was the biggest unbroken land empire on record: its lands ran from the Sea of [[Japan]] to the gates of [[Vienna]], and from the Republic of Novgorod down to the Indian subcontinent. Its capitals were Avarga, Karakorum and Khanbaliq.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: The Secret Crusade"
+      ]
+    },
+    {
+      "heading": "Enemy of the Assassins",
+      "body": "Later in the 13th century the Mongols became the main enemy of the [[Assassins]]. In 1227 the Levantine Mentor [[Altaïr Ibn-La'Ahad]], his son [[Darim Ibn-La'Ahad|Darim]] and the Mongolian Assassin [[Qulan Gal]] ||@Assassin's Creed: The Secret Crusade: brought about the death of Genghis Khan||, whom they suspected of using a [[Piece of Eden]] to rise to power.\n\nThe Mongols besieged [[Masyaf]] in 1257. ||@Assassin's Creed: The Secret Crusade: They took the fortress and drove the Assassins out across Europe, Africa and Asia||. A Mongol patrol caught up with the fleeing Assassins and with the explorers [[Niccolò Polo|Niccolò]] and [[Maffeo Polo]], and seized the [[Altaïr Ibn-La'Ahad's Codex|Codex of Altaïr]] from them. Niccolò's son [[Marco Polo|Marco]] later travelled to the court of [[Kublai Khan]], a grandson of Genghis, and recovered it.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "heading": "Diaoyu Castle and the end of unity",
+      "body": "In 1259 the Mongols assaulted [[Diaoyu Castle]] in [[China]] and fought the soldiers of the [[Song dynasty]]. Earlier attacks had failed, so General [[Wang Dechen]] planned a night raid with the commander [[Bayan]] and his men at its head. The ambush was discovered, and many of the attackers were badly wounded or killed, the general among them. Before the retreat Bayan killed a Song commander who was an Assassin of the [[Chinese Brotherhood of Assassins|Chinese Brotherhood]].\n\nThe Mongol leader [[Möngke Khan]] took Dechen in to recover, ||@Assassin's Creed: Last Descendants – Tomb of the Khan: but he died of his wounds||. ||@Assassin's Creed: Last Descendants – Tomb of the Khan: On 11 August 1259 the apprentice [[Zhang Zhi]] killed Möngke in his own camp, avenging her father, the commander Bayan had killed||. The Mongols abandoned the siege while Möngke's son [[Asutai]] carried the body to [[Burkhan Khaldun]]. Möngke's younger brothers Kublai and [[Ariq Boke]] then fought over the title of khan. The civil war left the empire fragmented, and Kublai won it, conquered China and founded the [[Yuan dynasty]], which lasted until 1368.",
+      "media": [
+        "Assassin's Creed: Last Descendants – Tomb of the Khan",
+        "Assassin's Creed: Memories"
+      ]
+    },
+    {
+      "heading": "The Mongols and the Great Wall",
+      "body": "The Mongols stayed a danger to China after the empire broke up. In 1532 the Templar [[Zhang Yong]], one of the [[Eight Tigers]], planned to open the gates of the [[Great Wall of China|Great Wall]] to Mongol forces under [[Altan Khan]]. The Assassins [[Shao Jun]] and [[Kotetsu]] closed the gates and killed the Mongol scouts along the wall. ||@Assassin's Creed Chronicles: China: Outside the wall the Mongol army met the troops of the [[Ming dynasty]] in a large battle, and the Ming won||.",
+      "media": [
+        "Assassin's Creed Chronicles: China",
+        "Assassin's Creed: Blade of Shao Jun"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1206,
+      "label": "1206",
+      "text": "Genghis Khan unites the Mongolian tribes and founds the Mongol Empire.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Mongolia"
+    },
+    {
+      "year": 1227,
+      "label": "1227",
+      "text": "Altaïr, his son Darim and the Mongolian Assassin Qulan Gal go after Genghis Khan, who is suspected of wielding a Piece of Eden.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Darim Ibn-La'Ahad",
+        "Qulan Gal"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "year": 1257,
+      "label": "1257",
+      "text": "The Mongols besiege and take Masyaf, scattering the Assassins. A patrol takes Altaïr's Codex from the Polo brothers.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Niccolò Polo",
+        "Maffeo Polo",
+        "Altaïr Ibn-La'Ahad's Codex"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "year": 1259,
+      "label": "1259",
+      "text": "The Mongols attack Diaoyu Castle, held by the Song dynasty. General Wang Dechen's night raid is discovered and fails.",
+      "media": [
+        "Assassin's Creed: Last Descendants – Tomb of the Khan"
+      ],
+      "place": "Diaoyu Castle",
+      "refs": [
+        "Wang Dechen",
+        "Bayan"
+      ]
+    },
+    {
+      "year": 1259,
+      "month": 8,
+      "day": 11,
+      "label": "11 August 1259",
+      "text": "Möngke Khan is killed in his camp by the Assassin apprentice Zhang Zhi.",
+      "media": [
+        "Assassin's Creed: Last Descendants – Tomb of the Khan"
+      ],
+      "place": "Diaoyu Castle",
+      "refs": [
+        "Möngke Khan",
+        "Zhang Zhi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Last Descendants – Tomb of the Khan"
+    },
+    {
+      "year": 1260,
+      "label": "1260",
+      "text": "Kublai Khan and Ariq Boke fight over the succession, and the unified empire fragments. Kublai wins and later founds the Yuan dynasty.",
+      "media": [
+        "Assassin's Creed: Memories"
+      ],
+      "refs": [
+        "Kublai Khan",
+        "Ariq Boke",
+        "Yuan dynasty"
+      ]
+    },
+    {
+      "year": 1368,
+      "label": "1368",
+      "text": "Yuan rule in China ends.",
+      "media": [
+        "Assassin's Creed: Memories"
+      ],
+      "refs": [
+        "Yuan dynasty"
+      ]
+    },
+    {
+      "year": 1532,
+      "label": "1532",
+      "text": "Zhang Yong plans to let Altan Khan's Mongols through the Great Wall. Shao Jun and Kotetsu close the gates, and the Ming army defeats the Mongols outside the wall.",
+      "media": [
+        "Assassin's Creed Chronicles: China",
+        "Assassin's Creed: Blade of Shao Jun"
+      ],
+      "place": "Great Wall of China",
+      "refs": [
+        "Zhang Yong",
+        "Altan Khan",
+        "Shao Jun",
+        "Kotetsu"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed Chronicles: China"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Genghis Khan",
+      "kind": "commanded-by",
+      "label": "founder"
+    },
+    {
+      "to": "Möngke Khan",
+      "kind": "commanded-by",
+      "label": "last ruler of the unified empire"
+    },
+    {
+      "to": "Kublai Khan",
+      "kind": "commanded-by",
+      "label": "winner of the succession war",
+      "note": "Kublai took the title of khan after the civil war with Ariq Boke and founded the Yuan dynasty."
+    },
+    {
+      "to": "Assassins",
+      "kind": "enemy-of",
+      "label": "main enemy"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "enemy-of",
+      "label": "Mentor of the Levantine Assassins"
+    },
+    {
+      "to": "Chinese Brotherhood of Assassins",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Song dynasty",
+      "kind": "enemy-of",
+      "note": "The Mongols attacked Song-held Diaoyu Castle in 1259."
+    },
+    {
+      "to": "Ming dynasty",
+      "kind": "enemy-of",
+      "note": "Ming troops fought the Mongol army outside the Great Wall in 1532.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed Chronicles: China"
+    },
+    {
+      "to": "Masyaf",
+      "kind": "enemy-of",
+      "note": "The Mongols besieged the Assassin fortress in 1257.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "to": "Mongolia",
+      "kind": "based-in"
+    },
+    {
+      "to": "Yuan dynasty",
+      "kind": "predecessor-of",
+      "note": "Kublai Khan founded the Yuan dynasty after conquering China."
+    },
+    {
+      "to": "Siege of Diaoyu Castle",
+      "kind": "participated-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "Marco Polo recovers Altaïr's Codex from Kublai Khan."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "supporting",
+      "note": "The Mongols besiege Masyaf in 1257 and take the Codex from the Polos."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor",
+      "note": "The fragmentation of the empire and the founding of the Yuan dynasty."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: China",
+      "role": "supporting",
+      "note": "Mongol scouts and troops at the Great Wall in 1532."
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Tomb of the Khan",
+      "role": "major",
+      "note": "The siege of Diaoyu Castle and the death of Möngke Khan in 1259."
+    },
+    {
+      "media": "Assassin's Creed: Reflections",
+      "role": "minor",
+      "note": "A Mongol encampment in Western Xia."
+    },
+    {
+      "media": "Assassin's Creed: Blade of Shao Jun",
+      "role": "supporting",
+      "note": "The Mongol advance on the Great Wall in 1532."
+    },
+    {
+      "media": "Assassin's Creed: The Desert Threat",
+      "role": "minor"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "Chinese Chronicles."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Mongol Empire",
+      "url": "https://assassinscreed.fandom.com/wiki/Mongol_Empire",
+      "site": "acwiki"
+    }
+  ]
+}

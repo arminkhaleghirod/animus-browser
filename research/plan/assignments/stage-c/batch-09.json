@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 9,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "christopher-gist",
+      "title": "Christopher Gist",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ch/christopher-gist.wiki",
+      "source_chars": 16340,
+      "wikipedia": null,
+      "output": "data/entities/character/christopher-gist.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Credited frontier figure from the River Valley campaign."
+        }
+      ]
+    },
+    {
+      "id": "thomas-hickey",
+      "title": "Thomas Hickey",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/thomas-hickey.wiki",
+      "source_chars": 15991,
+      "wikipedia": null,
+      "output": "data/entities/character/thomas-hickey.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Plots against Washington; Connor kills him"
+        }
+      ]
+    },
+    {
+      "id": "la-volpe",
+      "title": "La Volpe",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/la/la-volpe.wiki",
+      "source_chars": 15957,
+      "wikipedia": null,
+      "output": "data/entities/character/la-volpe.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Thieves' guild leader who allies with Ezio in the liberation."
+        }
+      ]
+    }
+  ]
+}

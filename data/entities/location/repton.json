@@ -1,0 +1,66 @@
+{
+  "wiki_title": "Repton",
+  "name": "Repton",
+  "tagline": "Derbyshire village taken over by the Great Heathen Army in the 9th century",
+  "summary": "Repton (Old English: Hreopandune) is a village and civil parish in Derbyshire, England. In the 9th century it lay in Ledecestrescire and was occupied by the Great Heathen Army.",
+  "era": {
+    "start": 800,
+    "end": 899,
+    "label": "9th century Mercia"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "England",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Camp of the Great Heathen Army",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "In the 9th century Repton belonged to [[Ledecestrescire]], and the [[Great Heathen Army]] held it under [[Ivarr the Boneless]] and [[Ubba Ragnarsson]], sons of the late [[Ragnar Lothbrok]]. The [[Vikings|Viking]] [[Sigurd Styrbjornson|Sigurd Styrbjornsson]] went there to ask them for an alliance against [[Burgred of Mercia|Burgred]], king of [[Mercia]]."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "England",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Ledecestrescire",
+      "kind": "located-in",
+      "label": "shire"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "Sigurd Styrbjornsson travels here to seek an alliance against Burgred of Mercia."
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Repton",
+      "url": "https://assassinscreed.fandom.com/wiki/Repton",
+      "site": "acwiki"
+    }
+  ],
+  "id": "repton",
+  "type": "location",
+  "canon": "canon",
+  "tier": "B",
+  "aliases": []
+}

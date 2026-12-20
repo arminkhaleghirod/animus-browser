@@ -1,0 +1,128 @@
+{
+  "id": "fort-george",
+  "type": "location",
+  "wiki_title": "Fort George",
+  "name": "Fort George",
+  "aliases": [
+    "Fort Amsterdam",
+    "Fort James",
+    "Fort William",
+    "Fort Anne"
+  ],
+  "tagline": "Dutch-built fort in southern New York City, held by the Colonial Rite of the Templars",
+  "summary": "Fort George was a military position in southern New York City, built by the Dutch in 1625 to guard New Amsterdam. By the American Revolutionary War the Colonial Rite of the Templar Order used it as its headquarters.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1625,
+    "label": "Dutch fort to Templar headquarters"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "New York City",
+    "real_world": true,
+    "status": "torn down at the end of the American Revolutionary War"
+  },
+  "sections": [
+    {
+      "heading": "A Dutch fort and its names",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The [[Netherlands|Dutch]] built the fort in 1625 to protect their settlement of New Amsterdam. Over its life it carried several names, Fort Amsterdam, Fort James, Fort William and Fort Anne, the last three after [[England|English]] and [[United Kingdom|British]] monarchs. It settled on Fort George once it was British property in the 18th century."
+    },
+    {
+      "heading": "Templar headquarters",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "Some time before the [[American Revolutionary War]] began, the fort passed to the [[American Rite of the Templar Order|Colonial Rite]] of the [[Templars|Templar Order]], which kept its headquarters there for the whole conflict.\n\nIn 1781 [[French Navy|French warships]] bombarded the fort on the orders of [[Ratonhnhaké:ton]], who meant the barrage as a diversion for his [[assassination]] of [[Charles Lee]]. ||@Assassin's Creed III: Lee had already left, and Ratonhnhaké:ton had to fight and kill his own father, [[Haytham Kenway]], in the fort instead||.\n\nWhen the war ended the fort was torn down, probably because it bore the name of King [[George III of the United Kingdom|George III]]."
+    },
+    {
+      "heading": "The fort in King Washington's America",
+      "media": [
+        "The Tyranny of King Washington"
+      ],
+      "certainty": "non-canon",
+      "body": "In the [[Calculations|alternate timeline]] of *The Tyranny of King Washington*, troops of [[George Washington|King Washington]] occupied the fort and built a gunpowder supply tower on its southwest corner. Ratonhnhaké:ton and [[Godfrey]], a spy working for [[Thomas Jefferson]], placed powder kegs at the base of the tower and set them off. The tower fell, and its fall was the signal for Jefferson's attack on Washington's [[New York Pyramid|palace]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1625,
+      "label": "1625",
+      "text": "The Dutch build the fort to protect New Amsterdam.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "New York City"
+    },
+    {
+      "year": 1781,
+      "label": "1781",
+      "text": "French warships attack the fort at Ratonhnhaké:ton's order as cover for his attempt on Charles Lee. Lee is gone, and Ratonhnhaké:ton fights and kills Haytham Kenway there.",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Attack on Fort George",
+        "Charles Lee",
+        "Haytham Kenway"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "New York City",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "American Rite of the Templar Order",
+      "kind": "owned-by",
+      "label": "Colonial Rite",
+      "note": "The Rite kept its headquarters there throughout the American Revolutionary War."
+    },
+    {
+      "to": "Netherlands",
+      "kind": "created-by",
+      "label": "builders",
+      "note": "The Dutch built it in 1625 to protect New Amsterdam.",
+      "from": 1625
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "setting",
+      "note": "Charles Lee's refuge, where Ratonhnhaké:ton and Haytham Kenway duel in 1781."
+    },
+    {
+      "media": "The Tyranny of King Washington",
+      "role": "setting",
+      "note": "Occupied by Washington's troops in the alternate timeline; its gunpowder tower is blown up to start Jefferson's attack."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned",
+      "note": "Described in a database entry on the 1781 attack."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In *The Tyranny of King Washington* the fort can be entered at any time by climbing the flagpole on the western tower and ejecting backwards into the courtyard. A Lucid Memory Fragment lies there next to Haytham's hat and cloak.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fort George",
+      "url": "https://assassinscreed.fandom.com/wiki/Fort_George",
+      "site": "acwiki"
+    }
+  ]
+}

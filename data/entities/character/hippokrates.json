@@ -1,0 +1,267 @@
+{
+  "id": "hippokrates",
+  "type": "character",
+  "wiki_title": "Hippokrates",
+  "name": "Hippokrates",
+  "aliases": [
+    "Hippocrates",
+    "Father of Medicine"
+  ],
+  "tagline": "Greek physician from Kos, called the Father of Medicine, who studied disease as a natural illness",
+  "summary": "Hippokrates was a Greek physician born on the island of Kos around 460 BCE. His secular, systematic approach to medicine drew patients and apprentices and angered the devout. In *Assassin's Creed: Odyssey* he treats the sick in Argolis, Athens and Boeotia and helps the misthios Kassandra in her search for her mother.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -460,
+    "end": -370,
+    "label": "Classical Greece"
+  },
+  "facts": {
+    "born": {
+      "year": -460,
+      "circa": true,
+      "label": "c. 460 BCE",
+      "place": "Astypalia City"
+    },
+    "died": {
+      "year": -370,
+      "circa": true,
+      "label": "c. 370 BCE",
+      "place": "Thessaly"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Greek",
+    "occupations": [
+      "physician",
+      "teacher"
+    ],
+    "affiliations": [
+      {
+        "group": "Hippokratic School of Medicine",
+        "role": "founder"
+      },
+      {
+        "group": "Periklean Circle",
+        "from": -425
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Kos and a broken promise",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Rebellion",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "Hippokrates was born around 460 BCE in [[Astypalia City]] on [[Kos]], into an Asklepiad family, a line that people believed descended from the healing god [[Asklepios]]. As a young healer's assistant he was approached by the Spartan [[Myrrine]], a daughter of [[Leonidas I of Sparta|Leonidas I]], who carried the badly wounded [[Alexios]]. He lacked the experience to treat him and sent her to the [[Sanctuary of Asklepios]]. The memory stayed with him, and he swore never to turn away another patient.\n\nHe came to treat disease as a natural matter and not as the gods' will, which the devout thought impious. Patients in conservative regions still sought him out in secret, and apprentices such as [[Sostratos]] gathered around him. He founded the [[Hippokratic School of Medicine|school]] on Kos and a clinic in [[Argos]]. His two sons were Thessalos and Drakon. The [[Cult of Kosmos]] also targeted him."
+    },
+    {
+      "heading": "Kassandra in Argolis",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "At his clinic in [[Argolis]] the priestess [[Chrysis]] and the other [[Priests of Asklepios]] held to prayer over his theory. While he treated the sick near the [[Cave of Pan, Argolis|Cave of Pan]], Chrysis berated Sostratos for his whereabouts. Sostratos then told [[Kassandra]] where he was, and she asked him about her mother. Hippokrates wanted his stolen notes back first, taken to [[Fort Tiryns]]. The guards had burned them, so Kassandra brought him [[Dymas]], a physician who had memorized them. With Dymas set to recreate the notes, Hippokrates told her of Myrrine's visit and advised her to question the elder priest at the sanctuary of Asklepios."
+    },
+    {
+      "heading": "Plague and resistance",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "Around 429 BCE the [[Plague of Athens|plague]] brought him to [[Athens]]. He worked out that it spread through the feces of the sick and that the dead were best burned. The [[Followers of Ares]] harassed him over this, and Kassandra helped him deal with them. Afterwards he set up a temporary clinic in [[Thebes, Greece|Thebes]] in [[Boeotia]]. A patient's report of screams in the wilderness led Kassandra to save the slaver [[Galeos]] from bears. Hippokrates recognized him and was reluctant to treat him, agreeing only if Kassandra freed Galeos' captives.\n\n||@Assassin's Creed: Odyssey: [[Perikles]] died during the plague, and [[Kleon]], a Sage of the Cult of Kosmos, rose to power.|| By 425 BCE Hippokrates had joined Perikles' associates, the [[Periklean Circle]], in opposing Kleon. ||@Assassin's Creed: Odyssey: After Kleon's defeat in 422 BCE he joined the other members at Perikles' residence to celebrate and to mourn those they had lost.||"
+    },
+    {
+      "heading": "Later travels",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "He travelled to Abdera in [[Thrace]] to cure the philosopher [[Demokritos]] of madness. In the [[Achaemenid Empire]], King [[Artaxerxes II of Persia]] asked him to cure a plague among the Persian army, and he refused to help an enemy of Greece. ||@Discovery Tour: Ancient Greece: He died in Thessaly between 375 and 370 BCE.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -460,
+      "circa": true,
+      "label": "c. 460 BCE",
+      "text": "Hippokrates is born in Astypalia City on Kos, into an Asklepiad family.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Kos"
+    },
+    {
+      "year": -430,
+      "circa": true,
+      "label": "c. 430 BCE",
+      "text": "Hippokrates tells Kassandra of Myrrine's visit years before and sends her to the Sanctuary of Asklepios.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Argolis",
+      "refs": [
+        "Kassandra",
+        "Myrrine"
+      ]
+    },
+    {
+      "year": -429,
+      "circa": true,
+      "label": "c. 429 BCE",
+      "text": "Hippokrates goes to Athens to help during the plague and works out how it spreads.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Plague of Athens"
+      ]
+    },
+    {
+      "year": -425,
+      "label": "By 425 BCE",
+      "text": "Hippokrates joins Perikles' associates in opposing Kleon's rule.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Periklean Circle",
+        "Kleon"
+      ]
+    },
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "||@Assassin's Creed: Odyssey: Kleon is defeated, and Hippokrates joins the resistance at Perikles' residence.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Kleon",
+        "Perikles"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -370,
+      "circa": true,
+      "label": "Between 375 and 370 BCE",
+      "text": "||@Discovery Tour: Ancient Greece: Hippokrates dies in Thessaly.||",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Thessaly",
+      "spoiler": "major",
+      "spoiler_media": "Discovery Tour: Ancient Greece"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sostratos",
+      "kind": "mentor-of",
+      "label": "apprentice"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "ally-of",
+      "label": "helper",
+      "note": "He gave her word of Myrrine and she helped him in Argolis, Athens and Thebes."
+    },
+    {
+      "to": "Hippokratic School of Medicine",
+      "kind": "founder-of",
+      "label": "school on Kos"
+    },
+    {
+      "to": "Periklean Circle",
+      "kind": "member-of",
+      "label": "resistance group",
+      "from": -425
+    },
+    {
+      "to": "Kos",
+      "kind": "born-in",
+      "label": "home island"
+    },
+    {
+      "to": "Argos",
+      "kind": "lived-in",
+      "label": "clinic"
+    },
+    {
+      "to": "Thessaly",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Discovery Tour: Ancient Greece"
+    },
+    {
+      "to": "Plague of Athens",
+      "kind": "participated-in",
+      "label": "physician during the plague"
+    },
+    {
+      "to": "Followers of Ares",
+      "kind": "enemy-of",
+      "label": "harassers",
+      "note": "They disagreed with his handling of the dead."
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "enemy-of",
+      "label": "faction that targeted him"
+    },
+    {
+      "to": "Chrysis",
+      "kind": "rival-of",
+      "label": "traditional priestess",
+      "note": "She trusted prayer and berated his student."
+    },
+    {
+      "to": "Kleon",
+      "kind": "enemy-of",
+      "label": "ruler he opposed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting",
+      "note": "Argolid physician who points Kassandra to the Asklepios temple."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "minor",
+      "note": "Biography entry on Kos."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor",
+      "note": "Character with a database entry and avatar."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Hippocratic Oath takes its name from Hippokrates. It commits a physician to ethical standards, among them the principle to do no harm.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hippokrates",
+      "url": "https://assassinscreed.fandom.com/wiki/Hippokrates",
+      "site": "acwiki"
+    }
+  ]
+}

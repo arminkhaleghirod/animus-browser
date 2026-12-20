@@ -1,0 +1,184 @@
+{
+  "id": "bastille",
+  "type": "location",
+  "wiki_title": "Bastille",
+  "name": "Bastille",
+  "aliases": [],
+  "tagline": "Parisian fortress turned state prison, stormed on 14 July 1789",
+  "summary": "The Bastille was a fortress in the Le Marais district of Paris, built in the 14th century to guard the Porte Saint-Antoine and later used as a prison. In *Assassin's Creed: Unity* it holds Arno Dorian in 1789, the year a crowd stormed it and made it a symbol of the French Revolution.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1357,
+    "end": 1790,
+    "label": "From medieval fortress to revolutionary ruin"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Le Marais",
+    "real_world": true,
+    "status": "stormed on 14 July 1789 and demolished between 1789 and 1790"
+  },
+  "sections": [
+    {
+      "heading": "A fortress for Charles V",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed Unity: Abstergo Entertainment – Employee Handbook"
+      ],
+      "body": "King [[Charles V of France|Charles V]] had the Bastille built during the [[Hundred Years' War]] to guard the Porte Saint-Antoine gate and the neighboring Saint-Pol palace. Work began in 1357 and resumed from 1370, and the building went up in the 1370s and 1380s. Its purpose was defense against the English, but it also saw use in conflicts inside France."
+    },
+    {
+      "heading": "The state prison",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed Unity: Abstergo Entertainment – Employee Handbook"
+      ],
+      "body": "As the fortress lost its value as a fortification it became a prison. Under [[Louis XIII of France|Louis XIII]] it rarely held more than 40 detainees in a year, and [[Louis XIV of France|Louis XIV]], the Sun King, sent aristocrats he found inconvenient there. Under [[Louis XV of France|Louis XV]] and [[Louis XVI of France|Louis XVI]] inmates were treated more evenly and conditions were reasonably good by the standards of the time, with wholesome food and medical care that extended to the mentally ill.\n\nWealthy prisoners still lived better than commoners. The [[Donatien Alphonse François, Marquis de Sade|Marquis de Sade]] had tapestries, perfumes, paintings, clothes and more than a hundred books sent to his cell, until his habit of rousing crowds, on his walks and later from his window, got him moved to another prison. Opinion turned against the place during the 18th century as former inmates published their accounts, and [[Voltaire]] called it \"a palace of revenge\". By 1789 it was judged useless and costly: 250 soldiers watched over nine prisoners."
+    },
+    {
+      "heading": "Arno in the Bastille, 1789",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "By May 1789 the Assassin [[Pierre Bellec]] had arranged to be imprisoned in the Bastille so that he could study a set of [[Glyphs|symbols]] painted on a cell wall. When [[Arno Dorian]] was accused of murdering [[François de la Serre]] and sent to the prison, Bellec met him there and began to train him. ||After two months, the two escaped while revolutionaries besieged the fortress.||\n\nThe Bastille was [[Storming of the Bastille|stormed]] on 14 July 1789 and demolished by 1790. The Place de la Bastille now stands on the site. Arno later returned to the ruins to recover the rope ladder used by the escapee [[Jean Henri Latude]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1357,
+      "label": "1357",
+      "text": "First work begins on the Bastille fortress in Paris.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris"
+    },
+    {
+      "year": 1370,
+      "label": "1370",
+      "text": "Construction resumes, and the fortress is completed in the 1370s and 1380s.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris"
+    },
+    {
+      "year": 1789,
+      "month": 5,
+      "label": "May 1789",
+      "text": "Pierre Bellec is already a prisoner in the Bastille, where he studies painted symbols on a cell wall. Arno Dorian is imprisoned there after the murder accusation and meets him.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Pierre Bellec",
+        "Arno Dorian"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 7,
+      "day": 14,
+      "label": "14 July 1789",
+      "text": "A crowd storms the Bastille.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Storming of the Bastille"
+      ]
+    },
+    {
+      "year": 1789,
+      "label": "1789 to 1790",
+      "text": "The Bastille is demolished and later replaced by the Place de la Bastille.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Le Marais",
+      "kind": "located-in",
+      "label": "district"
+    },
+    {
+      "to": "Paris",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Charles V of France",
+      "kind": "created-by",
+      "label": "builder",
+      "note": "Charles V had it built during the Hundred Years' War."
+    },
+    {
+      "to": "Storming of the Bastille",
+      "kind": "occurred-at",
+      "label": "event of 14 July 1789"
+    },
+    {
+      "to": "Pierre Bellec",
+      "kind": "lived-in",
+      "label": "Assassin prisoner",
+      "note": "Bellec had himself imprisoned there in 1789."
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "lived-in",
+      "label": "prisoner",
+      "note": "Arno was held there after being accused of murder."
+    },
+    {
+      "to": "Marquis de Sade",
+      "kind": "lived-in",
+      "label": "famous inmate"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Project Widow",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed Unity: Abstergo Entertainment – Employee Handbook",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "setting",
+      "note": "Arno is imprisoned here in 1789 and meets Pierre Bellec; the fortress is stormed on 14 July."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Bastille was demolished by 1790 in real history, but in *Assassin's Creed: Unity* the landmark stays largely intact and can be visited for the rest of the game.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bastille",
+      "url": "https://assassinscreed.fandom.com/wiki/Bastille",
+      "site": "acwiki"
+    }
+  ]
+}

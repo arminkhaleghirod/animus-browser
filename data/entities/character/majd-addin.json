@@ -1,0 +1,216 @@
+{
+  "id": "majd-addin",
+  "type": "character",
+  "wiki_title": "Majd Addin",
+  "name": "Majd Addin",
+  "aliases": [],
+  "tagline": "Saracen regent of Jerusalem who ruled the Poor District through fear in 1191",
+  "summary": "Majd Addin was a scribe who rose to become the Saracen regent of Jerusalem in the absence of Saladin. He ruled from the city's Poor District, using mock trials and public executions to keep the population in line. He was the sixth man the Assassin Altaïr Ibn-La'Ahad was sent to kill in 1191.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1130,
+    "end": 1191,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "born": {
+      "year": 1130,
+      "circa": true,
+      "label": "c. 1130s"
+    },
+    "died": {
+      "year": 1191,
+      "month": 8,
+      "label": "August 1191",
+      "place": "Jerusalem",
+      "cause": "assassinated with the Hidden Blade",
+      "killer": "Altaïr Ibn-La'Ahad"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Saracen",
+    "occupations": [
+      "scribe",
+      "regent of Jerusalem"
+    ],
+    "affiliations": [
+      {
+        "group": "Saracens"
+      },
+      {
+        "group": "Levantine Rite of the Templar Order"
+      }
+    ],
+    "first_appearance": "Assassin's Creed"
+  },
+  "sections": [
+    {
+      "heading": "From scribe to regent",
+      "body": "Majd Addin began as a scribe, once in the service of an emir. He joined the Templar Order and learned of the Apple of Eden, which he and his fellow Templars meant to use to build a [[New World Order|new world]]. [[Abu'l Nuqoud]] sent him secret payments and deliveries for the cause.\n\nHe became regent of Jerusalem after every man named to stand in for [[Saladin]] met an untimely end. Many in the city suspected Majd Addin of causing these accidents to seize power for the Templars. Malik said he had declared himself regent, while townspeople believed Saladin had appointed him.\n\nFrom the Poor District he governed by fear and cloaked his rule in religion. Heralds proclaimed that he was steering the city onto a proper course by enforcing God's law strictly, and even small offences had to be reported. This undid Saladin's long policy of tolerance. He staged mock trials of people he named enemies, often framing the innocent or inflating their crimes, and the executions that followed kept the city quiet. He was a sadist who enjoyed killing and said that deciding another man's fate made him feel like a god.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "heading": "The execution in the Poor District",
+      "body": "In 1191 [[Altaïr Ibn-La'Ahad]] came to the Poor District and learned that an execution was near. A citizen named [[Ahmad]] was planning to rescue his son from the scaffold. At the [[Assassin bureau]] the Dai [[Malik Al-Sayf]] told Altaïr that one of the prisoners was an Assassin and sent him to kill Majd Addin before the execution finished. ||@Assassin's Creed: The order came from [[Al Mualim]], who was purging the Templar leaders to secure the Apple of Eden by removing everyone who knew of their alliance.||\n\nFour prisoners stood before the regent: a woman called a prostitute, a gambler, a thief and the captured Assassin. Ahmad and another civilian tried to storm the stage and were cut down by archers and guards. Majd Addin carried on, beginning with the woman, who protested that she was condemned for refusing his advances. He killed the gambler, who had called him the true corruption in the city, and then the thief, who said he had only picked up one dinar from the ground.\n\n||Before he reached the Assassin, Altaïr crossed the crowd to the stage and stabbed Majd Addin fatally with the [[Hidden Blade]], and other Assassins freed their Brother. Dying, Majd Addin dropped his pretence of righteousness. He said he had sought the regency for the pleasure of power and fear, and that anyone in his place, Altaïr included, would have done the same. Altaïr refused this, finished him and took his blood on a [[Feathers|feather]] to prove the kill to Malik.||\n\n||@Assassin's Creed: Majd Addin was buried in a Jerusalem cemetery. Saracens and [[Crusaders]] attended the funeral, among them the Templar Grand Master [[Robert de Sablé]], whom Altaïr went to assassinate. Robert had expected an attack and sent [[Maria Thorpe]] to the funeral as a decoy, so the event was an ambush.||",
+      "media": [
+        "Assassin's Creed"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1130,
+      "circa": true,
+      "label": "c. 1130s",
+      "text": "Majd Addin is born.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Altaïr Ibn-La'Ahad arrives in Jerusalem's Poor District to investigate Majd Addin, who is presiding over an execution of four prisoners.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Malik Al-Sayf"
+      ]
+    },
+    {
+      "year": 1191,
+      "month": 8,
+      "label": "August 1191",
+      "text": "Altaïr Ibn-La'Ahad assassinates Majd Addin on the execution stage.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Majd Addin is buried in a Jerusalem cemetery. Robert de Sablé attends the funeral through a decoy, Maria Thorpe, and Altaïr is ambushed there.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Robert de Sablé",
+        "Maria Thorpe"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Saracens",
+      "kind": "member-of",
+      "label": "Saracen regent"
+    },
+    {
+      "to": "Levantine Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Templar"
+    },
+    {
+      "to": "Abu'l Nuqoud",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "Abu'l Nuqoud sent Majd Addin clandestine payments and deliveries."
+    },
+    {
+      "to": "Saladin",
+      "kind": "served",
+      "label": "ruler he stood in for",
+      "note": "Majd Addin took the regency while Saladin was away; Malik says he declared himself regent, but townspeople believed Saladin appointed him.",
+      "certainty": "disputed"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "enemy-of",
+      "label": "Assassin sent to kill him"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Malik Al-Sayf",
+      "kind": "enemy-of",
+      "label": "Dai of Jerusalem",
+      "note": "Malik briefed Altaïr on Majd Addin and tasked him with the kill."
+    },
+    {
+      "to": "Robert de Sablé",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "Both were Templars."
+    },
+    {
+      "to": "Jerusalem",
+      "kind": "ruled",
+      "label": "regent"
+    },
+    {
+      "to": "Jerusalem",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "Sixth target in Altaïr's investigations, ||killed in Jerusalem's Poor District||."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed (mobile game)",
+      "role": "antagonist",
+      "note": "Appears as Maj Aldim, a crossbow-wielding boss in Templar armour fought in Jerusalem."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "It has been suggested that Majd Addin ('glory of the faith') is loosely based on Baha ad-Din ibn Shaddad ('splendor of the faith'), a companion of Saladin who wrote his biography. He may instead draw on Majd al-Din Mubarak, an emir and former deputy of Saladin's elder brother Turanshah in Zabid, Yemen, who was arrested in 1181 for misappropriating revenue after Turanshah's death and later pardoned by Saladin.",
+      "kind": "history",
+      "certainty": "theory"
+    },
+    {
+      "text": "In the non-canonical mobile adaptation of Assassin's Creed he is called Maj Aldim and wears the armour and surcoat of the Knights Templar instead of Saracen dress. He fires a crossbow at Altaïr from metal platforms in Jerusalem, and ||@Assassin's Creed (mobile game): Altaïr takes the crossbow once he is killed||.",
+      "kind": "continuity",
+      "certainty": "non-canon"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Majd Addin",
+      "url": "https://assassinscreed.fandom.com/wiki/Majd_Addin",
+      "site": "acwiki"
+    }
+  ]
+}

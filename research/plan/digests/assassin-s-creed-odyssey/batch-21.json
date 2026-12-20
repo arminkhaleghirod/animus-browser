@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 21,
+  "of": 61,
+  "group": "chain 5 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/21.md",
+  "pages": [
+    {
+      "title": "Leviathan's Maw",
+      "slug": "leviathan-s-maw",
+      "path": "research/cache/acwiki/text/le/leviathan-s-maw.wiki",
+      "date": "420s BCE",
+      "location": "Achaia, Greece",
+      "source": "Kassandra",
+      "length": 14396
+    },
+    {
+      "title": "Home",
+      "slug": "home",
+      "path": "research/cache/acwiki/text/ho/home.wiki",
+      "date": "420s BCE",
+      "location": "Achaia, Greece",
+      "source": "Kassandra",
+      "length": 22362
+    }
+  ]
+}

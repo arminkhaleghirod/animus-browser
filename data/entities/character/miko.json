@@ -1,0 +1,274 @@
+{
+  "id": "miko",
+  "type": "character",
+  "wiki_title": "Miko",
+  "name": "Miko",
+  "aliases": [],
+  "tagline": "Assassin who led the British Brotherhood beside Edward Kenway and held the Grand Temple Key",
+  "summary": "Miko was the working name of a London Assassin, described as a free spirit, who co-led the British Brotherhood with Edward Kenway in the early eighteenth century. He travelled Europe searching for Pieces of Eden and kept the Grand Temple Key, which the British Templars wanted. He appears in *Assassin's Creed III* and *Assassin's Creed: Forsaken*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1723,
+    "end": 1754,
+    "label": "Georgian London"
+  },
+  "facts": {
+    "died": {
+      "year": 1754,
+      "month": 4,
+      "day": 18,
+      "label": "18 April 1754",
+      "place": "London",
+      "cause": "stabbed in the back with a Hidden Blade",
+      "killer": "Haytham Kenway"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "English",
+    "occupations": [
+      "Assassin",
+      "co-leader of the British Brotherhood"
+    ],
+    "affiliations": [
+      {
+        "group": "British Brotherhood of Assassins",
+        "role": "co-leader with Edward Kenway",
+        "from": 1723,
+        "to": 1754
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed III"
+  },
+  "sections": [
+    {
+      "heading": "Co-leader in London",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Forsaken"
+      ],
+      "body": "Miko was an Assassin of the [[British Brotherhood of Assassins|British Brotherhood]] in [[London]] in the early eighteenth century. He was known only as Miko and was called a free spirit. Around 1723 he met [[Edward Kenway]], a pirate turned Assassin lately arrived from the [[Caribbean|West Indies]], and brought him into the Brotherhood. They became its joint leaders, though neither was formally named [[Mentor]]. Edward built allies in the city, while Miko travelled [[Europe]] looking for [[Piece of Eden|Pieces of Eden]].\n\n||@Assassin's Creed: Forsaken: On 8 December 1735 mercenaries working for the [[Templars]] murdered Edward in his [[Kenway Mansion|home]], looking for his [[Edward Kenway's journal|journal]] of research on Isu sites, and Miko was left as the Brotherhood's sole leader||."
+    },
+    {
+      "heading": "Warnings and Corsica",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Forsaken"
+      ],
+      "body": "By 1751 Miko knew [[Achilles Davenport]], Mentor of the [[American Brotherhood of Assassins|Colonial Brotherhood]]. In a letter that year he warned him that the [[British Rite of the Templar Order]] was a threat Achilles was ignoring. Grand Master [[Reginald Birch]] was collecting Pieces of Eden, he wrote, and would probably send [[Haytham Kenway]] to the [[United States|Thirteen Colonies]]. He was about to leave for [[Corsica]].\n\nThere he guarded [[Lucio Albertine]], a codebreaker friendly to the Assassins, in a camp of rebels fighting [[Genoa]] for independence. On the night of 25 June 1753 Genoese soldiers attacked. Miko sent Lucio to a barn and went to help the rebels, and Haytham knocked Lucio out and carried him toward a ravine. Miko caught up with them and knocked Haytham's sword away with his Hidden Blade. Haytham pulled him to the edge of a crevice, struck his other hand with a detached Hidden Blade, and Miko fell. He caught a rope and started to climb. Haytham threatened to cut it, told him to live to fight another day, and said that one of them would kill the other if they met again."
+    },
+    {
+      "heading": "The Theatre Royal",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Forsaken"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III",
+      "body": "On 18 April 1754 Miko took his young nephew [[Duncan Little]] to see *The Beggar's Opera* at the [[Theatre Royal]]. The Templars had learned from Edward's journal that Miko kept the [[Grand Temple Key]] and had tracked him down. Haytham came up behind his seat. Miko said they could have found another way, and Haytham answered that Miko would then have known his intentions. They apologized to each other, and stabbed him in the back with the Hidden Blade, killing him at once, and took the key from his neck. Duncan came back to find his uncle dead."
+    },
+    {
+      "heading": "Aftermath",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Underworld",
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 1773 Haytham's son [[Ratonhnhaké:ton]] recruited Duncan into the Assassins, and ||@Assassin's Creed III: Duncan told him how he had watched Haytham kill his uncle||. ||@Assassin's Creed: Underworld: The loss of Edward and Miko crippled the British Brotherhood, which declined for decades and all but vanished from London||. ||@Assassin's Creed: Syndicate: It recovered in 1868, when [[Jacob Frye|Jacob]] and [[Evie Frye]] helped [[Jayadeep Mir|Henry Green]] take the city from the Templars and killed Grand Master [[Crawford Starrick]]||.\n\nIn 2015 [[Rebecca Crane]] and [[Shaun Hastings]] broke into the office of the Templar [[Isabelle Ardant]] and found her list of known British Assassins, with Miko's name on it."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1723,
+      "circa": true,
+      "label": "c. 1723",
+      "text": "Meets Edward Kenway shortly after Edward arrives from the West Indies and brings him into the British Brotherhood.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 1735,
+      "month": 12,
+      "day": 8,
+      "label": "8 December 1735",
+      "text": "Edward Kenway is murdered at Kenway Mansion by mercenaries hired by the Templars, leaving Miko sole leader of the British Assassins.",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "place": "Kenway Mansion",
+      "refs": [
+        "Edward Kenway",
+        "Templars"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Forsaken"
+    },
+    {
+      "year": 1751,
+      "label": "1751",
+      "text": "Writes to Achilles Davenport warning of the British Rite of the Templar Order and of Haytham Kenway.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Achilles Davenport",
+        "Haytham Kenway"
+      ]
+    },
+    {
+      "year": 1753,
+      "month": 6,
+      "day": 25,
+      "label": "25 June 1753",
+      "text": "Guarding Lucio Albertine in a Corsican rebel camp, Miko fights Haytham Kenway, falls into a crevice and is spared when Haytham tells him to leave.",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "place": "Corsica",
+      "refs": [
+        "Lucio Albertine",
+        "Haytham Kenway"
+      ]
+    },
+    {
+      "year": 1754,
+      "month": 4,
+      "day": 18,
+      "label": "18 April 1754",
+      "text": "Haytham Kenway kills Miko at the Theatre Royal during The Beggar's Opera and takes the Grand Temple Key.",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Forsaken"
+      ],
+      "place": "Theatre Royal",
+      "refs": [
+        "Haytham Kenway",
+        "Grand Temple Key",
+        "Duncan Little"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1773,
+      "label": "1773",
+      "text": "Ratonhnhaké:ton recruits Miko's nephew Duncan Little into the Assassins.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Duncan Little",
+        "Ratonhnhaké:ton"
+      ]
+    },
+    {
+      "year": 2015,
+      "label": "2015",
+      "text": "Isabelle Ardant's list of known British Assassins, which includes Miko, is found by Rebecca Crane and Shaun Hastings.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Isabelle Ardant",
+        "Rebecca Crane",
+        "Shaun Hastings"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Edward Kenway",
+      "kind": "ally-of",
+      "label": "co-leader",
+      "note": "Miko brought him into the British Brotherhood and shared its leadership with him."
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "leader-of",
+      "label": "co-leader"
+    },
+    {
+      "to": "Achilles Davenport",
+      "kind": "ally-of",
+      "label": "Colonial Mentor",
+      "note": "Miko wrote to warn him of the British Templars in 1751."
+    },
+    {
+      "to": "Lucio Albertine",
+      "kind": "ally-of",
+      "label": "codebreaker he guarded",
+      "note": "Miko protected him in Corsica in 1753."
+    },
+    {
+      "to": "Haytham Kenway",
+      "kind": "enemy-of",
+      "label": "Templar opponent",
+      "note": "They fought in Corsica in 1753."
+    },
+    {
+      "to": "Haytham Kenway",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Duncan Little",
+      "kind": "relative-of",
+      "label": "nephew"
+    },
+    {
+      "to": "Grand Temple Key",
+      "kind": "owner-of",
+      "label": "held the key"
+    },
+    {
+      "to": "London",
+      "kind": "based-in"
+    },
+    {
+      "to": "Theatre Royal",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "Appears in a mission at the Theatre Royal in London."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Author of the War Letters warning Achilles."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Miko",
+      "url": "https://assassinscreed.fandom.com/wiki/Miko",
+      "site": "acwiki"
+    }
+  ]
+}

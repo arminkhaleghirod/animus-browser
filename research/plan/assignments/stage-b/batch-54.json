@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 54,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "liberation",
+      "title": "Liberation",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/li/liberation.wiki",
+      "source_chars": 4511,
+      "wikipedia": null,
+      "output": "data/entities/concept/liberation.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "The in-universe Abstergo product and its censored memories"
+        }
+      ]
+    },
+    {
+      "id": "djinn",
+      "title": "Djinn",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/dj/djinn.wiki",
+      "source_chars": 4080,
+      "wikipedia": null,
+      "output": "data/entities/concept/djinn.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Basim's recurring visions, revealed as Loki's repressed memories."
+        }
+      ]
+    },
+    {
+      "id": "codex-pater-intellectus",
+      "title": "Codex Pater Intellectus",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/co/codex-pater-intellectus.wiki",
+      "source_chars": 3918,
+      "wikipedia": null,
+      "output": "data/entities/concept/codex-pater-intellectus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Jacques de Molay's codex, hidden with the Sword in 1307."
+        }
+      ]
+    },
+    {
+      "id": "maya",
+      "title": "Maya",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/maya.wiki",
+      "source_chars": 3720,
+      "wikipedia": null,
+      "output": "data/entities/concept/maya.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Mayan ruins and Tulum's ancient Assassin roots"
+        }
+      ]
+    }
+  ]
+}

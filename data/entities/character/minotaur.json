@@ -1,0 +1,163 @@
+{
+  "id": "minotaur",
+  "type": "character",
+  "wiki_title": "Minotaur",
+  "name": "Minotaur",
+  "aliases": [],
+  "tagline": "Bull-headed hybrid beast made by the Isu and kept in a labyrinth beneath Knossos",
+  "summary": "The Minotaur was a creature with a man's body and a bull's head and fur, created by the Isu as part of the Olympos Project. It was kept in a labyrinth beneath Knossos Palace on the island of Krete. It appears in *Assassin's Creed: Odyssey* and in the Discovery Tour for Ancient Greece.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "died": {
+      "year": -422,
+      "circa": true,
+      "label": "c. 422 BCE",
+      "place": "Labyrinth of Lost Souls"
+    },
+    "species": "hybrid",
+    "affiliations": [
+      {
+        "group": "Olympos Project"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Isu creation and the Greek myth",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "The [[Isu]] made the Minotaur as part of the [[Olympos Project]]. It had the body of a man and the head and fur of a bull, and an [[Atlantis artifact]] powered it, able to change its wielder into the beast. It was held in a labyrinth beneath the [[Knossos Palace]] in [[Messara]], on the Greek island of [[Krete]].\n\nThe myth, as the games tell it, begins with the gods cursing [[Pasiphae]], queen of Krete and wife of King [[Minos]], to desire the [[Kretan Bull]]. She ordered the exiled Athenian inventor [[Daidalos]] to build her a cow suit, and the Minotaur was born of that union. Minos could not kill it, so he had Daidalos build the labyrinth to hold it. His son Androgeos had died in [[Athens]], and Minos, angry, demanded that the Athenians send fourteen of their finest men and women to the labyrinth every year to feed the beast. The tribute ended when [[Theseus]] was sent and promised to kill it. [[Ariadne]], Minos' daughter, fell in love with him and helped. ||@Discovery Tour: Ancient Greece: Theseus killed the Minotaur, and he and Ariadne left together for Athens.||"
+    },
+    {
+      "heading": "The beast in the fifth century BCE",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The Minotaur outlived the Isu who made it. In the fifth century BCE a group of Messaran men, among them [[Nikios]] and [[Swordfish]], went into the labyrinth looking for treasure and were attacked. Nikios was locked in with the beast while the rest ran.\n\nBy the time of the [[Peloponnesian War]] the people of [[Pephka]] had made a shrine of the city of [[Lato]], with statues of the creature and banners bearing its face. Others profited from the legend: [[Leiandros]] drew glory-seeking champions to the [[Cave of the Brave]] to fight a Minotaur that was really himself in a [[Minotaur Helm|mask]]. At about the same time the Spartan [[Mercenary|misthios]] [[Kassandra]] tracked down a second Minotaur, searching for the [[Prize of the Minotaur|artifact]] that seemed to give it life. ||@Assassin's Creed: Odyssey: She defeated it and took the artifact, which undid the transformation and left a desiccated corpse.||\n\nThe beast raged blindly and attacked friend and foe alike, like an enraged bull. Its strength was beyond human, and its heavy muscle was hard to hurt. Its bull's head bore heavy horns, and it swung a big [[Minotaur's Labrys|battle axe]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -422,
+      "circa": true,
+      "label": "c. 422 BCE",
+      "text": "The Minotaur dies in the Labyrinth of Lost Souls, in Messara.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Labyrinth of Lost Souls",
+      "refs": [
+        "Kassandra",
+        "Prize of the Minotaur"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Pasiphae",
+      "kind": "child-of",
+      "label": "mother",
+      "note": "In the myth, Pasiphae bore it after the curse of the gods."
+    },
+    {
+      "to": "Ariadne",
+      "kind": "sibling-of",
+      "label": "half-sister",
+      "note": "Greek mythology makes Ariadne and Phaidra its half-sisters, as daughters of Pasiphae and Minos."
+    },
+    {
+      "to": "Phaidra",
+      "kind": "sibling-of",
+      "label": "half-sister"
+    },
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "creators"
+    },
+    {
+      "to": "Olympos Project",
+      "kind": "part-of"
+    },
+    {
+      "to": "Labyrinth of Lost Souls",
+      "kind": "based-in",
+      "note": "It was kept in the labyrinth beneath Knossos Palace."
+    },
+    {
+      "to": "Knossos Palace",
+      "kind": "based-in"
+    },
+    {
+      "to": "Prize of the Minotaur",
+      "kind": "wielded",
+      "note": "The artifact powered the creature and transformed its wielder into the beast."
+    },
+    {
+      "to": "Minotaur's Labrys",
+      "kind": "wielded",
+      "label": "battle axe"
+    },
+    {
+      "to": "Nikios",
+      "kind": "enemy-of",
+      "note": "It attacked Nikios and his companions in the labyrinth and was left locked in with him."
+    },
+    {
+      "to": "Theseus",
+      "kind": "killed-by",
+      "label": "Theseus",
+      "note": "In the myth as retold in the Discovery Tour.",
+      "spoiler": "major",
+      "spoiler_media": "Discovery Tour: Ancient Greece"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "killed-by",
+      "label": "Kassandra",
+      "note": "She defeated the version of the beast powered by the artifact.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "antagonist",
+      "note": "First appearance; the creature in the Atlantis artifact quest."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "mentioned",
+      "note": "The Knossos tour retells the myth of its birth and death."
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "In the Odyssey episodes."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "The woven hanging of Theseus and the Minotaur in *Assassin's Creed: Odyssey* is based on a painting on a fifth-century BCE stamnos."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Minotaur",
+      "url": "https://assassinscreed.fandom.com/wiki/Minotaur",
+      "site": "acwiki"
+    }
+  ]
+}

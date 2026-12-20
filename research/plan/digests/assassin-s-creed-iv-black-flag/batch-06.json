@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-iv-black-flag",
+  "title": "Assassin's Creed IV: Black Flag",
+  "batch": 6,
+  "of": 7,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-iv-black-flag/06.md",
+  "pages": [
+    {
+      "title": "...Everything Is Permitted",
+      "slug": "everything-is-permitted",
+      "path": "research/cache/acwiki/text/ev/everything-is-permitted.wiki",
+      "date": "May 1721",
+      "location": "Tulum, Yucatán Peninsula,",
+      "source": "Edward Kenway",
+      "length": 6820
+    },
+    {
+      "title": "A Governor No Longer",
+      "slug": "a-governor-no-longer",
+      "path": "research/cache/acwiki/text/a-/a-governor-no-longer.wiki",
+      "date": "May 1721",
+      "location": "Kingston, Jamaica",
+      "source": "Edward Kenway",
+      "length": 11844
+    },
+    {
+      "title": "Royal Misfortune",
+      "slug": "royal-misfortune",
+      "path": "research/cache/acwiki/text/ro/royal-misfortune.wiki",
+      "date": "10 February 1722",
+      "location": "Príncipe,",
+      "source": "Edward Kenway",
+      "length": 5130
+    },
+    {
+      "title": "Tainted Blood",
+      "slug": "tainted-blood",
+      "path": "research/cache/acwiki/text/ta/tainted-blood.wiki",
+      "date": "August 1722",
+      "location": "Havana, Cuba,",
+      "source": "Edward Kenway",
+      "length": 6086
+    },
+    {
+      "title": "Ever a Splinter",
+      "slug": "ever-a-splinter",
+      "path": "research/cache/acwiki/text/ev/ever-a-splinter.wiki",
+      "date": "1 September 1722",
+      "location": "Long Bay, Jamaica",
+      "source": "Edward Kenway",
+      "length": 7992
+    },
+    {
+      "title": "The End",
+      "slug": "the-end",
+      "path": "research/cache/acwiki/text/th/the-end.wiki",
+      "date": "October 1722",
+      "location": "Great Inagua",
+      "source": "Edward Kenway",
+      "length": 3849
+    },
+    {
+      "title": "How Grand, Master Kenway!",
+      "slug": "how-grand-master-kenway",
+      "path": "research/cache/acwiki/text/ho/how-grand-master-kenway.wiki",
+      "date": "October 17221730s",
+      "location": "West IndiesLondon, Great Britain",
+      "source": "Edward KenwayHaytham Kenway",
+      "length": 5985
+    }
+  ]
+}

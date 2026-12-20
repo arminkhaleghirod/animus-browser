@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 94,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "colosseum",
+      "title": "Colosseum",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/co/colosseum.wiki",
+      "source_chars": 12936,
+      "wikipedia": null,
+      "output": "data/entities/location/colosseum.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Rome landmark where Desmond enters the Juno tunnel to the Vault."
+        }
+      ]
+    },
+    {
+      "id": "lair-of-romulus",
+      "title": "Lair of Romulus",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/la/lair-of-romulus.wiki",
+      "source_chars": 9333,
+      "wikipedia": null,
+      "output": "data/entities/location/lair-of-romulus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Followers of Romulus lair holding Brutus's keys."
+        }
+      ]
+    },
+    {
+      "id": "castel-sant-angelo",
+      "title": "Castel Sant'Angelo",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ca/castel-sant-angelo.wiki",
+      "source_chars": 9227,
+      "wikipedia": null,
+      "output": "data/entities/location/castel-sant-angelo.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Castle whose key Ezio needs to reach Cesare and Rodrigo."
+        }
+      ]
+    },
+    {
+      "id": "cairo",
+      "title": "Cairo",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ca/cairo.wiki",
+      "source_chars": 9153,
+      "wikipedia": null,
+      "output": "data/entities/location/cairo.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Site of a power cell Desmond must recover"
+        }
+      ]
+    }
+  ]
+}

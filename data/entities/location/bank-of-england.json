@@ -1,0 +1,203 @@
+{
+  "id": "bank-of-england",
+  "type": "location",
+  "wiki_title": "Bank of England",
+  "name": "Bank of England",
+  "aliases": [
+    "The Old Lady of Threadneedle Street"
+  ],
+  "tagline": "Central bank of the United Kingdom, based on Threadneedle Street in the City of London",
+  "summary": "The Bank of England is the central bank of the United Kingdom and keeper of its official gold reserves. It has been headquartered on Threadneedle Street in the City of London since 1734. In *Assassin's Creed: Syndicate* the Frye twins deal with robberies, stolen printing plates and Templar threats inside it in 1868.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1694,
+    "end": 1868,
+    "label": "Foundation to Victorian London"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "City of London",
+    "real_world": true,
+    "status": "headquartered on Threadneedle Street since 1734"
+  },
+  "sections": [
+    {
+      "heading": "Origins of the bank",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "France defeated England at the Battle of Beachy Head in 1690, and King [[William III of England|William III]] needed money to rebuild the navy. The Scottish merchant William Paterson suggested raising a public loan of 1.2 million pounds, with the lenders incorporated as the Governor and Company of the Bank of England and given banking privileges, including the issue of notes. The bank was established in 1694 and gathered the sum quickly. It began in Mercer's Chapel and moved to Threadneedle Street in 1734.\n\nIn 1811 an employee was found guilty of forgery and executed. His sister [[Sarah Whitehead]] was left grief-stricken and came to the bank daily for 25 years asking to see him, which gave the bank its nickname, the Old Lady of Threadneedle Street."
+    },
+    {
+      "heading": "The robberies of 1868",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "By 1868 Thomas Newman Hunt was Governor, with [[Philip Twopenny]] running the day-to-day business. ||Twopenny was in fact a [[Templars|Templar]] who arranged robberies of different branches every few months to finance his Order. The Assassin [[Jacob Frye]] stopped him by assassinating him in the vault as he organized another heist.||\n\n||In the confusion the bank's printing plates were stolen and London filled with counterfeit notes. Together with Twopenny's death, this destroyed public faith in the currency, and inflation and riots followed.|| [[Evie Frye]] recovered the plates and smuggled them back into the bank at the request of Sergeant [[Frederick Abberline]], which brought confidence in the economy back."
+    },
+    {
+      "heading": "The accountant in the vault",
+      "media": [
+        "The Last Maharaja"
+      ],
+      "body": "Later in 1868 Templars kidnapped an accountant of the [[East India Company|British India Company]] and took him to the bank's vault, where they beat and threatened him and reminded him that the company's accounts were confidential. Evie Frye and [[Duleep Singh]], who wanted to find stolen Punjabi gold, rescued him and escorted him out. Grateful, he gave them the information they were after."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1690,
+      "label": "1690",
+      "text": "England loses the Battle of Beachy Head to the French, which leaves William III needing funds to rebuild the navy.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "William III of England"
+      ]
+    },
+    {
+      "year": 1694,
+      "label": "1694",
+      "text": "The Bank of England is established, with its first home in Mercer's Chapel.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1734,
+      "label": "1734",
+      "text": "The bank moves to Threadneedle Street.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "City of London"
+    },
+    {
+      "year": 1811,
+      "label": "1811",
+      "text": "An employee is executed for forgery, and his sister Sarah Whitehead begins daily visits to the bank that last 25 years.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "City of London",
+      "refs": [
+        "Sarah Whitehead"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob Frye stops a series of branch robberies. ||Philip Twopenny is killed in the vault.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "City of London",
+      "refs": [
+        "Jacob Frye",
+        "Philip Twopenny"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Evie Frye recovers the stolen printing plates and returns them to the bank for Frederick Abberline.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "City of London",
+      "refs": [
+        "Evie Frye",
+        "Frederick Abberline"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Evie Frye and Duleep Singh rescue a kidnapped British India Company accountant from the vault.",
+      "media": [
+        "The Last Maharaja"
+      ],
+      "place": "City of London",
+      "refs": [
+        "Evie Frye",
+        "Duleep Singh"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "City of London",
+      "kind": "located-in",
+      "label": "financial district"
+    },
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Philip Twopenny",
+      "kind": "based-in",
+      "label": "Templar bank official",
+      "note": "He ran its daily affairs in 1868 and had branches robbed to fund the Templars.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "occurred-at",
+      "label": "killed Twopenny here",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "occurred-at",
+      "label": "returned the printing plates"
+    },
+    {
+      "to": "Duleep Singh",
+      "kind": "occurred-at",
+      "label": "rescued the accountant here with Evie"
+    },
+    {
+      "to": "Frederick Abberline",
+      "kind": "occurred-at",
+      "label": "asked Evie to recover the plates"
+    },
+    {
+      "to": "Sarah Whitehead",
+      "kind": "occurred-at",
+      "label": "daily visitor for 25 years"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Target of Twopenny's robberies, site of his death and of the printing-plate theft."
+    },
+    {
+      "media": "The Last Maharaja",
+      "role": "setting",
+      "note": "A kidnapped accountant is held in its vault."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The real Bank of England holds the official gold reserves of the United Kingdom and of many other countries. Its vault has more floor space than Tower 42, the third-tallest building in London, and the gold stored there is estimated at over 156 billion pounds.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bank of England",
+      "url": "https://assassinscreed.fandom.com/wiki/Bank_of_England",
+      "site": "acwiki"
+    }
+  ]
+}

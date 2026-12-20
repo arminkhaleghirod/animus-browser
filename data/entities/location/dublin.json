@@ -1,0 +1,122 @@
+{
+  "id": "dublin",
+  "type": "location",
+  "wiki_title": "Dublin",
+  "name": "Dublin",
+  "aliases": [
+    "Dubh Linn"
+  ],
+  "tagline": "Viking-ruled port city on the east coast of Ireland",
+  "summary": "Dublin is the capital of Ireland. It began as the Gaelic settlement of Dubh Linn, was taken by Vikings in the 9th century and grew into a kingdom of mixed Gaelic and Norse culture. In *Wrath of the Druids*, an expansion for *Assassin's Creed: Valhalla*, Eivor visits her cousin Bárid, its king.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 853,
+    "end": 1170,
+    "label": "Viking Dublin"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Ireland",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "From Dubh Linn to Viking kingdom",
+      "media": [
+        "Wrath of the Druids"
+      ],
+      "body": "Dublin began as a Gaelic settlement named Dubh Linn, after a black pool south of the site. [[Vikings]] from [[Scandinavia]] occupied it in the middle of the 9th century, and it grew into a kingdom of its own that blended Gaelic and [[Norsemen|Norse]] culture. Later rulers were the Lordship of Ireland (1170 to 1542), the Kingdom of Ireland (1542 to 1800) and the [[United Kingdom]] (1801 to 1922).\n\nIn 873 an Irish siege badly damaged the city. ||King [[Ímar]] died in it.|| His son [[Bárid mac Ímair|Bárid]] took the throne and spent the following years rebuilding Dublin as a trading hub."
+    },
+    {
+      "heading": "Eivor and Bárid",
+      "media": [
+        "Wrath of the Druids"
+      ],
+      "body": "Late in the 9th century Bárid invited his cousin, the *jarlskona* [[Eivor Varinsdottir]], to Dublin, and the trader [[Azar]] helped her make the journey. Bárid wanted the city to become the centre of Irish trade, which would show [[Flann Sinna]], the coming High King, that Dublin and its king were his allies. His Viking background and unrest in the city, above all with his son [[Sichfrith]], weakened his position.\n\nAn ambush followed a visit to Ímar's grave. Bárid guessed that [[Thorstein the Red|Thorstein]] was behind it, Eivor captured him, and Bárid exiled him from Dublin. Eivor cleared bandits from the trade post at [[Rathdown]] and rebuilt it with Azar to show the city's growth, and the spices it brought in went to Flann as Bárid's gift. On the day of Flann's coronation Eivor found Bárid's missing poetess, [[Ciara ingen Medba]], drunk and brawling in an alehouse, and took her to the [[Hill of Tara]].\n\nAs more trade posts opened across Ireland, Dublin gained links with other countries. Azar told Eivor how her former partner [[Konstantinos]] had betrayed her, killed her family and taken her right eye, and Eivor seized him outside the city for Azar to deal with. Eivor also hunted the [[Children of Danu]] here, and ||assassinated the merchant [[Aideen]], their \"Spider\" in Dublin,|| in the marketplace."
+    },
+    {
+      "heading": "After the coronation",
+      "media": [
+        "Wrath of the Druids"
+      ],
+      "spoiler": "major",
+      "body": "[[Eogan mac Cartaigh]], an abbot, betrayed Bárid, who was killed in an ambush at [[Clogher]]. Eivor buried her cousin at [[Gortknaw]], on the outskirts of Dublin. Flann promised to repay Bárid's loyalty by mentoring the new king, Sichfrith. After Eivor defeated Eogan at [[Armagh]], she returned to Dublin to comfort Sichfrith, and she and Flann shook hands at Bárid's grave."
+    }
+  ],
+  "moments": [
+    {
+      "year": 853,
+      "circa": true,
+      "label": "c. 853",
+      "text": "The Kingdom of Dublin begins its rule of the city, a mixed Gaelic and Norse kingdom.",
+      "media": [
+        "Wrath of the Druids"
+      ]
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "An Irish siege devastates Dublin and King Ímar dies. His son Bárid takes the throne and rebuilds the city.",
+      "media": [
+        "Wrath of the Druids"
+      ],
+      "refs": [
+        "Bárid mac Ímair",
+        "Ímar"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Wrath of the Druids"
+    },
+    {
+      "year": 1170,
+      "label": "1170",
+      "text": "The Lordship of Ireland takes over rule of Dublin from the Kingdom of Dublin.",
+      "media": [
+        "Wrath of the Druids"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ireland",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "main-setting",
+      "note": "Eivor visits her cousin Bárid, King of Dublin, and helps build up the city's trade."
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "mentioned"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Dublin",
+      "url": "https://assassinscreed.fandom.com/wiki/Dublin",
+      "site": "acwiki"
+    }
+  ]
+}

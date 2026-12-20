@@ -1,0 +1,237 @@
+{
+  "id": "muhammad-ibn-tahir",
+  "type": "character",
+  "wiki_title": "Muhammad ibn Tahir",
+  "name": "Muhammad ibn Tahir",
+  "aliases": [
+    "Abu'l-Abbas Muhammad ibn Abdallah ibn Tahir",
+    "Muhammad ibn Abdallah ibn Tahir"
+  ],
+  "tagline": "Tahirid Governor of Baghdad and chief of the Shurta during the Anarchy at Samarra",
+  "summary": "Muhammad ibn Tahir was a Persian noble of the Tahirid dynasty who governed Baghdad, Mecca and Medina and commanded the Shurta from 851. He appears in *Assassin's Creed: Mirage*, set in Baghdad in the 860s during the Anarchy at Samarra.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 824,
+    "end": 867,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "born": {
+      "year": 824,
+      "circa": true,
+      "label": "c. 824/825"
+    },
+    "died": {
+      "year": 867,
+      "month": 11,
+      "label": "November 867"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Persian",
+    "occupations": [
+      "Governor of Baghdad",
+      "Governor of Mecca and Medina",
+      "chief of the Shurta"
+    ],
+    "affiliations": [
+      {
+        "group": "Tahirids"
+      },
+      {
+        "group": "Abbasid Caliphate",
+        "role": "Governor of Baghdad",
+        "from": 851,
+        "to": 867
+      },
+      {
+        "group": "Order of the Ancients",
+        "role": "ally"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "Governor of Baghdad",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Muhammad was born into the [[Tahirids|Tahirid]] family, Persian nobles who governed Khurasan from 821 to 873. Like his relatives he rose to power, becoming Governor of [[Baghdad]] by 851 and also Governor of Mecca and Medina and chief of the [[Police|Shurta]]. The city's people both feared and respected him for his authority and his commitment to law and order. He held these posts until ||his death in 867||.\n\nHis tenure fell within the [[Anarchy at Samarra]], an unstable period for the [[Abbasid Caliphate]]. In 862 the [[Turkic Army|Turkic]] military leaders made [[al-Musta'in]] caliph. His cousin [[Al-Mu'tazz|Abu 'Abdallah]], son of the late [[al-Mutawakkil]], disputed the appointment and won civilian support, which threatened a civil war like the [[Fourth Fitna]] a generation earlier."
+    },
+    {
+      "heading": "Peace for Baghdad",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage",
+      "body": "Wanting to head off an armed conflict that would damage Baghdad, Muhammad struck a deal with the [[Order of the Ancients]]: they would use their influence to make Abu 'Abdallah give up his claim. In return Muhammad gave them the location of [[Alamut]], stronghold of their enemies the [[Assassins|Hidden Ones]], and forced his cousin [[Ubaydallah ibn Abdallah ibn Tahir|Abdallah ibn Tahir]] to withdraw the Tahirid protection from the fortress.\n\nThe commander of the Turkic Army, [[Wasif al-Turki]], was secretly an Order member, and his bloodlust and unpredictability still troubled the governor. Muhammad advised him to restrain himself and was threatened in reply. Wasif was assassinated soon afterward inside [[the Great Garrison]], and Muhammad concluded that the Hidden Ones had done it.\n\nBack in his office at the [[Shurta Headquarters]], Muhammad found the Hidden One [[Basim Ibn Ishaq]] waiting. He first took Basim for an Order envoy, then worked out that he was Wasif's killer. Basim challenged him over his dealings with the Order. Muhammad answered that he had brought peace to Baghdad and did not care about the [[Assassin-Templar War|conflict]] between the Hidden Ones and the Order.\n\nWhen Basim drew his [[Hidden Blade]], Muhammad told him that to save Alamut he should turn it on his real enemies. He refused to name the people who had come to him, aware that naming them would make him the Order's next target. He ordered Basim out, called his guards and forced him to flee the headquarters."
+    }
+  ],
+  "moments": [
+    {
+      "year": 824,
+      "circa": true,
+      "label": "c. 824/825",
+      "text": "Born into the Tahirid family.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "year": 851,
+      "label": "851",
+      "text": "Governor of Baghdad, Mecca and Medina and chief of the Shurta from this year.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad"
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Strikes a deal with the Order of the Ancients: they pressure Abu 'Abdallah to renounce his claim, and Muhammad surrenders Alamut's location and has the Tahirid protection of the fortress withdrawn.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Order of the Ancients",
+        "Alamut"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Advises Wasif al-Turki to restrain himself and is threatened in reply; Wasif is assassinated soon afterward in the Great Garrison, and Muhammad blames the Hidden Ones.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Wasif al-Turki",
+        "the Great Garrison"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Basim Ibn Ishaq confronts him in the Shurta Headquarters; Muhammad has him driven out.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Shurta Headquarters",
+      "refs": [
+        "Basim Ibn Ishaq"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 862,
+      "label": "862",
+      "text": "Al-Musta'in is made caliph by the Turkic military leaders; Abu 'Abdallah challenges the appointment.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "al-Musta'in",
+        "Al-Mu'tazz"
+      ]
+    },
+    {
+      "year": 867,
+      "month": 11,
+      "label": "November 867",
+      "text": "Dies.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Tahirids",
+      "kind": "member-of",
+      "label": "Tahirid dynasty"
+    },
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "served",
+      "label": "governing for the Caliphate"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "ruled",
+      "label": "Governor of Baghdad",
+      "from": 851
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "ally-of",
+      "label": "Order of the Ancients",
+      "note": "He traded the location of Alamut for the Order's help ending the succession crisis.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Wasif al-Turki",
+      "kind": "rival-of",
+      "label": "Turkic Army commander",
+      "note": "Threatened Muhammad when advised to restrain himself.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "rival-of",
+      "label": "Hidden One who confronted him",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Ubaydallah ibn Abdallah ibn Tahir",
+      "kind": "relative-of",
+      "label": "cousin",
+      "note": "Muhammad forced him to remove the Tahirid protection from Alamut.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "antagonist",
+      "note": "First appearance; Governor of Baghdad who bargains with the Order."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Muhammad ibn Tahir is a historical figure introduced in the 2023 game *Assassin's Creed: Mirage*."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Muhammad ibn Tahir",
+      "url": "https://assassinscreed.fandom.com/wiki/Muhammad_ibn_Tahir",
+      "site": "acwiki"
+    }
+  ]
+}

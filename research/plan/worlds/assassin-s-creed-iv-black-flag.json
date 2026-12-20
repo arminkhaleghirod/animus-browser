@@ -1,0 +1,101 @@
+{
+  "game": "assassin-s-creed-iv-black-flag",
+  "title": "Assassin's Creed IV: Black Flag",
+  "setting": { "start": 1715, "end": 1722, "places": "Caribbean islands (Nassau, Havana, Kingston, Tulum, Great Inagua, Príncipe), Port Royal, ending in England" },
+  "characters": [
+    { "title": "Edward Kenway", "tier": "S", "role": "protagonist", "why": "Playable pirate-turned-Assassin; the Kenway family line starts here" },
+    { "title": "Noob", "tier": "S", "role": "protagonist", "why": "Playable Abstergo research analyst reliving Edward's memories" },
+    { "title": "Bartholomew Roberts", "tier": "S", "role": "antagonist", "why": "The Sage the Observatory plot turns on; betrays Edward" },
+    { "title": "Laureano de Torres y Ayala", "tier": "A", "role": "antagonist", "why": "Havana governor and Templar; Edward's paymaster and final target" },
+    { "title": "Benjamin Hornigold", "tier": "A", "role": "major", "why": "Nassau pirate who takes Edward to sea; accepts the King's pardon" },
+    { "title": "Edward Thatch", "tier": "A", "role": "major", "why": "Blackbeard, Edward's mentor; killed in a Royal Navy clash" },
+    { "title": "Adéwalé", "tier": "A", "role": "major", "why": "Fellow prisoner turned quartermaster; Freedom Cry's protagonist" },
+    { "title": "Ah Tabai", "tier": "A", "role": "major", "why": "Tulum Assassin mentor who exiles Edward and later aids him" },
+    { "title": "Mary Read", "tier": "A", "role": "major", "why": "Pirate hiding as Kidd; dies in Port Royal after childbirth" },
+    { "title": "Anne Bonny", "tier": "A", "role": "supporting", "why": "Pirate tried alongside Mary Read; spared while pregnant" },
+    { "title": "Jennifer Scott", "tier": "A", "role": "major", "why": "Edward's daughter, met at Great Inagua and taken to England" },
+    { "title": "Haytham Kenway", "tier": "A", "role": "supporting", "why": "Edward's son by his second marriage; grandfather of Connor" },
+    { "title": "Desmond Miles", "tier": "A", "role": "major", "why": "Descendant whose DNA powers Abstergo's Sample 17 Project" },
+    { "title": "Rebecca Crane", "tier": "A", "role": "supporting", "why": "Assassin receiving Abstergo data via Shaun in Montreal" },
+    { "title": "Shaun Hastings", "tier": "A", "role": "supporting", "why": "Assassin running the Abstergo lobby coffee stand drop" },
+    { "title": "John Standish", "tier": "A", "role": "antagonist", "why": "Abstergo IT head who hacks, tries to poison the analyst" },
+    { "title": "Juno", "tier": "A", "role": "major", "why": "Its consciousness-transfer plot targets the analyst's body" },
+    { "title": "Melanie Lemay", "tier": "B", "role": "supporting", "why": "Abstergo stand-in chief who locks the analyst in bunkers" },
+    { "title": "Olivier Garneau", "tier": "B", "role": "supporting", "why": "Abstergo Chief Creative Officer who goes missing" },
+    { "title": "Jack Rackham", "tier": "B", "role": "supporting", "why": "Mutinies with Edward's crew; found dead in a Port Royal gibbet" },
+    { "title": "Charles Vane", "tier": "B", "role": "supporting", "why": "Pirate who sails with Edward; left deranged in Port Royal" },
+    { "title": "Stede Bonnet", "tier": "B", "role": "supporting", "why": "Merchant Edward rescues, then escorts to Havana" },
+    { "title": "Woodes Rogers", "tier": "B", "role": "supporting", "why": "Royal governor offering the pardon; Edward's assassination target" },
+    { "title": "Peter Chamberlaine", "tier": "B", "role": "supporting", "why": "Commodore planning to destroy Nassau's pirate ships; assassinated" },
+    { "title": "Laurens Prins", "tier": "B", "role": "supporting", "why": "Kingston target whose death Mary Read's ruse interrupts" },
+    { "title": "Julien du Casse", "tier": "B", "role": "supporting", "why": "Templar galleon captain Edward assassinates for Nassau's defense" },
+    { "title": "Duncan Walpole", "tier": "B", "role": "supporting", "why": "Identity Edward borrows to claim Torres's reward" },
+    { "title": "Aita", "tier": "B", "role": "supporting", "why": "Sage whose reincarnation John Standish claims to be" },
+    { "title": "Caroline Scott-Kenway", "tier": "B", "role": "supporting", "why": "Edward's wife; her passing reaches him near the Observatory" },
+    { "title": "El Tiburón", "tier": "B", "role": "supporting", "why": "Decoy for Torres, killed by Edward in Havana" },
+    { "title": "John Cockram", "tier": "B", "role": "supporting", "why": "Portuguese camp captain assassinated while Edward hunts Roberts" },
+    { "title": "Josiah Burgess", "tier": "B", "role": "supporting", "why": "Portuguese officer assassinated on Príncipe" }
+  ],
+  "locations": [
+    { "title": "Havana", "tier": "A", "why": "Torres's seat; Edward's Templar induction and governor's mansion" },
+    { "title": "Nassau", "tier": "A", "why": "Pirate haven and Royal Navy blockade site" },
+    { "title": "Kingston", "tier": "A", "why": "Torres, Prins and Rogers hunting ground" },
+    { "title": "Observatory (Isu)", "tier": "A", "why": "Precursor site that locates anyone with a vial of blood" },
+    { "title": "Tulum", "tier": "A", "why": "Assassin hideout where Ah Tabai rules and Edward is exiled" },
+    { "title": "Great Inagua", "tier": "A", "why": "Edward's manor, later given to the Assassins as their base" },
+    { "title": "Príncipe", "tier": "A", "why": "Portuguese island where Roberts is found" },
+    { "title": "Montreal", "tier": "A", "why": "Abstergo's facility where the analyst's hacking takes place" },
+    { "title": "Port Royal", "tier": "B", "why": "Prison and gibbets where Edward is betrayed and Mary dies" },
+    { "title": "Isla Providencia", "tier": "B", "why": "Island where Vane and Edward are stranded" },
+    { "title": "Caribbean Sea", "tier": "B", "why": "Setting of most of the open-sea story" },
+    { "title": "England", "tier": "B", "why": "Where Edward sails with Jennifer at the end" },
+    { "title": "Theatre Royal", "tier": "B", "why": "Post-credits venue where Edward, Jennifer and Haytham attend" }
+  ],
+  "factions": [
+    { "title": "Assassins", "tier": "A", "why": "Tulum Brotherhood that Edward eventually joins" },
+    { "title": "Abstergo Entertainment", "tier": "A", "why": "Modern company running the Animus and Sample 17 Project" },
+    { "title": "Knights Templar", "tier": "A", "why": "Order that inducts Edward and hunts the Sage" },
+    { "title": "Royal Navy", "tier": "A", "why": "Crown force that blockades Nassau and kills Thatch" },
+    { "title": "Sample 17 Project", "tier": "B", "why": "Abstergo initiative mining Desmond's DNA for Precursor sites" },
+    { "title": "Republic of Pirates", "tier": "B", "why": "Pirate community that Edward's Nassau years belong to" },
+    { "title": "Spanish Empire", "tier": "B", "why": "Crown whose treasure fleet and governors Edward fights" },
+    { "title": "Portuguese Empire", "tier": "B", "why": "Power holding the Príncipe camp and blood vials" }
+  ],
+  "artifacts": [
+    { "title": "Piece of Eden", "tier": "A", "why": "Precursor relics Abstergo's project is built to locate" }
+  ],
+  "events": [
+    { "title": "Golden Age of Piracy", "tier": "A", "why": "Early eighteenth-century piracy boom the whole game sits in" },
+    { "title": "Spanish Treasure Fleet", "tier": "A", "why": "Fleet whose wreck strands Edward and begins his career" },
+    { "title": "Blockade of Nassau", "tier": "B", "why": "Royal Navy blockade that forces the pirates to accept the pardon" },
+    { "title": "Attacks on Tulum", "tier": "B", "why": "Spanish invasion Edward joins alongside the Assassins" },
+    { "title": "Animus Project", "tier": "B", "why": "Modern Animus program that frames Edward's memories" }
+  ],
+  "concepts": [
+    { "title": "Piracy", "tier": "A", "why": "Core subject: pirate life, codes and the pardon" },
+    { "title": "Slavery", "tier": "A", "why": "Slave trade drives the Tulum rescue and plantation raids" },
+    { "title": "Maya", "tier": "A", "why": "Mayan ruins and Tulum's ancient Assassin roots" },
+    { "title": "Privateer", "tier": "B", "why": "Edward's English privateer past shapes his choices" }
+  ],
+  "modern_day": {
+    "extent": "moderate",
+    "playable": true,
+    "lead": "Noob",
+    "characters": ["Noob", "Rebecca Crane", "Shaun Hastings", "John Standish", "Melanie Lemay", "Olivier Garneau", "Juno"],
+    "note": "The analyst is a playable Abstergo employee hacking Montreal servers for the Assassins, and is imprisoned, poisoned and eventually cleared. Their hidden actions run parallel to Edward's memories."
+  },
+  "expansions": [
+    { "title": "Freedom Cry", "story": true, "why": "Epilogue following Adéwalé after Black Flag" },
+    { "title": "Aveline (DLC)", "story": true, "why": "Playable memories around Aveline de Grandpré, from Liberation" }
+  ],
+  "threads": [
+    { "idea": "The Kenway line runs from Edward through Haytham to Connor, the grandson of Edward.", "titles": ["Edward Kenway", "Haytham Kenway", "Ratonhnhaké:ton"] },
+    { "idea": "Abstergo's Sample 17 Project uses Desmond's DNA, collected from his corpse, to mine ancestral memories including Edward's.", "titles": ["Desmond Miles", "Sample 17 Project", "Abstergo Entertainment"] },
+    { "idea": "The Assassin inside Abstergo's Montreal office, Shaun Hastings, passes hacked data to Rebecca Crane in the lobby.", "titles": ["Shaun Hastings", "Rebecca Crane", "Montreal"] },
+    { "idea": "A failed program to move Juno's consciousness into the analyst's body in this game ties to Juno's own plot.", "titles": ["Juno", "John Standish", "Noob"] },
+    { "idea": "John Standish claims to be the reincarnation of Aita, a Sage, linking the Sage bloodline to the Observatory.", "titles": ["Aita", "John Standish", "Observatory (Isu)"] },
+    { "idea": "Edward's Aveline memories expansion connects this game to the protagonist of Assassin's Creed III: Liberation.", "titles": ["Aveline (DLC)", "Assassin's Creed III: Liberation"] },
+    { "idea": "Freedom Cry follows Adéwalé after Black Flag, carrying his story into a standalone epilogue.", "titles": ["Adéwalé", "Freedom Cry"] },
+    { "idea": "Ubisoft's anti-whaling stance from this game's controversy is carried into Initiates through Susan Drayton.", "titles": ["Susan Drayton", "Assassin's Creed: Initiates"] }
+  ]
+}

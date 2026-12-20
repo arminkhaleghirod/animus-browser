@@ -1,0 +1,100 @@
+{
+  "game": "assassin-s-creed-iv-black-flag",
+  "title": "Assassin's Creed IV: Black Flag",
+  "batch": 2,
+  "of": 7,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-iv-black-flag/02.md",
+  "pages": [
+    {
+      "title": "This Tyro Captain",
+      "slug": "this-tyro-captain",
+      "path": "research/cache/acwiki/text/th/this-tyro-captain.wiki",
+      "date": "1715",
+      "location": "West Indies",
+      "source": "Edward Kenway",
+      "length": 5164
+    },
+    {
+      "title": "Now Hiring",
+      "slug": "now-hiring",
+      "path": "research/cache/acwiki/text/no/now-hiring.wiki",
+      "date": "September 1715",
+      "location": "Nassau, Pirate Republic",
+      "source": "Edward Kenway",
+      "length": 5008
+    },
+    {
+      "title": "Prizes and Plunder",
+      "slug": "prizes-and-plunder",
+      "path": "research/cache/acwiki/text/pr/prizes-and-plunder.wiki",
+      "date": "September 1715",
+      "location": "West Indies",
+      "source": "Edward Kenway",
+      "length": 6379
+    },
+    {
+      "title": "Raise the Black Flag",
+      "slug": "raise-the-black-flag",
+      "path": "research/cache/acwiki/text/ra/raise-the-black-flag.wiki",
+      "date": "September 1715",
+      "location": "West Indies",
+      "source": "Edward Kenway",
+      "length": 5748
+    },
+    {
+      "title": "Sugarcane and Its Yields",
+      "slug": "sugarcane-and-its-yields",
+      "path": "research/cache/acwiki/text/su/sugarcane-and-its-yields.wiki",
+      "date": "September 1715",
+      "location": "West Indies",
+      "source": "Edward Kenway",
+      "length": 7677
+    },
+    {
+      "title": "Proper Defenses",
+      "slug": "proper-defenses",
+      "path": "research/cache/acwiki/text/pr/proper-defenses.wiki",
+      "date": "September 1715",
+      "location": "West Indies",
+      "source": "Edward Kenway",
+      "length": 5678
+    },
+    {
+      "title": "A Single Madman",
+      "slug": "a-single-madman",
+      "path": "research/cache/acwiki/text/a-/a-single-madman.wiki",
+      "date": "September 1715",
+      "location": "Great Inagua",
+      "source": "Edward Kenway",
+      "length": 4528
+    },
+    {
+      "title": "This Old Cove",
+      "slug": "this-old-cove",
+      "path": "research/cache/acwiki/text/th/this-old-cove.wiki",
+      "date": "March 1716",
+      "location": "Great Inagua",
+      "source": "Edward Kenway",
+      "length": 9224
+    },
+    {
+      "title": "Nothing Is True...",
+      "slug": "nothing-is-true",
+      "path": "research/cache/acwiki/text/no/nothing-is-true.wiki",
+      "date": "1716",
+      "location": "Tulum, Yucatán Peninsula,",
+      "source": "Edward Kenway",
+      "length": 3962
+    },
+    {
+      "title": "The Sage's Buried Secret",
+      "slug": "the-sage-s-buried-secret",
+      "path": "research/cache/acwiki/text/th/the-sage-s-buried-secret.wiki",
+      "date": "1716",
+      "location": "Tulum, Yucatán Peninsula,",
+      "source": "Edward Kenway",
+      "length": 5964
+    }
+  ]
+}

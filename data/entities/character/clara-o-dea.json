@@ -1,0 +1,184 @@
+{
+  "id": "clara-o-dea",
+  "type": "character",
+  "wiki_title": "Clara O'Dea",
+  "name": "Clara O'Dea",
+  "aliases": [],
+  "tagline": "Young Londoner who ran a network of street urchins and informed for the Assassins",
+  "summary": "Clara O'Dea, born in 1856, was a girl in Victorian London who oversaw a network of street urchins and pickpockets. In *Assassin's Creed: Syndicate* she gives the Assassins information about the city in exchange for their help in freeing children from the factories.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1856,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "born": {
+      "year": 1856,
+      "month": 2,
+      "day": 24,
+      "label": "24 February 1856",
+      "place": "London"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "British",
+    "occupations": [
+      "leader of London's street urchins",
+      "informant"
+    ],
+    "affiliations": [
+      {
+        "group": "British Brotherhood of Assassins",
+        "role": "informant and ally",
+        "from": 1868
+      }
+    ],
+    "voice": "Amariah Faulkner",
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "A childhood on the streets",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Clara was born in London on 24 February 1856 into a poor household. Her mother, like many Irish women then, was an indentured servant in a wealthy household in [[the Strand]]. Clara secretly followed that family's private lessons and so received schooling her parents could not have afforded. Her mother was wrongly accused of theft and dismissed. By the time Clara was ten her father had been gone a year and her mother lay bedridden with grief, which left Clara the household's only earner.\n\nShe took to the streets and found a place among the orphans. ||After her mother died, she devoted herself to providing for other children in need.|| At some point she met [[Jayadeep Mir|Henry Green]] and began supplying him with information gathered by the orphans."
+    },
+    {
+      "heading": "Informant to the Frye twins",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 1868 Clara met the Assassins [[Jacob Frye|Jacob]] and [[Evie Frye]], who wanted to use her network of spies. She agreed to give them intelligence if they freed the children forced to work in sweatshops around the city, and she and Evie sealed the deal by spitting in their hands and shaking.\n\nAfter ||Jacob assassinated [[John Elliotson]]||, the children in her care began to fall ill, and the usual tonics did nothing. As her own health failed, Clara went to [[Lambeth Asylum]] hoping to find proper medicine. She met Evie there by chance, who was checking on the borough, and fainted into her arms while trying to explain herself. Evie carried her inside and left her with [[Florence Nightingale]], who told Evie that counterfeit tonics had been circulating since Elliotson's murder. ||Evie recovered the supplies for the cure, and Clara and the orphans recovered.||\n\n||When the twins had closed every child labour factory in London, Clara thanked them and hugged Evie.||"
+    },
+    {
+      "heading": "Character",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Clara was a cheerful girl who was part child, part dealmaker. She played easy games with the other children, then turned formal when bargaining, using words like 'terms' and 'appointments'. She cared for London's children and took risks for them."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1856,
+      "month": 2,
+      "day": 24,
+      "label": "24 February 1856",
+      "text": "Born in London.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1866,
+      "label": "c. 1866",
+      "circa": true,
+      "text": "At ten years old, became the only earner in her household after her father left and her mother fell ill.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Met Jacob and Evie Frye and agreed to supply intelligence in return for the freeing of children from factories.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Collapsed at Lambeth Asylum and was treated by Florence Nightingale.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Lambeth Asylum",
+      "spoiler": "minor",
+      "refs": [
+        "Evie Frye",
+        "Florence Nightingale",
+        "John Elliotson"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Jacob Frye",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "Gave him intelligence in return for freeing child laborers."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "Sealed their pact by spitting and shaking hands."
+    },
+    {
+      "to": "Jayadeep Mir",
+      "kind": "ally-of",
+      "label": "Henry Green",
+      "note": "Supplied him with information from the orphans."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "rescued-by",
+      "label": "rescuer",
+      "note": "Carried her into Lambeth Asylum and later recovered the medicine.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Florence Nightingale",
+      "kind": "rescued-by",
+      "label": "nurse",
+      "note": "Cared for her at Lambeth Asylum.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "London",
+      "kind": "born-in",
+      "label": "birthplace"
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "informant"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "supporting",
+      "note": "Leader of London's street urchins and informant to the twins."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Her first name is the feminine form of the Latin clarus, which means clear, bright or famous. Her surname comes from an Irish clan name, from the Gaelic O' Deaghaidh, roughly 'the searcher'."
+    },
+    {
+      "kind": "continuity",
+      "text": "*The Art of Assassin's Creed: Syndicate* describes her as the waitress of the Seven Bells, the headquarters of the Rooks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clara O'Dea",
+      "url": "https://assassinscreed.fandom.com/wiki/Clara_O'Dea",
+      "site": "acwiki"
+    }
+  ]
+}

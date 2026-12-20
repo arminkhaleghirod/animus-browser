@@ -1,0 +1,178 @@
+{
+  "id": "hotephres",
+  "type": "character",
+  "wiki_title": "Hotephres",
+  "name": "Hotephres",
+  "aliases": [],
+  "tagline": "Greek former adventurer who informed for Apollodorus in the Faiyum",
+  "summary": "Hotephres was a Greek former adventurer born around 83 BCE in the Faiyum, married to Khenut. Under Ptolemy XIII he was one of Apollodorus' informants, investigating the member of the Order of the Ancients who controlled the region. He is a supporting character in *Assassin's Creed: Origins*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -83,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -83,
+      "circa": true,
+      "label": "c. 83 BCE",
+      "place": "Krokodilopolis"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Greek",
+    "occupations": [
+      "warrior",
+      "adventurer",
+      "informant",
+      "farm owner"
+    ],
+    "affiliations": [
+      {
+        "group": "Apollodorus' informants",
+        "role": "informant"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "Family and the farm",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Hotephres was born around 83 BCE in [[Krokodilopolis]], in the [[Faiyum Oasis]]. His Greek father gave him an Egyptian name. He grew into a skilled warrior and then an adventurer, and on his travels he met [[Khenut]], fell in love with her and married her. They had a daughter, [[Shadya]], and settled in a villa in [[Euhemeria]].\n\nAfter his father died, Hotephres inherited a farm in [[Philadelphia]]. The farm came with a duty to protect the people of the place, and he was close to them."
+    },
+    {
+      "heading": "Informant for Apollodorus",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Before 48 BCE Khenut talked him into working for [[Apollodorus]], whose network of informants was investigating the [[Order of the Ancients]] and its member who controlled the [[Faiyum]]. Hotephres worked from a bureau at [[Soknopaiou Nesos]], away from the family home.\n\nIn 48 BCE he took a ledger from a Greek magistrate whom he suspected of corruption. He thought it revealed who the controlling figure, called the Crocodile, was and how the whole Order could be toppled. The Crocodile sent mercenaries to get it back. They stormed the bureau, killed his dog and seized his servant, but Hotephres got away aboard a trader's ship bound for [[Lake Moeris]], and gave the ledger to Khenut to hide.\n\nApollodorus meanwhile sent the Medjay [[Bayek]] of [[Siwa]]. Bayek freed the servant at the [[Beached Trireme Camp]], learned where Hotephres was hiding and found him on the ship. Hotephres explained the ledger and where it lay, then gave Bayek a doll meant for Shadya, so that Khenut would trust him, and sent him to Euhemeria."
+    },
+    {
+      "heading": "After the ledger",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "body": "||The Crocodile executed Shadya as punishment for Hotephres' work, and because she had carried the ledger. She was drowned with rocks bound to her feet, and Bayek recovered her body.|| While Khenut grieved, Hotephres passed on her clues: several large men had been present when the Crocodile took his wife and daughter, one of them red-haired, and he thought they might be gladiators from the [[Krokodilopolis Arena]]. Bayek promised to help him take revenge.\n\n||When Bayek learned the Crocodile was [[Berenike]], nomarch of the Faiyum,|| Hotephres met him outside the arena and told him she lived at the [[Kerkesoucha Granary]]. Asked about his plans afterwards, he said he and Khenut would retire to their family villa in Philadelphia to mourn their daughter in peace."
+    }
+  ],
+  "moments": [
+    {
+      "year": -83,
+      "circa": true,
+      "label": "c. 83 BCE",
+      "text": "Born in Krokodilopolis to a Greek father.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Krokodilopolis"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Steals a ledger from a Greek magistrate, is hunted by the Crocodile's mercenaries and flees to Lake Moeris, where he meets Bayek.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Lake Moeris",
+      "refs": [
+        "Bayek"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "His daughter Shadya is executed by the Crocodile.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Faiyum",
+      "refs": [
+        "Shadya"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Khenut",
+      "kind": "spouse-of",
+      "label": "wife"
+    },
+    {
+      "to": "Shadya",
+      "kind": "parent-of",
+      "label": "daughter",
+      "note": "Shadya carried the ledger and was executed for it.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Apollodorus",
+      "kind": "served",
+      "label": "spymaster",
+      "note": "One of Apollodorus' informants on the Order of the Ancients."
+    },
+    {
+      "to": "Apollodorus' informants",
+      "kind": "member-of",
+      "label": "informant network"
+    },
+    {
+      "to": "Bayek",
+      "kind": "ally-of",
+      "label": "Medjay sent to help him"
+    },
+    {
+      "to": "Berenike",
+      "kind": "enemy-of",
+      "label": "the Crocodile",
+      "note": "The nomarch who hunted him and had his daughter executed.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Krokodilopolis",
+      "kind": "born-in"
+    },
+    {
+      "to": "Euhemeria",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Soknopaiou Nesos",
+      "kind": "based-in",
+      "label": "bureau"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Keeps the ledger that identifies the Crocodile."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "The name Hotephres is Egyptian and means 'satisfied'."
+    },
+    {
+      "kind": "development",
+      "text": "His pendant carries the owl of Athena, which appeared on Athenian coins and was the emblem of the polis."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hotephres",
+      "url": "https://assassinscreed.fandom.com/wiki/Hotephres",
+      "site": "acwiki"
+    }
+  ]
+}

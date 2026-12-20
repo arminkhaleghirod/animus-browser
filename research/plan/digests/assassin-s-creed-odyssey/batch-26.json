@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 26,
+  "of": 61,
+  "group": "chain 10 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/26.md",
+  "pages": [
+    {
+      "title": "In Dreams",
+      "slug": "in-dreams",
+      "path": "research/cache/acwiki/text/in/in-dreams.wiki",
+      "date": "c. 422 BCE",
+      "location": "Polyorophos Gardens, Oikos of Atlantis, Atlantis",
+      "source": "Kassandra",
+      "length": 13760
+    },
+    {
+      "title": "Blood Gets In Your Eyes",
+      "slug": "blood-gets-in-your-eyes",
+      "path": "research/cache/acwiki/text/bl/blood-gets-in-your-eyes.wiki",
+      "date": "c. 422 BCE",
+      "location": "Doma of Atlas, Royal Mountain of Poseidon, Atlantis",
+      "source": "Kassandra",
+      "length": 13225
+    },
+    {
+      "title": "Good From Far, Far From Good",
+      "slug": "good-from-far-far-from-good",
+      "path": "research/cache/acwiki/text/go/good-from-far-far-from-good.wiki",
+      "date": "c. 422 BCE",
+      "location": "Oikos of Atlantis, Atlantis",
+      "source": "Kassandra",
+      "length": 8427
+    }
+  ]
+}

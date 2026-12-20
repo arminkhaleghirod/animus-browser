@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 55,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "maharet",
+      "title": "Maharet",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ma/maharet.wiki",
+      "source_chars": 3737,
+      "wikipedia": null,
+      "output": "data/entities/character/maharet.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Taharqa's wife, who turns against Bayek after his death."
+        }
+      ]
+    },
+    {
+      "id": "suhail",
+      "title": "Suhail",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/su/suhail.wiki",
+      "source_chars": 3726,
+      "wikipedia": null,
+      "output": "data/entities/character/suhail.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Ancient who raised merchant taxes to fund the blockade."
+        }
+      ]
+    },
+    {
+      "id": "rexford-kaylock",
+      "title": "Rexford Kaylock",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/re/rexford-kaylock.wiki",
+      "source_chars": 3713,
+      "wikipedia": null,
+      "output": "data/entities/character/rexford-kaylock.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Blighter leader killed to free Whitechapel"
+        }
+      ]
+    }
+  ]
+}

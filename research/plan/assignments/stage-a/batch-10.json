@@ -1,0 +1,30 @@
+{
+  "assignment": "stage-a",
+  "batch": 10,
+  "of": 46,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "ratonhnhake-ton",
+      "title": "Ratonhnhaké:ton",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ra/ratonhnhake-ton.wiki",
+      "source_chars": 163076,
+      "wikipedia": "research/cache/wikipedia/text/co/connor-assassin-s-creed.wiki",
+      "output": "data/entities/character/ratonhnhake-ton.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "protagonist",
+          "note": "Playable Assassin lead, Connor, raised by the Kanien'kehá:ka"
+        },
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "supporting",
+          "note": "Connor, the Assassin who helps Aveline on the New York frontier"
+        }
+      ]
+    }
+  ]
+}

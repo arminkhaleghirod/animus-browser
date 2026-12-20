@@ -1,0 +1,159 @@
+{
+  "id": "arib-al-ma-muniyya",
+  "type": "character",
+  "wiki_title": "Arib Al-Ma'muniyya",
+  "name": "Arib Al-Ma'muniyya",
+  "aliases": [
+    "ʿArīb al-Ma’mūnīya",
+    "Al-Tha'lab",
+    "The Fox"
+  ],
+  "tagline": "Abbasid poet, singer and composer born into slavery who became a celebrated court artist",
+  "summary": "Arib al-Ma'muniyya was a poet and singer of the Abbasid court who lived from about 797 to about 890. She was born a slave and was freed after serving five caliphs. In *Assassin's Creed: Mirage* the Hidden Ones suspect her of dealings with the Order of the Ancients, and Basim goes to investigate.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 797,
+    "end": 890,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "born": {
+      "year": 797,
+      "circa": true,
+      "label": "c. 797",
+      "place": "Baghdad"
+    },
+    "died": {
+      "year": 890,
+      "circa": true,
+      "label": "c. 890",
+      "place": "Samarra"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Abbasid",
+    "occupations": [
+      "poet",
+      "singer",
+      "composer",
+      "courtesan"
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "Slave, singer and court poet",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Arib was born around 797 in [[Baghdad]] and began life as a slave. She became one of the most famous artists at the court of the [[Abbasid Caliphate]], as a poet and singer who also composed and was a courtesan. She served five [[Caliph|caliphs]] before she won her freedom. Her best-known quarrel was with Shariyah, another *qayna* (singing girl). In a contest of song and poetry at court, Arib exposed verses that Shariyah had taken from other popular women and defeated her. The tenth-century writer Abu al-Faraj al-Isfahani set the episode down in his *Kitab al-Aghani*, the Book of Songs.\n\nHer verse had admirers among the Hidden Ones. [[Tabid Al-Nubi]] of [[Hidden Ones of Alamut|Alamut]] recommended it to his fellow brothers, among them [[Abu Jafar Muhammad ibn Musa]] and [[Basim ibn Ishaq]]. Members of the [[Order of the Ancients]] admired it as well and quoted it in their secret letters, which led the Hidden Ones to suspect her of dealings with the Order."
+    },
+    {
+      "heading": "Basim and the letter",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In the 860s Arib attended a symposium at the [[House of Wisdom]], where she met Basim. He was in the building on a mission against [[Fazil Fahim al-Kemsa]]. Basim described himself as a lover of poetry, order and chaos. Arib replied that only one poet she knew loved chaos, [[Ali ibn Muhammad]], then left to find inspiration among the garden blooms.\n\nBasim later made her a suspect in his search for the identity of Al-Bahamut, the [[Ra's Al-Af'a]] of the Order. At her house in the [[Round City]], her patron refused him entry, convinced that the Order had sent him and unwilling to see her pulled into its plots any further. Searching her correspondence at the [[Postal Bureau]], Basim found a letter that used cryptonyms like the Order's, and he gave it to Arib hoping she would point him to whoever wrote it. At one of her public recitals he spoke to her about the letter, and her patron arrived with guards. Arib stood up to him and ended their partnership. The patron ordered the guards to seize her and kill Basim.\n\nWhile Basim fought the guards, Arib followed a trail of rabbit paintings to the home of [[Sara]], who had written the letter. The two women talked about Arib's freedom, which her patron had tightly restricted and which she now meant to use to choose her own friends and enemies. She said she would still obey certain people to avoid trouble, but would never again be bound to anyone. Basim listened in unseen. ||He concluded that Arib had no ties to the Order.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 797,
+      "circa": true,
+      "label": "c. 797",
+      "text": "Born into slavery in Baghdad.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad"
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Meets Basim at a symposium in the House of Wisdom, where he is on a mission against Fazil Fahim al-Kemsa.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "House of Wisdom",
+      "refs": [
+        "Basim ibn Ishaq",
+        "Fazil Fahim al-Kemsa"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Breaks with her patron at a public recital, then meets Sara at her home while Basim fights the patron's guards.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Round City",
+      "refs": [
+        "Sara",
+        "Basim ibn Ishaq"
+      ]
+    },
+    {
+      "year": 890,
+      "circa": true,
+      "label": "c. 890",
+      "text": "Dies in Samarra at about ninety-three.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Samarra",
+      "spoiler": "minor"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sara",
+      "kind": "partner-of",
+      "label": "Sara",
+      "note": "Their dialogue and gestures strongly imply a romantic relationship.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "born-in"
+    },
+    {
+      "to": "Round City",
+      "kind": "lived-in",
+      "note": "Her residence was in the Round City in the 860s."
+    },
+    {
+      "to": "Samarra",
+      "kind": "died-in",
+      "spoiler": "minor"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "supporting",
+      "note": "First appearance; a suspect in Basim's hunt for the Order's leader."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Arib is a historical figure, introduced in the 2023 game *Assassin's Creed: Mirage*."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Arib Al-Ma'muniyya",
+      "url": "https://assassinscreed.fandom.com/wiki/Arib_Al-Ma%27muniyya",
+      "site": "acwiki"
+    }
+  ]
+}

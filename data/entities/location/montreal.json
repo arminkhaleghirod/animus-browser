@@ -1,0 +1,177 @@
+{
+  "id": "montreal",
+  "type": "location",
+  "wiki_title": "Montreal",
+  "name": "Montreal",
+  "aliases": [],
+  "tagline": "Canadian port city, home to an Abstergo Entertainment facility",
+  "summary": "Montreal is the largest city in Quebec and the second largest in Canada. It was a French colony from 1534, British from 1763 and Canadian from 1867. The Assassins and Templars both worked there in the 18th and 19th centuries, and in the present day Abstergo Entertainment kept a facility in the city.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1775,
+    "end": 2017,
+    "label": "Colonial Quebec to the present day"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Canada",
+    "real_world": true,
+    "status": "Abstergo Entertainment facility present in 2013 and 2017"
+  },
+  "sections": [
+    {
+      "heading": "Assassins and Templars in the colonial city",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Revelations – Discover Your Legacy",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "Montreal was ruled by the Kingdom of [[France]] from 1534 to 1763, the [[British Empire]] from 1763 to 1867 and [[Canada]] after that. In 1775 [[Ratonhnhaké:ton|Connor]], the Colonial Assassin, sent his [[Assassin apprentices|apprentices]] from the Thirteen Colonies to look into Templar activity in the city. They found that the [[Templars]] controlled its port and took it from them.\n\nIn 1832 the journalist and secret [[Assassins|Assassin]] [[Ludger Duvernay]] published articles accusing the Canadian administration of serving the [[Château Clique]], the Templar leadership. He was arrested and jailed for spreading false information, and the Assassins freed him soon after.\n\nOn 24 June 1834 Duvernay held a soirée for his secret society, the Saint-Jean-Baptiste Society, to rally against his enemies. A Templar agent had slipped in disguised as a violist. ||@Assassin's Creed: Project Legacy: The agent killed one of Duvernay's allies before [[Larose]] knocked him out.||"
+    },
+    {
+      "heading": "The Abstergo Entertainment facility",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed: Pirates",
+        "Assassin's Creed: Identity",
+        "Freedom Cry",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Uprising"
+      ],
+      "body": "In 2013 [[Abstergo Entertainment]], the media arm of [[Abstergo Industries]], had a facility in Montreal. Its employees reviewed the [[Genetic memory|genetic memories]] of several people's ancestors: [[Aveline de Grandpré]], [[Alonzo Batilla]], [[Lo Sparviero]], [[Edward Kenway]], [[Adéwalé]] and [[Shay Cormac]].\n\nIn 2017 the Assassins [[Kiyoshi Takakura]] and [[Arend Schut-Cunningham]] infiltrated the Montreal branch to retrieve [[Felix Oladele]], an [[Erudito]] sympathizer. ||@Assassin's Creed: Uprising: [[Jasdip Dhami]] had already killed Oladele, and the two Assassins had to escape.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1775,
+      "label": "1775",
+      "text": "Connor's apprentices investigate Templar presence in Montreal and take control of the port from them.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Montreal",
+      "refs": [
+        "Ratonhnhaké:ton",
+        "Assassin apprentices",
+        "Templars"
+      ]
+    },
+    {
+      "year": 1832,
+      "label": "1832",
+      "text": "Ludger Duvernay is jailed for articles accusing the Canadian administration of serving the Château Clique. The Assassins free him quickly.",
+      "media": [
+        "Assassin's Creed: Revelations – Discover Your Legacy"
+      ],
+      "place": "Montreal",
+      "refs": [
+        "Ludger Duvernay",
+        "Château Clique"
+      ]
+    },
+    {
+      "year": 1834,
+      "month": 6,
+      "day": 24,
+      "label": "24 June 1834",
+      "text": "Duvernay hosts a soirée for the Saint-Jean-Baptiste Society. A Templar agent posing as a violist infiltrates it and kills one of his allies, then is knocked out by Larose.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Montreal",
+      "refs": [
+        "Ludger Duvernay",
+        "Larose"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Project Legacy"
+    },
+    {
+      "year": 2013,
+      "label": "2013",
+      "text": "Abstergo Entertainment has a facility in Montreal where employees review the genetic memories of Aveline de Grandpré, Alonzo Batilla, Lo Sparviero, Edward Kenway, Adéwalé and Shay Cormac.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed: Pirates",
+        "Assassin's Creed: Identity",
+        "Freedom Cry",
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Montreal",
+      "refs": [
+        "Abstergo Entertainment",
+        "Genetic memory"
+      ]
+    },
+    {
+      "year": 2017,
+      "label": "2017",
+      "text": "Kiyoshi Takakura and Arend Schut-Cunningham infiltrate the Montreal branch of Abstergo Entertainment to retrieve Felix Oladele, but Jasdip Dhami has already killed him.",
+      "media": [
+        "Assassin's Creed: Uprising"
+      ],
+      "place": "Montreal",
+      "refs": [
+        "Kiyoshi Takakura",
+        "Arend Schut-Cunningham",
+        "Felix Oladele",
+        "Jasdip Dhami"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Uprising"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Canada",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "setting",
+      "note": "Site of Duvernay's 1834 soirée and the Templar agent's attack."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned",
+      "note": "Connor's apprentices clear the Templars from the port."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting",
+      "note": "Abstergo Entertainment's Montreal facility, where Edward Kenway's memories are reviewed."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting",
+      "note": "Abstergo facility in which Shay's memories are reviewed."
+    },
+    {
+      "media": "Assassin's Creed: Uprising",
+      "role": "setting",
+      "note": "Assassins infiltrate the Montreal branch of Abstergo Entertainment."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Montreal",
+      "url": "https://assassinscreed.fandom.com/wiki/Montreal",
+      "site": "acwiki"
+    }
+  ]
+}

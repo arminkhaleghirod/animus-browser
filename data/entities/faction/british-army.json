@@ -1,0 +1,186 @@
+{
+  "id": "british-army",
+  "type": "faction",
+  "wiki_title": "British Army",
+  "name": "British Army",
+  "aliases": [
+    "British Regulars",
+    "Redcoats",
+    "Lobsterbacks"
+  ],
+  "tagline": "Ground force of the United Kingdom, whose scarlet-coated Regulars appear across colonial North America",
+  "summary": "The British Army is the ground force of the United Kingdom and was the main instrument of British expansion overseas. In the 18th century it fought France in the Seven Years' War and later the rebellious colonists of the American Revolution. Its infantry, the Regulars, are known by their scarlet coats.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1756,
+    "end": 1783,
+    "label": "Colonial North America"
+  },
+  "facts": {
+    "kind": "military",
+    "headquarters": "Horse Guards",
+    "leaders": [
+      {
+        "who": "The monarch of the United Kingdom"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "From the Seven Years' War to the Revolution",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The British Army is the land force of the [[United Kingdom]] and was the main means by which the [[British Empire]] conquered and expanded. In the 18th century it fought the [[Seven Years' War]], where it had the support of the [[Templars]] and beat the [[Kingdom of France]], winning all of [[Canada]]. The soldiers it then kept in the British colonies of [[North America]] fed a growing resentment among the colonists toward the royal government, and that resentment grew into the [[American Revolution]].\n\nIn the [[American Revolutionary War]] the Army was the principal enemy of the [[Continental Army]], which the rebellious colonists, known as the [[Patriots]], had formed. They called its infantry, the British Regulars, Redcoats or Lobsterbacks because of the scarlet uniforms. ||@Assassin's Creed III: The Army lost the war.|| In the next century its campaigns around the [[Earth|world]] helped Britain become the foremost power under Queen [[Victoria]]."
+    },
+    {
+      "heading": "Arms and patrols",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The infantry of the 18th century carried the standard smoothbore flintlock [[musket]], often called the [[Brown Bess]], with a fifteen-inch [[Bayonets|socket bayonet]] that locked onto the end of the barrel. Soldiers used the bayonet against cavalry and in bayonet charges, which they accompanied with the battle cry \"Huzzah\" to intimidate the enemy. Dragoons and other cavalry carried carbines and swords.\n\nA patrol could include a commissioned [[Officer]], a drummer ([[Snitch|Drummer]]), a scout, three regulars and four [[grenadier]]s. The numbers changed over the course of the Revolutionary War."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1783,
+      "label": "1783",
+      "text": "The Army withdrew from Colonial America, though remnants of British Regulars can still be found around the Frontier, Boston and New York after the story of *Assassin's Creed III* until every fort is captured.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "New York City",
+        "Boston"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "relations": [
+    {
+      "to": "United Kingdom",
+      "kind": "part-of",
+      "label": "army of the Kingdom",
+      "note": "It is the ground force of the United Kingdom."
+    },
+    {
+      "to": "British Empire",
+      "kind": "served",
+      "label": "instrument of expansion",
+      "note": "It was the primary means of the Empire's conquest and expansion."
+    },
+    {
+      "to": "Continental Army",
+      "kind": "enemy-of",
+      "label": "principal enemy",
+      "note": "The Army was the main opponent of the colonists' force in the American Revolutionary War."
+    },
+    {
+      "to": "Patriots",
+      "kind": "enemy-of",
+      "label": "rebel colonists"
+    },
+    {
+      "to": "Kingdom of France",
+      "kind": "enemy-of",
+      "label": "defeated in the Seven Years' War"
+    },
+    {
+      "to": "Templars",
+      "kind": "ally-of",
+      "label": "supporters in the Seven Years' War"
+    },
+    {
+      "to": "Royal Navy",
+      "kind": "ally-of",
+      "label": "fellow branch of the armed forces"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "major",
+      "note": "Crown forces across the colonies in the Revolutionary War."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "major",
+      "note": "Regulars of the Seven Years' War setting."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: India",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Conspiracies",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Highlands Children",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Regulars wear the Pattern 1742 uniform in *Assassin's Creed: Rogue*, which suits the Seven Years' War. In *Assassin's Creed III* they wear it for the whole game, which does not suit the American Revolution. The E3 UK cinematic trailer for *Assassin's Creed III* shows the period-accurate Pattern 1768 instead.",
+      "kind": "history"
+    },
+    {
+      "text": "The Seven Years' War uniforms differ between the two games. In *Assassin's Creed III* the soldiers have white boots and a black vest under the red jacket. In *Rogue* they have a yellow vest and dark brown or black boots with a yellow outline, and they seem to carry more swords than muskets. The guards in *Rogue* resemble those in early versions of *Assassin's Creed IV: Black Flag*.",
+      "kind": "continuity"
+    },
+    {
+      "text": "British officer uniforms in the American Revolution were based on the dragoons of the era. Historically dragoons were mounted infantry who rode to battle and then fought on foot. They later turned into one more form of cavalry as their carbines became outdated.",
+      "kind": "history"
+    },
+    {
+      "text": "The original concept art of a British soldier resembles the soldiers of the War of 1812.",
+      "kind": "development"
+    },
+    {
+      "text": "In *The Tyranny of King Washington*, the soldiers of the rebellion against King Washington use the character models of the British Regulars from the main game, while Washington's forces use the Continental Army models. The roles are reversed, so the Redcoats are the player's allies, although they are technically American rebels and not British soldiers.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "British Army",
+      "url": "https://assassinscreed.fandom.com/wiki/British_Army",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "nile",
+  "type": "location",
+  "wiki_title": "Nile",
+  "name": "Nile",
+  "aliases": [],
+  "tagline": "Egypt's main waterway, running to the Mediterranean Sea",
+  "summary": "The Nile is one of the longest rivers in the world. It flows through several African countries and reaches the Mediterranean Sea through Egypt.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "landmark",
+    "parent": "Egypt",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Egypt's river",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The Nile is Egypt's main waterway and its means of transport. Most of the country's cities were built on its banks, among them [[Cairo]], [[Alexandria]], [[Memphis]] and [[Thebes]]."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Egypt",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Mediterranean Sea",
+      "kind": "located-in",
+      "label": "outflow",
+      "note": "The river empties into the sea through Egypt."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting"
+    },
+    {
+      "media": "The Curse of the Pharaohs",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage – Daughter of No One",
+      "role": "setting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The ancient Egyptians called the river Ar, meaning black, after the fertile black silt left behind by its yearly floods.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nile (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Nile",
+      "site": "acwiki"
+    }
+  ]
+}

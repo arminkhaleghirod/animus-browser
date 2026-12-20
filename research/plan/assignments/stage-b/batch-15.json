@@ -1,0 +1,64 @@
+{
+  "assignment": "stage-b",
+  "batch": 15,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "yusuf-tazim",
+      "title": "Yusuf Tazim",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/yu/yusuf-tazim.wiki",
+      "source_chars": 21482,
+      "wikipedia": null,
+      "output": "data/entities/character/yusuf-tazim.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Constantinople guild leader; Ezio's ally, later murdered"
+        }
+      ]
+    },
+    {
+      "id": "jupiter",
+      "title": "Jupiter",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ju/jupiter.wiki",
+      "source_chars": 21426,
+      "wikipedia": null,
+      "output": "data/entities/character/jupiter.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "major",
+          "note": "Isu voice in the Synch Nexus revealing the Great Catastrophe"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "major",
+          "note": "Isu figure who appears under the Suttungr persona in the story."
+        }
+      ]
+    },
+    {
+      "id": "ah-tabai",
+      "title": "Ah Tabai",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ah/ah-tabai.wiki",
+      "source_chars": 21352,
+      "wikipedia": null,
+      "output": "data/entities/character/ah-tabai.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "major",
+          "note": "Tulum Assassin mentor who exiles Edward and later aids him"
+        }
+      ]
+    }
+  ]
+}

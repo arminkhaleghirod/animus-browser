@@ -1,0 +1,30 @@
+{
+  "assignment": "lexicon",
+  "batch": 16,
+  "of": 16,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "genetic-memory",
+      "title": "Genetic memory",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ge/genetic-memory.wiki",
+      "source_chars": 8171,
+      "wikipedia": null,
+      "output": "data/entities/concept/genetic-memory.json",
+      "appears_in": []
+    },
+    {
+      "id": "the-grey",
+      "title": "The Grey",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/th/the-grey.wiki",
+      "source_chars": 5506,
+      "wikipedia": null,
+      "output": "data/entities/concept/the-grey.json",
+      "appears_in": []
+    }
+  ]
+}

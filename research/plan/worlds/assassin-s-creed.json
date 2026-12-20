@@ -1,0 +1,115 @@
+{
+  "game": "assassin-s-creed",
+  "title": "Assassin's Creed",
+  "setting": {
+    "start": 1191,
+    "end": 1191,
+    "places": "Holy Land: Jerusalem, Acre and Damascus, with the Assassin fortress of Masyaf in the Levantine mountains"
+  },
+  "characters": [
+    { "title": "Altaïr Ibn-La'Ahad", "tier": "S", "role": "protagonist", "why": "Arrogant Assassin whose 1191 failure and redemption drive the game" },
+    { "title": "Desmond Miles", "tier": "S", "role": "protagonist", "why": "Present-day bartender whose Animus memories frame the story" },
+    { "title": "Al Mualim", "tier": "S", "role": "antagonist", "why": "Assassin Master who betrays both sides to keep the Piece of Eden" },
+    { "title": "Robert de Sablé", "tier": "S", "role": "antagonist", "why": "Templar Grand Master who plots to unite Crusaders and Saracens" },
+
+    { "title": "Malik Al-Sayf", "tier": "A", "role": "major", "why": "Altaïr's fellow Assassin who loses an arm and recovers the artifact" },
+    { "title": "Kadar Al-Sayf", "tier": "A", "role": "supporting", "why": "Malik's brother, killed in the raid on Solomon's Temple" },
+    { "title": "Lucy Stillman", "tier": "A", "role": "supporting", "why": "Undercover Assassin who guides Desmond through the Animus" },
+    { "title": "Warren Vidic", "tier": "A", "role": "antagonist", "why": "Abstergo executive who runs the Animus Project" },
+    { "title": "Alan Rikkin", "tier": "A", "role": "antagonist", "why": "High-ranking Templar who orders Desmond killed" },
+    { "title": "Clay Kaczmarek", "tier": "A", "role": "supporting", "why": "Present-day suspect behind the messages in Desmond's room" },
+    { "title": "Richard I of England", "tier": "A", "role": "supporting", "why": "English king Altaïr fails to persuade to end the war" },
+
+    { "title": "Jabal", "tier": "B", "role": "supporting", "why": "Acre bureau leader who briefs Altaïr on his targets" },
+    { "title": "Maria Thorpe", "tier": "B", "role": "supporting", "why": "Templar who impersonates Robert at Majd Addin's funeral" },
+    { "title": "Rauf", "tier": "B", "role": "supporting", "why": "Masyaf combat instructor who greets Altaïr after Solomon's Temple" },
+    { "title": "Majd Addin", "tier": "B", "role": "supporting", "why": "Saracen regent of Jerusalem and Hunt for the Nine target" },
+    { "title": "Talal", "tier": "B", "role": "supporting", "why": "Jerusalem slaver and Templar, one of the nine targets" },
+    { "title": "Tamir", "tier": "B", "role": "supporting", "why": "Damascus arms dealer and Templar supplier, one of the nine targets" },
+    { "title": "Abu'l Nuqoud", "tier": "B", "role": "supporting", "why": "Damascus merchant king and secret Templar, Hunt target" },
+    { "title": "Jubair al Hakim", "tier": "B", "role": "supporting", "why": "Damascus chief scholar and secret Templar, Hunt target" },
+    { "title": "Garnier de Naplouse", "tier": "B", "role": "supporting", "why": "Acre Hospitalier Grand Master and secret Templar, Hunt target" },
+    { "title": "Sibrand", "tier": "B", "role": "supporting", "why": "Acre Teutonic Grand Master and secret Templar, Hunt target" },
+    { "title": "William of Montferrat", "tier": "B", "role": "supporting", "why": "Acre regent and Templar, one of the nine targets" }
+  ],
+  "locations": [
+    { "title": "Masyaf", "tier": "A", "why": "Assassin fortress where Altaïr trains and confronts Al Mualim" },
+    { "title": "Jerusalem", "tier": "A", "why": "Holy city and one of the three Hunt for the Nine cities" },
+    { "title": "Acre", "tier": "A", "why": "Crusader port city and one of the three Hunt cities" },
+    { "title": "Damascus", "tier": "A", "why": "Syrian city and one of the three Hunt cities" },
+    { "title": "Solomon's Temple", "tier": "A", "why": "Site where Altaïr fails to seize the first Piece of Eden" },
+    { "title": "Animus Project laboratory", "tier": "A", "why": "Abstergo lab where Desmond is held in the present day" },
+    { "title": "Levant", "tier": "A", "why": "The Holy Land region the whole story is set in" },
+
+    { "title": "Assassin bureau", "tier": "B", "why": "City office where Altaïr must win the rafiq's consent" },
+    { "title": "Acre Citadel", "tier": "B", "why": "Fortified Acre stronghold tied to the Crusader command" },
+    { "title": "Acre harbor", "tier": "B", "why": "Port where Sibrand oversees the naval blockade" },
+    { "title": "Souk Al-Silaah", "tier": "B", "why": "Damascus arms market Tamir controls" },
+    { "title": "Merchant King's Palace", "tier": "B", "why": "Abu'l Nuqoud's Damascus palace and Hunt target lair" },
+    { "title": "Madrasah Al-Kallāsah", "tier": "B", "why": "Damascus school where Jubair al Hakim runs his purge" },
+    { "title": "Arsuf", "tier": "B", "why": "Where Robert goes to propose a truce against Masyaf" },
+    { "title": "Temple Mount", "tier": "B", "why": "Jerusalem hill where Solomon's Temple stood" }
+  ],
+  "factions": [
+    { "title": "Assassins", "tier": "A", "why": "Brotherhood whose Creed is the story's moral axis" },
+    { "title": "Knights Templar", "tier": "A", "why": "Order hunting the Pieces of Eden for a New World Order" },
+    { "title": "Levantine Brotherhood of Assassins", "tier": "A", "why": "Regional Assassin branch that Altaïr serves in the Holy Land" },
+    { "title": "Abstergo Industries", "tier": "A", "why": "Present-day Templar front that runs the Animus" },
+    { "title": "Crusaders", "tier": "B", "why": "Western armies of the Third Crusade, allied with Robert's plot" },
+    { "title": "Saracens", "tier": "B", "why": "Muslim forces of Saladin's realm, also infiltrated by the Templars" },
+    { "title": "Eye-Abstergo", "tier": "B", "why": "Abstergo's satellite plan tied to the 2012 ending" },
+    { "title": "Ayyubid dynasty", "tier": "B", "why": "Sultanate ruling Damascus and Jerusalem in 1191" }
+  ],
+  "artifacts": [
+    { "title": "Piece of Eden", "tier": "A", "why": "Relic Altaïr chases; its map marks the other Pieces worldwide" }
+  ],
+  "events": [
+    { "title": "Third Crusade", "tier": "A", "why": "The 1191 war for the Holy Land that frames every memory" },
+    { "title": "Hunt for the Nine", "tier": "A", "why": "Altaïr's nine assassinations across three cities" },
+    { "title": "Animus Project", "tier": "A", "why": "Abstergo's ancestral-memory experiment that traps Desmond" },
+    { "title": "Defense of Masyaf", "tier": "A", "why": "Templar retaliation against the Assassin fortress" },
+    { "title": "Retaking of Masyaf", "tier": "B", "why": "Altaïr's confrontation with Al Mualim inside Masyaf" },
+    { "title": "Second Disaster", "tier": "B", "why": "The 21 December 2012 date the wall messages warn of" }
+  ],
+  "concepts": [
+    { "title": "Bleeding Effect", "tier": "A", "why": "Altaïr's memories leaking into Desmond's present-day life" },
+    { "title": "Human", "tier": "A", "why": "Al Mualim's and the Templars' plan to brainwash humanity into peace" },
+    { "title": "Cryptic Messages", "tier": "A", "why": "End-of-world messages painted in Desmond's room" },
+    { "title": "Rafiq", "tier": "B", "why": "Brotherhood agent in each city who approves assassinations" },
+    { "title": "Novice", "tier": "B", "why": "Altaïr's demoted rank after the Solomon's Temple failure" }
+  ],
+  "modern_day": {
+    "extent": "brief",
+    "playable": true,
+    "lead": "Desmond Miles",
+    "characters": ["Desmond Miles", "Lucy Stillman", "Warren Vidic", "Alan Rikkin", "Clay Kaczmarek"],
+    "note": "The present-day story runs through Abstergo lab scenes and Desmond's room, where he uses Eagle Vision to read the wall messages. Lucy is an undercover Assassin, and the game ends with Desmond puzzling over the messages' 21 December 2012 date."
+  },
+  "expansions": [],
+  "threads": [
+    {
+      "idea": "Altaïr's story continues in the DS prequel Altaïr's Chronicles and the PSP spin-off Bloodlines, which resumes his tale a month after this game.",
+      "titles": ["Altaïr Ibn-La'Ahad", "Assassin's Creed: Altaïr's Chronicles", "Assassin's Creed: Bloodlines", "Maria Thorpe"]
+    },
+    {
+      "idea": "Ezio's Masyaf keys open Altaïr's library in Revelations, showing memories from before and after this game.",
+      "titles": ["Assassin's Creed: Revelations", "Ezio Auditore da Firenze", "Altaïr Ibn-La'Ahad", "Library of Altaïr Ibn-La'Ahad", "Masyaf Key"]
+    },
+    {
+      "idea": "Desmond's Animus sessions continue in Assassin's Creed II with a new set of ancestral memories.",
+      "titles": ["Assassin's Creed II", "Desmond Miles", "Ezio Auditore da Firenze"]
+    },
+    {
+      "idea": "Desmond's full synchronization in Assassin's Creed III unlocks Altaïr's outfit, tying his Animus journey to a later hero.",
+      "titles": ["Assassin's Creed III", "Desmond Miles", "Altaïr Ibn-La'Ahad"]
+    },
+    {
+      "idea": "The Piece of Eden carries across the series as the Apple of Eden artifact, with the sequel-era Apple of Eden 2.",
+      "titles": ["Piece of Eden", "Apple of Eden 2"]
+    },
+    {
+      "idea": "The Animus Project and Abstergo's satellite plan set up the present-day conflict that Assassin's Creed II picks up with Desmond's new memories.",
+      "titles": ["Animus Project", "Abstergo Industries", "Eye-Abstergo", "Assassin's Creed II"]
+    }
+  ]
+}

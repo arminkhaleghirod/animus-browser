@@ -1,0 +1,106 @@
+{
+  "id": "siwa-vault",
+  "type": "location",
+  "wiki_title": "Siwa Vault",
+  "name": "Siwa Vault",
+  "tagline": "Isu complex beneath the Temple of Amun in the Egyptian oasis of Siwa",
+  "summary": "The Siwa Vault is an Isu complex under the Temple of Amun in Siwa, Egypt. It opens with a Staff of Eden and an Apple of Eden together. Inside is a holographic map of the world that marks other locations, presumably more Isu vaults.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -49,
+    "end": -47,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "kind": "vault",
+    "parent": "Siwa",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "The vault and its map",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The vault lies below the [[Temple of Amun]] in [[Siwa]], [[Egypt]]. Its door answers to a [[Staves of Eden|Staff of Eden]] used together with an [[Apple of Eden 2|Apple of Eden]]. Past the door, stairs lead down to a chamber holding a holographic [[Isu map|map]] of the [[Earth|world]]. Points on the map label other locations, presumably more [[Temple (Isu)|Isu vaults]].\n\nIn 49 BCE the [[Order of the Ancients]] tried to open it. They abducted the [[Medjay]] [[Bayek]] and his son [[Khemu]], expecting a Medjay to know the secrets of Siwa. Bayek had never heard of the temple. ||The struggle that followed ended with Khemu's death in front of the vault door.||\n\nTwo years later, in 47 BCE, [[Flavius Metellus]] and [[Lucius Septimius]] opened it with [[Scepter of Alexander the Great|Alexander the Great's Staff of Eden]] and the Apple they had taken from [[Apollodorus]]. Opening the door disturbed every inhabitant of Siwa. ||[[Hepzefa]] tried to stop the two Romans and was killed by Septimius. They carried his body into the vault and cut out his heart as a message for Bayek.|| After reading the map, Flavius and Septimius left. Bayek and [[Amunet|Aya]] followed them in, studied the map and ||found Hepzefa's body||.",
+      "certainty": "canon"
+    }
+  ],
+  "moments": [
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "The Order of the Ancients abducts Bayek and his son Khemu, hoping to learn how to open the vault. ||Khemu dies in front of the vault door.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek",
+        "Khemu",
+        "Order of the Ancients"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Flavius Metellus and Lucius Septimius open the vault with the Staff of Eden and the Apple of Eden taken from Apollodorus. ||Septimius kills Hepzefa, and the Romans leave his body inside.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Flavius Metellus",
+        "Lucius Septimius",
+        "Apollodorus",
+        "Hepzefa"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Bayek and Aya enter the vault after the Romans have gone and view the map.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek",
+        "Amunet"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Temple of Amun",
+      "kind": "located-in",
+      "label": "temple above",
+      "note": "The vault lies beneath it."
+    },
+    {
+      "to": "Siwa",
+      "kind": "located-in",
+      "label": "oasis"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Vault under the Temple of Amun holding the Isu map."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Siwa Vault",
+      "url": "https://assassinscreed.fandom.com/wiki/Siwa_Vault",
+      "site": "acwiki"
+    }
+  ]
+}

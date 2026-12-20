@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 2,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "spear-of-leonidas",
+      "title": "Spear of Leonidas",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sp/spear-of-leonidas.wiki",
+      "source_chars": 18813,
+      "wikipedia": null,
+      "output": "data/entities/artifact/spear-of-leonidas.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Leonidas' spear that holds Kassandra's Animus DNA"
+        }
+      ]
+    },
+    {
+      "id": "memory-seals",
+      "title": "Memory Seals",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/me/memory-seals.wiki",
+      "source_chars": 16207,
+      "wikipedia": null,
+      "output": "data/entities/artifact/memory-seals.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Isu relics that activate for Basim and hold Loki's memories."
+        }
+      ]
+    },
+    {
+      "id": "yggdrasil",
+      "title": "Yggdrasil",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/yg/yggdrasil.wiki",
+      "source_chars": 13409,
+      "wikipedia": null,
+      "output": "data/entities/artifact/yggdrasil.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Isu supercomputer in Norway whose anomalies threaten the Earth."
+        }
+      ]
+    },
+    {
+      "id": "masyaf-key",
+      "title": "Masyaf Key",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/masyaf-key.wiki",
+      "source_chars": 10491,
+      "wikipedia": null,
+      "output": "data/entities/artifact/masyaf-key.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Five keys that unlock the Masyaf library"
+        }
+      ]
+    }
+  ]
+}

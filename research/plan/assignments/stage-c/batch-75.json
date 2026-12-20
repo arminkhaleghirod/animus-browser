@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 75,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "world-war-ii",
+      "title": "World War II",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/wo/world-war-ii.wiki",
+      "source_chars": 9201,
+      "wikipedia": null,
+      "output": "data/entities/event/world-war-ii.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "A time-anomaly sweep through Paris during the Second World War."
+        }
+      ]
+    },
+    {
+      "id": "siege-of-alexandria",
+      "title": "Siege of Alexandria",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/si/siege-of-alexandria.wiki",
+      "source_chars": 8322,
+      "wikipedia": null,
+      "output": "data/entities/event/siege-of-alexandria.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Ptolemy's army besieges Cleopatra and Caesar in Alexandria."
+        }
+      ]
+    },
+    {
+      "id": "battle-of-bunker-hill",
+      "title": "Battle of Bunker Hill",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ba/battle-of-bunker-hill.wiki",
+      "source_chars": 7722,
+      "wikipedia": null,
+      "output": "data/entities/event/battle-of-bunker-hill.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Battle where Connor targets Pitcairn"
+        }
+      ]
+    },
+    {
+      "id": "women-s-march-on-versailles",
+      "title": "Women's March on Versailles",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/wo/women-s-march-on-versailles.wiki",
+      "source_chars": 7414,
+      "wikipedia": null,
+      "output": "data/entities/event/women-s-march-on-versailles.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Parisian women march on the palace during the Revolution."
+        }
+      ]
+    }
+  ]
+}

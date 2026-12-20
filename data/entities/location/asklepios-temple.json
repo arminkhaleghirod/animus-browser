@@ -1,0 +1,61 @@
+{
+  "id": "asklepios-temple",
+  "type": "location",
+  "wiki_title": "Asklepios Temple",
+  "name": "Asklepios Temple",
+  "tagline": "Small hilltop shrine to the healing god above Astypalia City on Kos",
+  "summary": "The Asklepios Temple was a small temple to the healing god Asklepios, built on a hill in Astypalia City on the Greek island of Kos. It looked down over the Hippokratic School of Medicine and the city.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "temple",
+    "parent": "Astypalia City",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The temple on the hill",
+      "body": "The temple was dedicated to [[Asklepios]], the god of healing. It was small, and stood on a hill in [[Astypalia City]], on the Greek island of [[Kos]]. From there it overlooked both the city and the [[Hippokratic School of Medicine]].\n\nDuring the [[Peloponnesian War]] the [[Sparta]]n [[Mercenary|misthios]] [[Kassandra]] visited the temple, which is marked in the game as a viewpoint.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "heading": "The search for Myrrine",
+      "body": "The wiki's account of [[Assassin's Creed: Odyssey]] sends Kassandra to a temple of Asklepios in [[Argolis]] on the trail of her mother [[Myrrine]]. [[Hippokrates]] points her there, and she helps the priests with their troubles until they name the elder priest [[Mydon]], who had cut out his own tongue. ||Mydon had met Myrrine when she brought her infant son [[Alexios]] to the temple after his fall from Mount Taygetos. The priestess [[Chrysis]] made Myrrine believe the child was dead and took him for the Cult, and confronting her ends in Chrysis' death.|| The wiki's page for the temple itself places it on Kos, while the quest text places it in Argolis, and the sources do not reconcile the two.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "certainty": "disputed"
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Astypalia City",
+      "kind": "located-in",
+      "label": "city",
+      "note": "The temple stands on a small hill within the city."
+    },
+    {
+      "to": "Kos",
+      "kind": "located-in",
+      "label": "island"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "Kassandra visits the temple on Kos during the Peloponnesian War."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Asklepios Temple",
+      "url": "https://assassinscreed.fandom.com/wiki/Asklepios_Temple",
+      "site": "acwiki"
+    }
+  ]
+}

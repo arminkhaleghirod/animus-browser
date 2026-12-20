@@ -1,0 +1,86 @@
+{
+  "assignment": "wave1b",
+  "batch": 107,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "reign-of-terror",
+      "title": "Reign of Terror",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/re/reign-of-terror.wiki",
+      "source_chars": 13178,
+      "wikipedia": null,
+      "output": "data/entities/event/reign-of-terror.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Robespierre's regime that Arno works to bring down."
+        }
+      ]
+    },
+    {
+      "id": "zanj-rebellion",
+      "title": "Zanj Rebellion",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/za/zanj-rebellion.wiki",
+      "source_chars": 12174,
+      "wikipedia": null,
+      "output": "data/entities/event/zanj-rebellion.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "The uprising Basim joins in Sharqiyah and Baghdad."
+        }
+      ]
+    },
+    {
+      "id": "second-disaster",
+      "title": "Second Disaster",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/se/second-disaster.wiki",
+      "source_chars": 11967,
+      "wikipedia": null,
+      "output": "data/entities/event/second-disaster.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "The 21 December 2012 date the wall messages warn of"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "The cosmic catastrophe Minerva warns of; the story's endgame threat."
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Predicted 2012 solar cataclysm the Temple must avert"
+        }
+      ]
+    },
+    {
+      "id": "honno-ji-incident",
+      "title": "Honnō-ji incident",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ho/honno-ji-incident.wiki",
+      "source_chars": 11851,
+      "wikipedia": null,
+      "output": "data/entities/event/honno-ji-incident.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Mitsuhide's attack that kills Nobunaga in 1582."
+        }
+      ]
+    }
+  ]
+}

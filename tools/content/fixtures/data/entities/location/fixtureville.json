@@ -1,0 +1,38 @@
+{
+  "id": "fixtureville",
+  "type": "location",
+  "wiki_title": "Fixtureville",
+  "name": "Fixtureville",
+  "tagline": "Invented river city of the Fixture Republic",
+  "summary": "Fixtureville is an invented city on the Fixture river. It is the seat of the [[Order of Stubs]].",
+  "canon": "canon",
+  "tier": "A",
+  "facts": {
+    "kind": "city",
+    "real_world": false,
+    "status": "ruined by 400 CE"
+  },
+  "sections": [
+    {
+      "heading": "Layout",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "body": "The city has three districts and one bridge. The Order meets in the lower district."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Fixture's Creed",
+      "role": "main-setting",
+      "note": "Most of the plot happens here."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

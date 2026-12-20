@@ -1,0 +1,32 @@
+{
+  "id": "tour-fixture-isu-prologue",
+  "title": "Before the river",
+  "media": "Fixture's Creed",
+  "kind": "isu",
+  "period_label": "Deep past",
+  "years": {
+    "start": -75000,
+    "end": -70000
+  },
+  "released": "2009-11-17",
+  "protagonists": [],
+  "synopsis": "An invented prehistory chapter.",
+  "sections": [
+    {
+      "title": "Old light",
+      "date_label": "Deep past",
+      "year": -75000,
+      "places": [],
+      "featured": [],
+      "brief": "A very old light.",
+      "body": "An old light burns over the river."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

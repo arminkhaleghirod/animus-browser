@@ -1,0 +1,86 @@
+{
+  "assignment": "wave1b",
+  "batch": 129,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "grand-temple",
+      "title": "Grand Temple",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gr/grand-temple.wiki",
+      "source_chars": 23198,
+      "wikipedia": null,
+      "output": "data/entities/location/grand-temple.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Isu temple in New York revealed through the Synch Nexus"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Isu structure where the modern timeline culminates"
+        }
+      ]
+    },
+    {
+      "id": "tomiko-s-homestead",
+      "title": "Tomiko's Homestead",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/to/tomiko-s-homestead.wiki",
+      "source_chars": 21900,
+      "wikipedia": null,
+      "output": "data/entities/location/tomiko-s-homestead.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Hidden valley base that becomes the Brotherhood's hideout."
+        }
+      ]
+    },
+    {
+      "id": "davenport-homestead",
+      "title": "Davenport Homestead",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/da/davenport-homestead.wiki",
+      "source_chars": 20504,
+      "wikipedia": null,
+      "output": "data/entities/location/davenport-homestead.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Achilles's manor where Connor trains and returns"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Colonial Assassin base where Shay's flight begins."
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "title": "Japan",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ja/japan.wiki",
+      "source_chars": 19252,
+      "wikipedia": null,
+      "output": "data/entities/location/japan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "The whole story unfolds across feudal Japan."
+        }
+      ]
+    }
+  ]
+}

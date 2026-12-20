@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "batch": 2,
+  "of": 13,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-origins/02.md",
+  "pages": [
+    {
+      "title": "Egypt's Medjay",
+      "slug": "egypt-s-medjay",
+      "path": "research/cache/acwiki/text/eg/egypt-s-medjay.wiki",
+      "date": "48 BCE",
+      "location": "Alexandria, Ptolemaic KingdomKanopos Nome, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 14978
+    },
+    {
+      "title": "The Scarab's Sting",
+      "slug": "the-scarab-s-sting",
+      "path": "research/cache/acwiki/text/th/the-scarab-s-sting.wiki",
+      "date": "48 BCE",
+      "location": "Sais, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 14034
+    },
+    {
+      "title": "The Scarab's Lies",
+      "slug": "the-scarab-s-lies",
+      "path": "research/cache/acwiki/text/th/the-scarab-s-lies.wiki",
+      "date": "48 BCE",
+      "location": "Letopolis, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 18723
+    },
+    {
+      "title": "Pompeius Magnus",
+      "slug": "pompeius-magnus",
+      "path": "research/cache/acwiki/text/po/pompeius-magnus.wiki",
+      "date": "48 BCE",
+      "location": "Aegean Sea",
+      "source": "Aya",
+      "length": 9655
+    }
+  ]
+}

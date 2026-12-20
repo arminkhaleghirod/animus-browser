@@ -1,0 +1,146 @@
+{
+  "id": "amun-deity",
+  "type": "concept",
+  "wiki_title": "Amun (deity)",
+  "name": "Amun",
+  "aliases": [
+    "Amun-Ra",
+    "The Hidden One"
+  ],
+  "tagline": "Egyptian king of the gods, patron of Thebes and honoured in a temple at Siwa",
+  "summary": "Amun, whose name means the Hidden One, was a major god of Egypt and the patron of Thebes. He had a temple and an oracle at Siwa, and later became fused with the sun god Ra as Amun-Ra.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The god and his forms",
+      "body": "Amun was a major deity of the [[Egyptian mythology|Egyptian pantheon]] and king of the gods of [[Egypt]]. His name means the Hidden One. *Assassin's Creed: Origins* describes him as a defender of the poor and downtrodden and an upholder of justice, split into two forms: [[Amunet (deity)|Amunet]], goddess of invisibility, and the master of the wind. He was often shown as a [[Goat|ram]]. In time he fused with the sun god [[Ra]] to become Amun-Ra.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "heading": "Siwa and Thebes",
+      "body": "A [[Temple of Amun|temple]] to Amun stood in [[Siwa]] and housed the office of the [[Oracle of Amun]]. In 48 BCE that office was held by [[Medunamun]].\n\nAmun was also the patron god of [[Thebes]]. With his consort [[Mut]] and their son [[Khonsu]] he formed the Theban Triad. The temple complex of [[Karnak]] was dedicated to him as Lord of Thebes, and its traditional ruler was the High Priestess known as the [[God's Wife of Amun]].",
+      "media": [
+        "Assassin's Creed: Origins",
+        "The Curse of the Pharaohs"
+      ]
+    },
+    {
+      "heading": "An alias among the Hidden Ones",
+      "body": "||@Assassin's Creed: Origins: After he founded the [[Assassins|Hidden Ones]] in 46 BCE, the former [[Medjay]] Bayek of Siwa took Amun as an alias.|| He sometimes used it to sign letters to his fellow Hidden Ones, one of which can be read in *The Hidden Ones*.",
+      "media": [
+        "Assassin's Creed: Origins",
+        "The Hidden Ones (DLC)"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Medunamun holds the office of Oracle of Amun at the god's temple in Siwa.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Medunamun",
+        "Oracle of Amun"
+      ]
+    },
+    {
+      "year": -46,
+      "label": "46 BCE",
+      "text": "After founding the Hidden Ones, Bayek of Siwa adopts the alias Amun and uses it to sign letters to other Hidden Ones.",
+      "media": [
+        "Assassin's Creed: Origins",
+        "The Hidden Ones (DLC)"
+      ],
+      "refs": [
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Mut",
+      "kind": "spouse-of",
+      "label": "consort"
+    },
+    {
+      "to": "Khonsu",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Siwa",
+      "kind": "based-in",
+      "label": "temple and oracle"
+    },
+    {
+      "to": "Thebes",
+      "kind": "based-in",
+      "label": "patron city"
+    },
+    {
+      "to": "Medunamun",
+      "kind": "served-by",
+      "label": "Oracle of Amun in 48 BCE"
+    },
+    {
+      "to": "Bayek",
+      "kind": "alias-of",
+      "label": "alias adopted in 46 BCE",
+      "note": "Bayek signed letters to the Hidden Ones as Amun.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "mentioned",
+      "note": "His temple at Siwa holds the oracle, and Thebes and Karnak are dedicated to him."
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "mentioned",
+      "note": "Bayek uses Amun as an alias in his letters."
+    },
+    {
+      "media": "The Curse of the Pharaohs",
+      "role": "cameo",
+      "note": "A statue only."
+    },
+    {
+      "media": "Discovery Tour: Ancient Egypt",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Greeks equated Amun with their own god Zeus through syncretism, and in the Hellenistic era the two merged as the god Zeus Ammon.",
+      "kind": "history"
+    },
+    {
+      "text": "One of the Isu messengers in *Origins* is named Amun Amunet messenger, found in the entry titled The Empirical Truth.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Amun (deity)",
+      "url": "https://assassinscreed.fandom.com/wiki/Amun_(deity)",
+      "site": "acwiki"
+    }
+  ]
+}

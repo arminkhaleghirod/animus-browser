@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-a",
+  "batch": 40,
+  "of": 46,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-shadows",
+      "title": "Assassin's Creed: Shadows",
+      "type": "media",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-shadows.wiki",
+      "source_chars": 71844,
+      "wikipedia": "research/cache/wikipedia/text/as/assassin-s-creed-shadows.wiki",
+      "output": "data/entities/media/assassin-s-creed-shadows.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "the release itself"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 105,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "crawley",
+      "title": "Crawley",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/cr/crawley.wiki",
+      "source_chars": 3518,
+      "wikipedia": null,
+      "output": "data/entities/location/crawley.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Assassin Council seat that refuses to aid the twins"
+        }
+      ]
+    },
+    {
+      "id": "bad-weather",
+      "title": "Bad Weather",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ba/bad-weather.wiki",
+      "source_chars": 3452,
+      "wikipedia": null,
+      "output": "data/entities/location/bad-weather.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "New York bar where Desmond worked before capture"
+        }
+      ]
+    },
+    {
+      "id": "yerebatan-cistern",
+      "title": "Yerebatan Cistern",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ye/yerebatan-cistern.wiki",
+      "source_chars": 3429,
+      "wikipedia": null,
+      "output": "data/entities/location/yerebatan-cistern.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Hiding place of the first Masyaf key"
+        }
+      ]
+    },
+    {
+      "id": "galata-tower",
+      "title": "Galata Tower",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ga/galata-tower.wiki",
+      "source_chars": 3428,
+      "wikipedia": null,
+      "output": "data/entities/location/galata-tower.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Site of Ezio's confrontation with Ahmet"
+        }
+      ]
+    }
+  ]
+}

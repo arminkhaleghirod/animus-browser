@@ -1,0 +1,42 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 7,
+  "of": 14,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "lorenzo-de-medici",
+      "title": "Lorenzo de' Medici",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/lo/lorenzo-de-medici.wiki",
+      "source_chars": 13012,
+      "wikipedia": null,
+      "output": "data/entities/character/lorenzo-de-medici.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Florentine ruler whose court Ezio's rivals court"
+        }
+      ]
+    },
+    {
+      "id": "uberto-alberti",
+      "title": "Uberto Alberti",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ub/uberto-alberti.wiki",
+      "source_chars": 11555,
+      "wikipedia": null,
+      "output": "data/entities/character/uberto-alberti.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "antagonist",
+          "note": "Trusted friend who betrays the Auditore family"
+        }
+      ]
+    }
+  ]
+}

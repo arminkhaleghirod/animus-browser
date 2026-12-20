@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 28,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "leon-191827",
+      "title": "Léon",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/le/leon-191827.wiki",
+      "source_chars": 8784,
+      "wikipedia": null,
+      "output": "data/entities/character/leon-191827.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Child thief in Dead Kings who holds the stolen manuscript."
+        }
+      ]
+    },
+    {
+      "id": "jacopo-de-pazzi",
+      "title": "Jacopo de' Pazzi",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/jacopo-de-pazzi.wiki",
+      "source_chars": 8776,
+      "wikipedia": null,
+      "output": "data/entities/character/jacopo-de-pazzi.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "antagonist",
+          "note": "Pazzi family member Ezio hunts in Florence"
+        }
+      ]
+    },
+    {
+      "id": "charles-darwin",
+      "title": "Charles Darwin",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ch/charles-darwin.wiki",
+      "source_chars": 8575,
+      "wikipedia": null,
+      "output": "data/entities/character/charles-darwin.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Scientist helping Jacob destroy the syrup distillery"
+        }
+      ]
+    }
+  ]
+}

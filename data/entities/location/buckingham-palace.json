@@ -1,0 +1,196 @@
+{
+  "id": "buckingham-palace",
+  "type": "location",
+  "wiki_title": "Buckingham Palace",
+  "name": "Buckingham Palace",
+  "aliases": [
+    "Buckingham House"
+  ],
+  "tagline": "London residence and principal workplace of the British monarch",
+  "summary": "Buckingham Palace is the London residence and principal workplace of the monarch of the United Kingdom, in the City of Westminster. In *Assassin's Creed: Syndicate* it is the site of the Queen's ball in 1868 and of a vault beneath the palace holding a Shroud of Eden.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1703,
+    "end": 2015,
+    "label": "Georgian and Victorian Britain, and the present day"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "London",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "From private house to royal palace",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The building began as Buckingham House in 1703, a private residence of [[John Sheffield, 1st Duke of Buckingham and Normanby|John Sheffield]], Duke of Buckingham, designed by William Winde. King [[George III of the United Kingdom|George III]] bought it in 1761 for his wife, Queen [[Charlotte of Mecklenburg-Strelitz]]. After George's death in 1820, his son [[George IV of the United Kingdom|George IV]] decided to turn the house into a palace and in 1826 hired the Welsh architect [[John Nash]], who doubled its size and added a marble arch in the courtyard. The work went £500,000 over budget, and George IV dismissed Nash in 1829. He died the next year, and his brother and successor [[William IV of the United Kingdom|William IV]] finished the palace in 1830 but never lived there. Queen [[Victoria]] was the first monarch to reside in it.\n\nThe palace has 775 rooms. One of them, the White Drawing Room, was designed by Nash and has served from the start as a reception room for the royal family's guests."
+    },
+    {
+      "heading": "The Queen's ball and the vault below",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In late 1868 Queen Victoria held a state ball in the palace gardens. [[Crawford Starrick]], Grand Master of the [[British Rite of the Templar Order|British Templars]], planned to take a [[Shroud of Eden 2|Shroud of Eden]] from a [[Buckingham Palace vault|vault]] beneath the palace and use it to kill the heads of state and church present, so as to \"begin anew\". The twin [[British Brotherhood of Assassins|British Assassins]] [[Evie Frye|Evie]] and [[Jacob Frye]] infiltrated the party to assassinate him. ||@Assassin's Creed: Syndicate: After a long fight, in which the Shroud had given Starrick augmented healing, the twins killed him and returned the artifact to its resting place.|| The vault stayed undisturbed for almost 150 years.\n\nAnother incident came in 1868. The criminal [[Henry Raymond]] posed as a murdered guard to watch the Queen open her safe and stole the Scepter of the Dove from it. He left clues that suggested a bombing to mislead the twins, but they found the truth, and ||@The Dreadful Crimes: killed him on the palace roof||. On another occasion, Templars of the British Indian Company tried to kill Maharaja [[Duleep Singh]] at a garden party at the palace. Evie and Jacob were there, killed the would-be assassin, and learned his allegiance from a [[Templar ring]] in his pocket."
+    },
+    {
+      "heading": "The vault in 2015",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 2015 the Assassins [[Shaun Hastings]] and [[Rebecca Crane]] went to the vault to recover the Shroud, having learned where it lay. The [[Master Templar]] [[Juhani Otso Berg]], [[Sigma Team]] operative [[Violet da Costa]] and [[Inner Sanctum of the Templar Order|Inner Sanctum]] member [[Isabelle Ardant]] caught and overwhelmed them. The Assassin [[Galina Voronina]] attacked the Templars under cover of a [[Smoke screen bomb|smoke bomb]], which let Rebecca, who was injured, and Shaun escape. ||@Assassin's Creed: Syndicate: In the fight Violet got away with the Shroud and Isabelle was killed.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1703,
+      "label": "1703",
+      "text": "The house is built as Buckingham House, a private residence for John Sheffield, Duke of Buckingham.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1761,
+      "label": "1761",
+      "text": "George III buys the house for his wife, Queen Charlotte.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "George III of the United Kingdom",
+        "Charlotte of Mecklenburg-Strelitz"
+      ]
+    },
+    {
+      "year": 1826,
+      "label": "1826",
+      "text": "George IV hires John Nash to convert the house into a palace.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "George IV of the United Kingdom",
+        "John Nash"
+      ]
+    },
+    {
+      "year": 1829,
+      "label": "1829",
+      "text": "George IV dismisses Nash after the redesign runs £500,000 over budget.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "John Nash"
+      ]
+    },
+    {
+      "year": 1830,
+      "label": "1830",
+      "text": "William IV completes the palace months after George IV's death.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "William IV of the United Kingdom"
+      ]
+    },
+    {
+      "year": 1868,
+      "circa": true,
+      "label": "Late 1868",
+      "text": "Starrick tries to take the Shroud of Eden from the vault during the Queen's state ball, and the Frye twins stop him.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Crawford Starrick",
+        "Evie Frye",
+        "Jacob Frye"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Henry Raymond steals the Scepter of the Dove from the Queen's safe.",
+      "media": [
+        "The Dreadful Crimes"
+      ],
+      "refs": [
+        "Henry Raymond"
+      ]
+    },
+    {
+      "year": 2015,
+      "label": "2015",
+      "text": "Shaun Hastings and Rebecca Crane try to recover the Shroud from the vault and are rescued by Galina Voronina.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Shaun Hastings",
+        "Rebecca Crane",
+        "Galina Voronina"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city",
+      "note": "It stands in the City of Westminster."
+    },
+    {
+      "to": "Westminster",
+      "kind": "located-in",
+      "label": "district"
+    },
+    {
+      "to": "John Nash",
+      "kind": "created-by",
+      "label": "architect",
+      "note": "He rebuilt Buckingham House into a palace from 1826."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Site of the Queen's ball, Starrick's attempt on the Shroud and, in 2015, the vault raid."
+    },
+    {
+      "media": "The Dreadful Crimes",
+      "role": "setting",
+      "note": "Henry Raymond robs the Queen's safe."
+    },
+    {
+      "media": "The Last Maharaja",
+      "role": "setting",
+      "note": "The twins foil an attempt on Duleep Singh at a garden party."
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "setting"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Buckingham Palace",
+      "url": "https://assassinscreed.fandom.com/wiki/Buckingham_Palace",
+      "site": "acwiki"
+    }
+  ]
+}

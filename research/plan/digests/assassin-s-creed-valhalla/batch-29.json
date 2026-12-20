@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 29,
+  "of": 93,
+  "group": "chain 2 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/29.md",
+  "pages": [
+    {
+      "title": "Honor and Enemies",
+      "slug": "honor-and-enemies",
+      "path": "research/cache/acwiki/text/ho/honor-and-enemies.wiki",
+      "date": "886",
+      "location": "Paris, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 25644
+    },
+    {
+      "title": "Fire From Heaven",
+      "slug": "fire-from-heaven",
+      "path": "research/cache/acwiki/text/fi/fire-from-heaven.wiki",
+      "date": "886",
+      "location": "Paris, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 9817
+    },
+    {
+      "title": "Dark Before Dawn",
+      "slug": "dark-before-dawn",
+      "path": "research/cache/acwiki/text/da/dark-before-dawn.wiki",
+      "date": "c. 886",
+      "location": "Paris, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 10274
+    }
+  ]
+}

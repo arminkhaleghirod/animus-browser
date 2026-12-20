@@ -1,0 +1,293 @@
+{
+  "id": "piri-reis",
+  "type": "character",
+  "wiki_title": "Piri Reis",
+  "name": "Piri Reis",
+  "aliases": [
+    "Haci Ahmed Muhiddin Piri"
+  ],
+  "tagline": "Ottoman admiral and cartographer who secretly supplied the Assassins with bombs",
+  "summary": "Piri Reis, born Haci Ahmed Muhiddin Piri, was an Ottoman navigator and mapmaker with a studio in the Grand Bazaar of Constantinople. He was also a Master Assassin of the Ottoman Brotherhood, working as its scholar and bomb-maker. He befriended the Ottoman Assassin leader Yusuf Tazim and, in 1511, Ezio Auditore.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1467,
+    "end": 1553,
+    "label": "Ottoman Empire"
+  },
+  "facts": {
+    "born": {
+      "year": 1467,
+      "circa": true,
+      "label": "c. 1467",
+      "place": "Gallipoli"
+    },
+    "died": {
+      "year": 1553,
+      "label": "1553",
+      "place": "Egypt"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Ottoman",
+    "occupations": [
+      "admiral",
+      "cartographer",
+      "navigator",
+      "privateer",
+      "bomb-maker",
+      "Master Assassin"
+    ],
+    "affiliations": [
+      {
+        "group": "Ottoman Navy"
+      },
+      {
+        "group": "Ottoman Brotherhood of Assassins",
+        "role": "Master Assassin, scholar and technician",
+        "from": 1506
+      }
+    ],
+    "historical": true,
+    "voice": "Alex Ivanovici",
+    "first_appearance": "Assassin's Creed: Revelations"
+  },
+  "sections": [
+    {
+      "heading": "Privateer and cartographer",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "Piri was born in Gallipoli and went to sea young. In his early teens he sailed as a [[Privateers|privateer]] with his uncle [[Kemal Reis]], on several expeditions around the [[Mediterranean Sea|Mediterranean]] of questionable legality. By his twenties the two had moved into the fleet of Sultan [[Bayezid II]], and Piri fought as a navigator in the [[Ottoman–Venetian War]] from 1499 to 1503, where he lost many friends.\n\nIn 1503 he took leave from the navy and settled in [[Constantinople]]. He opened a small [[Piri Reis' shop|studio]] in the [[Grand Bazaar]] and began to study cartography. That same year Italian Assassins sent from [[Rome]] by [[Ezio Auditore da Firenze]] broke into the shop to steal his maps of the New World, so that the Assassins could match Templar expansion there."
+    },
+    {
+      "heading": "Master Assassin of the Ottoman Brotherhood",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed II: Discovery"
+      ],
+      "body": "Despite that break-in, Piri joined the [[Ottoman Brotherhood of Assassins]] in 1506 as a scholar and technician, and later became a [[Master Assassin]]. Years of travel had made him impatient with the borders dividing nations, and the Creed appealed to him as the purest intellectual freedom. He took no part in killing missions. His own work was technical: he designed bomb variants and casings for the Assassins and sold them at his workshop, but only to buyers ready to learn how to use them. He was a close friend of [[Yusuf Tazim]].\n\nIn 1511 Yusuf sent Ezio to him for directions to the trading post of [[Niccolò Polo|Niccolò]] and [[Maffeo Polo]]. Piri gave them, then showed Ezio his bombs and offered to teach him. As the Assassins took cities and ran contracts around the Mediterranean, Piri asked them to help him survey the region and put the special ingredients they sent him on sale.\n\nWhen Ezio found firearms being delivered to the [[Byzantine Templars|Byzantine Templar]] army, he told Prince [[Suleiman I]], who ordered Piri to take him to [[Derinkuyu]]. The [[Janissaries]] raised the [[Great Chain]] across the [[Golden Horn]] to stop ships leaving. Ezio blew it apart with a strong bomb and set the Ottoman fleet burning with Greek fire, and Piri sailed. In [[Cappadocia]] in 1512 he waited aboard while Ezio went after the last [[Masyaf Keys|Masyaf Key]] and the Templar heir [[Manuel Palaiologos]], ||@Assassin's Creed: Revelations: whom Ezio killed||, then steered back to Constantinople."
+    },
+    {
+      "heading": "The famous map",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed II: Discovery"
+      ],
+      "body": "By 1513 Piri had drawn what became his most famous map, one of the earliest accurate depictions of the eastern shore of [[South America]]. He had become a legend in the Ottoman Navy by the age of 80 and was formally given the title Reis, Admiral, though Yusuf had called him by it forty years earlier. An atlas that [[Christoffa Corombo]] used on his Atlantic voyages held one of Piri's maps, which Ezio took back from the Templars. ||@Assassin's Creed: Revelations: Piri died in Egypt in 1553.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1467,
+      "circa": true,
+      "label": "c. 1467",
+      "text": "Piri is born in Gallipoli in the Ottoman Empire.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Gallipoli"
+    },
+    {
+      "year": 1499,
+      "label": "1499 to 1503",
+      "text": "As a navigator in Bayezid II's navy, Piri fights in the Ottoman-Venetian War.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Ottoman–Venetian War",
+        "Bayezid II"
+      ]
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Piri leaves the navy and sets up a map studio in the Grand Bazaar of Constantinople.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Grand Bazaar"
+      ]
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Italian Assassins sent by Ezio infiltrate Piri's shop to steal his maps of the New World.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1506,
+      "label": "1506",
+      "text": "Piri joins the Ottoman Brotherhood of Assassins as a scholar and technician.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Ottoman Brotherhood of Assassins"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Piri meets Ezio in Constantinople and points him to the Polo trading post.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Yusuf Tazim"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "c. 1511",
+      "text": "On Suleiman's orders Piri sails Ezio out of Constantinople after the Great Chain is destroyed.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Golden Horn",
+      "refs": [
+        "Great Chain",
+        "Suleiman I"
+      ],
+      "circa": true
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Piri waits aboard his ship at Cappadocia while Ezio goes into the Derinkuyu complex, then sails back to Constantinople.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Cappadocia",
+      "refs": [
+        "Derinkuyu"
+      ]
+    },
+    {
+      "year": 1513,
+      "label": "1513",
+      "text": "Piri produces his most famous map.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 1553,
+      "label": "1553",
+      "text": "Piri dies in Egypt at about 86.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Egypt",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Yusuf Tazim",
+      "kind": "friend-of",
+      "label": "close friend",
+      "note": "The two spoke regularly."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "friend-of",
+      "label": "Mentor of the Italian Brotherhood",
+      "note": "They met in 1511."
+    },
+    {
+      "to": "Kemal Reis",
+      "kind": "relative-of",
+      "label": "uncle",
+      "note": "They sailed together as privateers."
+    },
+    {
+      "to": "Bayezid II",
+      "kind": "served",
+      "label": "Sultan",
+      "note": "Piri served in his navy and made him a map."
+    },
+    {
+      "to": "Suleiman I",
+      "kind": "served",
+      "label": "Prince",
+      "note": "Suleiman ordered him to take Ezio to Derinkuyu.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Ottoman Brotherhood of Assassins",
+      "kind": "member-of",
+      "from": 1506
+    },
+    {
+      "to": "Assassins",
+      "kind": "member-of"
+    },
+    {
+      "to": "Ottoman–Venetian War",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Constantinople",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "mentioned",
+      "note": "One of his maps is in the atlas Ezio recovers"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "supporting",
+      "note": "Navigator who joins Ezio and helps break the Great Chain"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In an Abstergo dossier in Revelations, Abstergo speculates that Piri's map of Europe was secretly a map of Isu temples.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Piri believes in heliocentrism in Revelations and dismisses geocentrism in crude terms.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Piri Reis",
+      "url": "https://assassinscreed.fandom.com/wiki/Piri_Reis",
+      "site": "acwiki"
+    }
+  ]
+}

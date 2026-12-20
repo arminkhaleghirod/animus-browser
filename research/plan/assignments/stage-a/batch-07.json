@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-a",
+  "batch": 7,
+  "of": 46,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "fujibayashi-naoe",
+      "title": "Fujibayashi Naoe",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/fu/fujibayashi-naoe.wiki",
+      "source_chars": 28930,
+      "wikipedia": null,
+      "output": "data/entities/character/fujibayashi-naoe.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "protagonist",
+          "note": "Iga shinobi seeking revenge, rebuilding the Japanese Assassins."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-mirage",
+  "title": "Assassin's Creed: Mirage",
+  "batch": 7,
+  "of": 13,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-mirage/07.md",
+  "pages": [
+    {
+      "title": "The Hunter",
+      "slug": "the-hunter",
+      "path": "research/cache/acwiki/text/th/the-hunter.wiki",
+      "date": "860s",
+      "location": "Jarjaraya, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 20575
+    },
+    {
+      "title": "The Raptor and the Demon",
+      "slug": "the-raptor-and-the-demon",
+      "path": "research/cache/acwiki/text/th/the-raptor-and-the-demon.wiki",
+      "date": "862",
+      "location": "Sharqiyah, Karkh, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 6570
+    },
+    {
+      "title": "The Hunt",
+      "slug": "the-hunt",
+      "path": "research/cache/acwiki/text/th/the-hunt.wiki",
+      "date": "862",
+      "location": "Sharqiyah, Karkh, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 5883
+    },
+    {
+      "title": "Bird Trap",
+      "slug": "bird-trap",
+      "path": "research/cache/acwiki/text/bi/bird-trap.wiki",
+      "date": "862",
+      "location": "Sharqiyah, Karkh, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 7117
+    },
+    {
+      "title": "The Chase (Mirage)",
+      "slug": "the-chase-mirage",
+      "path": "research/cache/acwiki/text/th/the-chase-mirage.wiki",
+      "date": "860s",
+      "location": "Sharqiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 2932
+    },
+    {
+      "title": "Den of the Beast",
+      "slug": "den-of-the-beast",
+      "path": "research/cache/acwiki/text/de/den-of-the-beast.wiki",
+      "date": "860s",
+      "location": "Sharqiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim ibn Ishaq",
+      "length": 14924
+    }
+  ]
+}

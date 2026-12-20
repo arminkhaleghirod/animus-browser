@@ -1,0 +1,77 @@
+{
+  "id": "sacred-cenote",
+  "type": "location",
+  "wiki_title": "Sacred Cenote",
+  "name": "Sacred Cenote",
+  "tagline": "Water-filled sinkhole near Chichen Itza above Isu vaults",
+  "summary": "The Sacred Cenote is a limestone sinkhole filled with water near [[Chichen Itza]] on the [[Yucatán Peninsula]] in Mexico. Caves and tunnels beneath it lead to two Isu vaults.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1769,
+    "end": 1769,
+    "label": "Colonial Mexico"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Yucatán Peninsula",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The way to the Isu vaults",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Tunnels and caves run beneath the cenote and join it to the [[Pyramid of Kukulkan]]. They lead to two [[Isu]] [[Temple (Isu)|vaults]] holding Isu artifacts, among them [[Prophecy Disk]]s, [[Rings of Eden|Rings]] and [[Shards of Eden|Shards]]. *Assassin's Creed IV: Black Flag* describes them in the personal files of [[Noob]].\n\nIn 1769 the Assassin [[Aveline de Grandpré]] noticed slaves and vagrants vanishing from her home city of [[New Orleans]] and went to Chichen Itza to learn how far the Templars' plans reached. To get to the vaults she dived into the cenote and swam through an underwater tunnel to the passages beyond."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1769,
+      "label": "1769",
+      "text": "Aveline de Grandpré travels to Chichen Itza and dives into the cenote to reach the Isu vaults.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Sacred Cenote",
+      "refs": [
+        "Aveline de Grandpré",
+        "Chichen Itza"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Yucatán Peninsula",
+      "kind": "located-in",
+      "label": "peninsula"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "setting",
+      "note": "Aveline dives into the cenote and swims an underwater tunnel to the vaults."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "Described in Noob's personal files."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Sacred Cenote",
+      "url": "https://assassinscreed.fandom.com/wiki/Sacred_Cenote",
+      "site": "acwiki"
+    },
+    {
+      "title": "Chichen Itza Temples",
+      "url": "https://assassinscreed.fandom.com/wiki/Chichen_Itza_Temples",
+      "site": "acwiki"
+    }
+  ]
+}

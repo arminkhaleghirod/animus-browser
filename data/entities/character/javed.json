@@ -1,0 +1,171 @@
+{
+  "id": "javed",
+  "type": "character",
+  "wiki_title": "Javed",
+  "name": "Javed",
+  "aliases": [
+    "Al-Kulullû",
+    "The Fish-Man",
+    "The Harbormaster"
+  ],
+  "tagline": "Abbasid harbormaster of Baghdad in the 860s",
+  "summary": "Javed was the harbormaster of Baghdad in the 860s, an Abbasid military leader who ran the Harbor Camp in the Sharqiyah district. He appears in *Assassin's Creed: Mirage*, where he runs a blockade on foreign goods for the Order of the Ancients.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "died": {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "place": "Harbor Camp"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Abbasid",
+    "occupations": [
+      "harbormaster",
+      "military leader"
+    ],
+    "affiliations": [
+      {
+        "group": "Abbasid Caliphate"
+      },
+      {
+        "group": "Turkic Army"
+      },
+      {
+        "group": "Order of the Ancients",
+        "role": "member, cryptonym Al-Kulullû"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "Harbormaster and Ancient",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Javed was an [[Abbasid Caliphate|Abbasid]] military leader and the harbormaster of [[Baghdad]] in the 860s. He did most of his business at the [[Harbor Camp]] in the [[Sharqiyah]] district. He belonged to the [[Order of the Ancients]] under the cryptonym Al-Kulullû, the Fish-Man, and answered to [[Ning]], the Order's leader in [[Karkh]]."
+    },
+    {
+      "heading": "The harbor blockade",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Ning wanted an ancient [[China|Chinese]] hairpin and told Javed to seize every foreign cargo entering the city until it turned up. He set up a blockade at the harbor. [[Suhail]], another Order member who had raised the taxes on merchants at [[the Bazaar]], paid for it.\n\nThe hairpin reached the auction space of the [[Da'irat Al-mal]] before Javed found it, and Ning rebuked him in a letter. He kept the blockade going all the same, confiscating the wares of foreign merchants, among them the Chinese trader [[Kong]]. Kong asked his friend [[Basim Ibn Ishaq]], a [[Assassins|Hidden One]], for help. Basim looked into the blockade, learned of the hairpin search and of Javed's place in the Order, and ||@Assassin's Creed: Mirage: assassinated Javed at the Harbor Camp|| and took a note that let Kong reclaim his goods."
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Javed blockades the Baghdad harbor on Ning's orders, searching foreign goods for a Chinese hairpin.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Harbor Camp",
+      "refs": [
+        "Ning",
+        "Suhail"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "||Basim assassinates Javed at the Harbor Camp.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Harbor Camp",
+      "refs": [
+        "Basim ibn Ishaq",
+        "Kong"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ning",
+      "kind": "served",
+      "label": "Order leader in Karkh"
+    },
+    {
+      "to": "Suhail",
+      "kind": "ally-of",
+      "label": "fellow Order member",
+      "note": "Suhail's raised merchant taxes funded the blockade."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of"
+    },
+    {
+      "to": "Turkic Army",
+      "kind": "member-of"
+    },
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "member-of"
+    },
+    {
+      "to": "Kong",
+      "kind": "enemy-of",
+      "label": "merchant whose goods he seized"
+    },
+    {
+      "to": "Basim ibn Ishaq",
+      "kind": "killed-by",
+      "label": "assassin",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Harbor Camp",
+      "kind": "based-in"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "antagonist",
+      "note": "Harbormaster who runs the Baghdad harbor blockade in the mission Coin, Corruption and Tea."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "His cryptonym Al-Kulullû refers to the kulullû, a half-man, half-fish being of Mesopotamian mythology."
+    },
+    {
+      "kind": "continuity",
+      "text": "His in-game model is a generic Turkic Army captain in cyan robes, although his Investigation menu image shows red robes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Javed",
+      "url": "https://assassinscreed.fandom.com/wiki/Javed",
+      "site": "acwiki"
+    },
+    {
+      "title": "Kulullû (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kulull%C3%BB",
+      "site": "wikipedia"
+    }
+  ]
+}

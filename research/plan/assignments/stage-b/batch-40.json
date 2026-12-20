@@ -1,0 +1,69 @@
+{
+  "assignment": "stage-b",
+  "batch": 40,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "taharqa",
+      "title": "Taharqa",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ta/taharqa.wiki",
+      "source_chars": 9328,
+      "wikipedia": null,
+      "output": "data/entities/character/taharqa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "The Scarab, who poisons Bayek during a dinner invitation."
+        }
+      ]
+    },
+    {
+      "id": "charles-dorian",
+      "title": "Charles Dorian",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ch/charles-dorian.wiki",
+      "source_chars": 9181,
+      "wikipedia": null,
+      "output": "data/entities/character/charles-dorian.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "French Assassin guarding the box at Versailles; Shay kills him."
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Arno's father, murdered at Versailles in 1776, starting the story."
+        }
+      ]
+    },
+    {
+      "id": "eve",
+      "title": "Eve",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ev/eve.wiki",
+      "source_chars": 9151,
+      "wikipedia": null,
+      "output": "data/entities/character/eve.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Figure in the Subject 16 video who holds the Apple"
+        },
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "supporting",
+          "note": "Elected rebellion leader in the First Civilization message"
+        }
+      ]
+    }
+  ]
+}

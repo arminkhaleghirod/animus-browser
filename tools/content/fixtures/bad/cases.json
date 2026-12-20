@@ -1,0 +1,706 @@
+[
+  {
+    "name": "bad-json",
+    "tool": "validate",
+    "file": "bad/bad-json/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/",
+    "contains": "invalid JSON"
+  },
+  {
+    "name": "wrong-folder",
+    "tool": "validate",
+    "file": "bad/wrong-folder/entities/location/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/type",
+    "contains": "belongs in data/entities/character"
+  },
+  {
+    "name": "id-mismatch",
+    "tool": "validate",
+    "file": "bad/id-mismatch/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/id",
+    "contains": "does not match the file name"
+  },
+  {
+    "name": "missing-tier",
+    "tool": "validate",
+    "file": "bad/missing-tier/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/tier",
+    "contains": "missing"
+  },
+  {
+    "name": "bad-canon",
+    "tool": "validate",
+    "file": "bad/bad-canon/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/canon",
+    "contains": "is not one of"
+  },
+  {
+    "name": "bad-tier",
+    "tool": "validate",
+    "file": "bad/bad-tier/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/tier",
+    "contains": "is not one of"
+  },
+  {
+    "name": "tagline-period",
+    "tool": "validate",
+    "file": "bad/tagline-period/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/tagline",
+    "contains": "must not end with a period"
+  },
+  {
+    "name": "tagline-long",
+    "tool": "validate",
+    "file": "bad/tagline-long/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/tagline",
+    "contains": "must be under 110"
+  },
+  {
+    "name": "summary-spoiler",
+    "tool": "validate",
+    "file": "bad/summary-spoiler/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/summary",
+    "contains": "spoiler markup is not allowed"
+  },
+  {
+    "name": "spoiler-unbalanced",
+    "tool": "validate",
+    "file": "bad/spoiler-unbalanced/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/sections/0/body",
+    "contains": "unbalanced ||"
+  },
+  {
+    "name": "link-unclosed",
+    "tool": "validate",
+    "file": "bad/link-unclosed/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/sections/0/body",
+    "contains": "unclosed [["
+  },
+  {
+    "name": "bold",
+    "tool": "validate",
+    "file": "bad/bold/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/sections/0/body",
+    "contains": "bold"
+  },
+  {
+    "name": "heading-md",
+    "tool": "validate",
+    "file": "bad/heading-md/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/sections/0/body",
+    "contains": "headings"
+  },
+  {
+    "name": "list-md",
+    "tool": "validate",
+    "file": "bad/list-md/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/sections/0/body",
+    "contains": "lists are not allowed"
+  },
+  {
+    "name": "html",
+    "tool": "validate",
+    "file": "bad/html/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/sections/0/body",
+    "contains": "HTML"
+  },
+  {
+    "name": "table-md",
+    "tool": "validate",
+    "file": "bad/table-md/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/sections/0/body",
+    "contains": "tables"
+  },
+  {
+    "name": "self-link",
+    "tool": "validate",
+    "file": "bad/self-link/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/summary",
+    "contains": "own subject"
+  },
+  {
+    "name": "empty-sources",
+    "tool": "validate",
+    "file": "bad/empty-sources/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/sources",
+    "contains": "at least one source"
+  },
+  {
+    "name": "bad-site",
+    "tool": "validate",
+    "file": "bad/bad-site/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/sources/0/site",
+    "contains": "is not one of"
+  },
+  {
+    "name": "bad-trivia-kind",
+    "tool": "validate",
+    "file": "bad/bad-trivia-kind/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/trivia/0/kind",
+    "contains": "is not one of"
+  },
+  {
+    "name": "date-month13",
+    "tool": "validate",
+    "file": "bad/date-month13/entities/character/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/facts/born/month",
+    "contains": "1 to 12"
+  },
+  {
+    "name": "date-year-zero",
+    "tool": "validate",
+    "file": "bad/date-year-zero/entities/character/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/facts/born/year",
+    "contains": "year 0"
+  },
+  {
+    "name": "date-feb-30",
+    "tool": "validate",
+    "file": "bad/date-feb-30/entities/character/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/facts/born/day",
+    "contains": "only 29 days"
+  },
+  {
+    "name": "died-before-born",
+    "tool": "validate",
+    "file": "bad/died-before-born/entities/character/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/facts/died",
+    "contains": "before born"
+  },
+  {
+    "name": "era-reversed",
+    "tool": "validate",
+    "file": "bad/era-reversed/entities/character/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/era",
+    "contains": "after end"
+  },
+  {
+    "name": "relation-kind",
+    "tool": "validate",
+    "file": "bad/relation-kind/entities/character/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/relations/0/kind",
+    "contains": "is not one of"
+  },
+  {
+    "name": "relation-self",
+    "tool": "validate",
+    "file": "bad/relation-self/entities/character/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/relations/0/to",
+    "contains": "the entry itself"
+  },
+  {
+    "name": "role-appears-authored",
+    "tool": "validate",
+    "file": "bad/role-appears-authored/entities/character/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/appearances/0/role",
+    "contains": "is not one of"
+  },
+  {
+    "name": "role-wrong-type",
+    "tool": "validate",
+    "file": "bad/role-wrong-type/entities/character/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/appearances/0/role",
+    "contains": "is not one of"
+  },
+  {
+    "name": "moment-no-label",
+    "tool": "validate",
+    "file": "bad/moment-no-label/entities/character/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/moments/0/label",
+    "contains": "label"
+  },
+  {
+    "name": "theory-order",
+    "tool": "validate",
+    "file": "bad/theory-order/entities/theory/theory-testa-mario-twins.json",
+    "level": "ERROR",
+    "expect": "/sections",
+    "contains": "theory sections must be exactly"
+  },
+  {
+    "name": "thread-no-premise",
+    "tool": "validate",
+    "file": "bad/thread-no-premise/entities/thread/thread-mock-apple-chain.json",
+    "level": "ERROR",
+    "expect": "/facts/premise",
+    "contains": "premise"
+  },
+  {
+    "name": "expands-self",
+    "tool": "validate",
+    "file": "bad/expands-self/entities/media/fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/facts/expands",
+    "contains": "cannot expand itself"
+  },
+  {
+    "name": "modern-extent",
+    "tool": "validate",
+    "file": "bad/modern-extent/entities/media/fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/facts/modern_day/extent",
+    "contains": "is not one of"
+  },
+  {
+    "name": "modern-none-playable",
+    "tool": "validate",
+    "file": "bad/modern-none-playable/entities/media/fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/facts/modern_day/playable",
+    "contains": "none"
+  },
+  {
+    "name": "play-style",
+    "tool": "validate",
+    "file": "bad/play-style/entities/media/fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/facts/play/style",
+    "contains": "is not one of"
+  },
+  {
+    "name": "play-known-for",
+    "tool": "validate",
+    "file": "bad/play-known-for/entities/media/fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/facts/play/known_for",
+    "contains": "at most 5"
+  },
+  {
+    "name": "play-hours",
+    "tool": "validate",
+    "file": "bad/play-hours/entities/media/fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/facts/play/hours/story",
+    "contains": "positive"
+  },
+  {
+    "name": "play-no-standalone",
+    "tool": "validate",
+    "file": "bad/play-no-standalone/entities/media/fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/facts/play/standalone",
+    "contains": "standalone"
+  },
+  {
+    "name": "media-kind",
+    "tool": "validate",
+    "file": "bad/media-kind/entities/media/fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/facts/kind",
+    "contains": "is not one of"
+  },
+  {
+    "name": "lint-ok-format",
+    "tool": "validate",
+    "file": "bad/lint-ok-format/entities/character/mario-mockito.json",
+    "level": "ERROR",
+    "expect": "/lint_ok/0",
+    "contains": "R2: reason"
+  },
+  {
+    "name": "chapter-bad-released",
+    "tool": "validate",
+    "file": "bad/chapter-bad-released/tour/tour-fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/released",
+    "contains": "not a valid ISO date"
+  },
+  {
+    "name": "chapter-no-brief",
+    "tool": "validate",
+    "file": "bad/chapter-no-brief/tour/tour-fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/sections/0/brief",
+    "contains": "brief"
+  },
+  {
+    "name": "chapter-bad-kind",
+    "tool": "validate",
+    "file": "bad/chapter-bad-kind/tour/tour-fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/kind",
+    "contains": "is not one of"
+  },
+  {
+    "name": "chapter-years",
+    "tool": "validate",
+    "file": "bad/chapter-years/tour/tour-fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/years",
+    "contains": "after end"
+  },
+  {
+    "name": "isu-unscoped-spoiler",
+    "tool": "validate",
+    "file": "bad/isu-unscoped-spoiler/tour/tour-fixture-isu-many.json",
+    "level": "ERROR",
+    "expect": "/sections/0/body",
+    "contains": "has no release"
+  },
+  {
+    "name": "chapter-no-media",
+    "tool": "validate",
+    "file": "bad/chapter-no-media/tour/tour-fixture-s-creed.json",
+    "level": "ERROR",
+    "expect": "/media",
+    "contains": "missing required field"
+  },
+  {
+    "name": "asset-not-a-list",
+    "tool": "validate",
+    "file": "bad/asset-not-a-list/assets/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/",
+    "contains": "non-empty list"
+  },
+  {
+    "name": "asset-abs-path",
+    "tool": "validate",
+    "file": "bad/asset-abs-path/assets/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/0/path",
+    "contains": "relative to the media folder"
+  },
+  {
+    "name": "asset-dotdot",
+    "tool": "validate",
+    "file": "bad/asset-dotdot/assets/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/0/path",
+    "contains": "relative to the media folder"
+  },
+  {
+    "name": "asset-no-author",
+    "tool": "validate",
+    "file": "bad/asset-no-author/assets/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/0/author",
+    "contains": "missing required"
+  },
+  {
+    "name": "asset-no-license",
+    "tool": "validate",
+    "file": "bad/asset-no-license/assets/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/1/license",
+    "contains": "missing required"
+  },
+  {
+    "name": "asset-bad-source",
+    "tool": "validate",
+    "file": "bad/asset-bad-source/assets/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/0/source_url",
+    "contains": "http"
+  },
+  {
+    "name": "asset-bad-size",
+    "tool": "validate",
+    "file": "bad/asset-bad-size/assets/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/0/width",
+    "contains": "positive integer"
+  },
+  {
+    "name": "asset-dup-path",
+    "tool": "validate",
+    "file": "bad/asset-dup-path/assets/testa-fixturo.json",
+    "level": "ERROR",
+    "expect": "/1/path",
+    "contains": "listed twice"
+  },
+  {
+    "name": "asset-no-entity",
+    "tool": "validate",
+    "file": "bad/asset-no-entity/assets/nobody-at-all.json",
+    "level": "WARN",
+    "expect": "/",
+    "contains": "no entity"
+  },
+  {
+    "name": "unscoped-multi",
+    "tool": "validate",
+    "file": "bad/unscoped-multi/entities/character/testa-fixturo.json",
+    "level": "WARN",
+    "expect": "/sections/2/body",
+    "contains": "unscoped spoiler"
+  },
+  {
+    "name": "heading-by-game",
+    "tool": "validate",
+    "file": "bad/heading-by-game/entities/character/testa-fixturo.json",
+    "level": "WARN",
+    "expect": "/sections/0/heading",
+    "contains": "organised by product"
+  },
+  {
+    "name": "unresolved-near",
+    "tool": "validate",
+    "file": "bad/unresolved-near/entities/character/testa-fixturo.json",
+    "level": "WARN",
+    "expect": "/relations/0/to",
+    "contains": "nearest: \"Mario Mockito\""
+  },
+  {
+    "name": "unresolved-link",
+    "tool": "validate",
+    "file": "bad/unresolved-link/entities/character/mario-mockito.json",
+    "level": "WARN",
+    "expect": "/sections/0/body",
+    "contains": "nearest: \"Testa Fixturo\""
+  },
+  {
+    "name": "spoiler-media-no-spoiler",
+    "tool": "validate",
+    "file": "bad/spoiler-media-no-spoiler/entities/character/testa-fixturo.json",
+    "level": "WARN",
+    "expect": "/sections/0/spoiler_media",
+    "contains": "no effect"
+  },
+  {
+    "name": "bad-scope",
+    "tool": "validate",
+    "file": "bad/bad-scope/entities/character/testa-fixturo.json",
+    "level": "WARN",
+    "expect": "/sections/1/body",
+    "contains": "does not resolve to a release"
+  },
+  {
+    "name": "lint-r1-dash",
+    "tool": "lint",
+    "file": "bad/lint-r1-dash/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R1"
+  },
+  {
+    "name": "lint-r1-range",
+    "tool": "lint",
+    "file": "bad/lint-r1-range/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R1"
+  },
+  {
+    "name": "lint-r2-not-but",
+    "tool": "lint",
+    "file": "bad/lint-r2-not-but/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R2"
+  },
+  {
+    "name": "lint-r2-isnt-its",
+    "tool": "lint",
+    "file": "bad/lint-r2-isnt-its/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R2"
+  },
+  {
+    "name": "lint-r2-not-just",
+    "tool": "lint",
+    "file": "bad/lint-r2-not-just/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R2"
+  },
+  {
+    "name": "lint-r2-rather",
+    "tool": "lint",
+    "file": "bad/lint-r2-rather/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R2"
+  },
+  {
+    "name": "lint-r3-shows",
+    "tool": "lint",
+    "file": "bad/lint-r3-shows/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R3"
+  },
+  {
+    "name": "lint-r4-lets",
+    "tool": "lint",
+    "file": "bad/lint-r4-lets/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R4"
+  },
+  {
+    "name": "lint-r4-worth",
+    "tool": "lint",
+    "file": "bad/lint-r4-worth/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R4"
+  },
+  {
+    "name": "lint-r5-triad",
+    "tool": "lint",
+    "file": "bad/lint-r5-triad/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R5"
+  },
+  {
+    "name": "lint-r6-serves",
+    "tool": "lint",
+    "file": "bad/lint-r6-serves/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R6"
+  },
+  {
+    "name": "lint-r6-features",
+    "tool": "lint",
+    "file": "bad/lint-r6-features/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R6"
+  },
+  {
+    "name": "lint-r7-pivotal",
+    "tool": "lint",
+    "file": "bad/lint-r7-pivotal/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R7"
+  },
+  {
+    "name": "lint-r8-vibrant",
+    "tool": "lint",
+    "file": "bad/lint-r8-vibrant/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R8"
+  },
+  {
+    "name": "lint-r8-highlight",
+    "tool": "lint",
+    "file": "bad/lint-r8-highlight/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R8"
+  },
+  {
+    "name": "lint-r9-associated",
+    "tool": "lint",
+    "file": "bad/lint-r9-associated/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R9"
+  },
+  {
+    "name": "lint-r10-ing",
+    "tool": "lint",
+    "file": "bad/lint-r10-ing/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R10"
+  },
+  {
+    "name": "lint-r11-curly",
+    "tool": "lint",
+    "file": "bad/lint-r11-curly/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R11"
+  },
+  {
+    "name": "lint-r11-emoji",
+    "tool": "lint",
+    "file": "bad/lint-r11-emoji/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R11"
+  },
+  {
+    "name": "lint-r12-article",
+    "tool": "lint",
+    "file": "bad/lint-r12-article/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "R12"
+  },
+  {
+    "name": "lint-open-run",
+    "tool": "lint",
+    "file": "bad/lint-open-run/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "OPEN"
+  },
+  {
+    "name": "lint-q-long",
+    "tool": "lint",
+    "file": "bad/lint-q-long/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "Q-long"
+  },
+  {
+    "name": "lint-q-count",
+    "tool": "lint",
+    "file": "bad/lint-q-count/entities/character/mario-mockito.json",
+    "level": "LINT",
+    "expect": "/sections/0/body",
+    "contains": "Q-count"
+  },
+  {
+    "name": "clean-plain-negation",
+    "tool": "lint",
+    "file": "bad/clean-plain-negation/entities/character/mario-mockito.json",
+    "level": "CLEAN",
+    "expect": "",
+    "contains": ""
+  },
+  {
+    "name": "clean-link-title-with-banned-word",
+    "tool": "lint",
+    "file": "bad/clean-link-title-with-banned-word/entities/character/mario-mockito.json",
+    "level": "CLEAN",
+    "expect": "",
+    "contains": ""
+  },
+  {
+    "name": "lint-exempt",
+    "tool": "lint",
+    "file": "bad/lint-exempt/entities/character/mario-mockito.json",
+    "level": "EXEMPT",
+    "expect": "",
+    "contains": "R2"
+  }
+]

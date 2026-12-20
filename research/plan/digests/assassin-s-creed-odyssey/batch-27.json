@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 27,
+  "of": 61,
+  "group": "chain 11 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/27.md",
+  "pages": [
+    {
+      "title": "The Gates of Atlantis",
+      "slug": "the-gates-of-atlantis",
+      "path": "research/cache/acwiki/text/th/the-gates-of-atlantis.wiki",
+      "date": "c. 422 BCE",
+      "location": "Gateway to the Lost City, Thera, Greece",
+      "source": "Kassandra",
+      "length": 13575
+    },
+    {
+      "title": "Ancient Revelations",
+      "slug": "ancient-revelations",
+      "path": "research/cache/acwiki/text/an/ancient-revelations.wiki",
+      "date": "c. 422 BCE",
+      "location": "Gateway to the Lost City, Thera, Greece",
+      "source": "Kassandra",
+      "length": 8260
+    },
+    {
+      "title": "Atlantis Destroyed",
+      "slug": "atlantis-destroyed",
+      "path": "research/cache/acwiki/text/at/atlantis-destroyed.wiki",
+      "date": "c. 422 BCE",
+      "location": "Minoan Ruins, Thera, Greece",
+      "source": "Kassandra",
+      "length": 5585
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 17,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "jubair-al-hakim",
+      "title": "Jubair al Hakim",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ju/jubair-al-hakim.wiki",
+      "source_chars": 11900,
+      "wikipedia": null,
+      "output": "data/entities/character/jubair-al-hakim.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Damascus chief scholar and secret Templar, Hunt target"
+        }
+      ]
+    },
+    {
+      "id": "sibrand",
+      "title": "Sibrand",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/si/sibrand.wiki",
+      "source_chars": 11818,
+      "wikipedia": null,
+      "output": "data/entities/character/sibrand.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Acre Teutonic Grand Master and secret Templar, Hunt target"
+        }
+      ]
+    },
+    {
+      "id": "francesco-de-pazzi",
+      "title": "Francesco de' Pazzi",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fr/francesco-de-pazzi.wiki",
+      "source_chars": 11791,
+      "wikipedia": null,
+      "output": "data/entities/character/francesco-de-pazzi.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "antagonist",
+          "note": "Pazzi conspirator and Ezio's assassination target"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "alamut",
+  "type": "location",
+  "wiki_title": "Alamut",
+  "name": "Alamut",
+  "aliases": [
+    "Alamut Castle"
+  ],
+  "tagline": "Mountain fortress in Persia, a Hidden Ones stronghold built over an Isu prison",
+  "summary": "Alamut Castle is a fortress in the mountains of Persia. The Hidden Ones built it in the 9th century and later Assassins ran it as a principal base, parent to castles such as Masyaf. Beneath it lie the ruins of an Isu temple.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 840,
+    "end": 1256,
+    "label": "Hidden One and Assassin fortress"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Iran",
+    "real_world": true,
+    "status": "taken by the Mongol Empire and destroyed in 1256"
+  },
+  "sections": [
+    {
+      "heading": "An Isu prison under the mountain",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "During the [[Isu Era]] the ground under the future castle held a prison for rogue [[Isu]]. The [[Alamut Temple]] kept dozens of [[Memory Seals]]. They survived the [[Great Catastrophe]] while the temple decayed into underground ruins."
+    },
+    {
+      "heading": "Building the Hidden Ones' fortress",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "In the 9th century the [[Assassins|Hidden Ones]] found the ruins, resolved to guard them against the [[Order of the Ancients]] and camped in the Talysh Mountains. [[Wahsudan ibn Marzuban]] ordered the first construction in 840, after he saw an [[eagle]] land on a rock while hunting. The Hidden Ones built on his foundations under the uneasy protection of the [[Tahirids]].\n\nIn 861, with the fortress nearly finished, the [[Master Assassin]] [[Roshan]] brought a new initiate, [[Basim ibn Ishaq]], to train there. The Mentor [[Rayhan]] suspected the Order had sent mercenaries to find the camp and sent [[Nur]] to [[Baghdad]] to investigate. When Nur came back wounded, Rayhan assigned Basim, Roshan and [[Fuladh Al Haami]] to the case.\n\nAfter [[Qabiha]], ||@Assassin's Creed: Mirage: the Order's [[Ra's Al-Af'a]],|| told Basim that the temple held his answers, he returned during a Tahirid assault. The Tahirids had withdrawn their protection after Baghdad's governor, [[Muhammad ibn Tahir]], made a deal with the Order. ||@Assassin's Creed: Mirage: Nur was mortally wounded, Basim killed many attackers in revenge, and he pushed past Roshan, who tried to stop him, into the temple. There he accepted that he was the incarnation of the Isu [[Loki]].||\n\nIn 879 Fuladh, newly Mentor in the Justanid region, was to host a council in the finished fortress. Rayhan invited Basim's former apprentice [[Hytham]] to account for ||@Assassin's Creed: Valhalla: Basim's betrayal||."
+    },
+    {
+      "heading": "Capital of the Levantine Assassins",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "In the late 11th century [[Hassan-i Sabbāh]] made Alamut the principal base of the [[Levantine Brotherhood of Assassins]] when he turned the order into a public state. Under [[Hassan the Younger]], an Assassin later known as [[Al Mualim]] left to found [[Masyaf]] in the [[An-Nusayriyah Mountains]]. Both castles stayed major strongholds through the medieval period.\n\nBy 1228 [[Altaïr Ibn-La'Ahad]], his son [[Darim Ibn-La'Ahad|Darim]], the widow of his son [[Sef Ibn-La'Ahad|Sef]] and his grandchildren fled to Alamut after [[Abbas Sofian]]'s coup at Masyaf. Altaïr spent almost two decades in exile there and made inventions from what his [[Apple of Eden 2|Apple of Eden]] taught him. He also found the Isu temple and took six of its Memory Seals, five of which became the [[Masyaf Key|keys]] to his [[library of Altaïr Ibn-La'Ahad|library]] at Masyaf.\n\n||@Assassin's Creed: The Secret Crusade: In 1256 the invading [[Mongol Empire]] took Alamut from the Assassins.|| They acted in retaliation for the parts Darim and [[Qulan Gal]] played in the [[assassination of Genghis Khan]]. Ata-Malik Juvayni, a servant of the Mongol court, ordered the library burned, and the fortress was abandoned. Early in the 18th century [[Edward Kenway]] visited the ruins and the temple while searching for Precursor sites."
+    }
+  ],
+  "moments": [
+    {
+      "year": 840,
+      "label": "840",
+      "text": "Wahsudan ibn Marzuban, hunting in the Talysh Mountains, sees an eagle land on a rock and orders the construction that becomes Alamut Castle.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Alamut"
+    },
+    {
+      "year": 861,
+      "label": "861",
+      "text": "Roshan brings the initiate Basim ibn Ishaq to Alamut, where the fortress is nearly complete.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Alamut"
+    },
+    {
+      "year": 861,
+      "label": "861",
+      "text": "The Tahirids attack the Hidden Ones' camp, and Basim enters the Alamut Temple.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Alamut",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 879,
+      "label": "879",
+      "text": "Fuladh, newly Mentor in the Justanid region, is to host a council in the finished fortress, and Rayhan invites Hytham to attend.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Alamut"
+    },
+    {
+      "year": 1090,
+      "circa": true,
+      "label": "Late 11th century",
+      "text": "Hassan-i Sabbah makes Alamut the principal base of the Levantine Brotherhood when he turns the order into a public state.",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ],
+      "place": "Alamut"
+    },
+    {
+      "year": 1228,
+      "label": "By 1228",
+      "text": "Altair Ibn-La'Ahad and his family take refuge in Alamut after Abbas Sofian's coup at Masyaf.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Alamut"
+    },
+    {
+      "year": 1256,
+      "label": "1256",
+      "text": "The Mongol Empire takes Alamut from the Assassins.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Alamut",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Iran",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Assassins",
+      "kind": "based-in",
+      "label": "Hidden Ones and Assassins",
+      "note": "The Hidden Ones built it as their main base in Persia."
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "based-in",
+      "label": "capital",
+      "note": "It was the principal base once Hassan-i Sabbah made the order a public state."
+    },
+    {
+      "to": "Masyaf",
+      "kind": "predecessor-of",
+      "label": "daughter fortress",
+      "note": "Masyaf was founded from Alamut under Hassan the Younger."
+    },
+    {
+      "to": "Alamut Temple",
+      "kind": "located-in",
+      "label": "Isu temple beneath the castle"
+    },
+    {
+      "to": "Wahsudan ibn Marzuban",
+      "kind": "created-by",
+      "label": "first builder",
+      "note": "He ordered the first construction in 840."
+    },
+    {
+      "to": "Basim ibn Ishaq",
+      "kind": "lived-in",
+      "label": "initiate",
+      "note": "He trained at Alamut from 861."
+    },
+    {
+      "to": "Roshan",
+      "kind": "lived-in",
+      "label": "Master Assassin"
+    },
+    {
+      "to": "Nur",
+      "kind": "lived-in",
+      "label": "Hidden One"
+    },
+    {
+      "to": "Rayhan",
+      "kind": "lived-in",
+      "label": "Mentor"
+    },
+    {
+      "to": "Hassan-i Sabbāh",
+      "kind": "ruled",
+      "label": "ruler"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "lived-in",
+      "label": "exile",
+      "note": "He spent almost two decades there after 1228."
+    },
+    {
+      "to": "Tahirids",
+      "kind": "enemy-of",
+      "label": "former protectors",
+      "note": "They ended their protection and attacked in 861."
+    },
+    {
+      "to": "Mongol Empire",
+      "kind": "enemy-of",
+      "label": "conqueror",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "setting",
+      "note": "Altair and his family take refuge here, and the Mongols take it in 1256."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Edward Kenway visits the ruins and the Isu temple."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned",
+      "note": "A council is planned at the new fortress."
+    },
+    {
+      "media": "Shared History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "main-setting",
+      "note": "Basim trains here, defends it and enters the Isu temple."
+    },
+    {
+      "media": "Assassin's Creed: Mirage – A Soar of Eagles",
+      "role": "setting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Alamut is Persian for \"Eagle's Nest\" and is also the name of the Bartol novel that partly inspired the first Assassin's Creed.",
+      "kind": "development"
+    },
+    {
+      "text": "Historically Alamut was the last Assassin stronghold to fall to the Mongols, after their leader Rukn al-Din Khurshah was executed in 1256. In the series Masyaf falls in 1257, after Alamut.",
+      "kind": "history"
+    },
+    {
+      "text": "Alamut lies in Persia and Al Mualim's split from Hassan the Younger suggests separate branches. Assassin's Creed: The Essential Guide still names Hassan-i Sabbah as a Levantine Assassin, so the two castles officially belonged to one branch.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alamut",
+      "url": "https://assassinscreed.fandom.com/wiki/Alamut",
+      "site": "acwiki"
+    }
+  ]
+}

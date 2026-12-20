@@ -1,0 +1,107 @@
+{
+  "id": "animus-project-laboratory",
+  "type": "location",
+  "wiki_title": "Animus Project laboratory",
+  "name": "Animus Project laboratory",
+  "aliases": [],
+  "tagline": "Abstergo's research laboratory in Rome, built around the Animus",
+  "summary": "The Animus Project laboratory is the fourth-floor research laboratory inside Abstergo Industries' facility in Rome, built for the Animus Project. The Animus stands at its center, and Desmond Miles is held and monitored there in the present-day story of the early games.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 2012,
+    "end": 2012,
+    "label": "Present day"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Rome",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "A laboratory built around the Animus",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed II"
+      ],
+      "body": "The laboratory is part of [[Abstergo Industries]]' facility in [[Rome]], [[Italy]], and was constructed for Abstergo's [[Animus Project]]. It occupies the fourth floor of the Research Wing, in a building surrounded by skyscrapers under a very bright sky. The [[Animus]] stands in the middle of the main chamber. Dr. [[Warren Vidic]]'s desk sits nearby and overlooks the machine, with his laptop placed close enough for him to watch the subject's progress.\n\nThe rest of the space holds a terminal that [[Lucy Stillman]] uses to monitor [[Desmond Miles]], a conference room where Abstergo staff discuss their plans, a bedroom for the project's subjects, and a bathroom next to it. The conference room is closed to Desmond and opens only with a special code, and the bedroom door also takes a code. Air vents join the bathroom to the conference room. Under [[Eagle Vision]], [[Cryptic Messages|cryptic messages]] show on the walls, painted by [[Clay Kaczmarek]], the project's sixteenth test subject."
+    },
+    {
+      "heading": "The offices beyond the lab",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed II"
+      ],
+      "body": "The offices around the laboratory share its modern-industrial look: exposed pipes and ventilation, little ornament, and servers and computers everywhere. A few small windows show a terraced garden around much of the building. Desmond complains of Abstergo's \"fucked up interior decorators\".\n\n||@Assassin's Creed II: Lucy and Desmond leave the laboratory during their escape and take an elevator down toward the underground parking lot.|| On the way they cross a floor of cubicles sealed with glass doors. Nobody is at work in them, and the pair meet only security guards, so the staff were apparently cleared out once the escape was noticed. Several Animus machines stand in the cubicles, which hints at a larger Abstergo project, the [[Animi Training Program]]."
+    },
+    {
+      "heading": "Returns to the laboratory",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Revelations",
+        "The Lost Archive"
+      ],
+      "body": "||@Assassin's Creed III: Desmond goes back to the laboratory after his father, [[William Miles]], is captured by Abstergo in [[Egypt]], assuming William is held there. He climbs a lift shaft to the fourth floor and is ambushed in the Animus chamber by [[Daniel Cross]], who has a handgun, and Desmond takes cover behind the Animus. When Cross suffers the [[Bleeding Effect]] and flees, Desmond chases him out of the room.|| Clay's blood messages are visible again under Eagle Vision.\n\n||@Assassin's Creed: Revelations: Desmond recreates the laboratory inside the [[Black Room]] of the Animus, and it appears in the Desmond's Journey and The Lost Archive memory sequences.||"
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Abstergo Industries",
+      "kind": "part-of",
+      "label": "owner of the facility",
+      "note": "The laboratory is inside Abstergo's facility in Rome."
+    },
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city",
+      "note": "It is on the fourth floor of the Research Wing."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "main-setting",
+      "note": "Desmond is held and monitored here while he relives Altaïr's memories."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "setting",
+      "note": "Lucy and Desmond leave the laboratory and the offices around it."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Desmond recreates the laboratory in the Black Room of the Animus."
+    },
+    {
+      "media": "The Lost Archive",
+      "role": "setting",
+      "note": "The laboratory is recreated as the Animus room."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "setting",
+      "note": "Desmond returns to look for his father and is ambushed by Daniel Cross."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The code that opens the conference room door, 10281943, is the date of the Philadelphia Project, 28 October 1943.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The laboratory is available as an area in PlayStation Home.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Animus Project laboratory",
+      "url": "https://assassinscreed.fandom.com/wiki/Animus_Project_laboratory",
+      "site": "acwiki"
+    }
+  ]
+}

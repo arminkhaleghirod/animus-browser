@@ -1,0 +1,83 @@
+{
+  "id": "cyclops",
+  "type": "concept",
+  "wiki_title": "Cyclops",
+  "name": "Cyclops",
+  "aliases": [
+    "Cyclopes"
+  ],
+  "tagline": "Giant one-eyed hybrid beasts that the Isu made in the Olympos Project",
+  "summary": "The cyclopes were a category of hybrid beast created by the Isu in the Olympos Project. They looked like giant one-eyed men with crude weapons. At least three were known in Greece during the Peloponnesian War.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -404,
+    "label": "Greece during the Peloponnesian War"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Beasts of the Olympos Project",
+      "body": "The [[Isu]] made the cyclopes as part of the [[Olympos Project]], a program of hybrid beasts run by [[Juno]] and her husband [[Aita]]. The cyclopes stood out by their size. They resembled giant one-eyed men and carried rudimentary weapons. Their symbol appears at the [[Gateway to the Lost City]].\n\nDuring the [[Peloponnesian War]] at least three cyclopes lived in [[Greece]]: [[Brontes]] the Thunderer, [[Steropes]] the Lightning Bringer and [[Arges]] the Bright One. The name is also a nickname for an unrelated human raider, the [[Cyclops of Kephallonia]].",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "heading": "In Greek memory",
+      "body": "Greek tales credited the cyclopes with various monuments and ruins in the [[Peloponnese]], though their original builders were forgotten. The walls of [[Mycenae]] were said to be their work. A mural in the game shows [[Odysseus]] blinding the cyclops [[Polyphemos (mythology)|Polyphemos]].",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "creators",
+      "note": "They made the cyclopes in the Olympos Project."
+    },
+    {
+      "to": "Olympos Project",
+      "kind": "part-of",
+      "label": "program that produced them"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Brontes, Steropes and Arges appear; the Gateway to the Lost City bears their symbol."
+    },
+    {
+      "media": "Legacy of the First Blade: Bloodline",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Cyclops",
+      "url": "https://assassinscreed.fandom.com/wiki/Cyclops",
+      "site": "acwiki"
+    },
+    {
+      "title": "Peloponnesian War",
+      "url": "https://assassinscreed.fandom.com/wiki/Peloponnesian_War",
+      "site": "acwiki"
+    },
+    {
+      "title": "Olympos Project",
+      "url": "https://assassinscreed.fandom.com/wiki/Olympos_Project",
+      "site": "acwiki"
+    },
+    {
+      "title": "Cyclopes",
+      "url": "https://en.wikipedia.org/wiki/Cyclopes",
+      "site": "wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "george-davidson",
+  "type": "character",
+  "wiki_title": "George Davidson",
+  "name": "George Davidson",
+  "aliases": [
+    "George",
+    "Officer Davidson"
+  ],
+  "tagline": "Enslaved man who escaped with Aveline de Grandpré's help and later fought as a Loyalist soldier",
+  "summary": "George Davidson was born in West Africa in 1752 and held as a slave by a Quaker. Aveline de Grandpré helped him escape New Orleans and reach the Patriots. He later left them for the Loyalist side, and Aveline met him again in 1777 on the New York frontier. He appears in *Assassin's Creed III: Liberation*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1752,
+    "end": 1777,
+    "label": "Colonial America"
+  },
+  "facts": {
+    "born": {
+      "year": 1752,
+      "label": "1752",
+      "place": "Africa"
+    },
+    "died": {
+      "year": 1777,
+      "label": "1777",
+      "place": "New York",
+      "cause": "gunpowder wagon exploded by Aveline's shot",
+      "killer": "Aveline de Grandpré"
+    },
+    "gender": "male",
+    "species": "human",
+    "voice": "Christian Paul",
+    "first_appearance": "Assassin's Creed III: Liberation",
+    "occupations": [
+      "slave",
+      "Patriot fighter",
+      "Loyalist soldier"
+    ],
+    "affiliations": [
+      {
+        "group": "Patriots",
+        "role": "fighter, later defected"
+      },
+      {
+        "group": "Loyalists"
+      },
+      {
+        "group": "British Army"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Slavery and flight north",
+      "body": "George was born in West Africa in 1752. He was one of four slaves owned by the Quaker John Corlies, along with a man named Titus Cornelius. In the 1770s, ||[[Madeleine de L'Isle]] offered him freedom in return for his service to the Templar Order. She led the Templars of Louisiana.|| George accepted and tried to escape with her help, but soldiers found him, and while he looked for somewhere to hide, Madeleine asked her stepdaughter [[Aveline de Grandpré]] to step in. Aveline was an [[Assassins|Assassin]], ||and knew nothing of either's real loyalties.|| She got him out of [[New Orleans]] unharmed.\n\nThe two went to the [[Louisiana Bayou]], where Aveline introduced George to her smuggler allies [[Élise Lafleur]] and [[Roussillon]]. The smugglers were carrying supplies from the Spanish governor to the American Patriots, and rogue Spanish soldiers bribed by the Templar [[Diego Vázquez]] kept trying to take the cargo back. Aveline suggested they take George north with the goods while she defended the raft. George fired a musket in support, and the party reached a meeting place where [[Hopton]] and his allies were waiting. Aveline asked them to take George along as extra protection, and they agreed. George swore to the Patriots that he would fight for them over any cause.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "A Loyalist on the New York frontier",
+      "body": "In 1775 [[John Murray, 4th Earl of Dunmore|Lord Dunmore]], the Governor of Virginia, proclaimed freedom for any slave who joined the Loyalist forces. George heard of it, left the Patriots and went back to Titus, and the two fought their former masters in Dunmore's Ethiopian Regiment. ||All the while he stayed loyal to the Templars.||\n\nBy 1777 he was stationed in a fort on the New York frontier, still fighting for the British. Aveline had come to [[New York]] hunting a Templar called \"Officer Davidson\" and did not know that this was George. With the help of the [[Kanien'kehá:ka]] Assassin [[Ratonhnhaké:ton|Connor]], she found the fort and got inside, and confronted him in the watchtower. She asked why he served the Templars and the British Army, and he replied that the Loyalists had promised him his freedom in exchange. His men attacked and Aveline cut them down. Then an explosion went off outside, set by Connor to distract George's reinforcements. George locked her in the tower and fled in a wagon loaded with gunpowder.\n\n||Aveline got out of the tower and shot one of the barrels in the wagon as it passed, blowing it up and mortally wounding him. With his last words George said that he had chosen his own destiny, and that this was true freedom. Aveline asked him who the Company Man was, and he told her the answer had been in her own backyard all along. She understood that the Company Man was her stepmother, Madeleine.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1752,
+      "label": "1752",
+      "text": "Born in West Africa; later one of four slaves owned by the Quaker John Corlies.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 1770,
+      "circa": true,
+      "label": "1770s",
+      "text": "||Madeleine de L'Isle offers him freedom in return for service to the Templars.|| Aveline then helps him flee New Orleans for the Louisiana Bayou.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Madeleine de L'Isle",
+        "Aveline de Grandpré"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1775,
+      "label": "1775",
+      "text": "Lord Dunmore, Governor of Virginia, offers freedom to slaves who join the Loyalists. George later leaves the Patriots for the Loyalists on hearing of it.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "John Murray, 4th Earl of Dunmore"
+      ]
+    },
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "Swears loyalty to the Patriots after Aveline asks Hopton's party to take him in.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Louisiana Bayou",
+      "refs": [
+        "Hopton",
+        "Aveline de Grandpré"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Stationed in a fort on the New York frontier; Aveline and Connor infiltrate it and Aveline confronts him in the watchtower.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New York",
+      "refs": [
+        "Aveline de Grandpré",
+        "Ratonhnhaké:ton"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "||Mortally wounded when Aveline shoots a barrel in his gunpowder wagon. His last words point her to Madeleine as the Company Man.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New York",
+      "refs": [
+        "Aveline de Grandpré",
+        "Madeleine de L'Isle"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Louisiana Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Templar rite",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Templars",
+      "kind": "member-of",
+      "label": "order",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Patriots",
+      "kind": "member-of",
+      "label": "former side",
+      "note": "He swore to fight for them in 1776, then left."
+    },
+    {
+      "to": "Loyalists",
+      "kind": "member-of",
+      "label": "later side"
+    },
+    {
+      "to": "British Army",
+      "kind": "member-of",
+      "label": "army"
+    },
+    {
+      "to": "John Murray, 4th Earl of Dunmore",
+      "kind": "served",
+      "label": "Governor of Virginia",
+      "note": "George fought in Dunmore's Ethiopian Regiment."
+    },
+    {
+      "to": "Madeleine de L'Isle",
+      "kind": "rescued-by",
+      "label": "benefactor",
+      "note": "She promised him freedom in exchange for his service to the Templars.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "rescued-by",
+      "label": "rescuer",
+      "note": "She helped him escape New Orleans without knowing his loyalties."
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "enemy-of",
+      "label": "Assassin pursuer",
+      "note": "They met again in 1777 in New York.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Élise Lafleur",
+      "kind": "ally-of",
+      "label": "smuggler",
+      "note": "She and Roussillon carried him north on their raft."
+    },
+    {
+      "to": "Roussillon",
+      "kind": "ally-of",
+      "label": "smuggler"
+    },
+    {
+      "to": "Hopton",
+      "kind": "ally-of",
+      "label": "Patriot contact",
+      "note": "Hopton's party took George in as an extra guard."
+    },
+    {
+      "to": "New York",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "supporting",
+      "note": "First and only appearance; voiced by Christian Paul."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "George's line \"Charity should begin at himself\" quotes John Wycliffe, an older form of \"charity begins at home\". It is his jab at Aveline for leaving New Orleans to play the hero in New York."
+    },
+    {
+      "kind": "continuity",
+      "text": "His database entry gives his owner's name as John Cornelius, but his owner was John Corlies."
+    },
+    {
+      "kind": "continuity",
+      "text": "Like other individuals in Abstergo Entertainment's version of *Liberation*, George's database entry was edited to ||leave out any mention of the Templars||. In later re-releases the entry has been removed, although it is still in the game files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "George Davidson",
+      "url": "https://assassinscreed.fandom.com/wiki/George_Davidson",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "batch": 5,
+  "of": 13,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-origins/05.md",
+  "pages": [
+    {
+      "title": "Way of the Gabiniani",
+      "slug": "way-of-the-gabiniani",
+      "path": "research/cache/acwiki/text/wa/way-of-the-gabiniani.wiki",
+      "date": "28 September 48 BCE",
+      "location": "Herakleion, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 21756
+    },
+    {
+      "title": "Aya: Blade of the Goddess",
+      "slug": "aya-blade-of-the-goddess",
+      "path": "research/cache/acwiki/text/ay/aya-blade-of-the-goddess.wiki",
+      "date": "30 September 48 BCE47 BCE",
+      "location": "Mediterrenean Coast of EgyptAlexandria, Ptolemaic Kingdom",
+      "source": "AyaBayek",
+      "length": 33048
+    }
+  ]
+}

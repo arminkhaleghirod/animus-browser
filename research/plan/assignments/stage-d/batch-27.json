@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 27,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-forty-thieves",
+      "title": "The Forty Thieves",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-forty-thieves.wiki",
+      "source_chars": 1713,
+      "wikipedia": null,
+      "output": "data/entities/media/the-forty-thieves.json",
+      "appears_in": []
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "lambeth-asylum",
+  "type": "location",
+  "wiki_title": "Lambeth Asylum",
+  "name": "Lambeth Asylum",
+  "aliases": [],
+  "tagline": "Victorian hospital in the London borough of Lambeth, funded by the Templars in 1868",
+  "summary": "Lambeth Asylum was a hospital in the borough of Lambeth, London, designed in 1850 by the architect Arthur Hayes. Its treatment records were vague, and by 1868 the Templars were paying for it. It appears in *Assassin's Creed: Syndicate* and in its *Jack the Ripper* expansion.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1850,
+    "end": 1888,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Lambeth",
+    "real_world": false,
+    "status": "closed, then reopened"
+  },
+  "sections": [
+    {
+      "heading": "An asylum with no records",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Lambeth Asylum stood in the borough of [[Lambeth]] in [[London]] during the [[Victorian era]]. Arthur Hayes drew up the plans in 1850, and it was the only building he ever designed. Unlike other hospitals it kept almost no paperwork, and the records of its treatments say little. In 1851 ||Hayes was murdered by his son, Arthur Hayes Jr., who believed his father to be the Antichrist||. The son was committed to the asylum for the crime."
+    },
+    {
+      "heading": "Templar money and the cure",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "By 1868 the [[Templars]] were paying for the hospital, and [[Crawford Starrick]] was its sole benefactor. The Assassin [[Jacob Frye]], helped by [[Charles Darwin]], learned that one of the asylum's doctors, [[John Elliotson]], was a Templar who gave patients [[Starrick's Soothing Syrup]]. Jacob infiltrated the building to ||kill Elliotson|| and stop the supply.\n\nSoon afterwards Jacob's twin sister [[Evie Frye]] came with their young accomplice [[Clara O'Dea]] to look for a cure for the sickness among the children of Babylon Alley. Clara had caught it herself. With the help of [[Florence Nightingale]], Evie found the cure."
+    },
+    {
+      "heading": "Closure, reopening and 1888",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Jack the Ripper (DLC)"
+      ],
+      "body": "||@Assassin's Creed: Syndicate: After Starrick was assassinated, the asylum closed in January 1869||. ||@Jack the Ripper (DLC): Jacob recruited at least one inmate into the Brotherhood, a boy named [[Jack the Ripper|Jack]] who had been committed after witnessing his mother's murder||.\n\nSome years later it reopened, partly refitted for a growing number of violent offenders, mostly from [[Whitechapel]]. ||@Jack the Ripper (DLC): In 1888 Jack, now an adult and feared as the killer of the [[Whitechapel murders]], went to the asylum to murder his former doctor [[Archer (doctor)|Archer]], [[Whitney]] the nurse and Director [[Bradford]], and destroyed all records of his existence. He then freed the violent inmates of G Wing as part of a plan to ambush [[Evie Frye]], who had challenged his reign of terror||.\n\n||@Jack the Ripper (DLC): Evie tracked Jack to the asylum and met him in the undercroft, where he held a kidnapped Jacob. She killed Jack and freed Jacob. With Inspector [[Frederick Abberline]] she kept the events and Jack's identity secret, and the secret held into the modern day||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1850,
+      "label": "1850",
+      "text": "The architect Arthur Hayes draws up the plans for Lambeth Asylum, his only project.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Lambeth"
+    },
+    {
+      "year": 1851,
+      "label": "1851",
+      "text": "||Arthur Hayes is murdered by his son, Arthur Hayes Jr., who is then committed to the asylum.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Lambeth",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "The Templars fund the asylum. Jacob Frye infiltrates it to end the distribution of Starrick's Soothing Syrup, and Evie Frye finds a cure there with Florence Nightingale's help.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Lambeth",
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye",
+        "Florence Nightingale",
+        "John Elliotson"
+      ]
+    },
+    {
+      "year": 1869,
+      "month": 1,
+      "label": "January 1869",
+      "text": "||The asylum closes its doors after the assassination of Crawford Starrick.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Lambeth",
+      "refs": [
+        "Crawford Starrick"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1888,
+      "label": "1888",
+      "text": "||Jack the Ripper kills Archer, Whitney and Bradford at the reopened asylum and frees the G Wing inmates. Evie Frye kills him in the undercroft and frees Jacob.||",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "Lambeth",
+      "refs": [
+        "Evie Frye",
+        "Jacob Frye",
+        "Frederick Abberline"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Lambeth",
+      "kind": "located-in",
+      "label": "borough"
+    },
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Jacob infiltrates the asylum to end the syrup supply, and Evie finds a cure for Clara there with Florence Nightingale."
+    },
+    {
+      "media": "Jack the Ripper (DLC)",
+      "role": "setting",
+      "note": "The reopened asylum is the scene of the 1888 confrontation between Evie and Jack."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The asylum is fictional. Its location and the experiments on patients appear to be based on the real Bethlem Royal Hospital, its central tower on the tower of St Pancras station, and its two smaller towers on the Royal Albert Hospital.",
+      "kind": "history"
+    },
+    {
+      "text": "The original database entry says the asylum was demolished in 1869. That line was removed from the updated entry in *Jack the Ripper* so the building could be reused in 1888, but the original entry was never changed.",
+      "kind": "continuity"
+    },
+    {
+      "text": "There are light bulbs inside the asylum, an anachronism: electric light was first used in Holborn in 1883.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lambeth Asylum",
+      "url": "https://assassinscreed.fandom.com/wiki/Lambeth_Asylum",
+      "site": "acwiki"
+    }
+  ]
+}

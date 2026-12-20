@@ -1,0 +1,79 @@
+{
+  "assignment": "wave1b",
+  "batch": 56,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "william-miles",
+      "title": "William Miles",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/wi/william-miles.wiki",
+      "source_chars": 37940,
+      "wikipedia": null,
+      "output": "data/entities/character/william-miles.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "major",
+          "note": "Desmond's father at Abstergo who orders him back into the Animus."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Desmond's father; re-places him in the Animus"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "major",
+          "note": "Desmond's father, captured by Abstergo and rescued"
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Assassin mentor who recruits Layla in the present day."
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "major",
+          "note": "Present-day framing voice who has Basim's memories relived in the Animus."
+        }
+      ]
+    },
+    {
+      "id": "jayadeep-mir",
+      "title": "Jayadeep Mir",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ja/jayadeep-mir.wiki",
+      "source_chars": 37913,
+      "wikipedia": null,
+      "output": "data/entities/character/jayadeep-mir.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "major",
+          "note": "Henry Green, Assassin leader who brings the twins in"
+        }
+      ]
+    },
+    {
+      "id": "charles-lee",
+      "title": "Charles Lee",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ch/charles-lee.wiki",
+      "source_chars": 36375,
+      "wikipedia": null,
+      "output": "data/entities/character/charles-lee.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "antagonist",
+          "note": "Templar Connor hunts across New York and the Frontier"
+        }
+      ]
+    }
+  ]
+}

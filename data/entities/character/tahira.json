@@ -1,0 +1,250 @@
+{
+  "id": "tahira",
+  "type": "character",
+  "wiki_title": "Tahira",
+  "name": "Tahira",
+  "aliases": [],
+  "tagline": "Protector of Egypt's wildlife who became one of the first Hidden Ones",
+  "summary": "Tahira was an old acquaintance of Bayek of Siwa. She protected animals in the Nile Delta, then joined the first Hidden Ones and later ran the order's bureau in the Sinai. She appears in *Assassin's Creed: Origins* and its expansion *The Hidden Ones*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -49,
+    "end": -38,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "died": {
+      "year": -38,
+      "label": "38 BCE",
+      "place": "Arsinoe Nome",
+      "cause": "wounds taken during her capture by Roman soldiers"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "wildlife protector",
+      "Hidden One",
+      "head of the Sinai bureau"
+    ],
+    "affiliations": [
+      {
+        "group": "Egyptian Brotherhood of Assassins",
+        "role": "Hidden One, head of the Sinai bureau",
+        "to": -38
+      }
+    ],
+    "historical": false,
+    "voice": "Warona Setshwaelo",
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "Protector of the wildlife",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Tahira came from [[Siwa]] and was an old acquaintance of [[Bayek]]. In 49 BCE, shortly after he left the village to pursue his vengeance, she left too. His example as a [[Medjay]] made her want to be a protector herself, but she chose to guard Egypt's animals, above all in the [[Nile Delta]]. By 48 BCE she had a [[Huntress Cave|camp]] in the [[Herakleion Nome]].\n\nThat year she was devoted to a pair of [[crocodile]]s living in the ruins of a shrine to [[Sobek]], which Roman hunters had marked as targets. Bayek's eagle [[Senu]] found her camp and led him to her. When she took him to the shrine, one crocodile was gone, and she assumed it had been taken to the Roman camp at [[Natho]]. The two raided the camp, freed the animal and brought her home."
+    },
+    {
+      "heading": "The first Hidden Ones",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 47 BCE, after [[Cleopatra]] became sole ruler of Egypt and allied herself with [[Julius Caesar]], Tahira met [[Amunet|Aya]] and Bayek in [[Alexandria]], together with [[Phoxidas]], [[Pasherenptah]] and [[Phanos the Younger]]. The group voiced their disgust at Cleopatra's betrayal of Egypt and agreed to found an organization against the [[Order of the Ancients]], which was influencing both rulers, so that people kept their free will.\n\nAfter ||the Order of the Ancients was beaten in Egypt||, Tahira proved her devotion by cutting off her ring finger. She and Bayek then raided a compound in [[Memphis]] that held children. The freed children were sent home, but one boy hesitated. Tahira asked whether to take him to their bureau, and Bayek insisted on dealing with it himself."
+    },
+    {
+      "heading": "The Sinai bureau",
+      "media": [
+        "Assassin's Creed: Origins",
+        "The Hidden Ones (DLC)"
+      ],
+      "body": "By 38 BCE she had been put in charge of the Hidden Ones in the [[Sinai]] and had set up a bureau in the [[Klysma Nome]]. The peninsula was in revolt against Rome under the rebel leader [[Gamilat]], and Tahira joined forces with him. In an incident that followed, two Hidden Ones were caught in a massacre and killed. Tahira wrote to Bayek asking for help.\n\nOn arriving, Bayek was introduced to Gamilat. The three planned to kill [[Ampelius]], [[Ptahmose]] and [[Tacito]], the lieutenants of [[Gaius Julius Rufio]], the Roman general and Order member who oversaw the whole Sinai. With them gone, Rufio would be exposed. Bayek helped Tahira assassinate Tacito inside his camp, and together they freed the [[Nabataeans|Nabatean]] rebels from Roman control."
+    },
+    {
+      "heading": "Fort Clostra",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)",
+      "body": "When Bayek came back to the bureau after killing Ampelius and Ptahmose, Rufio's men ambushed him, Tahira and [[Kashta]] and set the bureau on fire. The Hidden Ones were captured. Tahira and Kashta were taken to [[Fort Clostra]] and Bayek was to be crucified, but Aya saved him, and the two broke into the fort to free Kashta and the badly wounded Tahira.\n\nThey withdrew to the mountains, where the other Hidden Ones tended her. Her wounds were too severe. She died after telling Bayek not to let their [[The Creed|Creed]] fade."
+    }
+  ],
+  "moments": [
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Tahira leaves Siwa to protect Egypt's wildlife, shortly after Bayek's own departure.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "She sets up camp in the Herakleion Nome and defends a pair of crocodiles at a shrine of Sobek.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Herakleion Nome",
+      "refs": [
+        "Sobek"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Tahira joins Aya, Bayek and others in Alexandria to agree on an organization against the Order of the Ancients.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Amunet",
+        "Bayek",
+        "Order of the Ancients"
+      ]
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "She heads the Hidden Ones' Sinai bureau in the Klysma Nome and allies with the rebel Gamilat.",
+      "media": [
+        "Assassin's Creed: Origins",
+        "The Hidden Ones (DLC)"
+      ],
+      "place": "Klysma Nome",
+      "refs": [
+        "Gamilat"
+      ]
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Captured by Rufio's men and rescued from Fort Clostra, Tahira dies of her wounds in the mountains.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "place": "Fort Clostra",
+      "refs": [
+        "Gaius Julius Rufio",
+        "Fort Clostra"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Bayek",
+      "kind": "friend-of",
+      "label": "old acquaintance and fellow Hidden One",
+      "note": "They knew each other from Siwa."
+    },
+    {
+      "to": "Egyptian Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "Hidden Ones",
+      "note": "One of the first members; later head of the Sinai bureau."
+    },
+    {
+      "to": "Amunet",
+      "kind": "ally-of",
+      "label": "fellow founder",
+      "note": "One of the group that agreed to found the Hidden Ones in Alexandria."
+    },
+    {
+      "to": "Phoxidas",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Pasherenptah",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Phanos the Younger",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Gamilat",
+      "kind": "ally-of",
+      "label": "rebel leader",
+      "note": "She joined his revolt in the Sinai."
+    },
+    {
+      "to": "Kashta",
+      "kind": "ally-of",
+      "label": "fellow Hidden One",
+      "note": "A fellow Hidden One at the Sinai bureau."
+    },
+    {
+      "to": "Gaius Julius Rufio",
+      "kind": "enemy-of",
+      "label": "Roman general",
+      "note": "The Roman general who oversaw the Sinai, and an Order of the Ancients member."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Siwa",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Arsinoe Nome",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Recruit who cuts off her ring finger to prove her devotion."
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "major",
+      "note": "Runs the Sinai bureau and calls Bayek to the revolt."
+    },
+    {
+      "media": "Assassin's Creed: Where's the Assassin?",
+      "role": "minor",
+      "note": "Non-canonical appearance."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Tahira is voiced by the Botswana actress Warona Setshwaelo.",
+      "kind": "development"
+    },
+    {
+      "text": "Her side quest \"Reunion\" takes place before the Hidden Ones are founded, yet a player can finish it afterwards, even ||@The Hidden Ones (DLC): after her death in \"No Chains Too Thick\"||.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Tahira is the female form of the Arabic name Tahir, which means 'virtuous, pure, chaste'.",
+      "kind": "development"
+    },
+    {
+      "text": "She mentions Bayek's night terrors and his list of names, and says he seems better than when she last saw him, which suggests a close relationship.",
+      "kind": "continuity",
+      "certainty": "inferred"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tahira",
+      "url": "https://assassinscreed.fandom.com/wiki/Tahira",
+      "site": "acwiki"
+    }
+  ]
+}

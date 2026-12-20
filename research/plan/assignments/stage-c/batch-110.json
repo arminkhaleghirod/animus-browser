@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 110,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "croydon",
+      "title": "Croydon",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/cr/croydon.wiki",
+      "source_chars": 2580,
+      "wikipedia": null,
+      "output": "data/entities/location/croydon.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Where the twins remove Ferris and Brewster"
+        }
+      ]
+    },
+    {
+      "id": "krokodilopolis",
+      "title": "Krokodilopolis",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/kr/krokodilopolis.wiki",
+      "source_chars": 2558,
+      "wikipedia": null,
+      "output": "data/entities/location/krokodilopolis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Town housing the Crocodile's gladiator operation."
+        }
+      ]
+    },
+    {
+      "id": "letopolis",
+      "title": "Letopolis",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/le/letopolis.wiki",
+      "source_chars": 2489,
+      "wikipedia": null,
+      "output": "data/entities/location/letopolis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Ancient city where Taharqa oversees renovations."
+        }
+      ]
+    },
+    {
+      "id": "excavation-site-baghdad",
+      "title": "Excavation Site, Baghdad",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ex/excavation-site-baghdad.wiki",
+      "source_chars": 2461,
+      "wikipedia": null,
+      "output": "data/entities/location/excavation-site-baghdad.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Desert dig site where Order slaves are sent."
+        }
+      ]
+    }
+  ]
+}

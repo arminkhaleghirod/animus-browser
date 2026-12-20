@@ -1,0 +1,771 @@
+{
+  "id": "assassin-s-creed-revelations",
+  "type": "media",
+  "wiki_title": "Assassin's Creed: Revelations",
+  "name": "Assassin's Creed: Revelations",
+  "aliases": [
+    "ACR",
+    "AC Revelations"
+  ],
+  "tagline": "Ezio Auditore's final journey to Masyaf and Ottoman Constantinople, with Altaïr's memories alongside",
+  "summary": "Assassin's Creed: Revelations is a 2011 action-adventure game from Ubisoft Montreal and the direct sequel to Assassin's Creed: Brotherhood. An older Ezio Auditore travels to Masyaf and Constantinople in 1511 and 1512 to open the library of the Mentor Altaïr, while Desmond Miles, trapped inside the Animus, relives the memories that join them.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": 1189,
+    "end": 1512,
+    "label": "Ottoman Constantinople and Masyaf, with Altaïr's memories and Desmond in the Animus"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2011,
+      "month": 11,
+      "day": 15,
+      "label": "15 November 2011 (PlayStation 3 and Xbox 360)"
+    },
+    "developer": "Ubisoft Montreal, with Ubisoft Annecy, Massive Entertainment, Ubisoft Quebec, Ubisoft Singapore and Ubisoft Bucharest",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360",
+      "Microsoft Windows",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "setting": {
+      "start": 1189,
+      "end": 1512,
+      "places": [
+        "Constantinople",
+        "Masyaf",
+        "Cappadocia",
+        "Derinkuyu"
+      ]
+    },
+    "protagonists": [
+      "Ezio Auditore da Firenze",
+      "Altaïr Ibn-La'Ahad",
+      "Desmond Miles"
+    ],
+    "antagonists": [
+      "Manuel Palaiologos",
+      "Leandros",
+      "Abbas Sofian"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "moderate",
+      "playable": true,
+      "lead": "Desmond Miles",
+      "note": "Desmond is in a coma and trapped in the Animus. He is played in first-person puzzle platforming levels (Desmond's Journey) on the Animus Island, and he talks with Clay Kaczmarek there."
+    },
+    "play": {
+      "style": "action-adventure",
+      "structure": "open-world city with linear memory sequences",
+      "standalone": "A direct sequel to Brotherhood that closes Ezio's story and resumes Desmond's in Assassin's Creed III. Play Assassin's Creed II and Brotherhood first; Game Informer called it a poor starting point for new players.",
+      "known_for": [
+        "the Hookblade and ziplines",
+        "bomb crafting",
+        "Den Defense",
+        "playable Altaïr memories",
+        "first-person Desmond's Journey levels"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 3",
+          "score": "80/100"
+        },
+        {
+          "source": "GameRankings",
+          "platform": "PlayStation 3",
+          "score": "80.05%"
+        },
+        {
+          "source": "IGN",
+          "score": "8.5/10"
+        },
+        {
+          "source": "GameSpot",
+          "score": "8.0/10"
+        },
+        {
+          "source": "GameTrailers",
+          "score": "8.8/10"
+        },
+        {
+          "source": "Game Informer",
+          "score": "8.75/10"
+        },
+        {
+          "source": "Official PlayStation Magazine UK",
+          "score": "9/10"
+        },
+        {
+          "source": "Official Xbox Magazine",
+          "score": "8.5/10"
+        },
+        {
+          "source": "GamesRadar",
+          "score": "8/10"
+        },
+        {
+          "source": "Joystiq",
+          "score": "4/5"
+        },
+        {
+          "source": "Destructoid",
+          "score": "7.5/10"
+        },
+        {
+          "source": "1UP",
+          "score": "B+"
+        },
+        {
+          "source": "Edge",
+          "score": "7/10"
+        },
+        {
+          "source": "Eurogamer",
+          "score": "7/10"
+        },
+        {
+          "source": "VideoGamer",
+          "score": "7/10"
+        },
+        {
+          "source": "GamePro",
+          "score": "7/10"
+        }
+      ],
+      "sales": "Ubisoft's chief executive said on 8 November 2011 that pre-orders were significantly higher than for Brotherhood, while the company still expected a double-digit decline in sales against it. No unit figures are given.",
+      "awards": [
+        "Spike Video Game Awards 2011: Best Action-Adventure Game (nominated)",
+        "GameTrailers Trailer of the Year 2011 (won)",
+        "15th Annual Interactive Achievement Awards: Outstanding Achievement in Animation (nominated)"
+      ],
+      "critics": "Reviews were generally positive. Critics praised the world design and the story, and IGN called it the best entry yet by a small margin. Several said the formula had become familiar and that the new features, the Hookblade in particular, added little. VideoGamer judged it the first entry to be worse than its predecessor.",
+      "players": "A September 2023 thread on the Assassin's Creed subreddit, reported by Gaming Bible, named it the peak of the series and praised its story and atmosphere, and other commenters agreed.",
+      "standing": "Reviewers place it below Assassin's Creed II and Brotherhood. Among fans its story and atmosphere have kept a strong reputation, while Kotaku's ranking of the series puts it 13th of 17 and faults the tower defense sections."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "||Altaïr's later life from 1190 to 1257: Abbas Sofian's coup, the murder of his son Sef, his exile, his return in 1247 and his death inside the library in 1257.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "The library at Masyaf is a vault built to hold Altaïr's Apple of Eden, locked with five keys that Niccolò Polo carried to Constantinople."
+      },
+      {
+        "kind": "introduced",
+        "text": "||@The Lost Archive: Clay Kaczmarek's history as an Assassin infiltrator, and Project Siren, the plan to have Lucy Stillman remove Desmond from Abstergo so the Assassins could lead the Templars to an Apple.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "||The Synch Nexus message from Jupiter: the Isu temples sent their research to the Grand Temple, which stands in New York.||"
+      },
+      {
+        "kind": "departure",
+        "text": "Desmond's Journey is first-person puzzle platforming that tells the modern-day story as narration, and the multiplayer mode has its own Templar-side story."
+      },
+      {
+        "kind": "departure",
+        "text": "Cappadocia contains a completely underground city populated by Templars, and the Den Defense minigame turns the Assassins into a tower defense force on the rooftops."
+      },
+      {
+        "kind": "canon-status",
+        "text": "The game grew out of Assassin's Creed: Lost Legacy, a cancelled Nintendo 3DS game about Ezio travelling to Masyaf. Assassin's Creed: Embers, an animated short bundled with several editions, continues Ezio's story after the game."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Premise and setting",
+      "body": "*Assassin's Creed: Revelations* is the fourth main game of the series and the direct sequel to [[Assassin's Creed: Brotherhood]]. [[Desmond Miles]] is in a coma ||@Assassin's Creed: Brotherhood: after the events in the [[Colosseum Vault]], which ended with the death of [[Lucy Stillman]]||, and wakes in the [[Black Room]], a safe mode of the [[Animus]]. There the virtual construct of [[Clay Kaczmarek]], Abstergo's sixteenth test subject, tells him to relive the rest of his ancestor [[Ezio Auditore da Firenze]]'s memories until a [[Synch Nexus]] triggers.\n\nEzio is in his early fifties. In March 1511 he goes to [[Masyaf]] after finding a letter from his father [[Giovanni Auditore da Firenze]] about the [[Library of Altaïr Ibn-La'Ahad|library]] of the Mentor [[Altaïr Ibn-La'Ahad]], hidden under the old fortress. Most of the game is set in Ottoman [[Constantinople]], with a trip to [[Cappadocia]] in 1512.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Brotherhood"
+      ]
+    },
+    {
+      "heading": "Ezio, Altaïr and the five keys",
+      "body": "Templars under [[Leandros]] hold Masyaf, and the library door opens only with five [[Masyaf Key|keys]], one of which the Templars already have. Ezio takes Leandros's book, [[The Secret Crusade]], and goes to Constantinople, where the rest are hidden. The Assassin leader [[Yusuf Tazim]] gives him a [[Hookblade]]. [[Sofia Sartor]], who owns a book shop on the old trading post of [[Niccolò Polo|Niccolò]] and [[Maffeo Polo]], helps him decode a map to the books that name the keys. Ezio also helps save the young [[Suleiman I]] from an assassination while the princes [[Ahmet]] and [[Selim I|Selim]] quarrel over the succession.\n\n||@Assassin's Creed: Revelations: Ezio kills the Janissary captain [[Tarik Barleti]] for Suleiman, follows the trail to [[Manuel Palaiologos]] in [[Derinkuyu]] and kills him in March 1512. Ahmet is revealed as the leader of the Byzantine Templars. He takes the keys by holding Sofia hostage, and Yusuf is dead. Ezio gets the keys back, and Selim, now sultan, pushes Ahmet off a cliff and banishes Ezio from the city.||\n\nEach key holds a memory of Altaïr, 1189 to 1257. They show him saving Masyaf from [[Haras]] in 1190, ||@Assassin's Creed: the death of his Mentor [[Al Mualim]]||, and the rebellion of [[Abbas Sofian]]. ||@Assassin's Creed: Revelations: In 1228 Abbas seizes Masyaf and Altaïr's son [[Sef Ibn-La'Ahad|Sef]] is murdered. Altaïr uses the Apple in a rage and kills his wife [[Maria Thorpe]] along with Abbas's man [[Swami]], then flees with his son [[Darim Ibn-La'Ahad|Darim]]. He returns in 1247 and kills Abbas with a [[Hidden Gun]].|| In 1257 he hands his [[Altaïr Ibn-La'Ahad's Codex|Codex]] and the keys to the Polo brothers as the Mongols near. ||@Assassin's Creed: Revelations: The last key lies in the hand of his remains in the library, where he sealed himself in with the Apple and died at 92.||",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "heading": "Desmond, Clay and the Synch Nexus",
+      "body": "Desmond also plays first-person levels called Desmond's Journey, which tell his life up to his capture by Abstergo: he grew up on [[The Farm]], fled his parents' rule and ended up tending bar in New York. ||@Assassin's Creed: Revelations: When the Animus deletes excess data, Clay pushes Desmond back into the portal and is deleted in his place.||\n\n||@Assassin's Creed: Revelations: At the end Ezio leaves Altaïr's Apple in the library, retires with Sofia and speaks to Desmond. In the Synch Nexus [[Jupiter]] tells Desmond that the [[Isu]] sent their research on surviving a catastrophe to the [[Grand Temple]], which is in New York, and asks him to prevent a second one.||\n\n[[The Lost Archive]], released on 28 February 2012, adds levels built from Clay's memories. [[William Miles]] recruited him, and in 2010 he infiltrated Abstergo's Animus Project in Rome to learn what [[Warren Vidic]] wanted. ||@The Lost Archive: He learned that Lucy had betrayed the Assassins and that Vidic's Project Siren used her to bring Desmond out so the Assassins could find an Apple. Lucy imprisoned him to protect the secret. His last memory is an email to his father that foreshadows his suicide.||",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "The Lost Archive"
+      ]
+    },
+    {
+      "heading": "What changed in play",
+      "body": "The Hookblade replaces Ezio's broken second Hidden Blade. It speeds up climbing, opens ziplines and works in combat. Bomb crafting offers about 15 types, three carried at a time. When Ezio's notoriety peaks, Templars attack an Assassin Den and the player defends it in Den Defense. Recruits can reach rank 15 and run contracts around the Mediterranean.\n\nMultiplayer returns as the second stage of the [[Animi Training Program]], with a Templar-side story in which [[Warren Vidic]] sends [[Juhani Otso Berg]] to the Inner Sanctum, where [[Daniel Cross]] implants a tracker, and the player ends by hunting William Miles.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "heading": "Development and release",
+      "body": "The game began as *[[Assassin's Creed: Lost Legacy]]*, a cancelled Nintendo 3DS game about Ezio travelling to Masyaf, and its plot was reworked. In July 2010 [[Jean-François Boivin]] said no game would come in 2011, and [[Yves Guillemot]] hinted otherwise that November. Ubisoft announced the game at E3 2011. Writer [[Darby McDevitt]] said Desmond's story would stay partly open.\n\nIt reached PlayStation 3 and Xbox 360 on 15 November 2011 and Windows on 29 November, needing only a one-time online activation. Several editions included the short *[[Assassin's Creed: Embers]]*. Two multiplayer packs and *The Lost Archive* followed, then the [[Assassin's Creed: Ezio Trilogy]] and the remastered [[Assassin's Creed: The Ezio Collection]]. [[Assassin's Creed III]] came in October 2012.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Lost Legacy",
+        "Assassin's Creed: Embers",
+        "The Lost Archive",
+        "Assassin's Creed: Ezio Trilogy",
+        "Assassin's Creed: The Ezio Collection",
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "heading": "Reception",
+      "body": "Reviews were generally positive: Metacritic scored the PlayStation 3 version 80, IGN gave 8.5, and Edge, Eurogamer and VideoGamer gave 7. Critics found the series familiar, and Game Informer called it a poor starting point for newcomers. Kotaku's ranking puts it 13th of 17, while a September 2023 Reddit thread called it the series' peak.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1189,
+      "label": "1189 to 1257",
+      "text": "The memories stored in the Masyaf keys cover Altaïr's life as Mentor.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1190,
+      "label": "1190",
+      "text": "Altaïr saves Masyaf from an attack led by the traitor Haras.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Haras"
+      ]
+    },
+    {
+      "year": 1228,
+      "label": "1228",
+      "text": "Abbas Sofian seizes command of Masyaf, Altaïr's son Sef is murdered, and Altaïr uses the Apple in a rage that kills Swami and Maria Thorpe.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Abbas Sofian",
+        "Sef Ibn-La'Ahad",
+        "Maria Thorpe",
+        "Swami"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1247,
+      "label": "1247",
+      "text": "Altaïr returns to power and kills Abbas Sofian with his newly crafted Hidden Gun.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Abbas Sofian",
+        "Hidden Gun"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1257,
+      "label": "1257",
+      "text": "Altaïr gives his Codex to Niccolò and Maffeo Polo as the Mongols approach Masyaf, and entrusts Niccolò with the keys.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Niccolò Polo",
+        "Maffeo Polo",
+        "Altaïr Ibn-La'Ahad's Codex"
+      ]
+    },
+    {
+      "year": 1257,
+      "label": "Late 1257",
+      "text": "Altaïr empties the fortress, sends Darim away and locks himself in the library with the Apple, dying at 92.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Darim Ibn-La'Ahad"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1511,
+      "month": 3,
+      "label": "March 1511",
+      "text": "Ezio travels to Masyaf, where Templars under Leandros overpower him, and finds the entrance to the library.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Leandros"
+      ]
+    },
+    {
+      "year": 1511,
+      "month": 5,
+      "label": "May 1511",
+      "text": "Ezio arrives in Constantinople and is welcomed by Yusuf Tazim.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Yusuf Tazim",
+        "Suleiman I"
+      ]
+    },
+    {
+      "year": 1512,
+      "month": 3,
+      "label": "March 1512",
+      "text": "Ezio reaches Derinkuyu in Cappadocia with Piri Reis after destroying the Great Chain, and rescues Dilara from Shahkulu.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Cappadocia",
+      "refs": [
+        "Piri Reis",
+        "Dilara",
+        "Shahkulu"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Ezio kills Manuel Palaiologos in Derinkuyu and takes the last key. Ahmet shows himself as leader of the Byzantine Templars.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Cappadocia",
+      "refs": [
+        "Manuel Palaiologos",
+        "Ahmet"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2010,
+      "label": "2010",
+      "text": "Clay Kaczmarek, recruited by William Miles, infiltrates Abstergo's Animus Project laboratory in Rome.",
+      "media": [
+        "The Lost Archive"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Clay Kaczmarek",
+        "Warren Vidic",
+        "Lucy Stillman"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "The Lost Archive"
+    },
+    {
+      "year": 2010,
+      "month": 6,
+      "label": "June 2010",
+      "text": "Assassin's Creed: Lost Legacy, a Nintendo 3DS game about Ezio at Masyaf, is shown at Nintendo's E3 press conference. It is later cancelled and reworked into Revelations.",
+      "media": [
+        "Assassin's Creed: Lost Legacy"
+      ]
+    },
+    {
+      "year": 2010,
+      "month": 7,
+      "label": "July 2010",
+      "text": "Jean-François Boivin says no Assassin's Creed game will be released in 2011.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Jean-François Boivin"
+      ]
+    },
+    {
+      "year": 2010,
+      "month": 11,
+      "label": "November 2010",
+      "text": "Yves Guillemot hints at something Assassin's related in 2011.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Yves Guillemot"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 2,
+      "label": "February 2011",
+      "text": "Guillemot confirms a new Assassin's Creed game within Ubisoft's coming fiscal year and promises more details in May.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Yves Guillemot"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 4,
+      "day": 29,
+      "label": "29 April 2011",
+      "text": "The game's name appears on the series' Facebook page with a teaser that names Altaïr.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 5,
+      "day": 5,
+      "label": "5 May 2011",
+      "text": "Game Informer publishes details and screenshots, including an older Ezio and the Hookblade.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 6,
+      "label": "June 2011",
+      "text": "Ubisoft officially announces the game at E3 2011.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 8,
+      "day": 10,
+      "label": "10 August 2011",
+      "text": "Ubisoft announces a multiplayer beta, timed exclusive to PlayStation 3.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 9,
+      "day": 3,
+      "label": "3 September 2011",
+      "text": "The multiplayer beta opens to PlayStation Plus and Uplay members, and to all PlayStation Network users on 8 September. It ends on 17 September.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 11,
+      "day": 8,
+      "label": "8 November 2011",
+      "text": "On an earnings call Yves Guillemot says pre-orders are significantly higher than Brotherhood's, while expecting a double-digit sales decline against it.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Yves Guillemot"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 11,
+      "day": 15,
+      "label": "15 November 2011",
+      "text": "The game is released worldwide on PlayStation 3 and Xbox 360.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 11,
+      "day": 29,
+      "label": "29 November 2011",
+      "text": "The Windows version is released in North America, followed by Australia on 1 December and Europe on 2 December.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 12,
+      "day": 12,
+      "label": "12 or 13 December 2011",
+      "text": "The Ancestors Character Pack adds the Privateer, Corsair, Brigand and Gladiator to multiplayer. The two sources give different dates.",
+      "media": [
+        "The Ancestors Character Pack"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 2012,
+      "month": 1,
+      "day": 24,
+      "label": "24 January 2012",
+      "text": "The Mediterranean Traveler Map Pack adds six multiplayer maps, three of them returning from Brotherhood.",
+      "media": [
+        "Mediterranean Traveler Map Pack"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 2,
+      "day": 28,
+      "label": "28 February 2012",
+      "text": "The Lost Archive is released.",
+      "media": [
+        "The Lost Archive"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 3,
+      "label": "March 2012",
+      "text": "Assassin's Creed III is announced.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "label": "October 2012",
+      "text": "Assassin's Creed III is released.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 11,
+      "day": 29,
+      "label": "29 November 2012",
+      "text": "The PAL-only Assassin's Creed Anthology, which includes the game, is released.",
+      "media": [
+        "Assassin's Creed: Anthology"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 11,
+      "label": "November 2012",
+      "text": "The Ezio Trilogy, which collects Assassin's Creed II, Brotherhood and Revelations, is released in English after a September release in Japan as the Ezio Saga.",
+      "media": [
+        "Assassin's Creed: Ezio Trilogy"
+      ]
+    },
+    {
+      "year": 2016,
+      "month": 11,
+      "day": 15,
+      "label": "15 November 2016",
+      "text": "The remastered game is released in The Ezio Collection for PlayStation 4 and Xbox One.",
+      "media": [
+        "Assassin's Creed: The Ezio Collection"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 2,
+      "day": 17,
+      "label": "17 February 2022",
+      "text": "The Ezio Collection is released on Nintendo Switch.",
+      "media": [
+        "Assassin's Creed: The Ezio Collection"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 10,
+      "day": 1,
+      "label": "1 October 2022",
+      "text": "Multiplayer servers close, after an earlier planned date of 1 September 2022 is delayed.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Brotherhood",
+      "kind": "successor-of",
+      "label": "direct predecessor",
+      "note": "Revelations continues from Desmond's coma at the end of Brotherhood."
+    },
+    {
+      "to": "Assassin's Creed III",
+      "kind": "predecessor-of",
+      "label": "next main game",
+      "note": "Announced in March 2012 and released in October 2012."
+    },
+    {
+      "to": "Assassin's Creed",
+      "kind": "related-to",
+      "label": "first game",
+      "note": "Altaïr, the first game's protagonist, appears in the memories, and the PlayStation 3 disc of the PS3-only edition, for launch buyers and pre-orders, included the first game."
+    },
+    {
+      "to": "Assassin's Creed II",
+      "kind": "related-to",
+      "label": "start of the Ezio trilogy",
+      "note": "Ezio's story began there."
+    },
+    {
+      "to": "The Lost Archive",
+      "kind": "related-to",
+      "label": "expansion",
+      "note": "Single-player expansion about Clay Kaczmarek, released on 28 February 2012."
+    },
+    {
+      "to": "The Ancestors Character Pack",
+      "kind": "related-to",
+      "label": "multiplayer pack",
+      "note": "Adds four multiplayer characters."
+    },
+    {
+      "to": "Mediterranean Traveler Map Pack",
+      "kind": "related-to",
+      "label": "multiplayer map pack",
+      "note": "Adds six multiplayer maps."
+    },
+    {
+      "to": "Assassin's Creed: Embers",
+      "kind": "related-to",
+      "label": "animated short",
+      "note": "Bundled with several editions and later released free on the PlayStation Store."
+    },
+    {
+      "to": "Assassin's Creed: Lost Legacy",
+      "kind": "successor-of",
+      "label": "cancelled Nintendo 3DS game",
+      "note": "Its plot about Ezio at Masyaf was reworked into Revelations."
+    },
+    {
+      "to": "Assassin's Creed: The Ezio Collection",
+      "kind": "predecessor-of",
+      "label": "remastered collection",
+      "note": "Remasters the game for PlayStation 4, Xbox One and Nintendo Switch."
+    },
+    {
+      "to": "Assassin's Creed: Ezio Trilogy",
+      "kind": "predecessor-of",
+      "label": "box set",
+      "note": "Collects Assassin's Creed II, Brotherhood and Revelations."
+    },
+    {
+      "to": "Assassin's Creed: Anthology",
+      "kind": "predecessor-of",
+      "label": "box set",
+      "note": "PAL-only box set that includes the game."
+    },
+    {
+      "to": "Ubisoft Montreal",
+      "kind": "created-by",
+      "label": "lead developer"
+    },
+    {
+      "to": "Darby McDevitt",
+      "kind": "created-by",
+      "label": "lead writer"
+    },
+    {
+      "to": "Jesper Kyd",
+      "kind": "created-by",
+      "label": "composer"
+    },
+    {
+      "to": "Lorne Balfe",
+      "kind": "created-by",
+      "label": "composer"
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "The Arabic text in the April 2011 teaser clip read 'Altaïr Ibn La-Ahad, Son of no one', which led viewers to guess that Altaïr would return.",
+      "kind": "development"
+    },
+    {
+      "text": "Nolan North, the voice of Desmond, said it was a disconnect that voice actors and motion-capture actors recorded separately, and wished Ubisoft would record both together as on Uncharted.",
+      "kind": "development"
+    },
+    {
+      "text": "Sofia Sartor is based on Albrecht Dürer's painting Portrait of a Young Venetian Woman.",
+      "kind": "development"
+    },
+    {
+      "text": "Unlike earlier PC releases, the game does not require a constant internet connection, and Ubisoft later removed always-online DRM from its single-player games.",
+      "kind": "development"
+    },
+    {
+      "text": "The Windows release date for the Ancestors Character Pack is given as 12 December 2011 by one source and 13 December 2011 by the other.",
+      "kind": "continuity",
+      "certainty": "disputed"
+    },
+    {
+      "text": "One source describes the game as outselling its predecessors, while the sales report cited for it says Ubisoft expected a double-digit decline against Brotherhood.",
+      "kind": "reception",
+      "certainty": "disputed"
+    },
+    {
+      "text": "Revelations earned a GameTrailers Trailer of the Year award for 2011.",
+      "kind": "reception"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed: Revelations (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Revelations",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Revelations (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed:_Revelations",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Assassin's Creed Revelations was the peak of the series, fans agree (Gaming Bible, 8 September 2023)",
+      "url": "https://www.gamingbible.com/news/platform/assassins-creed-revelations-was-the-peak-of-the-series-fans-agree-013863-20230908",
+      "site": "press"
+    },
+    {
+      "title": "Let's rank the Assassin's Creed games, worst to best (Kotaku)",
+      "url": "https://kotaku.com/lets-rank-the-assassins-creed-games-worst-to-best-1844019813/6",
+      "site": "press"
+    }
+  ]
+}

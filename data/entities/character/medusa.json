@@ -1,0 +1,181 @@
+{
+  "id": "medusa",
+  "type": "character",
+  "wiki_title": "Medusa",
+  "name": "Medusa",
+  "aliases": [],
+  "tagline": "Snake-haired gorgon of Greek myth whose gaze turned people to stone",
+  "summary": "Medusa is the gorgon of Greek mythology, a winged woman with venomous snakes for hair. *Assassin's Creed: Odyssey* shows her through murals, statues and the tale of Perseus, and the series also names a heavy weapon after her.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "gender": "female",
+    "species": "hybrid",
+    "occupations": [
+      "gorgon"
+    ],
+    "affiliations": [
+      {
+        "group": "Olympos Project"
+      }
+    ],
+    "first_appearance": "Assassin's Creed III: Liberation"
+  },
+  "sections": [
+    {
+      "heading": "The myth",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed II",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "In Greek myth Medusa had living, venomous snakes for hair, wings, and a gaze that turned anyone who met it to stone. ||@Assassin's Creed II: The hero [[Perseus]] killed her with a [[Perseus' Sword of Eden|Sword of Eden]], a harpe in the legend, that [[Hermes Trismegistus]] had given him.|| Hermes also gave Perseus winged sandals, and the goddess [[Athena]] lent him a bronze shield polished like a mirror. ||@Assassin's Creed: Odyssey: When Perseus cut off her head, the winged foal [[Pegasos]] sprang from her neck, together with his brother [[Chrysaor (mythology)|Chrysaor]].||"
+    },
+    {
+      "heading": "The Writhing Dread",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "body": "Medusa was the most famous incarnation of the [[Writhing Dread]], and through it of the [[gorgon]]s, a kind of hybrid beast the [[Isu]] made as part of the [[Olympos Project]]. She began as an ordinary human. An [[Atlantis]] artifact, the [[Prize of the Medusa]], took her over and made her its guardian, so that the Gates of Atlantis stayed sealed.\n\nThe creature fought in the *Odyssey* memory is called the Writhing Dread in dialogue throughout, but carries the name Medusa on screen during the battle."
+    },
+    {
+      "heading": "Echoes in the ancient world",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In [[Korinthia]], the story inspired a monumental carving of her grimacing head, the [[Cyclopean Head of Medusa]], though people later credited it to the [[Cyclops|Cyclopes]]. Another tradition held that after Perseus brought her head to [[Argos]], it was found in a mound of earth near the agora, the [[Buried Head of Medusa]].\n\nDuring the [[Peloponnesian War]] the Spartan noblewoman [[Damia]] asked the [[Mercenary|misthios]] [[Kassandra]] to tell the story of Perseus to her children [[Danae (Spartan)|Danae]] and [[Kristos]] and their friends.\n\nIn 47 BCE the [[Medjay]] [[Bayek]] of [[Siwa]] acquired a rare [[Medusa (weapon)|heavy weapon]] named for her ferocity."
+    }
+  ],
+  "moments": [
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Bayek of Siwa acquires a rare heavy weapon named after Medusa.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Medusa (weapon)"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Perseus",
+      "kind": "killed-by",
+      "label": "slayer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Pegasos",
+      "kind": "relative-of",
+      "label": "winged foal",
+      "note": "Pegasos sprang from her neck after her beheading.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Chrysaor (mythology)",
+      "kind": "relative-of",
+      "label": "brother of Pegasos",
+      "note": "Chrysaor emerged from her neck with Pegasos.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Writhing Dread",
+      "kind": "part-of",
+      "label": "most famous incarnation",
+      "note": "||She was the best-known incarnation of the Writhing Dread.||",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Olympos Project",
+      "kind": "member-of",
+      "label": "Isu project",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "creators",
+      "note": "The gorgons were hybrid beasts made by the Isu.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Prize of the Medusa",
+      "kind": "served",
+      "label": "guarded artifact",
+      "note": "The artifact took her over to guard the Gates of Atlantis.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "mentioned",
+      "note": "First mention."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "mentioned",
+      "note": "A heavy weapon is named after her."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "antagonist",
+      "note": "Appears in murals, sculpture and the story of Perseus."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "cameo",
+      "note": "Appears in a painting."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned",
+      "note": "Mentioned in the Valley of Memory."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "Referred to in Glyph #5, Instruments of Power."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "mentioned",
+      "note": "Chrysaor's birth from her neck is told in the Arkadia tour."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "The mural of Perseus and Medusa in *Assassin's Creed: Odyssey* is based on a painting on a 6th-century BCE hydria."
+    },
+    {
+      "kind": "development",
+      "text": "||@Assassin's Creed: Odyssey: Asked on Twitter whether the Medusa of myth was a person taken over by the Writhing Dread artifact, Mel MacCoubrey replied that a person who comes into contact with the artifact has their image appear as one of the guardians, depending on which artifact they hold.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Medusa",
+      "url": "https://assassinscreed.fandom.com/wiki/Medusa",
+      "site": "acwiki"
+    },
+    {
+      "title": "Mel MacCoubrey on Twitter",
+      "url": "https://twitter.com/melqartiii/status/1061587398033883137",
+      "site": "other"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "battle-of-pylos",
+  "type": "event",
+  "wiki_title": "Battle of Pylos",
+  "name": "Battle of Pylos",
+  "aliases": [],
+  "tagline": "Athenian and Spartan fight over a fortified landing at Pylos in 425 BCE",
+  "summary": "The Battle of Pylos was an engagement of the Peloponnesian War, fought in 425 BCE at Pylos in Messenia. Athens held a hastily fortified position against a Spartan attack from sea and land. In *Assassin's Creed: Odyssey*, the Cult of Kosmos and the misthios Kassandra fought on opposite sides.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -425,
+    "end": -425,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "start": {
+      "year": -425,
+      "label": "425 BCE",
+      "place": "Pylos"
+    },
+    "place": "Pylos",
+    "outcome": "Athenian victory.",
+    "part_of": "Peloponnesian War"
+  },
+  "sections": [
+    {
+      "heading": "A foothold at Pylos",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "A storm drove the Athenian general [[Demosthenes]] ashore at [[Pylos]] in [[Messenia]] in 425 BCE, during the [[Peloponnesian War]]. The place was held by [[Sparta]], and he saw how [[Athens]] could turn it to its own use. His strategists disagreed and fled, leaving him five [[Trireme|triremes]] and 1,000 men. A religious festival kept the Spartans busy, and they never noticed the Athenians."
+    },
+    {
+      "heading": "The landing",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "Once the Spartans gathered their forces, they struck at Demosthenes' outpost from the sea and from the mainland, and the Athenians scrambled to defend it. Demosthenes drew his men back to the boats and planted stakes along the base of the ramparts. He then marched his [[Hoplite|hoplites]] down to the rocky shore, expecting the Spartans to try a landing there. They did, though they faltered for a moment. The Spartan officer [[Brasidas]] broke the hesitation by running his own ship aground on the rocks so his men could get ashore, and the other Spartan leaders copied him.\n\nAthens had 50 ships, 90 hoplites and about 540 light troops. Sparta had 60 ships. Athens lost 8 ships and Sparta lost 18."
+    },
+    {
+      "heading": "Kassandra and Deimos",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The [[Cult of Kosmos]] sent [[Alexios|Deimos]] to fight for the Athenians. The [[Mercenary|*misthios*]] [[Kassandra]] fought for Sparta because Brasidas asked her to.\n\n||Deimos apparently killed Brasidas. Kassandra charged at Deimos to avenge her comrade and tried to talk to him, but a tree fell on Deimos and pinned him. When she went to help, another tree fell on her.|| ||Athens won. Brasidas had survived and was only injured. The Cult captured Kassandra and brought her to Athens, where she kept trying to reason with Deimos.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -425,
+      "label": "425 BCE",
+      "text": "A storm drives Demosthenes onto Pylos. He is left with five triremes and 1,000 men after his strategists abandon him, while the Spartans are occupied with a festival.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Pylos",
+      "refs": [
+        "Demosthenes",
+        "Sparta"
+      ]
+    },
+    {
+      "year": -425,
+      "label": "425 BCE",
+      "text": "The Spartans attack by sea and land. Brasidas wrecks his ship on the rocks to open a landing, and the other Spartan leaders follow.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Pylos",
+      "refs": [
+        "Brasidas"
+      ]
+    },
+    {
+      "year": -425,
+      "label": "425 BCE",
+      "text": "Kassandra, fighting for Sparta at Brasidas' request, meets Deimos, who fights for the Athenians on behalf of the Cult of Kosmos.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Pylos",
+      "refs": [
+        "Kassandra",
+        "Alexios",
+        "Cult of Kosmos"
+      ]
+    },
+    {
+      "year": -425,
+      "label": "425 BCE",
+      "text": "||Deimos seemingly kills Brasidas. Kassandra confronts him until falling trees trap them both.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Pylos",
+      "refs": [
+        "Brasidas",
+        "Kassandra",
+        "Alexios"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -425,
+      "label": "425 BCE",
+      "text": "||Athens wins. Brasidas survives with injuries, and the Cult takes Kassandra captive to Athens.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Pylos",
+      "refs": [
+        "Brasidas",
+        "Kassandra",
+        "Athens"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Peloponnesian War",
+      "kind": "part-of",
+      "label": "war"
+    },
+    {
+      "to": "Battle for the Silver Islands",
+      "kind": "successor-of",
+      "label": "preceding battle"
+    },
+    {
+      "to": "Battle of Sphakteria",
+      "kind": "predecessor-of",
+      "label": "following battle"
+    },
+    {
+      "to": "Pylos",
+      "kind": "occurred-at",
+      "label": "site of the battle"
+    },
+    {
+      "to": "Messenia",
+      "kind": "occurred-at",
+      "label": "region"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Kassandra joins Brasidas on the Spartan side and meets Deimos."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "major",
+      "note": "Presents the historical context and course of the battle."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Battle of Pylos",
+      "url": "https://assassinscreed.fandom.com/wiki/Battle_of_Pylos",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 11,
+  "of": 61,
+  "group": "chain 2 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/11.md",
+  "pages": [
+    {
+      "title": "Popular",
+      "slug": "popular",
+      "path": "research/cache/acwiki/text/po/popular.wiki",
+      "date": "429 BCE–422 BCE",
+      "location": "Pheraia's Retreat, Elysium",
+      "source": "Kassandra",
+      "length": 11723
+    },
+    {
+      "title": "Dead Kings and Pretty Things",
+      "slug": "dead-kings-and-pretty-things",
+      "path": "research/cache/acwiki/text/de/dead-kings-and-pretty-things.wiki",
+      "date": "",
+      "location": "Iapetos' Ruins, Deukalion's Heritage, ElysiumHouse of the Bloodline, Pheraia's Retreat, Elysium",
+      "source": "Kassandra",
+      "length": 6700
+    },
+    {
+      "title": "Persephone's Little Birds",
+      "slug": "persephone-s-little-birds",
+      "path": "research/cache/acwiki/text/pe/persephone-s-little-birds.wiki",
+      "date": "",
+      "location": "Village of the Glorious Dead, Deukalion's Heritage, Elysium",
+      "source": "Kassandra",
+      "length": 10749
+    },
+    {
+      "title": "A Life for a Life",
+      "slug": "a-life-for-a-life",
+      "path": "research/cache/acwiki/text/a-/a-life-for-a-life.wiki",
+      "date": "",
+      "location": "Deukalion's Heritage, ElysiumSarpedon's Refuge, Minos' Faith, Elysium",
+      "source": "Kassandra",
+      "length": 9345
+    },
+    {
+      "title": "The Beacons Are Lit",
+      "slug": "the-beacons-are-lit",
+      "path": "research/cache/acwiki/text/th/the-beacons-are-lit.wiki",
+      "date": "",
+      "location": "Palace of the Kolossi, Deukalion's Heritage, Elysium",
+      "source": "Kassandra",
+      "length": 7113
+    }
+  ]
+}

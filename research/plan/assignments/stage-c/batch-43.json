@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 43,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "hotephres",
+      "title": "Hotephres",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ho/hotephres.wiki",
+      "source_chars": 5727,
+      "wikipedia": null,
+      "output": "data/entities/character/hotephres.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Keeps the ledger that identifies the Crocodile."
+        }
+      ]
+    },
+    {
+      "id": "josiah-burgess",
+      "title": "Josiah Burgess",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/jo/josiah-burgess.wiki",
+      "source_chars": 5682,
+      "wikipedia": null,
+      "output": "data/entities/character/josiah-burgess.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Portuguese officer assassinated on Príncipe"
+        }
+      ]
+    },
+    {
+      "id": "xerxes-i-of-persia",
+      "title": "Xerxes I of Persia",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/xe/xerxes-i-of-persia.wiki",
+      "source_chars": 5668,
+      "wikipedia": null,
+      "output": "data/entities/character/xerxes-i-of-persia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Persian king planning the second invasion via Thermopylae"
+        }
+      ]
+    }
+  ]
+}

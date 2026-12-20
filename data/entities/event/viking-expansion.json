@@ -1,0 +1,208 @@
+{
+  "id": "viking-expansion",
+  "type": "event",
+  "wiki_title": "Viking expansion",
+  "name": "Viking expansion",
+  "aliases": [
+    "Viking Age"
+  ],
+  "tagline": "Norse raiding, settlement and exploration from 793 to 1066",
+  "summary": "The Viking expansion was the spread of the Vikings across the North Atlantic and into Britain, Ireland and Francia, raiding and settling as they went. The Viking Age is dated from the Lindisfarne raid in 793 to the defeat of Harald Hardrada of Norway in 1066. It is the background of *Assassin's Creed: Valhalla*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 793,
+    "end": 1066,
+    "label": "The Viking Age"
+  },
+  "facts": {
+    "start": {
+      "year": 793,
+      "month": 1,
+      "day": 6,
+      "label": "6 January 793",
+      "place": "Lindisfarne"
+    },
+    "end": {
+      "year": 1066,
+      "label": "1066"
+    },
+    "place": "Atlantic Ocean",
+    "outcome": "Norse settlement and raiding reached Britain, Ireland, Francia and North America."
+  },
+  "sections": [
+    {
+      "heading": "Britain and Ireland",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Valhalla",
+        "Wrath of the Druids",
+        "Echoes of History"
+      ],
+      "body": "The earliest known Viking [[Raid|raid]] fell on [[Lindisfarne]] on 6 January 793. ||@Assassin's Creed: Rogue: An unidentified [[Viking raider]] beat a [[Anglo-Saxons|Saxon]] warrior and offered him a place in his clan. The Saxon cried out that [[Christianity|God]] had abandoned his people, and the raider, pitying him, killed him.||\n\nNearly a century later, in the 870s, the Vikings came back to Britain to settle. One of them was [[Eivor Varinsdottir]] of the [[Raven Clan]], an ally of the Hidden Ones. [[Alfred the Great|King Alfred]] of [[Wessex]] opposed her, and she succeeded anyway. She raided several coastal monasteries, among them [[Evesham Abbey]] on the [[Arwy River]] in [[Oxfordshire|Oxenefordscire]], [[Linforda]] near the [[Great Ouse River]], and [[Sancta Maria's Abbey]] on the [[Ver River]] in [[Essex|Essexe]].\n\nViking activity reached [[Ireland]] in the 9th century. A band of Vikings attacked [[Áed Findliath]], king of Ailech and High King of Ireland, before sailing on to [[Northumbria]]. After the [[Battle of Chippenham]], Eivor travelled to Ireland as well."
+    },
+    {
+      "heading": "Francia",
+      "media": [
+        "Assassin's Creed Valhalla: Blood Brothers",
+        "The Siege of Paris"
+      ],
+      "body": "Francia was heavily raided through the 9th century. In 845 Vikings under [[Ragnar Lothbrok]] besieged [[Paris]] and won. They plundered and occupied the city and left with silver and gold worth 7,000 livres.\n\nNearly forty years later, in 885 and 886, Paris was besieged again, this time by [[Rollo]], and Eivor came from England to help him. The [[Franks]] won that siege. The Vikings left with 700 livres of silver and carried on raiding into Burgundy."
+    },
+    {
+      "heading": "The North Atlantic and North America",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "By the early Middle Ages Vikings had reached [[North America]]. The earliest recorded explorer to arrive was [[Leif Ericson]], who landed at [[L'Anse aux Meadows]]. In the sagas he founded a colony in the region called [[Vinland]], and his party found what is now [[Newfoundland]].\n\nIn *Assassin's Creed: Rogue*, a Viking's sword broke in a fight, and its fragments, known as the [[Viking Sword|Viking sword]], were scattered through the northeast of the continent: [[New York City]], the [[River Valley|Hudson River Valley]] and the islands of the North Atlantic."
+    },
+    {
+      "heading": "The Order of the Ancients",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The expansion also touched the secret war in northern Europe. ||@Assassin's Creed: Valhalla: Eivor killed many influential members of the [[Order of the Ancients]] there, and the Order slowly faced extinction.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 793,
+      "month": 1,
+      "day": 6,
+      "label": "6 January 793",
+      "text": "The Lindisfarne raid, the earliest known Viking raid and the traditional start of the Viking Age.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Lindisfarne",
+      "refs": [
+        "Lindisfarne raid"
+      ]
+    },
+    {
+      "year": 845,
+      "label": "845",
+      "text": "Vikings under Ragnar Lothbrok besiege and occupy Paris, leaving with 7,000 livres of silver and gold.",
+      "media": [
+        "Assassin's Creed Valhalla: Blood Brothers"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Siege of Paris (845)",
+        "Ragnar Lothbrok"
+      ]
+    },
+    {
+      "year": 870,
+      "circa": true,
+      "label": "870s",
+      "text": "Eivor Varinsdottir and the Raven Clan settle in England and raid its monasteries.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Eivor Varinsdottir",
+        "Raven Clan"
+      ]
+    },
+    {
+      "year": 885,
+      "label": "885 to 886",
+      "text": "Rollo, with help from Eivor, besieges Paris. The Franks win, and the Vikings leave with 700 livres of silver.",
+      "media": [
+        "The Siege of Paris"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Rollo",
+        "Eivor Varinsdottir"
+      ]
+    },
+    {
+      "year": 1066,
+      "label": "1066",
+      "text": "Harold Godwinson defeats Harald Hardrada of Norway, the event that closes the Viking Age.",
+      "refs": [
+        "Harald Hardrada"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Lindisfarne",
+      "kind": "occurred-at",
+      "label": "first raid"
+    },
+    {
+      "to": "Ireland",
+      "kind": "occurred-at",
+      "label": "raided"
+    },
+    {
+      "to": "Paris",
+      "kind": "occurred-at",
+      "label": "besieged in 845 and 885"
+    },
+    {
+      "to": "North America",
+      "kind": "occurred-at",
+      "label": "reached by explorers"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major",
+      "note": "The Norse invasion of England frames the story."
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "supporting"
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed Valhalla: Blood Brothers",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – The Hidden Codex",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Sword of the White Horse",
+      "role": "supporting"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Viking expansion",
+      "url": "https://assassinscreed.fandom.com/wiki/Viking_expansion",
+      "site": "acwiki"
+    }
+  ]
+}

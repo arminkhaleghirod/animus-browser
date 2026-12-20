@@ -1,0 +1,232 @@
+{
+  "id": "kingdom-of-france",
+  "type": "faction",
+  "wiki_title": "Kingdom of France",
+  "name": "Kingdom of France",
+  "aliases": [],
+  "tagline": "Monarchy of Western Europe, ruled by the Capetians and their Valois and Bourbon branches",
+  "summary": "The Kingdom of France was one of the most powerful states of Europe, a monarchy with Paris as its capital. It grew out of West Francia and was ruled by the Capetian dynasty from 987 until the Revolution of 1792, with a Bourbon restoration from 1814 to 1848. In the games it appears most often as background history.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 843,
+    "end": 1848,
+    "label": "French monarchy, 843 to 1848"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 843,
+      "label": "843"
+    },
+    "dissolved": {
+      "year": 1848,
+      "label": "1848"
+    },
+    "headquarters": "Paris"
+  },
+  "sections": [
+    {
+      "heading": "From West Francia to the Bourbons",
+      "media": [
+        "Assassin's Creed: Heresy",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The kingdom began as [[Francia|West Francia]], the western half of the divided [[Carolingian Empire]]. It rose to power after the [[Hundred Years' War]], which it fought against its historic rival, the [[Kingdom of England]]. From 987 the throne belonged to the Capetian dynasty and its two cadet branches, the Valois and the [[House of Bourbon|Bourbons]].\n\nThe [[French Revolution]] overthrew the monarchy in 1792 and the [[First French Republic]] took its place. That republic later became the [[French Empire|First French Empire]] under [[Napoleon Bonaparte]]. After Napoleon fell in 1814 the Bourbons and their cadet branch, the Orléans, were restored and held the throne for three decades, until the French Second Republic was founded in 1848."
+    },
+    {
+      "heading": "The French army in Italy",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "[[Louis XII of France|Louis XII]] was crowned in 1498 and gave his distant cousin [[Octavian de Valois]] command of the Italian campaign, although Octavian had no experience of war. In 1499 Octavian met [[Cesare Borgia]] and [[Juan Borgia the Elder|Juan Borgia]] at the French court and went with the [[House of Borgia|Borgia]] to Italy. A general in both the French and Papal armies, he brought French troops to Rome, where by 1503 they were pressing against the barracks of the mercenary leader [[Bartolomeo d'Alviano]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 843,
+      "label": "843",
+      "text": "The kingdom is dated from this year, as the western Frankish state that grew out of the divided Carolingian Empire.",
+      "media": [
+        "Assassin's Creed: Heresy"
+      ],
+      "refs": [
+        "Francia",
+        "Carolingian Empire"
+      ]
+    },
+    {
+      "year": 987,
+      "label": "987",
+      "text": "The Capetian dynasty takes the throne; its Valois and Bourbon branches rule until 1792.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "House of Bourbon"
+      ]
+    },
+    {
+      "year": 1498,
+      "label": "1498",
+      "text": "Louis XII is crowned and puts his cousin Octavian de Valois in command of the Italian campaign.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Louis XII of France",
+        "Octavian de Valois"
+      ]
+    },
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Octavian de Valois meets Cesare and Juan Borgia at the French court and goes with them to Italy.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Kingdom of France",
+      "refs": [
+        "Octavian de Valois",
+        "Cesare Borgia",
+        "Juan Borgia the Elder"
+      ]
+    },
+    {
+      "year": 1792,
+      "label": "1792",
+      "text": "The French Revolution overthrows the monarchy, and the First French Republic replaces it.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "French Revolution",
+        "First French Republic"
+      ]
+    },
+    {
+      "year": 1814,
+      "label": "1814",
+      "text": "Napoleon falls, and the Bourbons and the Orléans branch are restored to the throne.",
+      "refs": [
+        "Napoleon Bonaparte",
+        "House of Bourbon"
+      ]
+    },
+    {
+      "year": 1848,
+      "label": "1848",
+      "text": "The French Second Republic is established and the monarchy ends."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Francia",
+      "kind": "successor-of",
+      "label": "origin as West Francia"
+    },
+    {
+      "to": "Kingdom of England",
+      "kind": "rival-of",
+      "label": "historic rival",
+      "note": "The two fought the Hundred Years' War."
+    },
+    {
+      "to": "Hundred Years' War",
+      "kind": "participated-in"
+    },
+    {
+      "to": "French Revolution",
+      "kind": "participated-in",
+      "note": "The revolution overthrew the monarchy in 1792."
+    },
+    {
+      "to": "First French Republic",
+      "kind": "predecessor-of",
+      "label": "republic that replaced it"
+    },
+    {
+      "to": "House of Bourbon",
+      "kind": "served-by",
+      "label": "ruling house",
+      "note": "The Bourbons were a cadet branch of the Capetians and ruled the kingdom until 1792."
+    },
+    {
+      "to": "Paris",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Octavian de Valois",
+      "kind": "served-by",
+      "label": "general in Italy",
+      "note": "Louis XII gave him command of the Italian campaign."
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "ally-of",
+      "label": "Borgia ally",
+      "note": "French troops under Octavian de Valois stood behind Cesare's campaign in Italy."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor",
+      "note": "First appearance."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "minor",
+      "note": "Appears only in the Contracts of Project Legacy."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "minor",
+      "note": "Appears only in Mediterranean Defense."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Freedom Cry",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "minor",
+      "note": "Cited for the monarchy's overthrow in 1792."
+    },
+    {
+      "media": "Assassin's Creed: Heresy",
+      "role": "minor",
+      "note": "Cited for the kingdom's origins and the Hundred Years' War."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Kingdom of France",
+      "url": "https://assassinscreed.fandom.com/wiki/Kingdom_of_France",
+      "site": "acwiki"
+    },
+    {
+      "title": "Octavian de Valois",
+      "url": "https://assassinscreed.fandom.com/wiki/Octavian_de_Valois",
+      "site": "acwiki"
+    }
+  ]
+}

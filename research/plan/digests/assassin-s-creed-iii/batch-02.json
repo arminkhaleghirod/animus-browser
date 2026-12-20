@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "batch": 2,
+  "of": 12,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-iii/02.md",
+  "pages": [
+    {
+      "title": "The Surgeon",
+      "slug": "the-surgeon",
+      "path": "research/cache/acwiki/text/th/the-surgeon.wiki",
+      "date": "10 July 1754",
+      "location": "Boston, Massachusetts Bay, British America",
+      "source": "Haytham Kenway",
+      "length": 11986
+    },
+    {
+      "title": "The Soldier",
+      "slug": "the-soldier",
+      "path": "research/cache/acwiki/text/th/the-soldier.wiki",
+      "date": "13 July 1754",
+      "location": "Boston, Massachusetts Bay, British America",
+      "source": "Haytham Kenway",
+      "length": 7567
+    },
+    {
+      "title": "Infiltrating Southgate",
+      "slug": "infiltrating-southgate",
+      "path": "research/cache/acwiki/text/in/infiltrating-southgate.wiki",
+      "date": "14 July 1754",
+      "location": "Boston, Massachusetts Bay, British America",
+      "source": "Haytham Kenway",
+      "length": 14414
+    },
+    {
+      "title": "Unconvinced",
+      "slug": "unconvinced",
+      "path": "research/cache/acwiki/text/un/unconvinced.wiki",
+      "date": "15 November 1754",
+      "location": "Boston, Massachusetts Bay, British America",
+      "source": "Haytham Kenway",
+      "length": 9416
+    },
+    {
+      "title": "Execution is Everything",
+      "slug": "execution-is-everything",
+      "path": "research/cache/acwiki/text/ex/execution-is-everything.wiki",
+      "date": "15 November 1754",
+      "location": "Frontier, British America",
+      "source": "Haytham Kenway",
+      "length": 5158
+    }
+  ]
+}

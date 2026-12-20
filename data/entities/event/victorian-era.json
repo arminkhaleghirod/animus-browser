@@ -1,0 +1,156 @@
+{
+  "id": "victorian-era",
+  "type": "event",
+  "wiki_title": "Victorian era",
+  "name": "Victorian era",
+  "aliases": [],
+  "tagline": "The reign of Queen Victoria, 1837 to 1901, and the period of Assassin's Creed: Syndicate",
+  "summary": "The Victorian era is the period in which the British Empire was ruled by Queen Victoria, from 1837 to 1901. It was an age of industry and scientific output, and of stark social inequality. *Assassin's Creed: Syndicate* and its expansions are set in it.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1837,
+    "end": 1901,
+    "label": "Victorian Britain"
+  },
+  "facts": {
+    "start": {
+      "year": 1837,
+      "label": "1837"
+    },
+    "end": {
+      "year": 1901,
+      "label": "1901"
+    },
+    "place": "United Kingdom",
+    "part_of": "Industrial Revolution"
+  },
+  "sections": [
+    {
+      "heading": "The period",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "The era takes its name from [[Victoria]], queen of the [[British Empire]] from 1837 to 1901. It fell within the [[Industrial Revolution]], and was marked by scientific output as well as stark social inequality. The [[Assassins]] and the [[Templars]] both worked in it.\n\n*Assassin's Creed: Syndicate* shows the age through its set dressing: the Palace of Westminster, factories and terraced housing, railway termini such as King's Cross, Bethlem Royal Hospital as one of the mental asylums that spread in this period, and Charles Darwin."
+    },
+    {
+      "heading": "1888 and the Whitechapel murders",
+      "media": [
+        "Jack the Ripper (DLC)",
+        "Assassin's Creed: Syndicate"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)",
+      "body": "The [[Liberation of London|fall]] of the [[British Rite of the Templar Order|British Templars]] and their [[Grand Master of the Templar Order|Grand Master]], [[Crawford Starrick]], came about twenty years earlier. In 1888 the danger came from inside the Assassins: a former pupil, later called [[Jack the Ripper]], had taken up an extremist reading of [[the Creed]].\n\nSeveral women of the [[British Brotherhood of Assassins]] hoped to stop him and took on the identities of four Whitechapel prostitutes: [[Mary Ann Nichols]], [[Annie Chapman]], [[Elizabeth Stride]] and [[Catherine Eddowes]]. Jack murdered them for it, then turned on other prostitutes in the district and spread terror through it. Chief Inspector [[Frederick Abberline]] of the [[Metropolitan Police Service]] solved the case with the help of the Master Assassin [[Evie Frye]]. Both made sure that Jack's identity and earlier allegiances stayed secret."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1837,
+      "label": "1837",
+      "text": "Victoria becomes ruler of the British Empire, opening the era.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "United Kingdom",
+      "refs": [
+        "Victoria"
+      ]
+    },
+    {
+      "year": 1888,
+      "label": "1888",
+      "text": "A former Assassin pupil, later called Jack the Ripper, murders the women who tried to stop him and then terrorizes Whitechapel; Abberline and Evie Frye solve the case and keep his identity hidden.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "Whitechapel",
+      "refs": [
+        "Jack the Ripper",
+        "Frederick Abberline",
+        "Evie Frye",
+        "Whitechapel murders"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    },
+    {
+      "year": 1901,
+      "label": "1901",
+      "text": "The era ends.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "United Kingdom"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Industrial Revolution",
+      "kind": "part-of",
+      "label": "Industrial Revolution"
+    },
+    {
+      "to": "United Kingdom",
+      "kind": "occurred-at",
+      "label": "United Kingdom"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor",
+      "note": "First appears in Divine Science, Chapter 4: Frater V.O.V."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "major",
+      "note": "Setting period of the entire story."
+    },
+    {
+      "media": "The Dreadful Crimes",
+      "role": "major"
+    },
+    {
+      "media": "The Last Maharaja",
+      "role": "major"
+    },
+    {
+      "media": "Jack the Ripper (DLC)",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Locus",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Victorian era",
+      "url": "https://assassinscreed.fandom.com/wiki/Victorian_era",
+      "site": "acwiki"
+    }
+  ]
+}

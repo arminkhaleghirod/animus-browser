@@ -1,0 +1,96 @@
+{
+  "assignment": "wave1b",
+  "batch": 109,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "american-revolutionary-war",
+      "title": "American Revolutionary War",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/am/american-revolutionary-war.wiki",
+      "source_chars": 10664,
+      "wikipedia": null,
+      "output": "data/entities/event/american-revolutionary-war.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Setting war; Connor fights through its major battles"
+        },
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Aveline's smugglers deliver supplies to American Patriots"
+        }
+      ]
+    },
+    {
+      "id": "renaissance",
+      "title": "Renaissance",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/re/renaissance.wiki",
+      "source_chars": 10238,
+      "wikipedia": null,
+      "output": "data/entities/event/renaissance.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "The era of Ezio's story in Italy"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "The era the story is set in; Rome's rebirth is its backdrop."
+        }
+      ]
+    },
+    {
+      "id": "seven-years-war",
+      "title": "Seven Years' War",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/se/seven-years-war.wiki",
+      "source_chars": 9253,
+      "wikipedia": null,
+      "output": "data/entities/event/seven-years-war.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Opening conflict that sets up Haytham's arrival"
+        },
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Its end sets up Spanish rule over New Orleans"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Historical war framing the entire campaign."
+        }
+      ]
+    },
+    {
+      "id": "defense-of-masyaf",
+      "title": "Defense of Masyaf",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/de/defense-of-masyaf.wiki",
+      "source_chars": 8384,
+      "wikipedia": null,
+      "output": "data/entities/event/defense-of-masyaf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Templar retaliation against the Assassin fortress"
+        }
+      ]
+    }
+  ]
+}

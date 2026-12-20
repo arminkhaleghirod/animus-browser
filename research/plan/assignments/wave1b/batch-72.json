@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 72,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "hope-jensen",
+      "title": "Hope Jensen",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ho/hope-jensen.wiki",
+      "source_chars": 17147,
+      "wikipedia": null,
+      "output": "data/entities/character/hope-jensen.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "antagonist",
+          "note": "New York Assassin chief whom Shay kills, breaking the local network."
+        }
+      ]
+    },
+    {
+      "id": "aspasia",
+      "title": "Aspasia",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/aspasia.wiki",
+      "source_chars": 16602,
+      "wikipedia": null,
+      "output": "data/entities/character/aspasia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "major",
+          "note": "Perikles' partner who secretly led the Cult of Kosmos"
+        }
+      ]
+    },
+    {
+      "id": "lucy-thorne",
+      "title": "Lucy Thorne",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lu/lucy-thorne.wiki",
+      "source_chars": 16409,
+      "wikipedia": null,
+      "output": "data/entities/character/lucy-thorne.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Templar agent who takes the Shroud key from Evie"
+        }
+      ]
+    }
+  ]
+}

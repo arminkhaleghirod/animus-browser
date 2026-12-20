@@ -1,0 +1,187 @@
+{
+  "id": "sample-17-project",
+  "type": "faction",
+  "wiki_title": "Sample 17 Project",
+  "name": "Sample 17 Project",
+  "aliases": [],
+  "tagline": "Abstergo Entertainment project that explored the genetic memories of Desmond Miles's ancestors",
+  "summary": "The Sample 17 Project was an Abstergo Industries initiative run through Abstergo Entertainment. Its analysts explored the genetic memories of Desmond Miles's ancestors, looking for material for Animus programs and films, while Abstergo Industries wanted Pieces of Eden. It produced the 2014 film Devils of the Caribbean and fed the Helix Navigator.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 2012,
+    "end": 2014,
+    "label": "Abstergo, 2012 to 2014"
+  },
+  "facts": {
+    "kind": "company",
+    "parent": "Abstergo Entertainment",
+    "leaders": [
+      {
+        "who": "Olivier Garneau"
+      },
+      {
+        "who": "Melanie Lemay"
+      }
+    ],
+    "creed": "Mine the genetic memories of Desmond Miles's ancestors for entertainment material and for the location of Isu technology."
+  },
+  "sections": [
+    {
+      "heading": "Two purposes",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The Sample 17 Project was an [[Abstergo Industries]] initiative run through [[Abstergo Entertainment]]. It set out to explore the [[Genetic memory|genetic memories]] of the ancestors of [[Desmond Miles]], formerly Subject 17 of the [[Animus Project]]. Entertainment staff combed those lives for material for Animus Omega programs, feature films and related products.\n\nAbstergo Industries wanted something else from the same work: new [[Piece of Eden|Pieces of Eden]] and other [[Isu]] technology. Much of its method came from Abstergo's early 1980s work on the [[Surrogate Initiative]]."
+    },
+    {
+      "heading": "Samples and ancestors",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed III"
+      ],
+      "body": "||@Assassin's Creed III: After Desmond died in the [[Grand Temple]] activating the [[global aurora borealis device]] on 21 December 2012, technicians collected blood and saliva samples from his body.|| The project worked from that material. Even a light decoding pass let its analysts pick out at least four ancestors: [[Altaïr Ibn-La'Ahad]], [[Ezio Auditore da Firenze|Ezio Auditore]], [[Edward Kenway]] and [[Ratonhnhaké:ton]]. The Surrogate Initiative's methods let them explore these memories without a direct biological link to the person being studied."
+    },
+    {
+      "heading": "Leadership, results and public releases",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "[[Olivier Garneau]] headed the project first. [[Melanie Lemay]] took over after he disappeared on his way to a shareholders meeting in [[Chicago]]. ||@Assassin's Creed: Origins: Garneau was murdered there.||\n\nThe first success came in November 2013, when the team finalized the memories of Edward Kenway. After thorough analysis the other three ancestors were judged risky or weak investments and dropped.\n\nIn 2014 Abstergo Entertainment released the film [[Devils of the Caribbean]], loosely based on Kenway's memories. Audiences and critics received it poorly, and a training document for the [[Helix]] team called it \"a frightful mess of clichés\". The same year Abstergo released the Helix Navigator, which gave the public virtual experiences. Some were based on memories studied by the project: Altaïr, Ezio, Ratonhnhaké:ton and Kenway, even though the first three had been dropped."
+    }
+  ],
+  "moments": [
+    {
+      "year": 2012,
+      "month": 12,
+      "day": 21,
+      "label": "21 December 2012",
+      "text": "Desmond Miles dies in the Grand Temple after activating the global aurora borealis device, and technicians collect blood and saliva samples from his body for the project.",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Grand Temple",
+      "refs": [
+        "Desmond Miles",
+        "Grand Temple",
+        "Global aurora borealis device"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "label": "November 2013",
+      "text": "The project finalizes the memories of Edward Kenway, its first success.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 2014,
+      "label": "2014",
+      "text": "Abstergo Entertainment releases the film Devils of the Caribbean, loosely based on Kenway's memories.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Devils of the Caribbean",
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 2014,
+      "label": "2014",
+      "text": "Abstergo releases the Helix Navigator, which offers experiences based on the memories of Altaïr, Ezio, Ratonhnhaké:ton and Kenway.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Helix",
+        "Altaïr Ibn-La'Ahad",
+        "Ezio Auditore da Firenze",
+        "Ratonhnhaké:ton",
+        "Edward Kenway"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abstergo Entertainment",
+      "kind": "part-of",
+      "label": "operating division",
+      "note": "The project ran through the entertainment branch."
+    },
+    {
+      "to": "Abstergo Industries",
+      "kind": "part-of",
+      "label": "parent company",
+      "note": "Industries wanted the project to locate Pieces of Eden and Isu technology."
+    },
+    {
+      "to": "Surrogate Initiative",
+      "kind": "successor-of",
+      "label": "earlier research",
+      "note": "The project drew heavily on research Abstergo did with the initiative in the early 1980s."
+    },
+    {
+      "to": "Olivier Garneau",
+      "kind": "commanded-by",
+      "label": "first head"
+    },
+    {
+      "to": "Melanie Lemay",
+      "kind": "commanded-by",
+      "label": "second head",
+      "note": "She took over after Garneau disappeared."
+    },
+    {
+      "to": "Devils of the Caribbean",
+      "kind": "created",
+      "label": "film",
+      "note": "Abstergo Entertainment released it in 2014, loosely based on Edward Kenway's memories."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major",
+      "note": "Abstergo initiative mining Desmond's DNA for Precursor sites and film material."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The project was introduced in the modern-day sections of Assassin's Creed IV: Black Flag (2013) as an in-universe reason for Abstergo to keep studying Desmond Miles's ancestors. From Rogue and Unity in 2014 the series moved away from his ancestry, the plotline was dropped, and the project's ultimate fate was left unresolved.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sample 17 Project",
+      "url": "https://assassinscreed.fandom.com/wiki/Sample_17_Project",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "id": "thief",
+  "type": "faction",
+  "wiki_title": "Thief",
+  "name": "Thief",
+  "aliases": [],
+  "tagline": "Street thieves and guilds, often allied with the Assassins against corrupt rulers",
+  "summary": "Thieves appear across the series, from the child network of 9th-century Anbar to the Renaissance guilds of Florence, Venice, Rome, Constantinople and Spain, and the urchins of colonial America and Victorian London. Many guilds took only from the corrupt and worked with the Assassins, while others, like the Borgia-backed Cento Occhi, preyed on the poor. Ezio Auditore, Basim, Shay Cormac and the Frye twins all dealt with them.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 801,
+    "end": 1868,
+    "label": "9th century to 1868"
+  },
+  "facts": {
+    "kind": "gang",
+    "headquarters": "La Volpe Addormentata",
+    "leaders": [
+      {
+        "who": "La Volpe"
+      },
+      {
+        "who": "Antonio de Magianis"
+      },
+      {
+        "who": "Dervis"
+      },
+      {
+        "who": "Lupo Gallego"
+      },
+      {
+        "who": "Luis Chico"
+      },
+      {
+        "who": "Hope Jensen"
+      },
+      {
+        "who": "Clara O'Dea"
+      }
+    ],
+    "creed": "Steal from the corrupt and the wealthy, never from the poor."
+  },
+  "sections": [
+    {
+      "heading": "Before the guilds",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In the Classical era thieves were not organized into guilds. [[Bandit]]s and [[Piracy|pirates]] took money and valuables in raids, and raiders or armies plundered ancient ruins and tombs such as the [[Knossos Palace]] and the [[Great Pyramid of Giza]] for treasures and artifacts. Secret groups like the [[Cult of Kosmos]] and the [[Order of the Ancients]] did the same in their search for [[Piece of Eden|Isu technology]]."
+    },
+    {
+      "heading": "Dervis and the children of Anbar",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Assassin's Creed: Mirage – Daughter of No One"
+      ],
+      "body": "In the 9th century the [[Abbasid Caliphate|Abbasid]] peddler [[Dervis]] ran a network of child thieves in [[Anbar]], whom he fed and sheltered and paid for their services. He had been a street urchin himself and treated the children with care. They stole only from the corrupt authorities, and he sold the goods to his clients and kept some rarer pieces for his own collection.\n\n[[Basim Ibn Ishaq]] had turned to theft as a child to survive in [[Baghdad]], using [[Eagle Vision]] to spot valuables. In Anbar he joined Dervis and became the network's most skilled thief, which brought him its most important contracts. Many were commissioned by the [[Assassins|Hidden Ones]], who used the network to obtain items and information. On one of these jobs Basim met the [[Master Assassin]] [[Roshan]] and set out to impress her by stealing an [[Memory Seals|artifact]] from the [[caliph]]'s [[Winter Palace, Anbar|Winter Palace]]. ||@Assassin's Creed: Mirage: He was caught inside and had to kill the caliph [[Al-Mutawakkil]] in self-defense. The guards began a manhunt for every thief in Anbar, and Dervis's whole network was executed.||\n\nDervis survived and moved to Baghdad, where he went on working for the Hidden Ones and the [[Zanj Rebellion|Zanj rebels]]. ||@Assassin's Creed: Mirage: When he met Basim again, by then a Hidden One, he asked for his help in stealing artifacts from Baghdad's wealthy to sell for the rebellion's funds.||"
+    },
+    {
+      "heading": "Thieves and the Assassins of the Crusades",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "During the [[Third Crusade]] one main way for the [[Levantine Brotherhood of Assassins|Levantine Assassins]] to gather intelligence before a killing was to take letters, maps and logistical reports. They followed carriers or listened in on conversations to find who held guard-rotation maps, blueprints of fortified entrances or letters about secret alliances. They also worked with local informants who had already stolen documents from Templar associates, and lower-ranking Assassins sometimes carried stolen material to senior members. Assassins picked up extra throwing knives by pickpocketing thugs."
+    },
+    {
+      "heading": "The Renaissance guilds of Italy",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed II: Discovery",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "During the [[Renaissance]] professional thieves were one of the factions that could be hired, with [[courtesans]], [[mercenaries]] and the [[Romani]]. They were skilled [[Freerunning|freerunners]] and had guilds in several cities. The Florentine, Venetian and Roman guilds were allied with the Assassin Order. They refused to steal from the poor and fought the local corrupt nobility. [[La Volpe]] led the Florentine guild and later the Roman one, and [[Antonio de Magianis]] ran the Venetian guild. Other thieves worked on their own. The [[Cento Occhi]], allied with the [[House of Borgia]], tried to counter the Assassins.\n\n[[Ezio Auditore da Firenze]] both helped thieves and used them from early on. ||@Assassin's Creed II: A thief had urged him to run from the guards at his family's execution.|| In Florence in 1478 La Volpe sent [[Corradin|one of his thieves]] to lead Ezio to him, and told him how to find [[Francesco de' Pazzi]]. In 1481 Ezio helped [[Rosa]] of the Venetian guild and allied with the thieves there to get into the [[Palazzo della Seta]]. ||@Assassin's Creed II: Together they took the building after Ezio assassinated [[Emilio Barbarigo]] in 1485.|| Some time before 1499 the Venetian [[Paganino]] ||@Assassin's Creed: Brotherhood: betrayed his allies and became a Templar spy, passing on what he knew of the Assassins and their base at [[Monteriggioni]]. His information led to the fall of Monteriggioni at the start of 1500.||\n\nIn Rome Ezio allied his new Guild with La Volpe's thieves and helped them set up their headquarters in [[La Volpe Addormentata]]. There he learned of their rivalry with the Cento Occhi, who stole from the poor and terrorized the people of Rome. At La Volpe's request Ezio fought beside his thieves in brawls, damaged the Cento Occhi's name with the Borgia ||@Assassin's Creed: Brotherhood: and killed the guild's leaders||."
+    },
+    {
+      "heading": "Constantinople and Spain",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "In 1511 Ezio visited the Thieves Guild of [[Constantinople]], which was in trouble because a snitch was tipping off the city guards. His investigation showed that a lord named [[Halim]] was bribing the snitch. As in Italy, the Ottoman thieves were allied with the local Assassins, led by [[Yusuf Tazim]], and Ezio could hire them for a small fee.\n\nIn Spain thieves also formed guilds, among them the [[Cien Ojos]] under [[Luis Chico]]. Many were allied with the [[Spanish Brotherhood of Assassins|Spanish Assassins]], and some members joined the Order: Luis, [[Constanza Ramos]], [[Lupo Gallego]] and his daughters [[Rosa Gallego|Rosa]] and [[Luisa Gallego|Luisa]]. The largest Spanish guild sat in [[Madrid]] under Lupo, the \"King of Thieves\". It had branches in other cities, including [[Seville]], where it ran the [[brothel]] *[[La Reina Sonriente]]*."
+    },
+    {
+      "heading": "Colonial America, New Orleans and Victorian London",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III",
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In the Caribbean, pirates plundered [[plantation]]s, [[fort]]s and [[ship]]s. In British America many children became thieves to survive, among them [[Liam O'Brien]], [[Hope Jensen]] and [[Jack Weeks]]. Their skills drew the attention of the local [[American Brotherhood of Assassins|Assassins]] and [[American Rite of the Templar Order|Templars]], who took them in. Hope led a gang that worked in [[New York City]], the [[River Valley]] and the North Atlantic, committing thefts and rackets. During the [[Seven Years' War]] the former Assassin [[Shay Cormac]] allied with the Templars and set out to stop the gang's crimes against civilians. In October 1759 he and Weeks, disguised as gang members, robbed a military outpost in New York as a false flag. ||@Assassin's Creed: Rogue: The British Army moved against the gang and destroyed it.||\n\nIn [[New Orleans]] thugs harassed the Assassin [[Aveline de Grandpré]] when she went out in her Lady guises, and she pickpocketed people for [[jeweled brooch]]es, [[Voodoo dolls]] and [[Assassins' coin]]s. During the [[American Revolutionary War]] orphans in [[Boston]] and New York formed thief guilds and set the Assassin [[Ratonhnhaké:ton]] challenges to join them.\n\nBy 1868 orphans from Babylon Alley in London, led by [[Clara O'Dea]], stole to survive and to rescue children forced to work in the [[Blighters]]' factories. They allied with the twin Assassins [[Jacob Frye|Jacob]] and [[Evie Frye]] and gave them ammunition for their work freeing the children. The Fryes also chased down pickpockets who were not part of the group and returned what they had taken."
+    }
+  ],
+  "moments": [
+    {
+      "year": 850,
+      "circa": true,
+      "label": "9th century",
+      "text": "Dervis runs a network of child thieves in Anbar. Basim Ibn Ishaq joins and becomes its best thief, taking contracts for the Hidden Ones.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Anbar",
+      "refs": [
+        "Dervis",
+        "Basim Ibn Ishaq",
+        "Anbar"
+      ]
+    },
+    {
+      "year": 850,
+      "circa": true,
+      "label": "9th century",
+      "text": "After Basim kills the caliph during a theft at the Winter Palace, the guards hunt every thief in Anbar and Dervis's network is executed. Dervis moves to Baghdad.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Anbar",
+      "refs": [
+        "Dervis",
+        "Basim Ibn Ishaq",
+        "Al-Mutawakkil",
+        "Winter Palace, Anbar"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "La Volpe has one of his thieves bring Ezio to him, then tells him how to find Francesco de' Pazzi.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "La Volpe",
+        "Ezio Auditore da Firenze",
+        "Francesco de' Pazzi",
+        "Corradin"
+      ]
+    },
+    {
+      "year": 1481,
+      "label": "1481",
+      "text": "Ezio helps the Venetian thief Rosa and allies with the city's thieves to get into the Palazzo della Seta.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Rosa",
+        "Palazzo della Seta"
+      ]
+    },
+    {
+      "year": 1485,
+      "label": "1485",
+      "text": "Ezio assassinates Emilio Barbarigo, and he and the Venetian thieves take the Palazzo della Seta.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Emilio Barbarigo",
+        "Palazzo della Seta"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1499,
+      "circa": true,
+      "label": "Before 1499",
+      "text": "The Venetian thief Paganino becomes a Templar spy and passes on information about the Assassins and Monteriggioni.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Paganino",
+        "Templars",
+        "Monteriggioni"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1500,
+      "label": "New Year 1500",
+      "text": "Monteriggioni falls, a result of Paganino's information.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Paganino",
+        "Siege of Monteriggioni"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Ezio visits the Constantinople Thieves Guild, which is troubled by a snitch tipping off the city guards, and finds that the lord Halim is bribing the informer.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Halim",
+        "Ezio Auditore da Firenze",
+        "Yusuf Tazim"
+      ]
+    },
+    {
+      "year": 1759,
+      "month": 10,
+      "label": "October 1759",
+      "text": "Shay Cormac and Jack Weeks rob a military outpost in New York disguised as Hope Jensen's gang members, provoking the British Army into destroying the gang.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "New York City",
+      "refs": [
+        "Shay Cormac",
+        "Jack Weeks",
+        "Hope Jensen",
+        "British Army"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "year": 1868,
+      "label": "By 1868",
+      "text": "The orphans of Babylon Alley under Clara O'Dea steal to survive and to free children from the Blighters' factories. They ally with Jacob and Evie Frye.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Clara O'Dea",
+        "Jacob Frye",
+        "Evie Frye",
+        "Blighters"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassins",
+      "kind": "ally-of",
+      "label": "Assassin Order",
+      "note": "The Florentine, Venetian, Roman, Ottoman and Spanish guilds worked with local Assassins."
+    },
+    {
+      "to": "La Volpe",
+      "kind": "commanded-by",
+      "label": "leader of the Florentine and Roman guilds"
+    },
+    {
+      "to": "Antonio de Magianis",
+      "kind": "commanded-by",
+      "label": "leader of the Venetian guild"
+    },
+    {
+      "to": "Dervis",
+      "kind": "commanded-by",
+      "label": "head of the Anbar network",
+      "note": "A peddler who ran the child thieves of Anbar."
+    },
+    {
+      "to": "Lupo Gallego",
+      "kind": "commanded-by",
+      "label": "King of Thieves",
+      "note": "Led the largest Spanish guild, in Madrid."
+    },
+    {
+      "to": "Luis Chico",
+      "kind": "commanded-by",
+      "label": "leader of the Cien Ojos"
+    },
+    {
+      "to": "Hope Jensen",
+      "kind": "commanded-by",
+      "label": "gang leader",
+      "note": "Led a thieving gang in New York City, the River Valley and the North Atlantic."
+    },
+    {
+      "to": "Clara O'Dea",
+      "kind": "commanded-by",
+      "label": "leader of the Babylon Alley orphans"
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "served-by",
+      "label": "master thief of Anbar"
+    },
+    {
+      "to": "Rosa",
+      "kind": "served-by",
+      "label": "Venetian thief"
+    },
+    {
+      "to": "Corradin",
+      "kind": "served-by",
+      "label": "Florentine thief",
+      "note": "Led Ezio to La Volpe in 1478."
+    },
+    {
+      "to": "Paganino",
+      "kind": "betrayed-by",
+      "label": "Venetian thief turned Templar spy",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Constanza Ramos",
+      "kind": "served-by",
+      "label": "Spanish thief who joined the Assassins"
+    },
+    {
+      "to": "Luisa Gallego",
+      "kind": "served-by",
+      "label": "Spanish thief who joined the Assassins"
+    },
+    {
+      "to": "Rosa Gallego",
+      "kind": "served-by",
+      "label": "Spanish thief who joined the Assassins"
+    },
+    {
+      "to": "Liam O'Brien",
+      "kind": "served-by",
+      "label": "child thief later inducted by the Assassins"
+    },
+    {
+      "to": "Jack Weeks",
+      "kind": "served-by",
+      "label": "child thief later inducted by the Templars"
+    },
+    {
+      "to": "Cento Occhi",
+      "kind": "rival-of",
+      "label": "Borgia-allied guild",
+      "note": "Stole from the poor and terrorized Rome; Ezio and La Volpe's thieves fought it."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "Used and aided the thieves' guilds of Florence, Venice, Rome and Constantinople."
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "Traded with the Babylon Alley orphans."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "ally-of",
+      "label": "ally"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "ally-of",
+      "label": "challenger",
+      "note": "Boston and New York orphan guilds set him challenges."
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "enemy-of",
+      "label": "Templar enemy of Hope's gang"
+    },
+    {
+      "to": "Yusuf Tazim",
+      "kind": "ally-of",
+      "label": "Ottoman Assassin leader"
+    },
+    {
+      "to": "Spanish Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Spanish Assassins"
+    },
+    {
+      "to": "Zanj Rebellion",
+      "kind": "participated-in",
+      "label": "Zanj revolt",
+      "note": "Dervis supplied the rebels with money from stolen artifacts."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "minor",
+      "note": "First appearance. Targets for pickpocketing during the Third Crusade."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "Florentine and Venetian guilds; thieves can be hired."
+    },
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor",
+      "note": "Cento Occhi thieves can be trained for missions."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major",
+      "note": "La Volpe's Roman guild helps Ezio against the Cento Occhi."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "supporting",
+      "note": "The Constantinople guild and its snitch problem."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "minor",
+      "note": "Orphan guilds in Boston and New York."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "minor",
+      "note": "Thugs in New Orleans."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting",
+      "note": "Hope Jensen's gang."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "supporting",
+      "note": "Clara O'Dea's urchins."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting",
+      "note": "Spanish guilds around Lupo Gallego and Luis Chico. Its expansion The Art of the Heist is also listed."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "major",
+      "note": "Dervis's network in Anbar."
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In *Assassin's Creed II* thieves are generally better equipped in Venice than in Florence.",
+      "kind": "development"
+    },
+    {
+      "text": "In *Assassin's Creed: Lineage*, the courier whom Giovanni Auditore intercepts is dressed much like a thief.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thief",
+      "url": "https://assassinscreed.fandom.com/wiki/Thief",
+      "site": "acwiki"
+    }
+  ]
+}

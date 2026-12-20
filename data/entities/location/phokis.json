@@ -1,0 +1,82 @@
+{
+  "id": "phokis",
+  "type": "location",
+  "wiki_title": "Phokis",
+  "name": "Phokis",
+  "aliases": [
+    "Phocis"
+  ],
+  "tagline": "Central Greek region that holds the Sanctuary of Delphi",
+  "summary": "Phokis was a region of ancient Greece that contained the Sanctuary of Delphi, on the slopes of Grand Mount Parnassos. It is a region in *Assassin's Creed: Odyssey*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -431,
+    "label": "Classical Greece, 431 BCE"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Greece",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Region of the Oracle",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Phokis lay in the centre of ancient [[Greece]]. The [[Sanctuary of Delphi]] stood on the slopes of [[Grand Mount Parnassos]], which the Greeks once took to be the centre of the [[Earth|world]]. Pilgrims came for centuries to the [[Temple of Apollo, Delphi|Temple of Apollo]] to put questions about their future to the [[Pythia|Oracle of Delphi]]. The region's main income was the fees collected from visitors passing through [[Kirrha]], the harbour of Delphi. Few residents lived there year-round, yet the steady flow of pilgrims kept the numbers high. The Sanctuary's staff, the Pythia among them, lived in the nearby [[Chora of Delphi]].\n\nThe landscape in autumn mixes deciduous trees with the sacred [[olive]] groves. Within Phokis are Grand Mount Parnassos, the [[Hill of the Sacred War]], [[Pilgrim's Landing]], the [[Valley of the Nymph]] and the [[Valley of the Snake]]. The [[Isle of Thisvi]] also counts as part of the region."
+    },
+    {
+      "heading": "Kassandra at Kirrha and Delphi, 431 BCE",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In 431 BCE the Spartan [[Mercenary|misthios]] [[Kassandra]] came to Kirrha and reported to [[Elpenor]], bringing [[Nikolaos]]' helmet and word of his fate. ||Elpenor betrayed her.|| She then followed [[Barnabas]] to Delphi to consult the Pythia."
+    }
+  ],
+  "moments": [
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Kassandra reports to Elpenor at Kirrha with Nikolaos' helmet, then follows Barnabas to Delphi.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Kirrha",
+      "refs": [
+        "Kassandra",
+        "Elpenor",
+        "Barnabas"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Greece",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "Kassandra reports to Elpenor at Kirrha, then follows Barnabas to Delphi."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The emblem of Phokis shows two white dolphins flanking a golden sacrificial tripod. The dolphins refer to the legend that Apollo founded the sanctuary at Delphi by appearing as a dolphin.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Phokis",
+      "url": "https://assassinscreed.fandom.com/wiki/Phokis",
+      "site": "acwiki"
+    }
+  ]
+}

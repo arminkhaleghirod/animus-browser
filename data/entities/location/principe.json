@@ -1,0 +1,72 @@
+{
+  "id": "principe",
+  "type": "location",
+  "wiki_title": "Príncipe",
+  "name": "Príncipe",
+  "aliases": [],
+  "tagline": "Portuguese island off West Africa and slave-trade station in the 1710s and 1720s",
+  "summary": "Príncipe is the northernmost and smallest of the two main islands of São Tomé and Príncipe, off the west coast of Africa. Portugal colonized it in the 17th century and it became a major station of the slave trade.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1719,
+    "end": 1722,
+    "label": "Portuguese slave-trade island"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Africa",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A slave-trade island",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "A fort on a cliff over the sea guarded the island, with a small village and docks below it. Before 1719 the *[[Princess]]* called here regularly to take on slaves bound for the [[Caribbean|West Indies]]. When the [[Templars]] [[Josiah Burgess]] and [[John Cockram]] seized the ship, their target, the [[Sages|Sage]] [[Bartholomew Roberts]], hid in the jungle. ||The pirate captain [[Edward Kenway]] found him, killed the Templars and freed the crew.||\n\nBy 1722 Roberts had made Príncipe his headquarters. Edward, whose assassination target Roberts had become, crossed the compound but Roberts spotted him and jumped onto the mast of his ship, the *[[Royal Fortune]]*. Edward followed in the *[[Jackdaw]]*, the ships fought in the bay, ||and Edward boarded the *Royal Fortune* and killed the Sage||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1722,
+      "label": "1722",
+      "text": "Edward Kenway infiltrates Roberts's headquarters on Príncipe. ||Edward kills him aboard the Royal Fortune after a battle in the bay.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Príncipe",
+      "refs": [
+        "Edward Kenway",
+        "Bartholomew Roberts",
+        "Royal Fortune",
+        "Jackdaw"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Africa",
+      "kind": "located-in",
+      "label": "continent",
+      "note": "The island lies off the west coast."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting",
+      "note": "Edward finds Roberts here, then hunts him through the compound and kills him in a ship battle in the bay."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Príncipe",
+      "url": "https://assassinscreed.fandom.com/wiki/Príncipe",
+      "site": "acwiki"
+    }
+  ]
+}

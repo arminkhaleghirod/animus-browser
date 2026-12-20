@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 1,
+  "of": 61,
+  "group": "chain 1 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/01.md",
+  "pages": [
+    {
+      "title": "Battle of Thermopylae (memory)",
+      "slug": "battle-of-thermopylae-memory",
+      "path": "research/cache/acwiki/text/ba/battle-of-thermopylae-memory.wiki",
+      "date": "480 BCE",
+      "location": "Malis, Greece",
+      "source": "Leonidas I of Sparta",
+      "length": 4988
+    },
+    {
+      "title": "So It Begins",
+      "slug": "so-it-begins",
+      "path": "research/cache/acwiki/text/so/so-it-begins.wiki",
+      "date": "431 BCE",
+      "location": "Kephallonia, Greece",
+      "source": "Kassandra",
+      "length": 14117
+    },
+    {
+      "title": "Debt Collector",
+      "slug": "debt-collector",
+      "path": "research/cache/acwiki/text/de/debt-collector.wiki",
+      "date": "431 BCE",
+      "location": "Kephallonia, Greece",
+      "source": "Kassandra",
+      "length": 14963
+    },
+    {
+      "title": "An Eye for an Eye (Odyssey)",
+      "slug": "an-eye-for-an-eye-odyssey",
+      "path": "research/cache/acwiki/text/an/an-eye-for-an-eye-odyssey.wiki",
+      "date": "431 BCE",
+      "location": "Kephallonia, Greece",
+      "source": "Kassandra",
+      "length": 9883
+    },
+    {
+      "title": "Fancy Guests",
+      "slug": "fancy-guests",
+      "path": "research/cache/acwiki/text/fa/fancy-guests.wiki",
+      "date": "431 BCE",
+      "location": "Kephallonia, Greece",
+      "source": "Kassandra",
+      "length": 4873
+    },
+    {
+      "title": "Penelope's Shroud",
+      "slug": "penelope-s-shroud",
+      "path": "research/cache/acwiki/text/pe/penelope-s-shroud.wiki",
+      "date": "431 BCE",
+      "location": "Ithaka, Greece",
+      "source": "Kassandra",
+      "length": 5593
+    }
+  ]
+}

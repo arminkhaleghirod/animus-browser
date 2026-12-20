@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 14,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "laureano-de-torres-y-ayala",
+      "title": "Laureano de Torres y Ayala",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/la/laureano-de-torres-y-ayala.wiki",
+      "source_chars": 22343,
+      "wikipedia": null,
+      "output": "data/entities/character/laureano-de-torres-y-ayala.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "antagonist",
+          "note": "Havana governor and Templar; Edward's paymaster and final target"
+        }
+      ]
+    },
+    {
+      "id": "pierre-bellec",
+      "title": "Pierre Bellec",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pi/pierre-bellec.wiki",
+      "source_chars": 21984,
+      "wikipedia": null,
+      "output": "data/entities/character/pierre-bellec.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "major",
+          "note": "Arno's Assassin mentor who turns against the Brotherhood."
+        }
+      ]
+    },
+    {
+      "id": "louis-joseph-gaultier-chevalier-de-la-verendrye",
+      "title": "Louis-Joseph Gaultier, Chevalier de la Vérendrye",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lo/louis-joseph-gaultier-chevalier-de-la-verendrye.wiki",
+      "source_chars": 21612,
+      "wikipedia": null,
+      "output": "data/entities/character/louis-joseph-gaultier-chevalier-de-la-verendrye.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "antagonist",
+          "note": "Shoots Shay at the Davenport Homestead cliff, starting his flight."
+        }
+      ]
+    }
+  ]
+}

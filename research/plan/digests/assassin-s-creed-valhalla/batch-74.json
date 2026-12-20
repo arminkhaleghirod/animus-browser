@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 74,
+  "of": 93,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-valhalla/74.md",
+  "pages": [
+    {
+      "title": "Holy Day",
+      "slug": "holy-day",
+      "path": "research/cache/acwiki/text/ho/holy-day.wiki",
+      "date": "878",
+      "location": "Cippanhamm, Hamtunscire, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 43680
+    },
+    {
+      "title": "Homeward",
+      "slug": "homeward",
+      "path": "research/cache/acwiki/text/ho/homeward.wiki",
+      "date": "870s",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1994
+    }
+  ]
+}

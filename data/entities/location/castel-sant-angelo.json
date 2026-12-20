@@ -1,0 +1,282 @@
+{
+  "id": "castel-sant-angelo",
+  "type": "location",
+  "wiki_title": "Castel Sant'Angelo",
+  "name": "Castel Sant'Angelo",
+  "aliases": [
+    "Mausoleum of Hadrian",
+    "Hadrian's mole"
+  ],
+  "tagline": "Roman fortress on the Tiber, built as Hadrian's tomb and used by the Papacy as a castle and prison",
+  "summary": "Castel Sant'Angelo is a fortress on the Tiber in Rome, first built as the Mausoleum of Hadrian between 135 and 139. In the Renaissance the Papacy used it as a fortress and prison. Ezio Auditore infiltrates it in *Assassin's Creed II* and *Brotherhood*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 135,
+    "end": 2016,
+    "label": "Imperial Rome to the modern day"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Rome",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "From imperial tomb to papal fortress",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "The [[Roman Empire|Roman Emperor]] [[Hadrian]] had the castle built as a tomb for himself and his family. It was raised between 135 and 139 as a decorated cylinder with a garden on top and a golden quadriga, and Hadrian also built the [[Ponte Sant'Angelo]], then called Pons Aelius, to connect it to the rest of [[Rome]]. A year after his death in 138 his ashes were placed there with those of his wife and of his first adopted son, who died the same year. The remains of later emperors followed.\n\nThe building became a military fortress in 401, and much of its contents and decoration was destroyed. Looters scattered the urns and ashes during [[Alaric I|Alaric]]'s [[Sack of Rome (410)|sack of Rome]] in 410, and the original decorations were thrown down on the Goths who besieged the city in 537. In the Renaissance the [[Papacy]] used it as a fortress and a prison. It stands on the bank of the [[Tiber]] and is an end point of the [[Passetto di Borgo]]."
+    },
+    {
+      "heading": "The Borgia years",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "body": "On 28 December 1499 [[Ezio Auditore da Firenze]] scaled the castle on his way to infiltrate the [[Sistine Chapel|Cappella Sistina]] and assassinate [[Rodrigo Borgia]]. He came back in 1501 to rescue the imprisoned [[Caterina Sforza]] and kill Rodrigo and [[Cesare Borgia]]. He freed Caterina, but Rodrigo was away and Cesare left for [[Urbino]] moments after Ezio arrived, so neither [[Templars|Templar]] died. Cesare's alliance with the French general [[Octavian de Valois]] then brought [[Papal Guard]]s and French soldiers to the castle.\n\nIn August 1503 Ezio entered through a side gate with a key from [[Pietro Rossi]]. ||@Assassin's Creed: Brotherhood: From a window onto the papal apartments he saw Cesare murder Rodrigo, who had refused to hand over the [[Apple of Eden 6|Apple of Eden]], and he learned from [[Lucrezia Borgia]] where it was||. ||@Assassin's Creed: Brotherhood: Cesare was arrested in December 1503 and held in the castle||. ||@Assassin's Creed: Brotherhood (novel): He escaped in 1504, Ezio recaptured him on the Tiber, and [[Julius II]] had him moved to a prison in [[Spain]]||."
+    },
+    {
+      "heading": "The Crows at the castle",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "body": "Around 1506 [[Sirus Favero]] sent [[Lo Sparviero]], the Assassin dispatched by [[Niccolò Machiavelli]], to intercept a messenger of the [[Crows]] on the Ponte Sant'Angelo. Lo Sparviero killed the messenger, took the letter and delivered it to Sirus at the castle. Sirus's behaviour seemed suspicious, so Lo Sparviero followed him. ||Sirus turned out to be the Crows' leader, Il Corvo||, and the Assassin escaped an ambush. A few weeks later, ||Lo Sparviero crossed beneath the guarded bridge to the castle and assassinated Sirus and his bodyguards, and the surviving Crows surrendered||.\n\nIn 2016 [[Abstergo Entertainment]] used the castle as a simulated location in its [[Identity Project]], at sunset or daybreak."
+    }
+  ],
+  "moments": [
+    {
+      "year": 135,
+      "label": "135 to 139",
+      "text": "The tomb of Hadrian is built on the bank of the Tiber.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Hadrian"
+      ]
+    },
+    {
+      "year": 401,
+      "label": "401",
+      "text": "The tomb is converted into a military fortress and much of its contents and decoration is destroyed.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome"
+    },
+    {
+      "year": 410,
+      "label": "410",
+      "text": "Looters scatter the urns and ashes during Alaric's sack of Rome.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Alaric I",
+        "Sack of Rome (410)"
+      ]
+    },
+    {
+      "year": 537,
+      "label": "537",
+      "text": "The original decorations are thrown down on the Goths besieging Rome.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome"
+    },
+    {
+      "year": 1499,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1499",
+      "text": "Ezio scales the castle during his infiltration of the Sistine Chapel to assassinate Pope Alexander VI.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Rodrigo Borgia"
+      ]
+    },
+    {
+      "year": 1501,
+      "label": "1501",
+      "text": "Ezio infiltrates the castle and rescues Caterina Sforza, but misses Rodrigo and Cesare Borgia.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Caterina Sforza",
+        "Cesare Borgia"
+      ]
+    },
+    {
+      "year": 1503,
+      "month": 8,
+      "label": "August 1503",
+      "text": "Ezio enters through a side gate with a key from Pietro Rossi and watches Cesare murder Rodrigo.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Pietro Rossi",
+        "Cesare Borgia"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1503,
+      "month": 12,
+      "label": "December 1503",
+      "text": "Cesare is arrested and imprisoned in the castle.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Cesare Borgia"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1504,
+      "label": "1504",
+      "text": "Cesare escapes, is recaptured by Ezio on the Tiber and is sent to a prison in Spain on the order of Pope Julius II.",
+      "media": [
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Cesare Borgia",
+        "Julius II"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1506,
+      "circa": true,
+      "label": "c. 1506",
+      "text": "Lo Sparviero takes a letter from a Crow messenger on the Ponte Sant'Angelo, delivers it to Sirus Favero at the castle and discovers that Sirus leads the Crows.",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Lo Sparviero",
+        "Sirus Favero"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1506,
+      "circa": true,
+      "label": "A few weeks after the letter",
+      "text": "Lo Sparviero assassinates Sirus and his bodyguards at the castle and the remaining Crows surrender.",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Lo Sparviero",
+        "Sirus Favero"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2016,
+      "label": "2016",
+      "text": "Abstergo Entertainment uses the castle as a simulated location in the Identity Project.",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "refs": [
+        "Abstergo Entertainment",
+        "Identity Project"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city",
+      "note": "The castle is in the Vaticano District, reached by the Ponte Sant'Angelo."
+    },
+    {
+      "to": "Hadrian",
+      "kind": "created-by",
+      "label": "commissioner",
+      "note": "He built it as a tomb for himself and his family."
+    },
+    {
+      "to": "Papacy",
+      "kind": "owned-by",
+      "label": "Renaissance holder",
+      "note": "The Papacy used the building as a fortress and a prison."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "setting",
+      "note": "Ezio scales the castle during his infiltration of the Sistine Chapel."
+    },
+    {
+      "media": "Assassin's Creed: Ascendance",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "main-setting",
+      "note": "Ezio infiltrates it to rescue Caterina Sforza and again in 1503; a restricted area outside certain memories."
+    },
+    {
+      "media": "The Da Vinci Disappearance",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "setting",
+      "note": "Part of Cesare Borgia's story in Rome."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "setting",
+      "note": "Lo Sparviero meets Sirus Favero here."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "One of Clay Kaczmarek's Rifts is on the castle's main tower, across from the inner wall.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The whole castle is a restricted area in *Brotherhood*, except in certain memories such as The Ezio Auditore Affair. The achievement Fly Like An Eagle comes from jumping off its peak with a parachute.",
+      "kind": "development"
+    },
+    {
+      "text": "Climbing the flagpole and looking out at the city, clouds appear below the pole.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Castel Sant'Angelo",
+      "url": "https://assassinscreed.fandom.com/wiki/Castel_Sant%27Angelo",
+      "site": "acwiki"
+    }
+  ]
+}

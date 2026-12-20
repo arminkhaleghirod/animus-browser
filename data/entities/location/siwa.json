@@ -1,0 +1,188 @@
+{
+  "id": "siwa",
+  "type": "location",
+  "wiki_title": "Siwa",
+  "name": "Siwa",
+  "aliases": [
+    "Siwa Oasis",
+    "Sekth-am",
+    "Ammonium",
+    "Santariyyah"
+  ],
+  "tagline": "Western Egyptian oasis, home of the Oracle of Amun and of the Medjay Bayek",
+  "summary": "Siwa is an oasis and village in Egypt, famous in antiquity for its Oracle of Amun. It was the home of the Medjay Bayek during the reigns of Ptolemy XIII and Cleopatra, and it is where the story of *Assassin's Creed: Origins* begins. Its distance from the center of Egypt kept it apart from Greek Ptolemaic culture.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -665,
+    "end": -47,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Egypt",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "An oasis apart",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Siwa sits at a great distance from Egypt's heartland, so Greek Ptolemaic culture reached its people less than it did most of the country. Its villagers still revered the [[Nubians|Nubian]] military order of the [[Medjay]], and they regarded [[Bayek]], the last of them, as a hero. Bayek called it \"a sacred oasis\" and his home.\n\nThe name the game uses is an anachronism. In ancient Egypt the oasis was called Sekth-am, Greek geographers and historians called it Ammonium, early Arab geographers called it Santariyyah, and the name Siwa did not appear until the 15th century CE. On the game map it is one of the regions of Egypt. Its places include the [[Temple of Amun]], the [[Mountain of the Dead]], the [[House of Life]], [[Bayek's Home|Bayek's home]], the [[Coral Escarpment Camp]] and [[Camp Shetjeh]], as well as [[Amanai Cave]], [[Halma Point]] and [[Lysandros' Oracle Offerings]]."
+    },
+    {
+      "heading": "The oracle of Amun",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "body": "Pharaoh [[Amasis II]] built the [[Temple of Amun]] in the 6th century BCE. In 408 BCE the Cyrenaean athlete [[Eubotas of Cyrene|Eubotas]] asked the oracle whether he would win the race at the 93rd [[Olympic Games]]. He won, and the oracle's standing grew.\n\nIn February 332 BCE [[Alexander the Great]], king of [[Makedonia]], came to consult the oracle, following the example of mythical heroes such as [[Herakles]] and [[Perseus]]. The oracle approved, confirmed his claim to be Pharaoh of Egypt and proclaimed him the son of [[Amun|Ammon]]. No foreign conqueror of Egypt ever received a more legitimate claim to its throne."
+    },
+    {
+      "heading": "Bayek's Siwa",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 49 BCE the [[Order of the Ancients]] came to Siwa looking for a [[Siwa Vault|vault]] under the Temple of Amun. They could not open it, and they kidnapped Bayek and his son [[Khemu]], wrongly believing Bayek could help. ||While the Order was distracted by the coming of [[Ptolemy XIII]], Khemu untied his father. In the struggle that followed Khemu was killed, and the Order knocked Bayek unconscious and left him for dead. Bayek then left to hunt the people responsible, and his friend [[Hepzefa]] took over the Medjay duties in the village.||\n\nIn 48 BCE Bayek came back ||having killed his first target, [[Rudjek]]||. On the way he was attacked by Rudjek's bodyguard [[Hypatos (bodyguard)|Hypatos]]. The two fought and fell into an Old Kingdom ruin, ||and Bayek killed him||. He met Hepzefa again and helped him fight off Hypatos's men. Hepzefa told him that the oracle [[Medunamun]] was abusing his office, ||because Medunamun was a member of the Order||. The village healer [[Rabiah]] tended Bayek's injuries, and Hepzefa gave him a replacement for his broken bow. Ptolemaic soldiers soon came asking for Hepzefa because of Rudjek's murder, and Bayek helped him clear them out. ||He then assassinated Medunamun and took his [[Apple of Eden 2|Apple of Eden]], and left for [[Alexandria]] to look for his wife [[Amunet|Aya]], placing the village in Hepzefa's care.||\n\nA year later ||the Order members [[Flavius Metellus]] and [[Lucius Septimius]] came to Siwa with the Apple and [[Scepter of Alexander the Great|Alexander's Staff of Eden]]. The Apple left the villagers helpless, and the two men entered the vault under the Temple of Amun unopposed. Hepzefa tried to stop them and was killed. Bayek and Aya found his body when they returned.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -408,
+      "label": "408 BCE",
+      "text": "The athlete Eubotas of Cyrene consults the oracle about the 93rd Olympic Games race, then wins it, which raises the oracle's standing.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "refs": [
+        "Eubotas of Cyrene",
+        "Olympic Games"
+      ]
+    },
+    {
+      "year": -332,
+      "month": 2,
+      "label": "February 332 BCE",
+      "text": "Alexander the Great visits the Temple of Amun. The oracle confirms his claim as Pharaoh and proclaims him son of Ammon.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "refs": [
+        "Alexander the Great",
+        "Temple of Amun"
+      ]
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "The Order of the Ancients comes to Siwa for the vault under the Temple of Amun and kidnaps Bayek and his son Khemu. ||Khemu dies in the struggle.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Order of the Ancients",
+        "Bayek",
+        "Khemu",
+        "Siwa Vault"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek returns to Siwa ||after his first assassination||, fights Hypatos and reunites with Hepzefa. ||He kills Medunamun and leaves for Alexandria.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Hepzefa",
+        "Hypatos (bodyguard)",
+        "Medunamun"
+      ]
+    },
+    {
+      "year": -47,
+      "circa": true,
+      "label": "c. 47 BCE",
+      "text": "||Flavius Metellus and Lucius Septimius open the vault under the Temple of Amun and kill Hepzefa.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Flavius Metellus",
+        "Lucius Septimius",
+        "Hepzefa"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Egypt",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Ptolemaic dynasty",
+      "kind": "owned-by",
+      "label": "Ptolemaic rule",
+      "from": -305,
+      "until": -30
+    },
+    {
+      "to": "Roman Empire",
+      "kind": "owned-by",
+      "label": "Roman rule",
+      "from": -30,
+      "until": 641
+    },
+    {
+      "to": "Ottoman Empire",
+      "kind": "owned-by",
+      "label": "Ottoman rule",
+      "from": 1517,
+      "until": 1867
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins – Desert Oath",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "main-setting",
+      "note": "Bayek's home, where the Order of the Ancients attacks his family and where he returns to kill the corrupt oracle."
+    },
+    {
+      "media": "Discovery Tour: Ancient Egypt",
+      "role": "setting",
+      "note": "The tour covers the Temple of Amun and the oracle's history."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "Siwa's name in the game is anachronistic. The ancient Egyptians called the oasis Sekth-am, the Greeks called it Ammonium, and early Arab geographers called it Santariyyah. The modern name does not appear until the 15th century CE."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Siwa",
+      "url": "https://assassinscreed.fandom.com/wiki/Siwa",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Origins - What You Need To Know About Its New Setting, New Hero and New Action-RPG Gameplay – E3 2017",
+      "url": "https://blog.ubi.com/assassins-creed-origins-need-know-new-setting-new-hero-new-action-rpg-gameplay-e3-2017/",
+      "site": "ubisoft"
+    }
+  ]
+}

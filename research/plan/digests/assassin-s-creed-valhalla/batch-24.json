@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 24,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/24.md",
+  "pages": [
+    {
+      "title": "Reaver of the South",
+      "slug": "reaver-of-the-south",
+      "path": "research/cache/acwiki/text/re/reaver-of-the-south.wiki",
+      "date": "c. 875",
+      "location": "Suthsexe, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 28551
+    },
+    {
+      "title": "Arrive Unexpected",
+      "slug": "arrive-unexpected",
+      "path": "research/cache/acwiki/text/ar/arrive-unexpected.wiki",
+      "date": "c. 875",
+      "location": "Suthsexe, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 11960
+    },
+    {
+      "title": "Let Them Eat Ashes",
+      "slug": "let-them-eat-ashes",
+      "path": "research/cache/acwiki/text/le/let-them-eat-ashes.wiki",
+      "date": "c. 875",
+      "location": "Guildford, Suthsexe, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 6365
+    }
+  ]
+}

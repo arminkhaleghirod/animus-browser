@@ -1,0 +1,133 @@
+{
+  "id": "saint-denis",
+  "type": "location",
+  "wiki_title": "Saint-Denis",
+  "name": "Saint-Denis",
+  "aliases": [
+    "Franciade"
+  ],
+  "tagline": "Town north of Paris and burial place of French kings, renamed Franciade during the Revolution",
+  "summary": "Saint-Denis is a city north of Paris, France, named for its martyred bishop and home to a basilica and abbey where many French monarchs were buried. It was renamed Franciade during the French Revolution. In *Assassin's Creed: Unity* it is the setting of the Dead Kings expansion, and Eivor passes through it in *Assassin's Creed: Valhalla*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 250,
+    "end": 1794,
+    "label": "From the 3rd century to the French Revolution"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "France",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The bishop, the Apple and the temple",
+      "media": [
+        "Dead Kings",
+        "The Siege of Paris"
+      ],
+      "body": "According to legend, [[Saint Denis of Paris|Denis]], bishop of Paris, was beheaded and martyred in the 3rd century, then picked up his head and walked under his own power to the [[Roman Empire|Roman]] village of Catolacus, where he collapsed and was buried. Centuries later he was made a patron saint of France, Catolacus was renamed Saint-Denis, and a [[Basilica of Saint-Denis|church]] rose where he was said to have fallen.\n\n||@The Siege of Paris: The legend came from an [[Apple of Eden 1|Apple of Eden]] that Denis had found. Someone unknown used it to plant a false memory in the population.|| ||@The Siege of Paris: Denis's successor felt the Apple's influence harming him, made a lantern to hold it, later called the [[Head of Saint Denis]], and returned it to the [[Isu]] [[Temple (Isu)|temple]] where the bishop had found it.|| The church stands over the temple's entrance."
+    },
+    {
+      "heading": "Abbey, royal tombs and the Viking visit",
+      "media": [
+        "Dead Kings",
+        "The Siege of Paris"
+      ],
+      "body": "The church and its [[Abbey of Saint-Denis|abbey]] made the town prosper. Abbots such as [[Suger of Saint-Denis|Suger]] advised the monarchy, and many French kings and queens were buried there, among them [[Marie de' Medici]]. During the [[Siege of Paris (885–886)|Siege of Paris]] in 886 CE, the Viking shieldmaiden [[Eivor Varinsdottir]] of the [[Raven Clan]] visited and found a treasure map. She also explored a crypt near the abbey that led to the entrance of the Isu temple, though she could only look at it from a distance."
+    },
+    {
+      "heading": "Franciade in the Revolution",
+      "media": [
+        "Dead Kings"
+      ],
+      "body": "In 1793 the town was briefly renamed Franciade to reject religion. The [[National Convention]] ordered the royal necropolis in the basilica destroyed, and townspeople watched the bodies of kings and their relics thrown into the street. By 1794 Franciade had the air of a ghost town. The name Saint-Denis returned in 1803.\n\nIn 1794 a band of tomb [[raider]]s under [[Philippe Rose]] arrived to search the catacombs for valuables. [[Napoleon Bonaparte]] had hired them, wanting access to the [[Saint-Denis Temple]] under the basilica and the artifact kept there. The former Assassin [[Arno Dorian]], who had come to leave France, got caught up in the conflict. A local boy, [[Léon]], urged him on. ||@Dead Kings: Arno found that the artifact was the Head of Saint-Denis and kept it from Napoleon, removed the Apple from its lantern and sent the Apple to the Assassins in [[Egypt]]. Napoleon was arrested for deserting his post and for putting Franciade under martial law during the search.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 250,
+      "circa": true,
+      "label": "3rd century",
+      "text": "Denis, bishop of Paris, is beheaded and martyred according to legend, and is buried at Catolacus.",
+      "media": [
+        "Dead Kings"
+      ],
+      "refs": [
+        "Saint Denis of Paris"
+      ]
+    },
+    {
+      "year": 886,
+      "label": "886 CE",
+      "text": "Eivor Varinsdottir visits Saint-Denis during the Siege of Paris and finds a treasure map.",
+      "media": [
+        "The Siege of Paris"
+      ],
+      "refs": [
+        "Eivor Varinsdottir",
+        "Siege of Paris (885–886)"
+      ]
+    },
+    {
+      "year": 1793,
+      "label": "1793",
+      "text": "The town is renamed Franciade, and the National Convention orders the basilica's royal necropolis destroyed.",
+      "media": [
+        "Dead Kings"
+      ],
+      "refs": [
+        "National Convention"
+      ]
+    },
+    {
+      "year": 1794,
+      "label": "1794",
+      "text": "Philippe Rose's raiders, hired by Napoleon, search the catacombs, and Arno Dorian enters the conflict.",
+      "media": [
+        "Dead Kings"
+      ],
+      "refs": [
+        "Philippe Rose",
+        "Napoleon Bonaparte",
+        "Arno Dorian"
+      ]
+    },
+    {
+      "year": 1803,
+      "label": "1803",
+      "text": "The town reverts to the name Saint-Denis.",
+      "media": [
+        "Dead Kings"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "France",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Dead Kings",
+      "role": "main-setting",
+      "note": "Arno Dorian fights Philippe Rose's raiders and keeps the Head of Saint-Denis from Napoleon."
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "setting",
+      "note": "Eivor finds a treasure map and sees the entrance to the Isu temple from afar."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Saint-Denis",
+      "url": "https://assassinscreed.fandom.com/wiki/Saint-Denis",
+      "site": "acwiki"
+    }
+  ]
+}

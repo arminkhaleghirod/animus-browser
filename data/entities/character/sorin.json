@@ -1,0 +1,133 @@
+{
+  "id": "sorin",
+  "type": "character",
+  "wiki_title": "Sorin",
+  "name": "Sorin",
+  "aliases": [],
+  "tagline": "Monk of Makinoodera Temple and teacher of the boy Junjiro",
+  "summary": "Sorin (宗元) was a Japanese monk based at Makinoodera Temple in Izumi Settsu in the late 16th century. He taught the boy Junjiro and sheltered the wounded kunoichi Fujibayashi Naoe in *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1581,
+    "end": 1582,
+    "label": "Sengoku-period Japan"
+  },
+  "facts": {
+    "gender": "male",
+    "species": "human",
+    "nationality": "Japanese",
+    "occupations": [
+      "monk",
+      "teacher"
+    ],
+    "affiliations": [
+      {
+        "group": "Japanese Brotherhood of Assassins",
+        "role": "Kakushiba ikki, after leaving monkhood"
+      }
+    ],
+    "historical": false,
+    "voice": "Motomasa Mori",
+    "first_appearance": "Assassin's Creed: Shadows"
+  },
+  "sections": [
+    {
+      "heading": "The monk of Makinoodera",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Sorin lived at [[Makinoodera Temple]] in [[Izumi Settsu]] and was the teacher of a boy named [[Junjiro]]. In late September 1581 the two of them went to [[Katano Castle]] and found ||the body of Junjiro's father, [[Ido Yoshihiro]], in the courtyard||. Outside, they came upon a badly wounded [[Fujibayashi Naoe]], unconscious beside ||the body of her father [[Fujibayashi Nagato|Nagato]]||. Seeing that she was alive, they carried her to the temple and treated her injuries.\n\nJunjiro knew ||that Naoe had killed his father||, and Sorin urged him to be kind to her while she lay unconscious. He later caught the boy standing over her with a [[Short blade|knife]], which Junjiro quickly threw away. When Junjiro drew her as a [[Oni|demon]], Sorin told him to let his hate out in other ways."
+    },
+    {
+      "heading": "Naoe's recovery",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "When Naoe woke, Sorin introduced himself and the boy. Asked about Nagato, he told her with regret ||that her father had died||. He visited her through her recovery, sometimes with Junjiro, bringing food. After a few weeks her broken foot had healed and he came to take off her cast, then let Junjiro do it. He suggested that she try to befriend the boy, since they had more in common than she knew. Over the following months the two joined her on walks around the temple.\n\nWhen she was well and meant to leave in pursuit of her father's killers, Sorin told her there were other ways to heal, and she did not listen. He and Junjiro wished her well as she set out for the homestead of [[Tomiko]], an old family friend."
+    },
+    {
+      "heading": "Leaving the temple",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Not long afterwards Sorin brought Junjiro to [[Tomiko's Homestead]] before setting off on a pilgrimage across Japan. He said Naoe had inspired him to help others hurt by the war instead of living apart at Makinoodera. Naoe was trusted to look after Junjiro, Sorin promised to stay safe, and they parted again. Having given up monkhood, Sorin is counted among the [[Japanese Brotherhood of Assassins|Kakushiba ikki]] of Naoe's league."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1581,
+      "month": 9,
+      "label": "Late September 1581",
+      "text": "Sorin and Junjiro find the boy's father Ido Yoshihiro dead in the courtyard of Katano Castle, then discover the wounded Naoe and take her to Makinoodera Temple.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Katano Castle",
+      "refs": [
+        "Junjiro",
+        "Ido Yoshihiro",
+        "Fujibayashi Naoe"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Junjiro",
+      "kind": "mentor-of",
+      "label": "Pupil",
+      "note": "Sorin was his teacher and later left him in Naoe's care."
+    },
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "rescued",
+      "label": "Wounded kunoichi",
+      "note": "He and Junjiro brought her to the temple and tended her injuries."
+    },
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "ally-of",
+      "label": "Friend",
+      "note": "He urged her to let go of vengeance and later trusted her with Junjiro."
+    },
+    {
+      "to": "Japanese Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "Kakushiba ikki",
+      "note": "He left monkhood and is counted among Naoe's league."
+    },
+    {
+      "to": "Makinoodera Temple",
+      "kind": "based-in",
+      "label": "Temple"
+    },
+    {
+      "to": "Tomiko",
+      "kind": "ally-of",
+      "label": "Homestead owner",
+      "note": "He brought Junjiro to her homestead before leaving on his pilgrimage."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "major",
+      "note": "Monk who abandons his vows to join Naoe's Brotherhood."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Sorin was created for the 2025 game and is voiced by Motomasa Mori. His name combines the kanji 宗 (religion or sect) and 元 (source or foundation).",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sorin",
+      "url": "https://assassinscreed.fandom.com/wiki/Sorin",
+      "site": "acwiki"
+    }
+  ]
+}

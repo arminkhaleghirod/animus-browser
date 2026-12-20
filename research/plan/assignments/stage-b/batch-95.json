@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 95,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "izumi-settsu",
+      "title": "Izumi Settsu",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/iz/izumi-settsu.wiki",
+      "source_chars": 1249,
+      "wikipedia": null,
+      "output": "data/entities/location/izumi-settsu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Region containing the hideout and early Brotherhood activity."
+        }
+      ]
+    },
+    {
+      "id": "abbasiyah",
+      "title": "Abbasiyah",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ab/abbasiyah.wiki",
+      "source_chars": 1176,
+      "wikipedia": null,
+      "output": "data/entities/location/abbasiyah.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "District where Fazil leads the Order and holds the symposium."
+        }
+      ]
+    },
+    {
+      "id": "sakai",
+      "title": "Sakai",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sa/sakai.wiki",
+      "source_chars": 1088,
+      "wikipedia": null,
+      "output": "data/entities/location/sakai.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Port city where Yasuke arrives and Templar trade is run."
+        }
+      ]
+    },
+    {
+      "id": "sharqiyah",
+      "title": "Sharqiyah",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sh/sharqiyah.wiki",
+      "source_chars": 916,
+      "wikipedia": null,
+      "output": "data/entities/location/sharqiyah.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Zanj rebel territory with the Great Garrison executions."
+        }
+      ]
+    }
+  ]
+}

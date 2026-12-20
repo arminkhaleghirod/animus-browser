@@ -1,0 +1,138 @@
+{
+  "id": "hypatos-bodyguard",
+  "type": "character",
+  "wiki_title": "Hypatos (bodyguard)",
+  "name": "Hypatos",
+  "aliases": [],
+  "tagline": "Sworn bodyguard of the Saqqara nomarch Rudjek",
+  "summary": "Hypatos was the sworn bodyguard of Rudjek, nomarch of the Saqqara Nome, in 48 BCE. He appears in *Assassin's Creed: Origins*, where he hunts the Medjay Bayek out of duty to his master.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "died": {
+      "year": -48,
+      "label": "48 BCE",
+      "place": "Siwa",
+      "killer": "Bayek"
+    },
+    "gender": "male",
+    "species": "human",
+    "occupations": [
+      "bodyguard"
+    ],
+    "affiliations": [
+      {
+        "group": "Saqqara Nome",
+        "role": "bodyguard to the nomarch Rudjek"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "Rudjek's sworn guard",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Hypatos swore an oath to protect [[Rudjek]], nomarch of the [[Saqqara Nome]]. In 48 BCE he was present in the [[Bent Pyramid]] of Sneferu when ||[[Bayek]] killed Rudjek as revenge for his part in the death of Bayek's son [[Khemu]]||. Hypatos was badly wounded by the [[Medjay]] and left for dead.\n\nHe lived, and the loss of his master made him go looking for Bayek."
+    },
+    {
+      "heading": "The duel at Siwa",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "A few months later Hypatos confronted Bayek above an Old Kingdom tomb on the outskirts of [[Siwa]]. His [[Mace|mace]] struck the floor so often that it gave way, and both men dropped into the ruined hall below. Neither was disabled by the fall, and the fight went on. Bayek offered a truce and Hypatos refused it, saying he was Rudjek's sworn bodyguard and that it was a question of honor. ||Bayek proved the stronger and killed him with his [[Bronze Sword|sword]]||.\n\nHypatos held that an oath bound him whatever his master had been. Bayek called Rudjek a murderer, and it made no difference. His reason was duty, where Bayek's pursuit of Rudjek had been personal. He still called Bayek a worthy opponent."
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Hypatos is wounded and left for dead when Bayek assassinates Rudjek in the Bent Pyramid.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Bent Pyramid",
+      "refs": [
+        "Rudjek",
+        "Bayek"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Months later Hypatos fights Bayek near Siwa, falls with him into a ruined hall and is killed by Bayek's sword.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rudjek",
+      "kind": "served",
+      "label": "master",
+      "note": "Sworn bodyguard of the nomarch."
+    },
+    {
+      "to": "Bayek",
+      "kind": "enemy-of",
+      "label": "hunted him to avenge Rudjek"
+    },
+    {
+      "to": "Bayek",
+      "kind": "killed-by",
+      "label": "killer",
+      "note": "Killed with Bayek's sword at Siwa.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Saqqara Nome",
+      "kind": "based-in",
+      "label": "nome of his master"
+    },
+    {
+      "to": "Siwa",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Homecoming (Origins)",
+      "kind": "participated-in",
+      "label": "memory of the duel"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Rudjek's bodyguard who confronts Bayek at Siwa."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Hypatos is a Greek word, ὕπατος, meaning 'the supreme one'."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hypatos (bodyguard)",
+      "url": "https://assassinscreed.fandom.com/wiki/Hypatos_(bodyguard)",
+      "site": "acwiki"
+    }
+  ]
+}

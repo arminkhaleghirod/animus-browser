@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 45,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "sphinx",
+      "title": "Sphinx",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sp/sphinx.wiki",
+      "source_chars": 5622,
+      "wikipedia": null,
+      "output": "data/entities/character/sphinx.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Artifact-twisted hybrid monster in Pythagoras' artifact hunt"
+        }
+      ]
+    },
+    {
+      "id": "haras",
+      "title": "Haras",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ha/haras.wiki",
+      "source_chars": 5546,
+      "wikipedia": null,
+      "output": "data/entities/character/haras.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "antagonist",
+          "note": "Traitor Assassin whose 1190 attack Altaïr repels"
+        }
+      ]
+    },
+    {
+      "id": "kyonyo",
+      "title": "Kyonyo",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ky/kyonyo.wiki",
+      "source_chars": 5529,
+      "wikipedia": null,
+      "output": "data/entities/character/kyonyo.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "supporting",
+          "note": "Hongan-ji abbot leading ikki resistance against Nobunaga."
+        }
+      ]
+    }
+  ]
+}

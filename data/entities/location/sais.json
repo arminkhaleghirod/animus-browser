@@ -1,0 +1,81 @@
+{
+  "id": "sais",
+  "type": "location",
+  "wiki_title": "Sais",
+  "name": "Sais",
+  "aliases": [],
+  "tagline": "Ancient Egyptian town west of Lake Mareotis, under the strategos Sefetu",
+  "summary": "Sais was an ancient Egyptian town west of Lake Mareotis, in the Sapi-Res Nome. In the 1st century BCE it was governed by Sefetu, an ally of the Scarab.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt, 48 BCE"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Sapi-Res Nome",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Sefetu's town",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Sais was an Egyptian town west of [[Lake Mareotis]] in the [[Sapi-Res Nome]]. In the 1st century BCE its *strategos* was [[Sefetu]], an ally of [[Taharqa]], the [[Order of the Ancients]] member known as the Scarab. Under his rule taxes were heavy, a curfew was strictly kept and spies tracked who came and went, which bred resistance. The smuggler [[Jeska]] smuggled residents out, and the harbormaster [[Zervos]] forged tax records and gave money to families the taxes had ruined.\n\nIn 48 BCE [[Apollodorus]] sent the [[Medjay]] [[Bayek]] of [[Siwa]] to find his informant [[Harkhuf]], who knew something about the Scarab. Bayek steadily undermined Sefetu's authority in the region, until the strategos revealed Harkhuf as the informant and had him arrested and sent to [[Nikiou Fort]]. Bayek freed Harkhuf, ||assassinated Sefetu|| and left to hunt the Scarab at [[Letopolis]]. The town was said to be under the protection of the goddess [[Neith]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek frees Harkhuf from Nikiou Fort and assassinates Sefetu, ending his rule over Sais.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Sais",
+      "refs": [
+        "Bayek",
+        "Harkhuf",
+        "Sefetu"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sapi-Res Nome",
+      "kind": "located-in",
+      "label": "nome"
+    },
+    {
+      "to": "Sefetu",
+      "kind": "ruled",
+      "label": "strategos",
+      "note": "He governed the town and taxed it heavily.",
+      "spoiler": "minor"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Bayek works against Sefetu's rule to trace the Scarab through Harkhuf."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In real history Sais belonged to the Sap-Meh Nome, the fifth nome of Lower Egypt, and was its provincial capital.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sais",
+      "url": "https://assassinscreed.fandom.com/wiki/Sais",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "assignment": "stage-a",
+  "batch": 14,
+  "of": 46,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "basim-ibn-ishaq",
+      "title": "Basim ibn Ishaq",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ba/basim-ibn-ishaq.wiki",
+      "source_chars": 132998,
+      "wikipedia": null,
+      "output": "data/entities/character/basim-ibn-ishaq.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "antagonist",
+          "note": "Hidden One from the Grey who betrays Layla and takes the Staff."
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "protagonist",
+          "note": "Young thief turned Hidden One; playable lead and Loki's incarnation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "saracens",
+  "type": "faction",
+  "wiki_title": "Saracens",
+  "name": "Saracens",
+  "aliases": [],
+  "tagline": "Muslim armies of Saladin's Ayyubid Sultanate during the Third Crusade",
+  "summary": "Saracen was the medieval European word for the Muslim Arab world, and in the games it names the armies that fought the Crusaders. Under Saladin, Sultan of Egypt and Syria, they held the Holy Land against the Third Crusade. Altaïr Ibn-La'Ahad meets them as city garrisons in Damascus, Jerusalem and Acre.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1176,
+    "end": 1192,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "kind": "military",
+    "leaders": [
+      {
+        "who": "Saladin"
+      }
+    ],
+    "creed": "To hold the Holy Land and its cities against the Crusaders."
+  },
+  "sections": [
+    {
+      "heading": "Saladin's war for the Holy Land",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "Christian Europeans used \"Saracen\" for a changing set of peoples, and by the Middle Ages it meant the Muslim Arabs, above all the armies that met the [[Crusaders]] in the [[Crusades]]. In the games the name belongs to the forces of [[Saladin]], the [[Ayyubid dynasty|Ayyubid]] Sultan of [[Egypt]] and [[Syria]], who defended the Holy Land during the [[Third Crusade]].\n\nIn 1176, while Saladin was conquering the [[Levant]], his troops marched into the [[An-Nusayriyah Mountains]] to remove [[Al Mualim]], leader of the [[Assassins]], who had twice ordered Saladin's death. The [[Siege of Masyaf|first attack]] on [[Masyaf]] was called off after the Master Assassin [[Umar Ibn-La'Ahad]] slipped into Saladin's tent at night and left a warning, which frightened Saladin into a peace treaty.\n\nIn 1187 Saladin's army broke the [[Kingdom of Jerusalem]] and the [[Templars|Knights Templar]] at the [[Battle of Hattin]]. The Saracens then took nearly the whole Holy Land, Jerusalem included. By 1189 [[Tyre]] was the last major Christian city, and it beat off a large Saracen invasion.\n\nThe Third Crusade began that same year. The Crusaders captured the harbor city of [[Acre]] after a long siege, but Saladin kept most of the Levant, with [[Damascus]] and Jerusalem as his main strongholds. King [[Richard I of England|Richard I]] defeated the Saracens at the [[Battle of Arsuf]] and at Jaffa, yet the war ended with Jerusalem still in Saracen hands."
+    },
+    {
+      "heading": "Soldiers, arms and dress",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "The Ayyubid Sultanate was multi-ethnic, and so were its armies. Arabs, [[Turkey|Turks]], Egyptians, Armenians and [[Nubia]]ns made up the infantry and cavalry, and the slave soldiers called [[Mamluks]] fought mostly as cavalry.\n\nHorsemen carried [[saber]]s, [[mace]]s, lances and longswords, and many were horse archers. In field battles the infantry used spears and javelins beside units of archers. City garrisons relied mainly on swords, and rooftop guards on bows. Most soldiers wore lamellar armor, where their Christian enemies preferred chain mail and plate, though some Saracens in large battles wore leather or mail.\n\nIn Damascus during the Third Crusade the soldiers wore green tunics under their lamellar, and the guards who harassed civilians wore grey armor. The Jerusalem garrison dressed in dark red.\n\nThe lowest-ranking soldiers are seldom trained to grapple or counter a sword attack. [[Altaïr Ibn-La'Ahad]] cuts them down with a single counterattack, and they are the most likely to flee. Higher ranks have better equipment and generally can grapple and counter, even outmaneuvering a Master Assassin. Their defenses still fail against a surprise strike with the [[Hidden Blade]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1176,
+      "label": "1176",
+      "text": "Saladin's army marches into the An-Nusayriyah Mountains to unseat Al Mualim. The attack on Masyaf is withdrawn after Umar Ibn-La'Ahad leaves a warning in Saladin's tent and Saladin agrees to a treaty.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Saladin",
+        "Al Mualim",
+        "Umar Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1187,
+      "label": "1187",
+      "text": "Saladin's forces defeat the Kingdom of Jerusalem and the Knights Templar at the Battle of Hattin, then take almost all of the Holy Land, including Jerusalem.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Battle of Hattin",
+        "Saladin"
+      ]
+    },
+    {
+      "year": 1189,
+      "label": "1189",
+      "text": "Only Tyre still holds out against the Saracens and repels their invasion. The Third Crusade begins, and the Crusaders go on to take Acre after a long siege.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Tyre",
+      "refs": [
+        "Third Crusade",
+        "Acre"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Saladin",
+      "kind": "commanded-by",
+      "label": "Sultan and commander"
+    },
+    {
+      "to": "Ayyubid dynasty",
+      "kind": "part-of",
+      "label": "ruling dynasty"
+    },
+    {
+      "to": "Crusaders",
+      "kind": "enemy-of",
+      "label": "Christian armies",
+      "note": "They fought the Crusaders throughout the Third Crusade."
+    },
+    {
+      "to": "Templars",
+      "kind": "enemy-of",
+      "label": "Knights Templar",
+      "note": "The Saracens defeated the Templars and the Kingdom of Jerusalem at Hattin in 1187."
+    },
+    {
+      "to": "Assassins",
+      "kind": "enemy-of",
+      "label": "Assassin Brotherhood",
+      "note": "Saladin's army marched on Masyaf in 1176 because Al Mualim had twice ordered attempts on his life."
+    },
+    {
+      "to": "Mamluks",
+      "kind": "served-by",
+      "label": "slave soldiers",
+      "note": "They fought in the Saracen ranks, generally as cavalry."
+    },
+    {
+      "to": "Damascus",
+      "kind": "based-in",
+      "label": "stronghold"
+    },
+    {
+      "to": "Jerusalem",
+      "kind": "based-in",
+      "label": "stronghold"
+    },
+    {
+      "to": "Richard I of England",
+      "kind": "enemy-of",
+      "label": "English king",
+      "note": "Richard defeated them at Arsuf and Jaffa."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "First appearance. Garrisons in Damascus, Jerusalem and Acre."
+    },
+    {
+      "media": "Assassin's Creed: Altaïr's Chronicles",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In *Assassin's Creed* 100 Saracen flags are spread across Damascus for the player to collect as Altaïr.",
+      "kind": "development"
+    },
+    {
+      "text": "Some of the Saracen soldiers in *Assassin's Creed* speak Turkish.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Saracens",
+      "url": "https://assassinscreed.fandom.com/wiki/Saracens",
+      "site": "acwiki"
+    }
+  ]
+}

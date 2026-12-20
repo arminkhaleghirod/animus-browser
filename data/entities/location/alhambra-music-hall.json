@@ -1,0 +1,129 @@
+{
+  "id": "alhambra-music-hall",
+  "type": "location",
+  "wiki_title": "Alhambra Music Hall",
+  "name": "Alhambra Music Hall",
+  "aliases": [],
+  "tagline": "Popular theatre on the east side of Leicester Square, London",
+  "summary": "The Alhambra Music Hall was a popular theatre complex on the east side of Leicester Square in the Strand district of London. It began as a scientific institute and became a music hall in 1860. In *Assassin's Creed: Syndicate* it is a base of the Blighters.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1854,
+    "end": 1882,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "The Strand",
+    "real_world": true,
+    "status": "Burned down in 1868 in the game; historically in 1882"
+  },
+  "sections": [
+    {
+      "heading": "From scientific institute to music hall",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The building on the east side of [[Leicester Square]], in the [[The Strand|Strand]] district of [[London]], was designed by T. Hayter Lewis and first built in 1854 as the Royal Panopticon of Science and Art, a scientific institute. It closed for lack of funds. Circus proprietor E.T. Smith bought it, ran it briefly as a circus and in 1860 turned it into a music hall."
+    },
+    {
+      "heading": "Roth's headquarters",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "By 1868 [[Maxwell Roth]], leader of the [[Blighters]], had bought and refurbished the Alhambra. He used it as a base and paid for public performances as part of his usual front.\n\nAfter his alliance with [[Jacob Frye]] broke, Roth staged a show at the theatre dedicated to the [[Assassins|Assassin]]. Titled *Corvus the Trickster*, it was full of dangerous stunts. ||It ended with Roth setting the theatre on fire, and Jacob assassinated him.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1854,
+      "label": "1854",
+      "text": "The building is first constructed as the Royal Panopticon of Science and Art.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Leicester Square"
+    },
+    {
+      "year": 1860,
+      "label": "1860",
+      "text": "E.T. Smith converts the building from a circus into a music hall.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Leicester Square"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Maxwell Roth buys and refurbishes the Alhambra as a base for the Blighters.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Leicester Square",
+      "refs": [
+        "Maxwell Roth",
+        "Blighters"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Roth stages Corvus the Trickster, ends it by setting the theatre ablaze, and is killed by Jacob Frye.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Leicester Square",
+      "refs": [
+        "Maxwell Roth",
+        "Jacob Frye"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Leicester Square",
+      "kind": "located-in",
+      "label": "square"
+    },
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Maxwell Roth",
+      "kind": "owned-by",
+      "label": "owner",
+      "from": 1868,
+      "note": "Roth bought and refurbished it as a base for the Blighters."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Maxwell Roth stages Corvus the Trickster at the theatre, and ||the show ends in a fire||."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In the memory Final Act, one wall poster advertises a romantic melodrama called *Ezio*, with a young Ezio Auditore da Firenze kissing a woman. Another advertises the *Ballad of Buccaneers*, with Edward Kenway, Edward Thatch, Mary Read and other pirates on it.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "||In the game the theatre burns down in 1868.|| The real Alhambra Theatre of Variety burned down in 1882.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alhambra Music Hall",
+      "url": "https://assassinscreed.fandom.com/wiki/Alhambra_Music_Hall",
+      "site": "acwiki"
+    }
+  ]
+}

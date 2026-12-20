@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 4,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/04.md",
+  "pages": [
+    {
+      "title": "Settling Down",
+      "slug": "settling-down",
+      "path": "research/cache/acwiki/text/se/settling-down.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 11995
+    },
+    {
+      "title": "The Alliance Map",
+      "slug": "the-alliance-map",
+      "path": "research/cache/acwiki/text/th/the-alliance-map.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 3445
+    },
+    {
+      "title": "The Great Scattered Army",
+      "slug": "the-great-scattered-army",
+      "path": "research/cache/acwiki/text/th/the-great-scattered-army.wiki",
+      "date": "873 CE",
+      "location": "Grantebridgescire, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 10571
+    },
+    {
+      "title": "Orphans of the Fens",
+      "slug": "orphans-of-the-fens",
+      "path": "research/cache/acwiki/text/or/orphans-of-the-fens.wiki",
+      "date": "873 CE",
+      "location": "Grantebridgescire, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 12135
+    },
+    {
+      "title": "Glory Regained",
+      "slug": "glory-regained",
+      "path": "research/cache/acwiki/text/gl/glory-regained.wiki",
+      "date": "873 CE",
+      "location": "Grantebridgescire, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 14392
+    },
+    {
+      "title": "Razing Earnningstone",
+      "slug": "razing-earnningstone",
+      "path": "research/cache/acwiki/text/ra/razing-earnningstone.wiki",
+      "date": "873 CE",
+      "location": "Earnningstone, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 4668
+    }
+  ]
+}

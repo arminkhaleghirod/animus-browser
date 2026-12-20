@@ -1,0 +1,197 @@
+{
+  "id": "battle-of-bunker-hill",
+  "type": "event",
+  "wiki_title": "Battle of Bunker Hill",
+  "name": "Battle of Bunker Hill",
+  "aliases": [
+    "Battle of Breed's Hill"
+  ],
+  "tagline": "Early battle of the American Revolutionary War, fought near Charlestown on 17 June 1775",
+  "summary": "The Battle of Bunker Hill took place on 17 June 1775, early in the American Revolutionary War, when British troops attacked Continental positions on the Charlestown peninsula. In the Assassin's Creed story the Assassin Connor fought at the battle while hunting the Templar officer John Pitcairn.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1775,
+    "end": 1775,
+    "label": "American Revolution"
+  },
+  "facts": {
+    "start": {
+      "year": 1775,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1775",
+      "place": "Charlestown"
+    },
+    "end": {
+      "year": 1775,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1775",
+      "place": "Charlestown"
+    },
+    "place": "Charlestown",
+    "outcome": "The British captured the Charlestown peninsula in a Pyrrhic victory.",
+    "part_of": "American Revolutionary War"
+  },
+  "sections": [
+    {
+      "heading": "The hills above Charlestown",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The name comes from the neighbouring [[Bunker Hill]], which took only a peripheral part in the fighting but was the original objective of both the colonial and the British troops. Marching toward [[Boston]], the [[Continental Army]] camped on the hills near [[Charlestown]] and held Bunker Hill and [[Breed's Hill]]. General [[William Prescott]] was ordered to fortify Bunker Hill and fortified Breed's Hill instead. General [[Israel Putnam]] objected, since Breed's Hill was nearer the British ships in the harbor and easier to climb.\n\nWhile Putnam argued, British artillery opened on the position and killed several Patriot soldiers. [[Connor]] had been told by [[Samuel Adams]] to meet Putnam, and he reached Breed's Hill looking for [[John Pitcairn]], who led the British troops. He ran through Charlestown under fire, swam into the bay and sank two British ships to stop the bombardment. Meanwhile the British commander [[William Howe]] landed on [[Moulton's Hill]] and waited for reinforcements, which gave the Patriots time to strengthen their hill."
+    },
+    {
+      "heading": "The assault",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Howe attacked in two parts, expecting an easy win against a disorganized enemy. Connor returned to Breed's Hill as Putnam gave his speech ordering the men not to fire until they saw the whites of the enemy's eyes. From there he saw Pitcairn encamped on Moulton's Hill behind the British lines. Putnam advised him to wait for the lines to thin or to go around the field. Connor crossed it directly instead.\n\nBritish discipline told: their volleys kept the Continentals pinned, and only scattered Patriot groups fired back from cover. Connor zigzagged through the musket fire, scaled the flank of Moulton's Hill, spotted British reinforcements circling it and got to Pitcairn unseen. ||He assassinated Pitcairn from above.|| He then went back to Putnam.\n\nThe British had already assaulted the American lines twice and been thrown back, but fresh reinforcements kept arriving. With the Americans under constant shelling and almost out of ammunition, Putnam ordered a full retreat."
+    },
+    {
+      "heading": "Casualties and consequences",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Both sides took heavy losses. About 2,400 Americans faced more than 3,000 British troops. The British lost 226 killed and 828 wounded, a total of 1,054, and the Americans lost 115 killed, 305 wounded and 30 captured, 450 in all. The Patriots withdrew to concentrate around Boston. Holding the peninsula cost the British more than twice the Patriot losses, which made it a Pyrrhic victory, and the Patriots took heart from showing they could stand against British troops.\n\nBefore the Patriots left, Connor warned Putnam of a larger danger. ||He showed Putnam a letter taken from Pitcairn that described a plot to assassinate [[George Washington]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1775,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1775",
+      "text": "Breed's Hill is bombarded by British artillery. Connor runs through Charlestown, swims into the bay and sinks two British ships to end the barrage.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Charlestown",
+      "refs": [
+        "Connor",
+        "Israel Putnam",
+        "Breed's Hill"
+      ]
+    },
+    {
+      "year": 1775,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1775",
+      "text": "William Howe lands on Moulton's Hill and waits for reinforcements before attacking.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Moulton's Hill",
+      "refs": [
+        "William Howe",
+        "Moulton's Hill"
+      ]
+    },
+    {
+      "year": 1775,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1775",
+      "text": "||Connor kills John Pitcairn on Moulton's Hill, after crossing the battlefield and climbing behind the British lines.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Moulton's Hill",
+      "refs": [
+        "Connor",
+        "John Pitcairn"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1775,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1775",
+      "text": "Israel Putnam orders a full retreat as the British reinforcements arrive and the Americans run short of ammunition. The British hold the Charlestown peninsula.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Charlestown",
+      "refs": [
+        "Israel Putnam"
+      ]
+    },
+    {
+      "year": 1775,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1775",
+      "text": "||Connor gives Putnam a letter taken from Pitcairn that reveals a plot to assassinate George Washington.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Breed's Hill",
+      "refs": [
+        "Connor",
+        "Israel Putnam",
+        "George Washington"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "American Revolutionary War",
+      "kind": "part-of",
+      "label": "American Revolutionary War"
+    },
+    {
+      "to": "Battles of Lexington and Concord",
+      "kind": "successor-of",
+      "label": "Battles of Lexington and Concord"
+    },
+    {
+      "to": "Great Fire of New York",
+      "kind": "predecessor-of",
+      "label": "Great Fire of New York"
+    },
+    {
+      "to": "Charlestown",
+      "kind": "occurred-at",
+      "label": "Charlestown, Massachusetts"
+    },
+    {
+      "to": "Breed's Hill",
+      "kind": "occurred-at",
+      "label": "Where the Continentals dug in"
+    },
+    {
+      "to": "Moulton's Hill",
+      "kind": "occurred-at",
+      "label": "Where Howe landed and Pitcairn camped"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "major",
+      "note": "Connor fights through the battle to reach John Pitcairn."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Battle of Bunker Hill",
+      "url": "https://assassinscreed.fandom.com/wiki/Battle_of_Bunker_Hill",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "fabio-orsini",
+  "type": "character",
+  "wiki_title": "Fabio Orsini",
+  "name": "Fabio Orsini",
+  "aliases": [],
+  "tagline": "Roman condottiero of the House of Orsini who lent the Assassins a base on Tiber Island",
+  "summary": "Fabio Orsini was an Italian mercenary captain and a cousin of [[Bartolomeo d'Alviano]]. His marriage tied him to the [[House of Borgia]], and in 1500 he lent the Assassins an old storehouse in Rome. He later led armies for the Papacy.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1476,
+    "end": 1504,
+    "label": "Renaissance Italy"
+  },
+  "facts": {
+    "born": {
+      "year": 1476,
+      "circa": true,
+      "label": "1476 or 1477",
+      "place": "Rome"
+    },
+    "died": {
+      "year": 1504,
+      "label": "1504 (aged 27 or 28)",
+      "place": "Garigliano",
+      "cause": "head wound received at the Battle of Garigliano"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Italian",
+    "historical": true,
+    "occupations": [
+      "condottiero",
+      "Papal Guard"
+    ],
+    "affiliations": [
+      {
+        "group": "House of Orsini"
+      },
+      {
+        "group": "Papal Guard"
+      },
+      {
+        "group": "House of Borgia",
+        "role": "in-law, served under pressure"
+      },
+      {
+        "group": "Papacy",
+        "role": "army commander under Julius II"
+      }
+    ],
+    "voice": "Gianpaolo Venuta",
+    "first_appearance": "Assassin's Creed: Brotherhood"
+  },
+  "sections": [
+    {
+      "heading": "Soldier and in-law of the Borgia",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Fabio was born in [[Rome]] in 1476 or 1477, the son of Paolo Orsini, and learned to fight young. He took part in a battle at Montepulciano on the side of [[Siena]] against [[Florence]]. About three years afterward he joined his cousin Bartolomeo d'Alviano in a fight against the Savelli family.\n\nAfter that campaign he married Jeronima Borgia, a cousin of the Papal commander [[Cesare Borgia]], and for a time he backed his new relatives. That ended when he freed an imprisoned friend from the Tor di Nona prison. He still had to serve the [[House of Borgia]], because Cesare had broken the power of the [[House of Orsini|Orsini]]."
+    },
+    {
+      "heading": "The storehouse on Tiber Island",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "In 1500 Fabio lent an old storehouse on [[Tiber Island]] to the Assassins, in the hope that it would help them against the Borgia. He knew his cousin Bartolomeo was among them and had heard of Bartolomeo's fellow Assassin [[Ezio Auditore da Firenze]]. When he met Ezio, with [[Niccolò Machiavelli]] present, he introduced himself as Ezio's servant and said Bartolomeo had told him a great deal about Ezio. The storehouse is the [[Tiber Island headquarters]].\n\nHis dealings with Cesare turned violent. ||Cesare had Fabio's father Paolo killed, and Fabio led an attack on the army of [[Micheletto Corella]], but Micheletto's skill beat him and he lost command of his troops.|| He became an outlaw who raided the countryside, and [[Rodrigo Borgia]], Pope Alexander VI, issued a warrant for his arrest."
+    },
+    {
+      "heading": "Service under Julius II",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood",
+      "body": "When Rodrigo died and Cesare lost his power, Fabio entered the service of the newly elected Pope [[Julius II]]. He led the papal armies against Cesare, who was to be arrested for murder, betrayal and incest.\n\nIn late 1503 Fabio fought on the Spanish side against the French at the Battle of Garigliano, together with Bartolomeo and [[Prospero Colonna]]. A head wound he took there killed him; the game dates his death to 1504."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1476,
+      "circa": true,
+      "label": "1476 or 1477",
+      "text": "Born in Rome, the son of Paolo Orsini.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome"
+    },
+    {
+      "year": 1500,
+      "label": "1500",
+      "text": "Lends an old storehouse on Tiber Island to the Assassins and meets Ezio Auditore.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Tiber Island headquarters",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Bartolomeo d'Alviano",
+        "Niccolò Machiavelli"
+      ]
+    },
+    {
+      "year": 1503,
+      "circa": true,
+      "label": "Late 1503",
+      "text": "Fights for Spain against the French at the Battle of Garigliano with Bartolomeo d'Alviano and Prospero Colonna.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Garigliano",
+      "refs": [
+        "Bartolomeo d'Alviano",
+        "Prospero Colonna"
+      ]
+    },
+    {
+      "year": 1504,
+      "label": "1504",
+      "text": "Dies of the head wound he took at Garigliano. Historically he died on 29 December 1503.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Garigliano",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Bartolomeo d'Alviano",
+      "kind": "relative-of",
+      "label": "cousin",
+      "note": "They fought together against the Savelli and later at Garigliano."
+    },
+    {
+      "to": "Paolo Orsini",
+      "kind": "child-of",
+      "label": "father",
+      "note": "Killed on Cesare Borgia's orders.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Jeronima Borgia",
+      "kind": "spouse-of",
+      "label": "wife",
+      "note": "A cousin of Cesare Borgia."
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "relative-of",
+      "label": "wife's cousin",
+      "note": "Cesare crippled the Orsini and kept Fabio in Borgia service."
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "enemy-of",
+      "label": "enemy",
+      "note": "Fabio later led the papal armies sent to arrest him.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "House of Borgia",
+      "kind": "served",
+      "label": "in-laws",
+      "note": "He served them under pressure after Cesare broke the Orsini."
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "enemy-of",
+      "label": "Pope Alexander VI",
+      "note": "Rodrigo issued a warrant for Fabio's arrest once he turned outlaw."
+    },
+    {
+      "to": "Micheletto Corella",
+      "kind": "enemy-of",
+      "label": "defeater",
+      "note": "Micheletto's army beat Fabio's, and Fabio lost his command.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "Assassin",
+      "note": "He lent the Assassins their Tiber Island base."
+    },
+    {
+      "to": "Assassins",
+      "kind": "ally-of",
+      "label": "Assassin Order"
+    },
+    {
+      "to": "Tiber Island headquarters",
+      "kind": "owner-of",
+      "label": "storehouse",
+      "note": "He lent it to the Assassins in 1500."
+    },
+    {
+      "to": "Julius II",
+      "kind": "served",
+      "label": "Pope",
+      "note": "He led Julius's armies."
+    },
+    {
+      "to": "Prospero Colonna",
+      "kind": "ally-of",
+      "label": "fellow commander",
+      "note": "They fought together at Garigliano."
+    },
+    {
+      "to": "House of Orsini",
+      "kind": "member-of",
+      "label": "family"
+    },
+    {
+      "to": "Papal Guard",
+      "kind": "member-of",
+      "label": "guard"
+    },
+    {
+      "to": "Rome",
+      "kind": "born-in",
+      "label": "birthplace"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "supporting",
+      "note": "First appearance."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Fabio's armor in the *Brotherhood* E3 trailer and in *Assassin's Creed: Ascendance* resembles an early design for the Papal Guard."
+    },
+    {
+      "kind": "development",
+      "text": "In the finished game his armor carries the coat of arms of Pope Julius II: the Papal Keys and a shield with a golden oak tree on a blue field."
+    },
+    {
+      "kind": "history",
+      "text": "||The historical Fabio Orsini died on 29 December 1503; the game gives 1504.||"
+    }
+  ],
+  "lint_ok": [
+    "R5: three real charges"
+  ],
+  "sources": [
+    {
+      "title": "Fabio Orsini",
+      "url": "https://assassinscreed.fandom.com/wiki/Fabio_Orsini",
+      "site": "acwiki"
+    }
+  ]
+}

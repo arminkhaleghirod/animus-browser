@@ -1,0 +1,228 @@
+{
+  "id": "forli",
+  "type": "location",
+  "wiki_title": "Forlì",
+  "name": "Forlì",
+  "aliases": [
+    "Forum Livii"
+  ],
+  "tagline": "Romagna city held by Caterina Sforza, and a base for Ezio's search for the Apple",
+  "summary": "Forlì is a real city in the Romagna region of Italy, founded by the Romans in 188 BCE. In the late fifteenth century it belonged to Girolamo Riario and his wife Caterina Sforza, and the Assassin Ezio Auditore da Firenze visited it twice.",
+  "canon": "mixed",
+  "tier": "A",
+  "era": {
+    "start": -188,
+    "end": 2016,
+    "label": "Roman town to Renaissance fortress"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Romagna",
+    "real_world": true,
+    "status": "Still standing; parts were damaged in the 1488 battle"
+  },
+  "sections": [
+    {
+      "heading": "From Forum Livii to a papal gift",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "The Romans built the town as Forum Livii in 188 BCE, on the Via Aemilia, after pacifying the local Gauls. Gaius Livius Salinator is named as its founder. The Assassin historian [[Shaun Hastings]] joked in the Database that flint fragments from nearby Monte Poggiolo, dated to about 798,000 BCE, hardly count as founding a city.\n\nAfter Roman rule the town passed from the Lombards to the Church. It became an independent republic in 889, and the [[Vatican]] then spent roughly four hundred years trying to take it back. Goth, Byzantine, Lombard and Frankish raiders came and went, and yearly floods only stopped in 1050, when the rivers were diverted away from the centre.\n\nAt the end of the thirteenth century Forlì became a military dictatorship and then passed to the Ordelaffi family. When the Ordelaffi began fighting over the succession in 1480, [[Sixtus IV]] gave the city to his nephew [[Girolamo Riario]]."
+    },
+    {
+      "heading": "Ezio's two visits",
+      "media": [
+        "Assassin's Creed: Renaissance",
+        "Assassin's Creed II"
+      ],
+      "body": "In 1481 [[Ezio Auditore da Firenze]] stopped at Forlì on the way to Venice with [[Leonardo da Vinci]]. Riario had left his wife [[Caterina Sforza]] stranded on a small island after an argument, and Ezio rescued her.\n\nBy 1488 Caterina had hired the brothers [[Checco Orsi]] and [[Ludovico Orsi]] to kill Riario. Riario had by then joined the Italian Templars and was drawing a map of where the pages of [[Altaïr Ibn-La'Ahad's Codex|the Codex]] were supposed to be. In July Ezio came back with [[Niccolò Machiavelli]], meaning to store the [[Apple of Eden 6|Apple of Eden]] he had taken from [[Rodrigo Borgia]] in the walls of the [[Rocca di Ravaldino]], a citadel with cannon and a friendly ruler.\n\nThe Orsi brothers were working for the [[House of Borgia]]. They seized the town and Caterina's children, [[Bianca Riario]] and [[Ottaviano Riario]], and offered them in exchange for the Apple. Caterina ordered her cannon to fire on Orsi troops inside the walls, which wrecked parts of the city. Ezio freed the children and ||@Assassin's Creed II: killed Ludovico||. Checco used the confusion to steal the Apple and stabbed Ezio with a dagger. Ezio ||@Assassin's Creed II: killed Checco and took the Apple back||, then collapsed by the road, where a black-robed monk took it from his hand. Caterina nursed him back to health in the [[Palazzo Comunale (Forlì)|Palazzo Comunale]].\n\n[[Darby O'Callahan]] and the monks of the [[Abbey of San Mercuriale]] told Ezio that the thief was the Dominican friar [[Girolamo Savonarola]]. Ezio ||@Assassin's Creed II: tracked him down in Florence, killed him and recovered the Apple||. The siege and its aftermath are told in the *Battle of Forlì* expansion of *Assassin's Creed II*."
+    },
+    {
+      "heading": "Borgia conquest and return to the Church",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "After the battle Caterina ruled Forlì alone and kept resisting the Vatican. [[Cesare Borgia]] took the whole of Romagna for the Papacy, and ||@Assassin's Creed: Brotherhood: Caterina was captured during the siege of Monteriggioni and imprisoned in the Castel Sant'Angelo in Rome||. ||@Assassin's Creed: Brotherhood: With Ezio's help she escaped, but she was exiled to Florence and died of pneumonia within the decade||.\n\n||@Assassin's Creed: Brotherhood: Cesare died in 1507 during the siege of Viana in Spain||. Forlì went back to Church possession, even though Ottaviano tried to win it back from Pope [[Julius II]]."
+    },
+    {
+      "heading": "Simulated Forlì",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "In 2012 [[Abstergo Industries]] rebuilt Forlì as a map for the first stage of its [[Animi Training Program]]. The simulation centred on the Abbazia di San Mercuriale. Its streets were wide and long, with narrow alleys linking the open areas, one of which held stables, haystacks and watering troughs. The drains were dry at low tide, so a well could be used as an escape route. This version had no lighting variations and could only be played in daylight.\n\nIn 2016 [[Abstergo Entertainment]] reused the city for its [[Identity Project]], this time with two variations, a siege and a dusk setting."
+    },
+    {
+      "heading": "A Crimson Sunset",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "body": "*A Crimson Sunset*, a downloadable expansion for *Assassin's Creed: Identity*, is set in Forlì. It retells the battle with large differences and places it after the siege of Monteriggioni, so it is non-canon.",
+      "certainty": "non-canon"
+    }
+  ],
+  "moments": [
+    {
+      "year": -188,
+      "label": "188 BCE",
+      "text": "The Romans found Forum Livii on the Via Aemilia after pacifying the local Gauls.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 889,
+      "label": "889",
+      "text": "Forlì becomes an independent republic, angering the Vatican.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 1050,
+      "label": "1050",
+      "text": "Rivers are diverted away from the city centre, ending the yearly floods.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 1480,
+      "label": "1480",
+      "text": "With the Ordelaffi fighting over the succession, Pope Sixtus IV gives Forlì to his nephew Girolamo Riario.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Sixtus IV",
+        "Girolamo Riario"
+      ]
+    },
+    {
+      "year": 1481,
+      "label": "1481",
+      "text": "Ezio, on the road to Venice with Leonardo da Vinci, rescues Caterina Sforza from an island where Riario had left her.",
+      "media": [
+        "Assassin's Creed: Renaissance"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Caterina Sforza",
+        "Leonardo da Vinci"
+      ]
+    },
+    {
+      "year": 1488,
+      "month": 7,
+      "label": "July 1488",
+      "text": "Ezio and Machiavelli arrive to secure the Apple in the Rocca di Ravaldino, and the Orsi brothers seize the city and Caterina's children.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rocca di Ravaldino",
+      "refs": [
+        "Battle of Forlì",
+        "Checco Orsi",
+        "Ludovico Orsi"
+      ]
+    },
+    {
+      "year": 1488,
+      "month": 7,
+      "label": "July 1488",
+      "text": "Ezio kills Ludovico and Checco Orsi, but a monk, later identified as Savonarola, steals the Apple from him.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Girolamo Savonarola"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1507,
+      "label": "1507",
+      "text": "Cesare Borgia dies at the siege of Viana, and Forlì returns to Church possession.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Cesare Borgia",
+        "Viana"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Abstergo uses Forlì as a map in the first stage of the Animi Training Program.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Animi Training Program"
+      ]
+    },
+    {
+      "year": 2016,
+      "label": "2016",
+      "text": "Abstergo Entertainment reuses Forlì as a siege and dusk setting in the Identity Project.",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "refs": [
+        "Identity Project"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Romagna",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Italy",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "setting",
+      "note": "Ezio and Caterina defend the city in the Battle of Forlì expansion"
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "setting",
+      "note": "Ezio rescues Caterina from the island"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "setting",
+      "note": "Cesare Borgia conquers it; it is also a multiplayer map"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "setting",
+      "note": "Contract map; the A Crimson Sunset expansion is non-canon"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Assassin's Creed II puts Forlì on the coast. The real city is several kilometres from any large body of water.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Forlì",
+      "url": "https://assassinscreed.fandom.com/wiki/Forlì",
+      "site": "acwiki"
+    }
+  ]
+}

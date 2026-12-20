@@ -1,0 +1,654 @@
+{
+  "id": "levantine-brotherhood-of-assassins",
+  "type": "faction",
+  "wiki_title": "Levantine Brotherhood of Assassins",
+  "name": "Levantine Brotherhood of Assassins",
+  "aliases": [
+    "Levantine Assassins",
+    "Asāsiyyūn",
+    "Ḥashshāshīyīn"
+  ],
+  "tagline": "Assassin guild of the Levant and the leading branch of the Order during the Crusades",
+  "summary": "The Levantine Brotherhood of Assassins was the guild of Assassins in the Levant and the leading branch of the Order in the age of the Crusades. It grew from the Hidden Ones, became a sovereign state under Hassan-i Sabbāh in 1090, and settled in the mountain fortress of Masyaf. Its best-known Mentor was Altaïr Ibn-La'Ahad, who reshaped the Order's methods and sent its teachings across the world.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -38,
+    "end": 1511,
+    "label": "Hidden Ones to the Ottoman era"
+  },
+  "facts": {
+    "kind": "brotherhood",
+    "founded": {
+      "year": 1090,
+      "label": "1090",
+      "place": "Alamut"
+    },
+    "headquarters": "Masyaf",
+    "parent": "Assassins",
+    "leaders": [
+      {
+        "who": "Hassan-i Sabbāh",
+        "from": 1090,
+        "to": 1124
+      },
+      {
+        "who": "Hassan the Younger",
+        "from": 1162,
+        "to": 1166
+      },
+      {
+        "who": "Al Mualim",
+        "from": 1162,
+        "to": 1191
+      },
+      {
+        "who": "Altaïr Ibn-La'Ahad",
+        "from": 1191,
+        "to": 1228
+      },
+      {
+        "who": "Malik Al-Sayf",
+        "from": 1217,
+        "to": 1228
+      },
+      {
+        "who": "Abbas Sofian",
+        "from": 1228,
+        "to": 1247
+      },
+      {
+        "who": "Altaïr Ibn-La'Ahad",
+        "from": 1247,
+        "to": 1257
+      },
+      {
+        "who": "Mujir",
+        "from": 1511
+      }
+    ],
+    "creed": "Oppose tyranny and the Templars while keeping free will, under the Creed that nothing is true and everything is permitted."
+  },
+  "sections": [
+    {
+      "heading": "From the Hidden Ones to Masyaf",
+      "media": [
+        "The Hidden Ones (DLC)",
+        "Assassin's Creed: Mirage",
+        "Shared History",
+        "Assassin's Creed"
+      ],
+      "body": "The Levantine branch descends from the [[Hidden Ones]] of Egypt. In 38 BCE [[Bayek]] of [[Siwa]] sent agents to [[Petra (city)|Petra]] and to Judea to help set up a branch there. By 862 the Mentor [[Rayhan]] of the [[Hidden Ones of Alamut]] had heard a rumor of an [[Apple of Eden 2|Apple of Eden]] in [[Jerusalem]] and proposed bureaus there and a stronghold to the north, since his Brotherhood was too thin in the Levant to search. In the 880s [[Roshan]], ||@Assassin's Creed: Mirage: who had left the Alamut Brotherhood||, killed [[Makira]] of the [[Order of the Ancients]] in England with the help of [[Eivor Varinsdottir]] and set out for Jerusalem with a scroll from his body.\n\nIn 1090 [[Hassan-i Sabbāh]] turned the Order into a public, sovereign state with [[Alamut]] as its capital, hoping to inspire ordinary people to rise against tyranny. A century later, under [[Hassan the Younger]], the Brotherhood spread into the Levant. The expedition's commander, later known as [[Al Mualim]], founded [[Masyaf]] and eight other citadels in the [[An-Nusayriyah Mountains]]. Masyaf became one of the Brotherhood's main bases and was largely independent of Alamut."
+    },
+    {
+      "heading": "The sieges of Masyaf",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1176 [[Saladin]]'s Saracens besieged Masyaf in revenge for two failed attempts on his life. Al Mualim chose intimidation and sent the Master Assassin [[Umar Ibn-La'Ahad]] into Saladin's tent to pin a warning to his bed with a dagger. Saladin woke, and Umar killed a Saracen nobleman while escaping. The sultan withdrew, leaving his uncle [[Šihāb ad-Dīn|Shihab Al'din]] to settle terms: the captured spy [[Ahmad Sofian]], who had named Umar under torture, would be returned in exchange for Umar's life. ||@Assassin's Creed: The Secret Crusade: Umar accepted and was beheaded before the Assassins||.\n\n||@Assassin's Creed: Revelations: In 1189 Al Mualim was scheming with the [[Knights Templar]] to find a Piece of Eden, and the dissatisfied Assassin [[Haras]] helped them attack Masyaf||. Umar's son [[Altaïr Ibn-La'Ahad]] rode in and ordered his rival [[Abbas Sofian]] to drive the Crusaders into the canyon while he went to save Al Mualim. ||@Assassin's Creed: Revelations: Altaïr climbed the walls and killed Haras||. The feat made him a Master Assassin like his father. ||@Assassin's Creed: The Secret Crusade: It also fed an arrogance that deepened Abbas's hatred||."
+    },
+    {
+      "heading": "The Apple of Eden, 1191",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1191 Al Mualim sent Altaïr, [[Malik Al-Sayf]] and [[Kadar Al-Sayf]] to take the Apple from the vault under [[Solomon's Temple]]. Altaïr killed an innocent man inside, then dropped the mission to attack the Templar Grand Master [[Robert de Sablé]] against Malik's warnings. Robert overpowered him and sent him back with word that the Holy Land was lost. ||@Assassin's Creed: Kadar was killed and Malik lost his left arm||, but Malik carried the Apple to Masyaf. Robert's army followed, and Altaïr crushed most of it with a trap of rolling logs. Al Mualim blamed him for every Assassin lost, stripped him of rank and set him a penance of nine targets across the Holy Land, each pursued only with the consent of the local [[Rafiq]].\n\n||@Assassin's Creed: Altaïr killed Robert at the [[Battle of Arsuf]] and learned from him that a tenth man had found the Apple: Al Mualim, who had worked with the Templars and used Altaïr to remove the others so that he alone would hold it. Back at Masyaf he found the villagers and many Assassins enthralled by the Apple. Malik's unaffected men helped him reach the garden, where he killed Al Mualim in a duel||. Altaïr could not bring himself to destroy the Apple. ||@Assassin's Creed: Revelations: He burned Al Mualim's body, against Levantine custom||."
+    },
+    {
+      "heading": "Altaïr's Brotherhood",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed II",
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Bloodlines"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed",
+      "body": "At the pyre Abbas called Altaïr a traitor, set several Assassins against him and pushed him off the cliff before running to take the Apple. It began to drain the life from him and from Assassins nearby, and Altaïr climbed the tower and saved him. Altaïr forbade his followers, Malik among them, to harm any rebel and won them over until he held the title of Mentor.\n\nHe dropped rules he judged irrelevant to the Order's purpose, including the removal of the ring finger for the [[Hidden Blade]] and the ban on showing love to children. With Malik he invented air assassinations, assassinations from hiding places and from ledges. He allowed poison, which produced the [[Poison Blade]], and let a few Assassins carry two blades. He recorded most of his thinking in his [[Altaïr Ibn-La'Ahad's Codex|Codex]]. The Brotherhood spread to [[Cyprus]] but stalled at [[Constantinople]]."
+    },
+    {
+      "heading": "Altaïr's absence and return",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade",
+      "body": "In 1217 Altaïr, his wife [[Maria Thorpe]] and his son [[Darim Ibn-La'Ahad|Darim]] left for Mongolia to stop [[Genghis Khan]], leaving Malik in charge. Abbas gathered weak-minded followers and made the violent apprentice [[Swami]] his right hand. ||@Assassin's Creed: The Secret Crusade: In 1225 Abbas had Swami kill Altaïr's younger son [[Sef Ibn-La'Ahad|Sef]] and leave the weapon in Malik's bed, and Malik was jailed for the murder||. Altaïr came home about 1227 ||@Assassin's Creed: The Secret Crusade: with Genghis Khan dead at his hands, helped by the Mongolian Assassin [[Qulan Gal]]||. He freed Malik and learned the truth from him. ||@Assassin's Creed: Revelations: In the confrontation with Abbas, Swami cut Maria's throat while Altaïr was trying to use the Apple, and Altaïr and Darim fled to Alamut||.\n\nAbbas dissolved the council and took the title of Mentor himself. Under him the Assassins stopped training, allied with bandits and taxed and beat the villagers. [[Tazim Al-Sayf|Tazim \"Malik\" Al-Sayf]], Malik's son, stayed loyal to the Creed. After twenty years Altaïr returned, saved the trader [[Mukhlis]] and gathered support. ||@Assassin's Creed: The Secret Crusade: He killed Abbas with the [[Hidden Gun]] he had invented in exile||. Altaïr restored the Brotherhood and began a library beneath Masyaf."
+    },
+    {
+      "heading": "Leaving Masyaf",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Altaïr came to see the castle as arrogant and a beacon for enemies, and sent the Assassins out from Masyaf to live among the people. In June 1257 the traders [[Niccolò Polo|Niccolò]] and [[Maffeo Polo]], whom Darim had met on a journey through Europe, arrived as his guests. Altaïr trained them to found new guilds and told Niccolò his life story, which Niccolò wrote in the journal later titled *The Secret Crusade*.\n\nFrom 1256 [[Hülegü Khan]]'s Mongols had destroyed most of the Assassin fortresses in the Levant, and on 12 August 1257 they attacked Masyaf. Altaïr led the brothers out, gave them the five [[Masyaf Key|keys]] to his library and charged them to spread the Assassins' teachings. They founded guilds across Europe and Asia and hid the keys in Constantinople. Darim left for [[Alexandria]] with the other books. ||@Assassin's Creed: Revelations: Altaïr locked himself into the library, set the Apple on a pedestal, imprinted his last memory in a Seal and died there||."
+    },
+    {
+      "heading": "The Levantine Assassins in 1511",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "By 1511 the main headquarters was in Jerusalem, with training facilities in Damascus, and the Brotherhood was led by [[Mujir]]. It was in conflict with the ruling [[Mamluks]], who had arrested Mujir to intimidate it. Ottoman Assassins sent from Constantinople by [[Ezio Auditore da Firenze|Ezio]], Mentor of the [[Italian Brotherhood of Assassins|Italian Brotherhood]], helped the guild to stabilize."
+    },
+    {
+      "heading": "Members, dress and methods",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The members were mostly Arabic speakers, with Hebrews and [[Nabataeans]] among them from the Egyptian roots, and Altaïr's parents were a Muslim, Umar, and a Christian, [[Maud]]. Assassins wore white robes. Under Al Mualim each rank had its own dress; Altaïr dropped the distinctions. The usual kit was the Hidden Blade, a sword, a short blade and throwing knives, allowed by rank. The French Master Assassin [[Pierre Bellec]] said that before Altaïr, Levantine Assassins went at a target prepared to die for the kill."
+    }
+  ],
+  "moments": [
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Bayek of Siwa sends agents to Petra and Judea to help create a Hidden Ones branch in the Levant.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "place": "Petra (city)",
+      "refs": [
+        "Bayek",
+        "Kawab"
+      ]
+    },
+    {
+      "year": 862,
+      "label": "862",
+      "text": "Rayhan of Alamut writes that the Brotherhood is too weak in the Levant to hunt for an Apple of Eden reputed to be in Jerusalem, and proposes bureaus there and a stronghold in the north.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Rayhan",
+        "Hidden Ones of Alamut"
+      ]
+    },
+    {
+      "year": 880,
+      "circa": true,
+      "label": "880s",
+      "text": "Roshan kills Makira in England and sets out for Jerusalem with a scroll from his body.",
+      "media": [
+        "Shared History"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Roshan",
+        "Makira",
+        "Eivor Varinsdottir"
+      ]
+    },
+    {
+      "year": 1090,
+      "label": "1090",
+      "text": "Hassan-i Sabbāh establishes the Order as a public sovereign state with Alamut as capital.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Alamut",
+      "refs": [
+        "Hassan-i Sabbāh"
+      ]
+    },
+    {
+      "year": 1176,
+      "label": "1176",
+      "text": "Saladin's Saracens besiege Masyaf; Umar Ibn-La'Ahad leaves a warning in Saladin's tent.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Siege of Masyaf",
+        "Saladin",
+        "Umar Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1176,
+      "label": "1176",
+      "text": "Umar Ibn-La'Ahad is beheaded as part of the peace terms with the Saracens.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Umar Ibn-La'Ahad",
+        "Ahmad Sofian"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "year": 1189,
+      "label": "1189",
+      "text": "Templars attack Masyaf with the help of the Assassin Haras; Altaïr rides in and rescues Al Mualim.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Haras",
+        "Altaïr Ibn-La'Ahad",
+        "Abbas Sofian"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Altaïr, Malik and Kadar Al-Sayf enter Solomon's Temple to take the Apple of Eden and meet Robert de Sablé.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Solomon's Temple",
+        "Robert de Sablé",
+        "Malik Al-Sayf",
+        "Kadar Al-Sayf"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Altaïr kills Al Mualim at Masyaf after the Mentor's betrayal is exposed, and the Brotherhood falls to a short civil war before Altaïr becomes Mentor.",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Al Mualim",
+        "Altaïr Ibn-La'Ahad",
+        "Abbas Sofian"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 1217,
+      "label": "1217",
+      "text": "Altaïr, Maria Thorpe and Darim leave for Mongolia, leaving the Order under Malik.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Maria Thorpe",
+        "Darim Ibn-La'Ahad",
+        "Malik Al-Sayf"
+      ]
+    },
+    {
+      "year": 1225,
+      "label": "1225",
+      "text": "Swami kills Sef Ibn-La'Ahad on Abbas's orders and the weapon is left in Malik's bed; Malik is imprisoned.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Swami",
+        "Sef Ibn-La'Ahad",
+        "Malik Al-Sayf",
+        "Abbas Sofian"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "year": 1227,
+      "label": "1227 or 1228",
+      "text": "Altaïr returns to Masyaf, frees Malik and confronts Abbas; Maria is killed and Altaïr flees to Alamut.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Abbas Sofian",
+        "Maria Thorpe"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "year": 1247,
+      "label": "1247",
+      "text": "Altaïr kills Abbas with the Hidden Gun and resumes leadership of the Levantine Brotherhood.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Abbas Sofian",
+        "Hidden Gun"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "year": 1256,
+      "label": "1256",
+      "text": "Hülegü Khan's Mongols begin destroying most of the Assassins' fortresses in the Levant.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "refs": [
+        "Hülegü Khan"
+      ]
+    },
+    {
+      "year": 1257,
+      "month": 6,
+      "label": "June 1257",
+      "text": "The Polo brothers arrive at Masyaf and begin their training under Altaïr.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Niccolò Polo",
+        "Maffeo Polo"
+      ]
+    },
+    {
+      "year": 1257,
+      "month": 8,
+      "day": 12,
+      "label": "12 August 1257",
+      "text": "The Mongols attack Masyaf; Altaïr gives the Polo brothers the five keys to his library.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Fall of Masyaf",
+        "Masyaf Key",
+        "Niccolò Polo",
+        "Maffeo Polo"
+      ]
+    },
+    {
+      "year": 1257,
+      "label": "1257",
+      "text": "Altaïr seals himself in the library beneath Masyaf with the Apple and dies there.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Led by Mujir, the Levantine Assassins are headquartered in Jerusalem and, with Ottoman Assassins sent by Ezio, stabilize their guild.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Mujir",
+        "Ezio Auditore da Firenze",
+        "Ottoman Brotherhood of Assassins"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassins",
+      "kind": "part-of",
+      "label": "Assassin Brotherhood",
+      "note": "The leading branch of the Order during the Crusades."
+    },
+    {
+      "to": "Hidden Ones",
+      "kind": "successor-of",
+      "label": "Hidden Ones of Egypt",
+      "note": "The branch descends from the Egyptian Hidden Ones."
+    },
+    {
+      "to": "Hassan-i Sabbāh",
+      "kind": "created-by",
+      "label": "founder of the Levantine Brotherhood",
+      "note": "He made the Order a sovereign state in 1090."
+    },
+    {
+      "to": "Bayek",
+      "kind": "created-by",
+      "label": "founder of the Hidden Ones",
+      "note": "He sent agents to the Levant in 38 BCE."
+    },
+    {
+      "to": "Al Mualim",
+      "kind": "commanded-by",
+      "label": "Mentor, 1162 to 1191"
+    },
+    {
+      "to": "Al Mualim",
+      "kind": "betrayed-by",
+      "label": "Mentor",
+      "note": "He colluded with the Templars to seize the Apple of Eden.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "commanded-by",
+      "label": "Mentor",
+      "note": "Led the Brotherhood from 1191 to 1228 and from 1247 to 1257."
+    },
+    {
+      "to": "Abbas Sofian",
+      "kind": "betrayed-by",
+      "label": "usurper",
+      "note": "He seized power while Altaïr was in Mongolia.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "to": "Haras",
+      "kind": "betrayed-by",
+      "label": "defector",
+      "note": "He helped the Templars attack Masyaf in 1189.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Malik Al-Sayf",
+      "kind": "commanded-by",
+      "label": "de facto leader, 1217 to 1228"
+    },
+    {
+      "to": "Mujir",
+      "kind": "commanded-by",
+      "label": "leader around 1511"
+    },
+    {
+      "to": "Niccolò Polo",
+      "kind": "served-by",
+      "label": "trained to found new guilds"
+    },
+    {
+      "to": "Maffeo Polo",
+      "kind": "served-by",
+      "label": "trained to found new guilds"
+    },
+    {
+      "to": "Masyaf",
+      "kind": "based-in",
+      "label": "main base until 1257"
+    },
+    {
+      "to": "Alamut",
+      "kind": "based-in",
+      "label": "capital from 1090"
+    },
+    {
+      "to": "Levant",
+      "kind": "located-in",
+      "label": "home region"
+    },
+    {
+      "to": "Knights Templar",
+      "kind": "enemy-of",
+      "label": "sworn enemy",
+      "note": "Allied with Al Mualim and attacked Masyaf in 1189 and 1191."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of",
+      "label": "sworn enemy"
+    },
+    {
+      "to": "Mongol Empire",
+      "kind": "enemy-of",
+      "label": "destroyer of the Levantine fortresses",
+      "note": "Hülegü Khan attacked Masyaf on 12 August 1257."
+    },
+    {
+      "to": "Mongolian Assassins",
+      "kind": "ally-of",
+      "label": "Mongolian branch",
+      "note": "Qulan Gal helped Altaïr against Genghis Khan."
+    },
+    {
+      "to": "Ottoman Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "helped stabilize the guild in 1511"
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "sent aid through Ezio in 1511"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "major",
+      "note": "First appearance: Altaïr and the Masyaf Assassins of 1191."
+    },
+    {
+      "media": "Assassin's Creed: Altaïr's Chronicles",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Bloodlines",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "Altaïr's Codex."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "major",
+      "note": "Altaïr's life as Mentor, Abbas's rule and the fall of Masyaf."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "major",
+      "note": "Altaïr's memories of Masyaf and the Brotherhood of 1511."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Reflections",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: The Silk Road",
+      "role": "supporting"
+    },
+    {
+      "media": "Shared History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Escape Room Puzzle Book",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Historically the Assassins' territory around Masyaf and Alamut was called the Nizari State, but the series never uses that name. They were commonly called the Hashashin during the Crusades, which gave rise to the word assassin.",
+      "kind": "history"
+    },
+    {
+      "text": "Games and guides disagree on whether the Alamut Assassins belong to the Levantine Brotherhood. The Official Game Guide has Al Mualim leave Alamut to found a separate branch in the Levant without saying whether he stayed subordinate, while The Essential Guide calls Hassan-i Sabbāh a Levantine Assassin.",
+      "kind": "continuity",
+      "certainty": "disputed"
+    },
+    {
+      "text": "In real history the Assassins were broken up in 1256 when Alamut fell and the Mongols executed their leader Rukn al-Din Khurshah. The series has the Order disband by its own leaders instead, which may still fit if the Levantine branch had separated from Alamut by then.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Levantine Brotherhood of Assassins",
+      "url": "https://assassinscreed.fandom.com/wiki/Levantine_Brotherhood_of_Assassins",
+      "site": "acwiki"
+    }
+  ]
+}

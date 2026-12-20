@@ -1,0 +1,116 @@
+{
+  "id": "valhalla-afterlife",
+  "type": "concept",
+  "wiki_title": "Valhalla (afterlife)",
+  "name": "Valhalla (afterlife)",
+  "tagline": "The hall of Odin in Asgard where honored warriors feast with the gods",
+  "summary": "In Norse mythology Valhalla is a vast hall in Asgard, ruled by Odin, where warriors he or his Valkyries picked from the fallen join the einherjar and dine with the gods. It was part of everyday belief among the 9th-century Vikings in *Assassin's Creed: Valhalla*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 800,
+    "end": 899,
+    "label": "9th century"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The hall of the fallen",
+      "body": "Valhalla is one version of the afterlife in [[Norse mythology]]. It is an enormous hall in [[Asgard]] under [[Odin]]'s rule. Odin, or his [[Valkyrie]]s on his behalf, chose honored warriors from among the dead, and those chosen became the ''[[einherjar]]'' and feasted alongside the gods.\n\nIn the 9th century belief in it shaped daily life for the [[Vikings]], whose efforts to settle the [[British Isles]] brought constant fighting with the people already living there.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "heading": "Svala and Valhalla",
+      "body": "||@Assassin's Creed: Valhalla: In the 9th century [[Freyja]]'s [[Isu incarnation|incarnation]] [[Svala]] regained every memory of her life as an [[Isu]]. She knew she would soon die, and she started going to [[Yggdrasil]] in secret. The Norse remembered this Isu technology as the tree of life, and it was buried beneath [[Hordaland|Hordafylke]]. What she knew from her life as Freyja opened the machine's simulation of Valhalla to her. She felt strong and young again there, and a [[The Grey|digital existence]] appealed to her, so she remained in Valhalla and abandoned her body in the outside world.||",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 800,
+      "circa": true,
+      "label": "9th century",
+      "text": "Svala, Freyja's incarnation, recovers her Isu memories, begins visiting Yggdrasil in secret and chooses to remain in its simulation of Valhalla.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Hordaland",
+      "refs": [
+        "Svala",
+        "Yggdrasil"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Asgard",
+      "kind": "located-in",
+      "label": "hall in Asgard"
+    },
+    {
+      "to": "Odin",
+      "kind": "owned-by",
+      "label": "ruler",
+      "note": "Odin rules the hall and picks, with his Valkyries, the warriors who enter it."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Last Descendants – Fate of the Gods",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Song of Glory",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major"
+    },
+    {
+      "media": "The Way of the Berserker",
+      "role": "minor"
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "minor"
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "mentioned"
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "cameo"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Valhalla (afterlife)",
+      "url": "https://assassinscreed.fandom.com/wiki/Valhalla_(afterlife)",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "ravensthorpe",
+  "type": "location",
+  "wiki_title": "Ravensthorpe",
+  "name": "Ravensthorpe",
+  "aliases": [],
+  "tagline": "Viking settlement in Leicestershire, home of the Raven Clan and base of Eivor and the Hidden Ones",
+  "summary": "Ravensthorpe is a settlement in the south of Leicestershire, England, founded in the late 9th century by the Raven Clan, Vikings from Norway. Eivor Varinsdottir led its growth from an abandoned camp into a clan home, and the Hidden Ones ran a bureau there while they hunted the Order of the Ancients.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 873,
+    "end": 889,
+    "label": "Viking settlement in Mercia"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Leicestershire",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "A camp reclaimed from bandits",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Ravensthorpe is a settlement in the south of [[Leicestershire]], [[England]], built in the late 9th century by the [[Raven Clan]], [[Vikings]] from [[Norway]] who refused to accept [[Harald Fairhair]] as the first King of a [[Unification of Norway|unified]] Norway and left to escape his rule. From here [[Eivor Varinsdottir]] and the [[Assassins|Hidden Ones]] directed their hunt for the [[Order of the Ancients]] across England.\n\nThe site began as a military camp of [[Halfdan Ragnarsson]]: a [[longhouse]], a few shacks and some tents. It was the first stop for [[Sigurd Styrbjornson]], Eivor and the clan after they crossed the [[North Sea]], and the [[Great Heathen Army]] had already left it. [[Anglo-Saxons|Anglo-Saxon]] [[bandit]]s held the camp. A brief attempt at diplomacy failed, so the clan drove the bandits out and freed their prisoners, [[Yanli]] and [[Rowan]]. The Vikings decided to keep the place as their home, and Eivor named it Ravensthorpe. Sigurd went on to [[Repton]] to meet [[Ivarr the Boneless]] and [[Ubba Ragnarsson]], leaving his wife [[Randvi]] as the settlement's de facto leader and Eivor to gather the resources for its renovation. The clan lived by raiding, so the first building raised was a blacksmith's shop run by [[Gunnar]]."
+    },
+    {
+      "heading": "Buildings and trades",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "More followed as the village filled. Rowan tended a [[stable]], paired with an aviary for Eivor's raven, [[Sýnin]]. Yanli ran a [[Trading Post, Ravensthorpe|trading post]] where crafting resources were bought and sold and new [[tattoo]] designs turned up; [[Svend]] and [[Tove]] applied them in their [[Tattoo Shop]], which also changed Eivor's hair. A [[Barracks, Ravensthorpe|barracks]] let her outfit a [[Jomsvikings|Jomsviking]] lieutenant before recruiting them to the longship, and [[Mundi]] was usually outside it playing the dice game [[Orlog]]. [[Wallace]] kept the [[Hunter's Hut]], [[Merton]] and [[Arth]] the [[Fishing Hut]], and [[Gudrun]] and her husband [[Gudmund]] the [[Shipyard, Ravensthorpe|shipyard]] where longships were built and restyled. [[Tekla]] ran the [[Brewery, Ravensthorpe|brewery]] and [[Tarben]] the [[Bakery, Ravensthorpe|bakery]]. The farms could be upgraded to supply the feasts held before raids.\n\nSaxons settled in the village, and so did people from as far as the [[Middle East]] and [[Asia]]. They brought buildings foreign to Viking custom. [[Olsen]] ran a cartographer's hut and mapped the regions Eivor had visited. [[Osbert of Lunden|Osbert]], an enthusiast for [[Roman Empire|Roman]] history, kept a museum of artifacts and studied how to repair local ruins."
+    },
+    {
+      "heading": "Longhouse, seer and bureau",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The longhouse was where the clan feasted in the main hall before raids and on great occasions, and where villagers aired grievances for Eivor to settle. When it was empty it was her home, with a bed and a box for her letters. The Vikings kept their faith: spots around the village took statues of gods such as [[Odin]], and anyone wanting divine guidance on worldly matters visited [[Valka]] in her hut. For a price she brewed a drink that sent the drinker into a hallucinatory state, commonly accepted to be [[Asgard]].\n\nThe Hidden One [[Hytham]] ran a [[Ravensthorpe bureau|bureau]] there, the start of the [[British Brotherhood of Assassins|British Brotherhood]]. A large board carried an icon for each member of the [[Order of the Ancients]], the Hidden Ones' [[Assassin-Templar War|oldest enemy]], whose members had embedded themselves in the administrations of England's kingdoms. As Eivor killed the known members, the board filled in details on the rest."
+    }
+  ],
+  "moments": [
+    {
+      "year": 873,
+      "month": 1,
+      "label": "January 873",
+      "text": "The Raven Clan clears Anglo-Saxon bandits from Halfdan Ragnarsson's abandoned camp. Eivor names it Ravensthorpe and Randvi becomes its leader.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Leicestershire",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Randvi",
+        "Halfdan Ragnarsson",
+        "Raven Clan"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Leicestershire",
+      "kind": "located-in",
+      "label": "county"
+    },
+    {
+      "to": "England",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Raven Clan",
+      "kind": "owned-by",
+      "label": "founding clan",
+      "note": "Vikings from Norway who refused to accept Harald Fairhair as king settled it."
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "She named the settlement and led its renovation."
+    },
+    {
+      "to": "Randvi",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "She stayed as the settlement's de facto leader when Sigurd went north."
+    },
+    {
+      "to": "Halfdan Ragnarsson",
+      "kind": "created-by",
+      "label": "builder of the original camp",
+      "note": "The settlement grew from his military camp."
+    },
+    {
+      "to": "Hidden Ones",
+      "kind": "owned-by",
+      "label": "bureau",
+      "note": "Hytham ran the Hidden Ones bureau in the village."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "main-setting",
+      "note": "Eivor's settlement, built up across the game as the clan's home."
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "setting"
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "setting"
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "setting"
+    },
+    {
+      "media": "The Forgotten Saga",
+      "role": "setting"
+    },
+    {
+      "media": "Shared History",
+      "role": "setting"
+    },
+    {
+      "media": "The Last Chapter",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Where's the Assassin?",
+      "role": "setting",
+      "note": "A non-canonical appearance."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Sword of the White Horse",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – The Hidden Codex",
+      "role": "setting"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "setting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Ravensthorpe was created for *Assassin's Creed: Valhalla* as the settlement the player builds up, in the manner of Monteriggioni in *Assassin's Creed II* and the Davenport Homestead in *Assassin's Creed III*.",
+      "kind": "development"
+    },
+    {
+      "text": "A developer explained in a Reddit comment of November 2020 that the team took the name from the Raven Clan and from 'thorpe', meaning farmland, and set the village in the middle of Mercia so it sat centrally on the map. They learned only shortly before release that a real village called Ravensthorpe lies in Northamptonshire in roughly the same area.",
+      "kind": "development"
+    },
+    {
+      "text": "Another real Ravensthorpe, in Peterborough, sits on the River Nene and fits the in-game geography well. The 'thorp' ending comes from a Middle English word for a hamlet or small village.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ravensthorpe",
+      "url": "https://assassinscreed.fandom.com/wiki/Ravensthorpe",
+      "site": "acwiki"
+    }
+  ]
+}

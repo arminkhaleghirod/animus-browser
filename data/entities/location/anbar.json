@@ -1,0 +1,142 @@
+{
+  "id": "anbar",
+  "type": "location",
+  "wiki_title": "Anbar",
+  "name": "Anbar",
+  "tagline": "Iraqi town and briefly an Abbasid capital, home of the thief Basim in 861",
+  "summary": "Anbar was an ancient and medieval town in Iraq that served for a short time as the capital of the Abbasid Caliphate. It is the opening setting of *Assassin's Creed: Mirage*, where the street thief Basim Ibn Ishaq lives among a network of thieves in 861 and breaks into the Winter Palace.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 224,
+    "end": 1400,
+    "label": "Sasanian to Mongol rule"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Iraq",
+    "real_world": true,
+    "status": "abandoned c. 14th century"
+  },
+  "sections": [
+    {
+      "heading": "A town under four rulers",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Anbar was a town in [[Iraq]] that already existed before the 3rd century. The Sasanian Empire held it from 224 to 633, the Rashidun Caliphate from 633 to 750, and the [[Abbasid Caliphate]] from 750 to about 1260. The [[Mongol Empire]] ruled it from about 1260 into the 14th century, when the town was abandoned.\n\nUnder the Abbasids it was briefly the capital. [[Baghdad]] was founded in 762 and took that role, after which Anbar became a province of Baghdad. Its best-known landmark is the [[Winter Palace, Anbar|Winter Palace]]."
+    },
+    {
+      "heading": "The thief of Anbar, December 861",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "By 861 the street [[thief]] [[Basim Ibn Ishaq]] lived in Anbar. He belonged to a network of thieves led by [[Dervis]] and ran errands for him on behalf of Dervis's allies, the [[Assassins|Hidden Ones]].\n\nOn 11 December the caliph [[al-Mutawakkil]] came to Anbar with his envoy to meet his secret allies, the [[Order of the Ancients]], and hand them an [[Memory Seals|artifact]] he had been asked to find. Basim heard of it and broke into the Winter Palace that night, hoping to steal the artifact for the Hidden Ones. He watched the meeting, in which [[Wasif al-Turki]] threatened the caliph and told him to keep in line for his own sake. Basim then took the artifact, and al-Mutawakkil caught him and tried to kill him. ||Basim stabbed the caliph with the caliph's own [[Short blade|dagger]] in self-defense and ran, while al-Mutawakkil's son [[Al-Mu'tazz|Abu 'Abdallah]] called the guards to seize his father's murderer||. He eluded the guards and returned to the [[Anbar Hideout|hideout]]."
+    },
+    {
+      "heading": "Flight and return",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The Hidden One [[Roshan]] found Basim at the hideout the next day and took the artifact. The guards had begun a manhunt for every thief in the city, and Roshan asked him to leave Anbar with her. Basim refused at first, ||then learned that most of his friends had already been executed||. He decided to flee alone, but guards caught up with him at the docks, and Roshan rescued him there so that they escaped together.\n\nAfter he became a Hidden One, Basim came back to Anbar several times to find and speak to his friend [[Nehal]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 762,
+      "label": "762",
+      "text": "Baghdad is founded and replaces Anbar as the Abbasid capital. Anbar becomes a province of Baghdad.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Baghdad",
+        "Abbasid Caliphate"
+      ]
+    },
+    {
+      "year": 861,
+      "month": 12,
+      "day": 11,
+      "label": "11 December 861",
+      "text": "Al-Mutawakkil arrives in Anbar to give the Order of the Ancients an artifact. That night Basim breaks into the Winter Palace to steal it.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Winter Palace, Anbar",
+      "refs": [
+        "al-Mutawakkil",
+        "Order of the Ancients",
+        "Basim Ibn Ishaq"
+      ]
+    },
+    {
+      "year": 861,
+      "month": 12,
+      "day": 11,
+      "label": "11 December 861",
+      "text": "Caught by the caliph, Basim kills him with the caliph's own dagger and flees the palace.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Winter Palace, Anbar",
+      "refs": [
+        "al-Mutawakkil",
+        "Basim Ibn Ishaq",
+        "Al-Mu'tazz"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 861,
+      "month": 12,
+      "day": 12,
+      "label": "12 December 861",
+      "text": "Roshan finds Basim at his hideout and takes the artifact. Basim escapes Anbar with her after she rescues him from guards at the docks.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Anbar Hideout",
+      "refs": [
+        "Roshan",
+        "Basim Ibn Ishaq"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Iraq",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "owned-by",
+      "label": "ruling caliphate",
+      "note": "Anbar was briefly its capital before Baghdad replaced it.",
+      "from": 750,
+      "until": 1260
+    },
+    {
+      "to": "Mongol Empire",
+      "kind": "owned-by",
+      "label": "later ruler",
+      "from": 1260
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "main-setting",
+      "note": "Opening city of Basim's thief life, where he steals the artifact from the Winter Palace and later returns to find Nehal."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Anbar",
+      "url": "https://assassinscreed.fandom.com/wiki/Anbar",
+      "site": "acwiki"
+    }
+  ]
+}

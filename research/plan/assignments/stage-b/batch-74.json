@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-b",
+  "batch": 74,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "paris",
+      "title": "Paris",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pa/paris.wiki",
+      "source_chars": 81662,
+      "wikipedia": null,
+      "output": "data/entities/location/paris.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Main setting; rooftops, streets and districts across the whole story."
+        }
+      ]
+    },
+    {
+      "id": "constantinople",
+      "title": "Constantinople",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/co/constantinople.wiki",
+      "source_chars": 48168,
+      "wikipedia": null,
+      "output": "data/entities/location/constantinople.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Main Ottoman-Byzantine setting of Ezio's guild and Templar war"
+        }
+      ]
+    },
+    {
+      "id": "italy",
+      "title": "Italy",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/it/italy.wiki",
+      "source_chars": 32716,
+      "wikipedia": null,
+      "output": "data/entities/location/italy.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "The country the whole game is set across"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "The peninsula where the whole Brotherhood campaign unfolds."
+        }
+      ]
+    },
+    {
+      "id": "louisiana-bayou",
+      "title": "Louisiana Bayou",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lo/louisiana-bayou.wiki",
+      "source_chars": 6910,
+      "wikipedia": null,
+      "output": "data/entities/location/louisiana-bayou.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Swamp hideout territory and smuggling route central to the plot"
+        }
+      ]
+    }
+  ]
+}

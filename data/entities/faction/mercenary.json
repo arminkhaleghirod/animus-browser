@@ -1,0 +1,458 @@
+{
+  "id": "mercenary",
+  "type": "faction",
+  "wiki_title": "Mercenary",
+  "name": "Mercenary",
+  "aliases": [
+    "misthios",
+    "condottieri"
+  ],
+  "tagline": "Soldiers for hire, from the Peloponnesian War to colonial America, allied with Assassin and Templar alike",
+  "summary": "Mercenaries fight for pay as a third party, hired by states and private patrons. In Renaissance Italy they formed guilds under leaders called condottieri and worked closely with the Italian Assassins, with the thieves and courtesans as the Assassins' three allied groups. They also appear in classical Greece, Abbasid Baghdad, Spain, the Ottoman Empire, Southeast Asia and colonial America.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": 1778,
+    "label": "Classical Greece to colonial America"
+  },
+  "facts": {
+    "kind": "company",
+    "creed": "Fight for whoever pays, with some bands choosing a cause of their own."
+  },
+  "sections": [
+    {
+      "heading": "Greece and Baghdad",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "During the [[Peloponnesian War]] mercenaries worked all over [[Greece]], and many were hired by the [[Delian League]] under [[Athens]] or the [[Peloponnesian League]] under [[Sparta]]. The Spartan *misthios* [[Kassandra]] learned the trade from [[Photios]] and [[Heitor]] and rose to fame as the Eagle-Bearer, named for her pet eagle [[Ikaros]]. On her hunt for the [[Cult of Kosmos]] she met many mercenaries. ||@Assassin's Creed: Odyssey: The ones she killed included the Cult members [[Deianeira]] and [[Exekias]] and [[Sosipatros]], a mercenary in the Cult's pay.||\n\nIn 9th-century [[Baghdad]] a Hidden One such as [[Basim Ibn Ishaq]] could hire mercenaries for [[Khidmah Tokens]]. They attacked the nearest guards, giving him a distraction."
+    },
+    {
+      "heading": "Guilds of Renaissance Italy, Spain and Constantinople",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Rebellion",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Mercenaries were common in Renaissance [[Italy]], and guilds of them existed in cities such as [[Venice]] and [[Rome]]. Many were Swiss, German or Hungarian. Whole armies were mercenary, and their commanders under contract to a city-state or the [[Papacy]] were called *condottieri*. [[Federico da Montefeltro]], Duke of Urbino, had a fearsome name among them, and he attacked the Assassin stronghold of [[Monteriggioni]] on behalf of the [[Templars]].\n\nThe [[Italian Brotherhood of Assassins|Italian Assassins]] counted the mercenaries, with the [[Thief|thieves]] and [[courtesan]]s, as one of three allied groups. [[Bartolomeo d'Alviano]] headed the Venetian guild and was himself an Assassin. [[Ezio Auditore da Firenze]] hired mercenaries for street fights and diversions at 150 florins a group. In 1499 Bartolomeo moved his forces to Rome ahead of Ezio's mission to stop ||@Assassin's Creed II: [[Rodrigo Borgia|Pope Alexander VI]], the secret Grand Master of the [[Roman Rite of the Templar Order|Roman Rite]],|| from reaching the [[Vatican Vault]]. ||@Assassin's Creed: Brotherhood: Monteriggioni fell to [[Cesare Borgia]] on 2 January 1500, and the Assassins moved to Rome as well.|| There Ezio found Bartolomeo's mercenaries losing to the [[House of Borgia|Borgia]] and to a French detachment under the Templar [[Octavian de Valois]], which had a base at the [[Castra Praetoria]]. Bartolomeo and his wife [[Pantasilea Baglioni]] ran the Roman guild from the [[Caserma di Alviano]]. ||@Assassin's Creed: Brotherhood: In August 1503 Octavian took Pantasilea hostage, and Ezio and Bartolomeo's men entered the Castra Praetoria dressed as French soldiers and killed him. The French army withdrew.||\n\nSpanish mercenaries also formed guilds during the *[[Reconquista]]*. [[Álvaro de Espinosa]] founded the *[[Lobos Silenciosos]]* in the late 15th century, first to fight the Emirate of [[Granada]] for the crown. He then gave up soldiering for the [[Spanish Brotherhood of Assassins|Spanish Assassins]], and a few loyal men, among them [[Andrea Cortés]] and [[Inigo Montañés]], followed him. The *[[Los Hijos Del Leon]]* guarded Spanish nobles. After twenty-five years its founder, [[Domingo de la Torre]], regretted the loss of his companions, disbanded it and joined the Spanish Assassins.\n\nIn 1511 a guild in [[Constantinople]] worked with the [[Ottoman Brotherhood of Assassins|Ottoman Assassins]]. Ezio helped enlarge its bases in the city, and its services cost 150 [[akçe]]."
+    },
+    {
+      "heading": "Southeast Asia and colonial America",
+      "media": [
+        "Assassin's Creed: Forgotten Temple",
+        "Assassin's Creed III",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "In 1725 a band of Japanese mercenaries led by [[Nagamasa]] settled in the [[Philippines]]. [[Fuma Sukuna]] hired them to hunt [[Shimazu Saito]] for her supposed betrayal of the [[Shimazu clan]], with a place in the clan as payment. Saito and the [[Zhawang Corporation|Zhang Wei Union]] beat them. She then offered them revenge on the clan. ||@Assassin's Creed: Forgotten Temple: They helped the Union ambush and kill Fuma Sukuna and his followers.|| The band went with the Union through Southeast Asia in search of a set of three [[Piece of Eden|Pieces of Eden]]. In Burma, mercenaries from the [[Ayutthaya Kingdom]] came to the Union's rescue when the [[East India Company]] ambushed it and stole the Piece it had retrieved. Both groups later joined the fleet [[Edward Kenway]] assembled to sail for Indochina and helped sink an East India Company fleet blocking the way.\n\nIn colonial America both the Colonial Assassins and the [[American Rite of the Templar Order|Colonial Templars]] used mercenaries. In 1754 mercenaries hired by the Assassins took the research notes of the Templar [[William Johnson]] and guarded them at a camp in west [[Boston]], until [[Haytham Kenway]], [[Thomas Hickey]] and [[Charles Lee]] got in and took them back. Among the Colonial branches, hired hands and members were hard to tell apart. Hickey was treated as a core member of the Colonial Rite but cared only for profit, and the Assassin [[Hope Jensen]] ran the gangs of the northeast as a criminal network that worked as her army. ||@Assassin's Creed: Rogue: [[Shay Cormac]] and the [[British Army]] broke those gangs in the [[Seven Years' War]] and killed Jensen in 1759. The Colonial Brotherhood was nearly destroyed, leaving only its Mentor, [[Achilles Davenport]], alive.|| After that mercenaries were no longer an asset of the Brotherhood, but they stayed a large part of the Colonial Rite's forces into the [[American Revolution]]. ||@Assassin's Creed III: Many sided with [[Benjamin Church]] after he deserted the Templars and failed to protect him. In 1778 Haytham and his son [[Ratonhnhaké:ton]] killed Church aboard the *[[Welcome]]* off Martinique.||\n\nThe British also hired Hessian mercenaries, who occasionally led troop detachments in place of officers. Their elite scouts, the [[Jäger]]s, were famed in [[Europe]] for discipline and ferocity and usually operated on their own. After the war some Hessians stayed in the [[United States]] and took work with the [[Continental Army]]. Mercenaries became rarer in the 21st century, but [[Juhani Otso Berg]], Director of Operations in the Templars' [[Inner Sanctum of the Templar Order|Inner Sanctum]], was one."
+    },
+    {
+      "heading": "Fighting style",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed III"
+      ],
+      "body": "Greek mercenaries used swords, daggers and spears. When [[Layla Hassan]] relived Kassandra's memories in the [[Animus]], most of the mercenaries she met were procedurally generated, each with their own strengths and weaknesses. Renaissance Italian mercenaries were the most heavily armoured of the three allied groups, with heavy two-handed weapons and a fighting style close to the [[Brute]]s'. Colonial mercenaries fought like British regulars, with the same weapons and tactics."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Bartolomeo d'Alviano moves his mercenaries to Rome before Ezio's mission to stop Pope Alexander VI from reaching the Vatican Vault.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Bartolomeo d'Alviano",
+        "Vatican Vault"
+      ]
+    },
+    {
+      "year": 1500,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1500",
+      "text": "Monteriggioni falls to Cesare Borgia's forces, and the Italian Assassins move their base to Rome.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Siege of Monteriggioni",
+        "Cesare Borgia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1503,
+      "month": 8,
+      "label": "August 1503",
+      "text": "Ezio and Bartolomeo's mercenaries, disguised as French soldiers, enter the Castra Praetoria and kill Octavian de Valois.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Octavian de Valois",
+        "Pantasilea Baglioni",
+        "Castra Praetoria"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "A mercenary guild in Constantinople works with the Ottoman Assassins, and Ezio helps expand its bases.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Fuma Sukuna hires Nagamasa's Japanese mercenaries in the Philippines to hunt Shimazu Saito.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Philippines",
+      "refs": [
+        "Nagamasa",
+        "Fuma Sukuna",
+        "Shimazu Saito"
+      ]
+    },
+    {
+      "year": 1754,
+      "label": "1754",
+      "text": "Assassin-hired mercenaries steal William Johnson's research notes and guard them in west Boston.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "William Johnson",
+        "Haytham Kenway"
+      ]
+    },
+    {
+      "year": 1759,
+      "label": "1759",
+      "text": "Shay Cormac and the British Army kill Hope Jensen and break her gangs.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Hope Jensen",
+        "Shay Cormac"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "year": 1778,
+      "label": "1778",
+      "text": "Benjamin Church, protected by Templar mercenaries, is killed aboard the Welcome off Martinique.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Martinique",
+      "refs": [
+        "Benjamin Church",
+        "Welcome"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Italian Assassins",
+      "note": "One of its three allied groups."
+    },
+    {
+      "to": "Thief",
+      "kind": "ally-of",
+      "label": "fellow allied guild"
+    },
+    {
+      "to": "Courtesan",
+      "kind": "ally-of",
+      "label": "fellow allied guild"
+    },
+    {
+      "to": "Ottoman Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Ottoman Assassins",
+      "note": "A Constantinople guild worked with them in 1511."
+    },
+    {
+      "to": "Spanish Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Spanish Assassins",
+      "note": "Álvaro de Espinosa and Domingo de la Torre brought men into it."
+    },
+    {
+      "to": "American Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Colonial Assassins",
+      "note": "Supplied much of their manpower."
+    },
+    {
+      "to": "American Rite of the Templar Order",
+      "kind": "ally-of",
+      "label": "Colonial Templars",
+      "note": "Remained a large part of the rite's forces into the Revolution."
+    },
+    {
+      "to": "Templars",
+      "kind": "ally-of",
+      "label": "Templar Order",
+      "note": "Mercenaries served Templars as well as Assassins."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "hired them for diversions"
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "ally-of",
+      "label": "hired them in Baghdad"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "ally-of",
+      "label": "Nagamasa's band and Ayutthayan mercenaries joined his fleet"
+    },
+    {
+      "to": "Bartolomeo d'Alviano",
+      "kind": "commanded-by",
+      "label": "head of the Venetian guild"
+    },
+    {
+      "to": "Pantasilea Baglioni",
+      "kind": "commanded-by",
+      "label": "co-leader of the Roman guild",
+      "note": "Ran operations with Bartolomeo from the Caserma di Alviano."
+    },
+    {
+      "to": "Kassandra",
+      "kind": "served-by",
+      "label": "misthios and Eagle-Bearer"
+    },
+    {
+      "to": "Photios",
+      "kind": "served-by",
+      "label": "taught Kassandra"
+    },
+    {
+      "to": "Heitor",
+      "kind": "served-by",
+      "label": "taught Kassandra"
+    },
+    {
+      "to": "Deianeira",
+      "kind": "served-by",
+      "label": "mercenary"
+    },
+    {
+      "to": "Exekias",
+      "kind": "served-by",
+      "label": "mercenary"
+    },
+    {
+      "to": "Sosipatros",
+      "kind": "served-by",
+      "label": "mercenary"
+    },
+    {
+      "to": "Federico da Montefeltro",
+      "kind": "served-by",
+      "label": "condottiero, Duke of Urbino",
+      "note": "Attacked Monteriggioni for the Templars."
+    },
+    {
+      "to": "Álvaro de Espinosa",
+      "kind": "served-by",
+      "label": "founder of the Lobos Silenciosos",
+      "note": "Left to join the Spanish Assassins."
+    },
+    {
+      "to": "Andrea Cortés",
+      "kind": "served-by",
+      "label": "member of the Lobos Silenciosos"
+    },
+    {
+      "to": "Inigo Montañés",
+      "kind": "served-by",
+      "label": "member of the Lobos Silenciosos"
+    },
+    {
+      "to": "Domingo de la Torre",
+      "kind": "served-by",
+      "label": "founder of Los Hijos Del Leon",
+      "note": "Disbanded the guild and joined the Spanish Assassins."
+    },
+    {
+      "to": "Nagamasa",
+      "kind": "served-by",
+      "label": "leader of the Japanese mercenaries"
+    },
+    {
+      "to": "Fuma Sukuna",
+      "kind": "served",
+      "label": "employer",
+      "note": "Hired Nagamasa's band to hunt Shimazu Saito."
+    },
+    {
+      "to": "Shimazu Saito",
+      "kind": "ally-of",
+      "label": "hunted them, then offered them revenge"
+    },
+    {
+      "to": "Thomas Hickey",
+      "kind": "served-by",
+      "label": "member of the Colonial Rite driven by profit"
+    },
+    {
+      "to": "Hope Jensen",
+      "kind": "commanded-by",
+      "label": "Assassin whose gangs worked as mercenaries"
+    },
+    {
+      "to": "Benjamin Church",
+      "kind": "ally-of",
+      "label": "Templar who deserted",
+      "note": "Many Templar mercenaries sided with him.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Juhani Otso Berg",
+      "kind": "served-by",
+      "label": "21st-century mercenary and Templar director of operations"
+    },
+    {
+      "to": "Caserma di Alviano",
+      "kind": "based-in",
+      "label": "Roman barracks"
+    },
+    {
+      "to": "Peloponnesian War",
+      "kind": "participated-in",
+      "label": "hired by both leagues"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "Hired by Ezio; Bartolomeo d'Alviano heads the Venetian guild."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "supporting",
+      "note": "Federico da Montefeltro and Mario Auditore's mercenaries."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "supporting",
+      "note": "The Roman guild fights the Borgia from the Caserma di Alviano."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "supporting",
+      "note": "A mercenary guild works with the Ottoman Assassins."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "Hired by both sides in colonial America."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting",
+      "note": "Hope Jensen's gangs and the Seven Years' War."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Kassandra is a misthios."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor",
+      "note": "Spanish guilds."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "minor"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "supporting",
+      "note": "Basim hires mercenaries with Khidmah Tokens."
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "supporting",
+      "note": "Nagamasa's band and the Ayutthayan mercenaries."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Niccolò Machiavelli is shown leading the Florentine mercenaries in Assassin's Creed II, although he strongly opposed the use of mercenaries in real life.",
+      "kind": "history"
+    },
+    {
+      "text": "In Assassin's Creed II mercenaries carry weapons like the Brutes' but are easily beaten by them. In Brotherhood they are much stronger, as the barracks fighting challenges show.",
+      "kind": "continuity"
+    },
+    {
+      "text": "During the mission to kill Vieri de' Pazzi in Assassin's Creed II, Mario Auditore calls his mercenaries his brothers, a word usually kept for fellow Assassins.",
+      "kind": "continuity"
+    },
+    {
+      "text": "In the Cannaregio District of Venice, Ezio can hire groups of six mercenaries instead of the usual four.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mercenary",
+      "url": "https://assassinscreed.fandom.com/wiki/Mercenary",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "kyoto",
+  "type": "location",
+  "wiki_title": "Kyoto",
+  "name": "Kyoto",
+  "aliases": [
+    "Heian-kyō",
+    "京都"
+  ],
+  "tagline": "Imperial capital of Japan, seat of the Ashikaga shogunate until 1573",
+  "summary": "Kyoto, first called Heian-kyō, is a major city in Japan's Kansai region and was the imperial capital for centuries. In the Sengoku period Assassins, Templars and the Imperial Court were all active there.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 794,
+    "end": 1869,
+    "label": "Imperial capital of Japan"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Japan",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The imperial capital",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Kyoto, then called Heian-kyō, was founded in 794 and modelled on the Tang capital [[Chang'an]] in [[China]]. It was Japan's imperial capital for centuries from the Heian period, and the [[Ashikaga shogunate]] ruled from it from 1333 until 1573. Its landmarks include the [[Imperial Palace, Kyoto|Imperial Palace]], [[Honnō-ji]] and [[Nijō Castle]].\n\nWhen [[Fujibayashi Naoe]] first arrived in 1582, she was overwhelmed by the scale of the city. In her words: \"I thought Sakai was big! This is... too big.\""
+    },
+    {
+      "heading": "Sengoku Kyoto",
+      "media": [
+        "Assassin's Creed: Memories",
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "In the [[Sengoku period]], [[Chaya Shirōjirō Kiyonobu]] watched [[Christianity|Christian]] missionaries from Kyoto and reported any [[Templars|Templar]] activity to [[Tokugawa Ieyasu]], a [[daimyō]] aligned with the [[Assassins]].\n\nIn 1582 the city was the site of the [[Honnō-ji incident]]. ||@Assassin's Creed: Shadows: [[Oda Nobunaga]], the most powerful daimyō in Japan, was betrayed and attacked by his general [[Akechi Mitsuhide]] while visiting Honnō-ji, and was forced to commit [[seppuku]]||."
+    },
+    {
+      "heading": "Edo takes over",
+      "media": [
+        "Assassin's Creed: Fragments – The Blade of Aizu"
+      ],
+      "body": "Once the [[Tokugawa shogunate]] was established, the shogunate's capital [[Tokyo|Edo]] eclipsed Kyoto. The Imperial Court won the [[Boshin War]] in 1869 and moved to Edo, renaming it Tokyo and making it the national capital."
+    }
+  ],
+  "moments": [
+    {
+      "year": 794,
+      "label": "794",
+      "text": "The city is founded as Heian-kyō, modelled on the Chinese capital Chang'an.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Chang'an"
+      ]
+    },
+    {
+      "year": 1333,
+      "label": "1333",
+      "text": "Kyoto becomes the seat of power of the Ashikaga shogunate, which holds it until 1573.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Ashikaga shogunate"
+      ]
+    },
+    {
+      "year": 1581,
+      "month": 3,
+      "day": 8,
+      "label": "8 March 1581",
+      "text": "The Jesuits Alessandro Valignano and Luís Fróis, with their swordbearer Diogo (Yasuke), seek an audience with Oda Nobunaga at Honnō-ji. Nobunaga takes Diogo into his service.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Honnō-ji",
+      "refs": [
+        "Honnō-ji",
+        "Alessandro Valignano",
+        "Luís Fróis",
+        "Yasuke"
+      ]
+    },
+    {
+      "year": 1582,
+      "month": 6,
+      "day": 21,
+      "label": "21 June 1582",
+      "text": "Akechi Mitsuhide betrays and attacks Oda Nobunaga at Honnō-ji, and Nobunaga commits seppuku.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Honnō-ji",
+      "refs": [
+        "Honnō-ji incident",
+        "Oda Nobunaga",
+        "Akechi Mitsuhide"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "year": 1591,
+      "label": "1591",
+      "text": "Toyotomi Hideyoshi has Honnō-ji rebuilt, in a different part of Kyoto.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Honnō-ji",
+      "refs": [
+        "Honnō-ji",
+        "Toyotomi Hideyoshi"
+      ]
+    },
+    {
+      "year": 1869,
+      "label": "1869",
+      "text": "The Imperial Court wins the Boshin War and moves to Edo, which is renamed Tokyo and becomes the national capital.",
+      "media": [
+        "Assassin's Creed: Fragments – The Blade of Aizu"
+      ],
+      "refs": [
+        "Boshin War",
+        "Tokyo"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Japan",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Ashikaga shogunate",
+      "kind": "owned-by",
+      "label": "seat of power",
+      "note": "It was the shogunate's seat from 1333 until 1573.",
+      "from": 1333,
+      "until": 1573
+    },
+    {
+      "to": "Honnō-ji incident",
+      "kind": "occurred-at",
+      "label": "1582 betrayal",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "role": "setting"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "main-setting",
+      "note": "Imperial capital where Nobunaga's power centres and where the Honnō-ji incident takes place."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Kyoto",
+      "url": "https://assassinscreed.fandom.com/wiki/Kyoto",
+      "site": "acwiki"
+    },
+    {
+      "title": "Honnō-ji incident",
+      "url": "https://assassinscreed.fandom.com/wiki/Honnō-ji_incident",
+      "site": "acwiki"
+    },
+    {
+      "title": "Honnō-ji",
+      "url": "https://assassinscreed.fandom.com/wiki/Honnō-ji",
+      "site": "acwiki"
+    }
+  ]
+}

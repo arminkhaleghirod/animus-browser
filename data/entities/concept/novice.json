@@ -1,0 +1,150 @@
+{
+  "id": "novice",
+  "type": "concept",
+  "wiki_title": "Novice",
+  "name": "Novice",
+  "tagline": "Entry rank of the Assassin Order, and the rank given to a disgraced Master as penance",
+  "summary": "Novice was the lowest rank in the hierarchy of the Assassin Order and the entry level for each new recruit. In the Levantine Brotherhood a Novice was a student of the hunt who did not yet carry the Order's advanced weapons. Other Brotherhoods used a different ladder: the Hidden Ones of Alamut put Novice third from the bottom, and the Italian and Ottoman Assassins started as Recruits.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 1510,
+    "label": "9th century to the Renaissance"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The Hidden Ones of Alamut",
+      "body": "The earliest known use of the rank was among the [[Hidden Ones of Alamut]] in the [[Abbasid Caliphate]] in the 9th century. There it was the third step, after Initiate and [[Assassin apprentice|Apprentice]], and it marked the halfway point of training. Disciple, Assassin and [[Master]] still lay ahead.\n\nIn the 860s the newly inducted Hidden One [[Basim Ibn Ishaq]] became a Novice after killing two members of the [[Order of the Ancients]] in [[Baghdad]], and he was given a [[talisman]] to show his rank.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "heading": "Novices of the Levantine Brotherhood",
+      "body": "In the 12th century the [[Levantine Brotherhood of Assassins|Levantine Assassins]] withheld the Order's more advanced arms, such as the [[longsword]], [[throwing knives]] and [[Hidden Blade]], from Novices until they had shown their worth and loyalty to [[the Creed]]. Novices were students, drilled in the basics of the hunt: [[Investigation|investigation]] through [[eavesdropping]], [[pickpocketing]] and the questioning of targets. Senior members often had their research done for them, but a Novice had to follow his own targets. Once he showed a local [[Rafiq]] that he knew his prey, he received a [[feather]] and formal leave to carry out the kill.\n\nMany Novices and other low-ranking members worked as [[Informer|informants]] in [[Acre]], [[Jerusalem]] and [[Damascus]], watching what the Brotherhood's enemies did. They had no specialized equipment, but they reported guard positions, scouted target locations and noted the personal habits of [[Templars]]. [[Al Mualim]] sometimes used these informants to test other Assassins with rooftop races, stealth kills of archers or the collection of [[flag]]s.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "heading": "Demotion as penance",
+      "body": "The rank was also a penance for fallen members: a [[Master Assassin]] whose misdeeds or arrogance endangered the Brotherhood could be demoted to Novice. That was the fate of [[Altaïr Ibn-La'Ahad]] in 1191, after his failure at [[Solomon's Temple]] led to a Templar [[Defense of Masyaf|attack]] on [[Masyaf]]. ||Al Mualim had staged an execution for him, and Altaïr was symbolically reborn as a Novice who had to earn back his rank, his weapons and the Brotherhood's respect by working with the Order's field informants.||",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "heading": "Recruits in Rome and Constantinople",
+      "body": "In early 16th-century [[Rome]], apprentices training under [[Ezio Auditore da Firenze]] started at a rank much like Novice, called *Recluta*, or Recruit. They had the skills of Levantine Novices but received more advanced weapons early. Recruits often wore masks until they had gained experience, though not all did. In 1510, in [[Lonigo]], [[Francesco Vecellio]] remarked that two Assassins with covered faces must be new to the Order.\n\nThe [[Ottoman Brotherhood of Assassins|Ottoman Assassins]] in [[Constantinople]] used a similar ladder in which apprentices began as Recruits. A separate rank named Novice stood above Recruit, Initiate and Apprentice.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Revelations"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Basim Ibn Ishaq becomes a Novice of the Hidden Ones of Alamut after killing two members of the Order of the Ancients in Baghdad, and receives a talisman for his rank.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Order of the Ancients",
+        "Hidden Ones of Alamut"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "After his failure at Solomon's Temple and the Templar attack on Masyaf, Altaïr Ibn-La'Ahad is demoted from Master Assassin to Novice.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Solomon's Temple",
+        "Defense of Masyaf",
+        "Al Mualim"
+      ]
+    },
+    {
+      "year": 1510,
+      "label": "1510",
+      "text": "In Lonigo, Francesco Vecellio notes that two Assassins who cover their faces must be new to the Order.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Lonigo",
+      "refs": [
+        "Francesco Vecellio"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassins",
+      "kind": "part-of",
+      "label": "lowest rank of the Order"
+    },
+    {
+      "to": "Hidden Ones of Alamut",
+      "kind": "part-of",
+      "label": "third-lowest rank",
+      "note": "It sat after Initiate and Apprentice."
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "part-of",
+      "label": "entry rank"
+    },
+    {
+      "to": "Ottoman Brotherhood of Assassins",
+      "kind": "part-of",
+      "label": "rank above Recruit, Initiate and Apprentice"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "major",
+      "note": "Altaïr is demoted to Novice in 1191 and works with the informants."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor",
+      "note": "Masked Assassins in Lonigo are taken for new recruits."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "minor",
+      "note": "Rome's apprentices start as Recluta."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "minor",
+      "note": "The Ottoman ladder includes a rank called Novice."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "supporting",
+      "note": "Basim becomes a Novice of the Hidden Ones."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Novice",
+      "url": "https://assassinscreed.fandom.com/wiki/Novice",
+      "site": "acwiki"
+    }
+  ]
+}

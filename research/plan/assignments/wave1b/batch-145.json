@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 145,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "tiber-island",
+      "title": "Tiber Island",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ti/tiber-island.wiki",
+      "source_chars": 2672,
+      "wikipedia": null,
+      "output": "data/entities/location/tiber-island.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Ezio's base of operations in Rome."
+        }
+      ]
+    },
+    {
+      "id": "saint-louis-cathedral",
+      "title": "Saint Louis Cathedral",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sa/saint-louis-cathedral.wiki",
+      "source_chars": 2484,
+      "wikipedia": null,
+      "output": "data/entities/location/saint-louis-cathedral.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Site of Madeleine's induction, the Disk's assembly and her death"
+        }
+      ]
+    },
+    {
+      "id": "siwa-vault",
+      "title": "Siwa Vault",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/si/siwa-vault.wiki",
+      "source_chars": 2450,
+      "wikipedia": null,
+      "output": "data/entities/location/siwa-vault.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Vault under the Temple of Amun holding the Isu map."
+        }
+      ]
+    },
+    {
+      "id": "tuileries-palace",
+      "title": "Tuileries Palace",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/tu/tuileries-palace.wiki",
+      "source_chars": 2438,
+      "wikipedia": null,
+      "output": "data/entities/location/tuileries-palace.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Where Mirabeau's correspondence is recovered and Napoleon is met."
+        }
+      ]
+    }
+  ]
+}

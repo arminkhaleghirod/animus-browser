@@ -1,0 +1,135 @@
+{
+  "id": "ashikaga-shogunate",
+  "type": "faction",
+  "wiki_title": "Ashikaga shogunate",
+  "name": "Ashikaga shogunate",
+  "aliases": [
+    "Muromachi shogunate"
+  ],
+  "tagline": "Feudal military government of Japan from 1336 to 1573, seated in Kyoto",
+  "summary": "The Ashikaga shogunate, also called the Muromachi shogunate, was the military government that ruled Japan from Kyoto between 1336 and 1573. It weakened in the Ōnin War and left its shoguns powerless in the Sengoku period.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1336,
+    "end": 1573,
+    "label": "Muromachi period Japan"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 1336,
+      "label": "1336",
+      "place": "Kyoto"
+    },
+    "dissolved": {
+      "year": 1573,
+      "label": "1573",
+      "place": "Kyoto"
+    },
+    "headquarters": "Kyoto",
+    "leaders": [
+      {
+        "who": "Ashikaga Yoshiaki",
+        "to": 1573
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Rise and collapse of the shogunate",
+      "media": [
+        "Assassin's Creed: Shadows",
+        "Echoes of History"
+      ],
+      "body": "The shogunate took shape in 1336, when Ashikaga Takauji was appointed [[Shōgun]] after overthrowing the Kenmu Restoration of Emperor Go-Daigo. It governed [[Japan]] from the capital, [[Kyoto]], for more than two centuries.\n\nThe [[Ōnin War]], which began in 1467, broke its authority and led to the [[Sengoku period]], the Warring States era. By then the shoguns were poor and had almost no political or military power.\n\nThe last shogun was [[Ashikaga Yoshiaki]], the 15th of the line. In 1573 he failed in an attempt to overthrow his benefactor, [[Oda Nobunaga]]. Nobunaga marched on Kyoto and expelled him, and the shogunate ended."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1336,
+      "label": "1336",
+      "text": "Ashikaga Takauji is appointed shogun after overthrowing the Kenmu Restoration, and the Ashikaga shogunate begins in Kyoto.",
+      "place": "Kyoto"
+    },
+    {
+      "year": 1467,
+      "label": "1467",
+      "text": "The Ōnin War begins the collapse of the shogunate and leads to the Sengoku period.",
+      "place": "Japan",
+      "refs": [
+        "Ōnin War",
+        "Sengoku period"
+      ]
+    },
+    {
+      "year": 1573,
+      "label": "1573",
+      "text": "Ashikaga Yoshiaki fails to overthrow Oda Nobunaga, who marches on Kyoto and expels him; the shogunate comes to an end.",
+      "media": [
+        "Echoes of History"
+      ],
+      "place": "Kyoto",
+      "refs": [
+        "Ashikaga Yoshiaki",
+        "Oda Nobunaga"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Japan",
+      "kind": "ruled"
+    },
+    {
+      "to": "Kyoto",
+      "kind": "based-in",
+      "label": "seat of power"
+    },
+    {
+      "to": "Ashikaga Yoshiaki",
+      "kind": "commanded-by",
+      "label": "15th shogun"
+    },
+    {
+      "to": "Oda Nobunaga",
+      "kind": "enemy-of",
+      "label": "expelled the last shogun",
+      "note": "Yoshiaki failed to overthrow his benefactor Nobunaga in 1573, and Nobunaga drove him from Kyoto."
+    },
+    {
+      "to": "Ōnin War",
+      "kind": "participated-in",
+      "note": "Its collapse followed the war."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "First mention."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "Covered in the Shadows episodes on the Sengoku period and on Oda Nobunaga."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Ashikaga shogunate",
+      "url": "https://assassinscreed.fandom.com/wiki/Ashikaga_shogunate",
+      "site": "acwiki"
+    },
+    {
+      "title": "Echoes of History",
+      "url": "https://assassinscreed.fandom.com/wiki/Echoes_of_History",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 136,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "colosseum-vault",
+      "title": "Colosseum Vault",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/co/colosseum-vault.wiki",
+      "source_chars": 8193,
+      "wikipedia": null,
+      "output": "data/entities/location/colosseum-vault.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Vault under Santa Maria Aracoeli where Ezio seals the Apple."
+        }
+      ]
+    },
+    {
+      "id": "chichen-itza",
+      "title": "Chichen Itza",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ch/chichen-itza.wiki",
+      "source_chars": 8190,
+      "wikipedia": null,
+      "output": "data/entities/location/chichen-itza.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Templar worksite with First Civilization ruins under a cenote"
+        }
+      ]
+    },
+    {
+      "id": "winchester",
+      "title": "Winchester",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/wi/winchester.wiki",
+      "source_chars": 8106,
+      "wikipedia": null,
+      "output": "data/entities/location/winchester.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Wessex's seat of power, where Alfred's rule is held."
+        }
+      ]
+    },
+    {
+      "id": "siwa",
+      "title": "Siwa",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/si/siwa.wiki",
+      "source_chars": 8085,
+      "wikipedia": null,
+      "output": "data/entities/location/siwa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Oasis where the story opens and Bayek's Medjay post stands."
+        }
+      ]
+    }
+  ]
+}

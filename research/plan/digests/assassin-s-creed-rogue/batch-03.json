@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-rogue",
+  "title": "Assassin's Creed: Rogue",
+  "batch": 3,
+  "of": 5,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-rogue/03.md",
+  "pages": [
+    {
+      "title": "Keep Your Friends Close",
+      "slug": "keep-your-friends-close",
+      "path": "research/cache/acwiki/text/ke/keep-your-friends-close.wiki",
+      "date": "1756",
+      "location": "New York City, New York, British America",
+      "source": "Shay Cormac",
+      "length": 7167
+    },
+    {
+      "title": "Honour and Loyalty",
+      "slug": "honour-and-loyalty",
+      "path": "research/cache/acwiki/text/ho/honour-and-loyalty.wiki",
+      "date": "10 August 1757",
+      "location": "Marais Rocheux, British America",
+      "source": "Shay Cormac",
+      "length": 10303
+    },
+    {
+      "title": "Armour and Sword",
+      "slug": "armour-and-sword",
+      "path": "research/cache/acwiki/text/ar/armour-and-sword.wiki",
+      "date": "1757",
+      "location": "Orenda, New York, British AmericaOtetiani, New York, British America",
+      "source": "Shay Cormac",
+      "length": 6021
+    },
+    {
+      "title": "Scars",
+      "slug": "scars",
+      "path": "research/cache/acwiki/text/sc/scars.wiki",
+      "date": "3 November 17571758",
+      "location": "Albany, New York, British America",
+      "source": "Shay Cormac",
+      "length": 7537
+    },
+    {
+      "title": "Men o' War",
+      "slug": "men-o-war",
+      "path": "research/cache/acwiki/text/me/men-o-war.wiki",
+      "date": "June 1758",
+      "location": "Louisbourg, ,",
+      "source": "Shay Cormac",
+      "length": 9720
+    },
+    {
+      "title": "Bravado",
+      "slug": "bravado",
+      "path": "research/cache/acwiki/text/br/bravado.wiki",
+      "date": "1758",
+      "location": "Île des Pins, , Vieille Carrière, Canada, New France",
+      "source": "Shay Cormac",
+      "length": 9525
+    },
+    {
+      "title": "The Heist",
+      "slug": "the-heist",
+      "path": "research/cache/acwiki/text/th/the-heist.wiki",
+      "date": "October 1759",
+      "location": "New York City, New York, British America",
+      "source": "Shay Cormac",
+      "length": 5895
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "shieldmaiden",
+  "type": "concept",
+  "wiki_title": "Shieldmaiden",
+  "name": "Shieldmaiden",
+  "aliases": [
+    "shield-maiden"
+  ],
+  "tagline": "Female warrior of Norse folklore who fought beside men in battle",
+  "summary": "A shieldmaiden is a female warrior from Norse folklore and mythology, said to carry the spirit of the Valkyries. Several shieldmaidens fought in the Viking expansion of the 9th century, among them Eivor Varinsdottir, and another is named in the 10th century.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 800,
+    "end": 1000,
+    "label": "Viking Age"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The warrior women of the Norse",
+      "body": "In [[Norse]] folklore and [[Norse mythology|mythology]], shieldmaidens were women who took the field with men. Tradition gave them the spirit of the [[Valkyrie]]s, who carried the souls of dead [[Vikings|Viking]] warriors to the afterlife of [[Valhalla (afterlife)|Valhalla]].",
+      "media": [
+        "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One"
+      ]
+    },
+    {
+      "heading": "Shieldmaidens of the Viking expansion",
+      "body": "During the [[Viking expansion]], a number of shieldmaidens fought in or beside the [[Great Heathen Army]]. They include [[Soma]], [[Valdis]], [[Lagertha]], the mother of [[Halfdan Ragnarsson]], and [[Ljufvina Bjarmarsdottir]]. [[Eivor Varinsdottir]] qualified as one through her exploits as a warrior. The [[Hidden Ones|Hidden One]] [[Hytham]] wrote in his journal that she was not particularly fond of the term being applied to her.\n\nIn the 10th century [[Thyra Haraldsdottir]], daughter of King [[Harald Bluetooth]] of [[Denmark]] and [[Norway]] and wife of [[Styrbjörn the Strong]], was also a shieldmaiden.",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+        "Assassin's Creed: Last Descendants – Fate of the Gods"
+      ]
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Great Heathen Army",
+      "kind": "participated-in",
+      "label": "fought within or beside it",
+      "note": "Soma, Valdis, Lagertha and Ljufvina Bjarmarsdottir are named among the shieldmaidens of the Viking expansion."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Last Descendants – Fate of the Gods",
+      "role": "minor",
+      "note": "Thyra Haraldsdottir is named as a shieldmaiden in chapter 7."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "minor",
+      "note": "Soma, Valdis and Lagertha are named as shieldmaidens, and Eivor qualifies as one."
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "minor"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned",
+      "note": "Hytham's journal records Eivor's view of the term."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Scholars disagree about whether shieldmaidens were real. Some treat them as a literary invention, others as based on actual women.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shieldmaiden",
+      "url": "https://assassinscreed.fandom.com/wiki/Shieldmaiden",
+      "site": "acwiki"
+    }
+  ]
+}

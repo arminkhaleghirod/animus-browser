@@ -1,0 +1,215 @@
+{
+  "id": "sibrand",
+  "type": "character",
+  "wiki_title": "Sibrand",
+  "name": "Sibrand",
+  "aliases": [
+    "Master Sibrand"
+  ],
+  "tagline": "First Grand Master of the Teutonic Knights, in command of Acre's harbour in 1191",
+  "summary": "Sibrand was a German knight who became the first Grand Master of the Knights Teutonic. In 1191 he held authority over the harbour of Acre from the Venetian quarter and was gathering a fleet to blockade the coast. He appears in *Assassin's Creed*, *Assassin's Creed: The Secret Crusade* and *Assassin's Creed: Memories*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1157,
+    "end": 1191,
+    "label": "Third Crusade, Acre"
+  },
+  "facts": {
+    "born": {
+      "year": 1157,
+      "circa": true,
+      "label": "c. 1157",
+      "place": "Holy Roman Empire"
+    },
+    "died": {
+      "year": 1191,
+      "month": 8,
+      "label": "August 1191",
+      "place": "Acre",
+      "cause": "Hidden Blade",
+      "killer": "Altaïr Ibn-La'Ahad"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "German",
+    "occupations": [
+      "Grand Master of the Knights Teutonic",
+      "Templar"
+    ],
+    "affiliations": [
+      {
+        "group": "Knights Teutonic",
+        "role": "Grand Master",
+        "to": 1191
+      },
+      {
+        "group": "Levantine Rite of the Templar Order"
+      }
+    ],
+    "historical": true,
+    "voice": "Arthur Holden",
+    "first_appearance": "Assassin's Creed"
+  },
+  "sections": [
+    {
+      "heading": "Grand Master at Acre",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "By 1191 Sibrand was the first Grand Master of the newly founded [[Knights Teutonic]]. From the Venetian quarter of [[Acre]] he ruled the port and its surroundings. His knights pressed every ship's crew into the Teutonic fleet and seized merchant vessels, demanding the deeds on pain of punishment. The fleet was meant to enforce a blockade that would keep reinforcements from King [[Richard I of England|Richard I]] and, in the Templars' plan, hand them the Holy Land. ||@Assassin's Creed: Sibrand was one of the nine Templars of the [[Levantine Rite of the Templar Order|Levantine Rite]].||\n\nHe was a skilled swordsman and archer who kept order through intimidation. ||@Assassin's Creed: Learning that his fellow Templars had fallen to the Assassins broke his nerve.|| He doubled the guard shifts, recalled his knights from the field to the docks, accused his own men of whispering against him, and had weeks of provisions loaded onto his private ship so that he could sit out the danger at sea. In *The Secret Crusade* he wears several swords and knives. Residents of the northern docks refused to leave their property or accept his authority, and that sector ended up with no Teutonic knights."
+    },
+    {
+      "heading": "Altaïr at the harbour",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "[[Altaïr Ibn-La'Ahad]] came to Acre in 1191 with Sibrand as his seventh target. ||@Assassin's Creed: [[Al Mualim]] had ordered the killing, to secure the Apple of Eden by removing the men who knew of the Templar alliance.|| From a bench Altaïr overheard Sibrand order two guards to double their patrols. At the harbour Sibrand saw a scholar in white robes like those of the Assassins and accused him of being an agent sent to spread fear. ||@Assassin's Creed: He killed the man before the crowd, daring the Creator to stop him and saying that unlike [[William of Montferrat|William]] and [[Garnier de Naplouse|Garnier]], who had been too sure of themselves, he would not make their mistake.||\n\nSibrand then put on a horned helmet and went to his ship, and Altaïr followed. In *The Secret Crusade* a sentry spots the Assassin. ||@Assassin's Creed: The Secret Crusade: Altaïr kills him with a [[Throwing knife|throwing knife]], but the body splashes into the water and alerts Sibrand.|| ||@Assassin's Creed: Sibrand fired arrows blindly in every direction from the deck, shouting that he would deal with the Assassins himself, and did not see Altaïr climb aboard. The [[Hidden Blade]] struck him down. In his last words he said that the Templars' treasure proved nothing waits after death, and that the blockade was meant to free the Holy Land from the tyranny of faith.|| Altaïr returned to the local Bureau to report."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1157,
+      "circa": true,
+      "label": "c. 1157",
+      "text": "Born in the Holy Roman Empire.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Holy Roman Empire"
+    },
+    {
+      "year": 1191,
+      "label": "By 1191",
+      "text": "First Grand Master of the newly founded Knights Teutonic, controlling the port of Acre from the Venetian quarter.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Acre",
+      "refs": [
+        "Knights Teutonic"
+      ]
+    },
+    {
+      "year": 1189,
+      "label": "1189",
+      "text": "||In the mobile version of the first game, Altaïr kills him from the air while he presides over an execution at the gallows.||",
+      "media": [
+        "Assassin's Creed (mobile game)"
+      ],
+      "place": "Acre",
+      "certainty": "non-canon",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed (mobile game)"
+    },
+    {
+      "year": 1191,
+      "month": 8,
+      "label": "August 1191",
+      "text": "||@Assassin's Creed: Killed aboard his ship by Altaïr Ibn-La'Ahad.||",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Acre",
+      "refs": [
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Knights Teutonic",
+      "kind": "leader-of",
+      "label": "first Grand Master"
+    },
+    {
+      "to": "Levantine Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Templar"
+    },
+    {
+      "to": "Acre",
+      "kind": "based-in",
+      "note": "He held the harbour from the Venetian quarter."
+    },
+    {
+      "to": "Richard I of England",
+      "kind": "enemy-of",
+      "note": "His blockade was meant to keep reinforcements from Richard."
+    },
+    {
+      "to": "William of Montferrat",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "Garnier de Naplouse",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "enemy-of",
+      "label": "Assassin sent against him"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Acre",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "Seventh assassination target."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "Historically Sibrand is regarded as the founder of the hospital in Acre from which the Teutonic Knights later grew, and not a member of the Order itself. The Order was recognised in 1192 and became a military order in 1198, so he is called its first grand master only loosely."
+    },
+    {
+      "kind": "development",
+      "text": "Four of his lines were cut before *Assassin's Creed* shipped and were later used in *The Secret Crusade*. They remain in the first game's audio files."
+    },
+    {
+      "kind": "continuity",
+      "text": "*The Secret Crusade* gives him black hair, where the first game shows him blonde."
+    },
+    {
+      "kind": "continuity",
+      "text": "In the mobile version of *Assassin's Creed* he is the first target, and ||@Assassin's Creed (mobile game): his death is set in 1189||, two years before the date in the console version.",
+      "certainty": "non-canon"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sibrand",
+      "url": "https://assassinscreed.fandom.com/wiki/Sibrand",
+      "site": "acwiki"
+    }
+  ]
+}

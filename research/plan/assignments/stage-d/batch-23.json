@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 23,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "legacy-of-the-first-blade",
+      "title": "Legacy of the First Blade",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/le/legacy-of-the-first-blade.wiki",
+      "source_chars": 4260,
+      "wikipedia": null,
+      "output": "data/entities/media/legacy-of-the-first-blade.json",
+      "appears_in": []
+    }
+  ]
+}

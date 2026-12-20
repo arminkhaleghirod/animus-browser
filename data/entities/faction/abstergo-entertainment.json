@@ -1,0 +1,409 @@
+{
+  "id": "abstergo-entertainment",
+  "type": "faction",
+  "wiki_title": "Abstergo Entertainment",
+  "name": "Abstergo Entertainment",
+  "aliases": [],
+  "tagline": "Montreal media subsidiary of Abstergo Industries that turns genetic memories into games and films",
+  "summary": "Abstergo Entertainment is the media arm of Abstergo Industries, founded by the Templars in 2010 and based in Montreal. It sells the Animus Omega console and makes games, films and a cloud service from genetic memories. Its Templar owners censor what these products show about the Assassins and the First Civilization.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 2010,
+    "end": 2018,
+    "label": "Present day"
+  },
+  "facts": {
+    "kind": "company",
+    "founded": {
+      "year": 2010,
+      "label": "2010"
+    },
+    "headquarters": "Montreal",
+    "parent": "Abstergo Industries",
+    "leaders": [
+      {
+        "who": "Olivier Garneau"
+      },
+      {
+        "who": "Melanie Lemay"
+      }
+    ],
+    "creed": "Influence the public by selling pre-packaged genetic memories as consumer entertainment."
+  },
+  "sections": [
+    {
+      "heading": "A Templar company that sells history",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Abstergo Entertainment is the media subsidiary of [[Abstergo Industries]]. The [[Templars]] founded it under that name in 2010, and it works from offices in [[Montreal]] under a Chief Creative Officer, the CCO. The company it grew out of had been a software developer in the 1990s.\n\nIt makes video games, films and other products from [[Genetic memory|genetic memories]], and it released its games in partnership with [[Ubisoft (company)|Ubisoft]]. Its main product is the Animus Omega, a console version of the [[Animus]] sold worldwide. Pre-packaged memories and large social gaming spaces gave the company a way to influence the public.\n\nThe first major release was *[[Liberation]]* in 2012, built on the memories of the Assassin [[Aveline de Grandpré]]. Other products were the social media platform [[Project Legacy]], a multiplayer game and [[Helix]], a cloud computing service that carried twelve memory experiences, among them *The Tragedy of Jacques de Molay* and *Murder in the Levant*."
+    },
+    {
+      "heading": "Censored histories and the Erudito",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed III"
+      ],
+      "body": "The Templar ownership shaped what the products showed. Anything involving the Templars, the Assassins, their [[Assassin-Templar War|war]] or the [[Isu|First Civilization]] was heavily censored or altered. Some products left out any trace of the hidden orders, and others presented the Templars as a benevolent group committed to stopping malicious Assassins.\n\nA group of hackers, the [[Erudito|Erudito Collective]], opposed the scheme. They meant to reveal the falsified histories that Abstergo had produced."
+    },
+    {
+      "heading": "The Sample 17 Project",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Pirates",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "From 2013 the Montreal offices concentrated on the [[Sample 17 Project]]. It drew on genetic memories taken from the DNA of [[Desmond Miles]] in search of settings for new products. The only known results are the game *[[Pirates of Nightmares]]* and the film *[[Devils of the Caribbean]]*, both about Desmond's ancestor [[Edward Kenway]], a [[Wales|Welsh]] [[Piracy|pirate]] of the [[Golden Age of Piracy]]. A musical, *Blackbeard: The Musical*, was in development.\n\nThe company also studied the memories of another pirate of that age, [[Alonzo Batilla]], a Frenchman who had been an associate of [[Olivier Levasseur]]. The aim was to find the treasure Levasseur hid before his execution. Abstergo also reviewed the genetic memories of other Assassins from across history, a venture called the [[Identity Project]].\n\nThe company hoped to open sample collection sites, where people could donate genetic samples to the Abstergo system. Research analysts would explore the memories locked in them, and any judged a good investment would go into production."
+    },
+    {
+      "heading": "The Montreal staff",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "In 2013 [[Pierre-Louis Belanger]] was project director, [[Marc Scheling]] executive producer, [[Anthony Gbinigie]] tech director and [[Percy Westcreek]] project manager. [[Melanie Lemay]] was acting head of the Sample 17 Project. The CCO was [[Olivier Garneau]], who kept in contact with two members of the Templar Inner Sanctum, [[Alan Rikkin]] and [[Laetitia England]]. Former staff included the security contractors [[Juhani Otso Berg]] and [[Violet da Costa]], the staff psychiatrist [[Victoria Bibeau]] and the Animus specialist [[Felix Oladele]].\n\n||@Assassin's Creed: Rogue: Garneau disappeared in [[Chicago]], and Lemay succeeded him as CCO.|| ||@Assassin's Creed IV: Black Flag: The head of IT, [[John Standish]], was a Sage of the [[Instruments of the First Will]] and an agent inside the company. He spread the cult's manifesto through the Montreal building on stickers carrying QR codes, and he passed intelligence to the Assassins through a research analyst.||"
+    },
+    {
+      "heading": "Rebellion and the last known release",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "In 2018 the company produced the mobile game *[[Rebellion]]*, built on the memories of the Spanish Assassin [[Aguilar de Nerha]] during the [[Reconquista]]. A figure called [[Player Admin]] administers it. It is the last known product Abstergo Entertainment has released."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1990,
+      "circa": true,
+      "label": "1990s",
+      "text": "The software developer that later became Abstergo Entertainment is active.",
+      "media": [
+        "Assassin's Creed: The Official Movie Novelization"
+      ]
+    },
+    {
+      "year": 2010,
+      "label": "2010",
+      "text": "The Templars found Abstergo Entertainment as the media division of Abstergo Industries.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Templars",
+        "Abstergo Industries"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Its first major release, Liberation, tells the story of the Assassin Aveline de Grandpré.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Liberation",
+        "Aveline de Grandpré"
+      ]
+    },
+    {
+      "year": 2013,
+      "label": "2013",
+      "text": "The Montreal offices begin working on the Sample 17 Project, using genetic memories taken from Desmond Miles.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Montreal",
+      "refs": [
+        "Sample 17 Project",
+        "Desmond Miles"
+      ]
+    },
+    {
+      "year": 2013,
+      "label": "2013",
+      "text": "John Standish, the head of IT, spreads the manifesto of the Instruments of the First Will through the Montreal offices.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Montreal",
+      "refs": [
+        "John Standish",
+        "Instruments of the First Will"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "year": 2018,
+      "label": "2018",
+      "text": "The company produces the mobile game Rebellion, its last known product.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "refs": [
+        "Rebellion",
+        "Aguilar de Nerha"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abstergo Industries",
+      "kind": "part-of",
+      "label": "parent company",
+      "note": "Abstergo Entertainment is its subsidiary for consumer media."
+    },
+    {
+      "to": "Templars",
+      "kind": "created-by",
+      "label": "founders",
+      "note": "The Templars founded the company in 2010."
+    },
+    {
+      "to": "Montreal",
+      "kind": "based-in",
+      "label": "headquarters"
+    },
+    {
+      "to": "Ubisoft (company)",
+      "kind": "ally-of",
+      "label": "publishing partner",
+      "note": "The company's games were released in partnership with Ubisoft."
+    },
+    {
+      "to": "Erudito",
+      "kind": "enemy-of",
+      "label": "hacker collective",
+      "note": "The Erudito Collective set out to expose the falsified histories in its products."
+    },
+    {
+      "to": "Instruments of the First Will",
+      "kind": "enemy-of",
+      "label": "cult with an agent inside",
+      "note": "The cult placed John Standish in the IT department.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Sample 17 Project",
+      "kind": "created",
+      "label": "research project",
+      "note": "The Montreal offices have worked on it since 2013."
+    },
+    {
+      "to": "Liberation",
+      "kind": "created",
+      "label": "video game",
+      "note": "Its first major release, in 2012."
+    },
+    {
+      "to": "Pirates of Nightmares",
+      "kind": "created",
+      "label": "video game"
+    },
+    {
+      "to": "Devils of the Caribbean",
+      "kind": "created",
+      "label": "film"
+    },
+    {
+      "to": "Project Legacy",
+      "kind": "created",
+      "label": "social media platform"
+    },
+    {
+      "to": "Helix",
+      "kind": "created",
+      "label": "cloud computing service"
+    },
+    {
+      "to": "Rebellion",
+      "kind": "created",
+      "label": "mobile game",
+      "note": "Released in 2018, its last known product."
+    },
+    {
+      "to": "Pierre-Louis Belanger",
+      "kind": "served-by",
+      "label": "project director"
+    },
+    {
+      "to": "Marc Scheling",
+      "kind": "served-by",
+      "label": "executive producer"
+    },
+    {
+      "to": "Anthony Gbinigie",
+      "kind": "served-by",
+      "label": "tech director"
+    },
+    {
+      "to": "Percy Westcreek",
+      "kind": "served-by",
+      "label": "project manager"
+    },
+    {
+      "to": "Melanie Lemay",
+      "kind": "served-by",
+      "label": "Chief Creative Officer",
+      "note": "Acting head of the Sample 17 Project in 2013."
+    },
+    {
+      "to": "Olivier Garneau",
+      "kind": "served-by",
+      "label": "former Chief Creative Officer",
+      "note": "Kept in contact with the Templar Inner Sanctum."
+    },
+    {
+      "to": "John Standish",
+      "kind": "served-by",
+      "label": "head of IT",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Juhani Otso Berg",
+      "kind": "served-by",
+      "label": "security contractor"
+    },
+    {
+      "to": "Violet da Costa",
+      "kind": "served-by",
+      "label": "security contractor"
+    },
+    {
+      "to": "Victoria Bibeau",
+      "kind": "served-by",
+      "label": "staff psychiatrist"
+    },
+    {
+      "to": "Felix Oladele",
+      "kind": "served-by",
+      "label": "Animus specialist"
+    },
+    {
+      "to": "Aidan St. Claire",
+      "kind": "served-by",
+      "label": "former project manager"
+    },
+    {
+      "to": "Robert Fraser",
+      "kind": "served-by",
+      "label": "former research analyst"
+    },
+    {
+      "to": "Alan Rikkin",
+      "kind": "ally-of",
+      "label": "Inner Sanctum member",
+      "note": "In contact with the CCO, Olivier Garneau."
+    },
+    {
+      "to": "Laetitia England",
+      "kind": "ally-of",
+      "label": "Inner Sanctum member",
+      "note": "In contact with the CCO, Olivier Garneau."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "mentioned",
+      "note": "Abstergo Entertainment releases Liberation, the story of Aveline de Grandpré."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major",
+      "note": "The modern-day setting, where the company runs the Animus and the Sample 17 Project."
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "supporting",
+      "note": "The company studies Alonzo Batilla's memories to find Olivier Levasseur's treasure."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting",
+      "note": "A present-day Abstergo front running the memory analysis."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned",
+      "note": "The company runs the Helix service and the Animus frame."
+    },
+    {
+      "media": "Assassin's Creed Unity: Abstergo Entertainment – Employee Handbook",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed (Titan Comics)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Templars",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned",
+      "note": "The Identity Project reviews the memories of Assassins throughout history."
+    },
+    {
+      "media": "Assassin's Creed: Uprising",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned",
+      "note": "The company produces the mobile game itself."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Abstergo Entertainment building in Montreal stands on the site of the real Olympic Stadium.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "Darby McDevitt, a writer on Assassin's Creed IV: Black Flag, said on Twitter that no major Templars worked at Abstergo Entertainment in 2013. The Inner Sanctum members Alan Rikkin and Laetitia England only dealt with its CCO. Assassin's Creed: Rogue changes this once Melanie Lemay takes over as CCO.",
+      "kind": "development"
+    },
+    {
+      "text": "Since an update on 11 November 2014, the bathroom screens in Assassin's Creed: Rogue show an introduction to the company. One of the busts near the CCO's office there was changed to show John Standish.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "A statue of Rodrigo Borgia in papal dress stands outside the front doors. The CCO's office appears to follow an Isaac Newton theme, with a Newton's cradle on the desk and large spheres above the table.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The Sample 17 floor displays images that were on Shaun Hastings' board in Assassin's Creed: Brotherhood.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "At one point in the development of Assassin's Creed: Unity, a writer and director credit for \"L. P. Garneau\" was planned for the Helix experience The Tragedy of Jacques de Molay, but the credit did not reach the final memory.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Abstergo Entertainment",
+      "url": "https://assassinscreed.fandom.com/wiki/Abstergo_Entertainment",
+      "site": "acwiki"
+    },
+    {
+      "title": "Instruments of the First Will",
+      "url": "https://assassinscreed.fandom.com/wiki/Instruments_of_the_First_Will",
+      "site": "acwiki"
+    }
+  ]
+}

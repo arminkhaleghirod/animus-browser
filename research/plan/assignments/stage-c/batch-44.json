@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 44,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "phanos-the-younger",
+      "title": "Phanos the Younger",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ph/phanos-the-younger.wiki",
+      "source_chars": 5648,
+      "wikipedia": null,
+      "output": "data/entities/character/phanos-the-younger.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Aya's cousin who helps Bayek find her hideout."
+        }
+      ]
+    },
+    {
+      "id": "philip-twopenny",
+      "title": "Philip Twopenny",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ph/philip-twopenny.wiki",
+      "source_chars": 5638,
+      "wikipedia": null,
+      "output": "data/entities/character/philip-twopenny.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Bank of England robbery mastermind killed by Jacob"
+        }
+      ]
+    },
+    {
+      "id": "louis-mills",
+      "title": "Louis Mills",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/lo/louis-mills.wiki",
+      "source_chars": 5636,
+      "wikipedia": null,
+      "output": "data/entities/character/louis-mills.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Crewman who tries to betray Haytham aboard Providence"
+        }
+      ]
+    }
+  ]
+}

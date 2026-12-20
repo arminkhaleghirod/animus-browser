@@ -1,0 +1,89 @@
+{
+  "assignment": "lexicon",
+  "batch": 5,
+  "of": 16,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "order-of-the-ancients",
+      "title": "Order of the Ancients",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/or/order-of-the-ancients.wiki",
+      "source_chars": 95870,
+      "wikipedia": null,
+      "output": "data/entities/faction/order-of-the-ancients.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Masked antagonists who manipulate Ptolemy and Caesar."
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Isu-seeking antagonists manipulating the caliphate's politics."
+        }
+      ]
+    },
+    {
+      "id": "abstergo-industries",
+      "title": "Abstergo Industries",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ab/abstergo-industries.wiki",
+      "source_chars": 47280,
+      "wikipedia": null,
+      "output": "data/entities/faction/abstergo-industries.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Present-day Templar front that runs the Animus"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Modern Templar front holding Desmond"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Modern corporation holding Desmond and running the Animus"
+        },
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Templar company that released Liberation as propaganda"
+        }
+      ]
+    },
+    {
+      "id": "knights-templar",
+      "title": "Knights Templar",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/kn/knights-templar.wiki",
+      "source_chars": 26414,
+      "wikipedia": null,
+      "output": "data/entities/faction/knights-templar.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Order hunting the Pieces of Eden for a New World Order"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Opposing order hunting Ezio and holding the keys"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Order that inducts Edward and hunts the Sage"
+        }
+      ]
+    }
+  ]
+}

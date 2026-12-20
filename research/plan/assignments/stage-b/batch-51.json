@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-b",
+  "batch": 51,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "cryptic-messages",
+      "title": "Cryptic Messages",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/cr/cryptic-messages.wiki",
+      "source_chars": 12527,
+      "wikipedia": null,
+      "output": "data/entities/concept/cryptic-messages.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "End-of-world messages painted in Desmond's room"
+        }
+      ]
+    },
+    {
+      "id": "piracy",
+      "title": "Piracy",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pi/piracy.wiki",
+      "source_chars": 12085,
+      "wikipedia": null,
+      "output": "data/entities/concept/piracy.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Core subject: pirate life, codes and the pardon"
+        },
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Pirate life that Myrrine and Xenia are part of"
+        }
+      ]
+    },
+    {
+      "id": "isu-map",
+      "title": "Isu map",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/is/isu-map.wiki",
+      "source_chars": 8975,
+      "wikipedia": null,
+      "output": "data/entities/concept/isu-map.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Map found in the vault pointing to more Pieces of Eden."
+        }
+      ]
+    },
+    {
+      "id": "renovation",
+      "title": "Renovation",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/re/renovation.wiki",
+      "source_chars": 7217,
+      "wikipedia": null,
+      "output": "data/entities/concept/renovation.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Monro's rebuilding plan that draws Shay into the Templars."
+        }
+      ]
+    }
+  ]
+}

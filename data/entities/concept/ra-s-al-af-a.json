@@ -1,0 +1,94 @@
+{
+  "id": "ra-s-al-af-a",
+  "type": "concept",
+  "wiki_title": "Ra's Al-Af'a",
+  "name": "Ra's Al-Af'a",
+  "aliases": [
+    "Head of the Snake"
+  ],
+  "tagline": "Title of the Order of the Ancients' leader in Baghdad under the Abbasid Caliphate",
+  "summary": "Ra's Al-Af'a, \"Head of the Snake\" in English, was the title of the person who led the Order of the Ancients in Baghdad under the Abbasid Caliphate. The holder oversaw the Order's control of the city and searched for artifacts the Isu had left behind.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "860s Baghdad"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The title",
+      "body": "The Ra's Al-Af'a led the [[Order of the Ancients]] in [[Baghdad]] while the [[Abbasid Caliphate]] ruled the city. The holder was responsible for keeping the Order's hold over Baghdad and for finding any [[Piece of Eden|ancient artifacts]] the [[Isu]] had left. In English the title means \"Head of the Snake\".",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "heading": "The last known holder",
+      "body": "||By the 860s the last known Ra's Al-Af'a was [[Qabiha]], favorite [[concubine]] of the late [[caliph]] [[al-Mutawakkil]]. The [[Assassins|Hidden Ones]] of [[Alamut]] broke her Order, and the [[Master Assassin]] [[Roshan]] killed her once her identity was discovered.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Qabiha is the last known Ra's Al-Af'a. Her Order falls to the Hidden Ones and Roshan kills her after her identity is discovered.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Qabiha",
+        "Roshan",
+        "Alamut"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "part-of",
+      "label": "leadership title of the Order in Baghdad"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "based-in",
+      "label": "city overseen by the title-holder"
+    },
+    {
+      "to": "Qabiha",
+      "kind": "owned-by",
+      "label": "last known holder",
+      "note": "She held the title in the 860s.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "major",
+      "note": "The Order's hidden leader that Basim tries to unmask."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The title corresponds to Grand Maegester of the Order of the Ancients in Great Britain. Both titles come before the rank of Grand Master, which leads a Templar Rite.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ra's Al-Af'a",
+      "url": "https://assassinscreed.fandom.com/wiki/Ra's_Al-Af'a",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "louisiana",
+  "type": "location",
+  "wiki_title": "Louisiana",
+  "name": "Louisiana",
+  "aliases": [
+    "La Louisiane",
+    "Luisiana"
+  ],
+  "tagline": "Colony and later US state, passed from France to Spain in the 1760s",
+  "summary": "Louisiana was a French colony in America in the early to mid-18th century, with New Orleans as its largest settlement, before it passed to Spain. It became the 18th US state on 30 April 1812. The Assassins and Templars fought over it in *Assassin's Creed III: Liberation*, and it appears in the naval campaign of *Assassin's Creed: Rogue*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1758,
+    "end": 1812,
+    "label": "French and Spanish colony to statehood"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "United States",
+    "real_world": true,
+    "status": "18th US state, admitted 30 April 1812"
+  },
+  "sections": [
+    {
+      "heading": "Agaté and the Louisiana Brotherhood",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "[[François Mackandal]], Mentor of the Assassins on [[Haiti|Saint-Domingue]], was captured and executed. His student [[Agaté]], a former slave from [[Africa]], fled to Louisiana in 1758 and founded the [[Louisiana Brotherhood of Assassins|Louisiana Brotherhood]]. The Templar Order's presence soon began to overshadow the Assassins' influence. In 1759 Agaté recruited [[Aveline de Grandpré]] and [[Gérald Blanc]] and trained each in a different specialty."
+    },
+    {
+      "heading": "Templar designs on the colony",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "During the [[Seven Years' War]] the Templar [[Shay Cormac]] shipped troops to the region to support the war and Templar interests. The first gambit paid off, and a second wave of troops followed to consolidate it.\n\nIn 1763 [[Jean-Jacques Blaise d'Abbadie]], a secret Templar ally, became Governor of Louisiana, with the aim of handing the territory to Templar agents inside the Spanish government. ||@Assassin's Creed III: Liberation: Aveline assassinated him in 1765.|| The next year the Templars [[Rafael Joaquín de Ferrer]] and [[Baptiste]], once Agaté's Assassin brother, plotted to take over the smuggling in the [[Louisiana Bayou]] and to force Agaté out of hiding. ||@Assassin's Creed III: Liberation: On Agaté's orders Aveline enlisted the smugglers [[Toussaint Roussillon]] and [[Élise Lafleur]] and killed Baptiste in the bayou.||"
+    },
+    {
+      "heading": "Spanish rule and rebellion",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "[[Antonio de Ulloa]], a Templar, became the first Spanish Governor of Louisiana in 1766. Two years later the colony was handed to Spain in accordance with the Treaty of Fontainebleau. The people of Louisiana refused to recognize Spanish rule and rose in the [[Louisiana Rebellion]], which failed."
+    },
+    {
+      "heading": "The Company Man, 1777",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "||In 1777 Aveline learned that the \"Company Man\", the leader of the Louisiana Templars, was her stepmother [[Madeleine de L'Isle]]. Agaté took the news as proof that Aveline had betrayed him, failed in an attempt to kill her, and took his own life when she spared him. Aveline pretended to defect and killed Madeleine in [[Saint Louis Cathedral]] in New Orleans, which wiped out the Louisiana Templars.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1758,
+      "label": "1758",
+      "text": "Agaté flees to Louisiana and founds the Louisiana Brotherhood.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Agaté"
+      ]
+    },
+    {
+      "year": 1759,
+      "label": "1759",
+      "text": "Agaté recruits Aveline de Grandpré and Gérald Blanc into the Brotherhood.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Agaté",
+        "Aveline de Grandpré",
+        "Gérald Blanc"
+      ]
+    },
+    {
+      "year": 1763,
+      "label": "1763",
+      "text": "Jean-Jacques Blaise d'Abbadie, a secret Templar ally, becomes Governor of Louisiana.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Jean-Jacques Blaise d'Abbadie"
+      ]
+    },
+    {
+      "year": 1765,
+      "label": "1765",
+      "text": "||Aveline de Grandpré assassinates d'Abbadie.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Aveline de Grandpré",
+        "Jean-Jacques Blaise d'Abbadie"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1766,
+      "label": "1766",
+      "text": "Rafael Joaquín de Ferrer and Baptiste plot to take over the bayou smuggling trade. ||Aveline kills Baptiste.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Louisiana Bayou",
+      "refs": [
+        "Rafael Joaquín de Ferrer",
+        "Baptiste"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1766,
+      "label": "1766",
+      "text": "Antonio de Ulloa becomes the first Spanish Governor of Louisiana.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Antonio de Ulloa"
+      ]
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "Louisiana is handed over to Spain in accordance with the Treaty of Fontainebleau.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Antonio de Ulloa"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "||Aveline discovers that Madeleine de L'Isle is the Company Man, and kills her in Saint Louis Cathedral.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré",
+        "Madeleine de L'Isle"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1812,
+      "month": 4,
+      "day": 30,
+      "label": "30 April 1812",
+      "text": "Louisiana is admitted as the 18th US state."
+    }
+  ],
+  "relations": [
+    {
+      "to": "United States",
+      "kind": "located-in",
+      "label": "state of the federal republic"
+    },
+    {
+      "to": "Louisiana Brotherhood of Assassins",
+      "kind": "based-in",
+      "label": "Assassin Brotherhood"
+    },
+    {
+      "to": "Louisiana Rite of the Templar Order",
+      "kind": "based-in",
+      "label": "Templar rite"
+    },
+    {
+      "to": "Agaté",
+      "kind": "lived-in",
+      "label": "founder of the Louisiana Brotherhood"
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "lived-in",
+      "label": "Assassin"
+    },
+    {
+      "to": "Jean-Jacques Blaise d'Abbadie",
+      "kind": "ruled",
+      "label": "French Governor",
+      "note": "Governor from 1763.",
+      "from": 1763,
+      "until": 1765
+    },
+    {
+      "to": "Antonio de Ulloa",
+      "kind": "ruled",
+      "label": "first Spanish Governor",
+      "from": 1766
+    },
+    {
+      "to": "Louisiana Rebellion",
+      "kind": "occurred-at",
+      "label": "uprising against Spanish rule"
+    },
+    {
+      "to": "Louisiana Bayou",
+      "kind": "located-in",
+      "label": "bayou region"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "main-setting",
+      "note": "Colony whose handover from France to Spain frames the fight between Aveline and the Templars."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting",
+      "note": "Appears in the naval campaign only, where Shay Cormac sends troops to the region."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Louisiana",
+      "url": "https://assassinscreed.fandom.com/wiki/Louisiana",
+      "site": "acwiki"
+    }
+  ]
+}

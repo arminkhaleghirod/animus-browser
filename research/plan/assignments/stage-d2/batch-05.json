@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d2",
+  "batch": 5,
+  "of": 6,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-last-chapter",
+      "title": "The Last Chapter",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-last-chapter.wiki",
+      "source_chars": 1790,
+      "wikipedia": null,
+      "output": "data/entities/media/the-last-chapter.json",
+      "appears_in": []
+    }
+  ]
+}

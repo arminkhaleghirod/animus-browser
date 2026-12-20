@@ -1,0 +1,95 @@
+{
+  "id": "deluxe-pack-shadows",
+  "type": "media",
+  "wiki_title": "Deluxe Pack (Shadows)",
+  "name": "Deluxe Pack (Shadows)",
+  "aliases": [
+    "Ultimate Pack (Shadows)"
+  ],
+  "tagline": "Cosmetic and bonus bundle for Assassin's Creed: Shadows, released in March 2025",
+  "summary": "The Deluxe Pack is downloadable content for *Assassin's Creed: Shadows*, released on 20 March 2025 for PC, PlayStation 5 and Xbox Series S and X. It bundles the Sekiryu Dual Pack, a hideout pack, a Photo Mode filter and five skill points.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "dlc",
+    "released": {
+      "year": 2025,
+      "month": 3,
+      "day": 20,
+      "label": "20 March 2025"
+    },
+    "platforms": [
+      "Microsoft Windows",
+      "PlayStation 5",
+      "Xbox Series S",
+      "Xbox Series X"
+    ],
+    "series_role": "expansion",
+    "expands": "Assassin's Creed: Shadows"
+  },
+  "sections": [
+    {
+      "heading": "What the pack contains",
+      "body": "The Deluxe Pack is an add-on for *Assassin's Creed: Shadows*. Its main part is the [[Sekiryu Dual Pack]], which holds a gear set for each of the game's two protagonists, [[Fujibayashi Naoe]] and [[Yasuke]], plus a [[katana]], an ōdachi, a mount and a trinket.\n\nThe bundle also carries the Sekiryu Hideout Pack, a Red Dragon filter for [[Photo Mode]] and five skill points.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 2025,
+      "month": 3,
+      "day": 20,
+      "label": "20 March 2025",
+      "text": "The pack is released for PC, PlayStation 5, Xbox Series S and Xbox Series X.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Shadows",
+      "kind": "related-to",
+      "label": "base game",
+      "note": "The pack is downloadable content for this game."
+    },
+    {
+      "to": "Assassin's Creed: Shadows downloadable content",
+      "kind": "part-of",
+      "label": "downloadable content"
+    },
+    {
+      "to": "Sekiryu Dual Pack",
+      "kind": "related-to",
+      "label": "included pack",
+      "note": "This pack is part of the Deluxe Pack."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "major",
+      "note": "The game the pack is made for."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Deluxe Pack (Shadows)",
+      "url": "https://assassinscreed.fandom.com/wiki/Deluxe_Pack_(Shadows)",
+      "site": "acwiki"
+    },
+    {
+      "title": "Sekiryu Dual Pack",
+      "url": "https://assassinscreed.fandom.com/wiki/Sekiryu_Dual_Pack",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Shadows downloadable content",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin%27s_Creed:_Shadows_downloadable_content",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "batch": 8,
+  "of": 23,
+  "group": "chain 5 of 8",
+  "output": "research/digests/assassin-s-creed-shadows/08.md",
+  "pages": [
+    {
+      "title": "Ambush Interrupted",
+      "slug": "ambush-interrupted",
+      "path": "research/cache/acwiki/text/am/ambush-interrupted.wiki",
+      "date": "",
+      "location": "West of Kashiwara Village, Iga, Japan",
+      "source": "Yasuke",
+      "length": 4200
+    },
+    {
+      "title": "Homecoming (Shadows)",
+      "slug": "homecoming-shadows",
+      "path": "research/cache/acwiki/text/ho/homecoming-shadows.wiki",
+      "date": "",
+      "location": "Near Hijiyama Fort, Iga, Japan",
+      "source": "Yasuke",
+      "length": 4915
+    },
+    {
+      "title": "Putting Down Roots",
+      "slug": "putting-down-roots",
+      "path": "research/cache/acwiki/text/pu/putting-down-roots.wiki",
+      "date": "",
+      "location": "Tomiko's Homestead, Izumi Settsu, Japan",
+      "source": "Yasuke",
+      "length": 2703
+    }
+  ]
+}

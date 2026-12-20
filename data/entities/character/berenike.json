@@ -1,0 +1,236 @@
+{
+  "id": "berenike",
+  "type": "character",
+  "wiki_title": "Berenike",
+  "name": "Berenike",
+  "aliases": [
+    "The Crocodile"
+  ],
+  "tagline": "Elderly Greek nomarch of Faiyum under Ptolemy XIII, called the Crocodile",
+  "summary": "Berenike was an elderly Greek statesperson who governed Faiyum as nomarch during the reign of Ptolemy XIII, and was known there as the Crocodile. She appears in *Assassin's Creed: Origins* as an antagonist hunted by the Medjay Bayek of Siwa.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -100,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -100,
+      "circa": true,
+      "label": "c. 100s BCE",
+      "place": "Faiyum"
+    },
+    "died": {
+      "year": -48,
+      "label": "48 BCE",
+      "place": "Kerkesoucha Granary",
+      "killer": "Bayek of Siwa"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Greek",
+    "occupations": [
+      "nomarch of Faiyum",
+      "statesperson"
+    ],
+    "affiliations": [
+      {
+        "group": "Order of the Ancients"
+      }
+    ],
+    "historical": false,
+    "voice": "Colette Stevenson",
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "Nomarch of Faiyum",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Berenike was an elderly Greek who held the office of nomarch of [[Faiyum]] under [[Ptolemy XIII]]. ||She was also a member of the [[Order of the Ancients]] and used her hold on the region to fund its operations.|| Her name is Ancient Greek and was borne by several Ptolemaic queens and royal daughters.\n\nShe told people she wanted prosperity for Greeks and Egyptians alike, and used that claim to justify her iron rule. In practice the Egyptians lived in guarded slums while the Greeks took the best of the region. She was a pragmatist without scruple, and nothing she did for the Order showed regret."
+    },
+    {
+      "heading": "The ledger and the girl",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Around 48 BCE a thief named [[Hotephres]] stole a magistrate's ledger that exposed who Berenike was and what she had done with her office. [[Apollodorus]] sent [[Bayek]] of [[Siwa]], a [[Medjay]], to get it back. Hotephres' daughter [[Shadya]] had found the ledger and kept it, which nobody knew. Berenike raided Hotephres' villa in [[Euhemeria]], learned this, and had Shadya and her mother [[Khenut]] taken to the [[Euhemeria Lighthouse Camp|lighthouse]].\n\nShe went there with the gladiators [[Diovicos]] and [[Viridovix]] of the [[Krokodilopolis Arena]] and ordered them to kill the child. They refused. ||She tied Shadya's feet to large rocks and drowned her in the water by the pier herself.||\n\nBerenike went back to [[Krokodilopolis]] and watched the arena fights from the stands, her identity still hidden. Bayek, having learned that arena gladiators had been involved, followed her there. With his old friend [[Kensa]] he fought up through the ranks to face the champions Diovicos and Viridovix, with Berenike watching. She understood that he was hunting her, left the city and returned to her villa in the [[Kerkesoucha Granary]]. She also took Kensa on as a protegee, promising her a life of luxury for her loyalty."
+    },
+    {
+      "heading": "Kerkesoucha",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins",
+      "body": "Bayek followed her to the villa and killed her. As she lay dying he accused her of murdering Shadya. She did not know who the girl was. She told him that, like all his kind, he could not see what greatness lay ahead for [[Egypt]]. When Bayek explained that Shadya was the daughter of Hotephres and Khenut, Berenike answered that the ledger would have ended every hope of the Order, so she had done what needed doing. Bayek swore to destroy all she stood for and all like her, and said she would die knowing the name of the innocent girl she had killed."
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "circa": true,
+      "label": "c. 48 BCE",
+      "text": "Hotephres steals a magistrate's ledger exposing Berenike's identity and corrupt deeds, and Apollodorus sends Bayek to recover it.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Faiyum",
+      "refs": [
+        "Hotephres",
+        "Apollodorus",
+        "Bayek"
+      ]
+    },
+    {
+      "year": -48,
+      "circa": true,
+      "label": "c. 48 BCE",
+      "text": "Berenike raids Hotephres' villa in Euhemeria and has his wife Khenut and daughter Shadya brought to the lighthouse. When the gladiators refuse to kill Shadya, she drowns her herself.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Euhemeria Lighthouse Camp",
+      "refs": [
+        "Shadya",
+        "Khenut",
+        "Diovicos",
+        "Viridovix"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek follows Berenike to her villa at the Kerkesoucha Granary and kills her.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Kerkesoucha Granary",
+      "refs": [
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "Order",
+      "note": "She funded its operations with the resources of her region.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Faiyum",
+      "kind": "ruled",
+      "label": "Region governed",
+      "note": "She was its nomarch."
+    },
+    {
+      "to": "Faiyum",
+      "kind": "born-in"
+    },
+    {
+      "to": "Ptolemy XIII",
+      "kind": "served",
+      "label": "Ruler",
+      "note": "She held her office during his reign."
+    },
+    {
+      "to": "Bayek",
+      "kind": "enemy-of",
+      "label": "Hunter",
+      "note": "He was sent to recover the ledger and later hunted her."
+    },
+    {
+      "to": "Bayek",
+      "kind": "killed-by",
+      "label": "Killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Shadya",
+      "kind": "killed",
+      "label": "Victim",
+      "note": "She drowned the child near the lighthouse pier.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Hotephres",
+      "kind": "enemy-of",
+      "label": "Thief of the ledger",
+      "note": "He stole the ledger that exposed her."
+    },
+    {
+      "to": "Khenut",
+      "kind": "enemy-of",
+      "label": "Kidnapped wife of Hotephres",
+      "note": "Berenike had her taken to the lighthouse along with Shadya."
+    },
+    {
+      "to": "Diovicos",
+      "kind": "commanded",
+      "label": "Gladiator",
+      "note": "He and Viridovix refused her order to kill Shadya."
+    },
+    {
+      "to": "Viridovix",
+      "kind": "commanded",
+      "label": "Gladiator",
+      "note": "He and Diovicos refused her order to kill Shadya."
+    },
+    {
+      "to": "Kensa",
+      "kind": "served-by",
+      "label": "Protegee",
+      "note": "She became Kensa's patron, promising her a life of luxury for her loyalty."
+    },
+    {
+      "to": "Krokodilopolis",
+      "kind": "based-in",
+      "label": "City of the arena",
+      "note": "She attended the gladiator fights there."
+    },
+    {
+      "to": "Kerkesoucha Granary",
+      "kind": "lived-in",
+      "label": "Villa",
+      "note": "She retreated to her villa there when Bayek closed in."
+    },
+    {
+      "to": "Kerkesoucha Granary",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "antagonist",
+      "note": "The Crocodile, a corrupt nomarch who commands the arena gladiators."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Berenike (Βερενίκη) means \"she who brings victory\". It derives from the Macedonian Phereníkē, from the Greek words for \"to bring\" and \"victory\". Various Ptolemaic and Seleucid queens and royal daughters bore it, among them Cleopatra's elder sister Berenice IV, who briefly took the throne from their father Ptolemy XII Auletes.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Berenike",
+      "url": "https://assassinscreed.fandom.com/wiki/Berenike",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "great-fire-of-london",
+  "type": "event",
+  "wiki_title": "Great Fire of London",
+  "name": "Great Fire of London",
+  "aliases": [],
+  "tagline": "The 1666 blaze that destroyed much of central London",
+  "summary": "The Great Fire of London burned through the central parts of the city for several days in September 1666. It began in a baker's house near London Bridge and destroyed over 13,000 buildings. *Assassin's Creed: Syndicate* revisits it through the Monument built to remember it.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1666,
+    "end": 1666,
+    "label": "Restoration London"
+  },
+  "facts": {
+    "start": {
+      "year": 1666,
+      "month": 9,
+      "day": 2,
+      "label": "2 September 1666",
+      "place": "London"
+    },
+    "end": {
+      "year": 1666,
+      "month": 9,
+      "day": 5,
+      "label": "5 September 1666",
+      "place": "London"
+    },
+    "place": "London",
+    "outcome": "373 acres of the city and over 13,000 buildings were destroyed, and the death toll is generally thought to have been small."
+  },
+  "sections": [
+    {
+      "heading": "The fire",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The fire began at about 2:00 a.m. on 2 September 1666, in the house of Thomas Farriner, baker to King [[Charles II of England|Charles II]]. The house stood on Pudding Lane, near [[London Bridge]]. The closely packed timber buildings let the flames cross the whole city, and the fire burned for several days until it was put out on the 5th. Charles II encouraged people to leave the city and settle elsewhere, to head off a rebellion among the refugees.\n\n373 acres of the city were destroyed and over 13,000 buildings consumed. The death toll is generally thought to have been relatively small. The cost to the government was 10 million pounds at the time."
+    },
+    {
+      "heading": "Blame and aftershocks",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "A Parliamentary Committee investigated the cause. A French watchmaker, Robert Hubert, confessed to setting the fire and was hanged on 28 September 1666. His testimony was inconclusive, and evidence showed he had not been in London when it began. The tension of the time bred several conspiracy theories about how the fire started, and the disaster itself added to the political, religious and economic strains."
+    },
+    {
+      "heading": "The ruins and the Monument",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "[[St. Paul's Cathedral]] and the [[Royal Exchange]] burned down, and a statue of [[Thomas Gresham]] was the only part of the Exchange to survive. The church of [[St. Mary Matfelon]] was spared structural damage. Only after the fire did anyone propose an official residence for the Lord Mayors of London, which became the [[Mansion House]].\n\n[[Christopher Wren]] designed the Monument to the Great Fire, built from 1671 to 1677 on the site of St. Margaret's church, 200 feet from the bakery where the fire began.\n\nIn 1868 the Assassin [[Evie Frye]] climbed the [[Monument to the Great Fire of London|Monument]], following a trail of clues left by [[Edward Kenway]]. A disk set at the top revealed an image, and she concluded that Edward had hidden something at St. Paul's Cathedral."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1666,
+      "month": 9,
+      "day": 2,
+      "label": "2 September 1666",
+      "text": "At 2:00 a.m. a fire starts in the house of Thomas Farriner, the king's baker, on Pudding Lane near London Bridge.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "London",
+      "refs": [
+        "London Bridge",
+        "Charles II of England"
+      ]
+    },
+    {
+      "year": 1666,
+      "month": 9,
+      "day": 5,
+      "label": "5 September 1666",
+      "text": "The fire is put out after several days.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1666,
+      "month": 9,
+      "day": 28,
+      "label": "28 September 1666",
+      "text": "Robert Hubert, a French watchmaker who had confessed to arson, is hanged.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1671,
+      "label": "1671 to 1677",
+      "text": "Christopher Wren's Monument to the Great Fire is built on the site of St. Margaret's church.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Christopher Wren",
+        "Monument to the Great Fire of London"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Evie Frye climbs the Monument and finds that Edward Kenway hid something at St. Paul's Cathedral.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Evie Frye",
+        "Edward Kenway",
+        "St. Paul's Cathedral"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "occurred-at",
+      "label": "city destroyed"
+    },
+    {
+      "to": "St. Paul's Cathedral",
+      "kind": "occurred-at",
+      "label": "building destroyed"
+    },
+    {
+      "to": "Royal Exchange",
+      "kind": "occurred-at",
+      "label": "building destroyed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "minor",
+      "note": "Described in a database entry."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "minor",
+      "note": "Described in database entries, and commemorated by the Monument Evie climbs."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Great Fire of London",
+      "url": "https://assassinscreed.fandom.com/wiki/Great_Fire_of_London",
+      "site": "acwiki"
+    },
+    {
+      "title": "Monument to the Great Fire of London",
+      "url": "https://assassinscreed.fandom.com/wiki/Monument_to_the_Great_Fire_of_London",
+      "site": "acwiki"
+    }
+  ]
+}

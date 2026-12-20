@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 91,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "oni-yuri",
+      "title": "Oni-yuri",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/on/oni-yuri.wiki",
+      "source_chars": 8027,
+      "wikipedia": null,
+      "output": "data/entities/character/oni-yuri.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "major",
+          "note": "Pirate's daughter who joins the Brotherhood and aids Naoe and Yasuke."
+        }
+      ]
+    },
+    {
+      "id": "kadar-al-sayf",
+      "title": "Kadar Al-Sayf",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ka/kadar-al-sayf.wiki",
+      "source_chars": 7863,
+      "wikipedia": null,
+      "output": "data/entities/character/kadar-al-sayf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Malik's brother, killed in the raid on Solomon's Temple"
+        }
+      ]
+    },
+    {
+      "id": "tomiko",
+      "title": "Tomiko",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/to/tomiko.wiki",
+      "source_chars": 7807,
+      "wikipedia": null,
+      "output": "data/entities/character/tomiko.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "major",
+          "note": "Homestead keeper who becomes the Brotherhood's base of operations."
+        }
+      ]
+    }
+  ]
+}

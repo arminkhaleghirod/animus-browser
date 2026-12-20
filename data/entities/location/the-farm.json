@@ -1,0 +1,152 @@
+{
+  "id": "the-farm",
+  "type": "location",
+  "wiki_title": "The Farm",
+  "name": "The Farm",
+  "aliases": [],
+  "tagline": "Hidden Assassin community in the Black Hills of South Dakota where Desmond Miles grew up",
+  "summary": "The Farm was an Assassin compound in the Black Hills of South Dakota, outside Rapid City. About fifty people lived there, among them the family of Desmond Miles, who was born and raised on it.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1987,
+    "end": 2013,
+    "label": "Modern-day Assassin compound"
+  },
+  "facts": {
+    "kind": "hideout",
+    "parent": "Black Hills",
+    "real_world": false,
+    "status": "ruins by September 2013"
+  },
+  "sections": [
+    {
+      "heading": "Desmond's childhood home",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed",
+        "Assassin's Creed Encyclopedia",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "The Farm stood in the [[Black Hills]], outside Rapid City, South Dakota. Roughly fifty people lived there, and not all of them were necessarily active members of the Brotherhood. It was the birthplace and boyhood home of [[Desmond Miles]], who was meant to be trained there as an [[Assassins|Assassin]].\n\nHis father, [[William Miles]], warned him about the [[Templars|Templars]] and told him to be ready. Desmond later complained that \"No one ever came. Nothing ever happened.\" Residents were not allowed to leave the compound, and on his sixteenth birthday Desmond ran away to see the outside world."
+    },
+    {
+      "heading": "After Desmond left",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed III",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "In 2012, when the Assassins tried to free Desmond from [[Abstergo Industries]], [[Warren Vidic]] told him the Brotherhood had been nearly wiped out over the past year, desert communes included. Desmond asked [[Lucy Stillman]], a researcher at the [[Animus Project laboratory|Abstergo laboratory]], about his parents. ||@Assassin's Creed: She said a team had found the community deserted. She believed his parents had escaped but could not say where they were or whether they were alive.|| ||@Assassin's Creed: Brotherhood: William later contacted Desmond's team after it broke out of Abstergo and confirmed he had survived.|| ||@Assassin's Creed III: At the [[Grand Temple]] he told Desmond that his mother had survived too.||\n\nOn 6 September 2013 [[Shaun Hastings]] and [[Rebecca Crane]] stopped at the ruins of the Farm while crossing South Dakota. Rebecca remarked that they hardly knew Desmond, and Shaun answered that they had been through a great deal with him and had made a difference."
+    },
+    {
+      "heading": "A conflicting attack",
+      "media": [
+        "Assassin's Creed: Bloodstone",
+        "Assassin's Creed",
+        "Assassin's Creed: Initiates"
+      ],
+      "certainty": "disputed",
+      "body": "*Assassin's Creed: Bloodstone* says the Farm was attacked in the [[Great Purge]] of 2000. That sits badly with Desmond's account of an uneventful childhood there."
+    }
+  ],
+  "moments": [
+    {
+      "year": 2000,
+      "label": "2000",
+      "text": "The Farm is attacked during the Great Purge, according to Bloodstone. Desmond's own account of a quiet childhood contradicts this.",
+      "media": [
+        "Assassin's Creed: Bloodstone",
+        "Assassin's Creed",
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Great Purge",
+        "Desmond Miles"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Warren Vidic says the Assassins have been nearly wiped out over the past year. Lucy Stillman tells Desmond that a team found the Farm deserted.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Warren Vidic",
+        "Lucy Stillman",
+        "Desmond Miles"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 2013,
+      "month": 9,
+      "day": 6,
+      "label": "6 September 2013",
+      "text": "Shaun Hastings and Rebecca Crane visit the ruins of the Farm while crossing South Dakota.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "The Farm",
+      "refs": [
+        "Shaun Hastings",
+        "Rebecca Crane"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Black Hills",
+      "kind": "located-in",
+      "label": "region",
+      "note": "It stood outside Rapid City, South Dakota."
+    },
+    {
+      "to": "Assassins",
+      "kind": "part-of",
+      "label": "Assassin compound"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "mentioned",
+      "note": "Desmond describes growing up there, and Lucy tells him it was found deserted."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Desmond's recollection of his childhood in the Black Room."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "setting",
+      "note": "Shaun and Rebecca visit the ruins in September 2013."
+    },
+    {
+      "media": "Assassin's Creed: Bloodstone",
+      "role": "mentioned",
+      "note": "It says the Farm was attacked in the Great Purge of 2000."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "The Farm",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Farm",
+      "site": "acwiki"
+    }
+  ]
+}

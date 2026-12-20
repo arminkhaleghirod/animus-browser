@@ -1,0 +1,19 @@
+{
+  "assignment": "lexicon",
+  "batch": 3,
+  "of": 16,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "animus",
+      "title": "Animus",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/an/animus.wiki",
+      "source_chars": 48629,
+      "wikipedia": null,
+      "output": "data/entities/concept/animus.json",
+      "appears_in": []
+    }
+  ]
+}

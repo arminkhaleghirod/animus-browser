@@ -1,0 +1,188 @@
+{
+  "id": "ubba-ragnarsson",
+  "type": "character",
+  "wiki_title": "Ubba Ragnarsson",
+  "name": "Ubba Ragnarsson",
+  "aliases": [
+    "Ubba"
+  ],
+  "tagline": "Son of Ragnar Lothbrok and a commander of the Great Heathen Army in England",
+  "summary": "Ubba Ragnarsson was a Viking leader and one of the commanders of the Great Heathen Army, which invaded Anglo-Saxon England in the late 9th century. He was a son of Ragnar Lothbrok and a brother of Ivarr and Halfdan.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 869,
+    "end": 878,
+    "label": "Viking-age England"
+  },
+  "facts": {
+    "gender": "male",
+    "species": "human",
+    "nationality": "Norse",
+    "occupations": [
+      "Viking leader",
+      "military commander"
+    ],
+    "died": {
+      "year": 878,
+      "month": 1,
+      "label": "January 878",
+      "place": "Hamtunscire"
+    },
+    "affiliations": [
+      {
+        "group": "Great Heathen Army",
+        "role": "commander"
+      },
+      {
+        "group": "House of Munsö"
+      }
+    ],
+    "historical": true,
+    "voice": "Christian Svensson",
+    "first_appearance": "Assassin's Creed: Valhalla"
+  },
+  "sections": [
+    {
+      "heading": "A son of Ragnar in England",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Valhalla – Geirmund's Saga",
+        "Echoes of History"
+      ],
+      "body": "Ubba was a [[Vikings|Viking]] leader and a son of [[Ragnar Lothbrok]]. ||@Echoes of History: Ragnar was put to death by [[Ælla of Northumbria|Ælla]] of [[Northumbria]]||, and Ubba stayed in England with his brothers [[Ivarr the Boneless|Ivarr]] and [[Halfdan Ragnarsson|Halfdan]], intending to take revenge on the Anglo-Saxon kingdoms. He was one of the commanders of the [[Great Heathen Army]].\n\nEarly in the Viking expansion he was known to raid settlements on the coast of [[Ireland]] from time to time."
+    },
+    {
+      "heading": "King Edmund of East Anglia",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Valhalla – Geirmund's Saga"
+      ],
+      "body": "In 869 Ubba and Ivarr were both present when King [[Edmund the Martyr|Edmund]] of [[East Anglia]] was executed for refusing to renounce and accept the [[Danelaw]] as the new power in the kingdom. By 873 Ivarr openly claimed to have killed Edmund himself. *Geirmund's Saga* gives a conflicting claim, ||@Assassin's Creed: Valhalla – Geirmund's Saga: that Ubba killed Edmund instead||. Nothing proves either version, and Ubba never challenged Ivarr's claim."
+    }
+  ],
+  "moments": [
+    {
+      "year": 869,
+      "label": "869",
+      "text": "Present with Ivarr at the execution of King Edmund of East Anglia, who refused to renounce and accept Danelaw rule.",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Valhalla – Geirmund's Saga"
+      ],
+      "place": "East Anglia",
+      "refs": [
+        "Edmund the Martyr",
+        "Ivarr the Boneless"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 873,
+      "label": "By 873",
+      "text": "Ivarr openly claimed personal credit for killing Edmund, though some accounts name Ubba as the killer.",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Valhalla – Geirmund's Saga"
+      ],
+      "refs": [
+        "Ivarr the Boneless"
+      ],
+      "certainty": "disputed",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 878,
+      "month": 1,
+      "label": "January 878",
+      "text": "Died in Hamtunscire, in the Kingdom of Wessex.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Hamtunscire",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ragnar Lothbrok",
+      "kind": "child-of",
+      "label": "father"
+    },
+    {
+      "to": "Ivarr the Boneless",
+      "kind": "sibling-of",
+      "label": "brother"
+    },
+    {
+      "to": "Halfdan Ragnarsson",
+      "kind": "sibling-of",
+      "label": "brother"
+    },
+    {
+      "to": "Great Heathen Army",
+      "kind": "member-of",
+      "label": "commander"
+    },
+    {
+      "to": "House of Munsö",
+      "kind": "member-of",
+      "label": "family house"
+    },
+    {
+      "to": "Ælla of Northumbria",
+      "kind": "enemy-of",
+      "label": "killer of his father",
+      "note": "Ubba and his brothers sought revenge on the Anglo-Saxon kingdoms.",
+      "spoiler": "major",
+      "spoiler_media": "Echoes of History"
+    },
+    {
+      "to": "Edmund the Martyr",
+      "kind": "killed",
+      "label": "King of East Anglia",
+      "note": "Some accounts credit Ubba with the killing, while Ivarr claimed it.",
+      "certainty": "disputed",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla – Geirmund's Saga"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "supporting",
+      "note": "Commander of the Great Heathen Army."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "mentioned"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Ubba is a historical figure introduced to the series in Assassin's Creed: Valhalla. He is voiced by the Swedish actor Christian Svensson.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ubba Ragnarsson",
+      "url": "https://assassinscreed.fandom.com/wiki/Ubba_Ragnarsson",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Valhalla: New Story Details From Narrative Director Darby McDevitt",
+      "url": "https://news.ubisoft.com/en-us/article/5bmznWyeMzUOiBIUgSyYEE/assassins-creed-valhalla-new-story-details-from-narrative-director-darby-mcdevitt",
+      "site": "ubisoft"
+    }
+  ]
+}

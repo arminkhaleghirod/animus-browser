@@ -1,0 +1,35 @@
+{
+  "assignment": "stage-a",
+  "batch": 3,
+  "of": 46,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "layla-hassan",
+      "title": "Layla Hassan",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/la/layla-hassan.wiki",
+      "source_chars": 41413,
+      "wikipedia": null,
+      "output": "data/entities/character/layla-hassan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "protagonist",
+          "note": "Present-day Abstergo researcher whose Animus frames the story."
+        },
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "major",
+          "note": "Present-day Assassin leading the Staff and Atlantis search"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "major",
+          "note": "Present-day Assassin whose Animus dive into Eivor's memories drives the frame."
+        }
+      ]
+    }
+  ]
+}

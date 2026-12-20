@@ -1,0 +1,316 @@
+{
+  "id": "house-of-borgia",
+  "type": "faction",
+  "wiki_title": "House of Borgia",
+  "name": "House of Borgia",
+  "aliases": [
+    "Borja"
+  ],
+  "tagline": "Spanish noble family of Renaissance Rome, led by Pope Alexander VI",
+  "summary": "The House of Borgia, also spelled Borja, was a noble family of Spanish origin that rose to power in Renaissance Italy. Cardinal Rodrigo Borgia was elected Pope in 1492, and Rome sank into corruption under his rule. The family is the main target of the Assassins in *Assassin's Creed II* and *Assassin's Creed: Brotherhood*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1455,
+    "end": 1503,
+    "label": "Renaissance Italy"
+  },
+  "facts": {
+    "kind": "family",
+    "founded": {
+      "year": 1455,
+      "label": "1455"
+    },
+    "headquarters": "Rome",
+    "parent": "Templars",
+    "leaders": [
+      {
+        "who": "Rodrigo Borgia",
+        "from": 1492,
+        "to": 1503
+      }
+    ],
+    "creed": "To keep and extend the family's power over Rome and the Church."
+  },
+  "sections": [
+    {
+      "heading": "A Spanish family in Rome",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "The House of Borgia was a noble family of Spanish origin that came to prominence in the [[Renaissance]]. The family acted as a Templar house, and its notable members include [[Callixtus III|Alfons de Borja]], Cardinal [[Rodrigo Borgia]] and Rodrigo's illegitimate children [[Lucrezia Borgia|Lucrezia]] and [[Cesare Borgia|Cesare]]. Rodrigo's parents were Jofré Llançol i Escrivá and Isabel de Borja. With [[Vannozza dei Cattanei]] he had four children: [[Juan Borgia the Younger]], Cesare, Lucrezia and [[Jofré Borgia]]. Lucrezia's husband was [[Perotto Calderon]].\n\nIn 1492 Rodrigo was elected Pope Alexander VI. Under his rule [[Rome]] declined into corruption and oppression, with theft and murder in its streets. The family was suspected of adultery and simony, of theft and bribery, of incest, and of murder, above all by arsenic [[poison]]ing. It also patronized the arts. Its grasp for power made enemies of the [[House of Medici|Medici]], the [[House of Sforza|Sforza]] and the Dominican friar [[Girolamo Savonarola]]."
+    },
+    {
+      "heading": "The Brotherhood's resistance",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "body": "In the early sixteenth century the [[Italian Brotherhood of Assassins]] became a steady resistance to the Borgia. Under [[Ezio Auditore da Firenze]], who [[Assassin apprentice|recruited citizens]] to the cause of the [[Liberation of Rome]], the Assassins fought to end the family's tyranny over Rome and the Church. ||@Assassin's Creed: Brotherhood: As the Borgia lost their power, the city finally received the benefits of art and culture, and its people came to know the prosperity of the Renaissance.||"
+    },
+    {
+      "heading": "After 1503",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood",
+      "body": "In 1503 Rodrigo died at the hands of his son Cesare, and the family fell at once. Cesare, who had been Captain General of the papal armies, was arrested and exiled to Spain. [[Pius III]] and then [[Julius II]] succeeded Rodrigo as Pope, and the Borgia lost all of their influence."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1455,
+      "label": "1455",
+      "text": "The House of Borgia is dated from this year.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ]
+    },
+    {
+      "year": 1492,
+      "label": "1492",
+      "text": "Cardinal Rodrigo Borgia is elected Pope as Alexander VI, and Rome declines into corruption under his rule.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Rodrigo Borgia",
+        "Rome"
+      ]
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Rodrigo Borgia dies at the hands of his son Cesare.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Rodrigo Borgia",
+        "Cesare Borgia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Cesare Borgia, Captain General of the papal armies, is arrested and exiled to Spain. The family loses all influence as Pius III and then Julius II succeed Rodrigo.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Cesare Borgia",
+        "Pius III",
+        "Julius II"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Templars",
+      "kind": "part-of",
+      "label": "Templar Order",
+      "note": "The family acted as an embodiment of the Order in the Renaissance."
+    },
+    {
+      "to": "Roman Rite of the Templar Order",
+      "kind": "part-of",
+      "label": "Roman Rite"
+    },
+    {
+      "to": "Papacy",
+      "kind": "ally-of",
+      "label": "papal office",
+      "note": "Rodrigo was elected Pope in 1492."
+    },
+    {
+      "to": "Rome",
+      "kind": "based-in",
+      "label": "seat of power"
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "relative-of",
+      "label": "Cardinal, later Pope Alexander VI"
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "relative-of",
+      "label": "Rodrigo's son"
+    },
+    {
+      "to": "Lucrezia Borgia",
+      "kind": "relative-of",
+      "label": "Rodrigo's daughter"
+    },
+    {
+      "to": "Juan Borgia the Younger",
+      "kind": "relative-of",
+      "label": "Rodrigo's son"
+    },
+    {
+      "to": "Jofré Borgia",
+      "kind": "relative-of",
+      "label": "Rodrigo's son"
+    },
+    {
+      "to": "Juan Borgia the Elder",
+      "kind": "relative-of",
+      "label": "family member"
+    },
+    {
+      "to": "Callixtus III",
+      "kind": "relative-of",
+      "label": "Alfons de Borja"
+    },
+    {
+      "to": "Francisco de Borja",
+      "kind": "relative-of",
+      "label": "family member"
+    },
+    {
+      "to": "Giovanni Borgia",
+      "kind": "relative-of",
+      "label": "family member"
+    },
+    {
+      "to": "Battista Borgia",
+      "kind": "relative-of",
+      "label": "family member"
+    },
+    {
+      "to": "Francis Borgia",
+      "kind": "relative-of",
+      "label": "family member"
+    },
+    {
+      "to": "Vannozza dei Cattanei",
+      "kind": "relative-of",
+      "label": "Rodrigo's partner and mother of four of his children"
+    },
+    {
+      "to": "House of Medici",
+      "kind": "enemy-of",
+      "label": "Florentine rivals"
+    },
+    {
+      "to": "House of Sforza",
+      "kind": "enemy-of",
+      "label": "Milanese rivals"
+    },
+    {
+      "to": "Girolamo Savonarola",
+      "kind": "enemy-of",
+      "label": "Dominican friar"
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "resistance"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of",
+      "label": "leader of the resistance"
+    },
+    {
+      "to": "Liberation of Rome",
+      "kind": "participated-in",
+      "label": "campaign to end Borgia rule"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "antagonist",
+      "note": "First appearance of the family."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "antagonist",
+      "note": "The Templar family ruling Rome and the story's main target."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Templars",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Forlì – A Crimson Sunset",
+      "role": "minor",
+      "note": "Non-canon."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "supporting"
+    },
+    {
+      "media": "Creed vs Crows",
+      "role": "minor",
+      "note": "Non-canon."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The letter bearing the Borgia house seal that appears in *Brotherhood* carries body text taken from the opening narration of the 2004 Ubisoft adventure game *Myst IV: Revelation*, in which the character Atrus summarizes the first *Myst* game.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "House of Borgia",
+      "url": "https://assassinscreed.fandom.com/wiki/House_of_Borgia",
+      "site": "acwiki"
+    }
+  ]
+}

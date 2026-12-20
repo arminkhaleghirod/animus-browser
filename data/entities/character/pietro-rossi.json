@@ -1,0 +1,185 @@
+{
+  "id": "pietro-rossi",
+  "type": "character",
+  "wiki_title": "Pietro Rossi",
+  "name": "Pietro Rossi",
+  "aliases": [
+    "Pietro Benintendi"
+  ],
+  "tagline": "Stage actor in Rome and secret lover of Lucrezia Borgia",
+  "summary": "Pietro Rossi, born in 1470, was a stage performer who worked in Ferrara and then Rome. By 1500 he was seeing Lucrezia Borgia in secret, and she had given him a key to a side door of the Castel Sant'Angelo. He appears in *Assassin's Creed: Brotherhood*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1470,
+    "end": 1503,
+    "label": "Borgia Rome"
+  },
+  "facts": {
+    "born": {
+      "year": 1470,
+      "label": "1470"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Italian",
+    "occupations": [
+      "actor"
+    ],
+    "historical": false,
+    "voice": "Maurizio Terrazzano",
+    "first_appearance": "Assassin's Creed: Brotherhood"
+  },
+  "sections": [
+    {
+      "heading": "An actor's career",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Pietro began acting in the theatre of [[Ercole I d'Este, Duke of Ferrara|Ercole I d'Este]] in [[Ferrara]]. He left in 1494 after being caught in bed with the actress who played one of the [[Charites|Three Graces]]. In [[Rome]] he joined the theatre of Cardinal [[Raffaele Riario]] and took part in plays by the Roman authors Seneca the Younger, Plautus and Terence. His name turned up often in the registers of the [[Rosa in Fiore]]."
+    },
+    {
+      "heading": "Lucrezia's secret",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "By 1500 Pietro was the lover of [[Lucrezia Borgia]], daughter of Pope [[Rodrigo Borgia|Alexander VI]]. Her brother [[Cesare Borgia]] was prone to jealous rages against her lovers, so the two kept the affair quiet. To let Pietro visit unnoticed, Lucrezia gave him a key to the side door of the heavily guarded [[Castel Sant'Angelo]].\n\nDuring one visit he kissed her and declared his love aloud. ||Lucrezia had told a guard to watch, and after Pietro left she ordered the guard to report the affair to Cesare, wanting to provoke him.||"
+    },
+    {
+      "heading": "The Passion play at the Colosseum",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "In 1503 Pietro played [[Jesus of Nazareth]] in a Passion play at the [[Colosseum]]. ||Cesare had sent his assassin [[Micheletto Corella]] to kill him, and Micheletto had joined the cast, planning to stab Pietro in a staged accident. The [[Assassins|Assassin]] [[Ezio Auditore da Firenze]] interrupted the Crucifixion scene, intending to kill Micheletto before he could strike, but Micheletto had already poisoned the wine Pietro drank earlier in the act.||\n\n||Ezio left the fight and carried Pietro to the nearest doctor, [[Brunelleschi]]. When Pietro seemed to be recovering from the [[Cantarella|poison]], Ezio demanded the key to the Castel Sant'Angelo. Pietro protested that he was only a poor actor, but Ezio told him Cesare knew of the affair, and Pietro handed the key over. He then fled Rome in fear for his life.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1494,
+      "label": "1494",
+      "text": "Leaves Ercole I d'Este's theatre in Ferrara after being caught in bed with an actress, and joins Raffaele Riario's theatre in Rome.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Ferrara",
+      "refs": [
+        "Ercole I d'Este, Duke of Ferrara",
+        "Raffaele Riario"
+      ]
+    },
+    {
+      "year": 1500,
+      "label": "1500",
+      "text": "Is Lucrezia Borgia's secret lover and holds a key to the side door of the Castel Sant'Angelo.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Castel Sant'Angelo",
+      "refs": [
+        "Lucrezia Borgia"
+      ]
+    },
+    {
+      "year": 1501,
+      "label": "1501",
+      "text": "Kisses Lucrezia and declares his love openly during a visit. She has a guard watch, then tells him to report the affair to Cesare.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Castel Sant'Angelo",
+      "refs": [
+        "Lucrezia Borgia",
+        "Cesare Borgia"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Plays Jesus in the Colosseum Passion play, is poisoned by Micheletto Corella, and is carried to a doctor by Ezio, who takes the Castel Sant'Angelo key. Pietro flees Rome.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Colosseum",
+      "refs": [
+        "Micheletto Corella",
+        "Ezio Auditore da Firenze",
+        "Brunelleschi"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Lucrezia Borgia",
+      "kind": "partner-of",
+      "label": "lover",
+      "note": "Their affair was secret because of Cesare's jealousy."
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "enemy-of",
+      "label": "jealous rival",
+      "note": "Cesare sent Micheletto Corella to kill him.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Micheletto Corella",
+      "kind": "enemy-of",
+      "label": "would-be killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "rescued-by",
+      "label": "rescuer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Brunelleschi",
+      "kind": "rescued-by",
+      "label": "doctor",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Rome",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "supporting",
+      "note": "Actor and Lucrezia's lover who holds the Castel Sant'Angelo key."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "The novelization of *Assassin's Creed: Brotherhood* gives his name as Pietro Benintendi."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "Ezio's carrying of Pietro away from the play is an almost exact reenactment of Michelangelo's *Pietà*."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "Seen in Eagle Vision, the fake crown of thorns Pietro wears turns gold."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pietro Rossi",
+      "url": "https://assassinscreed.fandom.com/wiki/Pietro_Rossi",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 61,
+  "of": 61,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-odyssey/61.md",
+  "pages": [
+    {
+      "title": "Where It All Began",
+      "slug": "where-it-all-began",
+      "path": "research/cache/acwiki/text/wh/where-it-all-began.wiki",
+      "date": "August 422 BCE",
+      "location": "Lakonia, Greece",
+      "source": "Kassandra",
+      "length": 15229
+    },
+    {
+      "title": "Whimpers Through the Fog",
+      "slug": "whimpers-through-the-fog",
+      "path": "research/cache/acwiki/text/wh/whimpers-through-the-fog.wiki",
+      "date": "c. 429 BCE",
+      "location": "Swamps of Thermes, Makedonia, Greece",
+      "source": "Kassandra",
+      "length": 16985
+    },
+    {
+      "title": "Wisdom of the Ancients",
+      "slug": "wisdom-of-the-ancients",
+      "path": "research/cache/acwiki/text/wi/wisdom-of-the-ancients.wiki",
+      "date": "c. 422 BCE",
+      "location": "Atlantis",
+      "source": "Kassandra",
+      "length": 1677
+    },
+    {
+      "title": "Writhing Dead",
+      "slug": "writhing-dead",
+      "path": "research/cache/acwiki/text/wr/writhing-dead.wiki",
+      "date": "c. 422 BCE",
+      "location": "Petrified Temple, Lesbos, Greece",
+      "source": "Kassandra",
+      "length": 6216
+    },
+    {
+      "title": "Written in Stone",
+      "slug": "written-in-stone",
+      "path": "research/cache/acwiki/text/wr/written-in-stone.wiki",
+      "date": "431 BCE–429 BCE",
+      "location": "Argolis, Greece",
+      "source": "Kassandra",
+      "length": 13749
+    }
+  ]
+}

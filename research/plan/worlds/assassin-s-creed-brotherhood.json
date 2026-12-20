@@ -1,0 +1,107 @@
+{
+  "game": "assassin-s-creed-brotherhood",
+  "title": "Assassin's Creed: Brotherhood",
+  "setting": {
+    "start": 1499,
+    "end": 1507,
+    "places": "Italy (Rome, Monteriggioni, the Vatican) and Spain (Viana Castle)"
+  },
+  "characters": [
+    { "title": "Ezio Auditore da Firenze", "tier": "S", "role": "protagonist", "why": "Playable Master Assassin rebuilding the Brotherhood against the Borgia." },
+    { "title": "Desmond Miles", "tier": "S", "role": "protagonist", "why": "Modern-day Animus subject reliving Ezio's memories to find the Apple." },
+    { "title": "Cesare Borgia", "tier": "S", "role": "antagonist", "why": "Borgia son and main antagonist; besieges Monteriggioni, dies at Viana." },
+    { "title": "Rodrigo Borgia", "tier": "A", "role": "antagonist", "why": "Pope and Templar patriarch; escapes the Vatican, then killed by Cesare." },
+    { "title": "Micheletto Corella", "tier": "A", "role": "antagonist", "why": "Cesare's personal assassin; hunts Pietro for the castle key." },
+    { "title": "Juno", "tier": "A", "role": "major", "why": "Isu who manipulates Desmond in the Vault and speaks of humanity's downfall." },
+    { "title": "Minerva", "tier": "A", "role": "major", "why": "Isu whose warning of the Second Disaster drives the whole Apple quest." },
+    { "title": "Mario Auditore", "tier": "A", "role": "major", "why": "Ezio's uncle who guards the Apple and is killed by Cesare." },
+    { "title": "Niccolò Machiavelli", "tier": "A", "role": "major", "why": "Ally who shows Ezio Rome's Borgia problem and names him Mentor." },
+    { "title": "Leonardo da Vinci", "tier": "A", "role": "major", "why": "Ezio's friend who supplies upgrades and suggests testing the Apple." },
+    { "title": "Lucrezia Borgia", "tier": "A", "role": "supporting", "why": "Borgia daughter from whom Cesare forces the Apple's location." },
+    { "title": "Claudia Auditore da Firenze", "tier": "A", "role": "major", "why": "Ezio's sister, inducted as an Assassin and leads the Courtesans." },
+    { "title": "Lucy Stillman", "tier": "A", "role": "major", "why": "Present-day team leader who directs the Apple recovery and the Animus." },
+    { "title": "Shaun Hastings", "tier": "B", "role": "supporting", "why": "Team member who decodes the Vault password from the seventy-two names." },
+    { "title": "Rebecca Crane", "tier": "B", "role": "supporting", "why": "Team member who flags the Vault's spoken password requirement." },
+    { "title": "William Miles", "tier": "A", "role": "major", "why": "Desmond's father at Abstergo who orders him back into the Animus." },
+    { "title": "Octavian de Valois", "tier": "B", "role": "antagonist", "why": "French general and Cesare's ally; assassinated by Ezio in Rome." },
+    { "title": "Juan Borgia the Elder", "tier": "B", "role": "antagonist", "why": "Cesare's banker, assassinated by Ezio to cut Borgia funding." },
+    { "title": "Pietro Rossi", "tier": "B", "role": "supporting", "why": "Actor and Lucrezia's lover who holds the Castel Sant'Angelo key." },
+    { "title": "Fabio Orsini", "tier": "B", "role": "supporting", "why": "Captures Cesare at the gates of Rome by the new Pope's order." },
+    { "title": "Julius II", "tier": "B", "role": "supporting", "why": "New Pope after Rodrigo who orders Cesare's arrest." },
+    { "title": "Harlan Cunningham", "tier": "B", "role": "supporting", "why": "Abstergo figure who protests Desmond's further Animus use." },
+    { "title": "Warren Vidic", "tier": "B", "role": "supporting", "why": "Abstergo figure in the present-day cast." },
+    { "title": "Clay Kaczmarek", "tier": "B", "role": "supporting", "why": "Animi Training Program subject tied to the present-day framing." },
+    { "title": "Bartolomeo d'Alviano", "tier": "B", "role": "supporting", "why": "Mercenary guild leader who joins Ezio's campaign in Rome." },
+    { "title": "La Volpe", "tier": "B", "role": "supporting", "why": "Thieves' guild leader who allies with Ezio in the liberation." },
+    { "title": "Cristina Vespucci", "tier": "B", "role": "supporting", "why": "Ezio's past lover whose repressed memories return as Rome is renovated." },
+    { "title": "Marcus Junius Brutus", "tier": "B", "role": "supporting", "why": "Ancient figure whose armor and dagger are kept in the Lairs of Romulus." },
+    { "title": "Madonna Solari", "tier": "B", "role": "supporting", "why": "Courtesan leader Ezio reconnects with to restore the guild network." }
+  ],
+  "locations": [
+    { "title": "Rome", "tier": "A", "why": "Borgia-held capital that Ezio renovates and liberates." },
+    { "title": "Monteriggioni", "tier": "A", "why": "Ezio's home town, besieged and ruined in 1499." },
+    { "title": "Villa Auditore", "tier": "A", "why": "Auditore villa Cesare attacks; the present-day team's last safehouse." },
+    { "title": "Sanctuary", "tier": "A", "why": "Hidden present-day base beneath the Villa Auditore." },
+    { "title": "Vatican Vault", "tier": "A", "why": "Where Minerva's warning is delivered and the Apple is first touched." },
+    { "title": "Colosseum Vault", "tier": "A", "why": "Vault under Santa Maria Aracoeli where Ezio seals the Apple." },
+    { "title": "Tiber Island", "tier": "A", "why": "Ezio's base of operations in Rome." },
+    { "title": "Viana Castle", "tier": "A", "why": "Spanish castle where Ezio finally defeats Cesare in 1507." },
+    { "title": "Spain", "tier": "B", "why": "Where Cesare is imprisoned and the Viana siege takes place." },
+    { "title": "Italy", "tier": "B", "why": "The peninsula where the whole Brotherhood campaign unfolds." },
+    { "title": "Castel Sant'Angelo", "tier": "B", "why": "Castle whose key Ezio needs to reach Cesare and Rodrigo." },
+    { "title": "Colosseum", "tier": "B", "why": "Rome landmark where Desmond enters the Juno tunnel to the Vault." },
+    { "title": "Basilica di San Pietro", "tier": "B", "why": "Where Cesare hunts for the Apple after Rodrigo's death." },
+    { "title": "Basilica di Santa Maria in Ara Coeli", "tier": "B", "why": "Church where Desmond raises the pedestal that lowers to the Vault." },
+    { "title": "Lair of Romulus", "tier": "B", "why": "Followers of Romulus lair holding Brutus's keys." },
+    { "title": "Nero's Golden Palace", "tier": "B", "why": "Followers of Romulus lair Ezio explores early in Rome." }
+  ],
+  "factions": [
+    { "title": "Assassins", "tier": "A", "why": "The Order; Ezio's side and the Brotherhood he rebuilds." },
+    { "title": "Italian Brotherhood of Assassins", "tier": "A", "why": "Ezio's Italian Brotherhood, rebuilt from scratch in Rome." },
+    { "title": "House of Borgia", "tier": "A", "why": "Templar family ruling Rome and the story's main target." },
+    { "title": "Followers of Romulus", "tier": "A", "why": "Templar-allied cult guarding the Lairs and Brutus's keys." },
+    { "title": "Mercenary", "tier": "B", "why": "Guild Ezio wins over to fight the Borgia towers." },
+    { "title": "Thief", "tier": "B", "why": "La Volpe's guild, a key Roman ally in the liberation." },
+    { "title": "Courtesan", "tier": "B", "why": "Courtesan guild Ezio re-establishes through Solari and Claudia." },
+    { "title": "Kingdom of France", "tier": "B", "why": "French backing for Cesare's army, via General Octavian." },
+    { "title": "Papacy", "tier": "B", "why": "The Pope's office, which passes from Rodrigo to Julius II." }
+  ],
+  "artifacts": [
+    { "title": "Apple of Eden 6", "tier": "A", "why": "Ezio's Apple, sealed in the Colosseum Vault at the end." },
+    { "title": "Staves of Eden", "tier": "A", "why": "Staff Minerva touches; it sinks into the Vatican floor." },
+    { "title": "Vault pedestal", "tier": "B", "why": "Platform Desmond raises to reach the Apple in the Vault." },
+    { "title": "Apples of Eden", "tier": "B", "why": "The wider Apple series that Ezio's Apple belongs to." }
+  ],
+  "events": [
+    { "title": "Second Disaster", "tier": "A", "why": "The cosmic catastrophe Minerva warns of; the story's endgame threat." },
+    { "title": "Siege of Monteriggioni", "tier": "A", "why": "Cesare's 1499 attack that ruins Ezio's home and kills Mario." },
+    { "title": "Liberation of Rome", "tier": "A", "why": "1500 to 1503 campaign that frees Rome from Borgia control." },
+    { "title": "Siege of Viana", "tier": "A", "why": "March 1507 battle where Ezio finally kills Cesare." },
+    { "title": "Renaissance", "tier": "B", "why": "The era the story is set in; Rome's rebirth is its backdrop." },
+    { "title": "Great Catastrophe", "tier": "B", "why": "The earlier catastrophe the Second Disaster is named after." },
+    { "title": "Human-Isu War", "tier": "B", "why": "Isu-human conflict Juno describes when she speaks to Desmond." },
+    { "title": "Animus Project", "tier": "B", "why": "Abstergo's program that Desmond's memory-reliving runs on." }
+  ],
+  "concepts": [
+    { "title": "Human", "tier": "A", "why": "Humanity's fate, which Juno frames as the central question." },
+    { "title": "Bleeding Effect", "tier": "A", "why": "Ancestral memory bleed that lets Desmond see an aged Ezio." },
+    { "title": "Initiation into the Assassin Order", "tier": "A", "why": "Ceremony that brings Claudia and apprentices into the Order." },
+    { "title": "Monteriggioni artifacts", "tier": "B", "why": "Five Ezio-era items Desmond collects in present-day Monteriggioni." }
+  ],
+  "modern_day": {
+    "extent": "moderate",
+    "playable": true,
+    "lead": "Desmond Miles",
+    "characters": ["Desmond Miles", "Lucy Stillman", "Shaun Hastings", "Rebecca Crane", "William Miles"],
+    "note": "Desmond can leave the Animus between missions and explore present-day Monteriggioni in timed sessions, collecting five Ezio-era artifacts. The team runs the Sanctuary hideout and monitors his synchronization."
+  },
+  "expansions": [
+    { "title": "Copernicus Conspiracy", "story": true, "why": "Eight 1500 Rome memories where Ezio protects Copernicus from the Templar purge." },
+    { "title": "The Da Vinci Disappearance", "story": true, "why": "1506 story where Ezio hunts Leonardo's kidnappers to the Temple of Pythagoras." }
+  ],
+  "threads": [
+    { "idea": "Minerva's 1499 Vault warning about the Second Disaster becomes the 2012 disaster that ends Desmond's story in Assassin's Creed III.", "titles": ["Minerva", "Second Disaster", "Desmond Miles", "Assassin's Creed III"] },
+    { "idea": "Ezio's sealed Apple links to a Jupiter message he views in Altaïr's Apple in 1512, carrying the Apple thread into Assassin's Creed: Revelations.", "titles": ["Apple of Eden 6", "Assassin's Creed: Revelations"] },
+    { "idea": "The numbers in the Temple of Pythagoras point to the Grand Temple, where Juno is later released during the 2012 Second Disaster.", "titles": ["The Da Vinci Disappearance", "Grand Temple", "Juno", "Second Disaster"] }
+  ]
+}

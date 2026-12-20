@@ -1,0 +1,191 @@
+{
+  "id": "dogan-bin-arslan",
+  "type": "character",
+  "wiki_title": "Dogan bin Arslan",
+  "name": "Dogan bin Arslan",
+  "aliases": [],
+  "tagline": "Abbasid captain who hunted Zanj rebels near Jarjaraya in the 860s",
+  "summary": "Dogan bin Arslan was a captain in the Abbasid Turkic Army, posted to the town of Jarjaraya southeast of Baghdad in the early 860s. He answered to two Turkic commanders and was charged with capturing and executing Zanj rebels. He appears in *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "died": {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "place": "Jarjaraya"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Abbasid",
+    "occupations": [
+      "Abbasid captain"
+    ],
+    "affiliations": [
+      {
+        "group": "Abbasid Caliphate"
+      },
+      {
+        "group": "Turkic Army",
+        "role": "captain"
+      },
+      {
+        "group": "Order of the Ancients",
+        "role": "ally"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "Captain at Jarjaraya",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Dogan was an [[Abbasid Caliphate|Abbasid]] captain of the [[Turkic Army]] who worked under the warlord [[Wasif al-Turki|Wasif Al Turki]] in [[Sharqiyah]]. His immediate superiors were the Turkic commanders [[Jasoor ibn Basil]] and [[Nadir ibn Havid]], both members of the [[Order of the Ancients]], and Dogan acted as their ally.\n\nIn the early 860s he was stationed in [[Jarjaraya]], a town southeast of [[Baghdad]]. Jasoor and Nadir had put him in charge of capturing and executing local rebels of the [[Zanj Rebellion]]. The aim was to draw out the rebellion's leader, [[Ali ibn Muhammad]]. The rebels were taken to a farm outside the town and killed there, and because anyone caught conspiring with them risked the same end, townspeople were reluctant to talk about it."
+    },
+    {
+      "heading": "The hunt for the executioner",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Ali wanted to find whoever was behind the executions and asked the [[Hidden Ones of Alamut|Alamut Hidden Ones]] for help. [[Basim Ibn Ishaq]] went with him to Jarjaraya to investigate. Few civilians would give Basim information, but he learned of the [[Dogan's Farm|farm]] where the rebels were held. He freed the prisoners there and took a note from one of Dogan's informants that gave Dogan's name.\n\nBasim then joined Ali and the freed rebels in an attack on Dogan's villa. ||Dogan and all of his men were killed in the assault.|| On Dogan's body Basim found a note saying he was expected at a meeting with Jasoor and Nadir at the [[Officers' Club]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "Early 860s",
+      "text": "Dogan is placed in charge of capturing and executing Zanj rebels in Jarjaraya, on the orders of Jasoor ibn Basil and Nadir ibn Havid.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Jarjaraya",
+      "refs": [
+        "Jasoor ibn Basil",
+        "Nadir ibn Havid",
+        "Zanj Rebellion"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "||Basim, Ali ibn Muhammad and the rebels storm Dogan's villa, and Dogan and his men are killed.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Jarjaraya",
+      "refs": [
+        "Basim ibn Ishaq",
+        "Ali ibn Muhammad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Wasif al-Turki",
+      "kind": "served",
+      "label": "warlord"
+    },
+    {
+      "to": "Jasoor ibn Basil",
+      "kind": "served",
+      "label": "commander",
+      "note": "Jasoor and Nadir ordered the rebel executions in Jarjaraya."
+    },
+    {
+      "to": "Nadir ibn Havid",
+      "kind": "served",
+      "label": "commander"
+    },
+    {
+      "to": "Jasoor ibn Basil",
+      "kind": "ally-of",
+      "label": "fellow Ancients ally"
+    },
+    {
+      "to": "Nadir ibn Havid",
+      "kind": "ally-of",
+      "label": "fellow Ancients ally"
+    },
+    {
+      "to": "Turkic Army",
+      "kind": "member-of"
+    },
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "member-of"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "ally-of",
+      "label": "allied order"
+    },
+    {
+      "to": "Ali ibn Muhammad",
+      "kind": "enemy-of",
+      "label": "Zanj rebel leader"
+    },
+    {
+      "to": "Basim ibn Ishaq",
+      "kind": "enemy-of",
+      "label": "investigating Hidden One",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage",
+      "note": "Basim helped lead the attack on his villa."
+    },
+    {
+      "to": "Jarjaraya",
+      "kind": "based-in"
+    },
+    {
+      "to": "Zanj Rebellion",
+      "kind": "participated-in",
+      "label": "opposed the rebels"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "antagonist",
+      "note": "Turkic captain who carried out the rebel executions in the mission The Hunter."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "His in-game model is a Turkic Army captain in cyan robes, although his image in the Investigation menu shows red robes."
+    },
+    {
+      "kind": "development",
+      "text": "Dogan is Turkish for falcon or hawk, and Arslan means lion in Turkic languages."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dogan bin Arslan",
+      "url": "https://assassinscreed.fandom.com/wiki/Dogan_bin_Arslan",
+      "site": "acwiki"
+    },
+    {
+      "title": "Doğan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Do%C4%9Fan",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Arslan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arslan",
+      "site": "wikipedia"
+    }
+  ]
+}

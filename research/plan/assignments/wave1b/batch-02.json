@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 2,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "eivor-varinsdottir",
+      "title": "Eivor Varinsdottir",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ei/eivor-varinsdottir.wiki",
+      "source_chars": 369817,
+      "wikipedia": null,
+      "output": "data/entities/character/eivor-varinsdottir.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "protagonist",
+          "note": "Raven Clan jarl and playable Viking raider; the story's lead."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "assignment": "lexicon",
+  "batch": 9,
+  "of": 16,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "swords-of-eden",
+      "title": "Swords of Eden",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sw/swords-of-eden.wiki",
+      "source_chars": 15811,
+      "wikipedia": null,
+      "output": "data/entities/artifact/swords-of-eden.json",
+      "appears_in": []
+    },
+    {
+      "id": "shrouds-of-eden",
+      "title": "Shrouds of Eden",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sh/shrouds-of-eden.wiki",
+      "source_chars": 14786,
+      "wikipedia": null,
+      "output": "data/entities/artifact/shrouds-of-eden.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Regenerative relic the whole plot pursues"
+        }
+      ]
+    }
+  ]
+}

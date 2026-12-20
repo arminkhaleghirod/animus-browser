@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 68,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-the-desert-threat",
+      "title": "Assassin's Creed: The Desert Threat",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-the-desert-threat.wiki",
+      "source_chars": 3437,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-the-desert-threat.json",
+      "appears_in": []
+    }
+  ]
+}

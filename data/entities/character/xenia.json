@@ -1,0 +1,153 @@
+{
+  "id": "xenia",
+  "type": "character",
+  "wiki_title": "Xenia",
+  "name": "Xenia",
+  "aliases": [],
+  "tagline": "Pirate captain who held the Keos town of Koressia in the Peloponnesian War",
+  "summary": "Xenia was a Greek pirate of the 5th century BCE, elder sister of Gotarzes and an associate of the hetaera Aspasia. She operated from the island of Keos. The Spartan misthios Kassandra went looking for her while searching for her own mother.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -422,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "gender": "female",
+    "species": "human",
+    "nationality": "Greek",
+    "occupations": [
+      "pirate",
+      "ship captain"
+    ],
+    "voice": "Cara Ricketts",
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Family and crew",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Xenia and her younger brother [[Gotarzes]] lost their father, who disappeared, and their mother raised them. Xenia later likened her mother to Hera for toughness and to Athena for wisdom. Both children became ship captains.\n\nAt some point after 448 BCE and before the [[Peloponnesian War]], [[Myrrine]] joined Xenia's crew under the name ||Phoenix||, and the two sailed together. Myrrine had left her by the time her daughter [[Kassandra]] reached [[Keos]]."
+    },
+    {
+      "heading": "Captain of Koressia",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "When the Peloponnesian War came, Xenia and her crew, with other pirates, seized the town of [[Koressia]] on Keos and fought the Athenian leader of the island. She made the [[Temple of Athena Nedousia|temple of Athena]] her base. The hetaera [[Aspasia]] was an associate of hers.\n\nXenia also hunted treasures from myth and sought Kassandra's help, beginning with the [[Golden Feather of Ajax]]. In the game she gives many quests, and the player can romance her."
+    },
+    {
+      "heading": "Retirement in the novelization",
+      "media": [
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "certainty": "disputed",
+      "body": "The novelization of *Assassin's Creed: Odyssey* differs from the game. There Xenia is no longer a pirate and has retired to Athens, and Kassandra never meets her. Aspasia gets the news of Myrrine's whereabouts from Xenia while Kassandra is in [[Korinth]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -448,
+      "circa": true,
+      "label": "After 448 BCE",
+      "text": "Myrrine joins Xenia's crew as Phoenix and sails with her before the Peloponnesian War.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Keos",
+      "refs": [
+        "Myrrine"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": -431,
+      "circa": true,
+      "label": "During the Peloponnesian War",
+      "text": "Xenia and her crew take Koressia, clash with the Athenian leader of Keos and set up in the temple of Athena.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Koressia",
+      "refs": [
+        "Koressia",
+        "Temple of Athena Nedousia"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Gotarzes",
+      "kind": "sibling-of",
+      "label": "younger brother"
+    },
+    {
+      "to": "Aspasia",
+      "kind": "ally-of",
+      "label": "associate"
+    },
+    {
+      "to": "Myrrine",
+      "kind": "commanded",
+      "label": "crew member",
+      "note": "Myrrine sailed with her as Phoenix before leaving the crew."
+    },
+    {
+      "to": "Kassandra",
+      "kind": "ally-of",
+      "label": "quest partner",
+      "note": "Kassandra seeks her out for news of Myrrine, and Xenia asks her help in finding treasure."
+    },
+    {
+      "to": "Keos",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Temple of Athena Nedousia",
+      "kind": "based-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting",
+      "note": "Pirate who tells Kassandra of Myrrine's alias Phoenix; major quest giver and optional romance."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "mentioned",
+      "note": "Retired to Athens; Aspasia gets word of Myrrine from her."
+    },
+    {
+      "media": "Assassin's Creed: Where's the Assassin?",
+      "role": "cameo",
+      "note": "Non-canon appearance."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor",
+      "note": "Added as an epic Specialist with the Support role."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Her name may come from the Greek xenia, 'hospitality', or from xenos, 'foreign'.",
+      "kind": "development",
+      "certainty": "inferred"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Xenia",
+      "url": "https://assassinscreed.fandom.com/wiki/Xenia",
+      "site": "acwiki"
+    }
+  ]
+}

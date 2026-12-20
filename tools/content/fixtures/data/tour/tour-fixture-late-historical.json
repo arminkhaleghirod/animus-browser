@@ -1,0 +1,32 @@
+{
+  "id": "tour-fixture-late-historical",
+  "title": "Late historical",
+  "media": "Fixture's Creed: Brotherhood of Stubs",
+  "kind": "historical",
+  "period_label": "2012",
+  "years": {
+    "start": 2012,
+    "end": 2013
+  },
+  "released": "2010-03-02",
+  "protagonists": [],
+  "synopsis": "An invented chapter sharing a year with the modern one.",
+  "sections": [
+    {
+      "title": "Late",
+      "date_label": "2012",
+      "year": 2012,
+      "places": [],
+      "featured": [],
+      "brief": "Late events.",
+      "body": "The Order meets a final time."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

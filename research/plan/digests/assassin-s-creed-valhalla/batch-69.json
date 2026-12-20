@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 69,
+  "of": 93,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-valhalla/69.md",
+  "pages": [
+    {
+      "title": "Breaking the Order",
+      "slug": "breaking-the-order",
+      "path": "research/cache/acwiki/text/br/breaking-the-order.wiki",
+      "date": "873 CE – 878 CE",
+      "location": "Great Britain",
+      "source": "Eivor Varinsdottir",
+      "length": 49181
+    },
+    {
+      "title": "Carrying the Torch",
+      "slug": "carrying-the-torch",
+      "path": "research/cache/acwiki/text/ca/carrying-the-torch.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 9412
+    }
+  ]
+}

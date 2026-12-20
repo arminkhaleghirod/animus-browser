@@ -1,0 +1,257 @@
+{
+  "id": "raven-clan",
+  "type": "faction",
+  "wiki_title": "Raven Clan",
+  "name": "Raven Clan",
+  "aliases": [],
+  "tagline": "Norse clan from Fornburg that left Norway for England in the 870s",
+  "summary": "The Raven Clan was a group of Vikings led by King Styrbjorn Sigvaldisson of Fornburg in Norway. Many of its people, under Styrbjorn's son Sigurd and his adopted daughter Eivor Varinsdottir, left in 872 to settle in England and founded Ravensthorpe. It is Eivor's clan in *Assassin's Creed: Valhalla*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 870,
+    "end": 873,
+    "label": "Viking Age Norway and England"
+  },
+  "facts": {
+    "kind": "family",
+    "founded": {
+      "year": 850,
+      "circa": true,
+      "label": "9th century"
+    },
+    "headquarters": "Ravensthorpe",
+    "leaders": [
+      {
+        "who": "Styrbjorn Sigvaldisson"
+      },
+      {
+        "who": "Randvi",
+        "from": 873
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Life in Norway",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The Raven Clan was formed sometime in the ninth century and lived in [[Norway]] among many other clans. Endless wars and a lack of resources made survival hard. Its king was [[Styrbjorn Sigvaldisson]] of [[Fornburg]]. The clan was based at [[Stavanger]] until 870 and at Fornburg until 872.\n\nIn 872 Styrbjorn pledged fealty to [[Harald Fairhair]] and his vision of a [[Unification of Norway|unified Norway]]. Many in the clan did not follow him. Led by his son [[Sigurd Styrbjornson]] and his adopted daughter [[Eivor Varinsdottir]], they left to start a new life in [[England]]."
+    },
+    {
+      "heading": "The decision to leave",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Valhalla – Song of Glory"
+      ],
+      "body": "Sigurd returned home after a two-year journey to [[Constantinople]], bringing with him two Hidden Ones, [[Basim Ibn Ishaq]] and [[Hytham]]. There the two met Sigurd's adopted younger sister, Eivor. Basim helped to convince Sigurd, Eivor and the rest of the clan to move to better lands and begin again.\n\nThe Ravens sailed from Norway and landed on the English coast. They found an abandoned settlement with a ruined [[Anglo-Saxons|Saxon]] [[longhouse]] among worn shacks and scattered tents. They named Sigurd's wife [[Randvi]] their leader and began to renovate the place, which they called [[Ravensthorpe]]. It was the clan's base from 873."
+    },
+    {
+      "heading": "Alfred of Wessex",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "The Last Chapter"
+      ],
+      "body": "The arrival did not go unnoticed. King [[Alfred the Great]] of [[Wessex]], ruler of one of England's small kingdoms, wanted the invading Vikings out of his lands, and attacked the clan. ||@The Last Chapter: Alfred never destroyed the Ravens by force, and over time the Vikings integrated with English society, which Alfred and his descendants united into a single kingdom.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 850,
+      "circa": true,
+      "label": "9th century",
+      "text": "The Raven Clan is formed in Norway.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 870,
+      "label": "Until 870",
+      "text": "The clan is based at Stavanger until this year.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Stavanger"
+    },
+    {
+      "year": 872,
+      "label": "872",
+      "text": "King Styrbjorn Sigvaldisson pledges fealty to Harald Fairhair. Many of the clan, led by Sigurd and Eivor, leave for England.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Fornburg",
+      "refs": [
+        "Styrbjorn Sigvaldisson",
+        "Harald Fairhair",
+        "Sigurd Styrbjornson",
+        "Eivor Varinsdottir"
+      ]
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "The clan makes Ravensthorpe in England its base.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Ravensthorpe",
+      "refs": [
+        "Ravensthorpe",
+        "Randvi"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Styrbjorn Sigvaldisson",
+      "kind": "commanded-by",
+      "label": "king of the clan"
+    },
+    {
+      "to": "Randvi",
+      "kind": "commanded-by",
+      "label": "leader at Ravensthorpe",
+      "note": "The clan named her its de facto leader after landing in England.",
+      "from": 873
+    },
+    {
+      "to": "Sigurd Styrbjornson",
+      "kind": "served-by",
+      "label": "king's son",
+      "note": "He led part of the clan to England."
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "served-by",
+      "label": "king's adopted daughter",
+      "note": "She led the departure to England with Sigurd."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "ally-of",
+      "label": "Hidden One",
+      "note": "He helped persuade the clan to leave Norway."
+    },
+    {
+      "to": "Hytham",
+      "kind": "ally-of",
+      "label": "Hidden One"
+    },
+    {
+      "to": "Assassins",
+      "kind": "ally-of",
+      "label": "Hidden Ones"
+    },
+    {
+      "to": "Harald Fairhair",
+      "kind": "served",
+      "label": "king of a unified Norway",
+      "note": "Styrbjorn pledged fealty to him in 872."
+    },
+    {
+      "to": "Alfred the Great",
+      "kind": "enemy-of",
+      "label": "king of Wessex",
+      "note": "He attacked the clan soon after it settled."
+    },
+    {
+      "to": "Wessex",
+      "kind": "enemy-of",
+      "label": "Saxon kingdom"
+    },
+    {
+      "to": "Fornburg",
+      "kind": "based-in",
+      "label": "seat until 872",
+      "until": 872
+    },
+    {
+      "to": "Stavanger",
+      "kind": "based-in",
+      "label": "seat until 870",
+      "until": 870
+    },
+    {
+      "to": "Ravensthorpe",
+      "kind": "based-in",
+      "label": "settlement in England",
+      "from": 873
+    },
+    {
+      "to": "Norway",
+      "kind": "based-in",
+      "label": "original homeland",
+      "until": 872
+    },
+    {
+      "to": "England",
+      "kind": "based-in",
+      "label": "new home",
+      "from": 872
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla – Song of Glory",
+      "role": "major",
+      "note": "First appearance of the clan."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major",
+      "note": "Eivor's clan and the centre of the story."
+    },
+    {
+      "media": "The Way of the Berserker",
+      "role": "supporting"
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "supporting"
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "supporting"
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "supporting"
+    },
+    {
+      "media": "Shared History",
+      "role": "supporting"
+    },
+    {
+      "media": "The Last Chapter",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting",
+      "note": "The clan appears in The Ravens' Wound."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – The Hidden Codex",
+      "role": "supporting"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Raven Clan",
+      "url": "https://assassinscreed.fandom.com/wiki/Raven_Clan",
+      "site": "acwiki"
+    }
+  ]
+}

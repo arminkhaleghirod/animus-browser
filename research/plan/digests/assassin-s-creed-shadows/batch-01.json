@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "batch": 1,
+  "of": 23,
+  "group": "chain 1 of 8",
+  "output": "research/digests/assassin-s-creed-shadows/01.md",
+  "pages": [
+    {
+      "title": "The Lord's Favor",
+      "slug": "the-lord-s-favor",
+      "path": "research/cache/acwiki/text/th/the-lord-s-favor.wiki",
+      "date": "8 March 1581",
+      "location": "Kyoto, Yamashiro, Japan",
+      "source": "Yasuke",
+      "length": 13669
+    },
+    {
+      "title": "Spirit of a Warrior",
+      "slug": "spirit-of-a-warrior",
+      "path": "research/cache/acwiki/text/sp/spirit-of-a-warrior.wiki",
+      "date": "30 September 1581",
+      "location": "Iga, Japan",
+      "source": "Yasuke",
+      "length": 3307
+    },
+    {
+      "title": "Flames of War",
+      "slug": "flames-of-war",
+      "path": "research/cache/acwiki/text/fl/flames-of-war.wiki",
+      "date": "30 September 1581",
+      "location": "Iga, Japan",
+      "source": "Yasuke",
+      "length": 3251
+    },
+    {
+      "title": "Fight of the Kakushiba Ikki",
+      "slug": "fight-of-the-kakushiba-ikki",
+      "path": "research/cache/acwiki/text/fi/fight-of-the-kakushiba-ikki.wiki",
+      "date": "30 September 1581",
+      "location": "Iga, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 14584
+    },
+    {
+      "title": "The Onryo Samurai",
+      "slug": "the-onryo-samurai",
+      "path": "research/cache/acwiki/text/th/the-onryo-samurai.wiki",
+      "date": "Late September 1581",
+      "location": "Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 11511
+    }
+  ]
+}

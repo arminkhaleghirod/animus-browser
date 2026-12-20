@@ -1,0 +1,98 @@
+{
+  "id": "itatehyozu-shrine",
+  "type": "location",
+  "wiki_title": "Itatehyōzu Shrine",
+  "name": "Itatehyōzu Shrine",
+  "aliases": [
+    "板手兵主神社"
+  ],
+  "tagline": "Shinto shrine in southeastern Himeji, in Harima province",
+  "summary": "Itatehyōzu Shrine (板手兵主神社) is a Shinto shrine in the southeast of Himeji, in Harima, Japan. It is a setting of *Assassin's Creed: Shadows*, where Naoe and Yasuke visit it in 1582.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1582,
+    "end": 1582,
+    "label": "Sengoku Japan"
+  },
+  "facts": {
+    "kind": "temple",
+    "parent": "Himeji",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Naoe and Yasuke at the shrine",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Itatehyōzu Shrine is a [[Shinto]] shrine in the southeast of [[Himeji]], in [[Harima]], [[Japan]]. In 1582 the Kakushiba *ikki* members [[Fujibayashi Naoe]] and [[Yasuke]] went there after finding a note from a [[ninja|shinobi]] at [[Junisho Shrine]]. Priests and shrine-maidens were talking about the coming of their master while the pair searched for clues. They found [[Ukita Hideie]] injured and began to escort him out. His father, the [[daimyō]] [[Ukita Naoie]], arrived and told him to follow his men to Okayama. Once Hideie had gone, Naoe and Yasuke asked Naoie about his timely arrival and why he had sent his son to Bizen. He brushed the questions aside and asked whether [[Kuroda Yoshitaka|Kanbei]] knew what they were doing.\n\n||When they admitted that Kanbei did not know, Naoie revealed that he belonged to the [[Shinbakufu]] and was planning a second attack on [[Himeji Castle]] against Kanbei and [[Toyotomi Hideyoshi]]. They answered that they would fight him. He called out his hidden shinobi and left. Naoe and Yasuke defeated the shinobi and went to warn Kanbei of Naoie's betrayal.||"
+    },
+    {
+      "heading": "The orphan at the shrine",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "At some point Naoe and Yasuke returned to the shrine and paid their respects at three of its smaller shrines. There they met a young orphan girl, who blamed the roaming [[rōnin]] for her mother's death. The pair promised to deal with the rōnin for her safety. When they came back after clearing the land of them, they told her to find people who could become her family. She kept wailing and said she wanted to be alone. Before they left she gave them gold as a reward."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Fujibayashi Naoe and Yasuke go to the shrine after finding a shinobi's note at Junisho Shrine, and find the injured Ukita Hideie there.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Itatehyōzu Shrine",
+      "refs": [
+        "Fujibayashi Naoe",
+        "Yasuke",
+        "Ukita Hideie",
+        "Junisho Shrine"
+      ]
+    },
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Ukita Naoie reveals himself as a member of the Shinbakufu planning a new attack on Himeji Castle, and sends his shinobi against Naoe and Yasuke.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Itatehyōzu Shrine",
+      "refs": [
+        "Ukita Naoie",
+        "Shinbakufu",
+        "Himeji Castle"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Himeji",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Harima",
+      "kind": "located-in",
+      "label": "province"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "setting",
+      "note": "Naoe and Yasuke find Ukita Hideie here and meet his father, and later help an orphan girl."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Itatehyōzu Shrine",
+      "url": "https://assassinscreed.fandom.com/wiki/Itatehy%C5%8Dzu_Shrine",
+      "site": "acwiki"
+    }
+  ]
+}

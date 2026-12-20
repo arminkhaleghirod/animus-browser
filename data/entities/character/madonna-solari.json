@@ -1,0 +1,184 @@
+{
+  "id": "madonna-solari",
+  "type": "character",
+  "wiki_title": "Madonna Solari",
+  "name": "Madonna Solari",
+  "aliases": [],
+  "tagline": "Madame of the Rosa in Fiore brothel in Rome and sister of Santino Solari",
+  "summary": "Madonna Solari ran the Rosa in Fiore, a popular brothel in Rome, and was the sister of Santino Solari. Her courtesans worked as informants for the Assassins during the war against the House of Borgia.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1497,
+    "end": 1500,
+    "label": "Borgia Rome"
+  },
+  "facts": {
+    "died": {
+      "year": 1500,
+      "label": "1500",
+      "place": "Rome",
+      "cause": "throat cut by slave traders"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Italian",
+    "occupations": [
+      "madame",
+      "brothel owner",
+      "procurer"
+    ],
+    "affiliations": [
+      {
+        "group": "Courtesans",
+        "role": "Madame of the Rosa in Fiore"
+      },
+      {
+        "group": "Assassins",
+        "role": "ally"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Brotherhood"
+  },
+  "sections": [
+    {
+      "heading": "Madame of the Rosa in Fiore",
+      "body": "Madonna Solari owned the Rosa in Fiore, a popular [[brothel]] in [[Rome]], and urged her [[Courtesan|courtesans]] to do \"whatever necessary\" to win patrons: in Fiora's account, the girls were pushed to mingle and seduce. The house itself was in poor repair, and [[Fiora Cavazza]] described its dirt and smells as hidden by shadow and strong imported scents. Solari sent away any girl who showed signs of disease, though with clients arriving from many foreign lands she could not keep it out.\n\nAt one point she and her brother [[Santino Solari]] tried their hand at the slave trade. [[Cesare Borgia]] took offense at the intrusion into a business where they were unwelcome, and they bought their lives by letting him take one of their courtesans. He chose Fiora Cavazza.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ]
+    },
+    {
+      "heading": "Help to the Assassins",
+      "body": "For a time Solari helped the [[Assassins]] in their war against the [[House of Borgia|Borgia]]. ||@Assassin's Creed: Brotherhood: She grew lazy, preferred parties to the cause, and began taking bribes from Templar priests and clergymen in return for information about the Assassins.|| In 1500 [[Niccolò Machiavelli]] told [[Ezio Auditore da Firenze]] that the Assassins already had girls working in a brothel frequented by cardinals and other important Romans, but that the Madame there would rather attend parties than further the cause.\n\n||@Assassin's Creed: Brotherhood: In 1500 [[Cento Occhi]] slave traders, acting on [[Cesare Borgia]]'s order, captured her and offered to release her for 2,500 [[florin]]s. Ezio collected the money and went to the traders' [[ship]], but they cut her throat regardless. When he brought the news back, his sister [[Claudia Auditore da Firenze|Claudia]] and their mother [[Maria Auditore da Firenze|Maria]] took over the Rosa in Fiore.||",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood (novel)",
+        "Assassin's Creed: Recollection"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1497,
+      "label": "1497",
+      "text": "Fiora Cavazza describes Madonna Solari's brothel and her orders to the courtesans.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Fiora Cavazza"
+      ]
+    },
+    {
+      "year": 1500,
+      "label": "1500",
+      "text": "||Cento Occhi slave traders capture Madonna Solari on Cesare Borgia's order and demand 2,500 florins. They kill her anyway, and Claudia and Maria Auditore take over the Rosa in Fiore.||",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Cesare Borgia",
+        "Cento Occhi",
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Santino Solari",
+      "kind": "sibling-of",
+      "label": "brother"
+    },
+    {
+      "to": "Rosa in Fiore",
+      "kind": "owner-of",
+      "label": "brothel she ran"
+    },
+    {
+      "to": "Fiora Cavazza",
+      "kind": "served-by",
+      "label": "courtesan",
+      "note": "Fiora worked for her until Cesare Borgia took Fiora as his own."
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "enemy-of",
+      "label": "Borgia leader",
+      "note": "He punished the Solari siblings for trying to enter the slave trade."
+    },
+    {
+      "to": "Assassins",
+      "kind": "ally-of",
+      "label": "Assassins",
+      "note": "She aided them against the Borgia for a time, then took bribes from Templar clergy."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "Assassin"
+    },
+    {
+      "to": "Cento Occhi",
+      "kind": "killed-by",
+      "label": "killers",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Claudia Auditore da Firenze",
+      "kind": "predecessor-of",
+      "label": "successor as owner of Rosa in Fiore",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Rome",
+      "kind": "lived-in",
+      "label": "Rome"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "supporting",
+      "note": "Appears in the Rome chapter on Fiora Cavazza."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "supporting",
+      "note": "Madame of the Rosa in Fiore, named to Ezio in Roman Underground."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Her character model was randomly generated, like her brother's, though she is always shown as a courtesan.",
+      "kind": "development"
+    },
+    {
+      "text": "Solari is a family name from the Latin solarium, \"a place in the sun\". Madonna is an Italian honorific meaning \"my lady\".",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Madonna Solari",
+      "url": "https://assassinscreed.fandom.com/wiki/Madonna_Solari",
+      "site": "acwiki"
+    }
+  ]
+}

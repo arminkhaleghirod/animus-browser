@@ -1,0 +1,218 @@
+{
+  "id": "olympic-games",
+  "type": "concept",
+  "wiki_title": "Olympic Games",
+  "name": "Olympic Games",
+  "tagline": "The sacred athletic festival of Zeus at Olympia, and the contest Kassandra enters for Sparta",
+  "summary": "The Olympic Games of ancient Greece were sporting contests held for Zeus at the Sanctuary of Olympia in Elis. Athletes came from poleis across the Greek world, and a sacred truce held even while the Peloponnesian War was under way. *Assassin's Creed: Odyssey* sets a Spartan side story at the Games of 428 BCE.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -776,
+    "end": 1896,
+    "label": "776 BCE to the modern revival in 1896"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The festival at Olympia",
+      "body": "The Games were held in honour of Zeus within the [[Sanctuary of Olympia]] in [[Elis]], on the [[Peloponnese]]. They began as a festival. Later additions were a footrace, a javelin contest, [[Pankration|wrestling matches]] and [[chariot]] racing. Contestants came from the ''[[Polis|poleis]]'' of the whole Greek world, and because the Games were sacred, an [[Olympic Truce|truce]] was enforced during the [[Peloponnesian War]], with harsh punishment for anyone who broke it.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "heading": "Early champions",
+      "body": "The first recorded Games took place in 776 BCE and introduced the stadion race, won by [[Koroibos of Elis|Koroibos]], a baker from Elis. At the 54th Games, in 564 BCE, [[Arrachion]], already a pankration winner in 572 BCE and 568 BCE, ||died when his opponent strangled him in a way the rules forbade, and was declared winner of the 564 BCE contest after his death.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "heading": "Kassandra at the Games of 428 BCE",
+      "body": "During the Peloponnesian War, [[Sparta]] sent its prospective pankration champion [[Testikles]] to the 428 BCE Games. The Spartan ''[[Mercenary|misthios]]'' [[Kassandra]] and her shipmate [[Barnabas]] escorted him to Elis. Testikles could not compete, so Kassandra became Sparta's contender. ||@Assassin's Creed: Odyssey: She beat [[Orion (Olympian)|Orion]], [[Erastos (Olympian)|Erastos]] and the reigning champion [[Dorieus]] of [[Rhodes]], and took the wreath home to Sparta.||\n\n||@Assassin's Creed: Odyssey (novel): In the novelization, [[Alkibiades]] beats Kassandra in the stadium race.||",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ]
+    },
+    {
+      "heading": "Decline and revival",
+      "body": "The Games continued until the 4th century CE, when the city declined and was abandoned. English antiquarian Richard Chandler rediscovered the site of Olympia in 1766, and the first excavation followed in 1829. Its reports inspired Baron [[Pierre de Coubertin]] to revive the Games, in the hope of encouraging competitiveness and team spirit among nations. The first modern Olympic Games were held in [[Athens]] in 1896.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -776,
+      "label": "776 BCE",
+      "text": "First recorded Olympic Games. The stadion race is introduced and Koroibos of Elis, a baker, wins it.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Elis",
+      "refs": [
+        "Koroibos of Elis"
+      ]
+    },
+    {
+      "year": -572,
+      "label": "572 BCE",
+      "text": "Arrachion wins the pankration.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Elis",
+      "refs": [
+        "Arrachion"
+      ]
+    },
+    {
+      "year": -568,
+      "label": "568 BCE",
+      "text": "Arrachion wins the pankration a second time.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Elis",
+      "refs": [
+        "Arrachion"
+      ]
+    },
+    {
+      "year": -564,
+      "label": "564 BCE",
+      "text": "At the 54th Games Arrachion dies from an illegal strangle hold by his opponent and is proclaimed winner after his death.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Elis",
+      "refs": [
+        "Arrachion"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": -428,
+      "label": "428 BCE",
+      "text": "Kassandra enters the pankration in place of Testikles and wins the Olympic wreath for Sparta.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sanctuary of Olympia",
+      "refs": [
+        "Kassandra",
+        "Testikles",
+        "Barnabas",
+        "Dorieus"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": 1766,
+      "label": "1766",
+      "text": "Richard Chandler rediscovers the site of Olympia.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Elis"
+    },
+    {
+      "year": 1829,
+      "label": "1829",
+      "text": "First excavation of Olympia.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Elis"
+    },
+    {
+      "year": 1896,
+      "label": "1896",
+      "text": "First modern Olympic Games, held in Athens.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Pierre de Coubertin"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sanctuary of Olympia",
+      "kind": "occurred-at",
+      "label": "venue",
+      "note": "The Games were held within the sanctuary."
+    },
+    {
+      "to": "Elis",
+      "kind": "occurred-at",
+      "label": "host region",
+      "note": "The sanctuary lies in Elis on the Peloponnese."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Kassandra competes in the pankration of 428 BCE for Sparta."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "supporting",
+      "note": "||Alkibiades beats Kassandra in the stadium.||"
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "supporting",
+      "note": "The Elis tour covers the Olympic heritage and the modern revival."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In the year Kassandra competes, Dorieus historically won the pankration, and Sparta took a wreath in the four-horse chariot race.",
+      "kind": "history"
+    },
+    {
+      "text": "||@Assassin's Creed: Odyssey (novel): In the novelization the stadium race goes to Alkibiades||, but history gives that wreath to Symmachos of Messene. Alkibiades was an Olympic champion in chariot racing at the Games of 416 BCE.",
+      "kind": "history"
+    },
+    {
+      "text": "Women did not compete at the ancient Games before Cynisca of Sparta won in 396 BCE. The game's loading menus acknowledge this, but play ignores it if Kassandra is the chosen protagonist. The side mission Kallipateira does address the rule that married women could not watch unless a male relative was competing. Women had their own related festival, the Heraia, held for the goddess Hera.",
+      "kind": "history"
+    },
+    {
+      "text": "Statues of athletes stand across Odyssey, especially near gymnasiums. The discus thrower seems to be based on the Townley Discobolus, a Roman marble copy of a 5th century BCE Greek original. The statue of two pankratiasts seems to be based on a Roman copy of a lost 3rd century BCE original, so its presence is anachronistic.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Olympic Games",
+      "url": "https://assassinscreed.fandom.com/wiki/Olympic_Games",
+      "site": "acwiki"
+    },
+    {
+      "title": "Ancient Olympic Games",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games",
+      "site": "wikipedia"
+    }
+  ]
+}

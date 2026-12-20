@@ -1,0 +1,146 @@
+{
+  "id": "harkhuf",
+  "type": "character",
+  "wiki_title": "Harkhuf",
+  "name": "Harkhuf",
+  "aliases": [],
+  "tagline": "Brewer of Sais who informed for Apollodorus",
+  "summary": "Harkhuf was an Egyptian brewer from Sais and one of Apollodorus' informants under Ptolemy XIII. Apollodorus sent the Medjay Bayek to help him look into the town's tax-collecting governor and the Scarab said to stand behind him.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "brewer",
+      "informant"
+    ],
+    "affiliations": [
+      {
+        "group": "Apollodorus' informants",
+        "role": "informant"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "Informant in Sais",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Harkhuf was a brewer in [[Sais]], an [[Egypt]]ian town under [[Ptolemy XIII]]. Its governor, [[Sefetu]], called the Firebrand, taxed the villagers heavily and abused them until many fled. Harkhuf worked with the smuggler [[Jeska]], who brought the refugees to her own village for safety.\n\nHe also reported to [[Apollodorus]], who suspected that a driving force called the Scarab stood behind Sefetu and asked Harkhuf to look into it. Apollodorus sent the [[Medjay]] [[Bayek]] of [[Siwa]] to assist him. Harkhuf pointed Bayek to [[Kawab]], whose grandfather [[Ghupa]] had tried to learn who the Scarab was and had been beaten almost to death and had his tongue cut out.\n\nHarkhuf also sent Bayek to find [[Amosis]], a fish merchant and friend of Jeska. Jeska had been taken and was thought to have been killed by Sefetu, and Amosis knew where she was and helped Bayek reach her."
+    },
+    {
+      "heading": "Jeska's return",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Jeska later came back to Sais to meet Harkhuf and plan how to deal with Sefetu. ||She was too late: Sefetu had captured Harkhuf, taken him to [[Fort Nikiou]] and locked him in a cellar. Bayek went to the fort, killed Sefetu and led Harkhuf out to safety.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "circa": true,
+      "label": "Before 48 BCE",
+      "text": "Sefetu governs Sais harshly; Harkhuf works with Jeska to shelter refugees and becomes an informant for Apollodorus.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Sais",
+      "refs": [
+        "Sefetu",
+        "Jeska",
+        "Apollodorus"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Apollodorus sends Bayek to help Harkhuf investigate; Harkhuf sends him to Kawab and to Amosis.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Sais",
+      "refs": [
+        "Bayek",
+        "Kawab",
+        "Amosis"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "||Sefetu imprisons Harkhuf at Fort Nikiou. Bayek kills Sefetu and frees him.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Fort Nikiou",
+      "refs": [
+        "Sefetu",
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Apollodorus",
+      "kind": "served",
+      "label": "employer",
+      "note": "Harkhuf was one of his informants."
+    },
+    {
+      "to": "Bayek",
+      "kind": "ally-of",
+      "label": "investigator",
+      "note": "Apollodorus sent Bayek to assist Harkhuf's investigation."
+    },
+    {
+      "to": "Jeska",
+      "kind": "ally-of",
+      "label": "smuggler",
+      "note": "She sheltered the villagers who fled Sais."
+    },
+    {
+      "to": "Sefetu",
+      "kind": "enemy-of",
+      "label": "governor of Sais"
+    },
+    {
+      "to": "Bayek",
+      "kind": "rescued-by",
+      "label": "rescuer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Sais",
+      "kind": "lived-in",
+      "label": "home town"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Apollodorus' informant in Sais who points Bayek toward the Scarab."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Harkhuf",
+      "url": "https://assassinscreed.fandom.com/wiki/Harkhuf",
+      "site": "acwiki"
+    }
+  ]
+}

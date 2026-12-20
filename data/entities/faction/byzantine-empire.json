@@ -1,0 +1,322 @@
+{
+  "id": "byzantine-empire",
+  "type": "faction",
+  "wiki_title": "Byzantine Empire",
+  "name": "Byzantine Empire",
+  "aliases": [
+    "Eastern Roman Empire",
+    "Roman Empire",
+    "Romania"
+  ],
+  "tagline": "Greek-speaking eastern Roman Empire, hostile to the Assassins and later a Templar cause",
+  "summary": "The Byzantine Empire, which its own people called the Roman Empire, ruled from Constantinople until the Ottomans took the city in 1453. The Hidden Ones kept a bureau there, and the Order of the Ancients worked through its emperors. Decades after its fall, a group of Templars in the Ottoman Empire tried to restore it.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 330,
+    "end": 1512,
+    "label": "Constantinople from Constantine to the Templar remnant"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 330,
+      "label": "330 CE",
+      "place": "Constantinople"
+    },
+    "dissolved": {
+      "year": 1453,
+      "month": 5,
+      "day": 29,
+      "label": "29 May 1453",
+      "place": "Constantinople"
+    },
+    "headquarters": "Constantinople",
+    "leaders": [
+      {
+        "who": "Constantine I",
+        "from": 330
+      },
+      {
+        "who": "Basil I",
+        "from": 867
+      },
+      {
+        "who": "Constantine XI Palaiologos",
+        "to": 1453
+      }
+    ],
+    "creed": "Rule the Christian East from Constantinople as the continuation of the Roman Empire."
+  },
+  "sections": [
+    {
+      "heading": "The Hidden Ones in Constantinople",
+      "media": [
+        "Assassin's Creed Unity: Abstergo Entertainment – Employee Handbook",
+        "Assassin's Creed: The Golden City"
+      ],
+      "body": "The empire's foundations date to 330 CE, when [[Constantine I]] moved the Roman capital to [[Constantinople]]. A Hidden One was there to see the new capital rise and became a close associate of the emperor. Over the following centuries the Hidden Ones set up a bureau in the city, and by the late 9th century it was led by [[Basim Ibn Ishaq]] of the Alamut Brotherhood.\n\nIn 867 Basim and his apprentice [[Hytham]] looked into a conspiracy by the [[Order of the Ancients]], which had helped [[Basil I]] remove his co-emperor [[Michael III]] and rule alone. The Order then worked on Basil to murder his own son, [[Leo VI the Wise|Leo VI]], by convincing him that the boy was Michael's illegitimate child. Hytham joined the [[Varangian]] guard to watch over Leo, and the two Hidden Ones allied with the Viking [[Thyra]], who led the guard, and with Leo's bodyguard [[Justin]]. ||@Assassin's Creed: The Golden City: After more failed attempts on Leo, the Hidden Ones staged a trap at a chariot race in the [[Hippodrome of Constantinople|Hippodrome]]. They cornered and killed the Order's agents in an alley and rescued Leo, which ended Basil's alliance with the Order||. Leo and his mother, Empress [[Eudocia Ingerina]], thanked them in person before they left the city."
+    },
+    {
+      "heading": "Hunted Assassins and the fall",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "By the 13th century the Assassins had no influence in the empire. In 1204 [[Altaïr Ibn-La'Ahad]] tried to found a guild in Constantinople, but the chaos of the [[Fourth Crusade]] left him no recruits. A guild was later founded by the Italian traders and Assassins [[Niccolò Polo|Niccolò]] and [[Maffeo Polo]], who also hid the five [[Masyaf Key]]s Altaïr had given them. Under the last emperor, [[Constantine XI Palaiologos]], Assassins across the empire were hunted and executed. The Ottomans took Constantinople on 29 May 1453 and the empire ended, after which the Assassins won a lasting peace with the [[Ottoman Empire]] and were allowed to work within its borders."
+    },
+    {
+      "heading": "The Byzantine Templars",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "body": "As the Templars lost ground to the Assassins in Italy in the early 16th century, a Byzantine branch took shape in the Ottoman Empire. It drew on Greeks and other Christians who wanted the empire restored and the Ottomans destroyed. Its head was [[Manuel Palaiologos]], the last heir of Constantine XI and the Byzantine emperor in law, and its main base was [[Derinkuyu]] in Cappadocia, long a refuge for Byzantines. Its aim was to retake Constantinople and eventually put East and West under one rule. For years it stayed quiet.\n\nAfter the earthquake of 1509 opened the chamber of a [[Masyaf Key]] under [[Topkapı Palace]], the Templars grew bolder and began hunting the other keys. Manuel had by then been replaced as leader by the Ottoman prince [[Ahmet]], and was left in charge of the Masyaf expedition and the Topkapı key. By May 1511 Byzantine soldiers held every Assassin den in Constantinople except those in Galata and near the Grand Bazaar. Shortly after [[Ezio Auditore da Firenze]] reached the city they attacked both.\n\n||@Assassin's Creed: Revelations: The Templars were routed at Galata and held the Bazaar den only briefly. Ezio killed the Byzantine captain [[Leandros]] and his men at Masyaf, beat the Templars to the two keys in the [[Forum of the Ox]] and the [[Yerebatan Cistern]], and over eleven months retook every den. He killed the Turkmen Templar [[Shahkulu]] and then Manuel in Cappadocia in 1512, and took the last key. The Byzantine Templars were all but wiped out, and Ahmet cared only about Altaïr's library||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 330,
+      "label": "330 CE",
+      "text": "Constantine I moves the Roman capital to Constantinople; a Hidden One is there to witness it.",
+      "media": [
+        "Assassin's Creed Unity: Abstergo Entertainment – Employee Handbook"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Constantine I"
+      ]
+    },
+    {
+      "year": 867,
+      "label": "867",
+      "text": "Basim and Hytham investigate the Order of the Ancients' plot around Basil I and Leo VI.",
+      "media": [
+        "Assassin's Creed: The Golden City"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Hytham",
+        "Basil I",
+        "Leo VI the Wise"
+      ]
+    },
+    {
+      "year": 1204,
+      "label": "1204",
+      "text": "Altaïr tries to found an Assassin guild in Constantinople during the Fourth Crusade and fails to recruit anyone.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Fourth Crusade"
+      ]
+    },
+    {
+      "year": 1453,
+      "month": 5,
+      "day": 29,
+      "label": "29 May 1453",
+      "text": "The Ottomans conquer Constantinople and the Byzantine Empire ends.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Fall of Constantinople",
+        "Constantine XI Palaiologos"
+      ]
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "An earthquake opens the chamber of a Masyaf Key under Topkapı Palace, and the Templars find it.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Little Judgment Day",
+        "Topkapı Palace",
+        "Masyaf Key"
+      ]
+    },
+    {
+      "year": 1511,
+      "month": 5,
+      "label": "May 1511",
+      "text": "Byzantine soldiers hold every Assassin den in Constantinople except those in Galata and near the Grand Bazaar.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Assassin Den"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Manuel Palaiologos is killed in Cappadocia, and the Byzantine Templars are all but destroyed.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Cappadocia",
+      "refs": [
+        "Manuel Palaiologos",
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Constantinople",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Constantine I",
+      "kind": "commanded-by",
+      "label": "founder of Constantinople",
+      "note": "Moved the capital there in 330."
+    },
+    {
+      "to": "Basil I",
+      "kind": "commanded-by",
+      "label": "emperor",
+      "note": "Worked with the Order of the Ancients from 867."
+    },
+    {
+      "to": "Constantine XI Palaiologos",
+      "kind": "commanded-by",
+      "label": "last emperor",
+      "note": "Hunted the Assassins until the city fell."
+    },
+    {
+      "to": "Manuel Palaiologos",
+      "kind": "commanded-by",
+      "label": "de jure emperor and Byzantine Templar leader",
+      "note": "Led the Byzantine Templars until Ahmet replaced him."
+    },
+    {
+      "to": "Byzantine Rite of the Templar Order",
+      "kind": "ally-of",
+      "label": "Byzantine Templars",
+      "note": "Fought to restore the empire."
+    },
+    {
+      "to": "Templars",
+      "kind": "ally-of",
+      "label": "Templar Order",
+      "note": "Its Byzantine Rite took up the empire's cause."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "ally-of",
+      "label": "Templar predecessor",
+      "note": "Worked through Basil I in 867."
+    },
+    {
+      "to": "Assassins",
+      "kind": "enemy-of",
+      "label": "Hidden Ones and Assassins",
+      "note": "Hunted them, most openly under Constantine XI."
+    },
+    {
+      "to": "Ottoman Empire",
+      "kind": "enemy-of",
+      "label": "conqueror",
+      "note": "Took Constantinople in 1453."
+    },
+    {
+      "to": "Ottoman Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "Ottoman Assassins",
+      "note": "Byzantine Templars seized their dens in 1511."
+    },
+    {
+      "to": "Leandros",
+      "kind": "served-by",
+      "label": "Templar captain at Masyaf"
+    },
+    {
+      "to": "Ahmet",
+      "kind": "served-by",
+      "label": "Ottoman prince and Templar leader",
+      "note": "Replaced Manuel as the Byzantine Templars' leader."
+    },
+    {
+      "to": "Fall of Constantinople",
+      "kind": "participated-in",
+      "label": "conquest of 1453"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "minor",
+      "note": "Altaïr's attempt to found a guild in Constantinople."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "antagonist",
+      "note": "The Byzantine Templars in Constantinople and Cappadocia."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Song of Glory",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Silk Road",
+      "role": "minor"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Golden City",
+      "role": "major",
+      "note": "Basim and Hytham protect Leo VI."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    },
+    {
+      "media": "Valley of Memory",
+      "role": "mentioned",
+      "note": "Referred to as Rum."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The name Byzantine is anachronistic in Revelations. Historians coined it later to tell the eastern empire from ancient Rome, and its people called themselves Romans, Greeks or Hellenes.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Byzantine Empire",
+      "url": "https://assassinscreed.fandom.com/wiki/Byzantine_Empire",
+      "site": "acwiki"
+    }
+  ]
+}

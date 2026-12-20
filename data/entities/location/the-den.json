@@ -1,0 +1,131 @@
+{
+  "id": "the-den",
+  "type": "location",
+  "wiki_title": "The Den",
+  "name": "The Den",
+  "aliases": [],
+  "tagline": "Hideout beneath the Great Library of Alexandria",
+  "summary": "The Den was a hideout under the Great Library in Alexandria, Egypt. It passed from Apollodorus to Aya and later became a base of the Hidden Ones.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -47,
+    "label": "Ptolemaic Alexandria, 48 to 47 BCE"
+  },
+  "facts": {
+    "kind": "hideout",
+    "parent": "Alexandria",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "Aya's refuge",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The Den lay beneath the [[Library of Alexandria|Great Library]] in [[Alexandria]]. It first belonged to [[Apollodorus]], who was loyal to [[Cleopatra]]. In 48 BCE he handed it to [[Amunet|Aya]]. [[Gennadios]], the city's [[Phylakitai]], was after her for ||@Assassin's Creed: Origins: the murders of [[Actaeon]] and [[Ktesos]]||. She sheltered there until ||@Assassin's Creed: Origins: her husband [[Bayek]] killed Gennadios||, which let her move freely in the city again."
+    },
+    {
+      "heading": "A base for the Hidden Ones",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "A year later, ||@Assassin's Creed: Origins: the [[Order of the Ancients]] manipulated [[Gaius Julius Caesar]] into sparing [[Lucius Septimius]], and Cleopatra released Aya and Bayek from her service. They founded the Hidden Ones and made the Den their temporary base.|| While Bayek hunted [[Flavius Metellus]], Aya planned a journey to [[Rome]] to deal with Septimius. She recruited the senators [[Marcus Junius Brutus]] and [[Gaius Cassius Longinus]], and the three prepared in the Den before leaving.\n\nBayek came back ||@Assassin's Creed: Origins: after killing Flavius|| with an [[Apple of Eden 2|Apple of Eden]] and locked it in a chest in the hideout to keep its powers from the world. At some point before the 9th century CE the Apple was moved from the Den to [[Jerusalem]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Aya takes refuge in the Den, given to her by Apollodorus while Gennadios hunts her.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Amunet",
+        "Apollodorus",
+        "Gennadios"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "The Hidden Ones use the Den as a temporary base, and Aya prepares there for her journey to Rome with Brutus and Cassius.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Amunet",
+        "Bayek",
+        "Marcus Junius Brutus",
+        "Gaius Cassius Longinus"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Bayek stores an Apple of Eden in a chest in the Den.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Bayek",
+        "Apple of Eden 2"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Alexandria",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Apollodorus",
+      "kind": "owned-by",
+      "label": "original owner",
+      "note": "He gave the hideout to Aya in 48 BCE."
+    },
+    {
+      "to": "Amunet",
+      "kind": "owned-by",
+      "label": "Aya",
+      "note": "She took refuge there and later used it as a base."
+    },
+    {
+      "to": "Assassins",
+      "kind": "owned-by",
+      "label": "Hidden Ones",
+      "note": "The Hidden Ones used it as their temporary base of operations.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Aya hides there, and Bayek later stores an Apple of Eden in it."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned",
+      "note": "A note on Basim's travels records the Apple being moved from the Den to Jerusalem."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "The Den",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Den",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 101,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-netflix-series",
+      "title": "Assassin's Creed (Netflix series)",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-netflix-series.wiki",
+      "source_chars": 21799,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-netflix-series.json",
+      "appears_in": []
+    }
+  ]
+}

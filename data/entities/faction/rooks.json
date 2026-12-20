@@ -1,0 +1,289 @@
+{
+  "id": "rooks",
+  "type": "faction",
+  "wiki_title": "Rooks",
+  "name": "Rooks",
+  "aliases": [],
+  "tagline": "Gang founded by Jacob Frye in 1868 to break the Templar-run Blighters in Victorian London",
+  "summary": "The Rooks were a London gang founded in February 1868 by the Assassin Jacob Frye. Built from the Clinkers of Whitechapel, they fought the Templar-run Blighters borough by borough and worked as the foot soldiers of the British Brotherhood of Assassins. They were not Assassins themselves. They appear in *Assassin's Creed: Syndicate* and its Jack the Ripper expansion.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1868,
+    "end": 1916,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "gang",
+    "founded": {
+      "year": 1868,
+      "month": 2,
+      "label": "February 1868",
+      "place": "London"
+    },
+    "headquarters": "Train Hideout",
+    "leaders": [
+      {
+        "who": "Jacob Frye",
+        "from": 1868
+      }
+    ],
+    "creed": "To drive the Templar-run Blighters out of London's criminal underworld."
+  },
+  "sections": [
+    {
+      "heading": "Founding in Whitechapel",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "By February 1868 the [[Blighters]], a crime syndicate run by the British [[Templars]], had a monopoly on crime across [[London]] under [[Grand Master of the Templar Order|Grand Master]] [[Crawford Starrick]]. The [[Clinkers]] of [[Whitechapel]] were one of the last gangs still outside their control.\n\nThat month the Assassin twins [[Jacob Frye|Jacob]] and [[Evie Frye]] arrived in London to start a campaign against the Templars. Jacob wanted a gang of his own and meant to call it the Rooks. Evie was dismissive of the idea, but he went ahead and reorganized the Clinkers as the first Rooks, who welcomed his promise of a new way to fight the Blighters. The twins also built ties with Sergeant [[Frederick Abberline]] of the [[Metropolitan Police Service]] and with the street urchin [[Clara O'Dea]].\n\nThe first open attack on the Blighters was ||@Assassin's Creed: Syndicate: the killing of their Whitechapel boss, [[Rexford Kaylock]]||. They then took over the [[Train Hideout]], which [[Agnes MacBean]] ran, as their mobile base."
+    },
+    {
+      "heading": "The war on the Blighters",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The Rooks fought the Blighters for influence and territory. They overran Blighter strongholds, hunted down members, freed child laborers from Blighter-run factories and finally fought [[gang war]]s. Each time a Blighter leader fell in a borough, the Rooks took in recruits from the rival gang. ||@Assassin's Creed: Syndicate: Before the end of 1868 they controlled every borough, and the Blighters were all but wiped out.||\n\nFor the [[British Brotherhood of Assassins]] they were the nearest thing to rank-and-file soldiers in London. Besides fighting the Blighters, they assassinated Templar agents and caught wanted criminals for the Metropolitan Police. They were not Assassins, and many of them had begun as Blighters and defected after each Assassin victory. ||@Assassin's Creed: Syndicate: They had an instrumental part in the collapse of Starrick's [[British Rite of the Templar Order|British Rite]].||\n\nTheir emblem is a rook gripping a knight chess piece marked with a [[Templar insignia|Templar cross]]. Under the Fryes the Rooks dressed mostly in green."
+    },
+    {
+      "heading": "Whitechapel, 1888",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)",
+      "body": "In 1888 a former [[Assassin apprentice]], soon to be known as [[Jack the Ripper]], took control of the Rooks from Jacob and made Whitechapel the center of his operations. He trained them in combat techniques that would let them challenge the Assassins still in the city.\n\nOn his orders the Rooks guarded the [[brothel]]s of Lady [[Olwyn Owers]], reopened [[fight club]]s, trafficked opium and stole antiquities from the colonies. They also enforced the [[Whitechapel murders|Autumn of Terror]] across London. Several Rooks became his [[Jack's lieutenants|lieutenants]] and served him willingly. Under Jack they wore black.\n\nAfter Jack was killed by Evie, the Rooks were reformed and went on working with the British Brotherhood."
+    },
+    {
+      "heading": "Later years",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In the early twentieth century the Rooks still worked the area around [[Tower Bridge]] in [[Southwark]]. [[Lydia Frye]] was involved with them there, and may have led them. The faction is recorded as active until at least the period of [[World War I]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1868,
+      "month": 2,
+      "label": "February 1868",
+      "text": "Jacob Frye proposes the Rooks and reorganizes the Clinkers of Whitechapel as their first members.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Whitechapel",
+      "refs": [
+        "Jacob Frye",
+        "Clinkers"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "The Rooks kill the Blighters' Whitechapel boss Rexford Kaylock and take over his train hideout as their base.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Whitechapel",
+      "refs": [
+        "Rexford Kaylock",
+        "Train Hideout",
+        "Agnes MacBean"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Before the year ends the Rooks control all of London's boroughs and have nearly destroyed the Blighters.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Blighters"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1888,
+      "label": "1888",
+      "text": "Jack the Ripper takes command of the Rooks from Jacob Frye and runs them from Whitechapel during the Autumn of Terror.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "Whitechapel",
+      "refs": [
+        "Jack the Ripper",
+        "Jacob Frye",
+        "Whitechapel murders"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    },
+    {
+      "year": 1916,
+      "circa": true,
+      "label": "World War I era",
+      "text": "The Rooks still operate around Tower Bridge in Southwark, and Lydia Frye is involved with them.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Southwark",
+      "refs": [
+        "Lydia Frye",
+        "Tower Bridge"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Jacob Frye",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "He conceived the gang in February 1868."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "created-by",
+      "label": "co-founder",
+      "note": "She doubted the plan at first."
+    },
+    {
+      "to": "Clinkers",
+      "kind": "successor-of",
+      "label": "predecessor gang",
+      "note": "Jacob reorganized the Clinkers as the first Rooks."
+    },
+    {
+      "to": "Blighters",
+      "kind": "enemy-of",
+      "label": "Templar-run gang",
+      "note": "The Rooks were founded to break the Blighters."
+    },
+    {
+      "to": "Crawford Starrick",
+      "kind": "enemy-of",
+      "label": "Grand Master of the British Templars",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate",
+      "note": "The Rooks had an instrumental part in the fall of his British Rite."
+    },
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "enemy-of",
+      "label": "British Templars",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Assassin allies",
+      "note": "The Rooks were its nearest equivalent to rank-and-file soldiers."
+    },
+    {
+      "to": "Metropolitan Police Service",
+      "kind": "ally-of",
+      "label": "police",
+      "note": "The Rooks apprehended wanted criminals for it."
+    },
+    {
+      "to": "Frederick Abberline",
+      "kind": "ally-of",
+      "label": "police sergeant",
+      "note": "The twins built relations with him early on."
+    },
+    {
+      "to": "Clara O'Dea",
+      "kind": "ally-of",
+      "label": "street urchin",
+      "note": "The twins built relations with her early on."
+    },
+    {
+      "to": "Rexford Kaylock",
+      "kind": "killed",
+      "label": "Blighter boss of Whitechapel",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate",
+      "note": "His death opened the Rooks' first attack on the Blighters."
+    },
+    {
+      "to": "Jack the Ripper",
+      "kind": "commanded-by",
+      "label": "usurping leader",
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)",
+      "note": "He took command of the Rooks from Jacob in 1888."
+    },
+    {
+      "to": "Jack the Ripper",
+      "kind": "served",
+      "label": "Mr. Jack",
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)",
+      "note": "Some Rooks became his lieutenants and served him willingly."
+    },
+    {
+      "to": "Olwyn Owers",
+      "kind": "served",
+      "label": "brothel owner",
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)",
+      "note": "Under Jack the Rooks guarded her brothels."
+    },
+    {
+      "to": "Lydia Frye",
+      "kind": "ally-of",
+      "label": "Frye descendant",
+      "note": "She was involved with the Rooks around Tower Bridge in the early twentieth century."
+    },
+    {
+      "to": "London",
+      "kind": "based-in",
+      "label": "city of operation"
+    },
+    {
+      "to": "Train Hideout",
+      "kind": "based-in",
+      "label": "mobile base",
+      "note": "Taken over from the Blighters in 1868."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "major",
+      "note": "Jacob Frye's gang takes the boroughs of London from the Blighters."
+    },
+    {
+      "media": "Jack the Ripper (DLC)",
+      "role": "major",
+      "note": "The Rooks during the Autumn of Terror in 1888."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The faction's name follows the bird naming theme of the Assassins: a rook is a member of the crow family.",
+      "kind": "development"
+    },
+    {
+      "text": "The emblem of a rook gripping a Templar-marked knight is likely meant as a visual 'Rook takes Knight', since the rook is also a chess piece.",
+      "kind": "development",
+      "certainty": "inferred"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rooks",
+      "url": "https://assassinscreed.fandom.com/wiki/Rooks",
+      "site": "acwiki"
+    }
+  ]
+}

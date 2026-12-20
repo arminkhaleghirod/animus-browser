@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 21,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "teodora-contanto",
+      "title": "Teodora Contanto",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/te/teodora-contanto.wiki",
+      "source_chars": 10104,
+      "wikipedia": null,
+      "output": "data/entities/character/teodora-contanto.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Venetian courtesan leader and Italian Assassin"
+        }
+      ]
+    },
+    {
+      "id": "guthrum",
+      "title": "Guthrum",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gu/guthrum.wiki",
+      "source_chars": 9998,
+      "wikipedia": null,
+      "output": "data/entities/character/guthrum.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "antagonist",
+          "note": "Danish king of East Anglia who opposes Eivor's settlement."
+        }
+      ]
+    },
+    {
+      "id": "duarte-de-melo",
+      "title": "Duarte de Melo",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/du/duarte-de-melo.wiki",
+      "source_chars": 9887,
+      "wikipedia": null,
+      "output": "data/entities/character/duarte-de-melo.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "antagonist",
+          "note": "Portuguese Templar slaver, Nuno Caro's partner in Japan."
+        }
+      ]
+    }
+  ]
+}

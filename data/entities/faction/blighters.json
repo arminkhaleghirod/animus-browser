@@ -1,0 +1,391 @@
+{
+  "id": "blighters",
+  "type": "faction",
+  "wiki_title": "Blighters",
+  "name": "Blighters",
+  "aliases": [],
+  "tagline": "Templar-run London gang that ruled Victorian crime and child labour",
+  "summary": "The Blighters were a criminal syndicate in mid-19th-century London, built by the gangster Maxwell Roth for the British Rite's Grand Master, Crawford Starrick. By 1868 they controlled almost every industry and borough in the city through coercion and child labour. That year the Assassin twins Evie and Jacob Frye set out to take London from them.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1850,
+    "end": 1872,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "gang",
+    "headquarters": "Alhambra Music Hall",
+    "parent": "British Rite of the Templar Order",
+    "leaders": [
+      {
+        "who": "Maxwell Roth"
+      },
+      {
+        "who": "Crawford Starrick"
+      }
+    ],
+    "creed": "Hold London's underworld, and through it the city's industries, for the British Rite."
+  },
+  "sections": [
+    {
+      "heading": "A syndicate built for the Templars",
+      "body": "In the mid-19th century [[London]] was plagued by violent crime in its poorest districts, and rival gangs fought for dominance. The [[Templars|Templar]] Grand Master of the British Rite, [[Crawford Starrick]], saw that gangs could be a base of power. He paid the criminal [[Maxwell Roth]] a very large sum to build a syndicate, and Roth trained seven hand-picked Templars to lead its divisions. It took a decade to grow into a force that mattered. The Blighters started in [[Devil's Acre]], the worst slum in [[Westminster]], and spread until they covered the city.\n\nPeople had hoped a single criminal monopoly would end the gang wars. It brought more terror. The Blighters extorted businesses, ran factories staffed by children who were barely paid and forbidden to go home, and murdered those who opposed them. By 1868 they and the [[British Rite of the Templar Order|British Rite]] controlled virtually every industry and class in London, as well as every borough and petty gang, reaching well beyond the poor. The [[Metropolitan Police Service]] was hard-pressed to resist them. The [[Assassin Council]] of the British Brotherhood had left the city, and only [[Jayadeep Mir|Henry Green]] stayed on to run the Assassin bureau.\n\nThough not professional soldiers, they were the nearest thing the British Rite had to a fighting force in the city. Ordinary fighters were soldiers, and heavier thugs were brutes. Watchers were snipers on rooftops, and enforcers carried flash bombs. Lookouts, who were unarmed, ran for help at the first sign of trouble. Protectors wore heavy coats with the [[Templar insignia]] and carried cane-swords, and they were the only rank that troubled Assassins. Each of seven boroughs had a leader: [[Rexford Kaylock]] in [[Whitechapel]], [[Cletus Strain]] in [[Lambeth]], [[Edith Swinebourne]] on the [[River Thames|Thames]], [[Octavia Plumb]] in [[Southwark]], [[Bloody Nora]] in the [[City of London]], [[Victor Lynch]] on [[The Strand]] and [[Lilla Graves]] in Westminster.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "heading": "The Rooks take London",
+      "body": "In 1868 the Assassin twins [[Evie Frye|Evie]] and [[Jacob Frye]] arrived in London and took over the [[Clinkers]], a small gang that was the last to resist, and remade them as the [[Rooks]]. Working with the Metropolitan Police, the twins freed the Blighters' child labourers, destroyed their bases, assassinated or arrested their Templar agents and beat them in [[gang war|street fighting]]. Many Blighters defected to the Rooks. ||@Assassin's Creed: Syndicate: All seven borough leaders were killed in gang fights led by the twins. Jacob killed Roth at the [[Alhambra Music Hall]], the gang's headquarters, which burned down. The twins killed Starrick in the [[Buckingham Palace vault]] during a ball given by Queen [[Victoria]]. Before the year ended the Rooks held all seven boroughs and the Blighters were nearly gone.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "heading": "Remnants and successors",
+      "body": "In 1872 small remnants of the Blighters worked for the American Templar [[Alice (Templar)|Alice]], who came to London to steal pages of the [[Voynich manuscript]] from the [[British Museum]]. Evie, Henry Green, the police and the [[Pinkerton]] agent [[Tommy Greyling]], who was following Alice, opposed them, and many Blighters died in the fight for the pages. Many of the Rooks who replaced them were former Blighters. The Rooks did not use child labour, but they stayed open to corruption. ||@Assassin's Creed: Syndicate: In 1888 the rogue Assassin [[Jack the Ripper]] took control of the Rooks and used them while he murdered across London, and they became no different from the gang they had replaced.||",
+      "media": [
+        "Assassin's Creed: Last Descendants – Locus",
+        "Assassin's Creed: Syndicate"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "The Blighters hold almost every industry and borough in London, with only Henry Green and the Clinkers left to oppose them.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Henry Green",
+        "Clinkers",
+        "London"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Evie and Jacob Frye arrive in London and turn the Clinkers into the Rooks to challenge the Blighters.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Evie Frye",
+        "Jacob Frye",
+        "Rooks"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob Frye kills Maxwell Roth at the Alhambra Music Hall, which burns down, and the twins kill Crawford Starrick in the Buckingham Palace vault.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Maxwell Roth",
+        "Crawford Starrick",
+        "Alhambra Music Hall",
+        "Buckingham Palace vault"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1872,
+      "label": "1872",
+      "text": "Blighter remnants help the Templar Alice try to steal pages of the Voynich manuscript from the British Museum, and many die fighting Evie Frye, Henry Green and the police.",
+      "media": [
+        "Assassin's Creed: Last Descendants – Locus"
+      ],
+      "place": "London",
+      "refs": [
+        "Alice (Templar)",
+        "Voynich manuscript",
+        "British Museum",
+        "Tommy Greyling"
+      ]
+    },
+    {
+      "year": 1888,
+      "label": "1888",
+      "text": "Jack the Ripper takes over the Rooks and turns them into his agents.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Jack the Ripper",
+        "Rooks"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Maxwell Roth",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "Starrick hired him to build the syndicate."
+    },
+    {
+      "to": "Crawford Starrick",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "The Grand Master of the British Rite paid for the gang."
+    },
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "part-of",
+      "label": "Templar branch",
+      "note": "It was the rite's main instrument in London."
+    },
+    {
+      "to": "Templars",
+      "kind": "ally-of",
+      "label": "masters"
+    },
+    {
+      "to": "London",
+      "kind": "based-in",
+      "label": "base of operations"
+    },
+    {
+      "to": "Alhambra Music Hall",
+      "kind": "based-in",
+      "label": "headquarters until 1868"
+    },
+    {
+      "to": "Devil's Acre",
+      "kind": "based-in",
+      "label": "starting point",
+      "note": "The gang began its work in this Westminster slum."
+    },
+    {
+      "to": "Rooks",
+      "kind": "rival-of",
+      "label": "rival syndicate",
+      "note": "Founded by the Frye twins to take the underworld from the Blighters."
+    },
+    {
+      "to": "Clinkers",
+      "kind": "enemy-of",
+      "label": "last gang to resist",
+      "note": "The Frye twins took the Clinkers over and remade them as the Rooks."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "enemy-of",
+      "label": "Assassin"
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "enemy-of",
+      "label": "Assassin"
+    },
+    {
+      "to": "Jayadeep Mir",
+      "kind": "enemy-of",
+      "label": "last Assassin in London",
+      "note": "He kept the Assassin bureau running in 1868."
+    },
+    {
+      "to": "Metropolitan Police Service",
+      "kind": "enemy-of",
+      "label": "police",
+      "note": "It could not stop the gang's dominance."
+    },
+    {
+      "to": "Alice (Templar)",
+      "kind": "ally-of",
+      "label": "American Templar",
+      "note": "Blighter remnants helped her in 1872."
+    },
+    {
+      "to": "Maxwell Roth",
+      "kind": "commanded-by",
+      "label": "leader",
+      "note": "He led the gang and its seven lieutenants."
+    },
+    {
+      "to": "Rexford Kaylock",
+      "kind": "commanded-by",
+      "label": "borough leader, Whitechapel"
+    },
+    {
+      "to": "Cletus Strain",
+      "kind": "commanded-by",
+      "label": "borough leader, Lambeth"
+    },
+    {
+      "to": "Edith Swinebourne",
+      "kind": "commanded-by",
+      "label": "borough leader, the Thames"
+    },
+    {
+      "to": "Octavia Plumb",
+      "kind": "commanded-by",
+      "label": "borough leader, Southwark"
+    },
+    {
+      "to": "Bloody Nora",
+      "kind": "commanded-by",
+      "label": "borough leader, the City of London"
+    },
+    {
+      "to": "Victor Lynch",
+      "kind": "commanded-by",
+      "label": "borough leader, the Strand"
+    },
+    {
+      "to": "Lilla Graves",
+      "kind": "commanded-by",
+      "label": "borough leader, Westminster"
+    },
+    {
+      "to": "Harvey Hughes",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "David O'Donnell",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Ivan Bunbury",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Maude Foster",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "George Scrivens",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Simon Chase",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Leopold Bacchus",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Jesse Butler",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Mildred Graves",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Emmet Sedgwick",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Sylvia Duke",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Albie Vassell",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Gilbert Fowler",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Milton King",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Anna Abramson",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Homer Dalton",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Harrison Harley",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Wade Lynton",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "John the Tosser",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Brutus (Blighter)",
+      "kind": "served-by",
+      "label": "member"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "antagonist",
+      "note": "The Templar gang that holds London in 1868."
+    },
+    {
+      "media": "The Last Maharaja",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Locus",
+      "role": "supporting",
+      "note": "Remnants help Alice in 1872."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "cameo",
+      "note": "An Animus mod crews the ship Adrestia with Blighter-styled gang members."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Concept art shows the Blighters' insignia was first meant for Hope Jensen's gang in Assassin's Creed: Rogue, before it was changed to a stylised Assassin insignia. Graffiti of the original insignia is still visible on some unrenovated buildings.",
+      "kind": "development"
+    },
+    {
+      "text": "An Animus mod in Assassin's Creed: Odyssey allows the ship Adrestia to be crewed by gang members whose look is based on the Blighters.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blighters",
+      "url": "https://assassinscreed.fandom.com/wiki/Blighters",
+      "site": "acwiki"
+    }
+  ]
+}

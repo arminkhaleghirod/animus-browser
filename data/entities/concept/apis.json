@@ -1,0 +1,77 @@
+{
+  "id": "apis",
+  "type": "concept",
+  "wiki_title": "Apis",
+  "name": "Apis",
+  "aliases": [],
+  "tagline": "Sacred bull of Memphis, worshipped as an aspect of the creator god Ptah",
+  "summary": "Apis was a sacred bull that the Egyptians of Memphis treated as an aspect of Ptah. It lived in the Temple of Ptah as an oracle and object of worship, and was buried in the Saqqara Nome after its death. In 48 BCE the bull fell ill before the Festival of Apis.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The sacred bull",
+      "body": "Apis was a bull that the ancient [[Egypt]]ians considered an aspect of the creator god [[Ptah]], and it was worshipped in [[Memphis]]. Its black coat with white markings was taken as proof that the god dwelt in the animal.\n\nThe bull was housed like a king in the [[Temple of Ptah]] and acted as oracle and focus of worship for up to twenty-two years. At its death it was mummified and buried in a cemetery in the [[Saqqara Nome]] outside the city. The priests then searched for a successor with the right markings. The chosen bull was installed in the temple in a ceremony that lasted seven days.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "heading": "The Festival of Apis in 48 BCE",
+      "body": "In 48 BCE [[Hetepi]], a priest of [[Anubis]] ||@Assassin's Creed: Origins: and a member of the [[Order of the Ancients]]||, wanted to ruin the reputation of the High Priest [[Pasherenptah]] and take his office. He captured [[Panchrates]], cut off one of his fingers as a warning, and forced Panchrates' sisters, the twin priestesses [[Taous]] and [[Tawe]], to poison the bull with peach pits. The bull fell sick, and Pasherenptah was left in distress before the coming procession.\n\nPasherenptah sent the [[Medjay]] [[Bayek]] of [[Siwa]] to find the cause. Bayek, later joined by his wife [[Amunet|Aya]], traced the poisoning, and the twins told him why they had done it. ||@Assassin's Creed: Origins: Bayek rescued Panchrates and assassinated Hetepi.|| The bull recovered, and the procession went ahead with the pharaoh [[Cleopatra]] in attendance.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Hetepi has the twin priestesses Taous and Tawe poison the Apis bull in the Temple of Ptah, to discredit the High Priest Pasherenptah. Bayek investigates and the bull recovers before the Festival of Apis, which Cleopatra attends.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Memphis",
+      "refs": [
+        "Hetepi",
+        "Pasherenptah",
+        "Bayek",
+        "Cleopatra"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ptah",
+      "kind": "part-of",
+      "label": "aspect of the creator god"
+    },
+    {
+      "to": "Temple of Ptah",
+      "kind": "lived-in",
+      "label": "home of the bull"
+    },
+    {
+      "to": "Memphis",
+      "kind": "based-in",
+      "label": "city of worship"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "The bull is poisoned before the Festival of Apis, and Bayek investigates."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Apis",
+      "url": "https://assassinscreed.fandom.com/wiki/Apis",
+      "site": "acwiki"
+    }
+  ]
+}

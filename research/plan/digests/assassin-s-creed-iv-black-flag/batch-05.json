@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-iv-black-flag",
+  "title": "Assassin's Creed IV: Black Flag",
+  "batch": 5,
+  "of": 7,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-iv-black-flag/05.md",
+  "pages": [
+    {
+      "title": "Trust Is Earned",
+      "slug": "trust-is-earned",
+      "path": "research/cache/acwiki/text/tr/trust-is-earned.wiki",
+      "date": "19 June 1719",
+      "location": "Príncipe,",
+      "source": "Edward Kenway",
+      "length": 6081
+    },
+    {
+      "title": "Black Bart's Gambit",
+      "slug": "black-bart-s-gambit",
+      "path": "research/cache/acwiki/text/bl/black-bart-s-gambit.wiki",
+      "date": "September 1719",
+      "location": ",",
+      "source": "Edward Kenway",
+      "length": 14258
+    },
+    {
+      "title": "Murder and Mayhem",
+      "slug": "murder-and-mayhem",
+      "path": "research/cache/acwiki/text/mu/murder-and-mayhem.wiki",
+      "date": "September 1719",
+      "location": "West Indies",
+      "source": "Edward Kenway",
+      "length": 5617
+    },
+    {
+      "title": "The Observatory",
+      "slug": "the-observatory",
+      "path": "research/cache/acwiki/text/th/the-observatory.wiki",
+      "date": "September 1719",
+      "location": "Long Bay, Jamaica",
+      "source": "Edward Kenway",
+      "length": 11272
+    },
+    {
+      "title": "To Suffer Without Dying",
+      "slug": "to-suffer-without-dying",
+      "path": "research/cache/acwiki/text/to/to-suffer-without-dying.wiki",
+      "date": "November 1720 - April 1721",
+      "location": "Port Royal, Kingston, Jamaica",
+      "source": "Edward Kenway",
+      "length": 11717
+    },
+    {
+      "title": "Delirium",
+      "slug": "delirium",
+      "path": "research/cache/acwiki/text/de/delirium.wiki",
+      "date": "April 1721",
+      "location": "Kingston, Jamaica",
+      "source": "Edward Kenway",
+      "length": 7355
+    }
+  ]
+}

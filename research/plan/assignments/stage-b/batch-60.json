@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 60,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "defense-of-masyaf",
+      "title": "Defense of Masyaf",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/de/defense-of-masyaf.wiki",
+      "source_chars": 8384,
+      "wikipedia": null,
+      "output": "data/entities/event/defense-of-masyaf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Templar retaliation against the Assassin fortress"
+        }
+      ]
+    },
+    {
+      "id": "sengoku-period",
+      "title": "Sengoku period",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/se/sengoku-period.wiki",
+      "source_chars": 8013,
+      "wikipedia": null,
+      "output": "data/entities/event/sengoku-period.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Civil-war era in which the whole story takes place."
+        }
+      ]
+    },
+    {
+      "id": "battle-of-thermopylae",
+      "title": "Battle of Thermopylae",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ba/battle-of-thermopylae.wiki",
+      "source_chars": 6518,
+      "wikipedia": null,
+      "output": "data/entities/event/battle-of-thermopylae.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Opening battle where Leonidas dies and Kurush falls"
+        }
+      ]
+    },
+    {
+      "id": "peloponnesian-war",
+      "title": "Peloponnesian War",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pe/peloponnesian-war.wiki",
+      "source_chars": 6416,
+      "wikipedia": null,
+      "output": "data/entities/event/peloponnesian-war.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "The war the story is set in, 431 to 422 BCE"
+        }
+      ]
+    }
+  ]
+}

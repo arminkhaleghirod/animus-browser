@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 53,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-the-engine-of-history-the-resurrection-plot",
+      "title": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-the-engine-of-history-the-resurrection-plot.wiki",
+      "source_chars": 65636,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-the-engine-of-history-the-resurrection-plot.json",
+      "appears_in": []
+    }
+  ]
+}

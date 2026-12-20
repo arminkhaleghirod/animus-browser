@@ -1,0 +1,147 @@
+{
+  "id": "animi-training-program",
+  "type": "faction",
+  "wiki_title": "Animi Training Program",
+  "name": "Animi Training Program",
+  "aliases": [],
+  "tagline": "Secret Templar program that trains Abstergo recruits in Assassin skills through the Animus",
+  "summary": "The Animi Training Program was a secret Templar initiative run by Warren Vidic at Abstergo's Rome facility. Recruits relived the genetic memories of historical figures in the Animus to learn combat and freerunning against the remnants of the Assassins. It runs through *Brotherhood*, *Revelations*, *Assassin's Creed III* and *Black Flag*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 2012,
+    "label": "Abstergo training, modern day"
+  },
+  "facts": {
+    "kind": "company",
+    "headquarters": "Rome",
+    "parent": "Abstergo Industries",
+    "leaders": [
+      {
+        "who": "Warren Vidic"
+      }
+    ],
+    "creed": "Train Abstergo employees in the combat and freerunning skills needed to fight the Assassins, using the Animus."
+  },
+  "sections": [
+    {
+      "heading": "Training in Rome",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "[[Warren Vidic]] started the program soon after [[Desmond Miles]], Subject 17 of the [[Animus Project]], escaped. It was a secret Templar scheme to train [[Abstergo Industries]] employees to fight what remained of the [[Assassins]], and it used the [[Animus]] to let them relive genetic memories. It ran in Abstergo's facility in [[Rome]], where dozens of Animi stood.\n\nIn the first stage, recruits relived the lives of notable Italian Templars and other non-Assassins of the [[Renaissance]] and used those memories in virtual training against one another. In the second stage they were placed in the lives of people of the [[Ottoman Empire]], and the training moved to more locations around the [[Mediterranean Sea]] and the Middle East."
+    },
+    {
+      "heading": "Berg and the wider rollout",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed III",
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Vidic and [[Theodore Rizzo]] also used [[Daniel Cross]] to help train the agents. One of them, [[Juhani Otso Berg]], rose to Master Templar and entered the [[Inner Sanctum of the Templar Order]] before being assigned to find the Assassin leader [[William Miles]]. ||@Assassin's Creed III: Berg led the [[Sigma Team]] that captured William in [[Cairo]] as he tried to take a power source for the [[Grand Temple]] from a museum, and they brought him to the Rome facility for questioning.||\n\nBerg's training worked, and Abstergo began handing its Animus technology to households through its subsidiary [[Abstergo Entertainment]]. Those users were placed in lives from the [[American Revolution]]. In parallel Abstergo built the [[Abstergo Industries Geosimulation Workspace]] to study global war as a social process, and its participants lived through the end of the [[Seven Years' War]]. The third stage did so well that Abstergo Entertainment made a pirate-themed sequel set in the [[Golden Age of Piracy]]."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Abstergo Industries",
+      "kind": "part-of",
+      "label": "parent company",
+      "note": "The program was an Abstergo initiative."
+    },
+    {
+      "to": "Templars",
+      "kind": "part-of",
+      "label": "secret initiative of the Templars"
+    },
+    {
+      "to": "Warren Vidic",
+      "kind": "commanded-by",
+      "label": "head of the program"
+    },
+    {
+      "to": "Theodore Rizzo",
+      "kind": "served-by",
+      "label": "associate of Vidic",
+      "note": "Worked with Vidic and employed Cross to train the agents."
+    },
+    {
+      "to": "Daniel Cross",
+      "kind": "served-by",
+      "label": "trainer",
+      "note": "Vidic and Rizzo employed him to train agents."
+    },
+    {
+      "to": "Juhani Otso Berg",
+      "kind": "served-by",
+      "label": "agent",
+      "note": "Promoted to Master Templar after his training."
+    },
+    {
+      "to": "Rome",
+      "kind": "based-in",
+      "label": "headquarters",
+      "note": "Housed in Abstergo's Animus Project laboratory there."
+    },
+    {
+      "to": "Assassins",
+      "kind": "enemy-of",
+      "label": "target",
+      "note": "Its recruits trained to fight the remnants of the Brotherhood."
+    },
+    {
+      "to": "Abstergo Entertainment",
+      "kind": "ally-of",
+      "label": "subsidiary that distributed the Animus",
+      "note": "Distributed the Animus technology to households after Berg's training succeeded."
+    },
+    {
+      "to": "Abstergo Industries Geosimulation Workspace",
+      "kind": "ally-of",
+      "label": "parallel study",
+      "note": "Built at the same time to study global war as a social process."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major",
+      "note": "First stage: recruits relive Italian Templars and non-Assassins of the Renaissance."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "major",
+      "note": "Second stage: recruits are placed in the lives of people of the Ottoman Empire."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "Berg's training succeeds and the Animus is sold to households."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "supporting",
+      "note": "Participants in the Geosimulation Workspace live through the end of the Seven Years' War."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "A pirate-themed sequel follows the success of the third stage."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Animi Training Program",
+      "url": "https://assassinscreed.fandom.com/wiki/Animi_Training_Program",
+      "site": "acwiki"
+    }
+  ]
+}

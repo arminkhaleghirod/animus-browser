@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 65,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "sofia-sartor",
+      "title": "Sofia Sartor",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/so/sofia-sartor.wiki",
+      "source_chars": 20630,
+      "wikipedia": null,
+      "output": "data/entities/character/sofia-sartor.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Book shop owner; Ezio's love interest and hostage"
+        }
+      ]
+    },
+    {
+      "id": "ali-ibn-muhammad",
+      "title": "Ali ibn Muhammad",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/ali-ibn-muhammad.wiki",
+      "source_chars": 20115,
+      "wikipedia": null,
+      "output": "data/entities/character/ali-ibn-muhammad.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "major",
+          "note": "Zanj Rebellion leader and Hidden One ally, freed from prison by Basim."
+        }
+      ]
+    },
+    {
+      "id": "abbas-sofian",
+      "title": "Abbas Sofian",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ab/abbas-sofian.wiki",
+      "source_chars": 19875,
+      "wikipedia": null,
+      "output": "data/entities/character/abbas-sofian.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "antagonist",
+          "note": "Usurps Masyaf command and rebels against Altaïr"
+        }
+      ]
+    }
+  ]
+}

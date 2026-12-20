@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 32,
+  "of": 93,
+  "group": "chain 2 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/32.md",
+  "pages": [
+    {
+      "title": "Madness of King Charles",
+      "slug": "madness-of-king-charles",
+      "path": "research/cache/acwiki/text/ma/madness-of-king-charles.wiki",
+      "date": "887",
+      "location": "Amiens, Amienois, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 18148
+    },
+    {
+      "title": "Victory",
+      "slug": "victory",
+      "path": "research/cache/acwiki/text/vi/victory.wiki",
+      "date": "887",
+      "location": "Melun, Melunois, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 10470
+    },
+    {
+      "title": "Homecoming (The Siege of Paris)",
+      "slug": "homecoming-the-siege-of-paris",
+      "path": "research/cache/acwiki/text/ho/homecoming-the-siege-of-paris.wiki",
+      "date": "887",
+      "location": "Ravensthorpe, Ledecestrescire, Danelaw",
+      "source": "Eivor Varinsdottir",
+      "length": 3375
+    }
+  ]
+}

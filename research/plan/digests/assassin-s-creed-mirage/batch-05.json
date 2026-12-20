@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-mirage",
+  "title": "Assassin's Creed: Mirage",
+  "batch": 5,
+  "of": 13,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-mirage/05.md",
+  "pages": [
+    {
+      "title": "The Great Symposium",
+      "slug": "the-great-symposium",
+      "path": "research/cache/acwiki/text/th/the-great-symposium.wiki",
+      "date": "860s",
+      "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 30022
+    },
+    {
+      "title": "A Job Well Done",
+      "slug": "a-job-well-done",
+      "path": "research/cache/acwiki/text/a-/a-job-well-done.wiki",
+      "date": "860s",
+      "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 3452
+    },
+    {
+      "title": "Coins and Daggers",
+      "slug": "coins-and-daggers",
+      "path": "research/cache/acwiki/text/co/coins-and-daggers.wiki",
+      "date": "860s",
+      "location": "Karkh, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 8798
+    },
+    {
+      "title": "Coin, Corruption and Tea",
+      "slug": "coin-corruption-and-tea",
+      "path": "research/cache/acwiki/text/co/coin-corruption-and-tea.wiki",
+      "date": "860s",
+      "location": "Karkh, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 14503
+    }
+  ]
+}

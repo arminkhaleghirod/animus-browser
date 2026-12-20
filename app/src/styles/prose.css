@@ -1,0 +1,239 @@
+/* The memory text: links, names without a file, classified passages, certainty stamps. */
+
+.prose p {
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--ink);
+  text-wrap: pretty;
+  hanging-punctuation: first;
+  margin-bottom: 1.05em;
+}
+
+.prose p:last-child {
+  margin-bottom: 0;
+}
+
+.prose em {
+  font-style: italic;
+}
+
+.prose--lead p {
+  font-size: var(--text-lead);
+  line-height: 1.58;
+  color: var(--ink);
+}
+
+.prose--note p {
+  font-size: var(--text-note);
+  line-height: 1.55;
+  color: var(--ink-2);
+  margin-bottom: 0.6em;
+}
+
+/* A link to another file */
+.link {
+  color: var(--cyan-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, var(--cyan) 60%, transparent);
+  border-radius: 1px;
+  transition:
+    background-color var(--t-state) var(--ease-out),
+    text-decoration-color var(--t-state) var(--ease-out);
+}
+
+.link:hover {
+  background: var(--cyan-wash);
+  text-decoration-color: var(--cyan-ink);
+}
+
+.link:active {
+  color: var(--ink);
+}
+
+/* A name that has no file yet */
+.ghost {
+  text-decoration: underline dotted var(--steel);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  cursor: help;
+}
+
+/* Classified passage: solid ink until lifted. Each wrapped line keeps its own bar. */
+.redact {
+  background-color: var(--bar);
+  box-shadow: inset 0 0 0 1px var(--bar-edge);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  color: transparent;
+  border-radius: 1px;
+  padding: 0.06em 0.1em;
+  margin: 0 -0.1em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  transition: background-color var(--t-state) var(--ease-out);
+}
+
+.redact .redact__text,
+.redact .redact__text * {
+  color: transparent;
+  text-decoration-color: transparent;
+  background: none;
+  pointer-events: none;
+}
+
+.redact:hover {
+  background-color: var(--red);
+}
+
+.redact:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.redact.is-lifted {
+  color: inherit;
+  cursor: auto;
+  -webkit-user-select: text;
+  user-select: text;
+  background-color: var(--red-wash);
+  background-image: linear-gradient(var(--bar), var(--bar));
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 0% 100%;
+  animation: declassify var(--t-reveal) var(--ease-out);
+}
+
+@keyframes declassify {
+  from {
+    color: transparent;
+    background-size: 100% 100%;
+  }
+  55% {
+    color: transparent;
+  }
+  to {
+    color: inherit;
+    background-size: 0% 100%;
+  }
+}
+
+/* Certainty stamps. Ink and steel only: red is reserved for what is classified. */
+.stamp {
+  display: inline-block;
+  font-family: var(--font-form);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 0.3em 0.5em 0.26em;
+  border: 1px solid currentColor;
+  border-radius: var(--radius-paper);
+  color: var(--ink-2);
+  vertical-align: 0.14em;
+}
+
+.stamp--canon {
+  color: var(--ink-3);
+  border-color: var(--rule);
+}
+
+.stamp--inferred {
+  border-style: dashed;
+}
+
+.stamp--theory {
+  padding: 0.42em 0.62em 0.38em;
+  box-shadow:
+    inset 0 0 0 2px var(--sheet),
+    inset 0 0 0 3px currentColor;
+}
+
+.stamp--disputed {
+  background-image: repeating-linear-gradient(135deg, transparent 0 4px, var(--rule) 4px 5px);
+}
+
+.stamp--non-canon {
+  border-style: dotted;
+  color: var(--ink-3);
+}
+
+/* Hover preview: the linked file's tab */
+.preview {
+  position: fixed;
+  z-index: 60;
+  width: 21rem;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(4px);
+  transition:
+    opacity var(--t-state) var(--ease-out),
+    transform var(--t-state) var(--ease-out);
+}
+
+.preview.is-placed {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+
+.preview.is-above {
+  transform-origin: bottom left;
+}
+
+.preview__tab {
+  display: inline-flex;
+  gap: var(--s3);
+  align-items: baseline;
+  padding: 0.4rem 0.7rem 0.3rem;
+  background: var(--ink);
+  color: var(--on-ink);
+  border-radius: var(--radius-tab) var(--radius-tab) 0 0;
+}
+
+.preview__span {
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  opacity: 0.8;
+}
+
+.preview__body {
+  padding: var(--s4) var(--s4) var(--s4);
+  background: var(--sheet);
+  border: 1px solid var(--ink);
+  border-radius: 0 var(--radius-paper) var(--radius-paper) var(--radius-paper);
+  box-shadow: var(--shadow-card);
+}
+
+.preview__name {
+  font-family: var(--font-text);
+  font-size: 1.125rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.preview__tagline {
+  margin-top: 0.2rem;
+  font-size: var(--text-ui);
+  color: var(--ink-2);
+}
+
+.preview__summary,
+.preview__summary p {
+  margin-top: var(--s3);
+  font-family: var(--font-text);
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.preview__summary p {
+  margin-top: 0;
+}

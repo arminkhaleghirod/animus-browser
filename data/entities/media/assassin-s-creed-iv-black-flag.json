@@ -1,0 +1,667 @@
+{
+  "id": "assassin-s-creed-iv-black-flag",
+  "type": "media",
+  "wiki_title": "Assassin's Creed IV: Black Flag",
+  "name": "Assassin's Creed IV: Black Flag",
+  "aliases": [
+    "Black Flag",
+    "AC4",
+    "Assassin's Creed 4"
+  ],
+  "tagline": "Open-world Caribbean pirate adventure following Edward Kenway, with a 2013 Abstergo frame",
+  "summary": "Assassin's Creed IV: Black Flag is a 2013 action-adventure game from Ubisoft Montreal and the sixth main installment of the series. It follows the Welsh privateer turned pirate Edward Kenway in the West Indies from 1715 to 1722, while the player works as a research analyst at Abstergo Entertainment in the present. Its ship-based open world was the first in the series to make naval exploration a major part of play.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": 1715,
+    "end": 1722,
+    "label": "Golden Age of Piracy, with a 2013 frame"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2013,
+      "month": 10,
+      "day": 29,
+      "label": "29 October 2013 (PlayStation 3, Xbox 360 and, in North America, Wii U)"
+    },
+    "developer": "Ubisoft Montreal, with additional work by other Ubisoft studios",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360",
+      "Wii U",
+      "PlayStation 4",
+      "Microsoft Windows",
+      "Xbox One",
+      "Nintendo Switch",
+      "Google Stadia"
+    ],
+    "setting": {
+      "start": 1715,
+      "end": 1722,
+      "places": [
+        "Havana",
+        "Nassau",
+        "Kingston",
+        "Tulum",
+        "Port Royal",
+        "Príncipe",
+        "Great Inagua",
+        "Montreal"
+      ]
+    },
+    "protagonists": [
+      "Edward Kenway",
+      "Abstergo Entertainment research analyst"
+    ],
+    "antagonists": [
+      "Laureano de Torres y Ayala",
+      "Woodes Rogers"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "moderate",
+      "playable": true,
+      "lead": "Abstergo Entertainment research analyst",
+      "note": "The player is an unnamed analyst at Abstergo Entertainment in Montreal, seen in first person. Play is exploring the offices, eavesdropping and hacking minigames, with no combat. Reviewers received it less warmly than the historical story."
+    },
+    "play": {
+      "style": "action-adventure",
+      "structure": "open world with seamless ship, land and underwater exploration",
+      "standalone": "The pirate story is told from the start of Edward's career, but the 2013 frame follows the end of Assassin's Creed III, so that game comes first for the full picture.",
+      "known_for": [
+        "naval combat and ship boarding",
+        "a seamless open Caribbean",
+        "the Jackdaw and its upgrades",
+        "sea shanties",
+        "whale hunting and diving"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 3",
+          "score": "88/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Wii U",
+          "score": "86/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Xbox 360",
+          "score": "86/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PC",
+          "score": "84/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 4",
+          "score": "83/100"
+        },
+        {
+          "source": "IGN",
+          "score": "8.5/10"
+        },
+        {
+          "source": "GameSpot",
+          "score": "9/10"
+        },
+        {
+          "source": "Edge",
+          "score": "9/10"
+        },
+        {
+          "source": "Eurogamer",
+          "score": "9/10"
+        },
+        {
+          "source": "Game Informer",
+          "score": "8.25/10"
+        },
+        {
+          "source": "Electronic Gaming Monthly",
+          "score": "9.5/10"
+        },
+        {
+          "source": "Famitsu",
+          "score": "37/40"
+        }
+      ],
+      "sales": "Best-selling game in the UK in its first week, though 60 percent below Assassin's Creed III's opening there; third best-selling game in the United States in November 2013; over 11 million shipped by May 2014; 15 million sold as of 2025.",
+      "awards": [
+        "Spike VGX 2013: Best Action Adventure Game (won)",
+        "GameSpot: PlayStation 4 Game of the Year and Xbox One Game of the Year (won)",
+        "32nd Golden Joystick Awards: Best Visual Design, Studio of the Year for Ubisoft Montreal and Best Audio (won)",
+        "Canadian Videogame Awards 2014: Game of the Year, Best Console Game, Best Game Design, Best Writing and Best New Character (won)",
+        "17th D.I.C.E. Awards, 10th BAFTA Video Games Awards and 66th Writers Guild of America Awards: nominated"
+      ],
+      "critics": "Reviewers called it a clear improvement on Assassin's Creed III and praised the open world, the naval combat, the side quests and the graphics. The story and characters were liked, though some found the later story missions repetitive and the eavesdropping and tailing missions tedious. Several wrote that it was a better pirate game than an Assassin's Creed game and treated that as a strength.",
+      "players": "Fans complained about the Uplay Passport, which new copies carried and used copies had to buy to reach multiplayer and the Edward's Fleet minigame. Ubisoft dropped it on 31 October 2013, two days after launch. The 2013 modern-day story and the stealth controls drew the more mixed comments.",
+      "standing": "It is generally counted among the best games in the series and one of the great pirate games. A Looper poll of over 2,900 gamers found 59 percent naming it their favorite entry."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "Abstergo Entertainment and its Sample 17 Project, which mines the genetic memories of Desmond Miles's ancestors for Animus entertainment products and, behind that, for Isu sites and Pieces of Eden."
+      },
+      {
+        "kind": "introduced",
+        "text": "The Observatory, an Isu device that can locate any person from a blood sample and can only be entered with the blood of a Sage."
+      },
+      {
+        "kind": "introduced",
+        "text": "||Every Sage is a reincarnation of Aita, the husband of Juno, and Abstergo's John Standish is one of them.||",
+        "certainty": "canon"
+      },
+      {
+        "kind": "departure",
+        "text": "The tone is lighter than earlier games and the story is a pirate adventure, with the Assassin and Templar conflict in the background. Reviewers wrote that it was more a pirate game than an Assassin's Creed game. Edward is not an Assassin at the start."
+      },
+      {
+        "kind": "departure",
+        "text": "The Japanese manga Assassin's Creed: Awakening adapts the game but contradicts many points of its story, in the present and in the eighteenth century.",
+        "certainty": "non-canon"
+      },
+      {
+        "kind": "canon-status",
+        "text": "The 2026 remake Assassin's Creed Black Flag Resynced omits the 2013 modern-day storyline, the multiplayer mode and the Freedom Cry expansion."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Edward Kenway and the Abstergo frame",
+      "body": "The game tells two stories. In 2013 the player is an unnamed research analyst at [[Abstergo Entertainment]], hired to read the genetic memories of [[Edward Kenway]], an ancestor of [[Desmond Miles]], for an interactive film. The memories come from the [[Sample 17 Project]]. Abstergo's actual aim is to find [[Isu]] sites and [[Pieces of Eden]], above all the [[Observatory (Isu)|Observatory]] that Edward reached.\n\nEdward's part runs from 1715 to 1722 in the Caribbean. A Welsh privateer turned pirate, he kills the Assassin [[Duncan Walpole]] on a deserted island and takes his place at a Templar meeting in [[Havana]], hoping to be paid for Walpole's maps. There he meets Governor [[Laureano de Torres y Ayala]] and [[Woodes Rogers]], and learns that the Templars hunt a Sage whose blood opens the Observatory, a device that can locate anyone on Earth from a blood sample. The Sage is [[Bartholomew Roberts]]. Edward's recklessness endangers the Assassins, and he lands in chains on a Spanish treasure fleet ship beside [[Adéwalé]]. They free the prisoners and steal a brig, which Edward names the [[Jackdaw]], and Adéwalé becomes his quartermaster.\n\nEdward settles in [[Nassau]], where [[Edward Thatch]], [[Benjamin Hornigold]] and a pirate called James Kidd dream of a republic free of kings. ||Kidd is [[Mary Read]] in disguise. Poor governance, disease and the Templars bring the republic down: Hornigold ends up with the Templars, the British kill Thatch, and [[Jack Rackham]] strands Edward and [[Charles Vane]] on an island.||\n\n||Roberts betrays Edward at the Observatory and has him jailed at [[Port Royal]]. The Assassin Mentor [[Ah Tabai]] frees him during a rescue of Mary and [[Anne Bonny]], and Mary dies after childbirth. Edward joins the Assassins, kills Rogers, Roberts and Torres, and returns the Observatory to dormancy. A letter tells him that his wife [[Caroline Scott]] has died and that he has a daughter, [[Jennifer Scott]].|| He takes Jennifer to England, later remarries and has a son, [[Haytham Kenway]]. In a post-credits scene the three attend *The Beggar's Opera*.\n\nIn the present, IT head [[John Standish]] has the analyst hack Animi, cameras and servers and pass the results to [[Shaun Hastings]] and [[Rebecca Crane]], who collect them at a coffee stand in the lobby. ||When the hacking is found, Standish has the analyst open the Animus core, which releases [[Juno]] only as a presence too weak to take a body. Standish is a Sage like Roberts and tries to poison the analyst, and Abstergo's guards kill him. Every Sage is a reincarnation of [[Aita]], Juno's husband, and Rebecca is an Assassin.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "heading": "Releases that extend the story",
+      "body": "*Freedom Cry*, released on 17 December 2013, is set thirteen years after the main game. Adéwalé, by then a trained Assassin, is shipwrecked in Saint-Domingue while disrupting Templar operations and meets the colony's slavery at its worst. [[Jill Murray]] wrote it, as she wrote the PlayStation-exclusive *Aveline* missions, which follow [[Aveline de Grandpré]] of *Assassin's Creed III: Liberation* in a new adventure years after her own game. *Freedom Cry* became a standalone release in February 2014, and *Aveline* reached Windows through special editions and a free update in 2023. *Assassin's Creed: Rogue* (2014) brings back Haytham Kenway and Adéwalé.\n\nThe Japanese manga *Assassin's Creed: Awakening* adapts the game but contradicts much of its story. A planned multiplayer expansion built on the naval system started at Ubisoft Singapore in late 2013 and became the standalone *Skull and Bones*, released in 2024.",
+      "media": [
+        "Freedom Cry",
+        "Aveline (DLC)",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Awakening",
+        "Blackbeard's Wrath"
+      ]
+    },
+    {
+      "heading": "Development and release",
+      "body": "Work began in mid-2011 at [[Ubisoft]] Montreal with a team separate from the one on *Assassin's Creed III*, with help from several other Ubisoft studios. It is the first numbered title with a subtitle. Director [[Ashraf Ismail]] modeled the open world on the hub of *Super Mario 64*.\n\nWriter [[Darby McDevitt]] began after *Assassin's Creed: Revelations*, asked to follow the Kenway family and not give Connor an Ezio-style life story. He chose the Blackbeard era over an Edward who grew up in the days of William Kidd and Henry Morgan. His main sources were Charles Johnson's *A General History of the Pyrates* (1724) and Colin Woodard's *The Republic of Pirates* (2008), and Woodard consulted. [[Brian Tyler]], who scored *Far Cry 3*, composed the music.\n\nUbisoft announced the game on 4 March 2013. It came out on 29 October 2013 on PlayStation 3, Xbox 360 and Wii U (North America), then in North America on PlayStation 4 on 15 November and Windows on 19 November, and worldwide on Xbox One on 22 November. Later versions are the Switch port in *[[Assassin's Creed: The Rebel Collection]]* on 6 December 2019 and Google Stadia on 14 September 2021. The remake *[[Assassin's Creed: Black Flag Resynced]]* followed on 9 July 2026. PETA condemned the game's whaling, and Ubisoft replied that it does not condone whaling.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: The Rebel Collection",
+        "Assassin's Creed: Black Flag Resynced"
+      ]
+    },
+    {
+      "heading": "Reception",
+      "body": "Metacritic scores ran from 83 on PlayStation 4 to 88 on PlayStation 3. Critics set it above *Assassin's Creed III*, and IGN ranked it second in the series behind *Assassin's Creed II*. Praise went to the open world, its seamless move from ship to shore, the naval combat and the graphics. Reviewers found the story missions weaker than the side content and disliked the eavesdropping and tailing objectives. It won Best Action Adventure Game at the 2013 Spike VGX. UK sales in the first week topped every format but were 60 percent below those of *Assassin's Creed III*. It shipped over 11 million copies by May 2014.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1715,
+      "label": "1715",
+      "text": "Edward Kenway's story begins when he stumbles into a Templar conspiracy in the British and Spanish empires.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 1722,
+      "label": "1722",
+      "text": "The historical story ends, with Edward Kenway in England and the Observatory sealed.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "Observatory (Isu)"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2013,
+      "label": "2013",
+      "text": "The Abstergo Entertainment analyst relives Edward's memories in Montreal and is drawn into John Standish's hacking.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Montreal",
+      "refs": [
+        "Abstergo Entertainment",
+        "John Standish"
+      ]
+    },
+    {
+      "year": 2011,
+      "label": "Mid-2011",
+      "circa": true,
+      "text": "Development begins at Ubisoft Montreal.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 2,
+      "label": "Early February 2013",
+      "text": "Ubisoft chief executive Yves Guillemot confirms that the next game will have a new hero, time period and development team.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 2,
+      "day": 28,
+      "label": "28 February 2013",
+      "text": "Ubisoft posts the first promotional picture and cover, naming the game Assassin's Creed IV: Black Flag.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 3,
+      "day": 1,
+      "label": "1 March 2013",
+      "text": "Ubisoft announces a PlayStation 4 version.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 3,
+      "day": 4,
+      "label": "4 March 2013",
+      "text": "The game is announced with a cinematic trailer. PETA condemns its whaling the same day, and Ubisoft answers on 6 March.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 5,
+      "day": 21,
+      "label": "21 May 2013",
+      "text": "An Xbox One version is confirmed.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 6,
+      "day": 21,
+      "label": "21 June 2013",
+      "text": "Ubisoft announces that the Windows version is delayed by a few weeks.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 7,
+      "label": "July 2013",
+      "text": "At San Diego Comic-Con, Ubisoft uses the Star of India, a museum ship, to stand in for the Jackdaw.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "San Diego"
+    },
+    {
+      "year": 2013,
+      "month": 8,
+      "day": 10,
+      "label": "10 August 2013",
+      "text": "The manga Assassin's Creed: Awakening begins serialization in Jump X.",
+      "media": [
+        "Assassin's Creed: Awakening"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 10,
+      "day": 8,
+      "label": "8 October 2013",
+      "text": "Ubisoft announces a Season Pass that includes the Freedom Cry expansion.",
+      "media": [
+        "Freedom Cry"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 10,
+      "day": 14,
+      "label": "14 October 2013",
+      "text": "Brian Tyler's soundtrack is released.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Brian Tyler"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 10,
+      "day": 29,
+      "label": "29 October 2013",
+      "text": "The game is released on PlayStation 3 and Xbox 360 worldwide and on Wii U in North America.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 10,
+      "day": 31,
+      "label": "31 October 2013",
+      "text": "Ubisoft removes the Uplay Passport requirement from the game and all future titles.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "day": 15,
+      "label": "15 November 2013",
+      "text": "The PlayStation 4 version is released in North America.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "day": 19,
+      "label": "19 November 2013",
+      "text": "The Windows version is released in North America.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "day": 22,
+      "label": "22 November 2013",
+      "text": "The Xbox One version is released worldwide, and the Wii U version reaches Europe.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "day": 28,
+      "label": "28 November 2013",
+      "text": "The Wii U version is released in Japan.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 12,
+      "day": 17,
+      "label": "17 December 2013",
+      "text": "The Freedom Cry expansion is released, an epilogue that follows Adéwalé.",
+      "media": [
+        "Freedom Cry"
+      ],
+      "refs": [
+        "Adéwalé"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "label": "November 2013",
+      "text": "Ubisoft pays for the exhumation of the Spanish corsair Amaro Pargo to reconstruct his face for a possible appearance in the game.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 2,
+      "day": 11,
+      "label": "11 February 2014",
+      "text": "The Guild of Rogues multiplayer pack is released.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 2,
+      "day": 18,
+      "label": "18 February 2014",
+      "text": "Freedom Cry is released as a standalone game on PlayStation 3 and PlayStation 4 in North America, with Europe on 19 February and Windows on 25 February.",
+      "media": [
+        "Freedom Cry"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 5,
+      "label": "May 2014",
+      "text": "Ubisoft announces that the game has shipped over 11 million copies.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 10,
+      "day": 28,
+      "label": "28 October 2014",
+      "text": "The game is released in The Americas Collection with Assassin's Creed III and Liberation HD.",
+      "media": [
+        "Assassin's Creed: The Americas Collection"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 11,
+      "day": 11,
+      "label": "11 November 2014",
+      "text": "Assassin's Creed: Rogue, which brings back Haytham Kenway and Adéwalé, and Assassin's Creed: Unity are released.",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 12,
+      "day": 6,
+      "label": "6 December 2019",
+      "text": "The Nintendo Switch version is released in The Rebel Collection with Rogue.",
+      "media": [
+        "Assassin's Creed: The Rebel Collection"
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 9,
+      "day": 14,
+      "label": "14 September 2021",
+      "text": "The game is released on Google Stadia.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 7,
+      "label": "July 2023",
+      "text": "The Aveline missions become available on Windows as a free update.",
+      "media": [
+        "Aveline (DLC)"
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "day": 16,
+      "label": "16 February 2024",
+      "text": "Skull and Bones, which grew out of a planned Black Flag multiplayer expansion, is released.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2026,
+      "month": 4,
+      "day": 23,
+      "label": "23 April 2026",
+      "text": "A presentation confirms that the remake will leave out the 2013 modern-day story, multiplayer and Freedom Cry.",
+      "media": [
+        "Assassin's Creed: Black Flag Resynced"
+      ]
+    },
+    {
+      "year": 2026,
+      "month": 7,
+      "day": 9,
+      "label": "9 July 2026",
+      "text": "Assassin's Creed Black Flag Resynced is released.",
+      "media": [
+        "Assassin's Creed: Black Flag Resynced"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed III",
+      "kind": "successor-of",
+      "label": "previous game",
+      "note": "Its history comes before the earlier game's, but its modern-day story follows the earlier game's ending."
+    },
+    {
+      "to": "Freedom Cry",
+      "kind": "predecessor-of",
+      "label": "story expansion",
+      "note": "Follows Adéwalé thirteen years after the ending and later became a standalone release."
+    },
+    {
+      "to": "Aveline (DLC)",
+      "kind": "predecessor-of",
+      "label": "PlayStation-exclusive missions",
+      "note": "Follows Aveline de Grandpré after Assassin's Creed III: Liberation."
+    },
+    {
+      "to": "Blackbeard's Wrath",
+      "kind": "predecessor-of",
+      "label": "multiplayer pack",
+      "note": "Adds Blackbeard, the Jaguar and the Orchid."
+    },
+    {
+      "to": "Assassin's Creed: Rogue",
+      "kind": "predecessor-of",
+      "label": "following game",
+      "note": "Released in November 2014, with Haytham Kenway and Adéwalé returning."
+    },
+    {
+      "to": "Assassin's Creed: Awakening",
+      "kind": "related-to",
+      "label": "manga adaptation",
+      "note": "Contradicts many points of the game's story."
+    },
+    {
+      "to": "Assassin's Creed: Black Flag",
+      "kind": "related-to",
+      "label": "novelization",
+      "note": "A novel of the same story."
+    },
+    {
+      "to": "Assassin's Creed: Black Flag Resynced",
+      "kind": "predecessor-of",
+      "label": "remake",
+      "note": "Released on 9 July 2026."
+    },
+    {
+      "to": "Assassin's Creed: The Rebel Collection",
+      "kind": "part-of",
+      "label": "Switch compilation",
+      "note": "Bundled with Rogue and all single-player DLC."
+    },
+    {
+      "to": "Assassin's Creed: The Americas Collection",
+      "kind": "part-of",
+      "label": "boxed compilation",
+      "note": "Bundled with Assassin's Creed III and Liberation HD in 2014."
+    },
+    {
+      "to": "Assassin's Creed IV: Black Flag companion app",
+      "kind": "related-to",
+      "label": "companion app",
+      "note": "Developed for the game and later made unnecessary."
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "The game calls Blackbeard Edward Thatch. Darby McDevitt said on 25 March 2013 that Teach is probably incorrect, and that Thatch is the form in sources written by people who met the pirate.",
+      "kind": "history"
+    },
+    {
+      "text": "As a nod to Johnson's A General History of the Pyrates, the game's subtitles capitalize each noun.",
+      "kind": "development"
+    },
+    {
+      "text": "The team avoided stereotypes such as parrots, krakens and walking the plank, aiming for a more accurate picture of the era.",
+      "kind": "development"
+    },
+    {
+      "text": "Ubisoft later made Susan Drayton, a character in Assassin's Creed: Initiates, an opponent of whaling.",
+      "kind": "continuity"
+    },
+    {
+      "text": "McFarlane Toys figures of Black Flag and Assassin's Creed III characters came with codes for in-game weapons, outfits and sails for the Jackdaw.",
+      "kind": "development"
+    },
+    {
+      "text": "Black Flag is the best-selling game in the series.",
+      "kind": "reception"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed IV: Black Flag (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed_IV:_Black_Flag",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed IV: Black Flag (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_IV:_Black_Flag",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Nearly 60% Of People Agree That This Is The Best Assassin's Creed Game (Looper)",
+      "url": "https://www.svg.com/402931/nearly-60-of-people-agree-that-this-is-the-best-assassins-creed-game/",
+      "site": "press"
+    }
+  ]
+}

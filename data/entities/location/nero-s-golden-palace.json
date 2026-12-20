@@ -1,0 +1,113 @@
+{
+  "id": "nero-s-golden-palace",
+  "type": "location",
+  "wiki_title": "Nero's Golden Palace",
+  "name": "Nero's Golden Palace",
+  "aliases": [
+    "Domus Aurea"
+  ],
+  "tagline": "Buried palace of the Emperor Nero beneath Rome, later a lair of Romulus's followers",
+  "summary": "Nero's Golden Palace (Latin: Domus Aurea) was a vast landscaped palace built in Rome after the Great Fire of 64 CE. Buried under later buildings, it lay forgotten until the Renaissance, when a pagan cult used its ruins.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 64,
+    "end": 1500,
+    "label": "Imperial and Renaissance Rome"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Rome",
+    "real_world": true,
+    "status": "buried under the Baths of Trajan and forgotten until the Renaissance"
+  },
+  "sections": [
+    {
+      "heading": "Palace and ruin",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Emperor [[Nero]] built the palace in the Antico District of [[Rome]] between 64 and 68 CE, after the Great Fire of Rome. Some claim he set the fire himself to free up the [[Esquiline Hill]]. The database entry adds that he probably drew on the [[aqueduct]]s for the work, since civilians were for a time cut off from their water.\n\nAfter 68 CE the emperors [[Vespasian]], [[Titus]] and [[Domitian]] built over the site, and [[Trajan]] later put his baths on top of what remained. The palace stayed underground, beneath the soil, and was forgotten.\n\nIn the Renaissance the [[Followers of Romulus]] took over the ruins and kept a Romulus scroll there. [[Ezio Auditore da Firenze]] found it in 1500, soon after reaching Rome."
+    }
+  ],
+  "moments": [
+    {
+      "year": 64,
+      "label": "64 CE",
+      "text": "The Great Fire of Rome clears land on the Esquiline Hill, and Nero begins building his palace.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Nero"
+      ]
+    },
+    {
+      "year": 104,
+      "circa": true,
+      "label": "c. 104 to 109 CE",
+      "text": "Trajan builds his baths over the palace, which is then abandoned and forgotten.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Trajan"
+      ]
+    },
+    {
+      "year": 1500,
+      "label": "1500",
+      "text": "Ezio Auditore explores the lair of Romulus in the buried palace and finds the scroll kept there by the Followers of Romulus.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Followers of Romulus"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city",
+      "note": "It lay in the Antico District."
+    },
+    {
+      "to": "Nero",
+      "kind": "created-by",
+      "label": "builder",
+      "note": "He commissioned it after the Great Fire of 64 CE."
+    },
+    {
+      "to": "Followers of Romulus",
+      "kind": "owned-by",
+      "label": "Renaissance occupants",
+      "note": "They kept a Lair of Romulus in the ruins."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "setting",
+      "note": "Ezio explores the lair of Romulus's followers beneath the palace shortly after arriving in Rome."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The palace is based on the real Domus Aurea.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nero's Golden Palace",
+      "url": "https://assassinscreed.fandom.com/wiki/Nero's_Golden_Palace",
+      "site": "acwiki"
+    }
+  ]
+}

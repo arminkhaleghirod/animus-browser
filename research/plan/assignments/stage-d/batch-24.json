@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 24,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "legacy-of-the-first-blade-shadow-heritage",
+      "title": "Legacy of the First Blade: Shadow Heritage",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/le/legacy-of-the-first-blade-shadow-heritage.wiki",
+      "source_chars": 3858,
+      "wikipedia": null,
+      "output": "data/entities/media/legacy-of-the-first-blade-shadow-heritage.json",
+      "appears_in": []
+    }
+  ]
+}

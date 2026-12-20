@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 22,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "miko",
+      "title": "Miko",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/mi/miko.wiki",
+      "source_chars": 9865,
+      "wikipedia": null,
+      "output": "data/entities/character/miko.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Actor Haytham murders in London to take the medallion"
+        }
+      ]
+    },
+    {
+      "id": "laurens-prins",
+      "title": "Laurens Prins",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/la/laurens-prins.wiki",
+      "source_chars": 9734,
+      "wikipedia": null,
+      "output": "data/entities/character/laurens-prins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Kingston target whose death Mary Read's ruse interrupts"
+        }
+      ]
+    },
+    {
+      "id": "pausanias-of-sparta",
+      "title": "Pausanias of Sparta",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pa/pausanias-of-sparta.wiki",
+      "source_chars": 9603,
+      "wikipedia": null,
+      "output": "data/entities/character/pausanias-of-sparta.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Spartan king exposed as a Cult member"
+        }
+      ]
+    }
+  ]
+}

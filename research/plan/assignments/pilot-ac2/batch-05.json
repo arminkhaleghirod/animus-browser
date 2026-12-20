@@ -1,0 +1,99 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 5,
+  "of": 14,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "lucy-stillman",
+      "title": "Lucy Stillman",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lu/lucy-stillman.wiki",
+      "source_chars": 29432,
+      "wikipedia": null,
+      "output": "data/entities/character/lucy-stillman.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Undercover Assassin who guides Desmond through the Animus"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "major",
+          "note": "Present-day Assassin who frees Desmond from Abstergo"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "major",
+          "note": "Present-day team leader who directs the Apple recovery and the Animus."
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Desmond's past victim; Project Siren's motive"
+        }
+      ]
+    },
+    {
+      "id": "minerva",
+      "title": "Minerva",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/mi/minerva.wiki",
+      "source_chars": 26485,
+      "wikipedia": null,
+      "output": "data/entities/character/minerva.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "major",
+          "note": "Isu hologram in the Vault who delivers the truth"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "major",
+          "note": "Isu whose warning of the Second Disaster drives the whole Apple quest."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Isu voice in the Synch Nexus charging Desmond"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "major",
+          "note": "Isu apparition who reveals Juno's trap and the ending"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "supporting",
+          "note": "Isu figure who appears as Gunnlöð in the Norse plot."
+        }
+      ]
+    },
+    {
+      "id": "mario-auditore",
+      "title": "Mario Auditore",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/mario-auditore.wiki",
+      "source_chars": 25438,
+      "wikipedia": null,
+      "output": "data/entities/character/mario-auditore.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "major",
+          "note": "Ezio's uncle, who trains him and tracks the conspirators"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "major",
+          "note": "Ezio's uncle who guards the Apple and is killed by Cesare."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "assignment": "stage-c",
+  "batch": 67,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "christianity",
+      "title": "Christianity",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ch/christianity.wiki",
+      "source_chars": 17387,
+      "wikipedia": null,
+      "output": "data/entities/concept/christianity.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The Saxon faith set against the Norse gods in England."
+        },
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Jesuit mission and Portuguese presence shape the period."
+        }
+      ]
+    },
+    {
+      "id": "jeanne-s-diary-pages",
+      "title": "Jeanne's diary pages",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/je/jeanne-s-diary-pages.wiki",
+      "source_chars": 14472,
+      "wikipedia": null,
+      "output": "data/entities/concept/jeanne-s-diary-pages.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Pages Aveline finds at Chichén Itzá that reveal her mother"
+        }
+      ]
+    },
+    {
+      "id": "rafiq",
+      "title": "Rafiq",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ra/rafiq.wiki",
+      "source_chars": 8810,
+      "wikipedia": null,
+      "output": "data/entities/concept/rafiq.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Brotherhood agent in each city who approves assassinations"
+        }
+      ]
+    },
+    {
+      "id": "isu-script",
+      "title": "Isu script",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/is/isu-script.wiki",
+      "source_chars": 7653,
+      "wikipedia": null,
+      "output": "data/entities/concept/isu-script.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Isu language decoded from the glyphs"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Precursor script the Templar cell is deciphering."
+        }
+      ]
+    }
+  ]
+}

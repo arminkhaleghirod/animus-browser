@@ -1,0 +1,234 @@
+{
+  "id": "battle-of-thermopylae",
+  "type": "event",
+  "wiki_title": "Battle of Thermopylae",
+  "name": "Battle of Thermopylae",
+  "aliases": [
+    "Battle of Thermopylai"
+  ],
+  "tagline": "The 480 BCE stand of a Greek army under the Spartan king Leonidas against the Persian invasion",
+  "summary": "The Battle of Thermopylae was fought in August or September 480 BCE at Malis, in northern Greece, between Xerxes I's invading Persian army and a combined Greek force under King Leonidas I of Sparta. It is the opening battle of *Assassin's Creed: Odyssey*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -480,
+    "end": -480,
+    "label": "Second Persian invasion of Greece"
+  },
+  "facts": {
+    "start": {
+      "year": -480,
+      "month": 8,
+      "circa": true,
+      "label": "August or September 480 BCE",
+      "place": "Malis"
+    },
+    "end": {
+      "year": -480,
+      "month": 9,
+      "circa": true,
+      "label": "August or September 480 BCE",
+      "place": "Malis"
+    },
+    "place": "Malis",
+    "outcome": "A technical Persian victory; the Persians went on to sack Athens.",
+    "part_of": "Greco-Persian Wars"
+  },
+  "sections": [
+    {
+      "heading": "Xerxes' invasion",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "[[Darius I of Persia]] had lost the first invasion of Greece at [[Battle of Marathon|Marathon]] in 490 BCE. His son and successor [[Xerxes I of Persia|Xerxes I]] spent years building up his army and fleet for a second attempt, and in 480 BCE he crossed the Hellespont. The [[Cult of Kosmos]] backed him, as did the [[Order of the Ancients]], which had supported Darius and had its own reasons for wanting the Greek world beaten.\n\nThe Persians overran [[Makedonia]] and [[Malis]] and met real resistance only at the [[Hot Gates of Thermopylai|Thermopylai]] pass. It was held by a united Greek army under King [[Leonidas I of Sparta]], who had consulted the [[Pythia (480 BCE)|Pythia]] and defied the Cult's demand that he not oppose its plans."
+    },
+    {
+      "heading": "The fight in the pass",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In the narrow pass the Persians had to attack head-on, and the Greek phalanx held the line and inflicted heavy losses. ||The balance tipped when [[Ephialtes of Trachis]] betrayed the Greeks and showed the Persians a way around the pass to the army's rear. Leonidas, sensing his allies' fear, sent everyone home except his 300 Spartans. The Persians overran and killed them to the last man, and Leonidas died in the fighting. [[Kurush]] also fell, on the Persian side.||\n\nXerxes' army went on to sack [[Athens]], which made Thermopylae a technical victory for him. Word of Leonidas' stand spread and raised Greek morale, and the invasion was halted at the [[Battle of Plataia]] in 479 BCE."
+    },
+    {
+      "heading": "Aftermath",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "Spartans who had been stationed at Thermopylae but were away from the fighting felt they had missed a glorious death, and many killed themselves to avoid living in dishonor. ||@Assassin's Creed: Odyssey: It was said that Xerxes, who usually honored warriors who fought bravely against him, was so angered by Leonidas that he beheaded the body and set the head on a pike.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -490,
+      "label": "490 BCE",
+      "text": "Darius I is defeated at Marathon in the first Persian invasion of Greece.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Marathon Beach",
+      "refs": [
+        "Battle of Marathon"
+      ]
+    },
+    {
+      "year": -480,
+      "month": 8,
+      "circa": true,
+      "label": "August or September 480 BCE",
+      "text": "Xerxes I's army reaches Thermopylai, where the Greek army under Leonidas I holds the pass against him.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Malis",
+      "refs": [
+        "Xerxes I of Persia",
+        "Leonidas I of Sparta"
+      ]
+    },
+    {
+      "year": -480,
+      "month": 8,
+      "circa": true,
+      "label": "August or September 480 BCE",
+      "text": "||Ephialtes of Trachis shows the Persians a path around the pass. Leonidas dismisses the other Greeks and dies with his 300 Spartans.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Hot Gates of Thermopylai",
+      "refs": [
+        "Ephialtes of Trachis",
+        "Leonidas I of Sparta"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -479,
+      "label": "479 BCE",
+      "text": "The Persian invasion is halted by the Greek victory at Plataia.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Battleground of Plataia",
+      "refs": [
+        "Battle of Plataia"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Greco-Persian Wars",
+      "kind": "part-of",
+      "label": "conflict",
+      "note": "The second Persian invasion of Greece."
+    },
+    {
+      "to": "Malis",
+      "kind": "occurred-at",
+      "label": "region of the battle"
+    },
+    {
+      "to": "Hot Gates of Thermopylai",
+      "kind": "occurred-at",
+      "label": "the pass"
+    },
+    {
+      "to": "Battle of Marathon",
+      "kind": "successor-of",
+      "label": "previous battle"
+    },
+    {
+      "to": "Battle of Salamis",
+      "kind": "predecessor-of",
+      "label": "next battle"
+    },
+    {
+      "to": "Leonidas I of Sparta",
+      "kind": "commanded-by",
+      "label": "Greek commander",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Dienekes",
+      "kind": "commanded-by",
+      "label": "Spartan commander",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Xerxes I of Persia",
+      "kind": "commanded-by",
+      "label": "Persian king"
+    },
+    {
+      "to": "Ephialtes of Trachis",
+      "kind": "betrayed-by",
+      "label": "traitor",
+      "note": "He showed the Persians the way around the pass.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "ally-of",
+      "label": "backer of Xerxes"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "ally-of",
+      "label": "backer of Xerxes"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "The opening memory, in which the battle is fought."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Crossover Stories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Popular culture often says 300 Spartans fought the Persians. Historians put anywhere from 5,100 (Herodotos) to 11,200 (Pausanias) Greeks at the battle, and modern estimates give about 7,000.",
+      "kind": "history"
+    },
+    {
+      "text": "Estimates of the Persian army also vary: Herodotos claims more than two million men, while modern estimates run from 120,000 to 300,000.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Battle of Thermopylae",
+      "url": "https://assassinscreed.fandom.com/wiki/Battle_of_Thermopylae",
+      "site": "acwiki"
+    }
+  ]
+}

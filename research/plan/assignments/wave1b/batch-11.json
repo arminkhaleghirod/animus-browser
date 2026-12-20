@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 11,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "evie-frye",
+      "title": "Evie Frye",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ev/evie-frye.wiki",
+      "source_chars": 88934,
+      "wikipedia": "research/cache/wikipedia/text/fr/frye-twins.wiki",
+      "output": "data/entities/character/evie-frye.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "protagonist",
+          "note": "Stealthy twin hunting the Shroud of Eden"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "arkadia",
+  "type": "location",
+  "wiki_title": "Arkadia",
+  "name": "Arkadia",
+  "aliases": [],
+  "tagline": "Farming region in the middle of the Peloponnese, and a grain exporter in the 5th century BCE",
+  "summary": "Arkadia is a regional unit of Greece and a historical region in the middle of the Peloponnese. In the 5th century BCE it exported grain and honey and sat between Athens and Sparta in the struggle over the peninsula. It appears in *Assassin's Creed: Odyssey*, *Assassin's Creed: Rebellion* and *Assassin's Creed: Project Legacy*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -525,
+    "end": -420,
+    "label": "Archaic and Classical Greece"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Peloponnese",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Land and economy",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Project Legacy",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "Arkadia lies at the center of the [[Peloponnese]], an isolated farming country of broad fields and meadows whose highlands are tall enough to bring winter blizzards. By the 5th century BCE it had the biggest farmland on the peninsula and sold [[wheat]], other crops and [[honey]] from its bee farms abroad. Livestock mattered too: people joked that [[Tegea]], the capital, had more animals than residents.\n\nIn Greek myth the region was the homeland of [[Pan]], who was worshipped there as a god of crops, fields and fertility."
+    },
+    {
+      "heading": "Atalanta's race",
+      "media": [
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Late in the 6th century BCE the king of Arkadia was [[Iasius]]. His daughter [[Atalanta]] was a runner whose fame spread beyond the region. By decree her husband had to be a man who outran her, and suitors who failed were executed. She was finally beaten by [[Kyros of Zarax]], an [[Olympic Games|Olympic]] champion and protégé of [[Pythagoras]]. His win came with help: in the ruined [[Abandoned Temple of Aphrodite|Temple of Aphrodite]] in Arkadia's mountains, the [[Isu]] [[Aphrodite]] had given him an [[Apples of Eden|Apple of Eden]].\n\nAnother athlete, [[Arrachion]], came from the fishing village of [[Phigaleia Fishing Port|Phigaleia]] in Arkadia."
+    },
+    {
+      "heading": "Between Athens and Sparta",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "In the Peloponnesian War the region passed between the [[Peloponnesian League]] of [[Sparta]] and the [[Delian League]] of [[Athens]]. Its ruler was [[Lagos]], a pacifist who wanted only to farm and raise his family. ||@Assassin's Creed: Odyssey: The [[Cult of Kosmos]] picked him out for his position and forced him to obey by threatening torture and death for his wife [[Philonoe]] and son [[Niloxenos]].||\n\nIn *Assassin's Creed: Rebellion*, a band of mercenaries is hired by one side or the other to gather intelligence in Arkadia. The same band is sent against the Spartan *polemarch* [[Eustace]] in one story and the Athenian general [[Eugenius]] in another."
+    }
+  ],
+  "moments": [
+    {
+      "year": -525,
+      "circa": true,
+      "label": "Late 6th century BCE",
+      "text": "Atalanta, daughter of King Iasius, loses her footrace to Kyros of Zarax, who has been given an Apple of Eden by Aphrodite.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "refs": [
+        "Atalanta",
+        "Kyros of Zarax",
+        "Iasius"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Peloponnese",
+      "kind": "part-of",
+      "label": "peninsula"
+    },
+    {
+      "to": "Greece",
+      "kind": "part-of",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "setting",
+      "note": "Kyros of Zarax wins Atalanta's footrace with an Apple of Eden."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "The player deals with the ruler Lagos."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "setting",
+      "note": "In the stories Spears for Hire and For Democracy!, mercenaries gather intelligence and are sent against Eustace or Eugenius."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The region is named after Arkas, a son of Zeus and the nymph Kallisto, who was its first king.",
+      "kind": "history"
+    },
+    {
+      "text": "The emblem of Arkadia in *Assassin's Creed: Odyssey* shows the head of Demeter, copied from a design on the region's coinage.",
+      "kind": "development"
+    },
+    {
+      "text": "The name has become a byword for a rural utopia of peaceful, simple living.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Arkadia",
+      "url": "https://assassinscreed.fandom.com/wiki/Arkadia",
+      "site": "acwiki"
+    }
+  ]
+}

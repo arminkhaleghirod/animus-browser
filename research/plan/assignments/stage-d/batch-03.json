@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 3,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "copernicus-conspiracy",
+      "title": "Copernicus Conspiracy",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/co/copernicus-conspiracy.wiki",
+      "source_chars": 4929,
+      "wikipedia": null,
+      "output": "data/entities/media/copernicus-conspiracy.json",
+      "appears_in": []
+    }
+  ]
+}

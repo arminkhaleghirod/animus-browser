@@ -1,0 +1,99 @@
+{
+  "id": "book-shop",
+  "type": "location",
+  "wiki_title": "Book shop",
+  "name": "Book shop",
+  "aliases": [],
+  "tagline": "Shops in Baghdad, Constantinople and Cappadocia that sold books and maps",
+  "summary": "Book shops sold books and maps. They are recorded in Baghdad in the late 9th century and in Constantinople and Cappadocia in the early 16th. They are a feature of *Assassin's Creed: Revelations*, where Ezio Auditore used them to collect rare books.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 870,
+    "end": 1520,
+    "label": "Baghdad, late 9th century, and Constantinople, early 16th century"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Constantinople",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Where books and maps were sold",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Echoes of History"
+      ],
+      "body": "Book shops supplied books and maps. They are recorded in [[Baghdad]] under the [[Abbasid Caliphate]] in the late 9th century, and in [[Constantinople]] and [[Derinkuyu|Cappadocia]] in the early 16th.\n\n[[Ezio Auditore da Firenze]], Mentor of the [[Italian Brotherhood of Assassins|Italian Assassins]], paid in [[akçe]] to renovate the shops and to buy from them while he was in the [[Ottoman Empire]]."
+    },
+    {
+      "heading": "What the shops stocked",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "The Constantinople shops sold fourteen titles. The cheapest was Homer's *[[Odyssey (epic poem)|Odyssey]]* at 201 akçe, and the dearest was Sima Qian's *[[Record of the Grand Historian]]* at 44,505. Between them came the *[[Aeneid]]*, Ptolemy's *[[Geography]]*, the *[[Heimskringla]]*, Ovid's *[[Metamorphoses]]*, Roger Bacon's *[[Opus Majus]]* and *[[The Secret History of the Mongols]]*, among others. Cappadocia added four more, starting at 59,800 akçe for the *[[Digenes Akritas]]* and reaching 97,750 for Photius's *[[Bibliotheca]]*.\n\nTwelve maps were on sale too. Eleven of them showed where treasure chests lay in Constantinople and Cappadocia, with prices from 828 akçe for the first Galata map. The twelfth and dearest, at 12,075 akçe, showed the pages of [[Ishak Pasha]]'s memoir. It could only be bought after collecting 25 [[Animus data fragment]]s."
+    },
+    {
+      "heading": "The Polo books",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "The [[Maffeo Polo|Polo]] [[Niccolò Polo|brothers]] had hidden ten books in Constantinople, and Ezio found them with his [[Eagle Vision|Eagle Sense]]. They include *[[The Travels of Marco Polo]]*, the *[[Iliad]]*, *[[The Canterbury Tales]]* and *[[One Thousand and One Nights]]*. Owning every book on offer in Constantinople and Cappadocia earned the achievement \"Sage\"."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Constantinople",
+      "kind": "located-in",
+      "label": "city",
+      "note": "Shops in the city sold fourteen titles and several treasure maps."
+    },
+    {
+      "to": "Derinkuyu",
+      "kind": "located-in",
+      "label": "Cappadocia",
+      "note": "Cappadocia had its own shops, with four more titles."
+    },
+    {
+      "to": "Baghdad",
+      "kind": "located-in",
+      "label": "city",
+      "note": "Shops there supplied books and maps in the late 9th century."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Ezio renovates the shops and buys books and maps from them."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Book shops and books took over the role that art merchants and paintings had in *Assassin's Creed II* and *Assassin's Creed: Brotherhood*.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Book shop",
+      "url": "https://assassinscreed.fandom.com/wiki/Book_shop",
+      "site": "acwiki"
+    },
+    {
+      "title": "Echoes of History",
+      "url": "https://assassinscreed.fandom.com/wiki/Echoes_of_History",
+      "site": "acwiki"
+    }
+  ]
+}

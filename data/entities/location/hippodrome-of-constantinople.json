@@ -1,0 +1,156 @@
+{
+  "id": "hippodrome-of-constantinople",
+  "type": "location",
+  "wiki_title": "Hippodrome of Constantinople",
+  "name": "Hippodrome of Constantinople",
+  "aliases": [
+    "Hippodrome",
+    "Sultanahmet Meydanı",
+    "Atmeydanı"
+  ],
+  "tagline": "Chariot-racing circus and social center of Constantinople",
+  "summary": "The Hippodrome of Constantinople was the city's circus and its sporting and social center, in the Imperial District. It held an obelisk brought from Egypt, and a viewpoint on one of its columns. It appears in *Assassin's Creed: Revelations* and in the novel *Assassin's Creed: The Golden City*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 867,
+    "end": 1511,
+    "label": "Byzantine and Ottoman Constantinople"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Constantinople",
+    "real_world": true,
+    "status": "Ruined; the site is now Sultanahmet Meydanı, a public square"
+  },
+  "sections": [
+    {
+      "heading": "A Greek-era circus",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "The Hippodrome stood in the [[Imperial District]] of [[Constantinople]]. Its original structure dates to the pre-Roman city of [[Byzantine Empire|Byzantium]], and it was one of the clearest remnants of the city's Greek origins. [[Constantine I|Constantine the Great]] enlarged and improved it, and it stayed in use for nearly 800 years.\n\nAn [[Obelisk of Theodosius|obelisk]] that [[Theodosius I]] had brought from [[Egypt]] stood inside, and one of its columns carried a [[viewpoint]]."
+    },
+    {
+      "heading": "Basil's race of 867",
+      "media": [
+        "Assassin's Creed: The Golden City"
+      ],
+      "body": "In 867 Emperor [[Basil I]] staged a race at the Hippodrome to draw attention away from a recent attack on his palace, and offered to drive for the green team himself. The Hidden Ones [[Basim Ibn Ishaq]] and [[Hytham]] and the [[Varangian]] guard [[Thyra (Eagle Clan)|Thyra]] used the day to bait the [[Order of the Ancients]] into striking at Prince [[Leo VI the Wise|Leo]], so that they could kill the Order's members and their leader, [[Isaac]].\n\nDuring the emperor's race Basim tossed a spike into the path of Basil's chariot, and the fall injured the emperor. An Order member then loosed an arrow at the imperial box. In the panic that followed, Order members set on the Varangian guards around the royal family, and two of them abducted Leo. The Hidden Ones, Thyra and the Varangian [[Justin]] killed the attackers and went after the kidnappers, who dropped two levels down outside the building. The chase ended in an alley, where more Order members under Isaac showed themselves. ||All the Ancients were killed in the fight there, and Leo was rescued.||"
+    },
+    {
+      "heading": "Decay and the modern square",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "After 1200 the Hippodrome fell into disrepair around the time of the [[Fourth Crusade]], when armies from the West, sent by Pope [[Innocent III]] toward the [[Levant|Holy Land]], sacked Constantinople. The Byzantine emperor [[Michael VIII Palaiologos|Michael Palaiologos]] retook the city in 1261 with the arena in poor condition and did not restore it. When the [[Ottoman Empire|Ottomans]] took the city in 1453, repair became even less likely, because the Turks had no interest in chariot racing.\n\nThe site is now a square called Sultanahmet Meydanı, which some Turkish residents call the Atmeydanı, or Horse Square."
+    },
+    {
+      "heading": "Ezio at the Hippodrome, 1511",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1511 [[Ezio Auditore da Firenze|Ezio Auditore]] met [[Yusuf Tazim]] here to discuss stopping an [[Attack on Prince Suleiman|attack]] on Prince [[Suleiman I|Suleiman]]. Later he and another Assassin followed the actress [[Lysistrata]] to the Hippodrome and found the bodies of her victims. Ezio also came back to find a copy of *The Travels of Marco Polo*, which he donated to [[Sofia Sartor]]'s [[book shop]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 867,
+      "label": "867",
+      "text": "Emperor Basil I stages a race at the Hippodrome while Hidden Ones and Varangians set a trap for the Order of the Ancients.",
+      "media": [
+        "Assassin's Creed: The Golden City"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Basil I",
+        "Basim Ibn Ishaq",
+        "Isaac"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1200,
+      "circa": true,
+      "label": "After 1200",
+      "text": "The Hippodrome begins to fall into disrepair around the time of the Fourth Crusade.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Fourth Crusade"
+      ]
+    },
+    {
+      "year": 1261,
+      "label": "1261",
+      "text": "Michael VIII Palaiologos recaptures Constantinople and does not restore the Hippodrome.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Michael VIII Palaiologos"
+      ]
+    },
+    {
+      "year": 1453,
+      "label": "1453",
+      "text": "The Ottomans take the city, and chariot racing does not return.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ottoman Empire"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Ezio Auditore meets Yusuf Tazim at the Hippodrome to discuss the plot against Prince Suleiman.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Yusuf Tazim",
+        "Suleiman I"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Constantinople",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Imperial District",
+      "kind": "located-in",
+      "label": "district"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Ezio meets Yusuf Tazim here, follows Lysistrata to the arena, and recovers a copy of The Travels of Marco Polo."
+    },
+    {
+      "media": "Assassin's Creed: The Golden City",
+      "role": "setting",
+      "note": "Emperor Basil I stages a race during which Hidden Ones and Varangians set a trap for the Order of the Ancients."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Hippodrome of Constantinople",
+      "url": "https://assassinscreed.fandom.com/wiki/Hippodrome_of_Constantinople",
+      "site": "acwiki"
+    }
+  ]
+}

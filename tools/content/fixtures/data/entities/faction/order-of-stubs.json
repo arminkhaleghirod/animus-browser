@@ -1,0 +1,54 @@
+{
+  "id": "order-of-stubs",
+  "type": "faction",
+  "wiki_title": "Order of Stubs",
+  "name": "Order of Stubs",
+  "aliases": [
+    "The Stubs"
+  ],
+  "tagline": "Invented secret society of fixture makers",
+  "summary": "The Order of Stubs is an invented society based in [[Fixtureville]]. It trains couriers and keeps records.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "order",
+    "founded": -300,
+    "headquarters": "Fixtureville",
+    "leaders": [
+      {
+        "who": "Testa Fixturo",
+        "from": -30,
+        "to": 10
+      }
+    ],
+    "creed": "Keep every record and answer to no senator."
+  },
+  "sections": [
+    {
+      "heading": "Structure",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "body": "A Grand Master leads three cells. New members work as couriers first."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Fixtureville",
+      "kind": "based-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Fixture's Creed",
+      "role": "major"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

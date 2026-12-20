@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 17,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "jack-the-ripper-dlc",
+      "title": "Jack the Ripper (DLC)",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/jack-the-ripper-dlc.wiki",
+      "source_chars": 5292,
+      "wikipedia": null,
+      "output": "data/entities/media/jack-the-ripper-dlc.json",
+      "appears_in": []
+    }
+  ]
+}

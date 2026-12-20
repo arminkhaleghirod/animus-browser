@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "batch": 7,
+  "of": 13,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-origins/07.md",
+  "pages": [
+    {
+      "title": "Fall of an Empire, Rise of Another",
+      "slug": "fall-of-an-empire-rise-of-another",
+      "path": "research/cache/acwiki/text/fa/fall-of-an-empire-rise-of-another.wiki",
+      "date": "46 BCE15 March 44 BCE17 March 44 BCE",
+      "location": "Tyrrhenian SeaRome, Roman Republic",
+      "source": "Aya",
+      "length": 20963
+    },
+    {
+      "title": "Birth of the Creed",
+      "slug": "birth-of-the-creed",
+      "path": "research/cache/acwiki/text/bi/birth-of-the-creed.wiki",
+      "date": "43 BCE",
+      "location": "Rome, Roman RepublicMemphis, Ptolemaic Kingdom",
+      "source": "AyaBayek",
+      "length": 4664
+    }
+  ]
+}

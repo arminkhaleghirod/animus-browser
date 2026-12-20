@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 52,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "alannah-ryan",
+      "title": "Alannah Ryan",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/al/alannah-ryan.wiki",
+      "source_chars": 4167,
+      "wikipedia": null,
+      "output": "data/entities/character/alannah-ryan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Present-day Assassin cell member in London"
+        }
+      ]
+    },
+    {
+      "id": "mori-ranmaru",
+      "title": "Mori Ranmaru",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/mo/mori-ranmaru.wiki",
+      "source_chars": 4126,
+      "wikipedia": null,
+      "output": "data/entities/character/mori-ranmaru.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "supporting",
+          "note": "Nobunaga's retainer and lover, killed at Honnō-ji."
+        }
+      ]
+    },
+    {
+      "id": "pompey",
+      "title": "Pompey",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/po/pompey.wiki",
+      "source_chars": 4124,
+      "wikipedia": null,
+      "output": "data/entities/character/pompey.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Roman general allied with Cleopatra; killed before Bayek can save him."
+        }
+      ]
+    }
+  ]
+}

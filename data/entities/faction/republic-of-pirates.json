@@ -1,0 +1,262 @@
+{
+  "id": "republic-of-pirates",
+  "type": "faction",
+  "wiki_title": "Republic of Pirates",
+  "name": "Republic of Pirates",
+  "aliases": [
+    "Flying Gang",
+    "Pirate Republic"
+  ],
+  "tagline": "Anarchic pirate proto-state founded at Nassau during the Golden Age of Piracy",
+  "summary": "The Republic of Pirates, also called the Flying Gang, was a community of British pirates that proclaimed itself a free republic in Nassau in 1706. It had no administration, and its best-known residents included Edward Thatch, Jack Rackham and Charles Vane. It is the setting of Edward Kenway's years as a pirate in *Assassin's Creed IV: Black Flag*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1706,
+    "end": 1718,
+    "label": "Golden Age of Piracy"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 1706,
+      "label": "1706",
+      "place": "Nassau"
+    },
+    "dissolved": {
+      "year": 1718,
+      "label": "1718"
+    },
+    "headquarters": "Nassau",
+    "creed": "Live as free men under no authority, with unrestricted freedom as the only principle."
+  },
+  "sections": [
+    {
+      "heading": "A republic without a state",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Pirates"
+      ],
+      "body": "British pirates settled in [[Nassau]] in 1706, in the middle of the [[Golden Age of Piracy]], and proclaimed a republic founded on pure freedom. They set up no administration, so the republic never became the state its founders imagined. [[Edward Thatch]], [[Jack Rackham]] and [[Charles Vane]] were among the notorious pirates who used Nassau as their base.\n\nBy 1718 the community could not keep its people supplied with basics such as sanitation, [[medicine]] and [[rum]]. In 1717 [[Olivier Levasseur]] told Vane that men of means and intellect must be a rare sight in his republic. Vane answered that it was a confederation of drunkards and dunces, but of free men."
+    },
+    {
+      "heading": "Shortages and defections",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Pirates"
+      ],
+      "body": "Thatch blockaded [[Charleston]] in [[South Carolina]] in May 1718 to take medical supplies, a move driven by the pressure to rescue the failing republic (the [[Siege of Charles-Towne]]). ||@Assassin's Creed IV: Black Flag: [[Benjamin Hornigold]] lost faith in the republic, went over to the [[British Empire]] and turned on his former fellow pirates.||"
+    },
+    {
+      "heading": "Woodes Rogers and the royal pardon",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "On 22 July 1718 [[Woodes Rogers]], a Caribbean Templar and the new governor of [[The Bahamas]], reached Nassau. His orders were to wipe out the pirates and retake the island. He offered a royal pardon to every pirate who accepted it by 5 September 1718, the method that had worked in [[Madagascar]].\n\n||Edward Kenway and Vane broke through the British blockade with a [[fireship]] and escaped, but the empire annexed Nassau again before the end of the year, and the republic was finished.||"
+    },
+    {
+      "heading": "After the republic",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "body": "||@Assassin's Creed IV: Black Flag: Piracy in the Caribbean declined sharply after the collapse, and the Golden Age ended a few years later. Edward Kenway, one of the last of the republic's pirates, gave up piracy and joined the [[Assassins]].|| ||@Assassin's Creed: Forgotten Temple: In 1725 Edward founded the [[Zhawang Corporation|Zhang Wei Union]], a merchant company in [[Southeast Asia]] built on the republic's ideals of freedom and equality. It was a spiritual successor to the republic, but a legitimate business that kept to ethical practice.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1706,
+      "label": "1706",
+      "text": "British pirates proclaim the Republic of Pirates in Nassau.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau"
+    },
+    {
+      "year": 1717,
+      "label": "1717",
+      "text": "Olivier Levasseur and Charles Vane discuss the Pirate Republic.",
+      "media": [
+        "Assassin's Creed: Pirates"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Olivier Levasseur",
+        "Charles Vane"
+      ]
+    },
+    {
+      "year": 1718,
+      "month": 5,
+      "label": "May 1718",
+      "text": "Edward Thatch blockades Charleston, South Carolina, to obtain medical supplies for the republic.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Charleston",
+      "refs": [
+        "Edward Thatch",
+        "Siege of Charles-Towne"
+      ]
+    },
+    {
+      "year": 1718,
+      "month": 7,
+      "day": 22,
+      "label": "22 July 1718",
+      "text": "Woodes Rogers arrives in Nassau as the new governor of the Bahamas, tasked with ending piracy there.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Woodes Rogers"
+      ]
+    },
+    {
+      "year": 1718,
+      "month": 9,
+      "day": 5,
+      "label": "5 September 1718",
+      "text": "The royal pardon offered to the pirates of Nassau expires.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau"
+    },
+    {
+      "year": 1718,
+      "label": "Late 1718",
+      "text": "The British Empire re-annexes Nassau and the republic ends.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Edward Kenway establishes the Zhang Wei Union in Southeast Asia, inspired by the republic's principles.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "Zhawang Corporation"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Forgotten Temple"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Nassau",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Golden Age of Piracy",
+      "kind": "part-of",
+      "label": "era"
+    },
+    {
+      "to": "Edward Thatch",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Jack Rackham",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Charles Vane",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "served-by",
+      "label": "member",
+      "note": "One of its last surviving pirates."
+    },
+    {
+      "to": "Benjamin Hornigold",
+      "kind": "betrayed-by",
+      "label": "former member",
+      "note": "He lost faith in the republic and defected to the British.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Woodes Rogers",
+      "kind": "enemy-of",
+      "label": "governor sent to end it",
+      "note": "He offered a pardon deadline of 5 September 1718."
+    },
+    {
+      "to": "British Empire",
+      "kind": "enemy-of",
+      "label": "power that retook Nassau"
+    },
+    {
+      "to": "Zhawang Corporation",
+      "kind": "predecessor-of",
+      "label": "spiritual successor",
+      "note": "Edward Kenway founded the company in 1725 on the republic's ideals.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Forgotten Temple"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major",
+      "note": "Nassau is the republic's capital, and Edward Kenway's years there belong to its last decade."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "supporting",
+      "note": "Levasseur and Vane discuss it in 1717."
+    },
+    {
+      "media": "Assassin's Creed IV Black Flag: Blackbeard – The Lost Journal",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Republic of Pirates",
+      "url": "https://assassinscreed.fandom.com/wiki/Republic_of_Pirates",
+      "site": "acwiki"
+    }
+  ]
+}

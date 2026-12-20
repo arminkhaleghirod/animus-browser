@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 30,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "khenut",
+      "title": "Khenut",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/kh/khenut.wiki",
+      "source_chars": 8214,
+      "wikipedia": null,
+      "output": "data/entities/character/khenut.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Hotephres' wife, whose household Bayek visits for the ledger."
+        }
+      ]
+    },
+    {
+      "id": "kong",
+      "title": "Kong",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ko/kong.wiki",
+      "source_chars": 8211,
+      "wikipedia": null,
+      "output": "data/entities/character/kong.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Basim's friend who helps him in Karkh."
+        }
+      ]
+    },
+    {
+      "id": "rudjek",
+      "title": "Rudjek",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ru/rudjek.wiki",
+      "source_chars": 8157,
+      "wikipedia": null,
+      "output": "data/entities/character/rudjek.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "The Heron, first target, killed inside the Bent Pyramid."
+        }
+      ]
+    }
+  ]
+}

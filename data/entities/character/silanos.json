@@ -1,0 +1,152 @@
+{
+  "id": "silanos",
+  "type": "character",
+  "wiki_title": "Silanos",
+  "name": "Silanos of Paros",
+  "aliases": [
+    "Silanos"
+  ],
+  "tagline": "Obligarch of Paros during the Peloponnesian War",
+  "summary": "Silanos of Paros was the obligarch of Paros Island during the Peloponnesian War, and captain of the trireme Amber Dawn. He appears in *Assassin's Creed: Odyssey* as an enemy of Myrrine, the leader of neighbouring Naxos.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -429,
+    "end": -429,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "died": {
+      "year": -429,
+      "label": "429 BCE",
+      "place": "Aegean Sea",
+      "cause": "wounds after being thrown from his ship in a ramming",
+      "killer": "Kassandra"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Greek",
+    "occupations": [
+      "obligarch of Paros",
+      "ship captain"
+    ],
+    "affiliations": [
+      {
+        "group": "Cult of Kosmos"
+      },
+      {
+        "group": "Peloponnesian League"
+      },
+      {
+        "group": "Paros Island"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Ruler of Paros",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Silanos was the obligarch of [[Paros Island]] while the [[Peloponnesian War]] was under way. ||He belonged to the [[Cult of Kosmos]], which had [[Peloponnesian League (Cult of Kosmos)|infiltrated]] the [[Peloponnesian League]].|| When he learned where [[Myrrine]] was and that she now led [[Naxos Island]], ||the Cult removed the ruler of Paros so that Silanos could take the post.|| ||He also posed as an [[Athens|Athenian]] [[strategos]]|| to win the Parians over to his plan of bringing Myrrine down and conquering Naxos."
+    },
+    {
+      "heading": "War against Naxos",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (The Official Novelization)"
+      ],
+      "body": "Silanos ambushed and captured [[Euneas]], an admiral close to Myrrine. His men tried to break Euneas so that he would betray Naxos and Myrrine, but the [[Sparta]]n mercenary [[Kassandra]] rescued the admiral first.\n\nAfter Kassandra had foiled the Cult's attempt on Myrrine's life, she joined Myrrine's Spartan forces aboard the [[Adrestia]] to meet the Parian fleet. Silanos captained the [[trireme]] [[Amber Dawn|*Amber Dawn*]]. ||@Assassin's Creed: Odyssey: He died in the battle, in the Aegean Sea.|| ||@Assassin's Creed: Odyssey (The Official Novelization): The *Adrestia* rammed the *Amber Dawn* and threw him from the deck, which cost him the lower half of his body. He saw fish feeding on his entrails before he died of his wounds.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "Silanos dies in the Aegean Sea. In the novelization the Adrestia rams his ship, the Amber Dawn, and throws him overboard.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (The Official Novelization)"
+      ],
+      "place": "Aegean Sea",
+      "refs": [
+        "Adrestia",
+        "Amber Dawn"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Paros Island",
+      "kind": "ruled",
+      "label": "obligarch"
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "member-of",
+      "label": "cult",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Peloponnesian League (Cult of Kosmos)",
+      "kind": "participated-in",
+      "label": "cult infiltration of the League",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Myrrine",
+      "kind": "enemy-of",
+      "label": "leader of Naxos",
+      "note": "He planned to bring her down and conquer Naxos."
+    },
+    {
+      "to": "Euneas",
+      "kind": "enemy-of",
+      "label": "captured admiral",
+      "note": "He captured Euneas and had him tortured to turn him against Myrrine."
+    },
+    {
+      "to": "Kassandra",
+      "kind": "killed-by",
+      "label": "mercenary",
+      "certainty": "inferred",
+      "note": "He died in the naval battle against the Adrestia, and the wiki credits the player's attack on his ship with the kill.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Amber Dawn",
+      "kind": "commanded",
+      "label": "flagship trireme"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (The Official Novelization)",
+      "role": "antagonist"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Silanos is fought at sea, so the player can sink the Amber Dawn instead of boarding it. The rewards for killing him are paid out either way, and his death does not have to be confirmed.",
+      "kind": "continuity",
+      "spoiler": "major"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Silanos",
+      "url": "https://assassinscreed.fandom.com/wiki/Silanos",
+      "site": "acwiki"
+    }
+  ]
+}

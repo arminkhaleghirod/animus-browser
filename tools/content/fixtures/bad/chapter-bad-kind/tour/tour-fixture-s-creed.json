@@ -1,0 +1,70 @@
+{
+  "id": "tour-fixture-s-creed",
+  "title": "The Fixtureville affair",
+  "media": "Fixture's Creed",
+  "kind": "future",
+  "period_label": "Fixtureville, 49 BCE to 14 CE",
+  "years": {
+    "start": -49,
+    "end": 14
+  },
+  "released": "2009-11-17",
+  "protagonists": [
+    "Testa Fixturo"
+  ],
+  "synopsis": "A senator grows up in a river city and joins a secret order. The chapter follows her from the civil wars to the end of her life.",
+  "sections": [
+    {
+      "title": "A river birth",
+      "date_label": "Fixtureville, March 49 BCE",
+      "year": -49,
+      "places": [
+        "Fixtureville"
+      ],
+      "featured": [
+        "Testa Fixturo",
+        "Mario Mockito"
+      ],
+      "brief": "Testa is born in the river city. Her father sells grain.",
+      "body": "Testa is born in [[Fixtureville]] on the fifteenth of March. [[Mario Mockito]] names her after a river god."
+    },
+    {
+      "title": "The cellar",
+      "date_label": "Fixtureville, summer 47 BCE",
+      "year": -47,
+      "places": [
+        "Fixtureville"
+      ],
+      "featured": [
+        "Mario Mockito",
+        "Apple of Mocking"
+      ],
+      "brief": "Mario finds a strange fruit in a cellar.",
+      "body": "Mario digs out the [[Apple of Mocking]] while clearing a flooded cellar. ||He sells it to the Order for a year of grain||. ||@Fixture's Creed: Brotherhood of Stubs: The Order later returns it||."
+    },
+    {
+      "title": "The last winter",
+      "date_label": "Fixtureville, 14 CE",
+      "year": 14,
+      "places": [
+        "Fixtureville",
+        "Cafe d’Epreuve"
+      ],
+      "featured": [
+        "Testa Fixturo"
+      ],
+      "brief": "Testa spends her last winter in the city.",
+      "body": "Testa winters in [[Fixtureville]]. ||She dies in her sleep in August||."
+    }
+  ],
+  "threads": [
+    "id:thread-mock-apple-chain"
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

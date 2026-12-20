@@ -1,0 +1,171 @@
+{
+  "id": "spanish-treasure-fleet",
+  "type": "event",
+  "wiki_title": "Spanish Treasure Fleet",
+  "name": "Spanish Treasure Fleet",
+  "aliases": [
+    "1715 Treasure Fleet"
+  ],
+  "tagline": "Annual Spanish convoys carrying New World silver and gold, wrecked by a hurricane in 1715",
+  "summary": "The Spanish Treasure Fleets were annual convoys that carried gold, silver and jewels from Spain's American colonies across the Atlantic to Spanish ports. In *Assassin's Creed IV: Black Flag* the fleet that sailed in 1715 was wrecked by a hurricane in the Caribbean, and its one surviving ship became the Jackdaw of the pirate Edward Kenway.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1713,
+    "end": 1716,
+    "label": "Golden Age of Piracy"
+  },
+  "facts": {
+    "start": {
+      "year": 1715,
+      "month": 7,
+      "day": 13,
+      "label": "13 July 1715",
+      "place": "Havana"
+    },
+    "place": "Caribbean",
+    "outcome": "A hurricane destroyed eleven of the twelve ships of the 1715 fleet and spilled its cargo of gold reales into the sea."
+  },
+  "sections": [
+    {
+      "heading": "The convoys",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "The Treasure Fleets were convoys of warships that left Spanish New World ports such as [[Havana]]. They loaded mule trains of gold, silver and jewels from colonies in [[South America]], among them [[Peru]], and carried them across the [[Atlantic Ocean]] to Cádiz and [[Seville]]. The fleets were exposed to tropical storms. Those of 1622, 1715, 1733 and 1750 were all ruined by hurricanes, and a fortune in gold [[real]]es went into the sea."
+    },
+    {
+      "heading": "1713: the Sea Dog's Bite",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "In 1713 the pirate crew of the [[Sea Dog's Bite]] heard of a sunken treasure galleon and sailed to [[Kingston]] to find a Spanish sailor who had served on it. They saved him from the [[Royal Navy]], and in return for a share of the loot he took them to the wreck in [[the Bahamas]]. Navy Captain [[Blount]] had beaten them there. The pirates stole the treasure from his camp and sank his Man O' War when it attacked them during their escape."
+    },
+    {
+      "heading": "1715: the hurricane",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "On 13 July 1715 a fleet under Captain-General Don Juan Esteban de Ubilla left Havana. Six days later a severe hurricane struck and destroyed eleven of its twelve ships. The survivor was the brig *El Dorado*. The pirates [[Edward Kenway]] and [[Adéwalé]] had stolen it while escaping from imprisonment aboard another ship of the fleet. Kenway kept the brig and renamed it the [[Jackdaw]].\n\nNews of the wreck spread quickly. [[Edward Thatch]] said he wanted to dive the wrecks for treasure, and Kenway guessed that about a million pounds' worth of reales had sunk. Thatch later asked Kenway to dive to the wreck of the [[San Ignacio]] for medicine for the people of [[Nassau]], though the cures he found were spoiled."
+    },
+    {
+      "heading": "1716: Bellamy's treasure",
+      "media": [
+        "Assassin's Creed: Pirates"
+      ],
+      "body": "In November 1716 the pirates [[Alonzo Batilla]], [[Olivier Levasseur]] and [[Samuel Bellamy]] attacked another Treasure Fleet. When the fleet saw them it tried to leave, and Batilla chased and engaged it. Batilla could not find Bellamy's \"treasure\", which was ||a [[Fragment of Eden]]||. One frigate of the fleet's six ships survived. The pirates had to abandon it when [[Francis Hume]] confronted them."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1713,
+      "label": "1713",
+      "text": "The crew of the Sea Dog's Bite hunts a sunken treasure galleon in the Bahamas and loots Captain Blount's camp.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "the Bahamas",
+      "refs": [
+        "Sea Dog's Bite",
+        "Blount"
+      ]
+    },
+    {
+      "year": 1715,
+      "month": 7,
+      "day": 13,
+      "label": "13 July 1715",
+      "text": "The Treasure Fleet under Don Juan Esteban de Ubilla leaves Havana.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Havana"
+    },
+    {
+      "year": 1715,
+      "month": 7,
+      "day": 19,
+      "label": "19 July 1715",
+      "text": "A hurricane destroys eleven of the fleet's twelve ships. The brig El Dorado, taken by Edward Kenway and Adéwalé, is the survivor.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Caribbean",
+      "refs": [
+        "Edward Kenway",
+        "Adéwalé"
+      ]
+    },
+    {
+      "year": 1716,
+      "month": 11,
+      "label": "November 1716",
+      "text": "The pirates Alonzo Batilla, Olivier Levasseur and Samuel Bellamy attack another Treasure Fleet and one of six ships survives.",
+      "media": [
+        "Assassin's Creed: Pirates"
+      ],
+      "refs": [
+        "Alonzo Batilla",
+        "Olivier Levasseur",
+        "Samuel Bellamy"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "War of the Spanish Succession",
+      "kind": "successor-of",
+      "label": "preceding conflict"
+    },
+    {
+      "to": "Attacks on Tulum",
+      "kind": "predecessor-of",
+      "label": "next event"
+    },
+    {
+      "to": "Havana",
+      "kind": "occurred-at",
+      "label": "departure port"
+    },
+    {
+      "to": "Caribbean",
+      "kind": "occurred-at",
+      "label": "site of the wreck"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major",
+      "note": "The 1715 wreck leaves one surviving ship, the brig that Edward Kenway takes as his own."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "supporting",
+      "note": "The 1716 fleet is attacked by Batilla, Levasseur and Bellamy."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting",
+      "note": "The Dead Men's Gold story follows the 1713 fleet."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Spanish Treasure Fleet",
+      "url": "https://assassinscreed.fandom.com/wiki/Spanish_Treasure_Fleet",
+      "site": "acwiki"
+    }
+  ]
+}

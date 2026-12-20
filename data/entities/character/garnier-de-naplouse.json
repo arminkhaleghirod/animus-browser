@@ -1,0 +1,254 @@
+{
+  "id": "garnier-de-naplouse",
+  "type": "character",
+  "wiki_title": "Garnier de Naplouse",
+  "name": "Garnier de Naplouse",
+  "aliases": [
+    "Garnier de Nablus"
+  ],
+  "tagline": "Tenth Grand Master of the Knights Hospitalier and physician of the Acre hospital",
+  "summary": "Garnier de Naplouse was a French physician and the tenth Grand Master of the Knights Hospitalier. In 1191 he ran the Hospitalier hospital in the Poor District of Acre, where rumours of his treatments kept civilians away. He appears in *Assassin's Creed*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1147,
+    "end": 1191,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "born": {
+      "year": 1147,
+      "circa": true,
+      "label": "c. 1147",
+      "place": "Kingdom of France"
+    },
+    "died": {
+      "year": 1191,
+      "month": 7,
+      "label": "July 1191",
+      "place": "Acre",
+      "cause": "stabbed with a Hidden Blade",
+      "killer": "Altaïr Ibn-La'Ahad"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "doctor",
+      "Grand Master of the Knights Hospitalier"
+    ],
+    "affiliations": [
+      {
+        "group": "Knights Hospitalier",
+        "role": "commander of the hospital in Jerusalem, later Grand Master",
+        "from": 1177
+      },
+      {
+        "group": "Levantine Rite of the Templar Order"
+      }
+    ],
+    "historical": true,
+    "voice": "Hubert Fielden",
+    "first_appearance": "Assassin's Creed"
+  },
+  "sections": [
+    {
+      "heading": "A doctor of the Hospitaliers",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Official Game Guide"
+      ],
+      "body": "The Knights Hospitalier began after the [[First Crusade]] as an order that nursed pilgrims from an infirmary near the [[Church of the Holy Sepulchre]] in [[Jerusalem]], and grew into an armed escort that became, with the Templars, a dominant Christian force. Garnier joined its service in 1177 as commander of the hospital in Jerusalem and was promoted ten years later, eventually becoming its tenth Grand Master.\n\nHe was exiled from [[France]] for the cruel treatment of his patients, whom he regarded as subjects for testing new cures. In [[Tyre]] he returned to the same practices and was expelled again. His family had given a large sum to King [[Richard I of England|Richard I]]'s war effort, which won him shelter in [[Acre]]. After the [[siege of Acre]] he was given charge of the Poor District, set up in the Hospitalier hospital and continued his experiments. A herald proclaimed him a tireless, peerless healer to keep the public hopeful, but rumours spread and civilians came to dread the building."
+    },
+    {
+      "heading": "The fortress and its patients",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "From the [[Hospitalier Fortress]] Garnier ruled through guards whom he said he had freed from the prisons of their own minds. They were former madmen made obedient by his chemical treatments. Patients walked the halls freely, but his own workspace was closed to all but authorised scholars, archers covered the rooftops, and anyone who tried to escape had their legs broken as a warning to the rest."
+    },
+    {
+      "heading": "Subjects, supplies and substitutes",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed",
+      "body": "Garnier was a secret member of the [[Levantine Rite of the Templar Order|Levantine Templars]]. The slave trader [[Talal]] in Jerusalem supplied him with test subjects, kidnapped foreigners who would raise no suspicion in Acre, and the Damascus merchant [[Tamir]] provided arms and armour. When the Templars lost the [[Apple of Eden 2|Apple of Eden]] to the Assassins, Garnier wrote to the Grand Master, [[Robert de Sablé]], fearing exposure. He then tried to reproduce its influence with herbal mixtures. The effects were short-lived and subjects built up a tolerance, so doses rose until they died."
+    },
+    {
+      "heading": "Altaïr in the hospital",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "In 1191 the Assassin [[Altaïr Ibn-La'Ahad]] entered the fortress. A frightened patient bolted for the entrance and was caught by the guards. Garnier tried to calm him, but the man shouted that the doctor was taking souls. Garnier took this as proof that the man was not yet cured and ordered his legs broken.\n\nThe crowd was dismissed and he returned to work. ||Altaïr found him and killed him with his [[Hidden Blade]]. Garnier said he had acted out of love for the \"children\" he had pulled from sewers, brothels and prisons, pointed to his guards as proof, and feared that they and the rest would sink back into madness without him. Asked whether he truly believed he had been helping them, he replied that he knew it. Altaïr slipped out and reported to the local [[Assassin bureau]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1147,
+      "circa": true,
+      "label": "c. 1147",
+      "text": "Born in the Kingdom of France.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 1177,
+      "label": "1177",
+      "text": "Begins service with the Knights Hospitalier as commander of the hospital in Jerusalem.",
+      "media": [
+        "Assassin's Creed: Official Game Guide"
+      ],
+      "place": "Jerusalem"
+    },
+    {
+      "year": 1187,
+      "circa": true,
+      "label": "c. 1187",
+      "text": "Promoted within the Hospitalier order a decade after joining.",
+      "media": [
+        "Assassin's Creed: Official Game Guide"
+      ]
+    },
+    {
+      "year": 1191,
+      "circa": true,
+      "label": "After the siege of Acre, 1191",
+      "text": "Granted jurisdiction over the Poor District of Acre and sets up in the Hospitalier hospital.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Acre",
+      "refs": [
+        "siege of Acre"
+      ]
+    },
+    {
+      "year": 1191,
+      "month": 7,
+      "label": "July 1191",
+      "text": "||Killed in the Hospitalier Fortress by Altaïr Ibn-La'Ahad.||",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Acre",
+      "refs": [
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Knights Hospitalier",
+      "kind": "member-of",
+      "label": "tenth Grand Master"
+    },
+    {
+      "to": "Levantine Rite of the Templar Order",
+      "kind": "member-of",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Robert de Sablé",
+      "kind": "ally-of",
+      "label": "Templar Grand Master",
+      "note": "Garnier wrote to him of his fear of discovery after the Apple was lost.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Talal",
+      "kind": "served-by",
+      "label": "slave trader",
+      "note": "Supplied kidnapped subjects from Jerusalem.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Tamir",
+      "kind": "served-by",
+      "label": "merchant",
+      "note": "Supplied arms and armour from Damascus.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "enemy-of",
+      "label": "Assassin"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Acre",
+      "kind": "based-in"
+    },
+    {
+      "to": "Tyre",
+      "kind": "lived-in",
+      "note": "Expelled for repeating his experiments."
+    },
+    {
+      "to": "Hospitalier Fortress",
+      "kind": "based-in"
+    },
+    {
+      "to": "Acre",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "Doctor and Grand Master of the Hospitaliers, met by Altaïr in Acre."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The real Garnier fought at the Battle of Arsuf and died in 1192, whereas in the game ||@Assassin's Creed: he dies in 1191, before that battle||.",
+      "kind": "history"
+    },
+    {
+      "text": "The historical Garnier was about 45 when he died, but in the game he looks to be in his sixties.",
+      "kind": "history"
+    },
+    {
+      "text": "In the non-canonical mobile adaptation of *Assassin's Creed* he wears full armour with a ||@Assassin's Creed: red Templar cross, hiding his affiliation not at all||, and is fought as a boss who swings from the ceiling on a grappling hook. ||@Assassin's Creed: Altaïr takes the hook after his defeat.||",
+      "kind": "continuity",
+      "certainty": "non-canon"
+    },
+    {
+      "text": "He is voiced by the French actor Hubert Fielden.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Garnier de Naplouse",
+      "url": "https://assassinscreed.fandom.com/wiki/Garnier_de_Naplouse",
+      "site": "acwiki"
+    }
+  ]
+}

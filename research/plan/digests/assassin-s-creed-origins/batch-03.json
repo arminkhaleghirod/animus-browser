@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "batch": 3,
+  "of": 13,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-origins/03.md",
+  "pages": [
+    {
+      "title": "The Hyena (memory)",
+      "slug": "the-hyena-memory",
+      "path": "research/cache/acwiki/text/th/the-hyena-memory.wiki",
+      "date": "48 BCE",
+      "location": "Giza, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 17067
+    },
+    {
+      "title": "The Lizard's Mask",
+      "slug": "the-lizard-s-mask",
+      "path": "research/cache/acwiki/text/th/the-lizard-s-mask.wiki",
+      "date": "48 BCE",
+      "location": "Memphis, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 24185
+    },
+    {
+      "title": "The Lizard's Face",
+      "slug": "the-lizard-s-face",
+      "path": "research/cache/acwiki/text/th/the-lizard-s-face.wiki",
+      "date": "48 BCE",
+      "location": "Memphis, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 10116
+    }
+  ]
+}

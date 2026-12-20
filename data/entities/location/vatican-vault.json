@@ -1,0 +1,134 @@
+{
+  "id": "vatican-vault",
+  "type": "location",
+  "wiki_title": "Vatican Vault",
+  "name": "Vatican Vault",
+  "aliases": [],
+  "tagline": "Isu chamber under the Sistine Chapel that holds a warning for Desmond Miles",
+  "summary": "The Vatican Vault is a chamber built by the Isu beneath the Sistine Chapel. Rodrigo Borgia believed it held God, and in 1499 Ezio Auditore da Firenze opened it with two Pieces of Eden.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1499,
+    "end": 2012,
+    "label": "Isu vault in Renaissance Rome"
+  },
+  "facts": {
+    "kind": "vault",
+    "parent": "Sistine Chapel",
+    "real_world": false,
+    "status": "Sealed again after Ezio left"
+  },
+  "sections": [
+    {
+      "heading": "Opening the Vault",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "The Isu built the Vault under the [[Sistine Chapel]] in the [[Vaticano District]]. Its entrance opens only when an [[Apples of Eden|Apple]] and a [[Staves of Eden|Staff of Eden]] are used together by a chosen descendant of the Isu.\n\nIn 1499 [[Rodrigo Borgia]] tried the [[Papal Staff of Eden]] with an Apple and could not open the door. Ezio, recognized as the Prophet, opened it with the Papal Staff and [[Apple of Eden 6|his own Apple]]. Inside, [[Isu script|glyphs]] covered the floors, walls and pillars and appeared only as he walked toward them, and lines of blue light marked the chamber and the hallway leading to it. Most Isu vaults look different."
+    },
+    {
+      "heading": "What it held",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Rodrigo was convinced that God himself waited inside and planned to kill him with the Pieces of Eden and seize his power. The chamber held instead a hologram of the Isu scientist [[Minerva]].\n\nShe told Ezio that her people had made humanity to serve them and that humans had rebelled soon after. Glyphs on the wall agreed, with an Egyptian hieroglyph of an Isu holding a Piece of Eden while armed humans charged at it. Minerva said that several vaults had been built by \"those who knew to turn away from war\", which probably means Isu who sat out the [[Human-Isu War]]. They were meant to protect the world from a repeat of the [[Great Catastrophe|First Disaster]], which had nearly wiped out both species.\n\nShe then spoke to [[Desmond Miles]], whom she knew would one day relive Ezio's memories in the [[Animus]], and asked him to find the other vaults and prevent a [[Second Disaster|second cataclysm]]. Ezio did not understand and got no answers before the hologram faded. He left, and the Vault sealed again. In *Assassin's Creed: Brotherhood* the Vault looks redesigned, with a polished floor and dimly glowing blue walls and obelisks.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Rodrigo Borgia fails to open the Vault. Ezio opens it with the Papal Staff and his Apple, and Minerva's hologram delivers a message meant for Desmond Miles.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Sistine Chapel",
+      "refs": [
+        "Rodrigo Borgia",
+        "Minerva",
+        "Papal Staff of Eden"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Desmond Miles, in the Animus, receives Minerva's message through Ezio's memory.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Desmond Miles"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sistine Chapel",
+      "kind": "located-in",
+      "label": "site",
+      "note": "The Vault lies beneath the chapel."
+    },
+    {
+      "to": "Vaticano District",
+      "kind": "located-in",
+      "label": "district"
+    },
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "builders"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "main-setting",
+      "note": "Ezio opens the Vault and meets Minerva"
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "setting",
+      "note": "Redesigned; the Vault is sealed again after the warning"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned",
+      "note": "The Ezio and Minerva conversation is replayed twice, once shown by Juno to Desmond and once in the opening recap"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The walls carry symbols that include Sumerian numerals.",
+      "kind": "development"
+    },
+    {
+      "text": "Once the player leaves with Mario Auditore, the Vault cannot be revisited, even after finishing the game.",
+      "kind": "continuity"
+    },
+    {
+      "text": "In Assassin's Creed III the conversation between Ezio and Minerva appears twice, once shown by Juno to Desmond and once in the opening recap. Ezio wears the wrong outfit both times.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vatican Vault",
+      "url": "https://assassinscreed.fandom.com/wiki/Vatican_Vault",
+      "site": "acwiki"
+    }
+  ]
+}

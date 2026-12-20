@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 115,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "boeotia",
+      "title": "Boeotia",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/bo/boeotia.wiki",
+      "source_chars": 2029,
+      "wikipedia": null,
+      "output": "data/entities/location/boeotia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Region Kassandra conquers for Sparta with Stentor"
+        }
+      ]
+    },
+    {
+      "id": "caribbean-sea",
+      "title": "Caribbean Sea",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ca/caribbean-sea.wiki",
+      "source_chars": 1965,
+      "wikipedia": null,
+      "output": "data/entities/location/caribbean-sea.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Setting of most of the open-sea story"
+        }
+      ]
+    },
+    {
+      "id": "yucatan-peninsula",
+      "title": "Yucatán Peninsula",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/yu/yucatan-peninsula.wiki",
+      "source_chars": 1903,
+      "wikipedia": null,
+      "output": "data/entities/location/yucatan-peninsula.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Peninsula holding the Templar worksite and its cenotes"
+        }
+      ]
+    },
+    {
+      "id": "apollodorus-estate",
+      "title": "Apollodorus' Estate",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ap/apollodorus-estate.wiki",
+      "source_chars": 1875,
+      "wikipedia": null,
+      "output": "data/entities/location/apollodorus-estate.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Meeting place where Cleopatra reveals the Order."
+        }
+      ]
+    }
+  ]
+}

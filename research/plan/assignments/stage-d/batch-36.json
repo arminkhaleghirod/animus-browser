@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 36,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-chronicles-india",
+      "title": "Assassin's Creed Chronicles: India",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-chronicles-india.wiki",
+      "source_chars": 7257,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-chronicles-india.json",
+      "appears_in": []
+    }
+  ]
+}

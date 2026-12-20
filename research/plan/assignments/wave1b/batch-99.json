@@ -1,0 +1,101 @@
+{
+  "assignment": "wave1b",
+  "batch": 99,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "voynich-manuscript",
+      "title": "Voynich manuscript",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/vo/voynich-manuscript.wiki",
+      "source_chars": 15996,
+      "wikipedia": null,
+      "output": "data/entities/concept/voynich-manuscript.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Manuscript needed to interpret the Precursor box."
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Ancient manuscript the Order wants translated for the Alruh."
+        }
+      ]
+    },
+    {
+      "id": "slavery",
+      "title": "Slavery",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sl/slavery.wiki",
+      "source_chars": 14538,
+      "wikipedia": null,
+      "output": "data/entities/concept/slavery.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Central theme; Aveline's mission is freeing enslaved people"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Slave trade drives the Tulum rescue and plantation raids"
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Core issue behind the Zanj uprising and Order dig-site labour."
+        },
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Templar slave trade behind Yasuke's past and Caro's plans."
+        }
+      ]
+    },
+    {
+      "id": "cryptic-messages",
+      "title": "Cryptic Messages",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/cr/cryptic-messages.wiki",
+      "source_chars": 12527,
+      "wikipedia": null,
+      "output": "data/entities/concept/cryptic-messages.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "End-of-world messages painted in Desmond's room"
+        }
+      ]
+    },
+    {
+      "id": "piracy",
+      "title": "Piracy",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pi/piracy.wiki",
+      "source_chars": 12085,
+      "wikipedia": null,
+      "output": "data/entities/concept/piracy.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Core subject: pirate life, codes and the pardon"
+        },
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Pirate life that Myrrine and Xenia are part of"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "sanctuary",
+  "type": "location",
+  "wiki_title": "Sanctuary",
+  "name": "Sanctuary",
+  "aliases": [],
+  "tagline": "Secret chamber of Assassin statues beneath the Villa Auditore in Monteriggioni",
+  "summary": "The Sanctuary is a hidden chamber under the Villa Auditore, built in the 14th century by Domenico Auditore as a tribute to great Assassins. It held the Armor of Altaïr behind a gate opened by six seals, and in 2012 it became the base of Desmond Miles's team.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1300,
+    "end": 2012,
+    "label": "Auditore Assassin refuge"
+  },
+  "facts": {
+    "kind": "hideout",
+    "parent": "Villa Auditore",
+    "real_world": false,
+    "status": "Used as the Assassins' hideout in 2012"
+  },
+  "sections": [
+    {
+      "heading": "The chamber and its statues",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "The Sanctuary lies beneath the [[Villa Auditore]] in [[Monteriggioni]], behind a bookshelf in [[Mario Auditore]]'s study. It holds seven statues of Assassins who, in Mario's words, \"guarded the freedom of humanity when it was most threatened.\" Six have an [[assassin Seals|assassin seal]] at the base. The seals come from the six [[Assassin Tombs]] hidden across Italy, and returning them opens the gate before the statue of [[Altaïr Ibn-La'Ahad]], which holds his unbreakable [[Armor of Altaïr]].\n\nThe others are [[Qulan Gal]], Mongolian; [[Darius]], Persian; [[Wei Yu]], Chinese; [[Amunet]], Egyptian; [[Iltani]], Babylonian; and [[Leonius]], Roman. ||@Assassin's Creed II: Darius killed [[Xerxes I of Persia|Xerxes]], Wei Yu killed [[Qin Shi Huang]], Amunet killed [[Cleopatra]], Iltani poisoned [[Alexander the Great]] and Leonius stabbed [[Caligula]].||"
+    },
+    {
+      "heading": "Domenico's tribute",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "[[Domenico Auditore]], an Italian Assassin and founder of the [[House of Auditore]], built the Sanctuary in the 14th century as a tribute to great Assassins. In his youth Mario, Domenico's great-grandson, visited it, learned about the tombs, searched and gave up. In 1478 he showed it to his nephew [[Ezio Auditore da Firenze|Ezio]] and urged him to find the six tombs and bring back their seals. Between 1478 and 1497 Ezio did, set the seals in their slots and took the armor."
+    },
+    {
+      "heading": "Refuge and pursuit",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Nexus VR"
+      ],
+      "body": "During the [[Siege of Monteriggioni]] on 2 January 1500 the Sanctuary sheltered survivors. A passage behind Altaïr's statue let Ezio, his family and several hundred townspeople escape through tunnels that also joined the [[Auditore Family Crypt]]. In 1509 [[Seraphina]], a member of the [[Hermeticists|Cult of Hermes]], fled through the same passage after stealing Auditore relics and failing to kill Ezio. He chased her through the tunnels, but she escaped."
+    },
+    {
+      "heading": "The 2012 safehouse",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "In September 2012 [[Desmond Miles]], Ezio's descendant, relived his memories in the [[Animus]] and learned of the Sanctuary. When [[Abstergo Industries]] raided the [[Rome hideout]], and every other Assassin refuge in Italy was compromised, his team chose the Sanctuary as their base. The entrance was sealed, so Desmond and [[Lucy Stillman]] followed a [[Bleeding Effect]] projection of Ezio along his 1500 escape route and opened the bookcase for [[Rebecca Crane]] and [[Shaun Hastings]]. Rebecca judged the underground chamber proof against Abstergo's cell-phone surveillance, and Desmond restored its power.\n\nOn 10 October they learned that Ezio had hidden his [[Apple of Eden 6|Apple of Eden]] in the [[Colosseum Vault]] in Rome behind a voice-password door. Desmond found numbers Ezio had left in the Sanctuary with [[Eagle Vision]], and Shaun matched them to the [[72]] names of God and concluded that the password was 72. The team left for Rome."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1350,
+      "circa": true,
+      "label": "14th century",
+      "text": "Domenico Auditore builds the Sanctuary as a tribute to great Assassins and a store for the Armor of Altaïr.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Domenico Auditore",
+        "Armor of Altaïr"
+      ]
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Mario Auditore shows Ezio the Sanctuary and urges him to find the six Assassin Tombs and bring back their seals.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Mario Auditore",
+        "Ezio Auditore da Firenze",
+        "Assassin Tombs"
+      ]
+    },
+    {
+      "year": 1478,
+      "label": "1478 to 1497",
+      "text": "Ezio locates all six tombs, returns the seals to the Sanctuary and claims the Armor of Altaïr.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Armor of Altaïr"
+      ]
+    },
+    {
+      "year": 1500,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1500",
+      "text": "Survivors of the Siege of Monteriggioni shelter in the Sanctuary. Ezio, his family and several hundred townspeople escape through the passage behind Altaïr's statue.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Siege of Monteriggioni",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "Seraphina flees through the Sanctuary's passage after stealing Auditore relics and failing to kill Ezio. He pursues her through the tunnels but she escapes.",
+      "media": [
+        "Assassin's Creed: Nexus VR"
+      ],
+      "refs": [
+        "Seraphina",
+        "Hermeticists",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "label": "September 2012",
+      "text": "Desmond Miles relives Ezio's memories and learns about the Sanctuary. His team later takes it as their hideout after the Rome hideout is raided.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Rome hideout",
+        "Abstergo Industries"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "day": 10,
+      "label": "10 October 2012",
+      "text": "The team learns that Ezio hid his Apple of Eden in the Colosseum Vault. Numbers Ezio left in the Sanctuary give the voice password for the vault door, and they leave for Rome.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Colosseum Vault",
+        "Shaun Hastings",
+        "Desmond Miles"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Villa Auditore",
+      "kind": "located-in",
+      "label": "building above"
+    },
+    {
+      "to": "Monteriggioni",
+      "kind": "located-in",
+      "label": "town"
+    },
+    {
+      "to": "Domenico Auditore",
+      "kind": "created-by",
+      "label": "builder"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "setting",
+      "note": "Mario shows Ezio the chamber, its statues and the sealed gate to the Armor of Altaïr."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "main-setting",
+      "note": "Escape route in 1500 and the team's hideout in 2012."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "setting",
+      "note": "Seraphina escapes through its passage in 1509."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The circular grate in the courtyard behind the Villa was the top of the Sanctuary and let light in, though the chamber could not be seen from outside. In Brotherhood the grate looks broken from inside but undamaged from outside.",
+      "kind": "continuity"
+    },
+    {
+      "text": "In Assassin's Creed II every statue can be examined for information about its Assassin, except Altaïr's. In Brotherhood only Altaïr's statue can be used, which triggers a short scene of Desmond putting on a stereotypical Italian accent and Rebecca scolding him for it.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The statues other than Altaïr's carry the small skull mechanisms that open the Assassin Tombs, but they cannot be used. Brotherhood removes them during the siege of Monteriggioni and restores them in the modern town.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Mario calls the people on the statues members of the Assassin Order, but only Altaïr and Qulan Gal were Assassins. The rest lived centuries before Hassan-i Sabbah reformed the Hidden Ones into the Order, and Darius, Iltani and Wei Yu lived before the Hidden Ones existed.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sanctuary",
+      "url": "https://assassinscreed.fandom.com/wiki/Sanctuary",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+/*
+  The chronology: a tline of dated moments, oldest first.
+  The date sits in the margin; a steel spine runs down beside it with one tick per moment.
+  Each era opens with a heading across the sheet; each turn of a century is a ruled line on the spine.
+*/
+
+/* ---------- Header controls ---------- */
+
+.tline-select,
+.tline-input {
+  display: block;
+  width: 100%;
+  height: 2rem;
+  padding: 0 0.55rem;
+  font-family: var(--font-text);
+  font-size: var(--text-small);
+  color: var(--ink);
+  background-color: var(--sheet-sunk);
+  border: 0;
+  border-bottom: 1px solid var(--ink-3);
+  border-radius: var(--radius-paper) var(--radius-paper) 0 0;
+  transition:
+    border-color var(--t-state) var(--ease-out),
+    background-color var(--t-state) var(--ease-out);
+}
+
+.tline-select {
+  padding-right: 1.6rem;
+  cursor: pointer;
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--ink-2) 50%),
+    linear-gradient(135deg, var(--ink-2) 50%, transparent 50%);
+  background-position:
+    calc(100% - 0.85rem) 0.85rem,
+    calc(100% - 0.55rem) 0.85rem;
+  background-size: 0.3rem 0.3rem;
+  background-repeat: no-repeat;
+}
+
+.tline-select option {
+  background: var(--sheet);
+  color: var(--ink);
+}
+
+.tline-select:hover,
+.tline-input:hover {
+  border-bottom-color: var(--ink);
+}
+
+.tline-select:focus,
+.tline-input:focus {
+  background-color: var(--sheet);
+  border-bottom-color: var(--cyan-ink);
+}
+
+.tline-input::placeholder {
+  color: var(--ink-3);
+  opacity: 1;
+}
+
+.tline-input[aria-invalid="true"] {
+  border-bottom-color: var(--ink);
+  border-bottom-width: 2px;
+}
+
+.tline-jump {
+  display: flex;
+  gap: var(--s2);
+  align-items: flex-end;
+}
+
+.tline-jump .btn--cell {
+  flex: none;
+  margin-top: 0;
+  min-height: 2rem;
+}
+
+/* ---------- Where the reader is ---------- */
+
+.tline__where {
+  position: sticky;
+  z-index: 3;
+  top: calc(var(--capsule-height) + var(--s4) + var(--s2));
+  display: flex;
+  align-items: baseline;
+  gap: var(--s3);
+  margin: calc(var(--s7) * -1 + var(--s3)) 0 var(--s5);
+  padding: var(--s3) var(--s7) var(--s3) calc(var(--margin-col) + var(--s6));
+  background: color-mix(in srgb, var(--sheet) 94%, transparent);
+  border-bottom: 1px solid var(--rule);
+}
+
+.tline__where-era {
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.tline__where-turn {
+  font-family: var(--font-machine);
+  font-size: 0.6875rem;
+  letter-spacing: var(--track-machine);
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.tline__earlier {
+  margin-left: auto;
+  margin-top: 0;
+}
+
+/* ---------- The tline ---------- */
+
+.tline {
+  position: relative;
+}
+
+.tline__item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.tline__line {
+  display: grid;
+  grid-template-columns: var(--margin-col) minmax(0, 1fr);
+  column-gap: var(--s6);
+  padding-right: var(--s7);
+}
+
+.tline__date {
+  padding: var(--s3) 0 0 var(--s5);
+  text-align: right;
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.tline__entry {
+  position: relative;
+  max-width: calc(var(--measure) + var(--s5));
+  padding: var(--s3) 0 var(--s4) var(--s5);
+  border-left: 1px solid var(--rule);
+}
+
+/* One tick on the spine per moment, level with its date */
+.tline__entry::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--s3) + 0.62rem);
+  left: -4px;
+  width: 7px;
+  height: 1px;
+  background: var(--ink-2);
+}
+
+.tline__text {
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: 1.6;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+
+.tline__text .stamp {
+  margin-left: 0.2rem;
+}
+
+.tline__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.7rem;
+  margin-top: 0.3rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  color: var(--ink-3);
+}
+
+.tline__meta .link,
+.tline__meta .ghost {
+  font-family: var(--font-form);
+}
+
+/* The turn of an era: a heading across the sheet */
+.tline__era {
+  display: grid;
+  grid-template-columns: var(--margin-col) minmax(0, 1fr);
+  column-gap: var(--s6);
+  align-items: baseline;
+  margin-top: var(--s6);
+  padding: var(--s5) var(--s7) var(--s3) 0;
+  border-top: 1px solid var(--ink);
+}
+
+.tline__item:first-child .tline__era {
+  margin-top: 0;
+}
+
+.tline__era > .form-label {
+  text-align: right;
+}
+
+.tline__era-name {
+  font-family: var(--font-text);
+  font-size: var(--text-h2);
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: -0.008em;
+}
+
+.tline__era-span {
+  display: block;
+  margin-top: 0.2rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  color: var(--ink-3);
+}
+
+/* The turn of a century: a ruled line across the spine */
+.tline__turn {
+  display: grid;
+  grid-template-columns: var(--margin-col) minmax(0, 1fr);
+  column-gap: var(--s6);
+  align-items: center;
+  padding: var(--s4) var(--s7) var(--s2) 0;
+}
+
+.tline__turn::after {
+  content: "";
+  height: 1px;
+  background: var(--steel);
+}
+
+.tline__turn-label {
+  text-align: right;
+  font-family: var(--font-machine);
+  font-size: 0.6875rem;
+  letter-spacing: var(--track-machine);
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+@media (max-width: 1280px) {
+  .tline__line,
+  .tline__era,
+  .tline__turn {
+    padding-right: var(--s5);
+  }
+
+  .tline__where {
+    padding-right: var(--s5);
+  }
+}

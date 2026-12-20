@@ -1,0 +1,202 @@
+{
+  "id": "pyramid-isu",
+  "type": "artifact",
+  "wiki_title": "Pyramid (Isu)",
+  "name": "Pyramid",
+  "aliases": [],
+  "tagline": "Isu calculating device kept at Delphi by the Cult of Kosmos to steer Greek prophecy",
+  "summary": "The Pyramid was an Isu device built of triangular segments that computed possible futures and could read the memories of anyone with Isu heritage who touched it. In the 5th century BCE it sat in the Sanctuary of Kosmos beneath Delphi, where the Cult of Kosmos used it to write the prophecies of the Pythia.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -75000,
+    "end": -431,
+    "label": "Isu Era to the Peloponnesian War"
+  },
+  "facts": {
+    "kind": "piece-of-eden",
+    "made_by": "Isu",
+    "powers": [
+      "Computing possible futures",
+      "Reading the memories of anyone with Isu heritage who touches it"
+    ],
+    "status": "Last held by the Cult of Kosmos in the Sanctuary of Kosmos at Delphi in 431 BCE"
+  },
+  "sections": [
+    {
+      "heading": "An Isu calculating device",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The Pyramid was an [[Isu]] device that worked out possible futures through [[Calculations|calculations]]. It was made of [[Artifact Fragment|many triangular segments]]. A person with [[Hybrid|Isu heritage]] who touched it also had their memories read."
+    },
+    {
+      "heading": "Pythagoras's followers and the Cult of Kosmos",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "By the 5th century BCE the Pyramid apparently belonged to followers of [[Pythagoras]] who had formed the [[Hermeticists|Cult of Hermes]] and worshipped the god [[Hermes Trismegistus]], whom their teacher had met on his travels. A number of them grew dissatisfied and split off as the [[Cult of Kosmos]], which worshipped an undescribed entity it saw as the personification of chaos, [[Kosmos]].\n\nThe Cult apparently stole the Pyramid and moved it to the [[Sanctuary of Kosmos]], beneath the [[Temple of Apollo (Delphi)|Temple of Apollo]] in the [[Sanctuary of Delphi]]. From there it meant to manipulate reality and control the Greek world, using the artifact's calculations to make the prophecies that generation after generation of [[Pythia]]s spoke aloud.\n\nIn 451 BCE the Cult kidnapped a Spartan infant, [[Alexios]], and raised him as its enforcer, ||@Assassin's Creed: Odyssey: whom it named Deimos||. ||@Assassin's Creed: Odyssey: His direct descent from an Isu bloodline through his grandfather [[Leonidas I of Sparta|Leonidas I]] let him reach the artifact's powers more easily.||"
+    },
+    {
+      "heading": "The Cult's meeting in 431 BCE",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "body": "In 431 BCE Deimos destroyed the Pyramid in a rage during the Cult's first meeting in many years. He had learned that the Kirrhan cultist [[Elpenor]] was dead, and he stormed back to the Sanctuary and began questioning the masked members, using the artifact to see their memories and root out a traitor. His sister [[Kassandra]] had slipped into the meeting in Elpenor's robes. When Deimos called on her, the Pyramid showed both of them that each had survived the childhood fall from [[Mount Taygetos]].\n\nDeimos was shaken and told his sister to leave. He then called on the cultist [[Epiktetos]] and, without apparent reason, grabbed the back of the man's head and drove his face into the Pyramid's peak. Epiktetos died at once and the device broke into small fragments.\n\nAccounts differ on the date: the narrative of the destruction gives 431 BCE and the Wiki's item summary gives c. 422 BCE."
+    },
+    {
+      "heading": "Kassandra and the Sanctuary of Kosmos",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "body": "After Kassandra broke up the Cult, she and the former cultist [[Aspasia]] each received a different message from the artifact and each went to the Sanctuary of Kosmos. Kassandra saw a message from her father Pythagoras and a vision of future Assassins, among them the [[Egyptian Brotherhood of Assassins|Egyptian Hidden One]] [[Bayek]] and the [[Italian Brotherhood of Assassins|Italian Assassin]] Ezio Auditore. She then drove the [[Spear of Leonidas]] into the middle of the empty pedestal that projected a light image of the pyramid, which ended its power over the artifact shards."
+    }
+  ],
+  "moments": [
+    {
+      "year": -75000,
+      "circa": true,
+      "label": "c. 75,000 BCE",
+      "text": "The Isu are listed as the Pyramid's owners until this date.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Isu"
+      ]
+    },
+    {
+      "year": -451,
+      "label": "451 BCE",
+      "text": "The Cult of Kosmos kidnaps the Spartan infant Alexios and raises him as its enforcer, Deimos.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sparta",
+      "refs": [
+        "Cult of Kosmos",
+        "Alexios",
+        "Leonidas I of Sparta"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Deimos shatters the Pyramid when he kills Epiktetos at the Cult's meeting in the Sanctuary of Kosmos. Kassandra is present in disguise. One source detail gives c. 422 BCE instead.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sanctuary of Kosmos",
+      "refs": [
+        "Alexios",
+        "Kassandra",
+        "Epiktetos",
+        "Elpenor",
+        "Sanctuary of Kosmos"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "certainty": "disputed"
+    },
+    {
+      "year": -431,
+      "circa": true,
+      "label": "After 431 BCE",
+      "text": "Kassandra receives a message from Pythagoras and a vision of future Assassins from the Pyramid, then destroys the pedestal with the Spear of Leonidas.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sanctuary of Kosmos",
+      "refs": [
+        "Kassandra",
+        "Aspasia",
+        "Spear of Leonidas",
+        "Bayek",
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "makers"
+    },
+    {
+      "to": "Hermeticists",
+      "kind": "owned-by",
+      "label": "Cult of Hermes",
+      "note": "Pythagoras's followers apparently held it before the split."
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "owned-by",
+      "label": "Cult of Kosmos",
+      "note": "They apparently stole it and kept it at Delphi."
+    },
+    {
+      "to": "Sanctuary of Kosmos",
+      "kind": "located-in",
+      "label": "Sanctuary of Kosmos",
+      "note": "It sat beneath the Temple of Apollo at Delphi."
+    },
+    {
+      "to": "Alexios",
+      "kind": "wielded-by",
+      "label": "Deimos",
+      "note": "His Isu descent let him use it more easily.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "First appearance. Held by the Cult of Kosmos at Delphi."
+    },
+    {
+      "media": "The Fate of Atlantis: Torment of Hades",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "cameo",
+      "note": "A triangle on the door of the Colosseum Vault is a likeness of it."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The prophetic vision Kassandra receives combines cinematic trailer footage from several earlier games in the series.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "A likeness of the Pyramid, an equilateral triangle, is carved on the door of the Colosseum Vault.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pyramid (Isu)",
+      "url": "https://assassinscreed.fandom.com/wiki/Pyramid_(Isu)",
+      "site": "acwiki"
+    }
+  ]
+}

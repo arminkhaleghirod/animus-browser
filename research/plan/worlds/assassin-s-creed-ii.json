@@ -1,0 +1,130 @@
+{
+  "game": "assassin-s-creed-ii",
+  "title": "Assassin's Creed II",
+  "setting": {
+    "start": 1476,
+    "end": 1499,
+    "places": "Renaissance Italy: Florence, Monteriggioni, Venice, Forlì and Rome; Acre appears in an Altaïr memory"
+  },
+  "characters": [
+    { "title": "Ezio Auditore da Firenze", "tier": "S", "role": "protagonist", "why": "Playable Florentine noble who turns vengeance into the Assassin path" },
+    { "title": "Desmond Miles", "tier": "S", "role": "protagonist", "why": "Present-day lead reliving Ezio's memories through the Animus 2.0" },
+    { "title": "Rodrigo Borgia", "tier": "S", "role": "antagonist", "why": "Templar Grand Master and future Pope; the conspiracy's head" },
+
+    { "title": "Leonardo da Vinci", "tier": "A", "role": "major", "why": "Translates Altaïr's Codex and supplies Ezio's new gear" },
+    { "title": "Mario Auditore", "tier": "A", "role": "major", "why": "Ezio's uncle, who trains him and tracks the conspirators" },
+    { "title": "Giovanni Auditore da Firenze", "tier": "A", "role": "supporting", "why": "Ezio's father, framed for treason and hanged" },
+    { "title": "Uberto Alberti", "tier": "A", "role": "antagonist", "why": "Trusted friend who betrays the Auditore family" },
+    { "title": "Niccolò Machiavelli", "tier": "A", "role": "major", "why": "Assassin ally who inducts Ezio into the Order" },
+    { "title": "Lucy Stillman", "tier": "A", "role": "major", "why": "Present-day Assassin who frees Desmond from Abstergo" },
+    { "title": "Shaun Hastings", "tier": "A", "role": "supporting", "why": "Present-day Assassin running the Animus team's research" },
+    { "title": "Rebecca Crane", "tier": "A", "role": "supporting", "why": "Present-day Assassin keeping the Animus working" },
+    { "title": "Warren Vidic", "tier": "A", "role": "antagonist", "why": "Abstergo chief hunting Desmond and the Assassins" },
+    { "title": "Clay Kaczmarek", "tier": "A", "role": "major", "why": "Subject 16, who hid the glyph clues inside the Animus" },
+    { "title": "Minerva", "tier": "A", "role": "major", "why": "Isu hologram in the Vault who delivers the truth" },
+    { "title": "Claudia Auditore da Firenze", "tier": "A", "role": "supporting", "why": "Ezio's sister, sheltered at the Monteriggioni villa" },
+    { "title": "Altaïr Ibn-La'Ahad", "tier": "A", "role": "supporting", "why": "Ancestor whose Codex and Acre memory drive the plot" },
+    { "title": "Maria Auditore da Firenze", "tier": "A", "role": "supporting", "why": "Ezio's mother, silenced by grief after the betrayal" },
+
+    { "title": "Federico Auditore da Firenze", "tier": "B", "role": "supporting", "why": "Ezio's brother, hanged with their father" },
+    { "title": "Petruccio Auditore da Firenze", "tier": "B", "role": "supporting", "why": "Ezio's brother, hanged with their father" },
+    { "title": "Lorenzo de' Medici", "tier": "B", "role": "supporting", "why": "Florentine ruler whose court Ezio's rivals court" },
+    { "title": "Giuliano de' Medici", "tier": "B", "role": "supporting", "why": "Medici brother killed in the Pazzi conspiracy" },
+    { "title": "Francesco de' Pazzi", "tier": "B", "role": "antagonist", "why": "Pazzi conspirator and Ezio's assassination target" },
+    { "title": "Jacopo de' Pazzi", "tier": "B", "role": "antagonist", "why": "Pazzi family member Ezio hunts in Florence" },
+    { "title": "Girolamo Riario", "tier": "B", "role": "antagonist", "why": "Papal nephew and tyrant of Forlì, Ezio's target" },
+    { "title": "Cesare Borgia", "tier": "B", "role": "antagonist", "why": "Rodrigo's son and Ezio's rival in Romagna" },
+    { "title": "Caterina Sforza", "tier": "B", "role": "supporting", "why": "Lady of Forlì who fights Riario's rule" },
+    { "title": "Marco Barbarigo", "tier": "B", "role": "antagonist", "why": "Venetian noble and assassination target" },
+    { "title": "Antonio de Magianis", "tier": "B", "role": "supporting", "why": "Venetian Thieves Guild leader and Italian Assassin" },
+    { "title": "Teodora Contanto", "tier": "B", "role": "supporting", "why": "Venetian courtesan leader and Italian Assassin" },
+    { "title": "Maria Thorpe", "tier": "B", "role": "supporting", "why": "Ex-Templar whose Acre memory Desmond relives" },
+    { "title": "Sef Ibn-La'Ahad", "tier": "B", "role": "supporting", "why": "Altaïr's son whose memory stays with Maria" },
+    { "title": "Adam", "tier": "B", "role": "supporting", "why": "Figure in the Subject 16 video escaping Eden" },
+    { "title": "Eve", "tier": "B", "role": "supporting", "why": "Figure in the Subject 16 video who holds the Apple" },
+    { "title": "Annetta", "tier": "B", "role": "supporting", "why": "Housemaid who gives Ezio shelter after the arrests" },
+    { "title": "Paola", "tier": "B", "role": "supporting", "why": "Annetta's sister who teaches Ezio survival skills" }
+  ],
+  "locations": [
+    { "title": "Italy", "tier": "A", "why": "The country the whole game is set across" },
+    { "title": "Florence", "tier": "A", "why": "Ezio's home city and the Pazzi conspiracy's setting" },
+    { "title": "Venice", "tier": "A", "why": "Center of the Barbarigo and Templar conspiracies" },
+    { "title": "Rome", "tier": "A", "why": "Borgia seat where the Vault lies beneath the Vatican" },
+    { "title": "Monteriggioni", "tier": "A", "why": "Auditore villa hub where Ezio's base is upgraded" },
+    { "title": "Villa Auditore", "tier": "A", "why": "Ezio's headquarters and the family's countryside home" },
+    { "title": "Vatican Vault", "tier": "A", "why": "Hidden vault Rodrigo seeks and Ezio opens" },
+    { "title": "Forlì", "tier": "A", "why": "Romagna city where Caterina and Riario's fate play out" },
+
+    { "title": "Vaticano District", "tier": "B", "why": "Rome district holding the Vault's entrance" },
+    { "title": "San Gimignano", "tier": "B", "why": "Tuscan town on the Templar conspirators' trail" },
+    { "title": "Acre", "tier": "B", "why": "Altaïr's city, seen in Desmond's hallucination" },
+    { "title": "Eden", "tier": "B", "why": "Garden where Adam and Eve escape in the video" },
+    { "title": "Palazzo Auditore", "tier": "B", "why": "Florentine family home where Ezio finds the chest" },
+    { "title": "Palazzo della Signoria", "tier": "B", "why": "Florentine seat of government in the Pazzi plot" },
+    { "title": "Temple (Isu)", "tier": "B", "why": "Isu temples Minerva says sealed themselves away" },
+    { "title": "Rome hideout", "tier": "B", "why": "Present-day Assassin base in a warehouse" },
+    { "title": "Animus Project laboratory", "tier": "B", "why": "Abstergo lab where Desmond was held" },
+    { "title": "Assassin Tombs", "tier": "B", "why": "Hidden tombs whose seals Ezio collects" }
+  ],
+  "factions": [
+    { "title": "Assassins", "tier": "A", "why": "Ezio's Order, which he is inducted into" },
+    { "title": "Roman Rite of the Templar Order", "tier": "A", "why": "Italian Templars led by Rodrigo" },
+    { "title": "House of Auditore", "tier": "A", "why": "Ezio's family, betrayed and executed" },
+    { "title": "Abstergo Industries", "tier": "A", "why": "Modern Templar front holding Desmond" },
+
+    { "title": "Papacy", "tier": "B", "why": "Church office Rodrigo wins and uses" },
+    { "title": "House of Borgia", "tier": "B", "why": "Rodrigo's family and the conspiracy's backbone" },
+    { "title": "House of Medici", "tier": "B", "why": "Florentine rulers in the Pazzi plot" },
+    { "title": "House of Pazzi", "tier": "B", "why": "Florentine family behind the Pazzi conspiracy" },
+    { "title": "Republic of Venice", "tier": "B", "why": "Venetian state where Ezio hunts Barbarigo" },
+    { "title": "Italian Brotherhood of Assassins", "tier": "B", "why": "Italian Assassin guild that Ezio joins" }
+  ],
+  "artifacts": [
+    { "title": "Apple of Eden 6", "tier": "A", "why": "The Apple Rodrigo steals and Ezio recovers" },
+    { "title": "Apple of Eden 2", "tier": "A", "why": "Altaïr's Apple, a near match to the Apple" },
+    { "title": "Papal Staff of Eden", "tier": "A", "why": "Piece of Eden Rodrigo uses to open the Vault" },
+
+    { "title": "Apples of Eden", "tier": "B", "why": "The Apples of Eden as a whole class of artifact" },
+    { "title": "Staves of Eden", "tier": "B", "why": "Staves of Eden, the Papal Staff's kind" }
+  ],
+  "events": [
+    { "title": "Renaissance", "tier": "A", "why": "The era of Ezio's story in Italy" },
+    { "title": "Great Catastrophe", "tier": "A", "why": "Celestial disaster Minerva says wiped out the Isu" },
+    { "title": "Human-Isu War", "tier": "A", "why": "Humanity's revolt against its Isu creators" },
+
+    { "title": "Pazzi conspiracy", "tier": "B", "why": "Florentine plot that kills Giuliano de' Medici" },
+    { "title": "Battle of Forlì", "tier": "B", "why": "Assault on Forlì, shown in the story DLC" },
+    { "title": "Bonfire of the Vanities", "tier": "B", "why": "Florentine event in Ezio's late memories" },
+    { "title": "Animus Project", "tier": "B", "why": "Abstergo program that Desmond is held in" },
+    { "title": "Isu Era", "tier": "B", "why": "Minerva's ancient civilization, which the game reveals" }
+  ],
+  "concepts": [
+    { "title": "Bleeding Effect", "tier": "A", "why": "Lets Desmond absorb Ezio's abilities and glimpse memories" },
+    { "title": "Altaïr Ibn-La'Ahad's Codex", "tier": "A", "why": "Altaïr's pages, translated by Leonardo for new skills" },
+    { "title": "Initiation into the Assassin Order", "tier": "A", "why": "Ezio's induction into the Order after the Apple duel" },
+
+    { "title": "Human", "tier": "B", "why": "Humanity created as Isu workers who revolted" },
+    { "title": "Isu script", "tier": "B", "why": "Isu language decoded from the glyphs" },
+    { "title": "Grand Master of the Templar Order", "tier": "B", "why": "Rodrigo's role as the Templar leader" }
+  ],
+  "modern_day": {
+    "extent": "moderate",
+    "playable": true,
+    "lead": "Desmond Miles",
+    "characters": ["Desmond Miles", "Lucy Stillman", "Shaun Hastings", "Rebecca Crane", "Warren Vidic", "Clay Kaczmarek"],
+    "note": "Desmond escapes Abstergo with Lucy, then hides with Shaun and Rebecca in a Rome warehouse. Subject 16's glyphs and the Vault message push the modern-day plot toward Abstergo's pursuit."
+  },
+  "expansions": [
+    { "title": "Battle of Forlì (DLC)", "story": true, "why": "Adds the missing Romagna memory sequences around Forlì" },
+    { "title": "Bonfire of the Vanities (DLC)", "story": true, "why": "Adds a Florence district and missing Bonfire memories" }
+  ],
+  "threads": [
+    { "idea": "Altaïr's Codex and his Acre memory link Altaïr's own game to the Codex pages Ezio recovers.", "titles": ["Assassin's Creed: Altaïr's Chronicles", "Altaïr Ibn-La'Ahad", "Altaïr Ibn-La'Ahad's Codex"] },
+    { "idea": "Assassin's Creed: Bloodlines connects to AC II through Maria Thorpe's Longsword and Templar coins converted into florins.", "titles": ["Assassin's Creed: Bloodlines", "Maria Thorpe"] },
+    { "idea": "Subject 16 is first seen in the original Assassin's Creed, and his wall messages set up the glyph hunt in AC II.", "titles": ["Assassin's Creed", "Clay Kaczmarek", "Desmond Miles"] },
+    { "idea": "The Apple of Eden from the first game is the Apple of Eden 2 that Altaïr held, and it returns as Rodrigo's Apple.", "titles": ["Apple of Eden 2", "Apple of Eden 6"] },
+    { "idea": "Minerva's Vault message sets up the Isu story that Assassin's Creed: Revelations continues.", "titles": ["Minerva", "Assassin's Creed: Revelations"] },
+    { "idea": "Ezio's story continues in Brotherhood, which also introduces Abstergo's Animi Training Program.", "titles": ["Assassin's Creed: Brotherhood", "Ezio Auditore da Firenze", "Animi Training Program"] },
+    { "idea": "Assassin's Creed: Lineage was written to tie into the series alongside AC II's writer Corey May.", "titles": ["Assassin's Creed: Lineage", "Corey May"] }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "soap-boiler-s-district",
+  "type": "location",
+  "wiki_title": "Soap Boiler's District",
+  "name": "Soap Boiler's District",
+  "aliases": [],
+  "tagline": "Guarded soap-making facility in the Quadrangle of the Persians, Baghdad",
+  "summary": "The Soap Boiler's District was a soap-making facility in the southeast of the Quadrangle of the Persians, a subdistrict of Harbiyah in Baghdad. It was one of the few places the Turkic Army guarded.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad, 860s"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Quadrangle of the Persians"
+  },
+  "sections": [
+    {
+      "heading": "A soap mill under guard",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The Soap Boiler's District was a soap-making facility in the southeast of the [[Quadrangle of the Persians]], a subdistrict of [[Harbiyah]] in [[Baghdad]]. The [[Turkic Army]] guarded it, which few places in the city could claim.\n\nBy the 860s the mill was where [[Mas'ood Al-Ya'qoob|Al-Ghul]], ||a member of the [[Order of the Ancients]]||, ran his business, away from his dealings with the Order.\n\nThe [[Assassins|Hidden One]] [[Basim Ibn Ishaq]] scouted the district while working a contract from a [[Trade delegate|trade delegate]], who wanted a [[Perfume trader|perfume trader]] in the [[merchant]] guild dealt with as a traitor. Turkic [[soldier]]s protected the trader, but ||Basim killed him anyway||. Before he left, Basim opened a [[Treasure chest|chest]] in one of the buildings and took from it an upgrade schematic for the [[Zanj Uprising Sword]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Al-Ghul runs his soap business at the mill. Basim Ibn Ishaq inspects the district for a contract on a perfume trader in the merchant guild, ||and kills him despite the Turkic guards||.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Mas'ood Al-Ya'qoob"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Quadrangle of the Persians",
+      "kind": "located-in",
+      "label": "subdistrict",
+      "note": "It lay in the southeastern part of the subdistrict."
+    },
+    {
+      "to": "Mas'ood Al-Ya'qoob",
+      "kind": "owned-by",
+      "label": "mill operator",
+      "note": "He worked his business at the mill."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "Basim inspects it for a contract on a perfume trader, and Al-Ghul's soap mill stands there."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Soap Boiler's District",
+      "url": "https://assassinscreed.fandom.com/wiki/Soap_Boiler%27s_District",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "id": "kensa",
+  "type": "character",
+  "wiki_title": "Kensa",
+  "name": "Kensa",
+  "aliases": [
+    "Khensa"
+  ],
+  "tagline": "Nubian-born gladiator and childhood friend of the Medjay Bayek",
+  "summary": "Kensa was a gladiator in Ptolemaic Egypt, born around 85 BCE in Nubia. She knew Bayek from childhood, helped him hunt a grave robber in 70 BCE and fought beside him in the Krokodilopolis arena in 48 BCE.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -85,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -85,
+      "circa": true,
+      "label": "c. 85 BCE",
+      "place": "Nubia"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "gladiator",
+      "bodyguard",
+      "mercenary"
+    ],
+    "affiliations": [
+      {
+        "group": "Krokodilopolis Arena",
+        "role": "gladiator"
+      },
+      {
+        "group": "Egyptian Brotherhood of Assassins",
+        "role": "Hidden One"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Origins – Desert Oath"
+  },
+  "sections": [
+    {
+      "heading": "Childhood friend of Bayek",
+      "media": [
+        "Assassin's Creed: Origins – Desert Oath"
+      ],
+      "body": "Kensa was born around 85 BCE in [[Nubia]], under the [[Ptolemaic Kingdom]]. As a child she befriended [[Bayek]] and taught him how her tribe hunted and trapped animals, until the tribe moved on and she went with it.\n\nIn 70 BCE she met Bayek again in [[Thebes, Egypt|Thebes]], where he was searching for his missing father [[Sabu]] with [[Aya]] and the street urchin [[Tuta]]. They learned that [[Menna]], a grave robber who had attacked Bayek's home years earlier, was in the city. Kensa and two of her relatives, [[Seti]] and [[Neka]], joined the hunt. Neka was captured and tortured, then freed by the others. Menna fled in a chariot with Bayek and Kensa in pursuit. Kensa shot his driver, and ||the chariot crashed and killed Menna||.\n\nKensa then heard that Sabu was held in a pit on the island of Elephantine ([[Yebu]]). With Bayek and Aya she crossed to the island during a sandstorm, but the pit held a madman and not Sabu. Once the group had slipped past the guards, ||Sabu revealed himself to them||. [[Bion]], who was hunting the last Medjay for the [[Order of the Ancients]], reached the same trap later and got away wounded."
+    },
+    {
+      "heading": "Slavery and the arena",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "During the visit of [[Ptolemy XIII]] to [[Siwa]] in 49 BCE, [[Lucius Septimius]] and his clan took Kensa as a slave and exploited her. She escaped, made her way to [[Krokodilopolis]] in the [[Faiyum Oasis]], and was taken in by [[Felix Martialis]], owner of the [[Krokodilopolis Arena]], who trained her as a gladiator.\n\nIn 48 BCE Bayek came to the city pursuing [[Shadya]]'s killer and the Order of the Ancients member known as [[Berenike|the Crocodile]]. Kensa helped him gain entry to the arena. They fought as a team, called the Guardians of Siwa in *Assassin's Creed: Origins* and the Siwan Warriors in *Assassin's Creed: Rebellion*, and climbed the ranks. ||@Assassin's Creed: Origins: They defeated the champions, the Gallic brothers [[Diovicos]] and [[Viridovix]].|| Kensa then learned that Bayek believed the brothers had a hand in Shadya's death. She offered to help, but Bayek refused and left."
+    },
+    {
+      "heading": "Bodyguard and Hidden One",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "The next day Berenike hired Kensa as her bodyguard. ||@Assassin's Creed: Origins: Bayek assassinated Berenike, so Kensa failed at the job.|| Kensa later offered to join his revenge against the Order. Bayek turned her down because he distrusted her mercenary nature, and she stayed on as a freelance bodyguard and gladiator.\n\n||@Assassin's Creed: Rebellion: In time Bayek revised his judgment and invited her to join the [[Assassins|Hidden Ones]]. She accepted gladly.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -85,
+      "circa": true,
+      "label": "c. 85 BCE",
+      "text": "Born in Nubia.",
+      "media": [
+        "Assassin's Creed: Origins – Desert Oath"
+      ],
+      "place": "Nubia"
+    },
+    {
+      "year": -70,
+      "label": "70 BCE",
+      "text": "Reunites with Bayek in Thebes and helps hunt the grave robber Menna, then joins the search for Sabu on Elephantine.",
+      "media": [
+        "Assassin's Creed: Origins – Desert Oath"
+      ],
+      "place": "Thebes, Egypt",
+      "refs": [
+        "Bayek",
+        "Menna",
+        "Sabu"
+      ]
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Taken as a slave at Siwa during Ptolemy XIII's visit; she later escapes to Krokodilopolis and is trained by Felix Martialis.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Lucius Septimius",
+        "Felix Martialis"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Reunited with Bayek in Krokodilopolis and fights with him in the arena.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Krokodilopolis",
+      "refs": [
+        "Bayek",
+        "Krokodilopolis Arena"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Hired as Berenike's bodyguard the day after the arena fights; Bayek kills Berenike.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Krokodilopolis",
+      "refs": [
+        "Berenike"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Bayek",
+      "kind": "friend-of",
+      "label": "childhood friend",
+      "note": "She taught him her tribe's hunting and trapping."
+    },
+    {
+      "to": "Aya",
+      "kind": "ally-of",
+      "label": "companion in Thebes",
+      "note": "They searched for Sabu together in 70 BCE."
+    },
+    {
+      "to": "Tuta",
+      "kind": "ally-of",
+      "label": "companion in Thebes"
+    },
+    {
+      "to": "Sabu",
+      "kind": "ally-of",
+      "label": "Bayek's father",
+      "note": "She helped search for him on Elephantine."
+    },
+    {
+      "to": "Seti",
+      "kind": "relative-of",
+      "label": "family"
+    },
+    {
+      "to": "Neka",
+      "kind": "relative-of",
+      "label": "family",
+      "note": "Neka was captured and tortured during the hunt for Menna."
+    },
+    {
+      "to": "Menna",
+      "kind": "enemy-of",
+      "label": "grave robber",
+      "note": "She shot his chariot driver."
+    },
+    {
+      "to": "Lucius Septimius",
+      "kind": "enemy-of",
+      "label": "enslaver",
+      "note": "He and his clan enslaved her at Siwa."
+    },
+    {
+      "to": "Felix Martialis",
+      "kind": "student-of",
+      "label": "arena owner and trainer"
+    },
+    {
+      "to": "Krokodilopolis Arena",
+      "kind": "member-of",
+      "label": "arena",
+      "note": "She fought there as a gladiator."
+    },
+    {
+      "to": "Berenike",
+      "kind": "served",
+      "label": "employer",
+      "note": "She worked as her bodyguard."
+    },
+    {
+      "to": "Diovicos",
+      "kind": "rival-of",
+      "label": "arena champion",
+      "note": "She and Bayek fought him and his brother Viridovix in the arena.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Viridovix",
+      "kind": "rival-of",
+      "label": "arena champion",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Assassins",
+      "kind": "member-of",
+      "label": "Hidden Ones",
+      "note": "She joined the Egyptian Brotherhood at Bayek's invitation.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Rebellion"
+    },
+    {
+      "to": "Nubia",
+      "kind": "born-in",
+      "label": "birthplace"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins – Desert Oath",
+      "role": "supporting",
+      "note": "First appearance; helps Bayek hunt Menna and find Sabu in 70 BCE."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Friend who fights alongside Bayek in the Krokodilopolis arena."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor",
+      "note": "Appears as a Hidden One in the Mask of the Ibis content."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor",
+      "note": "Appears as a Hidden One."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Kensa is an Arabic name derived from kanz, \"treasure\". The novel *Desert Oath* spells it Khensa."
+    },
+    {
+      "kind": "continuity",
+      "text": "In *Assassin's Creed: Origins* the player can ||kill Kensa during the assassination of Berenike||, and she never appears in the game again. A papyrus in the Hidden Ones bureau in Memphis says she is still a gladiator in Faiyum even then, and her later appearances as a Hidden One in *Rebellion* and the *Assassin's Creed Roleplaying Game* confirm her survival."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kensa",
+      "url": "https://assassinscreed.fandom.com/wiki/Kensa",
+      "site": "acwiki"
+    }
+  ]
+}

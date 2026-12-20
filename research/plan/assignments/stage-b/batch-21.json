@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 21,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "alvaro-gramatica",
+      "title": "Álvaro Gramática",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/alvaro-gramatica.wiki",
+      "source_chars": 18262,
+      "wikipedia": null,
+      "output": "data/entities/character/alvaro-gramatica.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Abstergo doctor planning to recreate an Isu from the Shroud"
+        }
+      ]
+    },
+    {
+      "id": "frederick-abberline",
+      "title": "Frederick Abberline",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fr/frederick-abberline.wiki",
+      "source_chars": 18083,
+      "wikipedia": null,
+      "output": "data/entities/character/frederick-abberline.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Scotland Yard sergeant allied with the twins"
+        }
+      ]
+    },
+    {
+      "id": "lucius-septimius",
+      "title": "Lucius Septimius",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lu/lucius-septimius.wiki",
+      "source_chars": 17996,
+      "wikipedia": null,
+      "output": "data/entities/character/lucius-septimius.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "The Jackal, Ptolemy's guard who hunts Order artifacts."
+        }
+      ]
+    }
+  ]
+}

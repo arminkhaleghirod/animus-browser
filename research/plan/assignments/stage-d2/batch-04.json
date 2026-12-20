@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d2",
+  "batch": 4,
+  "of": 6,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-crossover-stories",
+      "title": "Assassin's Creed Crossover Stories",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-crossover-stories.wiki",
+      "source_chars": 6479,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-crossover-stories.json",
+      "appears_in": []
+    }
+  ]
+}

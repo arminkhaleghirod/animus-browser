@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 8,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "yasuke",
+      "title": "Yasuke",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ya/yasuke.wiki",
+      "source_chars": 12207,
+      "wikipedia": null,
+      "output": "data/entities/character/yasuke.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "protagonist",
+          "note": "African samurai, once Nobunaga's retainer, who becomes Naoe's ally."
+        }
+      ]
+    }
+  ]
+}

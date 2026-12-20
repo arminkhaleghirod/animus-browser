@@ -1,0 +1,40 @@
+{
+  "assignment": "wave1b",
+  "batch": 13,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "altair-ibn-la-ahad",
+      "title": "Altaïr Ibn-La'Ahad",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/al/altair-ibn-la-ahad.wiki",
+      "source_chars": 128284,
+      "wikipedia": null,
+      "output": "data/entities/character/altair-ibn-la-ahad.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "protagonist",
+          "note": "Arrogant Assassin whose 1191 failure and redemption drive the game"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Ancestor whose Codex and Acre memory drive the plot"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "protagonist",
+          "note": "Playable through his memories; the Masyaf library and Apple story"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Genetic memories Desmond relives in the Rome lab"
+        }
+      ]
+    }
+  ]
+}

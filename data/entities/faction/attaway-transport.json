@@ -1,0 +1,169 @@
+{
+  "id": "attaway-transport",
+  "type": "faction",
+  "wiki_title": "Attaway Transport",
+  "name": "Attaway Transport",
+  "aliases": [],
+  "tagline": "Omnibus firm of Victorian London, owned by Pearl Attaway",
+  "summary": "Attaway Transport was an omnibus company in 19th-century London, built up by Pearl Attaway from her family's stagecoach business. It competed with the Millner Company, which the Templar Grand Master Crawford Starrick controlled.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1868,
+    "end": 1888,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "company",
+    "dissolved": {
+      "year": 1868,
+      "label": "1868"
+    },
+    "headquarters": "London",
+    "leaders": [
+      {
+        "who": "Pearl Attaway",
+        "to": 1868
+      }
+    ],
+    "creed": "To win a monopoly on English transportation."
+  },
+  "sections": [
+    {
+      "heading": "A family firm turned omnibus company",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Attaway Transport ran omnibuses in Victorian [[London]]. Its owner, [[Pearl Attaway]], had inherited her father's stagecoach company, a goods-delivery business. She first turned it into a private transport service, which did poorly, and then switched to public [[omnibus|omnibuses]]. The new company, Attaway Transport, did well at once, to the annoyance of competitors such as [[Malcolm Millner]].\n\n||She was a [[Templars|Templar]] and the cousin of [[Crawford Starrick]], Grand Master of the Templar Order.|| Starrick had a business of his own to protect. In 1867 the Templars bought the [[Millner Company]], and Starrick used it to keep Attaway Transport from contracts. Millner sent men to wreck and burn her omnibuses and to abduct her employees."
+    },
+    {
+      "heading": "The deal with Jacob Frye",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 1868 [[Jacob Frye]], an Assassin of the [[British Brotherhood of Assassins]], found Pearl at the scene of another burning omnibus. He offered to help against the Millner Company, and the arrangement brought her firm trade and room to grow. Jacob destroyed Millner's omnibuses, took the engines meant for Millner and passed them to her. ||He later killed Millner on her order.|| ||Jacob did not know she was a Templar, and she saw that he did not.||\n\n||Jacob later learned from the dying Millner that Pearl was a Templar and Starrick's cousin, and he assassinated her at [[Waterloo station]], where she was overseeing the engines' transfer to Starrick's factory.|| ||With her gone, the company ended. The [[Blighters]] took its deed and pressed omnibus builders such as [[Edward Bayley]] to work for them, until [[Evie Frye]] stole the deed, which let Bayley and his associates found their own omnibus company.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1867,
+      "label": "1867",
+      "text": "The Templars buy the Millner Company, and Pearl Attaway's firm becomes the target of arson and abductions.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Millner Company",
+        "Crawford Starrick"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob Frye offers Pearl Attaway a deal to ruin the Millner Company.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Jacob Frye",
+        "Pearl Attaway",
+        "Millner Company"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "||Jacob Frye assassinates Pearl Attaway at Waterloo station, ending Attaway Transport.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Waterloo station",
+      "refs": [
+        "Jacob Frye",
+        "Pearl Attaway"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1888,
+      "label": "1888",
+      "text": "Carriages with the Attaway Transport logo are still seen in London traffic.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "London"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Pearl Attaway",
+      "kind": "owned-by",
+      "label": "owner",
+      "note": "She inherited her father's stagecoach business and made it an omnibus company."
+    },
+    {
+      "to": "Millner Company",
+      "kind": "rival-of",
+      "label": "competitor",
+      "note": "Millner's firm sabotaged Attaway's omnibuses."
+    },
+    {
+      "to": "Crawford Starrick",
+      "kind": "enemy-of",
+      "label": "rival",
+      "note": "Starrick had the Millner Company block Attaway's business."
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "ally-of",
+      "label": "partner against Millner",
+      "note": "Jacob worked for Pearl in 1868."
+    },
+    {
+      "to": "London",
+      "kind": "based-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "supporting",
+      "note": "Pearl Attaway's omnibus firm, central to the Friendly Competition and Research and Development memories."
+    },
+    {
+      "media": "Jack the Ripper (DLC)",
+      "role": "cameo",
+      "note": "Carriages with its logo are seen in 1888."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "||@Assassin's Creed: Syndicate: The company is gone after 1868, yet carriages with its logo still run in London in the 1888 setting of the Jack the Ripper expansion.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Attaway Transport",
+      "url": "https://assassinscreed.fandom.com/wiki/Attaway_Transport",
+      "site": "acwiki"
+    },
+    {
+      "title": "Pearl Attaway",
+      "url": "https://assassinscreed.fandom.com/wiki/Pearl_Attaway",
+      "site": "acwiki"
+    },
+    {
+      "title": "Malcolm Millner",
+      "url": "https://assassinscreed.fandom.com/wiki/Malcolm_Millner",
+      "site": "acwiki"
+    },
+    {
+      "title": "Millner Company",
+      "url": "https://assassinscreed.fandom.com/wiki/Millner_Company",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "assignment": "stage-b",
+  "batch": 22,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "khemu",
+      "title": "Khemu",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/kh/khemu.wiki",
+      "source_chars": 17960,
+      "wikipedia": null,
+      "output": "data/entities/character/khemu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Bayek's son, whose death in 49 BCE starts the revenge."
+        }
+      ]
+    },
+    {
+      "id": "benjamin-hornigold",
+      "title": "Benjamin Hornigold",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/be/benjamin-hornigold.wiki",
+      "source_chars": 17818,
+      "wikipedia": null,
+      "output": "data/entities/character/benjamin-hornigold.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "major",
+          "note": "Nassau pirate who takes Edward to sea; accepts the King's pardon"
+        }
+      ]
+    },
+    {
+      "id": "melanie-lemay",
+      "title": "Melanie Lemay",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/me/melanie-lemay.wiki",
+      "source_chars": 17668,
+      "wikipedia": null,
+      "output": "data/entities/character/melanie-lemay.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Abstergo stand-in chief who locks the analyst in bunkers"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Abstergo recruiter who sends the present-day player into Shay's memories."
+        }
+      ]
+    }
+  ]
+}

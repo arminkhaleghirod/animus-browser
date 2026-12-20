@@ -1,0 +1,299 @@
+{
+  "id": "genghis-khan",
+  "type": "character",
+  "wiki_title": "Genghis Khan",
+  "name": "Genghis Khan",
+  "aliases": [
+    "Temüjin",
+    "Temujin"
+  ],
+  "tagline": "Founder and first Great Khan of the Mongol Empire, who ruled from 1206",
+  "summary": "Genghis Khan, born Temüjin around 1162, founded the Mongol Empire and ruled it as its first Great Khan from 1206. In the Assassin's Creed series he gained his power from a Sword of Eden, and the Levantine Mentor Altaïr Ibn-La'Ahad travelled to Mongolia intending to kill him and take it.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1162,
+    "end": 1227,
+    "label": "Mongol Empire"
+  },
+  "facts": {
+    "born": {
+      "year": 1162,
+      "circa": true,
+      "label": "c. 1162",
+      "place": "Khentii Mountains"
+    },
+    "died": {
+      "year": 1227,
+      "month": 8,
+      "day": 18,
+      "label": "18 August 1227",
+      "place": "Xingqing",
+      "cause": "crossbow bolt",
+      "killer": "Darim Ibn-La'Ahad"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Mongol",
+    "occupations": [
+      "Great Khan",
+      "founder of the Mongol Empire"
+    ],
+    "affiliations": [
+      {
+        "group": "Mongol Empire",
+        "role": "founder and first Great Khan",
+        "from": 1206,
+        "to": 1227
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Memories"
+  },
+  "sections": [
+    {
+      "heading": "Temüjin and the Sword of Eden",
+      "media": [
+        "Assassin's Creed: Memories",
+        "Assassin's Creed II",
+        "Who's In Your Blood?"
+      ],
+      "body": "Temüjin was born around 1162 in the Khentii Mountains, in the lands of the Khamag Mongol. His father Yesügei was a chieftain of the Borjigin clan, and his mother Hö'elün, Yesügei's principal wife, came from the Olkhonud clan.\n\nAt some point he obtained a [[Sword of Eden 2|Sword of Eden]] and used its powers to found the [[Mongol Empire]] in 1206, ruling it as Genghis Khan. It grew into the biggest unbroken land empire the world had seen. After a two-year invasion of the Khwarazmian Empire he held the [[Silk Road]] by 1221, and the trade route ran under a single government.\n\n[[Altaïr Ibn-La'Ahad]] noted the conqueror's rise in his codex (page 29, seen in *Assassin's Creed II*): an army of enormous size, led by a man named Temujin who had taken the title Genghis Khan."
+    },
+    {
+      "heading": "The Assassins' journey to Mongolia",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Reflections"
+      ],
+      "body": "By 1217 Altaïr, then Mentor of the [[Levantine Brotherhood of Assassins]], correctly suspected that a Sword of Eden lay behind the Khan's rise. He travelled to Mongolia with his wife [[Maria Thorpe]] and his son [[Darim Ibn-La'Ahad]], intending to [[Assassination of Genghis Khan|assassinate]] the Khan and retrieve the [[Piece of Eden]].\n\nIn August 1227 the Assassins tracked the Khan to [[Xingqing]], which his army was then besieging, and burned the Mongol camp with fire arrows. ||@Assassin's Creed: The Secret Crusade: The Khan fled on horseback, pursued by Darim and the [[Mongolian Brotherhood of Assassins|Mongolian Assassin]] [[Qulan Gal]]. Qulan's arrow brought down the horse, and Darim killed the unhorsed Khan.|| ||@Assassin's Creed: Reflections: Darim killed him with a crossbow bolt. With his last words the Khan refused the name Temüjin and swore he would be reborn in the blood of his descendants.||"
+    },
+    {
+      "heading": "After the Khan",
+      "media": [
+        "Assassin's Creed Encyclopedia",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Last Descendants – Tomb of the Khan"
+      ],
+      "body": "His grandson [[Hülegü Khan]] ||@Assassin's Creed Encyclopedia: razed most Assassin strongholds in the Levant after surviving an attempt on his life in 1256, the [[Fall of Masyaf]], and the Levantine Assassins never recovered their power||.\n\nA literary work on Genghis Khan and his family, [[The Secret History of the Mongols]], was written after his death. In the 16th century [[Ezio Auditore da Firenze]] bought a copy in [[Constantinople]].\n\nIn November 2013 [[Abstergo Entertainment]] employee [[Evan Dean]] proposed the Mongol conquest as the setting of a future [[Animus]] project. His talk grew heated, and the chief creative officer [[Olivier Garneau]] told him to continue it offline. In 2016 [[Rebecca Crane]] estimated that the Khan had about sixteen million living descendants."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1162,
+      "circa": true,
+      "label": "c. 1162",
+      "text": "Born as Temüjin in the Khentii Mountains, son of the Borjigin chieftain Yesügei and his principal wife Hö'elün.",
+      "media": [
+        "Assassin's Creed: Memories"
+      ],
+      "place": "Khentii Mountains"
+    },
+    {
+      "year": 1206,
+      "label": "1206",
+      "text": "Founds the Mongol Empire with the power of a Sword of Eden and rules it as Genghis Khan.",
+      "media": [
+        "Assassin's Creed: Memories"
+      ],
+      "refs": [
+        "Mongol Empire",
+        "Sword of Eden 2"
+      ]
+    },
+    {
+      "year": 1217,
+      "label": "By 1217",
+      "text": "By this year Altaïr Ibn-La'Ahad suspects a Sword of Eden behind the Khan's rise, and he, Maria and Darim travel to Mongolia to kill him and take the Piece of Eden.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Maria Thorpe",
+        "Darim Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1221,
+      "label": "By 1221",
+      "text": "After a two-year invasion of the Khwarazmian Empire, controls the Silk Road.",
+      "media": [
+        "Who's In Your Blood?"
+      ],
+      "refs": [
+        "Silk Road"
+      ]
+    },
+    {
+      "year": 1227,
+      "month": 8,
+      "day": 18,
+      "label": "18 August 1227",
+      "text": "Killed at Xingqing by Darim Ibn-La'Ahad with a crossbow bolt, after Qulan Gal shoots his horse.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Reflections"
+      ],
+      "place": "Xingqing",
+      "refs": [
+        "Darim Ibn-La'Ahad",
+        "Qulan Gal"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "year": 1256,
+      "label": "1256",
+      "text": "His grandson Hülegü Khan begins the destruction of most Levantine Assassin strongholds after a failed attempt on his life.",
+      "media": [
+        "Assassin's Creed Encyclopedia"
+      ],
+      "refs": [
+        "Hülegü Khan",
+        "Fall of Masyaf"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed Encyclopedia"
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "label": "November 2013",
+      "text": "Evan Dean of Abstergo Entertainment proposes the Mongol conquest as a future Animus setting, and Olivier Garneau cuts the discussion short.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Evan Dean",
+        "Olivier Garneau"
+      ]
+    },
+    {
+      "year": 2016,
+      "label": "2016",
+      "text": "Rebecca Crane estimates that Genghis Khan has about sixteen million living descendants.",
+      "media": [
+        "Assassin's Creed: Last Descendants – Tomb of the Khan"
+      ],
+      "refs": [
+        "Rebecca Crane"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Hülegü Khan",
+      "kind": "ancestor-of",
+      "label": "grandson"
+    },
+    {
+      "to": "Mongol Empire",
+      "kind": "founder-of",
+      "note": "Founded in 1206."
+    },
+    {
+      "to": "Mongol Empire",
+      "kind": "leader-of",
+      "label": "first Great Khan",
+      "from": 1206,
+      "until": 1227
+    },
+    {
+      "to": "Sword of Eden 2",
+      "kind": "wielded",
+      "note": "He used its powers to build the empire."
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "enemy-of",
+      "label": "Assassin hunting him",
+      "note": "Altaïr went to Mongolia to kill him and take the Sword."
+    },
+    {
+      "to": "Darim Ibn-La'Ahad",
+      "kind": "killed-by",
+      "label": "Assassin",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "to": "Qulan Gal",
+      "kind": "enemy-of",
+      "label": "Mongolian Assassin"
+    },
+    {
+      "to": "Assassination of Genghis Khan",
+      "kind": "participated-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "to": "Xingqing",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "antagonist",
+      "note": "Wields a Sword of Eden to build the Mongol Empire."
+    },
+    {
+      "media": "Assassin's Creed: Reflections",
+      "role": "antagonist",
+      "note": "Hunted in Xingqing by Altaïr's family."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "His rise is recorded in Altaïr's codex."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Tomb of the Khan",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed (film)",
+      "role": "mentioned",
+      "note": "Appears in promotional material."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned",
+      "note": "Mentioned in the Forging History book."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Genghis Khan",
+      "url": "https://assassinscreed.fandom.com/wiki/Genghis_Khan",
+      "site": "acwiki"
+    }
+  ]
+}

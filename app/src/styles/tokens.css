@@ -1,0 +1,136 @@
+/*
+  Animus Browser design tokens: "The Abstergo File".
+  Lab-white ground, one sheet of memo stock in focus, ink navy text.
+  Cyan marks anything live or linked. Red marks what is classified, and nothing else.
+*/
+
+:root {
+  color-scheme: light;
+
+  /* Ground and sheet */
+  --ground: #f3f6f8;
+  --ground-far: #e7edf1;
+  --ground-near: #fafcfd;
+  --sheet: #fdfefe;
+  --sheet-sunk: #f4f7f9;
+  --sheet-edge: #dbe3e9;
+
+  /* Ink */
+  --ink: #0c1b26;
+  --ink-2: #36485a;
+  --ink-3: #5a6c7b;
+  --steel: #9fb0bc;
+  --rule: #d2dbe2;
+  --rule-soft: #e5ebef;
+
+  /* Live and linked */
+  --cyan: #12b5d4;
+  --cyan-ink: #006a86;
+  --cyan-wash: #e1f4f9;
+
+  /* Classified */
+  --red: #d21f3c;
+  --red-ink: #ae1430;
+  --red-wash: #fbe8eb;
+
+  /* Redaction bars are black in both themes. On the night sheet a hairline keeps their edge visible. */
+  --bar: #0c1b26;
+  --bar-edge: transparent;
+  --on-ink: #f3f6f8;
+
+  --shadow-sheet: 0 1px 0 rgb(12 27 38 / 0.04), 0 28px 56px -32px rgb(12 27 38 / 0.3);
+  --shadow-float: 0 1px 0 rgb(12 27 38 / 0.05), 0 12px 28px -14px rgb(12 27 38 / 0.32);
+  --shadow-card: 0 1px 0 rgb(12 27 38 / 0.04), 0 14px 30px -18px rgb(12 27 38 / 0.34);
+
+  /* Type: the memory text, the form, the machine */
+  --font-text: "Bitter Variable", "Bitter", Georgia, "Times New Roman", serif;
+  --font-form: "Barlow Semi Condensed", "Arial Narrow", "Segoe UI", sans-serif;
+  --font-machine: "Michroma", "Barlow Semi Condensed", "Segoe UI", sans-serif;
+
+  --text-label: 0.75rem; /* 12: form labels, stamps */
+  --text-small: 0.8125rem; /* 13 */
+  --text-ui: 0.9375rem; /* 15: controls */
+  --text-note: 0.9375rem; /* 15: margin notes */
+  --text-body: 1.0625rem; /* 17: reading */
+  --text-lead: 1.1875rem; /* 19 */
+  --text-h3: 1.375rem; /* 22 */
+  --text-h2: 1.75rem; /* 28 */
+  --text-title: 2.625rem; /* 42 */
+
+  --leading-body: 1.68;
+  --leading-tight: 1.18;
+  --track-label: 0.09em;
+  --track-machine: 0.14em;
+  --measure: 41rem;
+
+  /* Space */
+  --s1: 0.25rem;
+  --s2: 0.5rem;
+  --s3: 0.75rem;
+  --s4: 1rem;
+  --s5: 1.5rem;
+  --s6: 2rem;
+  --s7: 3rem;
+  --s8: 4rem;
+  --s9: 6rem;
+
+  /* Geometry: paper is square, the capsule is the one round object */
+  --radius-paper: 2px;
+  --radius-tab: 5px;
+  --radius-capsule: 999px;
+  --hairline: 1px;
+
+  /* Layout */
+  --sheet-width: 64rem;
+  --margin-col: 12.5rem;
+  --capsule-height: 2.875rem;
+  --frame-pad: 1.25rem;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-state: 160ms;
+  --t-reveal: 280ms;
+  --t-sync: 520ms;
+}
+
+:root[data-theme="night"] {
+  --bar: #010407;
+  --bar-edge: #4f6474;
+  color-scheme: dark;
+
+  --ground: #060d14;
+  --ground-far: #03070b;
+  --ground-near: #0a141d;
+  --sheet: #0e1924;
+  --sheet-sunk: #0a131c;
+  --sheet-edge: #1d2b37;
+
+  --ink: #e3edf2;
+  --ink-2: #b2c2cd;
+  --ink-3: #8497a5;
+  --steel: #4a5f6e;
+  --rule: #223240;
+  --rule-soft: #18252f;
+
+  --cyan: #2cc4e0;
+  --cyan-ink: #62d6ec;
+  --cyan-wash: #0d2b37;
+
+  --red: #ff4f68;
+  --red-ink: #ff7387;
+  --red-wash: #34131b;
+
+  --on-ink: #060d14;
+
+  --shadow-sheet: 0 1px 0 rgb(255 255 255 / 0.03), 0 28px 56px -30px rgb(0 0 0 / 0.8);
+  --shadow-float: 0 1px 0 rgb(255 255 255 / 0.04), 0 12px 28px -12px rgb(0 0 0 / 0.85);
+  --shadow-card: 0 1px 0 rgb(255 255 255 / 0.04), 0 14px 30px -16px rgb(0 0 0 / 0.85);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-state: 1ms;
+    --t-reveal: 1ms;
+    --t-sync: 1ms;
+  }
+}

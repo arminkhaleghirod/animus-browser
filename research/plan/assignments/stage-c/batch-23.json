@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 23,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "francois-mackandal",
+      "title": "François Mackandal",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fr/francois-mackandal.wiki",
+      "source_chars": 9480,
+      "wikipedia": null,
+      "output": "data/entities/character/francois-mackandal.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "supporting",
+          "note": "Dead rebel whose identity Baptiste borrows to lure followers"
+        }
+      ]
+    },
+    {
+      "id": "piri-reis",
+      "title": "Piri Reis",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pi/piri-reis.wiki",
+      "source_chars": 9454,
+      "wikipedia": null,
+      "output": "data/entities/character/piri-reis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Navigator who joins Ezio and helps break the Great Chain"
+        }
+      ]
+    },
+    {
+      "id": "stentor",
+      "title": "Stentor",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/st/stentor.wiki",
+      "source_chars": 9443,
+      "wikipedia": null,
+      "output": "data/entities/character/stentor.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Nikolaos' adopted son, Spartan commander and rival duelist"
+        }
+      ]
+    }
+  ]
+}

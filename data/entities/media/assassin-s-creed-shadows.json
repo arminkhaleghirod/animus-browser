@@ -1,0 +1,609 @@
+{
+  "id": "assassin-s-creed-shadows",
+  "type": "media",
+  "wiki_title": "Assassin's Creed: Shadows",
+  "name": "Assassin's Creed: Shadows",
+  "aliases": [
+    "Assassin's Creed Shadows",
+    "Codename Red",
+    "ACS"
+  ],
+  "tagline": "Action RPG set in Sengoku Japan, played as the shinobi Naoe and the samurai Yasuke",
+  "summary": "Assassin's Creed: Shadows is the fourteenth main game in the series, released in 2025 by Ubisoft Quebec. It follows the shinobi Fujibayashi Naoe and the samurai Yasuke across the Kansai region of Japan in the last decades of the Sengoku period. Players can switch between the two at will, and the memories are framed by the Animus Hub.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": 1579,
+    "end": 1582,
+    "label": "Sengoku Japan, 1579 to 1582"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2025,
+      "month": 3,
+      "day": 20,
+      "label": "20 March 2025 (Windows, PlayStation 5, Xbox Series X/S, macOS)"
+    },
+    "developer": "Ubisoft Quebec, with Ubisoft Tokyo and Ubisoft Osaka",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "Microsoft Windows",
+      "PlayStation 5",
+      "Xbox Series X/S",
+      "macOS",
+      "Nintendo Switch 2",
+      "Ubisoft+",
+      "Amazon Luna"
+    ],
+    "setting": {
+      "start": 1579,
+      "end": 1582,
+      "places": [
+        "Kyoto",
+        "Iga",
+        "Sakai",
+        "Osaka",
+        "Kobe",
+        "Yamazaki",
+        "Wakasa"
+      ]
+    },
+    "protagonists": [
+      "Fujibayashi Naoe",
+      "Yasuke"
+    ],
+    "antagonists": [
+      "Shinbakufu",
+      "Templars"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "framing",
+      "playable": false,
+      "note": "The memories are reached through the Animus Hub, the interface of a hacked Animus EGO with an unnamed user. Rift recordings in the Hub carry the voices of the Guide and Ego."
+    },
+    "play": {
+      "style": "action-rpg",
+      "structure": "open world",
+      "standalone": "The story of Naoe and Yasuke has its own cast and is told within the game. The Wakasa vault was previously used by Kassandra of Assassin's Creed: Odyssey, and the Rift Horizon connects it to Assassin's Creed: Black Flag Resynced.",
+      "known_for": [
+        "two switchable protagonists",
+        "feudal Japan setting",
+        "seasons",
+        "shadow-based stealth",
+        "customizable hideout"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "PC",
+          "score": "79/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 5",
+          "score": "81/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Xbox Series X/S",
+          "score": "85/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Nintendo Switch 2",
+          "score": "80/100"
+        },
+        {
+          "source": "OpenCritic",
+          "score": "81% recommend"
+        },
+        {
+          "source": "Famitsu",
+          "score": "36/40"
+        },
+        {
+          "source": "IGN",
+          "score": "8/10"
+        },
+        {
+          "source": "GameSpot",
+          "score": "8/10"
+        },
+        {
+          "source": "Game Informer",
+          "score": "8.5/10"
+        },
+        {
+          "source": "GamesRadar+",
+          "score": "4/5"
+        },
+        {
+          "source": "Eurogamer",
+          "score": "4/5"
+        },
+        {
+          "source": "PCGamesN",
+          "score": "6/10"
+        },
+        {
+          "source": "Push Square",
+          "score": "8/10"
+        }
+      ],
+      "sales": "One million players on release day, three million within a week and five million by July 2025. It had the second-highest day-one revenue of any game in the series, behind Assassin's Creed: Valhalla.",
+      "awards": [
+        "Golden Joystick Awards 2025: Best Visual Design and Best Game Expansion (nominated)",
+        "The Game Awards 2025: Innovation in Accessibility (nominated)",
+        "D.I.C.E. Awards 2026: Outstanding Technical Achievement (nominated)",
+        "App Store Awards 2025: Best macOS game (nominated)",
+        "British Academy Games Awards 2026: Animation (longlisted)"
+      ],
+      "critics": "Critics rated it generally favorably. They praised the protagonists, the setting and the blend of action and stealth, and criticized a vague or messy story, repetitive quests and some RPG elements.",
+      "players": "Steam showed a launch-day peak of 41,412 concurrent players, rising to 64,825 on the first weekend, the series' highest on Steam at the time.",
+      "standing": "81% of critics recommend it on OpenCritic, and Metacritic scores run from 79 to 85 depending on platform."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "The Kakushiba ikki, a rebuilt Japanese Brotherhood of Assassins, and the Shinbakufu, a group working to restore the Ashikaga shogunate. ||Naoe, Yasuke, Tomiko and Junjiro form the Kakushiba ikki.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "The Imperial Regalia of Japan as three objects the Assassins guarded, and the Templars' pursuit of them."
+      },
+      {
+        "kind": "introduced",
+        "text": "||@Story Drops: A Black Cross inquisitor in Japan and an Isu vault in Wakasa that holds one of the pillars that hold up the world.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "The Animus Hub and Animus EGO as the frame for the memories."
+      },
+      {
+        "kind": "departure",
+        "text": "It is the first main game aimed only at ninth-generation consoles, and it expands the skill trees from three to six."
+      },
+      {
+        "kind": "canon-status",
+        "text": "It is the fourteenth main game and part of the Animus Hub platform. The Tales of Iga manga is a prequel set in 1560 about Nagato, Hanzō and Tsuyu.",
+        "certainty": "canon"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Naoe, Yasuke and Kansai in 1579",
+      "body": "The game is set in the Kansai region of central Japan, starting in 1579 in the last stretch of the [[Sengoku period]]. [[Oda Nobunaga]] is at the height of his power, and the map takes in [[Kyoto]], Osaka, Kobe and [[Iga]] province. [[Fujibayashi Naoe]], a shinobi from Iga, sets out to avenge her murdered father, [[Fujibayashi Nagato]]. [[Yasuke]], an African samurai in Nobunaga's service, is based on the historical figure and comes from Mozambique in the game. They begin as enemies.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "heading": "The hunt for the Shinbakufu",
+      "body": "In 1581 a slave named Diogo reaches Kyoto with Jesuit missionaries. Nobunaga grants their request on condition that Diogo enters his service. He renames him Yasuke and six months later takes him on the invasion of Iga. Nagato gives Naoe his Hidden Blade and sends her to a burial mound for a box. A masked samurai wounds her and takes it. ||Naoe kills him and recovers the box, but is shot and cornered, and his comrades take it again. Nagato is mortally wounded coming to her aid and tells her to \"follow the blade.\"||\n\nNaoe takes refuge with her family friend [[Tomiko]], who sends her to Sakai, where she kills two of the masked men. [[Akechi Mitsuhide]] then names Nobunaga as head of their group, the [[Shinbakufu]]. ||At [[Honnō-ji]] Nobunaga says Mitsuhide lied; with Mitsuhide's army closing in, Nobunaga takes his own life with Yasuke's help.|| ||Yasuke, now a rōnin, asks to join Naoe, saying he killed the Iga leader [[Momochi Sandayu]], who urged him to help her. Her ally [[Junjiro]], whose father was the masked samurai she killed, forgives her, and she gives Yasuke a chance.||\n\n||[[Hattori Hanzō]] says both her parents died protecting the box. A burial mound in Settsu holds an Assassin journal showing that Emperor Go-Nara ordered a new Brotherhood founded in Japan, with Naoe's mother [[Fujibayashi Tsuyu]] among its members. Naoe, Yasuke, Tomiko and Junjiro form the Kakushiba ikki.|| ||At the Battle of Yamazaki, Mitsuhide, mortally wounded, names the former shogun [[Ashikaga Yoshiaki]] as the Shinbakufu's leader. Yoshiaki, spared, says the box is one of three holding the [[Imperial Regalia of Japan]] and that the Templars backed his group. Hanzō admits he betrayed the Assassins out of jealousy over Tsuyu's choice of Nagato. Yasuke kills the Templars [[Kimura Kei]] and [[Duarte de Melo]], then [[Nuno Caro]], who had killed his mother.||",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "heading": "Awaji, the Story Drops and the Isu vault",
+      "body": "[[Claws of Awaji]], built by Ubisoft Bordeaux and released on 16 September 2025, runs about ten hours and sends the pair to Awaji Island, held by the [[Sanzoku Ippa]], outlaws allied with the Templars. ||@Claws of Awaji: Naoe finds Tsuyu, held for years by Kimura Kei's daughter [[Kimura Yukari]]. Yasuke kills Yukari, and Tsuyu returns to Iga.||\n\nThe free [[Story Drops]] began with *The Works of Luis Frois* (6 May 2025). *A Critical Encounter* (25 June 2025) brought in the translator [[Rufino]] and a Templar plot against local leaders. *A Puzzlement* (25 November 2025) concerns a door in Wakasa that opens on an Isu vault [[Kassandra]] of *Assassin's Creed: Odyssey* once used to store weapons. *Black Tides* (16 June 2026) sends the Templar [[Eamon Hathaway]] and his protégé Nirmala to Japan to look for an Isu site called the Observatory. ||@Story Drops: Hathaway and Nirmala die in the vault, which Hathaway says holds one of the pillars that hold up the world.||",
+      "media": [
+        "Claws of Awaji",
+        "Story Drops",
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "heading": "How it plays",
+      "body": "It is an action role-playing game on an upgraded Anvil engine, with a map the developers compared to *Assassin's Creed: Origins* in size. Naoe is light and quick and uses a grappling hook; Yasuke is heavily armored and slower. Six skill trees replace the earlier three. Shadows hide the player, and seasons change with campaign progress. An optional canon mode makes dialogue choices automatically.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "heading": "The Animus Hub frame",
+      "body": "The memories are reached through the [[Animus Hub]], the interface of a hacked Animus EGO, whose user has no name. Recordings found in Rifts carry the voices of the Guide and of Ego, who argue over morality and free will. The last Modern Day Rift, Horizon, bridges the game to *Assassin's Creed: Black Flag Resynced*.",
+      "media": [
+        "Assassin's Creed: Shadows",
+        "Assassin's Creed: Black Flag Resynced"
+      ]
+    },
+    {
+      "heading": "Development, delays and release",
+      "body": "Ubisoft Quebec led development, with Ubisoft Tokyo and Osaka among the support studios, and work began in 2020. The game leaked as *Codename Red* on 6 September 2022 and was named *Shadows* on 13 May 2024. It is the first main game aimed only at ninth-generation consoles. Planned for 15 November 2024, it slipped to 14 February 2025 after weak sales of *Star Wars Outlaws*, with the season pass cancelled, and then to 20 March 2025. Japan's CERO rated it Z over gore. Costs passed 100 million euros.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "heading": "The Yasuke backlash",
+      "body": "After the May 2024 trailer many online objected to a Black samurai lead, and developers were harassed. Ubisoft chief executive [[Yves Guillemot]] called the backlash malicious. On 23 July 2024 the team apologized for a figurine whose one-legged torii recalled the Sannō Shrine near Nagasaki. Leaked footage of Yasuke destroying an altar in Itatehyōzu Shrine drew comment from Prime Minister Shigeru Ishiba, and Ubisoft removed the ability to destroy certain objects in temples.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "heading": "Reception and sales",
+      "body": "Critics were generally favorable: Metacritic gave 79 on PC, 81 on PlayStation 5 and 85 on Xbox Series X/S, and Famitsu 36 out of 40. Reviewers praised the protagonists and setting and faulted a vague story and repetitive quests. Ubisoft counted a million players on day one, three million within a week and five million by July 2025. First-day revenue was the second highest in the series, behind *Assassin's Creed: Valhalla*.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1579,
+      "label": "1579",
+      "text": "The story opens as Nobunaga holds power in Kansai.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 1581,
+      "label": "1581",
+      "text": "Diogo arrives in Kyoto with Jesuits and is renamed Yasuke in Nobunaga's service.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Kyoto",
+      "refs": [
+        "Yasuke",
+        "Luís Fróis"
+      ]
+    },
+    {
+      "year": 1581,
+      "label": "1581",
+      "text": "Nagato is mortally wounded protecting Naoe and the box.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Iga",
+      "refs": [
+        "Fujibayashi Nagato",
+        "Fujibayashi Naoe"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1581,
+      "month": 9,
+      "day": 30,
+      "label": "30 September 1581",
+      "text": "Nobunaga invades Iga with Yasuke at his side.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Iga",
+      "refs": [
+        "Tenshō Iga War",
+        "Yasuke",
+        "Oda Nobunaga"
+      ]
+    },
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Naoe and Yasuke fight at Yamazaki, where Mitsuhide dies and names Ashikaga Yoshiaki as the Shinbakufu's leader.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Yamazaki",
+      "refs": [
+        "Ashikaga Yoshiaki",
+        "Akechi Mitsuhide"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1582,
+      "month": 6,
+      "day": 21,
+      "label": "21 June 1582",
+      "text": "Nobunaga dies at Honnō-ji after Mitsuhide's attack.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Kyoto",
+      "refs": [
+        "Honnō-ji incident",
+        "Oda Nobunaga",
+        "Akechi Mitsuhide"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2012,
+      "month": 4,
+      "label": "April 2012",
+      "text": "Assassin's Creed III creative director Alex Hutchinson says feudal Japan is a fan request that Ubisoft treats as boring.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Alex Hutchinson"
+      ]
+    },
+    {
+      "year": 2020,
+      "circa": true,
+      "label": "2020",
+      "text": "Development begins after the release of Assassin's Creed: Valhalla.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 9,
+      "day": 6,
+      "label": "6 September 2022",
+      "text": "The concept title Assassin's Creed: Codename Red leaks in a Bloomberg report.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 9,
+      "day": 11,
+      "label": "11 September 2022",
+      "text": "The reveal trailer airs at Ubisoft Forward.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "day": 13,
+      "label": "13 May 2024",
+      "text": "Ubisoft confirms the title Assassin's Creed: Shadows.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "day": 15,
+      "label": "15 May 2024",
+      "text": "The world premiere trailer is released and the Yasuke backlash begins.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Yasuke"
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 9,
+      "day": 25,
+      "label": "25 September 2024",
+      "text": "Ubisoft delays the game from 15 November 2024 to 14 February 2025.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 10,
+      "label": "October 2024",
+      "text": "Ubisoft cancels the season pass.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "day": 9,
+      "label": "9 January 2025",
+      "text": "Ubisoft delays the game again, to 20 March 2025.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "day": 20,
+      "label": "20 March 2025",
+      "text": "Release on Windows, PlayStation 5, Xbox Series X/S and macOS.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "day": 6,
+      "label": "6 May 2025",
+      "text": "The Works of Luis Frois, the first Story Drop, is released.",
+      "media": [
+        "Story Drops"
+      ],
+      "refs": [
+        "Luís Fróis"
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "day": 25,
+      "label": "25 June 2025",
+      "text": "A Critical Encounter, the second Story Drop, adds Rufino.",
+      "media": [
+        "Story Drops"
+      ],
+      "refs": [
+        "Rufino"
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "day": 16,
+      "label": "16 September 2025",
+      "text": "Claws of Awaji is released.",
+      "media": [
+        "Claws of Awaji"
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "day": 25,
+      "label": "25 November 2025",
+      "text": "A Puzzlement, the third Story Drop, is released.",
+      "media": [
+        "Story Drops"
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "day": 2,
+      "label": "2 December 2025",
+      "text": "Release on Nintendo Switch 2.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "day": 10,
+      "label": "10 March 2026",
+      "text": "Claws of Awaji is released on Nintendo Switch 2.",
+      "media": [
+        "Claws of Awaji"
+      ]
+    },
+    {
+      "year": 2026,
+      "month": 6,
+      "day": 16,
+      "label": "16 June 2026",
+      "text": "The final update adds Black Tides, the Domains mode and the Modern Day Rift Horizon.",
+      "media": [
+        "Story Drops",
+        "Assassin's Creed: Black Flag Resynced"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Mirage",
+      "kind": "successor-of",
+      "label": "previous main game",
+      "note": "Released in 2023."
+    },
+    {
+      "to": "Claws of Awaji",
+      "kind": "predecessor-of",
+      "label": "expansion",
+      "note": "Set on Awaji Island and released on 16 September 2025."
+    },
+    {
+      "to": "Story Drops",
+      "kind": "predecessor-of",
+      "label": "free quest episodes",
+      "note": "Released from 6 May 2025."
+    },
+    {
+      "to": "Assassin's Creed: Shadows – Tales of Iga",
+      "kind": "successor-of",
+      "label": "prequel manga",
+      "note": "Covers Nagato, Hanzō and Tsuyu in 1560."
+    },
+    {
+      "to": "Assassin's Creed: Black Flag Resynced",
+      "kind": "predecessor-of",
+      "label": "next memories on the Animus Hub",
+      "note": "The Rift Horizon bridges the two."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "protagonist",
+      "note": "the release itself"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Pierre Boudreau, a writer on the game, changed his LinkedIn banner in October 2023 to a hooded woman on a red background with Animus coding, which fans read as a hint to Codename Red.",
+      "kind": "development"
+    },
+    {
+      "text": "Japan was largely absent from the series before the game, apart from Surveillance entries for Assassin's Creed: Initiates and six missions in Assassin's Creed: Memories; the Japanese Assassin Kiyoshi Takakura appears in the Titan Comics series.",
+      "kind": "history"
+    },
+    {
+      "text": "In April 2012 Alex Hutchinson, creative director of Assassin's Creed III, said Japan was a regular fan request that Ubisoft dismissed as boring.",
+      "kind": "history"
+    },
+    {
+      "text": "Ubisoft Osaka, one of the supporting studios, closed in February 2025.",
+      "kind": "development"
+    },
+    {
+      "text": "A cipher in Ubisoft's marketing, once solved, plotted the outline of the Kansai region.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "Ubisoft reportedly cancelled a game set during the American Civil War and Reconstruction in 2024, partly because of the criticism of Yasuke.",
+      "kind": "reception"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed: Shadows (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Shadows",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Shadows (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Shadows",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Claws of Awaji (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Claws_of_Awaji",
+      "site": "acwiki"
+    },
+    {
+      "title": "Story Drops (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Story_Drops",
+      "site": "acwiki"
+    },
+    {
+      "title": "Animus Hub (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Animus_Hub",
+      "site": "acwiki"
+    },
+    {
+      "title": "Tenshō Iga War (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Tensho_Iga_War",
+      "site": "acwiki"
+    },
+    {
+      "title": "Honnō-ji incident (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Honno-ji_incident",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Shadows – Tales of Iga (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Shadows_–_Tales_of_Iga",
+      "site": "acwiki"
+    }
+  ]
+}

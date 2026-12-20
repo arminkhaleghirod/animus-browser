@@ -1,0 +1,478 @@
+{
+  "id": "greece",
+  "type": "location",
+  "wiki_title": "Greece",
+  "name": "Greece",
+  "aliases": [
+    "Hellenic Republic",
+    "Hellas",
+    "Greek World"
+  ],
+  "tagline": "Cradle of Western civilization and home of the Isu temples behind the Greek myths",
+  "summary": "Greece is the Mediterranean country of Athens and Sparta, divided into city-states in antiquity and ruled in turn by Rome, Byzantium and the Ottomans. The series makes it the home of Isu vaults that gave rise to the Greek gods and monsters, and the setting of the Peloponnesian War in Assassin's Creed: Odyssey.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -1200,
+    "end": 2018,
+    "label": "Trojan War to the present day"
+  },
+  "facts": {
+    "kind": "country",
+    "parent": "Europe",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Isu sites and the myths",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed II"
+      ],
+      "body": "The [[Isu]] built many temples in the region. Their city of [[Atlantis]] lay under [[Thera]], and an [[Ancient Forge]] on [[Andros]] made weapons such as the [[Spear of Leonidas]] and the [[Sword of Damokles]]. With the [[Atlantis artifacts]] the Isu turned humans into the [[Cyclopes]], the [[Sphinx]], the [[Writhing Dread]] and the [[Minotaur]], and locked them in vaults. Humans took the Isu for gods, the [[Twelve Gods]]. Under the [[Sanctuary of Delphi]], the Oracle [[Pythia]] used an Isu artifact to see [[Calculations|possible futures]].\n\nHeroes with Pieces of Eden became legends: [[Perseus]], [[Theseus]], who killed the Minotaur in the [[Labyrinth of Lost Souls]], and [[Herakles]]. In the 12th century BCE the Isu [[Eris]] used an Apple to start the [[Trojan War]]."
+    },
+    {
+      "heading": "Persia, Athens and Sparta",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "In the 6th century BCE [[Pythagoras]] and his disciple [[Kyros of Zarax]] lived on [[Samos]]. [[Darius I of Persia|Darius I]] sent the first Persian invasion in 492 BCE, and Athens beat it at [[Battle of Marathon|Marathon]] in 490. In 480 BCE the [[Cult of Kosmos]] urged Greece to yield to [[Xerxes I of Persia|Xerxes]] through the Pythia, but King [[Leonidas I of Sparta]] refused and led an army to [[Battle of Thermopylae|Thermopylae]]. Athens burned, and then won at [[Battle of Salamis|Salamis]] under [[Themistokles]]. Athens formed the [[Delian League]] in 478 BCE and Sparta led the [[Peloponnesian League]]. Their rivalry became the [[Peloponnesian War]] in 431 BCE, which ended with Athens defeated in 404.\n\n||@Assassin's Creed: Odyssey: The cult, led at first by [[Aspasia]], [[Perikles]]' wife, controlled both sides of the war. [[Kassandra]], a mercenary descended from Leonidas, hunted down its members, and she finally destroyed the Pyramid under Delphi.||"
+    },
+    {
+      "heading": "Rome, Byzantium and the Ottomans",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Revelations (novel)",
+        "Assassin's Creed (Titan Comics)"
+      ],
+      "body": "Greece became part of the [[Roman Republic]] in the 2nd century BCE. During [[Julius Caesar|Caesar]]'s civil war [[Pompey]] took refuge there and was backed by [[Amunet|Aya]] and [[Phoxidas]], sent by [[Cleopatra]]. After Caesar's assassination the Hidden Ones [[Marcus Junius Brutus]] and [[Gaius Cassius Longinus]] hid in Greece in 42 BCE; ||@Assassin's Creed: Project Legacy: they killed themselves at [[Philippi]] when [[Marcus Antonius]] beat their army||. In 330 CE [[Constantine I]] founded [[Constantinople]].\n\nThe Ottomans conquered Greece in the 15th century. [[Ezio Auditore da Firenze]] crossed it in 1510 on his way to [[Masyaf]]. Byzantine Templars held [[Athens]] until Ottoman Assassins he sent set up [[Assassin Den]]s there and recovered Isu technology under the Acropolis. The [[Knights Hospitalier]] on [[Rhodes]] ||@Assassin's Creed: Revelations: executed the Greek Master Assassin [[Castor]]||, and Ezio had a compound burned in return. In 1516 [[Giovanni Borgia]] stopped [[Hiram Stoddard]] from taking an Apple the Assassins had hidden in the country."
+    },
+    {
+      "heading": "Independence and the present day",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "Greece revolted against the Ottomans in 1821 and won independence in 1830, and in 1981 it joined the European Communities. In 2018 [[Layla Hassan]]'s Assassin cell went to Santorini looking for Atlantis. ||@Assassin's Creed: Odyssey: Kassandra, made immortal by the Staff of Hermes Trismegistus, gave Layla the Staff.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -1200,
+      "label": "12th century BCE",
+      "text": "The Isu Eris uses an Apple of Eden to provoke the Trojan War, which ends with the destruction of Troy.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed"
+      ],
+      "circa": true,
+      "refs": [
+        "Eris",
+        "Trojan War",
+        "Troy"
+      ]
+    },
+    {
+      "year": -725,
+      "label": "Late 8th century BCE",
+      "text": "The Greeks begin to found colonies in Anatolia and southern Italy. The Italian coast becomes Magna Graecia, with Croton, Sybaris and Syracuse.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "circa": true,
+      "refs": [
+        "Magna Graecia",
+        "Croton",
+        "Sybaris",
+        "Syracuse"
+      ]
+    },
+    {
+      "year": -550,
+      "label": "6th century BCE",
+      "text": "Pythagoras and Kyros of Zarax live on Samos, then found a school at Croton, and later find Hermes Trismegistus, who gives Pythagoras his staff.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "circa": true,
+      "place": "Samos",
+      "refs": [
+        "Pythagoras",
+        "Kyros of Zarax",
+        "Hermes Trismegistus"
+      ]
+    },
+    {
+      "year": -492,
+      "label": "492 BCE",
+      "text": "Darius I leads the first Persian invasion of Greece after the Ionian revolt.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Darius I of Persia"
+      ]
+    },
+    {
+      "year": -490,
+      "label": "490 BCE",
+      "text": "The Athenians defeat the Persians at the Battle of Marathon.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Battle of Marathon"
+      ]
+    },
+    {
+      "year": -480,
+      "label": "480 BCE",
+      "text": "Xerxes invades. The Cult of Kosmos urges surrender through the Pythia, but Leonidas refuses and fights at Thermopylae. The Persians burn Athens, and the Athenians win at Salamis.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Xerxes I of Persia",
+        "Leonidas I of Sparta",
+        "Battle of Thermopylae",
+        "Battle of Salamis",
+        "Themistokles"
+      ]
+    },
+    {
+      "year": -478,
+      "label": "478 BCE",
+      "text": "Athens forms the Delian League to defend the Aegean islands against the Achaemenid Empire.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Delian League"
+      ]
+    },
+    {
+      "year": -453,
+      "label": "Around 453 BCE",
+      "text": "Pythagoras fathers Kassandra with Myrrine, daughter of Leonidas, to extend the Isu lineage and to oppose the Cult of Kosmos.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "circa": true,
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "refs": [
+        "Pythagoras",
+        "Myrrine",
+        "Kassandra"
+      ]
+    },
+    {
+      "year": -446,
+      "label": "446 BCE",
+      "text": "Myrrine has a second child, Alexios. The Cult orders both children thrown from Mount Taygetos. Kassandra survives and flees to Kephallonia, and the Cult secretly raises Alexios as Deimos.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "refs": [
+        "Alexios",
+        "Mount Taygetos",
+        "Kephallonia"
+      ]
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "The Peloponnesian War begins between the Delian and Peloponnesian Leagues.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Peloponnesian War"
+      ]
+    },
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "A plague strikes Athens. Deimos kills Perikles, and Kleon becomes Athens' ruler.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "place": "Athens",
+      "refs": [
+        "Plague of Athens",
+        "Perikles",
+        "Kleon"
+      ]
+    },
+    {
+      "year": -426,
+      "label": "426 BCE",
+      "text": "Kassandra, Myrrine and Brasidas help bring about the arrest of the Spartan king Pausanias, freeing Sparta from the Cult.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "refs": [
+        "Pausanias of Sparta",
+        "Brasidas"
+      ]
+    },
+    {
+      "year": -425,
+      "label": "425 BCE",
+      "text": "Demosthenes' Athenians beat Brasidas' Spartans at the Battle of Pylos, and Kassandra is captured.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "refs": [
+        "Battle of Pylos",
+        "Demosthenes"
+      ]
+    },
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "At the Battle of Amphipolis Deimos kills Brasidas and Kassandra kills Kleon.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "place": "Makedonia",
+      "refs": [
+        "Battle of Amphipolis"
+      ]
+    },
+    {
+      "year": -404,
+      "label": "404 BCE",
+      "text": "Athens is defeated and the Peloponnesian War ends.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Athens"
+      ]
+    },
+    {
+      "year": -336,
+      "label": "336 BCE",
+      "text": "Alexander the Great of Makedonia unites the Greek poleis for the first time.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Alexander the Great"
+      ]
+    },
+    {
+      "year": -42,
+      "label": "42 BCE",
+      "text": "Brutus and Cassius, hiding in Greece after Caesar's assassination, die when Marcus Antonius defeats their army at Philippi.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Project Legacy",
+      "place": "Philippi",
+      "refs": [
+        "Marcus Junius Brutus",
+        "Gaius Cassius Longinus",
+        "Marcus Antonius"
+      ]
+    },
+    {
+      "year": -31,
+      "label": "31 BCE",
+      "text": "Octavian's troops defeat the army of Antonius and Cleopatra at Actium.",
+      "media": [
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "refs": [
+        "Augustus",
+        "Cleopatra"
+      ]
+    },
+    {
+      "year": 330,
+      "label": "330 CE",
+      "text": "Constantine I founds Constantinople, which becomes the capital of the Eastern Roman Empire.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Constantine I",
+        "Constantinople"
+      ]
+    },
+    {
+      "year": 1510,
+      "label": "1510",
+      "text": "Ezio Auditore explores Greece on his journey to Masyaf.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Masyaf"
+      ]
+    },
+    {
+      "year": 1516,
+      "label": "1516",
+      "text": "Hiram Stoddard attacks an Assassin hideout in Greece to take its Apple of Eden, but Giovanni Borgia stops him.",
+      "media": [
+        "Assassin's Creed (Titan Comics)"
+      ],
+      "refs": [
+        "Hiram Stoddard",
+        "Giovanni Borgia"
+      ]
+    },
+    {
+      "year": 1821,
+      "label": "1821",
+      "text": "Greece revolts against Ottoman rule and fights an eight-year war of independence.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Ottoman Empire"
+      ]
+    },
+    {
+      "year": 1830,
+      "label": "1830",
+      "text": "Greece wins independence.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": 1981,
+      "label": "1981",
+      "text": "Greece joins the European Communities.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": 2018,
+      "label": "2018",
+      "text": "Layla Hassan's Assassin cell travels to Santorini looking for Atlantis, and Layla receives the Staff of Hermes Trismegistus from Kassandra.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Thera",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "refs": [
+        "Layla Hassan",
+        "Atlantis"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Europe",
+      "kind": "located-in",
+      "label": "continent"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "mentioned",
+      "note": "The Trojan War is mentioned in the Majd Addin assassination."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "setting",
+      "note": "Pythagoras and Kyros of Zarax live on Samos; Brutus and Cassius hide in Greece."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned",
+      "note": "Ottoman Assassins free Athens from Byzantine Templars and burn a Hospitalier compound on Rhodes."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "setting",
+      "note": "Ezio crosses Greece in 1510."
+    },
+    {
+      "media": "Assassin's Creed (Titan Comics)",
+      "role": "mentioned",
+      "note": "An Assassin hideout holding an Apple of Eden is attacked in 1516."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "mentioned",
+      "note": "Pompey takes refuge in Greece."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "main-setting",
+      "note": "Setting country of the Peloponnesian War."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "main-setting"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Escape Room Puzzle Book",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    },
+    {
+      "media": "Valley of Memory",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Greek buildings and clothing in Project Legacy are drawn white, although the ancient Greeks favored many bright colors.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Greece",
+      "url": "https://assassinscreed.fandom.com/wiki/Greece",
+      "site": "acwiki"
+    }
+  ]
+}

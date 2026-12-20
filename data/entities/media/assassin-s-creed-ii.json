@@ -1,0 +1,708 @@
+{
+  "id": "assassin-s-creed-ii",
+  "type": "media",
+  "wiki_title": "Assassin's Creed II",
+  "name": "Assassin's Creed II",
+  "aliases": [
+    "AC2",
+    "Assassin's Creed 2"
+  ],
+  "tagline": "Renaissance Italy action-adventure that follows Ezio Auditore's revenge from Florence to Venice",
+  "summary": "Assassin's Creed II is a 2009 open-world action-adventure game from Ubisoft Montreal and the direct sequel to Assassin's Creed. Desmond Miles relives the memories of his ancestor Ezio Auditore da Firenze in Italy between 1476 and 1499, while a small band of modern-day Assassins hides from Abstergo.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": 1476,
+    "end": 1499,
+    "label": "Renaissance Italy, with a 2012 frame"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2009,
+      "month": 11,
+      "day": 17,
+      "label": "17 November 2009 (North America, PlayStation 3 and Xbox 360)"
+    },
+    "developer": "Ubisoft Montreal, with Ubisoft Singapore and Ubisoft Annecy",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360",
+      "Microsoft Windows",
+      "Mac OS X",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch"
+    ],
+    "setting": {
+      "start": 1476,
+      "end": 1499,
+      "places": [
+        "Florence",
+        "Monteriggioni",
+        "San Gimignano",
+        "Forlì",
+        "Venice",
+        "Rome"
+      ]
+    },
+    "protagonists": [
+      "Ezio Auditore da Firenze",
+      "Desmond Miles"
+    ],
+    "antagonists": [
+      "Rodrigo Borgia",
+      "Warren Vidic"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "moderate",
+      "playable": true,
+      "lead": "Desmond Miles",
+      "note": "Desmond is rescued from Abstergo and hides with a small Assassin team. He is controllable briefly between Animus sessions and in a closing fight."
+    },
+    "play": {
+      "style": "action-adventure",
+      "structure": "open world",
+      "standalone": "The game recaps the first game in an opening monologue but continues its story, so play Assassin's Creed first. Ezio's story carries on in Brotherhood.",
+      "known_for": [
+        "Renaissance Italian cities",
+        "Leonardo da Vinci's inventions",
+        "the Monteriggioni villa economy",
+        "social stealth and notoriety",
+        "The Truth glyph puzzles"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 3",
+          "score": "91/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Xbox 360",
+          "score": "90/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PC",
+          "score": "86/100"
+        },
+        {
+          "source": "Game Informer",
+          "score": "9.5/10"
+        },
+        {
+          "source": "IGN",
+          "platform": "Xbox 360",
+          "score": "9.2/10"
+        },
+        {
+          "source": "GameSpot",
+          "platform": "PlayStation 3 and Xbox 360",
+          "score": "9/10"
+        },
+        {
+          "source": "GameSpot",
+          "platform": "PC",
+          "score": "8/10"
+        },
+        {
+          "source": "Edge",
+          "score": "8/10"
+        },
+        {
+          "source": "1UP",
+          "score": "A-"
+        }
+      ],
+      "sales": "1.6 million copies in the first week; 9 million by May 2010",
+      "awards": [
+        "Spike Video Game Awards 2009: Best Action-Adventure Game (won)",
+        "IGN Best of 2009: Xbox 360 Game of the Year and Xbox 360 Best Action Game (won)",
+        "GameSpot Best of 2009: Best New Character for Ezio and Best Xbox 360 Game (won)",
+        "13th Interactive Achievement Awards: ten nominations including Game of the Year and Adventure Game of the Year"
+      ],
+      "critics": "The PlayStation 3 and Xbox 360 versions received universal acclaim and the PC version generally favourable reviews. Reviewers praised the narrative, the characters, the world design and the improvements over the first game. 1UP's reviewer called it an improvement on the original in nearly every way.",
+      "players": "PC players objected to the always-online DRM, which dropped progress when the connection failed, and overseas soldiers with poor connections could not play at all. Fans of the console editions complained that full synchronization needed the three Templar Lairs, which shipped only with some editions.",
+      "standing": "It is widely counted among the best video games ever made, and it holds the highest Metacritic score in the series."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "||Minerva's account of the Isu, the creation of humanity, the Human-Isu War and the catastrophe, together with the network of vaults.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "||The Truth video, which names Adam and Eve and ends on the word Eden, and the revelation that Subject 16 hid the glyphs in the Animus.||"
+      },
+      {
+        "kind": "canon-status",
+        "text": "The Battle of Forlì and Bonfire of the Vanities were cut from the base game and sold as downloads. The story explains them as corrupted Animus memories that Rebecca Crane later repaired."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Desmond's escape and Ezio's revenge",
+      "body": "The game opens a few hours after *Assassin's Creed*, in 2012. [[Lucy Stillman]], an Assassin who has been working inside [[Abstergo Industries]], frees [[Desmond Miles]] and takes him to a warehouse where [[Shaun Hastings]] and [[Rebecca Crane]] have built a second [[Animus]]. Through the [[Bleeding Effect]] Desmond is to absorb the skills of his ancestor [[Ezio Auditore da Firenze]], born in Florence in 1459.\n\nEzio's story begins in 1476. ||His father [[Giovanni Auditore da Firenze]] and his brothers [[Federico Auditore da Firenze]] and [[Petruccio Auditore da Firenze]] are framed for treason by their friend [[Uberto Alberti]] and hanged. Ezio kills Uberto.|| He takes the Assassin clothing hidden in the [[Palazzo Auditore]] and leads his mother [[Maria Auditore da Firenze]] and sister [[Claudia Auditore da Firenze]] to [[Monteriggioni]], where his uncle [[Mario Auditore]] trains him. Over more than a decade the conspirators' trail runs through [[San Gimignano]], [[Forlì]] and [[Venice]], and a young [[Leonardo da Vinci]] turns pages of [[Altaïr Ibn-La'Ahad's Codex]] into new weapons for Ezio.\n\n||The conspiracy's Templar leader is [[Rodrigo Borgia]], who in 1488 holds an Apple of Eden in Venice and believes he is the prophet who will open the [[Vatican Vault]]. Ezio's allies, [[Niccolò Machiavelli]] among them, drive Rodrigo off and reveal themselves as Assassins. They induct Ezio, convinced that he is the prophet.||\n\nGlyphs on the Animus landmarks lead Desmond to a video called [[The Truth]]. ||[[Clay Kaczmarek]], Subject 16, planted them after hacking the Animus. Solving all twenty puzzles unlocks clips of a video in which two figures named Adam and Eve flee a futuristic complex with an Apple, and the footage ends on the binary for Eden.||\n\n||In 1499 Ezio follows Rodrigo, now Pope Alexander VI, into the Vatican, where Rodrigo fights with the [[Papal Staff of Eden]]. Ezio wins and spares his life, then opens the Vault with the Apple and the Staff. Inside is a hologram of [[Minerva]], who speaks to Desmond. Her people, the [[Isu]], made humans as a workforce, fought the [[Human-Isu War]] against their revolt and were nearly wiped out by a catastrophe. In 2012 Abstergo troops under [[Warren Vidic]] raid the hideout, and Lucy fears that a solar flare could bring the same catastrophe again.||",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "heading": "Cut chapters and companion releases",
+      "body": "Two chapters were cut for time and sold as downloads, and every later re-release includes them. In the story they are Sequences 12 and 13, memories the Animus corrupts until Rebecca patches them. [[Battle of Forlì (DLC)|The Battle of Forlì]], released on 28 January 2010, is set in 1488, after Rodrigo abandons the Apple. Ezio and Machiavelli take it to [[Caterina Sforza]] in Forlì, which mercenaries led by [[Checco Orsi]] and [[Ludovico Orsi]] are besieging for a map to the Codex pages. ||@Battle of Forlì (DLC): Ezio kills both brothers, but a black-robed man steals the Apple, and an abbot names the thief as [[Girolamo Savonarola]].||\n\n[[Bonfire of the Vanities (DLC)|Bonfire of the Vanities]], released on 18 February 2010, moves to Florence in 1497, where Savonarola has used the Apple to push out the [[House of Medici|Medici]]. ||@Bonfire of the Vanities (DLC): Ezio draws him out by killing his nine lieutenants, takes back the Apple and stabs the friar with his hidden blade as a mob carries him toward the stake in the [[Piazza della Signoria]].|| The spin-off [[Assassin's Creed II: Discovery]], set mostly in Spain in 1491 and 1492, falls in the years Ezio spends searching for the Apple.\n\nThe live-action short [[Assassin's Creed: Lineage]] came out in three parts in late 2009 as a prequel about Giovanni. ||@Assassin's Creed II: Mario tells Ezio that Giovanni died because he uncovered a Templar conspiracy.|| The novel [[Assassin's Creed: Renaissance]] adapts the game.",
+      "media": [
+        "Assassin's Creed II",
+        "Battle of Forlì (DLC)",
+        "Bonfire of the Vanities (DLC)",
+        "Assassin's Creed II: Discovery",
+        "Assassin's Creed: Lineage",
+        "Assassin's Creed: Renaissance"
+      ]
+    },
+    {
+      "heading": "Development",
+      "body": "Work began in early 2008 at [[Ubisoft]] Montreal, with a Singapore studio building the linear platforming and secret locations and an Annecy studio the villa. The team grew from 150 to 450 by May 2009, and 75 percent of it had worked on the first game. Its main aim was to fix the first game's repetitive missions, so characters in the story now hand out the jobs. [[Patrice Désilets]] was creative director and [[Corey May]] a writer. [[Roger Craig Smith]] voices Ezio, [[Nolan North]] Desmond and [[Kristen Bell]] Lucy. [[Jesper Kyd]] recorded the score at Capitol Records with a 35-piece string ensemble and a 13-person choir.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Lineage"
+      ]
+    },
+    {
+      "heading": "Release and editions",
+      "body": "The game reached PlayStation 3 and Xbox 360 on 17 November 2009 in North America, followed by Windows in March 2010 and Mac OS X from October 2010. Three bonus dungeons, the Templar Lairs, came only with some editions, and the Black Edition added the 64-page [[Assassin's Creed II: Conspiracy Book]]. It was the first game to use [[Ubisoft]]'s [[Uplay]] service. The PlayStation 3 version could link to the PSP game [[Assassin's Creed: Bloodlines]], whose defeated bosses unlocked weapons in the villa. Later releases are the [[Assassin's Creed: Ezio Trilogy]] in 2012, [[Assassin's Creed: The Ezio Collection]] in 2016 and a Switch version in 2022. [[Assassin's Creed: Brotherhood]] continues the story directly.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Bloodlines",
+        "Assassin's Creed: Ezio Trilogy",
+        "Assassin's Creed: The Ezio Collection",
+        "Assassin's Creed: Brotherhood"
+      ]
+    },
+    {
+      "heading": "Reception",
+      "body": "Critics gave the PlayStation 3 and Xbox 360 versions near-universal praise, and Metacritic rated them 91 and 90, the highest of any game in the series. GameSpot's PC review was cooler: the game was fun and beautiful but its price and its Ubisoft DRM were hard to justify. That DRM required a constant internet connection and cost players progress when it dropped. The game sold 1.6 million copies in its first week and 9 million by May 2010.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1459,
+      "label": "1459",
+      "text": "Ezio Auditore da Firenze is born in Florence, the ancestor Desmond relives.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Giovanni, Federico and Petruccio Auditore are framed for treason and hanged, and Ezio takes up the Assassin's path.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Giovanni Auditore da Firenze"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1488,
+      "label": "1488",
+      "text": "Ezio finds Rodrigo Borgia in Venice with an Apple of Eden, and his allies induct him into the Assassins.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Rodrigo Borgia",
+        "Niccolò Machiavelli"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1488,
+      "label": "1488",
+      "text": "Ezio and Machiavelli bring the Apple to Forlì, which the Orsi brothers besiege. Ezio kills both, and Savonarola takes the Apple.",
+      "media": [
+        "Battle of Forlì (DLC)"
+      ],
+      "place": "Forlì",
+      "refs": [
+        "Caterina Sforza",
+        "Checco Orsi",
+        "Ludovico Orsi",
+        "Girolamo Savonarola"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1491,
+      "label": "1491 to 1492",
+      "text": "The spin-off Assassin's Creed II: Discovery takes place, mostly in Spain, during the years the base game skips.",
+      "media": [
+        "Assassin's Creed II: Discovery"
+      ]
+    },
+    {
+      "year": 1497,
+      "label": "1497",
+      "text": "Ezio goes to Florence, kills Savonarola and recovers the Apple.",
+      "media": [
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Girolamo Savonarola"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Ezio fights Rodrigo, now Pope Alexander VI, in the Vatican, spares him and opens the Vault.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Vatican Vault",
+      "refs": [
+        "Rodrigo Borgia",
+        "Minerva"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Desmond escapes Abstergo with Lucy Stillman, learns the Isu history from Minerva and flees an Abstergo raid led by Warren Vidic.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Lucy Stillman",
+        "Warren Vidic"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2008,
+      "label": "Early 2008",
+      "text": "Development begins at Ubisoft Montreal.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2008,
+      "month": 9,
+      "label": "September 2008",
+      "text": "The scope of the project grows to more than 230 features.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2008,
+      "month": 11,
+      "label": "November 2008",
+      "text": "Ubisoft chief executive Yves Guillemot confirms that a sequel is in development.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 1,
+      "day": 22,
+      "label": "22 January 2009",
+      "text": "Ubisoft confirms that the game is in production.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 4,
+      "day": 6,
+      "label": "6 April 2009",
+      "text": "Ubisoft releases a teaser video showing a map of Italy, Hidden Blade designs and Leonardo da Vinci's flying machine.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 4,
+      "day": 10,
+      "label": "10 April 2009",
+      "text": "Game Informer issue 193 publishes the first details and pictures of Ezio.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 4,
+      "day": 16,
+      "label": "16 April 2009",
+      "text": "Ubisoft officially announces the game for the holiday season.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 5,
+      "label": "May 2009",
+      "text": "Producer Sébastien Puel says 450 people are working on the game, about 75 percent of them veterans of the first.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 6,
+      "label": "June 2009",
+      "text": "A gameplay demonstration is shown at Sony's E3 2009 press conference.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2009,
+      "label": "Comic-Con 2009",
+      "text": "Ubisoft announces the live-action series Lineage and Danny Wallace as the voice of Shaun Hastings.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Lineage"
+      ],
+      "refs": [
+        "Danny Wallace",
+        "Shaun Hastings"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 9,
+      "day": 24,
+      "label": "24 September 2009",
+      "text": "Ubisoft delays the PC version to the first quarter of 2010.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 10,
+      "day": 20,
+      "label": "20 October 2009",
+      "text": "Ubisoft announces Lineage, three short films made by Hybride Technologies.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 10,
+      "day": 27,
+      "label": "27 October 2009",
+      "text": "The first part of Lineage is released, and the other two follow on 13 November.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 11,
+      "day": 16,
+      "label": "16 November 2009",
+      "text": "Jesper Kyd's soundtrack is released as a download.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Jesper Kyd"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 11,
+      "day": 17,
+      "label": "17 November 2009",
+      "text": "The game is released on PlayStation 3 and Xbox 360 in North America, with Australia following on 19 November and Europe on 20 November.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 11,
+      "label": "November 2009",
+      "text": "Penguin Books publishes the novel Assassin's Creed: Renaissance by Oliver Bowden.",
+      "media": [
+        "Assassin's Creed: Renaissance"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 12,
+      "day": 1,
+      "label": "1 December 2009",
+      "text": "Ubisoft announces The Battle of Forlì, the first downloadable expansion.",
+      "media": [
+        "Battle of Forlì (DLC)"
+      ]
+    },
+    {
+      "year": 2010,
+      "month": 1,
+      "day": 28,
+      "label": "28 January 2010",
+      "text": "The Battle of Forlì is released for PlayStation 3 and Xbox 360.",
+      "media": [
+        "Battle of Forlì (DLC)"
+      ]
+    },
+    {
+      "year": 2010,
+      "month": 2,
+      "day": 18,
+      "label": "18 February 2010",
+      "text": "Bonfire of the Vanities is released for PlayStation 3 and Xbox 360.",
+      "media": [
+        "Bonfire of the Vanities (DLC)"
+      ]
+    },
+    {
+      "year": 2010,
+      "month": 3,
+      "day": 4,
+      "label": "4 March 2010",
+      "text": "The Windows version is released, on 4 March in Australia, 5 March in Europe and 9 March in North America.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2010,
+      "month": 4,
+      "day": 24,
+      "label": "24 April 2010",
+      "text": "A cracked library that bypasses the always-online DRM is reported.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2010,
+      "month": 5,
+      "label": "May 2010",
+      "text": "The game has sold 9 million copies.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2010,
+      "month": 10,
+      "day": 1,
+      "label": "1 October 2010",
+      "text": "The Mac OS X version is released in Europe, followed by North America on 6 January 2011.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2010,
+      "month": 11,
+      "day": 16,
+      "label": "16 November 2010",
+      "text": "Assassin's Creed: Brotherhood is released and continues Ezio's story.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ]
+    },
+    {
+      "year": 2010,
+      "month": 12,
+      "label": "December 2010",
+      "text": "Ubisoft changes the DRM so that an internet connection is needed only when the game launches.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 5,
+      "label": "5 September 2012",
+      "text": "Ubisoft announces that its PC games will no longer need an always-on connection.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 11,
+      "day": 29,
+      "label": "29 November 2012",
+      "text": "The Assassin's Creed Anthology, a PAL-only box set that includes the game, is released.",
+      "media": [
+        "Assassin's Creed: Anthology"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "day": 8,
+      "label": "8 November 2013",
+      "text": "The Heritage Collection, a PAL-only box set, is released.",
+      "media": [
+        "Assassin's Creed: Heritage Collection"
+      ]
+    },
+    {
+      "year": 2016,
+      "month": 11,
+      "day": 15,
+      "label": "15 November 2016",
+      "text": "The remastered game is released in The Ezio Collection for PlayStation 4 and Xbox One.",
+      "media": [
+        "Assassin's Creed: The Ezio Collection"
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 6,
+      "day": 1,
+      "label": "1 June 2021",
+      "text": "Ubisoft closes the game's online services.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 2,
+      "day": 17,
+      "label": "17 February 2022",
+      "text": "The Ezio Collection is released on Nintendo Switch.",
+      "media": [
+        "Assassin's Creed: The Ezio Collection"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed",
+      "kind": "successor-of",
+      "label": "first game",
+      "note": "A direct sequel that starts a few hours after the first game ends."
+    },
+    {
+      "to": "Assassin's Creed: Brotherhood",
+      "kind": "predecessor-of",
+      "label": "direct sequel",
+      "note": "Continues Ezio's story and adds multiplayer."
+    },
+    {
+      "to": "Assassin's Creed: Revelations",
+      "kind": "predecessor-of",
+      "label": "direct sequel",
+      "note": "The second direct sequel."
+    },
+    {
+      "to": "Assassin's Creed: Lineage",
+      "kind": "successor-of",
+      "label": "prequel short film",
+      "note": "Three live-action parts about Giovanni Auditore that lead into the game."
+    },
+    {
+      "to": "Assassin's Creed: Bloodlines",
+      "kind": "related-to",
+      "label": "linked PSP game",
+      "note": "On PlayStation 3 the two games share unlocked weapons and florins."
+    },
+    {
+      "to": "Assassin's Creed II: Discovery",
+      "kind": "related-to",
+      "label": "spin-off set between chapters",
+      "note": "Set in Spain in 1491 and 1492."
+    },
+    {
+      "to": "Battle of Forlì (DLC)",
+      "kind": "related-to",
+      "label": "expansion",
+      "note": "Sequence 12, set in 1488."
+    },
+    {
+      "to": "Bonfire of the Vanities (DLC)",
+      "kind": "related-to",
+      "label": "expansion",
+      "note": "Sequence 13, set in 1497."
+    },
+    {
+      "to": "Assassin's Creed: Renaissance",
+      "kind": "related-to",
+      "label": "novelization",
+      "note": "Novel by Oliver Bowden, published in November 2009."
+    },
+    {
+      "to": "Assassin's Creed: The Ezio Collection",
+      "kind": "predecessor-of",
+      "label": "remastered collection",
+      "note": "Remasters the game with Brotherhood and Revelations."
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "Shaun Hastings is voiced by the humorist Danny Wallace, and the character's face is modeled on his.",
+      "kind": "development"
+    },
+    {
+      "text": "The teaser site asked visitors to hold a printed symbol in front of a webcam, which unlocked a hidden picture.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The German magazine Computer Bild Spiele said the publisher offered an early copy if the magazine guaranteed a review score of very good. The magazine refused and delayed its review.",
+      "kind": "reception"
+    },
+    {
+      "text": "Before Assassin's Creed III was announced, Corey May said the series would never be set during the Second World War, because the writers wanted places that games rarely visit. Early guesses for later settings included Arthurian England and feudal Japan.",
+      "kind": "development"
+    },
+    {
+      "text": "Creative director Patrice Désilets said the game begins within two hours of the first game's ending. The wiki reads this as enough time for Desmond to have relived Altaïr's memories in Bloodlines.",
+      "kind": "continuity",
+      "certainty": "inferred"
+    },
+    {
+      "text": "The two sources give different mission counts: about 200 on the Assassin's Creed Wiki and about 150 on Wikipedia.",
+      "kind": "continuity",
+      "certainty": "disputed"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed II (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed_II",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_II",
+      "site": "wikipedia"
+    }
+  ]
+}

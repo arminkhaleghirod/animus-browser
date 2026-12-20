@@ -1,0 +1,92 @@
+{
+  "id": "boeotia",
+  "type": "location",
+  "wiki_title": "Boeotia",
+  "name": "Boeotia",
+  "aliases": [],
+  "tagline": "Region of central Greece centred on Lake Kopais",
+  "summary": "Boeotia is a large and varied region of central Greece. Its capital in antiquity was Thebes, southeast of Lake Kopais, and it appears in *Assassin's Creed: Odyssey* during the years of the Peloponnesian War.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -404,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Greece",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Geography and the war years",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Boeotia lies in central [[Greece]]. [[Thebes, Greece|Thebes]] was once its capital and stands southeast of [[Lake Kopais]], the large lake at the region's centre. The ruins of [[Military Fort of Gla|Gla]] sit in that lake, and the [[City of Orchomenos]] lay to its west, a prosperous city before the [[Peloponnesian War]].\n\nCivil unrest during the war made Boeotia something close to a standing battlefield. Militias from the region carried out atrocities, and the village of [[Mykalessos]] was burned out entirely. Raiders kept stripping the countryside, so the farmland of a formerly self-sufficient farming region was largely ruined and supplies became scarce.\n\nThe game divides the region into seven areas: the [[Cursed Land of Oedipous]], Lake Kopais, [[Mount Helikon]], the [[Oropos Heights]], the [[Reborn Hills]], the [[Ruins of Plataia]] and the [[Scorched Rolling Plains]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -431,
+      "circa": true,
+      "label": "During the Peloponnesian War",
+      "text": "Civil unrest turns Boeotia into a near-permanent battleground, and Mykalessos is razed.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Mykalessos",
+        "Peloponnesian War"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Greece",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Thebes, Greece",
+      "kind": "ruled",
+      "label": "former capital"
+    },
+    {
+      "to": "Lake Kopais",
+      "kind": "located-in",
+      "label": "lake at its centre",
+      "note": "Lake Kopais holds the ruins of Gla."
+    },
+    {
+      "to": "Peloponnesian War",
+      "kind": "occurred-at",
+      "label": "war that devastated it"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "A playable region of the game's Greece, shown in the ruin the Peloponnesian War left it in."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "setting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The region's emblem in the game resembles the shields shown on ancient Boeotian coins.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boeotia",
+      "url": "https://assassinscreed.fandom.com/wiki/Boeotia",
+      "site": "acwiki"
+    }
+  ]
+}

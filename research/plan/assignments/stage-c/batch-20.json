@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 20,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-monger",
+      "title": "The Monger",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-monger.wiki",
+      "source_chars": 10276,
+      "wikipedia": null,
+      "output": "data/entities/character/the-monger.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Korinthian Cultist targeted by Kassandra and Anthousa"
+        }
+      ]
+    },
+    {
+      "id": "hippokrates",
+      "title": "Hippokrates",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/hi/hippokrates.wiki",
+      "source_chars": 10212,
+      "wikipedia": null,
+      "output": "data/entities/character/hippokrates.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Argolid physician who points Kassandra to the Asklepios Temple"
+        }
+      ]
+    },
+    {
+      "id": "harlan-cunningham",
+      "title": "Harlan Cunningham",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ha/harlan-cunningham.wiki",
+      "source_chars": 10141,
+      "wikipedia": null,
+      "output": "data/entities/character/harlan-cunningham.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Abstergo figure who protests Desmond's further Animus use."
+        }
+      ]
+    }
+  ]
+}

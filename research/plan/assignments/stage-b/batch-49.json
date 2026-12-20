@@ -1,0 +1,42 @@
+{
+  "assignment": "stage-b",
+  "batch": 49,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "numbskull",
+      "title": "Numbskull",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/nu/numbskull.wiki",
+      "source_chars": 2658,
+      "wikipedia": null,
+      "output": "data/entities/character/numbskull.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "major",
+          "note": "Abstergo analyst whose present-day files frame the entire story."
+        }
+      ]
+    },
+    {
+      "id": "deanna-geary",
+      "title": "Deanna Geary",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/de/deanna-geary.wiki",
+      "source_chars": 2601,
+      "wikipedia": null,
+      "output": "data/entities/character/deanna-geary.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Layla's present-day colleague, apparently shot by Abstergo."
+        }
+      ]
+    }
+  ]
+}

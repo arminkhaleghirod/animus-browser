@@ -1,0 +1,125 @@
+{
+  "id": "ishiyama-hongan-ji-war",
+  "type": "event",
+  "wiki_title": "Ishiyama Hongan-ji War",
+  "name": "Ishiyama Hongan-ji War",
+  "aliases": [],
+  "tagline": "Oda Nobunaga's ten-year campaign against the Ikkō-ikki at Osaka",
+  "summary": "The Ishiyama Hongan-ji War was a ten-year campaign of the Sengoku period, from August 1570 to August 1580. Oda Nobunaga besieged the Ikkō-ikki, followers of Jodo Shinshu Buddhism, in their fortress compound at Ishiyama Hongan-ji in Osaka. The war is the background of the Ikki resistance in *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1570,
+    "end": 1580,
+    "label": "Sengoku period"
+  },
+  "facts": {
+    "start": {
+      "year": 1570,
+      "month": 8,
+      "label": "August 1570",
+      "place": "Osaka"
+    },
+    "end": {
+      "year": 1580,
+      "month": 8,
+      "label": "August 1580",
+      "place": "Osaka"
+    },
+    "place": "Osaka",
+    "outcome": "The Ikkō-ikki surrendered in 1580 and left their fortress.",
+    "part_of": "Sengoku period"
+  },
+  "sections": [
+    {
+      "heading": "Nobunaga's siege",
+      "media": [
+        "Echoes of History",
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "[[Oda Nobunaga]] distrusted the wealth and influence of the Jodo Shinshu sect. He feared it might proclaim him an enemy and call its followers to arms. In August 1570 he opened the war against the [[Ikkō-ikki]] with a siege of their main fortress compound, Ishiyama Hongan-ji, in [[Osaka]].\n\nThe siege dragged on well past his expectations. Chief Abbot [[Kennyo|Kōsa]] kept the compound fed through allies who shipped supplies along waterways linking it to the sea, until Nobunaga defeated those sailors.\n\nIn *Assassin's Creed: Shadows* the war is the conflict that Kōsa's son [[Kyonyo]] carries on against Nobunaga."
+    },
+    {
+      "heading": "Surrender and the burning of the compound",
+      "media": [
+        "Echoes of History"
+      ],
+      "body": "The Ikkō-ikki surrendered in August 1580 after Emperor [[Michihito|Ōgimachi]] sent a court official to negotiate a settlement. When they were driven out of their base, Kōsa's son [[Kyonyo]] set it on fire so that Nobunaga could not take it."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1570,
+      "month": 8,
+      "label": "August 1570",
+      "text": "Oda Nobunaga begins the war against the Ikkō-ikki and besieges Ishiyama Hongan-ji in Osaka.",
+      "media": [
+        "Echoes of History"
+      ],
+      "place": "Osaka",
+      "refs": [
+        "Oda Nobunaga",
+        "Ikkō-ikki"
+      ]
+    },
+    {
+      "year": 1580,
+      "month": 8,
+      "label": "August 1580",
+      "text": "The Ikkō-ikki surrender after Emperor Ōgimachi sends a court official to broker a settlement. Kyonyo burns the fortress on leaving it.",
+      "media": [
+        "Echoes of History"
+      ],
+      "place": "Osaka",
+      "refs": [
+        "Ikkō-ikki",
+        "Kyonyo",
+        "Michihito"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sengoku period",
+      "kind": "part-of",
+      "label": "era"
+    },
+    {
+      "to": "Osaka",
+      "kind": "occurred-at",
+      "label": "site of the siege"
+    },
+    {
+      "to": "Oda Nobunaga",
+      "kind": "commanded-by",
+      "label": "besieging commander",
+      "note": "Nobunaga launched the siege of Ishiyama Hongan-ji."
+    },
+    {
+      "to": "Ikkō-ikki",
+      "kind": "enemy-of",
+      "label": "besieged faction",
+      "note": "Followers of Jodo Shinshu Buddhism who held the Ishiyama Hongan-ji compound."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "major",
+      "note": "The first episode on the Sengoku period and the fifth on Oda Nobunaga cover the siege and its end."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned",
+      "note": "The Ikki resistance war that Kyonyo continues against Nobunaga."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Ishiyama Hongan-ji War",
+      "url": "https://assassinscreed.fandom.com/wiki/Ishiyama_Hongan-ji_War",
+      "site": "acwiki"
+    }
+  ]
+}

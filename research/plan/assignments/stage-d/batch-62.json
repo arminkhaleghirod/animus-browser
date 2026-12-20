@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 62,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-renaissance",
+      "title": "Assassin's Creed: Renaissance",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-renaissance.wiki",
+      "source_chars": 16284,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-renaissance.json",
+      "appears_in": []
+    }
+  ]
+}

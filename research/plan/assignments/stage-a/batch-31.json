@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-a",
+  "batch": 31,
+  "of": 46,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "madeleine-de-l-isle",
+      "title": "Madeleine de L'Isle",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ma/madeleine-de-l-isle.wiki",
+      "source_chars": 24717,
+      "wikipedia": null,
+      "output": "data/entities/character/madeleine-de-l-isle.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "antagonist",
+          "note": "Stepmother and secret Company Man; the story's central betrayal"
+        }
+      ]
+    }
+  ]
+}

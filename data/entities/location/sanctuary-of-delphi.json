@@ -1,0 +1,148 @@
+{
+  "id": "sanctuary-of-delphi",
+  "type": "location",
+  "wiki_title": "Sanctuary of Delphi",
+  "name": "Sanctuary of Delphi",
+  "aliases": [
+    "Delphi"
+  ],
+  "tagline": "Greek sanctuary on Mount Parnassos, home of the Oracle of Apollo",
+  "summary": "The Sanctuary of Delphi lies on the slopes of Mount Parnassos in Phokis, Greece. It houses the Temple of Apollo, where people came to consult the Pythia, the Oracle of Apollo, and it was regarded as the navel of the world. In *Assassin's Creed: Odyssey* it is a main setting in the Peloponnesian War era.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -625,
+    "end": -431,
+    "label": "Ancient Greece"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Phokis",
+    "real_world": true,
+    "status": "ancient sanctuary, visited in 431 BCE in Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "The navel of the world",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The sanctuary stands on the slopes of [[Grand Mount Parnassos|Mount Parnassos]] in [[Phokis]]. Its [[Temple of Apollo, Delphi|Temple of Apollo]] is where visitors sought an audience with the [[Pythia|Oracle of Apollo]], and the site was also regarded as the navel of the world. People who came for the Pythia's guidance, or to thank her for it, left gifts behind. Odyssey names among them the monuments of the [[Monument of Epigones|Epigones]] and of [[Monument of Militiades|Miltiades]], the [[Naxian Sphinx]], the [[Korkyraean Bull]] and the [[Tripods of the Deinomenids]]."
+    },
+    {
+      "heading": "Famous consultations",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "body": "Myth places a death on the road to Delphi: King [[Laios]] of [[Thebes, Greece|Thebes]] was travelling to the sanctuary when his son [[Oedipous]] met and killed him. ||@Assassin's Creed: Odyssey: The grave of Laios stands in Phokis.||\n\nIn the late 7th century BCE, [[Battus I of Cyrene|Battus I]] of [[Thera]] came to ask about several matters, among them a seven-year drought at home. The Pythia told him to found a city in [[Libya]] on Apollo's advice. Battus led a group of Therans there and founded [[Cyrene]] and the colony of [[Cyrenaica]].\n\nIn 480 BCE King [[Leonidas I of Sparta]] consulted the [[Pythia (480 BCE)|Pythia]]. Several members of the [[Cult of Kosmos]] were present, and both they and the Pythia warned him against fighting King [[Xerxes I of Persia]], whose [[Greco-Persian Wars|invasion]] of Greece had begun. Leonidas defied them and told [[Dienekes]] to ready his men for the [[Battle of Thermopylae|battle]]."
+    },
+    {
+      "heading": "Kassandra at Delphi",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "During the [[Peloponnesian War]], Leonidas's granddaughter [[Kassandra]] came to the sanctuary on the suggestion of her friend [[Barnabas]]. She got to know residents such as [[Auxesia]] and [[Koragos]], and met [[Photios]], a friend from [[Kephallonia]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -625,
+      "circa": true,
+      "label": "Late 7th century BCE",
+      "text": "Battus I of Thera consults the Pythia about a seven-year drought and is told to found a city in Libya. He founds Cyrene and the colony of Cyrenaica.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "place": "Sanctuary of Delphi",
+      "refs": [
+        "Battus I of Cyrene",
+        "Thera",
+        "Cyrene",
+        "Cyrenaica",
+        "Libya"
+      ]
+    },
+    {
+      "year": -480,
+      "label": "480 BCE",
+      "text": "Leonidas I of Sparta consults the Pythia. She and members of the Cult of Kosmos warn him against war with Xerxes I, and he defies them.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sanctuary of Delphi",
+      "refs": [
+        "Leonidas I of Sparta",
+        "Pythia (480 BCE)",
+        "Cult of Kosmos",
+        "Xerxes I of Persia",
+        "Dienekes"
+      ]
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Kassandra visits the sanctuary on Barnabas's suggestion and meets Auxesia, Koragos and Photios.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sanctuary of Delphi",
+      "refs": [
+        "Kassandra",
+        "Barnabas",
+        "Auxesia",
+        "Koragos",
+        "Photios"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Phokis",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Grand Mount Parnassos",
+      "kind": "located-in",
+      "label": "mountain",
+      "note": "The sanctuary lies on its slopes."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "main-setting",
+      "note": "Oracle site where Kassandra meets Auxesia, Koragos and Photios."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "setting"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In Greek legend the sanctuary got its name at the request of Apollo, who appeared to the priests in the shape of a dolphin.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sanctuary of Delphi",
+      "url": "https://assassinscreed.fandom.com/wiki/Sanctuary_of_Delphi",
+      "site": "acwiki"
+    }
+  ]
+}

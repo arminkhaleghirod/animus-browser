@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 69,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-the-official-movie-novelization",
+      "title": "Assassin's Creed: The Official Movie Novelization",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-the-official-movie-novelization.wiki",
+      "source_chars": 3128,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-the-official-movie-novelization.json",
+      "appears_in": []
+    }
+  ]
+}

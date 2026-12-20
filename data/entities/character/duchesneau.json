@@ -1,0 +1,136 @@
+{
+  "id": "duchesneau",
+  "type": "character",
+  "wiki_title": "Duchesneau",
+  "name": "Duchesneau",
+  "aliases": [],
+  "tagline": "Parisian Templar who raised money from the clergy for Sivert's circle",
+  "summary": "Duchesneau was a member of the French Rite of the Templar Order in Paris and an associate of Charles Gabriel Sivert. He belonged to a group of Templars trying to win the favour of the new Grand Master by bringing in funds from the nobility and the clergy. He appears in *Assassin's Creed: Unity*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1791,
+    "end": 1791,
+    "label": "Revolutionary Paris"
+  },
+  "facts": {
+    "died": {
+      "year": 1791,
+      "month": 1,
+      "day": 5,
+      "label": "5 January 1791",
+      "place": "Notre-Dame",
+      "cause": "assassinated",
+      "killer": "Arno Dorian"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "Templar"
+    ],
+    "affiliations": [
+      {
+        "group": "Parisian Rite of the Templar Order",
+        "role": "member"
+      },
+      {
+        "group": "Templars"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Unity"
+  },
+  "sections": [
+    {
+      "heading": "Templar fundraiser",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Duchesneau belonged to the [[Parisian Rite of the Templar Order|French Rite]] of the [[Templars]] and worked alongside [[Charles Gabriel Sivert]]. Their group wanted recognition from the new [[Grand Master of the Templar Order|Grand Master]], [[François-Thomas Germain]], and meant to earn it by collecting money from the nobility and the clergy.\n\nIn January 1791 he was due to report his progress to Sivert at [[Notre-Dame]]. Their accomplice [[Arpinon]] had ||recently died||, so Duchesneau paid off the local [[guards]] to keep the meeting undisturbed. Outside the cathedral he first talked a local priest into giving the Templars a cut of the clergy's money."
+    },
+    {
+      "heading": "Meeting with Arno",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "spoiler": "major",
+      "body": "||As he left the graveyard, the Assassin [[Arno Dorian]] killed him||. Arno was after Sivert, one of the men he held responsible for the death of his stepfather, [[François de la Serre]]. He had listened in on Duchesneau's talk with the priest, and ||used what he learned to get close to Sivert and assassinate him in the cathedral's confessional||.\n\nKilling Duchesneau was required to unlock the cutscene in the confessional, but a player could also leave him alive and reach Sivert another way."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1791,
+      "month": 1,
+      "label": "January 1791",
+      "text": "Duchesneau arranges a share of the clergy's finances for the Templars with a local priest, ahead of a meeting with Sivert at Notre-Dame.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Notre-Dame",
+      "refs": [
+        "Charles Gabriel Sivert",
+        "Notre-Dame"
+      ]
+    },
+    {
+      "year": 1791,
+      "month": 1,
+      "day": 5,
+      "label": "5 January 1791",
+      "text": "Killed by Arno Dorian as he leaves the graveyard at Notre-Dame.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Notre-Dame",
+      "refs": [
+        "Arno Dorian"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Parisian Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "rite"
+    },
+    {
+      "to": "Charles Gabriel Sivert",
+      "kind": "ally-of",
+      "label": "associate",
+      "note": "He was due to report to Sivert at Notre-Dame."
+    },
+    {
+      "to": "Arpinon",
+      "kind": "ally-of",
+      "label": "accomplice"
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major"
+    },
+    {
+      "to": "Notre-Dame",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Duchesneau",
+      "url": "https://assassinscreed.fandom.com/wiki/Duchesneau",
+      "site": "acwiki"
+    }
+  ]
+}

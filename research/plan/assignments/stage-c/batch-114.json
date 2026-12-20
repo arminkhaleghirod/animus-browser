@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 114,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-den",
+      "title": "The Den",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-den.wiki",
+      "source_chars": 2104,
+      "wikipedia": null,
+      "output": "data/entities/location/the-den.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Aya's hideout in Alexandria."
+        }
+      ]
+    },
+    {
+      "id": "sais",
+      "title": "Sais",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sa/sais.wiki",
+      "source_chars": 2100,
+      "wikipedia": null,
+      "output": "data/entities/location/sais.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Village where Bayek tracks the Scarab."
+        }
+      ]
+    },
+    {
+      "id": "tamworth-fortress",
+      "title": "Tamworth Fortress",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ta/tamworth-fortress.wiki",
+      "source_chars": 2090,
+      "wikipedia": null,
+      "output": "data/entities/location/tamworth-fortress.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Mercian stronghold assaulted during the English campaign."
+        }
+      ]
+    },
+    {
+      "id": "merchant-king-s-palace",
+      "title": "Merchant King's Palace",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/me/merchant-king-s-palace.wiki",
+      "source_chars": 2079,
+      "wikipedia": null,
+      "output": "data/entities/location/merchant-king-s-palace.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Abu'l Nuqoud's Damascus palace and Hunt target lair"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "game": "assassin-s-creed-unity",
+  "title": "Assassin's Creed: Unity",
+  "count": 39,
+  "chains": [
+    [
+      {
+        "title": "The Tragedy of Jacques de Molay",
+        "slug": "the-tragedy-of-jacques-de-molay",
+        "path": "research/cache/acwiki/text/th/the-tragedy-of-jacques-de-molay.wiki",
+        "date": "13 October 130718 March 1314",
+        "location": "Paris, Kingdom of France",
+        "source": "Jacques de Molay's advisor",
+        "length": 6142
+      },
+      {
+        "title": "Memories of Versailles",
+        "slug": "memories-of-versailles",
+        "path": "research/cache/acwiki/text/me/memories-of-versailles.wiki",
+        "date": "27 December 17765 May 1789",
+        "location": "Versailles, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 10375
+      },
+      {
+        "title": "The Estates General",
+        "slug": "the-estates-general",
+        "path": "research/cache/acwiki/text/th/the-estates-general.wiki",
+        "date": "5 May 1789",
+        "location": "Versailles, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 10406
+      },
+      {
+        "title": "High Society",
+        "slug": "high-society",
+        "path": "research/cache/acwiki/text/hi/high-society.wiki",
+        "date": "5 May 1789",
+        "location": "Versailles, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 13772
+      },
+      {
+        "title": "Imprisoned",
+        "slug": "imprisoned",
+        "path": "research/cache/acwiki/text/im/imprisoned.wiki",
+        "date": "5 May – 14 July 178925 July 1789",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 15444
+      },
+      {
+        "title": "Rebirth",
+        "slug": "rebirth",
+        "path": "research/cache/acwiki/text/re/rebirth.wiki",
+        "date": "25 July 1789",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 8150
+      },
+      {
+        "title": "Graduation (Unity)",
+        "slug": "graduation-unity",
+        "path": "research/cache/acwiki/text/gr/graduation-unity.wiki",
+        "date": "4 January 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 8130
+      },
+      {
+        "title": "Confession",
+        "slug": "confession",
+        "path": "research/cache/acwiki/text/co/confession.wiki",
+        "date": "5 January 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 7778
+      },
+      {
+        "title": "Fin de Siecle",
+        "slug": "fin-de-siecle",
+        "path": "research/cache/acwiki/text/fi/fin-de-siecle.wiki",
+        "date": "1898",
+        "location": "Paris, French Republic",
+        "source": "",
+        "length": 5380
+      },
+      {
+        "title": "The Kingdom of Beggars",
+        "slug": "the-kingdom-of-beggars",
+        "path": "research/cache/acwiki/text/th/the-kingdom-of-beggars.wiki",
+        "date": "19 January 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 8579
+      },
+      {
+        "title": "Le Roi Est Mort",
+        "slug": "le-roi-est-mort",
+        "path": "research/cache/acwiki/text/le/le-roi-est-mort.wiki",
+        "date": "19 January 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 9981
+      },
+      {
+        "title": "The Silversmith",
+        "slug": "the-silversmith",
+        "path": "research/cache/acwiki/text/th/the-silversmith.wiki",
+        "date": "31 March 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 7328
+      },
+      {
+        "title": "La Halle aux Blés",
+        "slug": "la-halle-aux-bles",
+        "path": "research/cache/acwiki/text/la/la-halle-aux-bles.wiki",
+        "date": "31 March 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 3773
+      },
+      {
+        "title": "The Prophet",
+        "slug": "the-prophet",
+        "path": "research/cache/acwiki/text/th/the-prophet.wiki",
+        "date": "31 March 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 6621
+      },
+      {
+        "title": "The Jacobin Club",
+        "slug": "the-jacobin-club",
+        "path": "research/cache/acwiki/text/th/the-jacobin-club.wiki",
+        "date": "31 March 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 14311
+      },
+      {
+        "title": "Templar Ambush",
+        "slug": "templar-ambush",
+        "path": "research/cache/acwiki/text/te/templar-ambush.wiki",
+        "date": "1 April 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 3995
+      },
+      {
+        "title": "A Cautious Alliance",
+        "slug": "a-cautious-alliance",
+        "path": "research/cache/acwiki/text/a-/a-cautious-alliance.wiki",
+        "date": "2 April 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 8076
+      },
+      {
+        "title": "Meeting with Mirabeau",
+        "slug": "meeting-with-mirabeau",
+        "path": "research/cache/acwiki/text/me/meeting-with-mirabeau.wiki",
+        "date": "2 April 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 10583
+      },
+      {
+        "title": "Confrontation",
+        "slug": "confrontation",
+        "path": "research/cache/acwiki/text/co/confrontation.wiki",
+        "date": "2 April 1791",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 9173
+      },
+      {
+        "title": "The Resistance",
+        "slug": "the-resistance",
+        "path": "research/cache/acwiki/text/th/the-resistance.wiki",
+        "date": "1944",
+        "location": "Paris, Occupied France",
+        "source": "",
+        "length": 3765
+      },
+      {
+        "title": "The King's Correspondence",
+        "slug": "the-king-s-correspondence",
+        "path": "research/cache/acwiki/text/th/the-king-s-correspondence.wiki",
+        "date": "10 August 1792",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 11129
+      },
+      {
+        "title": "September Massacres (memory)",
+        "slug": "september-massacres-memory",
+        "path": "research/cache/acwiki/text/se/september-massacres-memory.wiki",
+        "date": "2 September 1792",
+        "location": "Paris, Kingdom of France",
+        "source": "Arno Dorian",
+        "length": 8311
+      },
+      {
+        "title": "Starving Times",
+        "slug": "starving-times",
+        "path": "research/cache/acwiki/text/st/starving-times.wiki",
+        "date": "31 October 1792",
+        "location": "Paris, French Republic",
+        "source": "Arno Dorian",
+        "length": 3670
+      },
+      {
+        "title": "Hoarders",
+        "slug": "hoarders",
+        "path": "research/cache/acwiki/text/ho/hoarders.wiki",
+        "date": "31 October 1792",
+        "location": "Paris, French Republic",
+        "source": "Arno Dorian",
+        "length": 10778
+      },
+      {
+        "title": "The Escape (Unity)",
+        "slug": "the-escape-unity",
+        "path": "research/cache/acwiki/text/th/the-escape-unity.wiki",
+        "date": "31 October 1792",
+        "location": "Paris, French Republic",
+        "source": "Arno Dorian",
+        "length": 5839
+      },
+      {
+        "title": "A Dinner Engagement",
+        "slug": "a-dinner-engagement",
+        "path": "research/cache/acwiki/text/a-/a-dinner-engagement.wiki",
+        "date": "20 January 1793",
+        "location": "Paris, French Republic",
+        "source": "Arno Dorian",
+        "length": 10672
+      },
+      {
+        "title": "The Execution",
+        "slug": "the-execution",
+        "path": "research/cache/acwiki/text/th/the-execution.wiki",
+        "date": "21 January 1793",
+        "location": "Paris, French Republic",
+        "source": "Arno Dorian",
+        "length": 7115
+      },
+      {
+        "title": "Bottom of the Barrel",
+        "slug": "bottom-of-the-barrel",
+        "path": "research/cache/acwiki/text/bo/bottom-of-the-barrel.wiki",
+        "date": "21 January 17934 June 1793",
+        "location": "Versailles, French Republic",
+        "source": "Arno Dorian",
+        "length": 10260
+      },
+      {
+        "title": "Rise of the Assassin",
+        "slug": "rise-of-the-assassin",
+        "path": "research/cache/acwiki/text/ri/rise-of-the-assassin.wiki",
+        "date": "June 1793",
+        "location": "Versailles, French Republic",
+        "source": "Arno Dorian",
+        "length": 6534
+      },
+      {
+        "title": "The Bastille (server bridge)",
+        "slug": "the-bastille-server-bridge",
+        "path": "research/cache/acwiki/text/th/the-bastille-server-bridge.wiki",
+        "date": "1394",
+        "location": "Paris, Kingdom of France",
+        "source": "",
+        "length": 2705
+      },
+      {
+        "title": "The Supreme Being",
+        "slug": "the-supreme-being",
+        "path": "research/cache/acwiki/text/th/the-supreme-being.wiki",
+        "date": "8 June 1794",
+        "location": "Paris, French Republic",
+        "source": "Arno Dorian",
+        "length": 15318
+      },
+      {
+        "title": "The Fall of Robespierre",
+        "slug": "the-fall-of-robespierre",
+        "path": "research/cache/acwiki/text/th/the-fall-of-robespierre.wiki",
+        "date": "27 July 1794",
+        "location": "Paris, French Republic",
+        "source": "Arno Dorian",
+        "length": 8005
+      },
+      {
+        "title": "The Temple",
+        "slug": "the-temple",
+        "path": "research/cache/acwiki/text/th/the-temple.wiki",
+        "date": "28 July 17941808",
+        "location": "Paris, French Republic Paris, French Empire",
+        "source": "Arno Dorian",
+        "length": 14748
+      },
+      {
+        "title": "Buried Words",
+        "slug": "buried-words",
+        "path": "research/cache/acwiki/text/bu/buried-words.wiki",
+        "date": "3 August 1794",
+        "location": "Franciade, French Republic",
+        "source": "Arno Dorian",
+        "length": 8235
+      },
+      {
+        "title": "The Book Thief",
+        "slug": "the-book-thief",
+        "path": "research/cache/acwiki/text/th/the-book-thief.wiki",
+        "date": "4 August 1794",
+        "location": "Franciade, French Republic",
+        "source": "Arno Dorian",
+        "length": 10328
+      },
+      {
+        "title": "A Shadow from the Past",
+        "slug": "a-shadow-from-the-past",
+        "path": "research/cache/acwiki/text/a-/a-shadow-from-the-past.wiki",
+        "date": "4 August 1794",
+        "location": "Franciade, French Republic",
+        "source": "Arno Dorian",
+        "length": 3647
+      },
+      {
+        "title": "Raising the Dead",
+        "slug": "raising-the-dead",
+        "path": "research/cache/acwiki/text/ra/raising-the-dead.wiki",
+        "date": "5 August 1794",
+        "location": "Franciade, French Republic",
+        "source": "Arno Dorian",
+        "length": 4699
+      },
+      {
+        "title": "Under Lock and Key",
+        "slug": "under-lock-and-key",
+        "path": "research/cache/acwiki/text/un/under-lock-and-key.wiki",
+        "date": "6 August 1794",
+        "location": "Franciade, French Republic",
+        "source": "Arno Dorian",
+        "length": 3609
+      },
+      {
+        "title": "A Crown of Thorns",
+        "slug": "a-crown-of-thorns",
+        "path": "research/cache/acwiki/text/a-/a-crown-of-thorns.wiki",
+        "date": "7 August 1794",
+        "location": "Franciade, French Republic",
+        "source": "Arno Dorian",
+        "length": 6362
+      }
+    ]
+  ],
+  "loose": []
+}

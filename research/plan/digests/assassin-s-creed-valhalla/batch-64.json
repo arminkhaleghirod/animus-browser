@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 64,
+  "of": 93,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-valhalla/64.md",
+  "pages": [
+    {
+      "title": "A Feast to Remember",
+      "slug": "a-feast-to-remember",
+      "path": "research/cache/acwiki/text/a-/a-feast-to-remember.wiki",
+      "date": "",
+      "location": "Útgarðar, Jötunheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 46815
+    },
+    {
+      "title": "A Feline's Footfall",
+      "slug": "a-feline-s-footfall",
+      "path": "research/cache/acwiki/text/a-/a-feline-s-footfall.wiki",
+      "date": "",
+      "location": "Asgard",
+      "source": "Eivor Varinsdottir",
+      "length": 2603
+    },
+    {
+      "title": "A Gift from the Past",
+      "slug": "a-gift-from-the-past",
+      "path": "research/cache/acwiki/text/a-/a-gift-from-the-past.wiki",
+      "date": "",
+      "location": "Thrym's House, Jötunheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 2756
+    }
+  ]
+}

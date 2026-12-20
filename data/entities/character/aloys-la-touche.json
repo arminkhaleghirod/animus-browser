@@ -1,0 +1,213 @@
+{
+  "id": "aloys-la-touche",
+  "type": "character",
+  "wiki_title": "Aloys la Touche",
+  "name": "Aloys la Touche",
+  "aliases": [
+    "Treville la Touche"
+  ],
+  "tagline": "Dismissed tax assessor who became an enforcer in revolutionary Paris and Versailles",
+  "summary": "Aloys la Touche was a French tax assessor who lost his post before the Revolution and joined the Cour des Miracles, where he became the right-hand man of the Roi des Thunes. He was later sent to Versailles during the Terror. He appears in *Assassin's Creed: Unity*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1791,
+    "end": 1793,
+    "label": "French Revolution"
+  },
+  "facts": {
+    "died": {
+      "year": 1793,
+      "month": 6,
+      "label": "June 1793",
+      "place": "Versailles",
+      "cause": "stabbed with a Hidden Blade",
+      "killer": "Arno Dorian"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "tax assessor",
+      "enforcer",
+      "Templar"
+    ],
+    "affiliations": [
+      {
+        "group": "Cour des Miracles",
+        "role": "enforcer and right-hand man of the Roi des Thunes"
+      },
+      {
+        "group": "Parisian Rite of the Templar Order"
+      },
+      {
+        "group": "Jacobins"
+      }
+    ],
+    "historical": false,
+    "voice": "Olivier Lamarche",
+    "first_appearance": "Assassin's Creed: Unity"
+  },
+  "sections": [
+    {
+      "heading": "From the treasury to the Cour des Miracles",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Before the Revolution la Touche was a middle-class tax assessor. After he reported to his superior that 10,000 [[livre]]s had vanished from the treasury of King [[Louis XVI of France|Louis XVI]], he was dismissed and charged with bribery.\n\nUnable to find work, he came to resent the aristocrats who ran the administration and cared more for profit than duty. He joined the [[Cour des Miracles]], where his cruelty and knowledge of economics made him the right-hand man of the [[Roi des Thunes]]. In a [[tavern]], [[Charles Gabriel Sivert]] approached him, having heard his stories about his new master. ||The Roi des Thunes had a hand in the murder of Grand Master [[François de la Serre]], and the result was that both Sivert and la Touche were recruited into a radical Templar faction under the self-proclaimed Grand Master [[François-Thomas Germain]].||\n\n||Sivert and the Cour des Miracles now funded the Templars. After Sivert was assassinated the Cour had to shoulder the burden,|| and la Touche enforced rising quotas viciously. Beggars who fell short were crippled to win more pity from Parisians, and those who died of it were left in the gutter."
+    },
+    {
+      "heading": "Arno Dorian and the Roi des Thunes",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "spoiler": "major",
+      "body": "On 19 January 1791 la Touche finished his rounds and returned to his clinic, where [[Arno Dorian]], who had been stalking him to learn where his employer was, confronted him. Arno disarmed him, shackled him to the wall and demanded the Roi des Thunes in exchange for his life. La Touche gave up the location at once, and Arno left remarking that he had expected a stronger spine.\n\nLa Touche freed himself and ran to the catacombs to warn the Roi des Thunes, who ordered him to lead a search party and kill Arno. On meeting Arno he sealed himself behind a gate, pointed to his master and fled. The Roi des Thunes was assassinated, and the [[Donatien Alphonse François, Marquis de Sade|Marquis de Sade]] took over the Cour des Miracles."
+    },
+    {
+      "heading": "The Terror in Versailles",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "A month or so later la Touche met other senior Templars at the [[Hôtel de Beauvais]] to discuss their next move with Germain. When [[Marie Lévesque]] feared that [[Chrétien Lafrenière]] was targeting them, la Touche told her ||an Assassin had been manipulated into killing him||. He also scolded [[Frédéric Rouille]] for having a prisoner thrown from a window. He backed le Peletier's warning that patient planning risked discovery, but Germain dismissed it.\n\nAfterwards la Touche asked Germain what he should do and was ||placed under [[Maximilien de Robespierre]]||, with orders to spread the [[Reign of Terror]] in [[Versailles]] once the Revolution had radicalized enough. He arrested and executed dozens and became feared and hated.\n\nIn June 1793 he held a public execution of prisoners condemned as traitors, though most had only stolen bread to feed their families. ||The first prisoner brought forward was Arno, who broke free and stabbed him with the [[Hidden Blade]] before anyone could react.|| ||From la Touche's memories Arno learned of Robespierre's place in the Templar Order and marked him as his next target.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1791,
+      "month": 1,
+      "day": 19,
+      "label": "19 January 1791",
+      "text": "Arno Dorian confronts him at his clinic and learns where the Roi des Thunes can be found.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Arno Dorian",
+        "Roi des Thunes"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1791,
+      "month": 2,
+      "circa": true,
+      "label": "c. February 1791",
+      "text": "Meets Germain and other Templars at the Hôtel de Beauvais, then is sent to spread the Terror in Versailles.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Hôtel de Beauvais",
+      "refs": [
+        "François-Thomas Germain",
+        "Maximilien de Robespierre"
+      ]
+    },
+    {
+      "year": 1793,
+      "month": 6,
+      "label": "June 1793",
+      "text": "Killed by Arno Dorian at a public execution in Versailles.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Versailles",
+      "refs": [
+        "Arno Dorian"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Cour des Miracles",
+      "kind": "member-of"
+    },
+    {
+      "to": "Roi des Thunes",
+      "kind": "served",
+      "label": "master",
+      "note": "He was the Roi des Thunes' right-hand man and enforcer."
+    },
+    {
+      "to": "Roi des Thunes",
+      "kind": "betrayed",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity",
+      "note": "Under threat from Arno, he gave up his master's location."
+    },
+    {
+      "to": "Parisian Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "French Rite"
+    },
+    {
+      "to": "Jacobins",
+      "kind": "member-of"
+    },
+    {
+      "to": "Charles Gabriel Sivert",
+      "kind": "ally-of",
+      "label": "fellow Templar recruit"
+    },
+    {
+      "to": "François-Thomas Germain",
+      "kind": "served",
+      "label": "Grand Master"
+    },
+    {
+      "to": "Maximilien de Robespierre",
+      "kind": "commanded-by",
+      "label": "superior in Versailles",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Marie Lévesque",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "enemy-of",
+      "label": "Assassin"
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "killed-by",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Versailles",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "antagonist",
+      "note": "Appears in several missions."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Olivier Lamarche, a Canadian actor, voices him. The game's internal files name him Treville la Touche."
+    },
+    {
+      "kind": "continuity",
+      "text": "Players can kill him early in some missions, which desynchronizes them until his final appearance."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aloys la Touche",
+      "url": "https://assassinscreed.fandom.com/wiki/Aloys_la_Touche",
+      "site": "acwiki"
+    }
+  ]
+}

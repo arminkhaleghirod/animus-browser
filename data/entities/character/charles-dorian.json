@@ -1,0 +1,220 @@
+{
+  "id": "charles-dorian",
+  "type": "character",
+  "wiki_title": "Charles Dorian",
+  "name": "Charles Dorian",
+  "tagline": "French Assassin, father of Arno Dorian and guardian of the Precursor box",
+  "summary": "Charles Dorian belonged to the French Brotherhood of Assassins and was trained by the Master Assassin Pierre Bellec. In 1776 the Brotherhood entrusted him with guarding an ancient Piece of Eden known as the Precursor box. His son Arno became a Master Assassin during the French Revolution.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1768,
+    "end": 1776,
+    "label": "Ancien Regime France"
+  },
+  "facts": {
+    "died": {
+      "year": 1776,
+      "month": 12,
+      "day": 27,
+      "label": "27 December 1776",
+      "place": "Versailles",
+      "cause": "assassination",
+      "killer": "Shay Cormac"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "Assassin"
+    ],
+    "affiliations": [
+      {
+        "group": "Parisian Brotherhood of Assassins",
+        "role": "Assassin"
+      }
+    ],
+    "historical": false,
+    "voice": "Stephen Beckett",
+    "first_appearance": "Assassin's Creed: Rogue"
+  },
+  "sections": [
+    {
+      "heading": "An old Assassin family",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "Charles was born into a minor noble house that was also an old Assassin family. He trained under [[Pierre Bellec]], a future member of the French [[Assassin Council]], and joined the [[Parisian Brotherhood of Assassins|French Brotherhood]]. In training he heard of [[Ratonhnhaké:ton]], the Colonial Assassin who had dealt a heavy blow to the Colonial Templars in the [[American Revolutionary War]].\n\nBefore 1768 he married an Austrian woman named [[Marie Dorian|Marie]], and they had a son, [[Arno Dorian|Arno]]. On one mission a [[Templars|Templar]] nearly overpowered him, and Bellec killed the attacker, gave Charles back the pocket watch he had dropped and told him to go home to his boy. Marie left once she learned that her husband was an Assassin, and Charles brought Arno up alone. He took the boy travelling around [[Europe]] and North [[Africa]]."
+    },
+    {
+      "heading": "Versailles, 1776",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "In December 1776 Charles took Arno to the [[Palace of Versailles]] for an Assassin meeting. Arno asked to come along, and Charles told him to stay put until he came back. He gave his son his pocket watch before the meeting. The Assassins gathered posing as wool [[merchant]]s, and the Brotherhood entrusted Charles with protecting the [[Precursor box]].\n\n||@Assassin's Creed: Rogue: While Charles was looking for Arno, who had gone off exploring, the Templar [[Shay Cormac]] struck him. Charles recognised Shay as the Assassin who had betrayed the Brotherhood two decades earlier. He told Shay that the [[American Revolution]] had undone the Templars' work in the new United States. Shay replied that the Templars could stage another [[French Revolution|revolution]] to restore the balance of power between the two orders. He then vanished, and Charles fell dead on the floor.||"
+    },
+    {
+      "heading": "What he left behind",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed Unity: Abstergo Entertainment - Employee Handbook"
+      ],
+      "body": "||@Assassin's Creed: Unity: After Charles was killed, Arno was adopted by [[François de la Serre]], who was secretly the Grand Master of the [[Parisian Rite of the Templar Order|Parisian Templars]]. To help the boy cope with his loss, de la Serre suggested that he write [[Arno Dorian's letters|letters]] to his father.||\n\nIn 1789, at Bellec's urging, Arno joined the Assassins. During his [[Initiation into the Assassin Order|initiation]] he took psychotropic drugs and saw visions of his parents. ||@Assassin's Creed: Unity: In one of them Charles was killed by an unseen assailant. After Arno struck down the figure, he saw his own face under the mask.||\n\nArno kept the watch for the rest of his life. When a gang of criminals briefly stole it in 1793, he went to great lengths to recover it and killed several of them at Versailles. There he relived his last moments with Charles, who had told him, \"You wait just here.\"\n\nCharles is probably an ancestor of [[Callum Lynch]] through Arno, who appears in Callum's initiation scene; Ubisoft's head of content only said in 2017 that lineages broaden after ten to twenty generations."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1768,
+      "label": "Before 1768",
+      "text": "Charles marries the Austrian woman Marie, and they have a son, Arno.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Marie Dorian",
+        "Arno Dorian"
+      ]
+    },
+    {
+      "year": 1776,
+      "month": 12,
+      "day": 27,
+      "label": "27 December 1776",
+      "text": "Charles is killed by Shay Cormac at the Palace of Versailles while guarding the Precursor box.",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Versailles",
+      "refs": [
+        "Shay Cormac",
+        "Precursor box"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "year": 1789,
+      "label": "1789",
+      "text": "Arno joins the Assassins. During his initiation he has a vision of his father's death.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Arno Dorian",
+        "Pierre Bellec"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1793,
+      "label": "1793",
+      "text": "A gang steals Charles's pocket watch from Arno. He recovers it at Versailles and relives his last moments with his father there.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Versailles",
+      "refs": [
+        "Arno Dorian"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Unity"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Parisian Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "French Brotherhood"
+    },
+    {
+      "to": "Pierre Bellec",
+      "kind": "student-of",
+      "label": "mentor",
+      "note": "Bellec trained him and once saved him from a Templar."
+    },
+    {
+      "to": "Marie Dorian",
+      "kind": "spouse-of",
+      "label": "wife",
+      "note": "She left him after learning he was an Assassin."
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Callum Lynch",
+      "kind": "ancestor-of",
+      "label": "descendant through Arno",
+      "certainty": "inferred",
+      "note": "Arno appears in Callum's initiation scene, and Ubisoft's head of content said in 2017 that lineages broaden after ten to twenty generations."
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "to": "Precursor box",
+      "kind": "owner-of",
+      "label": "guardian of the Precursor box",
+      "note": "The Assassins entrusted it to him in 1776."
+    },
+    {
+      "to": "Versailles",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting",
+      "note": "French Assassin guarding the box at Versailles."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "supporting",
+      "note": "Arno's father, seen at Versailles in 1776."
+    },
+    {
+      "media": "Assassin's Creed: Unity (novel)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "||@Assassin's Creed: Rogue: Charles is Shay's only assassination target who does not share last words with him in the Memory Corridor.||",
+      "kind": "development"
+    },
+    {
+      "text": "||@Assassin's Creed: Rogue: He is one of two assassination targets with no database entry in the game. The other is Le Chasseur.||",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Charles Dorian",
+      "url": "https://assassinscreed.fandom.com/wiki/Charles_Dorian",
+      "site": "acwiki"
+    },
+    {
+      "title": "Aymar Azaizia, Reddit AMA, 21 March 2017",
+      "url": "https://www.reddit.com/r/assassinscreed/comments/60pj33/comment/df895fw/",
+      "site": "reddit"
+    }
+  ]
+}

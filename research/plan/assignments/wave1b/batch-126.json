@@ -1,0 +1,104 @@
+{
+  "assignment": "wave1b",
+  "batch": 126,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "london",
+      "title": "London",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lo/london.wiki",
+      "source_chars": 106128,
+      "wikipedia": null,
+      "output": "data/entities/location/london.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Opening Templar mission sends Haytham to the colonies"
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Industrial-era city the whole story takes place in"
+        },
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Present-day Assassin safehouse in the Layla segments"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Major English city contested during the Viking campaign."
+        }
+      ]
+    },
+    {
+      "id": "rome",
+      "title": "Rome",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ro/rome.wiki",
+      "source_chars": 57354,
+      "wikipedia": null,
+      "output": "data/entities/location/rome.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Borgia seat where the Vault lies beneath the Vatican"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Borgia-held capital that Ezio renovates and liberates."
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Abstergo's Roman facility where Desmond is held"
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Final act: Caesar's assassination and the Roman Hidden Ones."
+        }
+      ]
+    },
+    {
+      "id": "animus-project-laboratory",
+      "title": "Animus Project laboratory",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/an/animus-project-laboratory.wiki",
+      "source_chars": 6153,
+      "wikipedia": null,
+      "output": "data/entities/location/animus-project-laboratory.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Abstergo lab where Desmond is held in the present day"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Abstergo lab where Desmond was held"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Abstergo lab housing the Animus in the present day"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Abstergo lab where Desmond confronts Vidic and Cross"
+        }
+      ]
+    }
+  ]
+}

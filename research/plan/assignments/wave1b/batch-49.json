@@ -1,0 +1,91 @@
+{
+  "assignment": "wave1b",
+  "batch": 49,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "staves-of-eden",
+      "title": "Staves of Eden",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/st/staves-of-eden.wiki",
+      "source_chars": 22792,
+      "wikipedia": null,
+      "output": "data/entities/artifact/staves-of-eden.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Staves of Eden, the Papal Staff's kind"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Staff Minerva touches; it sinks into the Vatican floor."
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Alexander's staff used with the orb to open the vault."
+        }
+      ]
+    },
+    {
+      "id": "staff-of-hermes-trismegistus",
+      "title": "Staff of Hermes Trismegistus",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/st/staff-of-hermes-trismegistus.wiki",
+      "source_chars": 22616,
+      "wikipedia": null,
+      "output": "data/entities/artifact/staff-of-hermes-trismegistus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Staff granting Kassandra immortality and Layla's quest"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Staff holding Aletheia; Basim takes it from Layla."
+        }
+      ]
+    },
+    {
+      "id": "spear-of-leonidas",
+      "title": "Spear of Leonidas",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sp/spear-of-leonidas.wiki",
+      "source_chars": 18813,
+      "wikipedia": null,
+      "output": "data/entities/artifact/spear-of-leonidas.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Leonidas' spear that holds Kassandra's Animus DNA"
+        }
+      ]
+    },
+    {
+      "id": "memory-seals",
+      "title": "Memory Seals",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/me/memory-seals.wiki",
+      "source_chars": 16207,
+      "wikipedia": null,
+      "output": "data/entities/artifact/memory-seals.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Isu relics that activate for Basim and hold Loki's memories."
+        }
+      ]
+    }
+  ]
+}

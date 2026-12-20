@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 30,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "isabelle-ardant",
+      "title": "Isabelle Ardant",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/is/isabelle-ardant.wiki",
+      "source_chars": 12939,
+      "wikipedia": null,
+      "output": "data/entities/character/isabelle-ardant.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Present-day Abstergo agent killed in the vault fight"
+        }
+      ]
+    },
+    {
+      "id": "nikolaos",
+      "title": "Nikolaos",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ni/nikolaos.wiki",
+      "source_chars": 12932,
+      "wikipedia": null,
+      "output": "data/entities/character/nikolaos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "major",
+          "note": "Kassandra's father, the Wolf of Sparta, remorseful Spartan commander"
+        }
+      ]
+    },
+    {
+      "id": "elise-lafleur",
+      "title": "Élise Lafleur",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/el/elise-lafleur.wiki",
+      "source_chars": 12881,
+      "wikipedia": null,
+      "output": "data/entities/character/elise-lafleur.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "supporting",
+          "note": "Smuggler ally who helps Aveline move supplies and escapees"
+        }
+      ]
+    }
+  ]
+}

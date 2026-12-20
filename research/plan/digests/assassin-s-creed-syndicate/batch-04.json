@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-syndicate",
+  "title": "Assassin's Creed: Syndicate",
+  "batch": 4,
+  "of": 15,
+  "group": "chain 1 of 10",
+  "output": "research/digests/assassin-s-creed-syndicate/04.md",
+  "pages": [
+    {
+      "title": "Final Act",
+      "slug": "final-act",
+      "path": "research/cache/acwiki/text/fi/final-act.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob FryeCrawford Starrick",
+      "length": 9890
+    },
+    {
+      "title": "Double Trouble",
+      "slug": "double-trouble",
+      "path": "research/cache/acwiki/text/do/double-trouble.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 8725
+    },
+    {
+      "title": "Dress to Impress",
+      "slug": "dress-to-impress",
+      "path": "research/cache/acwiki/text/dr/dress-to-impress.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 4516
+    },
+    {
+      "title": "Family Politics",
+      "slug": "family-politics",
+      "path": "research/cache/acwiki/text/fa/family-politics.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 13129
+    },
+    {
+      "title": "A Night to Remember",
+      "slug": "a-night-to-remember",
+      "path": "research/cache/acwiki/text/a-/a-night-to-remember.wiki",
+      "date": "September 1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye/Evie Frye",
+      "length": 18674
+    }
+  ]
+}

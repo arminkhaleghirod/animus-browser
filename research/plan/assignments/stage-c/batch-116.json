@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 116,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "winter-palace-anbar",
+      "title": "Winter Palace, Anbar",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/wi/winter-palace-anbar.wiki",
+      "source_chars": 1751,
+      "wikipedia": null,
+      "output": "data/entities/location/winter-palace-anbar.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Caliph's palace where Basim steals the Memory Seal."
+        }
+      ]
+    },
+    {
+      "id": "isla-providencia",
+      "title": "Isla Providencia",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/is/isla-providencia.wiki",
+      "source_chars": 1632,
+      "wikipedia": null,
+      "output": "data/entities/location/isla-providencia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Island where Vane and Edward are stranded"
+        }
+      ]
+    },
+    {
+      "id": "arctic-ocean",
+      "title": "Arctic Ocean",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ar/arctic-ocean.wiki",
+      "source_chars": 1631,
+      "wikipedia": null,
+      "output": "data/entities/location/arctic-ocean.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Icy final region where the Arctic temple lies."
+        }
+      ]
+    },
+    {
+      "id": "scotland-yard",
+      "title": "Scotland Yard",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sc/scotland-yard.wiki",
+      "source_chars": 1616,
+      "wikipedia": null,
+      "output": "data/entities/location/scotland-yard.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Police headquarters where Abberline works"
+        }
+      ]
+    }
+  ]
+}

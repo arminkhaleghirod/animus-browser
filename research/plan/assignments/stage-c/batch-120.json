@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-c",
+  "batch": 120,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "asklepios-temple",
+      "title": "Asklepios Temple",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/asklepios-temple.wiki",
+      "source_chars": 825,
+      "wikipedia": null,
+      "output": "data/entities/location/asklepios-temple.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Temple where Chrysis abducted baby Alexios"
+        }
+      ]
+    }
+  ]
+}

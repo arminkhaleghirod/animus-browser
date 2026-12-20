@@ -1,0 +1,119 @@
+{
+  "id": "katano-castle",
+  "type": "location",
+  "wiki_title": "Katano Castle",
+  "name": "Katano Castle",
+  "aliases": [],
+  "tagline": "Japanese castle in Katano that Fujibayashi Naoe infiltrates while hunting the Shinbakufu",
+  "summary": "Katano Castle was a Japanese castle in the city of Katano, in the region of Izumi Settsu, with the Oda clan and the Shinbakufu as its listed affiliations. The Iga kunoichi Fujibayashi Naoe goes there several times in *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1581,
+    "end": 1582,
+    "label": "Sengoku Japan"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Katano",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Naoe's visits to the castle",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "In September 1581 the Iga *kunoichi* [[Fujibayashi Naoe]] broke into the castle to recover a prized [[Imperial Regalia of Japan|box]] that a masked [[samurai]] had taken from her at the [[Mihata Kofun]]. ||@Assassin's Creed: Shadows: She found the samurai, [[Ido Yoshihiro]] of the [[Shinbakufu]], killed him and got the box back.||\n\nIn June 1582 she returned to meet the *daimyo* [[Akechi Mitsuhide]], who said he had information about the Shinbakufu. Naoe was hunting the group to avenge her father, [[Fujibayashi Nagato|Nagato]], and to recover the box. ||@Assassin's Creed: Shadows: In his private quarters Mitsuhide told her that his lord, [[Oda Nobunaga]], led the Shinbakufu, and asked her help to remove him. He also wanted revenge for the death of his [[Omaki|mother]].|| Naoe agreed and met his son-in-law, [[Ise Sadaoki]], who would help organize an [[Honnō-ji incident|attack]] on Nobunaga at [[Honnō-ji]] in [[Kyoto]].\n\n||@Assassin's Creed: Shadows: Soon after the Honnō-ji incident Naoe came back on the advice of [[Tomiko]], looking for clues to where Mitsuhide had gone, since she now knew he had deceived her and was himself part of the Shinbakufu. During her infiltration she saw [[Junjiro]], and before the boy could explain himself, soldiers under [[Aoki Ujimasa]] surrounded them. The samurai [[Yasuke]] saved them and killed Ujimasa and his guards.||\n\n||@Assassin's Creed: Shadows: Yasuke had tracked Naoe down after meeting her at Honnō-ji. He asked her forgiveness and told her of his part in the [[Tenshō Iga War|conquest of Iga]]. Naoe refused and nearly killed him, until Junjiro stopped her. Junjiro said Ido Yoshihiro was his father and that he had learned to forgive Naoe for killing him. He had come to destroy the clues about the Shinbakufu to protect Naoe, whom he now saw as family. Naoe forgave Yasuke, and the pair left with Junjiro.||\n\nLater, Naoe and Yasuke went back, defeated the castle's two *samurai daisho*, took the [[Tools Master Gear]] from its [[treasure chest]] and climbed the *tenshu* to [[Viewpoint|survey]] Katano. From the *tenshu* they also took an insect cage for the collection of [[Niwa Nagahide]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1581,
+      "month": 9,
+      "label": "September 1581",
+      "text": "Fujibayashi Naoe infiltrates the castle to recover the box taken from her at the Mihata Kofun. ||She kills Ido Yoshihiro and retrieves it.||",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Katano Castle",
+      "refs": [
+        "Fujibayashi Naoe",
+        "Ido Yoshihiro",
+        "Mihata Kofun"
+      ]
+    },
+    {
+      "year": 1582,
+      "month": 6,
+      "label": "June 1582",
+      "text": "Naoe meets Akechi Mitsuhide in his private quarters. ||He names Oda Nobunaga as the leader of the Shinbakufu and proposes an attack at Honnō-ji.||",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Katano Castle",
+      "refs": [
+        "Akechi Mitsuhide",
+        "Oda Nobunaga",
+        "Ise Sadaoki"
+      ]
+    },
+    {
+      "year": 1582,
+      "month": 6,
+      "label": "After the Honnō-ji incident, June 1582",
+      "text": "||Naoe returns on Tomiko's advice, meets Junjiro, and is saved from Aoki Ujimasa's soldiers by Yasuke. She later forgives Yasuke.||",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Katano Castle",
+      "refs": [
+        "Tomiko",
+        "Junjiro",
+        "Aoki Ujimasa",
+        "Yasuke"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Katano",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Izumi Settsu",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Oda clan",
+      "kind": "owned-by",
+      "label": "affiliation",
+      "note": "The Oda clan is the affiliation listed for the castle."
+    },
+    {
+      "to": "Shinbakufu",
+      "kind": "owned-by",
+      "label": "affiliation",
+      "note": "The Shinbakufu is the other affiliation listed for the castle."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "setting",
+      "note": "Naoe infiltrates the castle in 1581, meets Akechi Mitsuhide there in 1582 and returns after the Honnō-ji incident."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Katano Castle",
+      "url": "https://assassinscreed.fandom.com/wiki/Katano_Castle",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "game": "assassin-s-creed-brotherhood",
+  "title": "Assassin's Creed: Brotherhood",
+  "count": 53,
+  "chains": [
+    [
+      {
+        "title": "Mass Exodus",
+        "slug": "mass-exodus",
+        "path": "research/cache/acwiki/text/ma/mass-exodus.wiki",
+        "date": "28 December 1499",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5677
+      },
+      {
+        "title": "Homecoming (Brotherhood)",
+        "slug": "homecoming-brotherhood",
+        "path": "research/cache/acwiki/text/ho/homecoming-brotherhood.wiki",
+        "date": "1 January 1500",
+        "location": "Monteriggioni, Republic of Siena",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4610
+      },
+      {
+        "title": "R & R",
+        "slug": "r-r",
+        "path": "research/cache/acwiki/text/r-/r-r.wiki",
+        "date": "1 January 1500",
+        "location": "Monteriggioni, Republic of Siena",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3542
+      },
+      {
+        "title": "Horsing Around",
+        "slug": "horsing-around",
+        "path": "research/cache/acwiki/text/ho/horsing-around.wiki",
+        "date": "1 January 1500",
+        "location": "Monteriggioni, Republic of Siena",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2430
+      },
+      {
+        "title": "Target Practice",
+        "slug": "target-practice",
+        "path": "research/cache/acwiki/text/ta/target-practice.wiki",
+        "date": "1 January 1500",
+        "location": "Monteriggioni, Republic of Siena",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4337
+      },
+      {
+        "title": "Reunion (Brotherhood)",
+        "slug": "reunion-brotherhood",
+        "path": "research/cache/acwiki/text/re/reunion-brotherhood.wiki",
+        "date": "1 January 1500",
+        "location": "Monteriggioni, Republic of Siena",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4807
+      },
+      {
+        "title": "Vilified",
+        "slug": "vilified",
+        "path": "research/cache/acwiki/text/vi/vilified.wiki",
+        "date": "2 January 1500",
+        "location": "Monteriggioni,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7428
+      },
+      {
+        "title": "Emergency Exit",
+        "slug": "emergency-exit",
+        "path": "research/cache/acwiki/text/em/emergency-exit.wiki",
+        "date": "2 January 1500",
+        "location": "Monteriggioni,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4990
+      },
+      {
+        "title": "As Good As New",
+        "slug": "as-good-as-new",
+        "path": "research/cache/acwiki/text/as/as-good-as-new.wiki",
+        "date": "January 1500",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4649
+      },
+      {
+        "title": "Well Executed",
+        "slug": "well-executed",
+        "path": "research/cache/acwiki/text/we/well-executed.wiki",
+        "date": "January 1500",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3202
+      },
+      {
+        "title": "New Man in Town",
+        "slug": "new-man-in-town",
+        "path": "research/cache/acwiki/text/ne/new-man-in-town.wiki",
+        "date": "January 1500",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6435
+      },
+      {
+        "title": "Easy Come, Easy Go",
+        "slug": "easy-come-easy-go",
+        "path": "research/cache/acwiki/text/ea/easy-come-easy-go.wiki",
+        "date": "January 1500",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3002
+      },
+      {
+        "title": "Who's Got Mail?",
+        "slug": "who-s-got-mail",
+        "path": "research/cache/acwiki/text/wh/who-s-got-mail.wiki",
+        "date": "January 1500",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3559
+      },
+      {
+        "title": "Crepi il Lupo",
+        "slug": "crepi-il-lupo",
+        "path": "research/cache/acwiki/text/cr/crepi-il-lupo.wiki",
+        "date": "January 1500",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2563
+      },
+      {
+        "title": "The Halls of Nero",
+        "slug": "the-halls-of-nero",
+        "path": "research/cache/acwiki/text/th/the-halls-of-nero.wiki",
+        "date": "January 1500",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2418
+      },
+      {
+        "title": "Roman Underground",
+        "slug": "roman-underground",
+        "path": "research/cache/acwiki/text/ro/roman-underground.wiki",
+        "date": "January 1500",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5003
+      },
+      {
+        "title": "Double Agent",
+        "slug": "double-agent",
+        "path": "research/cache/acwiki/text/do/double-agent.wiki",
+        "date": "1500",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7479
+      },
+      {
+        "title": "Between a Rock and a Hard Place",
+        "slug": "between-a-rock-and-a-hard-place",
+        "path": "research/cache/acwiki/text/be/between-a-rock-and-a-hard-place.wiki",
+        "date": "1500",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6524
+      },
+      {
+        "title": "High-Stakes Negotiation",
+        "slug": "high-stakes-negotiation",
+        "path": "research/cache/acwiki/text/hi/high-stakes-negotiation.wiki",
+        "date": "1500",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6162
+      },
+      {
+        "title": "Collective Intelligence",
+        "slug": "collective-intelligence",
+        "path": "research/cache/acwiki/text/co/collective-intelligence.wiki",
+        "date": "June 1501",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4086
+      },
+      {
+        "title": "Castello Crasher",
+        "slug": "castello-crasher",
+        "path": "research/cache/acwiki/text/ca/castello-crasher.wiki",
+        "date": "30 June 1501",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6916
+      },
+      {
+        "title": "Femme Fatale",
+        "slug": "femme-fatale",
+        "path": "research/cache/acwiki/text/fe/femme-fatale.wiki",
+        "date": "30 June 1501",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5485
+      },
+      {
+        "title": "The Burdens We Carry",
+        "slug": "the-burdens-we-carry",
+        "path": "research/cache/acwiki/text/th/the-burdens-we-carry.wiki",
+        "date": "30 June 1501",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4156
+      },
+      {
+        "title": "Guardian of Forlì",
+        "slug": "guardian-of-forli",
+        "path": "research/cache/acwiki/text/gu/guardian-of-forli.wiki",
+        "date": "30 June 1501",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3053
+      },
+      {
+        "title": "Man of the People",
+        "slug": "man-of-the-people",
+        "path": "research/cache/acwiki/text/ma/man-of-the-people.wiki",
+        "date": "30 June 1501",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4421
+      },
+      {
+        "title": "Serial Offender",
+        "slug": "serial-offender",
+        "path": "research/cache/acwiki/text/se/serial-offender.wiki",
+        "date": "1502",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3228
+      },
+      {
+        "title": "Human Cargo",
+        "slug": "human-cargo",
+        "path": "research/cache/acwiki/text/hu/human-cargo.wiki",
+        "date": "1502",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4062
+      },
+      {
+        "title": "An Unexpected Visitor",
+        "slug": "an-unexpected-visitor",
+        "path": "research/cache/acwiki/text/an/an-unexpected-visitor.wiki",
+        "date": "1502",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5707
+      },
+      {
+        "title": "War Plans (Machine Gun)",
+        "slug": "war-plans-machine-gun",
+        "path": "research/cache/acwiki/text/wa/war-plans-machine-gun.wiki",
+        "date": "1502",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 1777
+      },
+      {
+        "title": "Outgunned",
+        "slug": "outgunned",
+        "path": "research/cache/acwiki/text/ou/outgunned.wiki",
+        "date": "1502",
+        "location": "Alban Hills,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4691
+      },
+      {
+        "title": "The Plan",
+        "slug": "the-plan",
+        "path": "research/cache/acwiki/text/th/the-plan.wiki",
+        "date": "1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4553
+      },
+      {
+        "title": "Escape From Debt",
+        "slug": "escape-from-debt",
+        "path": "research/cache/acwiki/text/es/escape-from-debt.wiki",
+        "date": "1 August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6949
+      },
+      {
+        "title": "Follow the Money",
+        "slug": "follow-the-money",
+        "path": "research/cache/acwiki/text/fo/follow-the-money.wiki",
+        "date": "1 August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5037
+      },
+      {
+        "title": "When in Rome...",
+        "slug": "when-in-rome",
+        "path": "research/cache/acwiki/text/wh/when-in-rome.wiki",
+        "date": "1 August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3392
+      },
+      {
+        "title": "In and Out",
+        "slug": "in-and-out",
+        "path": "research/cache/acwiki/text/in/in-and-out.wiki",
+        "date": "1 August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7180
+      },
+      {
+        "title": "Paper Trail",
+        "slug": "paper-trail",
+        "path": "research/cache/acwiki/text/pa/paper-trail.wiki",
+        "date": "1 August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2492
+      },
+      {
+        "title": "Gatekeeper",
+        "slug": "gatekeeper",
+        "path": "research/cache/acwiki/text/ga/gatekeeper.wiki",
+        "date": "August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7642
+      },
+      {
+        "title": "French Kiss",
+        "slug": "french-kiss",
+        "path": "research/cache/acwiki/text/fr/french-kiss.wiki",
+        "date": "August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3002
+      },
+      {
+        "title": "Trojan Horse",
+        "slug": "trojan-horse",
+        "path": "research/cache/acwiki/text/tr/trojan-horse.wiki",
+        "date": "August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6800
+      },
+      {
+        "title": "Au Revoir",
+        "slug": "au-revoir",
+        "path": "research/cache/acwiki/text/au/au-revoir.wiki",
+        "date": "August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4011
+      },
+      {
+        "title": "Patching the Leak",
+        "slug": "patching-the-leak",
+        "path": "research/cache/acwiki/text/pa/patching-the-leak.wiki",
+        "date": "August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4176
+      },
+      {
+        "title": "Calling All Stand-Ins",
+        "slug": "calling-all-stand-ins",
+        "path": "research/cache/acwiki/text/ca/calling-all-stand-ins.wiki",
+        "date": "August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5205
+      },
+      {
+        "title": "Exit Stage Right",
+        "slug": "exit-stage-right",
+        "path": "research/cache/acwiki/text/ex/exit-stage-right.wiki",
+        "date": "August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5990
+      },
+      {
+        "title": "Intervention",
+        "slug": "intervention",
+        "path": "research/cache/acwiki/text/in/intervention.wiki",
+        "date": "August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5318
+      },
+      {
+        "title": "Ascension",
+        "slug": "ascension",
+        "path": "research/cache/acwiki/text/as/ascension.wiki",
+        "date": "16 August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5280
+      },
+      {
+        "title": "Requiem",
+        "slug": "requiem",
+        "path": "research/cache/acwiki/text/re/requiem.wiki",
+        "date": "18 August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2615
+      },
+      {
+        "title": "An Apple a Day",
+        "slug": "an-apple-a-day",
+        "path": "research/cache/acwiki/text/an/an-apple-a-day.wiki",
+        "date": "18 August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6762
+      },
+      {
+        "title": "The Apple of Eden",
+        "slug": "the-apple-of-eden",
+        "path": "research/cache/acwiki/text/th/the-apple-of-eden.wiki",
+        "date": "18 August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2888
+      },
+      {
+        "title": "Demilitarization",
+        "slug": "demilitarization",
+        "path": "research/cache/acwiki/text/de/demilitarization.wiki",
+        "date": "August 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3424
+      },
+      {
+        "title": "Seeing Red",
+        "slug": "seeing-red",
+        "path": "research/cache/acwiki/text/se/seeing-red.wiki",
+        "date": "September 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3132
+      },
+      {
+        "title": "All Roads Lead To...",
+        "slug": "all-roads-lead-to",
+        "path": "research/cache/acwiki/text/al/all-roads-lead-to.wiki",
+        "date": "December 1503",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5735
+      },
+      {
+        "title": "Pax Romana",
+        "slug": "pax-romana",
+        "path": "research/cache/acwiki/text/pa/pax-romana.wiki",
+        "date": "12 March 1507",
+        "location": "Viana, Kingdom of Navarre",
+        "source": "Ezio Auditore da Firenze",
+        "length": 9640
+      },
+      {
+        "title": "A Seed",
+        "slug": "a-seed",
+        "path": "research/cache/acwiki/text/a-/a-seed.wiki",
+        "date": "1506",
+        "location": "Rome,",
+        "source": "Ezio Auditore da Firenze",
+        "length": 1978
+      }
+    ]
+  ],
+  "loose": []
+}

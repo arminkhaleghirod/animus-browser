@@ -1,0 +1,180 @@
+{
+  "id": "rexford-kaylock",
+  "type": "character",
+  "wiki_title": "Rexford Kaylock",
+  "name": "Rexford Kaylock",
+  "aliases": [],
+  "tagline": "Whitechapel-born Templar and Blighter gang leader of the 1860s",
+  "summary": "Rexford Kaylock was a British Templar born in Whitechapel and one of the seven Blighter gang leaders who controlled London's boroughs in the mid-19th century. He ran Whitechapel for Crawford Starrick. He is an antagonist of *Assassin's Creed: Syndicate*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1862,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "died": {
+      "year": 1868,
+      "month": 2,
+      "label": "February 1868",
+      "place": "Whitechapel",
+      "cause": "kicked off the roof of his moving train"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "English",
+    "occupations": [
+      "gang leader"
+    ],
+    "affiliations": [
+      {
+        "group": "Blighters",
+        "role": "gang leader of Whitechapel",
+        "from": 1862,
+        "to": 1868
+      },
+      {
+        "group": "British Rite of the Templar Order"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "Leader of Whitechapel",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Underworld"
+      ],
+      "body": "Kaylock was born in [[Whitechapel]] and knew every corner of it, an advantage over his enemies. [[Crawford Starrick]], Grand Master of the [[British Rite of the Templar Order|British Templars]], picked him to lead one of the [[Blighters]]' seven gangs, and he took charge of Whitechapel. [[Maxwell Roth]] trained him. He was known as cunning and charismatic, and he liked to toy with his enemies before finishing them. The novel *Assassin's Creed: Underworld* places him in London from 1862.\n\nWhen Starrick discovered that [[Agnes MacBean]] was posing as her father to run his [[Train Hideout|train]], he impounded the vehicle and gave it to Kaylock, with Agnes, as a mobile headquarters."
+    },
+    {
+      "heading": "The Whitechapel gang war",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "[[Jacob Frye]] and [[Evie Frye]] arrived in London in February 1868 and threatened Kaylock's hold on Whitechapel. A new gang, the [[Rooks]], forced him into a [[Gang War (Whitechapel)|gang war]], and in his overconfidence he wagered his train on the outcome.\n\n||@Assassin's Creed: Syndicate: The Fryes killed all his men. Kaylock fought them on the roof of the moving train and was kicked off it to his death.|| The Assassins took his train as their base and turned his broken grappling hook pistol into the design for their [[Assassin Gauntlet|gauntlets]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1862,
+      "label": "1862",
+      "text": "Kaylock is active as a Blighter in London.",
+      "media": [
+        "Assassin's Creed: Underworld"
+      ],
+      "place": "London",
+      "refs": [
+        "Blighters"
+      ]
+    },
+    {
+      "year": 1868,
+      "month": 2,
+      "label": "February 1868",
+      "text": "The Fryes reach London and the Rooks fight Kaylock for Whitechapel. He dies in the gang war, and the Assassins take his train.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Whitechapel",
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye",
+        "Rooks"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Blighters",
+      "kind": "member-of",
+      "label": "gang leader",
+      "note": "Leader of the Whitechapel gang."
+    },
+    {
+      "to": "Crawford Starrick",
+      "kind": "served",
+      "label": "Grand Master",
+      "note": "Starrick handpicked him as a gang leader."
+    },
+    {
+      "to": "Maxwell Roth",
+      "kind": "student-of",
+      "label": "trainer"
+    },
+    {
+      "to": "Agnes MacBean",
+      "kind": "owner-of",
+      "label": "train and its operator",
+      "note": "Starrick gave him her train and Agnes herself."
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Rooks",
+      "kind": "rival-of"
+    },
+    {
+      "to": "Gang War (Whitechapel)",
+      "kind": "participated-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Whitechapel",
+      "kind": "born-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "antagonist",
+      "note": "Blighter leader of Whitechapel and boss of the Whitechapel gang war."
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Kaylock is the only one of the seven gang leaders with a unique outfit instead of the standard Templar uniform.",
+      "kind": "development"
+    },
+    {
+      "text": "The player can skip the fight: waiting out of sight at the back of the train ||@Assassin's Creed: Syndicate: gets Kaylock killed when he meets an overpass||.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rexford Kaylock",
+      "url": "https://assassinscreed.fandom.com/wiki/Rexford_Kaylock",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "assignment": "stage-b",
+  "batch": 7,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "juno",
+      "title": "Juno",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ju/juno.wiki",
+      "source_chars": 43565,
+      "wikipedia": null,
+      "output": "data/entities/character/juno.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "major",
+          "note": "Isu who manipulates Desmond in the Vault and speaks of humanity's downfall."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Isu voice in the Synch Nexus charging Desmond"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "major",
+          "note": "Sealed Isu AI whose plot the ending turns on"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "major",
+          "note": "Its consciousness-transfer plot targets the analyst's body"
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Abstergo figure vowing to save the world via Isu cloning"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "antagonist",
+          "note": "Isu antagonist who appears as Hyrokkin; links back to Desmond's story."
+        }
+      ]
+    },
+    {
+      "id": "rebecca-crane",
+      "title": "Rebecca Crane",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/re/rebecca-crane.wiki",
+      "source_chars": 41271,
+      "wikipedia": null,
+      "output": "data/entities/character/rebecca-crane.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Present-day Assassin keeping the Animus working"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Team member who flags the Vault's spoken password requirement."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Present-day team member monitoring Desmond's Animus coma"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Animus designer who upgrades the Animus for Desmond"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Assassin receiving Abstergo data via Shaun in Montreal"
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Present-day Assassin working alongside Shaun"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "supporting",
+          "note": "Present-day Assassin and Animus engineer in Layla's cell."
+        }
+      ]
+    },
+    {
+      "id": "odin",
+      "title": "Odin",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/od/odin.wiki",
+      "source_chars": 39665,
+      "wikipedia": null,
+      "output": "data/entities/character/odin.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "major",
+          "note": "Norse god whose promise of Valhalla frames Eivor's quest."
+        }
+      ]
+    }
+  ]
+}

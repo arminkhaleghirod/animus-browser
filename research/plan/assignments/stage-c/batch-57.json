@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 57,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "niwa-nagahide",
+      "title": "Niwa Nagahide",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ni/niwa-nagahide.wiki",
+      "source_chars": 3451,
+      "wikipedia": null,
+      "output": "data/entities/character/niwa-nagahide.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "supporting",
+          "note": "Senior Oda retainer who governs Wakasa."
+        }
+      ]
+    },
+    {
+      "id": "giuliano-de-medici",
+      "title": "Giuliano de' Medici",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gi/giuliano-de-medici.wiki",
+      "source_chars": 3336,
+      "wikipedia": null,
+      "output": "data/entities/character/giuliano-de-medici.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Medici brother killed in the Pazzi conspiracy"
+        }
+      ]
+    },
+    {
+      "id": "kallias",
+      "title": "Kallias",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ka/kallias.wiki",
+      "source_chars": 3271,
+      "wikipedia": null,
+      "output": "data/entities/character/kallias.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Olympic judge and Cultist assassinated by Kassandra"
+        }
+      ]
+    }
+  ]
+}

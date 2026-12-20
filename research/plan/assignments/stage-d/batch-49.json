@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 49,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-last-descendants-tomb-of-the-khan",
+      "title": "Assassin's Creed: Last Descendants – Tomb of the Khan",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-last-descendants-tomb-of-the-khan.wiki",
+      "source_chars": 70105,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-last-descendants-tomb-of-the-khan.json",
+      "appears_in": []
+    }
+  ]
+}

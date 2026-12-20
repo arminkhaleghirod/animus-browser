@@ -1,0 +1,112 @@
+{
+  "id": "tomb-of-alexander-the-great",
+  "type": "location",
+  "wiki_title": "Tomb of Alexander the Great",
+  "name": "Tomb of Alexander the Great",
+  "aliases": [],
+  "tagline": "Burial place of Alexander the Great in Ptolemaic Alexandria, built in the late 4th century BCE",
+  "summary": "The Tomb of Alexander the Great stood in Alexandria. In the late 1st century BCE it held Alexander's remains and his personal Staff of Eden. It is a location in *Assassin's Creed: Origins*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -47,
+    "end": -47,
+    "label": "Ptolemaic Egypt, 47 BCE"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Alexandria",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The tomb and its sarcophagus",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The tomb was built in the late 4th century BCE in [[Alexandria]], then part of the [[Ptolemaic Kingdom]]. By the late 1st century BCE it held the remains of [[Alexander the Great]] and [[Scepter of Alexander the Great|his personal staff]], one of the [[Staves of Eden]].\n\nThe sarcophagus stood in the middle of the inner room, with four Greek inscriptions around its outside. One says the sanctuary at [[Siwa]] holds the highest authority. Another says the staff's handle carries a marked sphere, which points to an [[Apples of Eden|Apple of Eden]]. A third describes a man who rose from man to king and from king to god, handling god-like might with mortal hands. The fourth is only roughly translatable and speaks of order compelling everything."
+    },
+    {
+      "heading": "Earthquake and reopening",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "An earthquake struck Alexandria under [[Ptolemy XII Auletes]], damaged the tomb and blocked the entrance, so nobody could reach the inner chamber.\n\nIn 47 BCE [[Cleopatra]] asked the [[Medjay]] [[Amunet|Aya]] and her husband [[Bayek]] to get her in. She wanted to impress her lover [[Gaius Julius Caesar|Julius Caesar]] and win his support. Aya and Bayek found a second way into the tomb and cleared the blockage, and Caesar and Cleopatra entered the inner chamber. Bayek also found the [[Papyrus Puzzle]] clue \"Ray of Hope\" there."
+    },
+    {
+      "heading": "After the Battle of the Nile",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins",
+      "body": "Shortly after the [[Battle of the Nile]], once Cleopatra was proclaimed sole ruler of Egypt, [[Flavius Metellus]] and [[Lucius Septimius]] broke into the tomb. Metellus was an [[Order of the Ancients]] member, and the two stole the staff. They also took the [[Apple of Eden 2|Apple of Eden]] from [[Apollodorus]], who had worked out why they were there.\n\nThey sent [[soldier]]s after Apollodorus and left for the [[Siwa Vault]]. Aya and Bayek arrived too late to stop them, and Apollodorus died of the wounds he had taken in the fight."
+    }
+  ],
+  "moments": [
+    {
+      "year": -320,
+      "circa": true,
+      "label": "Late 4th century BCE",
+      "text": "The tomb is built in Alexandria.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria"
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Cleopatra enlists Aya and Bayek to open the blocked tomb so that she can impress Julius Caesar.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Cleopatra",
+        "Amunet",
+        "Bayek",
+        "Gaius Julius Caesar"
+      ]
+    },
+    {
+      "year": -47,
+      "circa": true,
+      "label": "Shortly after the Battle of the Nile",
+      "text": "Flavius Metellus and Lucius Septimius break in, steal the staff and take the Apple of Eden from Apollodorus.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Flavius Metellus",
+        "Lucius Septimius",
+        "Apollodorus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Alexandria",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Cleopatra has Aya and Bayek reopen the tomb, and the staff and the Apple of Eden are later stolen from it."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Tomb of Alexander the Great",
+      "url": "https://assassinscreed.fandom.com/wiki/Tomb_of_Alexander_the_Great",
+      "site": "acwiki"
+    }
+  ]
+}

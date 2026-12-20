@@ -1,0 +1,364 @@
+{
+  "id": "golden-age-of-piracy",
+  "type": "event",
+  "wiki_title": "Golden Age of Piracy",
+  "name": "Golden Age of Piracy",
+  "aliases": [],
+  "tagline": "Surge of piracy from the 1650s to the 1730s, centred on the Caribbean",
+  "summary": "The Golden Age of Piracy was a long period, from the 1650s to the 1730s, of heavy piracy in several parts of the world, above all the Caribbean. Its third and last phase began in 1715 and produced pirates such as Blackbeard and Black Bart, and it is the setting of *Assassin's Creed IV: Black Flag*. Pirates also operated around the South China Sea.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1650,
+    "end": 1730,
+    "label": "Piracy in the Caribbean and Asia"
+  },
+  "facts": {
+    "start": {
+      "year": 1650,
+      "circa": true,
+      "label": "1650s"
+    },
+    "end": {
+      "year": 1730,
+      "circa": true,
+      "label": "1730s"
+    },
+    "place": "Caribbean",
+    "outcome": "The Republic of Pirates rose and fell, and piracy largely came to an end in the Caribbean.",
+    "part_of": "Age of Enlightenment"
+  },
+  "sections": [
+    {
+      "heading": "The third Golden Age begins",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "The Golden Age lasted from the 1650s to the 1730s and is counted as three periods, the third and last running from 1715 to the mid-1730s. It brought up pirates such as [[Edward Thatch]], known as Blackbeard, and [[Bartholomew Roberts]], known after his death as Black Bart.\n\nThe third age is dated from 1715. The Treaty of Utrecht ended the [[War of the Spanish Succession]] between the [[British Empire]] and the [[Spanish Empire]] and left hundreds of privateers on both sides without work. Many turned to piracy to live, among them [[Edward Kenway]], [[Benjamin Hornigold]], [[Charles Vane]] and [[Jack Rackham]]. European powers had settled islands and coasts across the West Indies and shipped gold, silver, sugar and cocoa home, and the pirates preyed on these cargoes. Navies patrolled the waters, yet the pirates still plundered ships, plantations, warehouses and wrecks. The loss of a [[Spanish Treasure Fleet]] carrying treasure is believed to have helped set off the last age."
+    },
+    {
+      "heading": "The Pirate Republic and the end of the age",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "The pirates of the period founded a short-lived democracy in [[Nassau]], the [[Republic of Pirates]], free of any European power's interference. In 1718 Governor [[Woodes Rogers]] of [[the Bahamas]] broke it up and persuaded three hundred pirates to accept a royal pardon. Some of them went back to sea in the crown's service as pirate hunters, tracking down their former comrades.\n\nOther episodes of the age shown in the games include the [[Siege of Charles-Towne]], the [[Blockade of Nassau]] and the [[Attack on Ocracoke]]. The notorious captains died out or took pardons, and the last Golden Age ended in the 1730s, though piracy itself went on."
+    },
+    {
+      "heading": "Pirates of the South China Sea",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "body": "Piracy also grew in the South China Sea, and the [[Strait of Malacca]] was a favorite hunting ground. The captain [[Mustafa]] became known there as the Terror of Malacca. A large crew made the [[Paracel Islands]] their base and plundered European ships from it. [[Jan van Aert]], Chief Navigator of the [[Dutch East India Company]], thought they were privateers of the [[Qing dynasty]], so the Dutch Navy held back. He hired Edward Kenway and his organization, the [[Zhawang Corporation|Zhang Wei Union]], who cleared the islands of pirates.\n\nMerchants hired pirates against rivals. [[Sun (Hualien Trading Company)|Sun]], head of the [[Hualien Trading Company]] in [[Macau]], used Japanese pirates against his rival [[Lee Huiyin|Madam Lee]] until 1725, when he hired Mustafa and his crew. ||@Assassin's Creed: Forgotten Temple: Edward defeated the crew and took Mustafa prisoner, and Mustafa and his men later retired from piracy by joining the Union.|| Madam Lee made the pirate [[Zheng]] admiral of her fleet. [[Nagamasa]] and his Japanese pirates and mercenaries worked around the Philippines, were briefly employed by the [[Shimazu clan]], and then defected to the Union.\n\n[[Jakarta|Batavia]], capital of the Dutch East Indies, hosted many pirates and privateers whom the Dutch East India Company sometimes hired. In 1725 Edward recruited them into the Union's fleet, which sailed to Indochina. ||@Assassin's Creed: Forgotten Temple: There they beat the fleets of the [[East India Company]] and of Zheng, which had blockaded the peninsula to keep the Union from reaching the [[Forgotten Temple (Isu)|Forgotten Temple]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1650,
+      "circa": true,
+      "label": "1650s",
+      "text": "The Golden Age of Piracy begins, with outbreaks of piracy in several regions of the world, most of all the Caribbean.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Caribbean"
+    },
+    {
+      "year": 1715,
+      "label": "1715",
+      "text": "The third Golden Age begins after the Treaty of Utrecht ends the War of the Spanish Succession and leaves hundreds of privateers unemployed.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Caribbean",
+      "refs": [
+        "War of the Spanish Succession",
+        "British Empire",
+        "Spanish Empire"
+      ]
+    },
+    {
+      "year": 1718,
+      "label": "1718",
+      "text": "Governor Woodes Rogers of the Bahamas disbands the Republic of Pirates in Nassau and persuades three hundred pirates to accept a royal pardon.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Woodes Rogers",
+        "Republic of Pirates"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Sun of the Hualien Trading Company hires Mustafa and his crew to attack Madam Lee's ships. Edward Kenway defeats them and takes Mustafa prisoner.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Macau",
+      "refs": [
+        "Mustafa",
+        "Edward Kenway",
+        "Sun (Hualien Trading Company)",
+        "Lee Huiyin"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Edward Kenway recruits the pirates of Batavia, who join the Zhang Wei Union's fleet and sail with it to Indochina.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Jakarta",
+      "refs": [
+        "Edward Kenway",
+        "Zhawang Corporation"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Off Indochina the Union's fleet defeats the East India Company and Admiral Zheng's fleets, which had blockaded the peninsula.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "refs": [
+        "East India Company",
+        "Zheng",
+        "Forgotten Temple (Isu)"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1730,
+      "circa": true,
+      "label": "1730s",
+      "text": "The last Golden Age ends as the notorious captains die out or accept royal pardons. Piracy in general continues.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "English Civil War",
+      "kind": "successor-of",
+      "label": "previous event"
+    },
+    {
+      "to": "Maroon rebellion",
+      "kind": "predecessor-of",
+      "label": "next event"
+    },
+    {
+      "to": "Caribbean",
+      "kind": "occurred-at",
+      "label": "main region"
+    },
+    {
+      "to": "Príncipe",
+      "kind": "occurred-at",
+      "label": "island"
+    },
+    {
+      "to": "Madagascar",
+      "kind": "occurred-at",
+      "label": "island"
+    },
+    {
+      "to": "Nassau",
+      "kind": "occurred-at",
+      "label": "seat of the Republic of Pirates"
+    },
+    {
+      "to": "Strait of Malacca",
+      "kind": "occurred-at",
+      "label": "pirate waters in Southeast Asia"
+    },
+    {
+      "to": "Paracel Islands",
+      "kind": "occurred-at",
+      "label": "pirate base"
+    },
+    {
+      "to": "Piracy",
+      "kind": "participated-in",
+      "label": "pirates"
+    },
+    {
+      "to": "Assassins",
+      "kind": "participated-in",
+      "label": "faction in the age"
+    },
+    {
+      "to": "Templars",
+      "kind": "participated-in",
+      "label": "faction in the age"
+    },
+    {
+      "to": "British Empire",
+      "kind": "participated-in",
+      "label": "colonial power"
+    },
+    {
+      "to": "Spanish Empire",
+      "kind": "participated-in",
+      "label": "colonial power"
+    },
+    {
+      "to": "France",
+      "kind": "participated-in",
+      "label": "Kingdom of France"
+    },
+    {
+      "to": "Portuguese Empire",
+      "kind": "participated-in",
+      "label": "colonial power"
+    },
+    {
+      "to": "Benjamin Hornigold",
+      "kind": "participated-in",
+      "label": "pirate"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "participated-in",
+      "label": "privateer turned pirate"
+    },
+    {
+      "to": "Edward Thatch",
+      "kind": "participated-in",
+      "label": "pirate known as Blackbeard"
+    },
+    {
+      "to": "Bartholomew Roberts",
+      "kind": "participated-in",
+      "label": "pirate known as Black Bart"
+    },
+    {
+      "to": "Mary Read",
+      "kind": "participated-in",
+      "label": "pirate"
+    },
+    {
+      "to": "Anne Bonny",
+      "kind": "participated-in",
+      "label": "pirate"
+    },
+    {
+      "to": "Charles Vane",
+      "kind": "participated-in",
+      "label": "pirate"
+    },
+    {
+      "to": "Jack Rackham",
+      "kind": "participated-in",
+      "label": "pirate"
+    },
+    {
+      "to": "Samuel Bellamy",
+      "kind": "participated-in",
+      "label": "pirate"
+    },
+    {
+      "to": "Alonzo Batilla",
+      "kind": "participated-in",
+      "label": "participant"
+    },
+    {
+      "to": "Woodes Rogers",
+      "kind": "participated-in",
+      "label": "governor of the Bahamas",
+      "note": "He broke up the Republic of Pirates in 1718."
+    },
+    {
+      "to": "Olivier Levasseur",
+      "kind": "participated-in",
+      "label": "pirate"
+    },
+    {
+      "to": "Francis Hume",
+      "kind": "participated-in",
+      "label": "participant"
+    },
+    {
+      "to": "Zheng",
+      "kind": "participated-in",
+      "label": "pirate admiral in the South China Sea"
+    },
+    {
+      "to": "Mustafa",
+      "kind": "participated-in",
+      "label": "pirate known as the Terror of Malacca"
+    },
+    {
+      "to": "Nagamasa",
+      "kind": "participated-in",
+      "label": "Japanese pirate captain"
+    },
+    {
+      "to": "Jan van Aert",
+      "kind": "participated-in",
+      "label": "Dutch East India Company navigator"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major",
+      "note": "The whole game is set in the third Golden Age."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed IV Black Flag: Blackbeard – The Lost Journal",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned",
+      "note": "Mentioned in a database entry on the wreck of the Spanish treasure fleet."
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Implied only."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned",
+      "note": "Mentioned in a database entry in the Black Flag update."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "major",
+      "note": "Edward Kenway's Southeast Asian pirate campaign."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Golden Age of Piracy",
+      "url": "https://assassinscreed.fandom.com/wiki/Golden_Age_of_Piracy",
+      "site": "acwiki"
+    }
+  ]
+}

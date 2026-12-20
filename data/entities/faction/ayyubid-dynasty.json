@@ -1,0 +1,220 @@
+{
+  "id": "ayyubid-dynasty",
+  "type": "faction",
+  "wiki_title": "Ayyubid dynasty",
+  "name": "Ayyubid dynasty",
+  "aliases": [
+    "Ayyubid Sultanate"
+  ],
+  "tagline": "Kurdish Islamic dynasty founded by Saladin in 1171 and centered in Egypt",
+  "summary": "The Ayyubid dynasty was an Islamic dynasty of Kurdish origin, founded by Saladin in 1171 and centered in Egypt and governed as a princely confederacy under a Sultan. Its Saracen army faced the Crusaders and kept a relative peace with the Assassins of Masyaf for some years. It rules the Holy Land in *Assassin's Creed*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1171,
+    "end": 1260,
+    "label": "Ayyubid rule, 1171 to 1260"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 1171,
+      "label": "1171"
+    },
+    "dissolved": {
+      "year": 1260,
+      "label": "1260"
+    },
+    "headquarters": "Cairo",
+    "leaders": [
+      {
+        "who": "Saladin",
+        "from": 1174
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "A Kurdish dynasty in Egypt and Syria",
+      "body": "The dynasty began with Saladin in 1171, and in 1174 he took the title of Sultan, the first to hold it. Its government was a confederacy of princes, its religion [[Islam]] and its working language Arabic, and its military was the [[Saracens|Saracen army]]. [[Cairo]] and [[Damascus]] were its capitals. [[Acre]], [[Jerusalem]], [[Tyre]] and Aleppo ([[Alep|Aleppo]]) were among its major cities, and its territory took in [[Egypt]] and [[Arabia]].",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Altaïr's Chronicles"
+      ]
+    },
+    {
+      "heading": "The siege of Masyaf",
+      "body": "In 1176 Saladin's army camped before [[Masyaf]], the stronghold of the [[Levantine Brotherhood of Assassins|Levantine Brotherhood]]. The Brotherhood's leader, [[Al Mualim]], sent [[Umar Ibn-La'Ahad]] to carry a letter into Saladin's tent. Umar was found out in the camp and had to kill an Ayyubid noble. Next morning Saladin sent his uncle [[Shihab Al'din]] to offer peace, the price being Umar's life. The Ayyubids knew who he was because they had tortured the Assassin [[Ahmad Sofian]]. ||Umar volunteered to give up his life.|| For several years afterward the Ayyubid government and the Assassins kept a relative peace.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ]
+    },
+    {
+      "heading": "The Third Crusade",
+      "body": "In 1189 European [[Crusaders]] landed in the Holy Land, then under Ayyubid control, in the [[Third Crusade]], aiming to reconquer it. ||In 1191 the Templar Grand Master [[Robert de Sablé]] recruited several leading figures from both the Crusader and the Saracen armies.|| Al Mualim sent Umar's son [[Altaïr Ibn-La'Ahad|Altaïr]] on the [[Hunt for the Nine]] against them, and the hunt broke the peace between the Assassins and the Ayyubids. De Sablé went on to rally the Crusaders and the Saracens against the Assassins. ||Altaïr convinced the Crusader king [[Richard I of England|Richard I]] that de Sablé was running a [[New World Order|conspiracy]] to take the Holy Land for the Templars.||",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "heading": "The Mamluk takeover",
+      "certainty": "non-canon",
+      "media": [
+        "Assassin's Creed 4: Hawk"
+      ],
+      "body": "The comic *Assassin's Creed 4: Hawk* places a rebellion by the [[Mamluks]] in 1250. An [[Egyptian Assassin (1250)|Egyptian Assassin]] gave them the [[Scepter of Aset]], and with it they ||@Assassin's Creed 4: Hawk: killed the reigning Sultan|| and seized the government in Egypt, which began the [[Bahri dynasty]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1171,
+      "label": "1171",
+      "text": "Saladin founds the Ayyubid dynasty, centered in Egypt.",
+      "refs": [
+        "Saladin",
+        "Egypt"
+      ]
+    },
+    {
+      "year": 1174,
+      "label": "1174",
+      "text": "Saladin proclaims himself the first Sultan of the dynasty.",
+      "refs": [
+        "Saladin"
+      ]
+    },
+    {
+      "year": 1176,
+      "label": "1176",
+      "text": "Saladin's army besieges Masyaf. Umar Ibn-La'Ahad infiltrates the Ayyubid camp, is found out, and peace is agreed with the Assassins.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Umar Ibn-La'Ahad",
+        "Shihab Al'din",
+        "Al Mualim",
+        "Ahmad Sofian"
+      ]
+    },
+    {
+      "year": 1189,
+      "label": "1189",
+      "text": "European Crusaders invade the Holy Land under Ayyubid control.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Third Crusade",
+        "Crusaders"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Al Mualim sends Altaïr on the Hunt for the Nine, aimed at figures in both armies whom Robert de Sablé has recruited, and the peace between the Assassins and the Ayyubids breaks.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "spoiler": "minor",
+      "refs": [
+        "Robert de Sablé",
+        "Altaïr Ibn-La'Ahad",
+        "Hunt for the Nine"
+      ]
+    },
+    {
+      "year": 1250,
+      "label": "1250",
+      "text": "The Mamluks rebel against the Ayyubids in Egypt, using the Scepter of Aset, and found the Bahri dynasty.",
+      "media": [
+        "Assassin's Creed 4: Hawk"
+      ],
+      "certainty": "non-canon",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed 4: Hawk",
+      "refs": [
+        "Mamluks",
+        "Scepter of Aset",
+        "Bahri dynasty"
+      ]
+    },
+    {
+      "year": 1260,
+      "label": "1260",
+      "text": "End of the dynasty, whose last ruler was Al-Ashraf Musa."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Saladin",
+      "kind": "created-by",
+      "label": "founder and first Sultan",
+      "note": "Founded the dynasty in 1171 and took the title of Sultan in 1174."
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "Assassins of Masyaf",
+      "note": "Besieged Masyaf in 1176, then kept a relative peace until Altaïr's mission in 1191."
+    },
+    {
+      "to": "Crusaders",
+      "kind": "enemy-of",
+      "label": "Third Crusade invaders",
+      "note": "Held the Holy Land against the Crusade of 1189."
+    },
+    {
+      "to": "Third Crusade",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Bahri dynasty",
+      "kind": "predecessor-of",
+      "label": "Mamluk successor in Egypt",
+      "certainty": "non-canon",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed 4: Hawk"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "The Saracen power over Damascus, Jerusalem and Acre during the Third Crusade in 1191."
+    },
+    {
+      "media": "Assassin's Creed: Altaïr's Chronicles",
+      "role": "minor",
+      "note": "Aleppo is listed among its cities."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "major",
+      "note": "Saladin's army besieges Masyaf in 1176 and makes peace with the Assassins."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Valley of Memory",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed 4: Hawk",
+      "role": "mentioned",
+      "note": "The Mamluk rebellion of 1250."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Ayyubid dynasty",
+      "url": "https://assassinscreed.fandom.com/wiki/Ayyubid_dynasty",
+      "site": "acwiki"
+    }
+  ]
+}

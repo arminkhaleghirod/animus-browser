@@ -1,0 +1,35 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 1,
+  "of": 14,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "ezio-auditore-da-firenze",
+      "title": "Ezio Auditore da Firenze",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ez/ezio-auditore-da-firenze.wiki",
+      "source_chars": 297518,
+      "wikipedia": "research/cache/wikipedia/text/ez/ezio-auditore-da-firenze.wiki",
+      "output": "data/entities/character/ezio-auditore-da-firenze.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "protagonist",
+          "note": "Playable Florentine noble who turns vengeance into the Assassin path"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "protagonist",
+          "note": "Playable Master Assassin rebuilding the Brotherhood against the Borgia."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "protagonist",
+          "note": "Playable lead; aged Ezio reliving his final memories in Constantinople"
+        }
+      ]
+    }
+  ]
+}

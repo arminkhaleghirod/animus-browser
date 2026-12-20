@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 94,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "karkh",
+      "title": "Karkh",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ka/karkh.wiki",
+      "source_chars": 1801,
+      "wikipedia": null,
+      "output": "data/entities/location/karkh.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Harbor district where the Order's blockade is run."
+        }
+      ]
+    },
+    {
+      "id": "azuchi-castle",
+      "title": "Azuchi Castle",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/az/azuchi-castle.wiki",
+      "source_chars": 1692,
+      "wikipedia": null,
+      "output": "data/entities/location/azuchi-castle.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Nobunaga's castle, the centre of his rule."
+        }
+      ]
+    },
+    {
+      "id": "solomon-s-temple",
+      "title": "Solomon's Temple",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/so/solomon-s-temple.wiki",
+      "source_chars": 1650,
+      "wikipedia": null,
+      "output": "data/entities/location/solomon-s-temple.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Site where Altaïr fails to seize the first Piece of Eden"
+        }
+      ]
+    },
+    {
+      "id": "southwark",
+      "title": "Southwark",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/so/southwark.wiki",
+      "source_chars": 1274,
+      "wikipedia": null,
+      "output": "data/entities/location/southwark.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Borough where Evie frees Edward Bayley"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "alamut-temple",
+  "type": "location",
+  "wiki_title": "Alamut Temple",
+  "name": "Alamut Temple",
+  "aliases": [],
+  "tagline": "Small Isu prison temple buried beneath the Assassins' fortress at Alamut",
+  "summary": "The Alamut Temple is a comparatively small Isu temple beneath the Assassins' fortress at Alamut. It was once a prison for rogue Isu and held dozens of Memory Seals. The Hidden Ones camped over its ruins in the 9th century, and Altaïr and Edward Kenway explored it later.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 860,
+    "end": 1724,
+    "label": "Isu prison, Hidden One and Assassin site"
+  },
+  "facts": {
+    "kind": "temple",
+    "parent": "Alamut",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "An Isu prison",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In the [[Isu Era]] the temple was a prison for rogue [[Isu]]. One inmate was [[Loki]], who was tortured there in body and mind. Dozens of [[Memory Seals]] were stored in it, and some of them still held the recorded experiences of the prisoners, Loki's among them.\n\nBy the 9th century the temple was in ruins. Debris and rock had blocked every entrance except one door, which opens only for Isu DNA. The [[Assassins|Hidden Ones]] found the ruins and set up a camp around them to keep the [[Order of the Ancients]] away. The camp grew into their main base in the region, and they began building a fortress above it. At one point the Hidden One [[Mentor]] [[Rayhan]] looked for a way in and could not find one."
+    },
+    {
+      "heading": "The 860s",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage",
+      "body": "In the 860s [[Basim Ibn Ishaq]], the human [[Reborn Isu|incarnation]] of Loki, wanted to explore the temple to understand his own nature. [[Qabiha]], the [[Ra's Al-Af'a]] of the Order of the Ancients, encouraged him. Basim's mentor [[Roshan]] killed Qabiha and told him to stay away. He went to Alamut anyway, during an attack by the [[Tahirids]], who had stopped protecting the fortress under a deal with the Order.\n\nBasim helped the Hidden Ones drive off the attack and went to the temple door. Roshan stood in his way, afraid of what the place would awaken in him, and he defeated her. He opened the door with his blood and went through the chambers to the cell where Loki had been held. There he regained the memories of his past life and accepted that he was Loki's incarnation."
+    },
+    {
+      "heading": "Altaïr and Edward Kenway",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed Revelations: Official Game Guide",
+        "Assassin's Creed: Forgotten Temple",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "At some point between 1228 and 1247, while in exile at Alamut, [[Altaïr Ibn-La'Ahad]] followed the guidance of his [[Apple of Eden 2|Apple of Eden]] to the temple and took six of its Memory Seals. He later used five as the [[Masyaf Keys|keys]] to his [[Library of Altaïr Ibn-La'Ahad|library]] under the fortress of [[Masyaf]].\n\nAround 1724 the [[British Brotherhood of Assassins|British Assassin]] [[Edward Kenway]] also explored the temple, and he recorded its existence in his [[Edward Kenway's journal|journal]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Basim Ibn Ishaq enters the temple at Alamut during a Tahirid attack, after defeating Roshan at its door.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Alamut",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Roshan",
+        "Tahirids"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 1228,
+      "circa": true,
+      "label": "Between 1228 and 1247",
+      "text": "Altaïr, exiled in Alamut and guided by his Apple of Eden, takes six Memory Seals from the temple.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed Revelations: Official Game Guide"
+      ],
+      "place": "Alamut",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Apple of Eden 2",
+        "Memory Seals"
+      ]
+    },
+    {
+      "year": 1724,
+      "circa": true,
+      "label": "c. 1724",
+      "text": "Edward Kenway explores the temple and notes it in his journal.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple",
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "Edward Kenway's journal"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Alamut",
+      "kind": "located-in",
+      "label": "fortress above it"
+    },
+    {
+      "to": "Temple (Isu)",
+      "kind": "part-of",
+      "label": "Isu temples",
+      "note": "It is one of the Isu temples."
+    },
+    {
+      "to": "Assassins",
+      "kind": "owned-by",
+      "label": "Hidden One camp",
+      "note": "The Hidden Ones camped over the ruins and built their fortress above them."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Edward Kenway's journal records the temple."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Forgotten Myths",
+      "role": "setting",
+      "note": "Appears in a Seer vision."
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "mentioned",
+      "note": "Mentioned indirectly only."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "main-setting",
+      "note": "Basim explores the temple and reaches Loki's cell."
+    },
+    {
+      "media": "Valley of Memory",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Alamut Temple",
+      "url": "https://assassinscreed.fandom.com/wiki/Alamut_Temple",
+      "site": "acwiki"
+    }
+  ]
+}

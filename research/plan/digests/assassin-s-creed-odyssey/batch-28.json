@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 28,
+  "of": 61,
+  "group": "chain 12 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/28.md",
+  "pages": [
+    {
+      "title": "Gluten Free",
+      "slug": "gluten-free",
+      "path": "research/cache/acwiki/text/gl/gluten-free.wiki",
+      "date": "c. 428 BCE",
+      "location": "Arkadia, Greece",
+      "source": "Kassandra",
+      "length": 3916
+    },
+    {
+      "title": "Judge, Jury, Executioner (Odyssey)",
+      "slug": "judge-jury-executioner-odyssey",
+      "path": "research/cache/acwiki/text/ju/judge-jury-executioner-odyssey.wiki",
+      "date": "c. 428 BCE",
+      "location": "Forest of Soron, Arkadia, Greece",
+      "source": "Kassandra",
+      "length": 11964
+    }
+  ]
+}

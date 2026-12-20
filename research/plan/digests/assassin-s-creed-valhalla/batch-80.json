@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 80,
+  "of": 93,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-valhalla/80.md",
+  "pages": [
+    {
+      "title": "Old Friends",
+      "slug": "old-friends",
+      "path": "research/cache/acwiki/text/ol/old-friends.wiki",
+      "date": "c. 876",
+      "location": "Snotinghamscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 17427
+    },
+    {
+      "title": "On Borrowed Time",
+      "slug": "on-borrowed-time",
+      "path": "research/cache/acwiki/text/on/on-borrowed-time.wiki",
+      "date": "c. 876",
+      "location": "Snotinghamscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 21512
+    },
+    {
+      "title": "Pilgrimage to St. Albanes",
+      "slug": "pilgrimage-to-st-albanes",
+      "path": "research/cache/acwiki/text/pi/pilgrimage-to-st-albanes.wiki",
+      "date": "c. 874",
+      "location": "Oxenefordscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 14882
+    }
+  ]
+}

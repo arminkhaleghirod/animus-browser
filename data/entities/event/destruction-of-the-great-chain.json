@@ -1,0 +1,147 @@
+{
+  "id": "destruction-of-the-great-chain",
+  "type": "event",
+  "wiki_title": "Destruction of the Great Chain",
+  "name": "Destruction of the Great Chain",
+  "aliases": [],
+  "tagline": "Ezio's breach of the harbor chain across Constantinople's Golden Horn in 1511",
+  "summary": "In 1511 the Assassin Ezio Auditore blew up the tower anchoring the Great Chain across the Golden Horn and burned the Ottoman ships that blocked it. The breach let him sail from Constantinople for Derinkuyu.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1511,
+    "end": 1511,
+    "label": "Renaissance Constantinople"
+  },
+  "facts": {
+    "start": {
+      "year": 1511,
+      "label": "1511",
+      "place": "Golden Horn"
+    },
+    "end": {
+      "year": 1511,
+      "label": "1511",
+      "place": "Golden Horn"
+    },
+    "place": "Golden Horn",
+    "outcome": "The Great Chain was destroyed and Ezio sailed safely to Derinkuyu."
+  },
+  "sections": [
+    {
+      "heading": "The blockade and the breach",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1511 the [[Janissaries]] stretched the [[Great Chain]] across the mouth of the [[Golden Horn]] in [[Constantinople]] and shut the harbor until [[Ezio Auditore da Firenze|Ezio]] was caught. The [[Assassins|Assassin]] [[Yusuf Tazim]] warned him that armed ships were waiting for his boat. Ezio was to handle the fleet, and Yusuf's men would take the docks.\n\nEzio slipped past the Janissaries on watch to one of the towers anchoring the chain and planted a [[Bombs|bomb]] in a window. A shot from his [[Hidden Gun]] set it off, and the tower fell, pulling the chain down with it. He then crossed a [[Ziplines|zipline]] to a ship in the harbor while Yusuf's Assassins killed the guards on the docks."
+    },
+    {
+      "heading": "Greek Fire on the Golden Horn",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Aboard the ship Ezio killed the crew and reached a [[Greek Fire]] spray nozzle at the bow. He used it on the fleet and on the [[Arquebusier|riflemen]] who barred his way out, and the whole waterway caught fire. He picked his way across the burning ships to his own vessel, commanded by the Assassin [[Piri Reis]], who greeted him sardonically. Ezio apologized for the delay, and the ship sailed down the Golden Horn on its route to [[Cappadocia]]."
+    },
+    {
+      "heading": "Aftermath",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Rebellion",
+        "Assassin's Creed: Revelations – Discover Your Legacy"
+      ],
+      "body": "The fire crippled the [[Ottoman Empire|Ottoman]] [[Ottoman Navy|navy]]. At [[Derinkuyu]], the headquarters of the [[Byzantine Rite of the Templar Order|Byzantine Templars]], Ezio went inside the city and met [[Dilara]], one of [[Tarik Barleti]]'s Ottoman spies. The Assassin [[Murat Bin Husn]], who is also a Janissary, feared for their lives and fled the city with his family."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "The Janissaries raise the Great Chain across the Golden Horn and blockade Constantinople.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Janissaries",
+        "Great Chain"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Ezio bombs the chain's tower, burns the blocking fleet with Greek Fire and sails for Derinkuyu with Piri Reis.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Golden Horn",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Yusuf Tazim",
+        "Piri Reis"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Fearing for their lives, the Assassin and Janissary Murat Bin Husn and his family flee the city.",
+      "media": [
+        "Assassin's Creed: Revelations – Discover Your Legacy",
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Murat Bin Husn"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Riot at the Harbor of Theodosius",
+      "kind": "successor-of",
+      "label": "preceding event"
+    },
+    {
+      "to": "Fight for the Masyaf Keys",
+      "kind": "predecessor-of",
+      "label": "following event"
+    },
+    {
+      "to": "Constantinople",
+      "kind": "occurred-at",
+      "label": "city"
+    },
+    {
+      "to": "Golden Horn",
+      "kind": "occurred-at",
+      "label": "harbor"
+    },
+    {
+      "to": "Great Chain",
+      "kind": "occurred-at",
+      "label": "chain destroyed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "major",
+      "note": "Ezio breaches the chain in the mission Setting Sail."
+    },
+    {
+      "media": "Assassin's Creed: Revelations – Discover Your Legacy",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Destruction of the Great Chain",
+      "url": "https://assassinscreed.fandom.com/wiki/Destruction_of_the_Great_Chain",
+      "site": "acwiki"
+    }
+  ]
+}

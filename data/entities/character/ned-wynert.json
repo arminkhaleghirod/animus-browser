@@ -1,0 +1,162 @@
+{
+  "id": "ned-wynert",
+  "type": "character",
+  "wiki_title": "Ned Wynert",
+  "name": "Ned Wynert",
+  "aliases": [],
+  "tagline": "American-born thief and businessman who ran a transit-theft operation in Victorian London",
+  "summary": "Ned Wynert was a transgender man from New York who built a criminal business around London's roads, rails and shipping in the 1860s. He had his base in Southwark and became a source of materials and weapon schematics for the Assassins Jacob and Evie Frye. He appears in *Assassin's Creed: Syndicate*, voiced by Ferelith Young.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1840,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "born": {
+      "year": 1840,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 1840",
+      "place": "New York City"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "American",
+    "occupations": [
+      "businessman",
+      "jewel thief",
+      "crime boss"
+    ],
+    "affiliations": [
+      {
+        "group": "British Brotherhood of Assassins",
+        "role": "ally"
+      }
+    ],
+    "voice": "Ferelith Young",
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "A New York childhood",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Ned was born in [[New York City]] as Henrietta \"Netta\" Mary Wynn and grew up in the city's polite society, which he resented. Raised as a girl, he played the respectable daughter during the day and sneaked out at night in boys' clothes. Among [[Thieves|thieves]] and petty criminals he found the freedom from convention he was after.\n\nHe took up theft himself and built a name as a jewel thief. The authorities never linked \"Netta\" to \"Ned\". When he had saved enough money, he left home and abandoned his old identity for good. [[Adam Worth]], the \"Napoleon of Crime\", then recruited him to set up a crime syndicate in the heart of the [[British Empire]]. He agreed: London was a city he had dreamed of visiting since childhood."
+    },
+    {
+      "heading": "Business in London",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In London Ned made [[Southwark]] his base and gathered a loyal crew of thieves. His business centred on the city's transport, and he robbed incoming shipments of their valuables. The [[Blighters]], a Templar-affiliated gang, interfered with his plans.\n\nIn 1868 he introduced himself to [[Jacob Frye]], [[Evie Frye]] and [[Jayadeep Mir|Henry Green]] at their train hideout, praised the locomotive and left an address in case they wanted to learn more about the city's transit. At [[Waterloo station]] the twins later agreed to hit the Blighters by hijacking their cargo.\n\nSome time after, the police arrested Ned and Jacob freed him. Ned grumbled at being rescued, and Jacob, in return, asked for help taking [[Malcolm Millner]]'s internal combustion engines. Ned supplied a second train so Jacob could stop the shipment. Learning that the engines were meant for [[Pearl Attaway]], he grew suspicious and asked Jacob how long he had known her. Jacob's promise of payment settled the matter.\n\nWith the twins' help the Blighters lost most of their hold on London, and Ned's operation ran unhindered. As the alliance deepened, he passed the Assassins valuable materials and weapon schematics."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1840,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 1840",
+      "text": "Ned is born in New York City.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "New York City"
+    },
+    {
+      "year": 1868,
+      "label": "c. 1868",
+      "text": "Ned meets Jacob and Evie Frye and Henry Green at their train hideout in London, and later agrees with the twins at Waterloo station to hijack Blighter cargo.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye",
+        "Jayadeep Mir",
+        "Waterloo station"
+      ],
+      "circa": true
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "After Ned's arrest, Jacob frees him. Ned then helps Jacob intercept Malcolm Millner's internal combustion engines, which were meant for Pearl Attaway.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Malcolm Millner",
+        "Pearl Attaway"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Jacob Frye",
+      "kind": "ally-of",
+      "note": "Jacob rescued Ned from the police and Ned supplied a train in return."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Jayadeep Mir",
+      "kind": "ally-of",
+      "label": "Assassin who met him at the train hideout"
+    },
+    {
+      "to": "Adam Worth",
+      "kind": "ally-of",
+      "label": "criminal who recruited him",
+      "note": "Worth asked him to set up a syndicate in London."
+    },
+    {
+      "to": "Blighters",
+      "kind": "enemy-of",
+      "label": "rival gang"
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "ally-of"
+    },
+    {
+      "to": "New York City",
+      "kind": "born-in"
+    },
+    {
+      "to": "Southwark",
+      "kind": "based-in"
+    },
+    {
+      "to": "London",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "supporting",
+      "note": "Thief and businessman the twins meet at the train hideout and help against the Blighters"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "A chain of side missions about Ned was planned for *Syndicate* but cut during development, according to lead writer Jeffrey Yohalem.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ned Wynert",
+      "url": "https://assassinscreed.fandom.com/wiki/Ned_Wynert",
+      "site": "acwiki"
+    }
+  ]
+}

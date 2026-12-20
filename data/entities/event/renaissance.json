@@ -1,0 +1,318 @@
+{
+  "id": "renaissance",
+  "type": "event",
+  "wiki_title": "Renaissance",
+  "name": "Renaissance",
+  "aliases": [],
+  "tagline": "European cultural revival of the 15th and 16th centuries and the era of Ezio's story",
+  "summary": "The Renaissance was an intellectual and artistic movement that revived the study of classical Greece and Rome in Europe. It began in Italy in the 15th century, and Florence and Venice were among its great centres. In the series it is the era of the Borgia conspiracies and of the Assassin Ezio Auditore da Firenze.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1400,
+    "end": 1599,
+    "label": "15th and 16th centuries"
+  },
+  "facts": {
+    "start": {
+      "year": 1400,
+      "circa": true,
+      "label": "15th century",
+      "place": "Italy"
+    },
+    "end": {
+      "year": 1600,
+      "circa": true,
+      "label": "16th century"
+    },
+    "place": "Europe"
+  },
+  "sections": [
+    {
+      "heading": "The movement",
+      "media": [
+        "Assassin's Creed: Renaissance",
+        "Assassin's Creed II"
+      ],
+      "body": "The word comes from the Italian *rinascimento* and *rinascita*, \"rebirth\", and is also used loosely for the whole era. The movement began in [[Italy]] in the 15th century, rested on the philosophy of humanism, and faded in the 16th century after spreading through western and northern [[Europe]]. It is usually treated as the bridge between the [[Middle Ages]] and the modern era. Its changes were not uniform across Europe.\n\nIt brought learning built on rediscovered classical sources, linear perspective in painting and gradual educational reform, and it reached literature, philosophy, architecture, politics, science and religion. [[Leonardo da Vinci]], [[Michelangelo]], [[Raphael]], [[Niccolò Machiavelli]] and the architect [[Filippo Brunelleschi]] are among its best-known figures. Nobles, merchants and the Church paid for the work, and city-states such as [[Florence]] and [[Venice]] became cultural centres.\n\nThe ideal of the age was the polymath, the \"Renaissance man\". Leonardo was the model: a painter and sculptor, an architect and engineer, an inventor, a musician and mathematician, an anatomist and geologist, a botanist and a writer. Michelangelo and Machiavelli also inspired the term."
+    },
+    {
+      "heading": "Why Florence",
+      "media": [
+        "Assassin's Creed: Renaissance"
+      ],
+      "body": "Why it began in Florence is argued. Some credit the [[House of Medici]], who urged their countrymen to commission works from the city's leading artists, such as Leonardo and [[Sandro Botticelli]]. Others say it was luck that so many \"Great Men\" were born in [[Tuscany]], though they may only have risen because of the cultural conditions around them. A third view points to the Byzantine Greek scholars who came to Florence before and after the [[Fall of Constantinople]] to the [[Ottoman Empire]] in 1453, and to those in the Emperor's entourage at the Council of Florence in 1438. They carried Greek and Roman learning the West had not seen, and on this account the meeting of Italian and Byzantine thinkers started the Renaissance."
+    },
+    {
+      "heading": "The Assassins and the Borgia",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Lineage"
+      ],
+      "body": "The era also saw the conspiracies of the Templar Grand Master [[Rodrigo Borgia]], who became Pope Alexander VI, and his struggle with the Florentine Assassin [[Ezio Auditore da Firenze]]. The Borgia hold on the Church brought corruption and a reign of terror to the Papal States, beneath the splendour of the age.\n\nEzio was born in 1459, the second son of the [[House of Auditore]]. ||@Assassin's Creed II: When he was seventeen the [[House of Borgia|Borgia]] had his father [[Giovanni Auditore da Firenze|Giovanni]] and his brothers [[Petruccio Auditore da Firenze|Petruccio]] and [[Federico Auditore da Firenze|Federico]] executed.|| He then learned of his Assassin lineage and was trained by his uncle [[Mario Auditore]] and by the faction leaders of the courtesans, thieves and mercenaries, who he later found were Assassins too.\n\nIn 1478 the [[House of Pazzi]], Tuscan nobles allied with the Templars, attacked the Medici at High Mass. ||@Assassin's Creed II: Ezio defeated the [[Pazzi conspiracy]] and killed all its plotters.|| After the death of [[Lorenzo de' Medici]] in 1492, his son [[Piero de' Medici|Piero]] let Florence fall to the monk [[Girolamo Savonarola]], who held the people with an [[Apple of Eden 6|Apple of Eden]] and led them to the [[Bonfire of the Vanities]]. Ezio returned in 1497 and spent a year killing the monk's lieutenants. ||@Assassin's Creed II: In May 1498 a mob tried to burn Savonarola at the stake in the [[Piazza della Signoria]], and Ezio killed him first to spare him the pain.|| The Medici then ruled Florence for another seventeen years.\n\nBy 1500 [[Rome]] was under the Papacy and so under the Borgia and the Templars. After the Borgia [[Siege of Monteriggioni|besieged]] [[Monteriggioni]], Ezio moved to Rome, founded an [[Assassin Guild]] and destroyed the [[Borgia tower]]s. The Assassins recruited [[Assassin apprentices|apprentices]] from the discontented citizens and [[Liberation of Rome|freed the city]] step by step. ||@Assassin's Creed: Brotherhood: Rodrigo Borgia died in 1503 and his son [[Cesare Borgia|Cesare]] was arrested, which ended Borgia influence in Rome.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1438,
+      "label": "1438",
+      "text": "Byzantine scholars accompany the Byzantine Emperor to the Council of Florence.",
+      "media": [
+        "Assassin's Creed: Renaissance"
+      ],
+      "place": "Florence"
+    },
+    {
+      "year": 1453,
+      "label": "1453",
+      "text": "Constantinople falls to the Ottoman Empire, and Byzantine Greek scholars flee to Florence before and after.",
+      "media": [
+        "Assassin's Creed: Renaissance"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Fall of Constantinople"
+      ]
+    },
+    {
+      "year": 1459,
+      "label": "1459",
+      "text": "Ezio Auditore da Firenze is born in Florence, the second son of the House of Auditore.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "House of Auditore"
+      ]
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Giovanni Auditore remarks that history will probably remember the new age of art and science as the Renaissance.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Giovanni Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "The Pazzi family attack the Medici at High Mass in Florence.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "House of Pazzi",
+        "Pazzi conspiracy"
+      ]
+    },
+    {
+      "year": 1492,
+      "label": "1492",
+      "text": "Lorenzo de' Medici dies, and his son Piero allows Florence to fall to Girolamo Savonarola.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Lorenzo de' Medici",
+        "Piero de' Medici",
+        "Girolamo Savonarola"
+      ]
+    },
+    {
+      "year": 1497,
+      "label": "1497",
+      "text": "Ezio returns to Florence and begins killing Savonarola's lieutenants.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Girolamo Savonarola"
+      ]
+    },
+    {
+      "year": 1498,
+      "month": 5,
+      "label": "May 1498",
+      "text": "Ezio kills Savonarola as a mob tries to burn him at the stake in the Piazza della Signoria.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Piazza della Signoria",
+        "Girolamo Savonarola"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Rodrigo Borgia dies and his son Cesare is arrested, ending Borgia influence in Rome.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Rodrigo Borgia",
+        "Cesare Borgia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Hundred Years' War",
+      "kind": "successor-of",
+      "label": "previous event",
+      "note": "The wiki timeline places the Renaissance after it."
+    },
+    {
+      "to": "Age of Enlightenment",
+      "kind": "predecessor-of",
+      "label": "next event"
+    },
+    {
+      "to": "Europe",
+      "kind": "occurred-at",
+      "label": "continent"
+    },
+    {
+      "to": "Italy",
+      "kind": "occurred-at",
+      "label": "country where it began"
+    },
+    {
+      "to": "Florence",
+      "kind": "occurred-at",
+      "label": "cultural centre"
+    },
+    {
+      "to": "Venice",
+      "kind": "occurred-at",
+      "label": "cultural centre"
+    },
+    {
+      "to": "Rome",
+      "kind": "occurred-at",
+      "label": "city under Borgia influence"
+    },
+    {
+      "to": "Assassin-Templar War",
+      "kind": "part-of",
+      "label": "conflict in the background",
+      "note": "The Borgia conspiracies and Ezio's war against them took place during it."
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "commanded-by",
+      "label": "Templar Grand Master and Pope"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "commanded-by",
+      "label": "Assassin in Italy"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Lineage",
+      "role": "major",
+      "note": "Giovanni Auditore names the age in 1476."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "major",
+      "note": "The era of Ezio's story in Italy."
+    },
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major",
+      "note": "Rome's rebirth is the backdrop of the story."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Embers",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed (Titan Comics)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Reflections",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Last Quest of Leonardo da Vinci",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Renaissance",
+      "url": "https://assassinscreed.fandom.com/wiki/Renaissance",
+      "site": "acwiki"
+    }
+  ]
+}

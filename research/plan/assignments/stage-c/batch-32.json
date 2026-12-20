@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 32,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "james-wardrop",
+      "title": "James Wardrop",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/james-wardrop.wiki",
+      "source_chars": 7816,
+      "wikipedia": null,
+      "output": "data/entities/character/james-wardrop.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Credited cast member tied to the colonial military story."
+        }
+      ]
+    },
+    {
+      "id": "yaita-wakasa",
+      "title": "Yaita Wakasa",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ya/yaita-wakasa.wiki",
+      "source_chars": 7761,
+      "wikipedia": null,
+      "output": "data/entities/character/yaita-wakasa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "supporting",
+          "note": "Sakai pirate and Shinbakufu merchant."
+        }
+      ]
+    },
+    {
+      "id": "ahmad-ibn-musa",
+      "title": "Ahmad ibn Musa",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ah/ahmad-ibn-musa.wiki",
+      "source_chars": 7705,
+      "wikipedia": null,
+      "output": "data/entities/character/ahmad-ibn-musa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Banu Musa inventor brother who upgrades Basim's tools."
+        }
+      ]
+    }
+  ]
+}

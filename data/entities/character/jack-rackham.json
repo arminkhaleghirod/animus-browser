@@ -1,0 +1,338 @@
+{
+  "id": "jack-rackham",
+  "type": "character",
+  "wiki_title": "Jack Rackham",
+  "name": "Jack Rackham",
+  "aliases": [
+    "Calico Jack",
+    "John Rackham"
+  ],
+  "tagline": "Jamaican-born pirate quartermaster and captain of the Royal Phoenix, nicknamed Calico Jack",
+  "summary": "John \"Jack\" Rackham, known as Calico Jack, was a pirate from Port Royal who worked the West Indies in the early 18th century. He sailed as Charles Vane's quartermaster and joined Edward Kenway's circle in Nassau during the last years of the Republic of Pirates. He is a supporting character in *Assassin's Creed IV: Black Flag*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1682,
+    "end": 1720,
+    "label": "Golden Age of Piracy"
+  },
+  "facts": {
+    "born": {
+      "year": 1682,
+      "month": 12,
+      "day": 21,
+      "label": "21 December 1682",
+      "place": "Port Royal"
+    },
+    "died": {
+      "year": 1720,
+      "month": 11,
+      "day": 18,
+      "label": "18 November 1720",
+      "place": "Port Royal",
+      "cause": "hanged for piracy"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Jamaican",
+    "occupations": [
+      "pirate",
+      "quartermaster",
+      "ship captain"
+    ],
+    "affiliations": [
+      {
+        "group": "Republic of Pirates"
+      },
+      {
+        "group": "Ranger",
+        "role": "quartermaster, then mutineer"
+      },
+      {
+        "group": "Royal Phoenix",
+        "role": "captain"
+      }
+    ],
+    "historical": true,
+    "voice": "O. T. Fagbenle",
+    "first_appearance": "Assassin's Creed IV: Black Flag"
+  },
+  "sections": [
+    {
+      "heading": "Port Royal and the Royal Phoenix",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Jack Rackham was born on 21 December 1682 in [[Port Royal]], [[Jamaica]], in the years when the town was at its most debauched. He drank heavily and rarely took anything seriously, and his liking for Indian and Asian prints gave him the nickname Calico Jack.\n\nHe turned to piracy and came to sail with [[Charles Vane]], an English captain and former Royal Navy privateer. Rackham was Vane's quartermaster aboard the [[Ranger]] and also commanded his own schooner, the [[Royal Phoenix]]. Over time he came to loathe Vane's temper and violence."
+    },
+    {
+      "heading": "Nassau under Woodes Rogers",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In January 1717 Vane and Rackham arrived in [[Nassau]], home of the [[Republic of Pirates]]. They met other pirates there, among them [[Edward Kenway]], [[Edward Thatch]] and [[Benjamin Hornigold]]. The two told them that the Cuban governor [[Laureano de Torres y Ayala]] held a large ransom at the fort of [[Punta Guarico]], and Kenway stormed the fort and took the gold.\n\nIn 1718 the new governor, [[Woodes Rogers]], arrived to reclaim Nassau for the Crown. He offered the pirates a pardon, which Vane and Rackham both refused, and the Royal Navy set up a [[Blockade of Nassau|blockade]]. Rackham joined Kenway and Vane in the plan to break out of it, and the *Royal Phoenix* was lost in the escape."
+    },
+    {
+      "heading": "After the escape from Nassau",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "The three captains next set out after Kenway's [[Observatory (Isu)|Observatory]]. Their route ran through a ship of the [[Royal African Company]], which they hoped would lead them to the slaver [[Princess]] and her prisoner [[Bartholomew Roberts]]. They caught the *Royal African Pearl*, but the fight wrecked Vane's ship and left it adrift, and Kenway's [[Jackdaw]] took the prize.\n\n||Rackham then mutinied. With the *Ranger*'s crew behind him he seized Vane, Kenway and the *Jackdaw*'s quartermaster [[Adéwalé]]. He said he would sell Adéwalé at a slave market, left Vane and Kenway on the unseaworthy *Ranger*, and took the *Jackdaw* as his own. His command lasted about two months. He came back to Nassau to take the King's pardon, and there [[Mary Read]], passing as James Kidd, and Adéwalé detained him. The three went to Kenway's manor on [[Great Inagua]] and gave the ship back.||"
+    },
+    {
+      "heading": "Anne Bonny and the return to piracy",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Rackham stayed in Nassau and by 1720 was involved with [[Anne Bonny]], a married woman who worked at the [[Old Avery]] tavern. Her husband learned of the affair, and Rackham could not buy him off, so the two eloped. They left Nassau together with Mary Read, by then openly using her own name, and went back to piracy.\n\n||They took a number of small fishing vessels, but within four months the Royal Navy caught them. Rackham and his crew were drunk, and Bonny, Read and one other man were left to fight. The ship was taken and all three were brought to Port Royal and sentenced to hang. Rackham was executed on 18 November 1720 and his body was put in a gibbet. Several months later Kenway, escaping from the prison, found the remains and spoke a few words over them.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1682,
+      "month": 12,
+      "day": 21,
+      "label": "21 December 1682",
+      "text": "Born in Port Royal, Jamaica.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Port Royal"
+    },
+    {
+      "year": 1717,
+      "month": 1,
+      "label": "January 1717",
+      "text": "Arrives in Nassau with Charles Vane and tells Edward Kenway and others of the Cuban ransom held at Punta Guarico.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Charles Vane",
+        "Edward Kenway",
+        "Laureano de Torres y Ayala",
+        "Punta Guarico"
+      ]
+    },
+    {
+      "year": 1718,
+      "label": "1718",
+      "text": "Refuses Woodes Rogers's pardon and takes part in the escape from the blockade of Nassau, in which the Royal Phoenix is lost.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Woodes Rogers",
+        "Blockade of Nassau",
+        "Royal Phoenix"
+      ]
+    },
+    {
+      "year": 1718,
+      "month": 11,
+      "label": "November 1718",
+      "text": "||Leads a mutiny against Vane and strands him and Kenway on the Ranger.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Charles Vane",
+        "Edward Kenway",
+        "Adéwalé",
+        "Ranger"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1719,
+      "label": "1719",
+      "text": "||Returns to Nassau after about two months as captain, takes the pardon and is detained by Mary Read and Adéwalé.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Mary Read",
+        "Adéwalé"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1720,
+      "month": 8,
+      "label": "August 1720",
+      "text": "Leaves Nassau with Anne Bonny and Mary Read and returns to piracy.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Anne Bonny",
+        "Mary Read"
+      ]
+    },
+    {
+      "year": 1720,
+      "month": 11,
+      "day": 18,
+      "label": "18 November 1720",
+      "text": "||Executed in Port Royal; his body is placed in a gibbet.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Port Royal",
+      "spoiler": "major"
+    },
+    {
+      "year": 1721,
+      "label": "1721",
+      "text": "||Kenway finds Rackham's remains in the gibbet during his escape from prison.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Port Royal",
+      "refs": [
+        "Edward Kenway"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Charles Vane",
+      "kind": "served",
+      "label": "captain",
+      "note": "Rackham was his quartermaster aboard the Ranger."
+    },
+    {
+      "to": "Charles Vane",
+      "kind": "betrayed",
+      "label": "captain",
+      "note": "Mutinied against him and left him adrift.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "betrayed",
+      "label": "fellow pirate",
+      "note": "Seized the Jackdaw from him and stranded him on the Ranger.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Adéwalé",
+      "kind": "betrayed",
+      "label": "quartermaster of the Jackdaw",
+      "note": "Threatened to sell him at a slave market.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Anne Bonny",
+      "kind": "partner-of",
+      "label": "lover",
+      "note": "Eloped with her from Nassau."
+    },
+    {
+      "to": "Mary Read",
+      "kind": "ally-of",
+      "label": "crewmate",
+      "note": "Left Nassau with her and Anne Bonny in 1720."
+    },
+    {
+      "to": "Royal Phoenix",
+      "kind": "owner-of",
+      "label": "schooner"
+    },
+    {
+      "to": "Republic of Pirates",
+      "kind": "member-of"
+    },
+    {
+      "to": "Blockade of Nassau",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Port Royal",
+      "kind": "born-in"
+    },
+    {
+      "to": "Port Royal",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Nassau",
+      "kind": "based-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "supporting",
+      "note": "First appearance; voiced by O. T. Fagbenle."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "minor",
+      "note": "Can be bought as a top-rarity crew member for 100,000 coins; unlocks the Gun Crazy ship perk."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag Resynced",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "The Black Flag database entry gives his year of death as 1721, which is wrong."
+    },
+    {
+      "kind": "history",
+      "text": "The historical Rackham is considered the designer of the Jolly Roger flag that later became the symbol of pirate life."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "Poison darts fired at Rackham's skeleton make it fall out of the gibbet and behave like a living character, stuck under the gibbet until the effect wears off."
+    },
+    {
+      "kind": "continuity",
+      "text": "Alongside El Tiburón, Rackham is one of the few people Edward gives his last rites to, in a manner like Ezio Auditore's."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jack Rackham",
+      "url": "https://assassinscreed.fandom.com/wiki/Jack_Rackham",
+      "site": "acwiki"
+    }
+  ]
+}

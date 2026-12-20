@@ -1,0 +1,587 @@
+{
+  "id": "assassin-s-creed-iii",
+  "type": "media",
+  "wiki_title": "Assassin's Creed III",
+  "name": "Assassin's Creed III",
+  "aliases": [
+    "AC3",
+    "Assassin's Creed 3"
+  ],
+  "tagline": "Fifth main game, set in Colonial America during the French and Indian War and the Revolution",
+  "summary": "Assassin's Creed III is a 2012 open-world action-adventure game from Ubisoft Montreal and a direct sequel to Assassin's Creed: Revelations. Its historical story runs in the American Northeast from 1754 to 1783 and follows two protagonists, while Desmond Miles continues the modern-day story in 2012.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": 1754,
+    "end": 2012,
+    "label": "Colonial America, with a 2012 frame"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2012,
+      "month": 10,
+      "day": 30,
+      "label": "30 October 2012 (North America, PlayStation 3 and Xbox 360)"
+    },
+    "developer": "Ubisoft Montreal",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360",
+      "Wii U",
+      "Microsoft Windows",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "Google Stadia"
+    ],
+    "setting": {
+      "start": 1754,
+      "end": 1783,
+      "places": [
+        "Boston",
+        "New York",
+        "Frontier",
+        "Philadelphia",
+        "Caribbean"
+      ]
+    },
+    "protagonists": [
+      "Ratonhnhaké:ton",
+      "Desmond Miles"
+    ],
+    "antagonists": [
+      "Charles Lee",
+      "Daniel Cross",
+      "Warren Vidic"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "substantial",
+      "playable": true,
+      "lead": "Desmond Miles",
+      "note": "Desmond's segments are expanded from earlier games into short playable missions in a Manhattan skyscraper, a stadium in São Paulo and the Abstergo facility in Rome, between sessions in the Animus."
+    },
+    "play": {
+      "style": "action-adventure",
+      "structure": "open world with two cities, a large wilderness and naval missions",
+      "hours": {
+        "story": 16,
+        "everything": 54.5
+      },
+      "standalone": "It is a direct sequel to Revelations and wraps up Desmond Miles's modern-day story from the earlier games, so the first four games are the best preparation. Black Flag continues the modern day afterwards.",
+      "known_for": [
+        "American Revolution setting",
+        "naval combat aboard the Aquila",
+        "hunting in the Frontier",
+        "the Davenport Homestead",
+        "a long prologue with a different playable character"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 3",
+          "score": "85/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Xbox 360",
+          "score": "84/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Wii U",
+          "score": "85/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PC",
+          "score": "80/100"
+        },
+        {
+          "source": "Game Informer",
+          "score": "9.5/10"
+        },
+        {
+          "source": "IGN",
+          "score": "8.5/10"
+        },
+        {
+          "source": "GameSpot",
+          "score": "8.5/10"
+        },
+        {
+          "source": "Eurogamer",
+          "score": "9/10"
+        },
+        {
+          "source": "Edge",
+          "score": "8/10"
+        },
+        {
+          "source": "Official Xbox Magazine",
+          "score": "8.5/10"
+        },
+        {
+          "source": "PC Gamer",
+          "score": "72/100"
+        },
+        {
+          "source": "1UP",
+          "score": "B-"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Remastered, PC",
+          "score": "75/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Remastered, PlayStation 4",
+          "score": "72/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Remastered, Xbox One",
+          "score": "76/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Remastered, Switch",
+          "score": "60/100"
+        }
+      ],
+      "sales": "More than 3.5 million copies in the first week; 7 million by 12 December 2012; 12 million by 7 February 2013, the best seller in the series at that point. The most pre-ordered game in Ubisoft's history.",
+      "awards": [
+        "16th D.I.C.E. Awards: Outstanding Achievement in Animation (won), with nominations for Adventure Game of the Year and Sound Design",
+        "Inside Gaming Awards 2012: Gamers' Choice (won)",
+        "Game Revolution: Game of the Year 2012",
+        "GameTrailers: Best Action-Adventure Game of 2012",
+        "Spike Video Game Awards 2012: six nominations including Game of the Year",
+        "9th British Academy Games Awards: four nominations, including Performer for Adrian Hough as Haytham Kenway"
+      ],
+      "critics": "Reviewers praised the story, the setting, the scale and especially the naval missions. Complaints were about unevenly developed mechanics, restrictive mission design and pacing, and PC Gamer scored it 72/100 for mission design and feature creep. Several reviews found Connor dull next to Haytham, Altair and Ezio.",
+      "players": "Players were split on Connor, and Haytham's long prologue drew backlash that Alex Hutchinson later said was due to its length. Haytham became a fan favorite. The launch version had many bugs, and Ubisoft issued a day-one patch and a later patch for around one hundred issues. The depiction of Native Americans drew mixed reactions.",
+      "standing": "Opinion has softened since release. Retrospectives from Game Informer in 2019, GameRant and Gamingbible argue that the game deserves more credit and that Connor deserves more respect, while the slow opening and Connor's personality remain the common complaints."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "Colonial America as a setting, the Grand Temple and its opening, and the Isu Juno as a speaking presence who guides both Connor and Desmond."
+      },
+      {
+        "kind": "introduced",
+        "text": "||@Assassin's Creed III: Desmond says he killed Lucy deliberately after the Apple showed her plan to take it to Abstergo.||"
+      },
+      {
+        "kind": "departure",
+        "text": "||@Assassin's Creed III: Haytham Kenway is the first playable Templar in the series, and he is kept secret before release.||"
+      },
+      {
+        "kind": "departure",
+        "text": "It introduces naval combat, hunting and a large wilderness, and is the first main game scored without Jesper Kyd."
+      },
+      {
+        "kind": "canon-status",
+        "text": "The Tyranny of King Washington takes place in an alternate timeline from the base game.",
+        "certainty": "non-canon"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "The colonies, 1754 to 1755",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The game covers the colonies from 1754 to 1783, through the French and Indian War and the Revolution. Its first three sequences are played as ||@Assassin's Creed III: [[Haytham Kenway]], a British Templar who turns out to be the hero's father||. In 1754 he kills a man named [[Miko]] at the Theatre Royal in London and takes a medallion that his Order believes opens a storehouse of the [[Isu]]. He is sent to the colonies to find it and recruits five men in Boston: [[Charles Lee]], [[William Johnson]], [[Thomas Hickey]], [[Benjamin Church]] and [[John Pitcairn|Jonathan Pitcairn]].\n\nAlong the way he kills a slave trader, [[Silas Thatcher]], and frees a group of [[Kanien'kehá:ka]] captives. One of them, [[Kaniehtí:io]], offers to lead him to the storehouse if he kills General [[Edward Braddock]], who enslaved her people; Haytham kills him after his retreat from [[Fort Duquesne]]. She takes him to the entrance of the [[Grand Temple]], but the medallion fails to open it. The two fall in love, and Haytham inducts Lee into the [[Templar Order]]."
+    },
+    {
+      "heading": "Connor and the Revolution",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed Rogue"
+      ],
+      "body": "The story then follows [[Ratonhnhaké:ton]], the son of [[Haytham Kenway|Haytham]] and Kaniehtí:io. In 1760, while he is a child, ||@Assassin's Creed III: Lee and his men knock him out and burn his village, and he cannot free his mother from the wreckage before she dies||. In 1769 the village elder [[Oiá:ner]] tells him his people guard the Grand Temple and gives him a [[Piece of Eden|sphere]] through which [[Juno]] warns that the village will be destroyed unless he leaves. She sends him to the Assassin [[Achilles Davenport]], whose Brotherhood collapsed years earlier (the story of *Assassin's Creed Rogue*). Achilles reluctantly trains him, suggests the name Connor, and gives him the ship [[Aquila]]. ||@Assassin's Creed III: Haytham tries to frame Connor for the Boston Massacre.||\n\nConnor kills Johnson, who tried to buy his people's land, then Pitcairn at Bunker Hill and Breed's Hill. He and Hickey, who plots to kill [[George Washington]], land in jail together; Connor is framed, sentenced to hang and freed at the gallows by Achilles and his fellow Assassins, then kills Hickey. ||@Assassin's Creed III: With Haytham he chases Church to the Caribbean, and they kill him together. Haytham then shows him that Washington ordered the attack that killed Kaniehtí:io, and a letter ordering the removal of tribes, and Connor breaks with them both. Back in his village he has to kill his childhood friend [[Kanen'tó:kon]], who had been swayed by Lee.|| Washington disgraces Lee for trying to sabotage the Battle of Monmouth, and Lee takes refuge in Fort George. ||@Assassin's Creed III: Connor, helped by the [[Gilbert du Motier, Marquis de Lafayette|Marquis de Lafayette]], infiltrates the fort and kills Haytham in a duel, then hunts Lee down and stabs him in a pub.|| On Juno's instruction he buries the medallion in the grave of Achilles's son, Connor Davenport. In a 1783 epilogue ||@Assassin's Creed III: he has ended the Colonial Templars and seen the Revolution succeed, yet feels he failed to protect his people||."
+    },
+    {
+      "heading": "Desmond's last memories",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "In 2012 [[Desmond Miles]], his father [[William Miles]], [[Shaun Hastings]] and [[Rebecca Crane]] find the Grand Temple in a cave at [[Turin, New York]] and open it with [[Apple of Eden 6|Ezio's Apple of Eden]]. The Temple starts a timer for the [[Second Disaster]], due on 21 December 2012. Desmond falls into a fugue state and relives Haytham's and then Connor's memories in Rebecca's upgraded [[Animus]], looking for the key to its inner chambers.\n\nBetween sessions he fetches power cells in Manhattan, São Paulo and [[Cairo]]. The Templar [[Daniel Cross]], sent by [[Warren Vidic]], hunts him. When William is taken to the Abstergo laboratory in [[Rome]], ||@Assassin's Creed III: Desmond kills Cross and Vidic and frees him||. He also says ||@Assassin's Creed III: he killed [[Lucy Stillman]] deliberately, after the Apple showed her plan to hand it to Abstergo||. Inside the Temple, [[Juno]] says he can save the world by activating a pedestal. [[Minerva]] warns that it will free Juno, sealed there in the [[Human-Isu War]]. ||@Assassin's Creed III: Desmond activates it anyway and dies, so that humanity has a chance to fight Juno.||"
+    },
+    {
+      "heading": "Ties to other releases",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed Rogue",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Forsaken",
+        "The Tyranny of King Washington",
+        "Benedict Arnold (DLC)",
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "In *Assassin's Creed Rogue*, [[Haytham Kenway|Haytham]] is a model for the former Assassin [[Shay Patrick Cormac]], and writer Susan Patrick said one aim was to show missing chapters of his life. *Assassin's Creed IV: Black Flag* goes back before the colonial story, to Haytham's father [[Edward Kenway]], and carries on the modern day. ||@Assassin's Creed III: A closing voiceover tells the player that collecting pivot points means they have joined the cloud.|| The cut ending monologue, in which ||@Assassin's Creed III: Connor concedes Haytham was right about the Founding Fathers||, is printed in the novel *Assassin's Creed: Forsaken*.\n\nSet in an alternate timeline where Washington takes an Apple of Eden and calls himself king, *The Tyranny of King Washington* expands the story. The *Benedict Arnold* missions, exclusive to PlayStation 3 and PC at launch, follow the general who later defected to the British. *Assassin's Creed III: Liberation* came out for the PlayStation Vita alongside the main game."
+    },
+    {
+      "heading": "Making and releasing the game",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Work began in January 2010 under creative director [[Alex Hutchinson]], with [[Corey May]] writing, on a new engine, [[Anvil (game engine)|AnvilNext]]. Haytham's part was kept from the press, so advertising showed only Connor. Trailers with mostly British victims drew accusations of anti-British bias.\n\nUbisoft consulted Teiowí:sonte Thomas Deer. He had a planned scalping mechanic and a cutscene of ceremonial masks removed. [[Akwiratékha Martin]] helped [[Noah Watts]] learn Kanien'kéha. [[Lorne Balfe]] scored it, the first main game without [[Jesper Kyd]].\n\nA Season Pass covered *The Tyranny of King Washington*, [[The Hidden Secrets Pack]] and [[The Battle Hardened Pack]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1754,
+      "label": "1754 to 1755",
+      "text": "Haytham Kenway kills Miko in London, takes the medallion, sails to the colonies, recruits his five allies and kills Braddock.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Haytham Kenway",
+        "Kaniehtí:io",
+        "Edward Braddock"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1760,
+      "label": "1760",
+      "text": "Kaniehtí:io dies when Ratonhnhaké:ton's village is burned.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Ratonhnhaké:ton",
+        "Kaniehtí:io"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1769,
+      "label": "1769",
+      "text": "Oiá:ner gives Ratonhnhaké:ton the sphere, Juno speaks to him, and he goes to Achilles Davenport to be trained.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Oiá:ner",
+        "Juno",
+        "Achilles Davenport"
+      ]
+    },
+    {
+      "year": 1783,
+      "label": "1783",
+      "text": "Connor's epilogue: he burns the Templar portraits at the Davenport Manor and watches the last British Regulars leave New York.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "New York",
+      "spoiler": "major"
+    },
+    {
+      "year": 2012,
+      "label": "21 December 2012",
+      "text": "Date of the Second Disaster, predicted by the timer the Grand Temple starts. Desmond Miles activates the pedestal and dies before it.",
+      "month": 12,
+      "day": 21,
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Second Disaster"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2010,
+      "label": "January 2010",
+      "text": "Production begins at Ubisoft Montreal after the release of Assassin's Creed II.",
+      "month": 1,
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "5 March 2012",
+      "text": "Ubisoft unveils Assassin's Creed III with a cinematic trailer.",
+      "month": 3,
+      "day": 5,
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "3 October 2012",
+      "text": "Ubisoft announces the Season Pass and The Tyranny of King Washington.",
+      "month": 10,
+      "day": 3,
+      "media": [
+        "The Tyranny of King Washington"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "30 October 2012",
+      "text": "Release on PlayStation 3 and Xbox 360 in North America, a day later in Europe and Australia.",
+      "month": 10,
+      "day": 30,
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "18 November 2012",
+      "text": "Wii U release in North America, 30 November in PAL regions.",
+      "month": 11,
+      "day": 18,
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "20 November 2012",
+      "text": "Windows release in North America, 22 November in Australia and 23 November in Europe.",
+      "month": 11,
+      "day": 20,
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "December 2012",
+      "text": "The Hidden Secrets Pack reaches Season Pass holders on 4 December and everyone on 11 December; Wii U players get it on 17 January 2013.",
+      "month": 12,
+      "media": [
+        "The Hidden Secrets Pack"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "12 December 2012",
+      "text": "Ubisoft announces 7 million copies sold.",
+      "month": 12,
+      "day": 12,
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 2013,
+      "label": "8 January 2013",
+      "text": "The Battle Hardened Pack, with three multiplayer characters and three maps, reaches PlayStation 3 and Xbox 360.",
+      "month": 1,
+      "day": 8,
+      "media": [
+        "The Battle Hardened Pack"
+      ]
+    },
+    {
+      "year": 2013,
+      "label": "7 February 2013",
+      "text": "Ubisoft announces 12 million copies sold.",
+      "month": 2,
+      "day": 7,
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 2013,
+      "label": "February to April 2013",
+      "text": "The Tyranny of King Washington is released in three parts: The Infamy (19 February, some listings say 20 February), The Betrayal (19 or 20 March) and The Redemption (23 April).",
+      "month": 2,
+      "media": [
+        "The Tyranny of King Washington"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 2013,
+      "label": "29 October 2013",
+      "text": "Assassin's Creed IV: Black Flag, announced on 28 February 2013, continues the modern-day story and is a prequel to the colonial one.",
+      "month": 10,
+      "day": 29,
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2019,
+      "label": "29 March 2019",
+      "text": "Assassin's Creed III Remastered releases on Windows, PlayStation 4 and Xbox One with all single-player DLC and no multiplayer; the Switch version follows on 21 May.",
+      "month": 3,
+      "day": 29,
+      "media": [
+        "Assassin's Creed III Remastered"
+      ]
+    },
+    {
+      "year": 2022,
+      "label": "1 October 2022",
+      "text": "Multiplayer servers shut down, after a first announced date of 1 September.",
+      "month": 10,
+      "day": 1,
+      "media": [
+        "Assassin's Creed III"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Revelations",
+      "kind": "successor-of",
+      "label": "previous game",
+      "note": "A direct sequel that begins with Desmond's party opening the Grand Temple using Ezio's Apple."
+    },
+    {
+      "to": "Assassin's Creed IV: Black Flag",
+      "kind": "predecessor-of",
+      "label": "direct sequel",
+      "note": "Continues the modern-day story and is a prequel to the colonial story, about Haytham's father Edward."
+    },
+    {
+      "to": "Assassin's Creed Rogue",
+      "kind": "related-to",
+      "label": "prequel",
+      "note": "Shows the fall of Achilles's Brotherhood and Shay Cormac, and fills missing chapters of Haytham's life."
+    },
+    {
+      "to": "Assassin's Creed III: Liberation",
+      "kind": "related-to",
+      "label": "companion game",
+      "note": "PlayStation Vita spin-off released alongside the main game."
+    },
+    {
+      "to": "The Tyranny of King Washington",
+      "kind": "related-to",
+      "label": "story expansion",
+      "note": "Three-part alternate-timeline campaign in which Washington takes an Apple of Eden."
+    },
+    {
+      "to": "Benedict Arnold (DLC)",
+      "kind": "related-to",
+      "label": "launch DLC",
+      "note": "Four missions exclusive to PlayStation 3 and PC at launch."
+    },
+    {
+      "to": "The Hidden Secrets Pack",
+      "kind": "related-to",
+      "label": "DLC",
+      "note": "Bundles the missions and costumes that were pre-order bonuses."
+    },
+    {
+      "to": "The Battle Hardened Pack",
+      "kind": "related-to",
+      "label": "multiplayer DLC",
+      "note": "Three characters and three maps."
+    },
+    {
+      "to": "Assassin's Creed III Remastered",
+      "kind": "related-to",
+      "label": "remaster",
+      "note": "2019 remaster with all single-player DLC and no multiplayer."
+    },
+    {
+      "to": "Assassin's Creed: Forsaken",
+      "kind": "related-to",
+      "label": "novel",
+      "note": "Prints the cut ending monologue.",
+      "spoiler": "minor"
+    },
+    {
+      "to": "Boston",
+      "kind": "occurred-at"
+    },
+    {
+      "to": "New York",
+      "kind": "occurred-at"
+    },
+    {
+      "to": "Frontier",
+      "kind": "occurred-at",
+      "note": "About a third of the story takes place in this wilderness."
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "When the series was planned as a trilogy, the ending had Desmond and Lucy take down Abstergo and then leave Earth on a spaceship. Lucy's name was taken from the fossil hominid Lucy. Patrice Desilets and Alex Hutchinson changed the plan after Assassin's Creed II succeeded.",
+      "kind": "development"
+    },
+    {
+      "text": "Ubisoft says Rockstar's Red Dead Redemption, released mid-development, included animal hunting and a giant frontier that were already planned for this game. Writer Matt Turner called the overlap a convergence of minds.",
+      "kind": "development"
+    },
+    {
+      "text": "Alex Hutchinson said a female protagonist was avoided because the American Revolution setting was a poor match.",
+      "kind": "development"
+    },
+    {
+      "text": "The Mohawk community gave Ubisoft the name Ratonhnhaké:ton, and Ubisoft has not trademarked it.",
+      "kind": "development"
+    },
+    {
+      "text": "The Mohawk people depicted in the game did not scalp, according to cultural consultant Teiowí:sonte Thomas Deer, so the mechanic was removed.",
+      "kind": "history"
+    },
+    {
+      "text": "Scriptwriter Matt Turner said the Benedict Arnold missions were among the most historically accurate, with some lines taken from the court proceedings after the West Point affair.",
+      "kind": "history"
+    },
+    {
+      "text": "The Limited Edition was withheld from the UK and Europe over perceived anti-British sentiment in its content.",
+      "kind": "reception"
+    },
+    {
+      "text": "||@Assassin's Creed III: In the cut ending monologue, printed in Assassin's Creed: Forsaken, Connor admits Haytham was right about the Founding Fathers.||",
+      "kind": "continuity"
+    },
+    {
+      "text": "Danny Wallace voices Shaun Hastings and wrote for the game; he is among the nominated scriptwriters.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed III (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed_III",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed III (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin%27s_Creed_III",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Assassin's Creed games: how long to beat (GameRant, citing HowLongToBeat)",
+      "url": "https://gamerant.com/assassins-creed-games-how-long-beat-hltb-list/",
+      "site": "press"
+    },
+    {
+      "title": "In defense of Assassin's Creed III and its remaster (Game Informer)",
+      "url": "https://gameinformer.com/opinion/2019/03/29/in-defense-of-assassins-creed-iii-and-its-remaster",
+      "site": "press"
+    },
+    {
+      "title": "Assassin's Creed 3 deserves more respect (Gamingbible)",
+      "url": "https://www.gamingbible.com/news/platform/assassins-creed-3-deserves-more-respect-600361-20240313",
+      "site": "press"
+    }
+  ]
+}

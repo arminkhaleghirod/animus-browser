@@ -1,0 +1,83 @@
+{
+  "id": "the-great-garrison",
+  "type": "location",
+  "wiki_title": "The Great Garrison",
+  "name": "The Great Garrison",
+  "aliases": [],
+  "tagline": "Turkic Army fortress and prison in Sharqiyah, Baghdad",
+  "summary": "The Great Garrison was a fort in Sharqiyah, a suburb of Karkh in Baghdad. In the 9th century the Turkic Army had its headquarters there, and the Abbasid Caliphate held people in its cells for speaking out or rebelling.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad, 860s"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Sharqiyah"
+  },
+  "sections": [
+    {
+      "heading": "Fortress of the Turkic Army",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The Great Garrison was a [[fort]] in [[Sharqiyah]], a suburb of [[Karkh]] in [[Baghdad]]. In the 9th century the [[Turkic Army]] had its headquarters there, and the fort doubled as a prison for those who spoke against or rebelled against the [[Abbasid Caliphate]]. It was also the personal seat of [[Wasif al-Turki]], a Turkic general known as Al-Mardikhwar and ||a member of the [[Order of the Ancients]]||.\n\nIn the 860s the [[Assassins|Hidden One]] [[Basim Ibn Ishaq]] and the [[Zanj Rebellion|Zanj rebel]] leader [[Ali ibn Muhammad]] followed Ali's second-in-command, [[Beshi]], to the fort, where he and a few other rebels were held captive. Basim got inside and freed the rebels, then rejoined Ali, who found Beshi deeper in the stronghold. ||Wasif executed Beshi|| and locked himself in his office.\n\nBasim reached the office by way of the second level and ||assassinated Wasif||, then unlocked the room for the rebels. To keep the Hidden Ones' involvement secret, ||Ali made it appear that he had killed Wasif himself||. He led the rebels in a full assault out of the fort, with Basim close behind."
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Basim Ibn Ishaq and Ali ibn Muhammad infiltrate the garrison to find Beshi and other captured Zanj rebels. Basim frees the rebels, ||Wasif al-Turki executes Beshi||, and ||Basim kills Wasif in his office||.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Ali ibn Muhammad",
+        "Beshi",
+        "Wasif al-Turki"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sharqiyah",
+      "kind": "located-in",
+      "label": "suburb"
+    },
+    {
+      "to": "Turkic Army",
+      "kind": "owned-by",
+      "label": "headquartering army",
+      "note": "The fort was the army's headquarters in the 9th century."
+    },
+    {
+      "to": "Wasif al-Turki",
+      "kind": "owned-by",
+      "label": "general",
+      "note": "It was his personal seat of power."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "Basim and Ali ibn Muhammad infiltrate it to free the captured Zanj rebels."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "The Great Garrison",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Great_Garrison",
+      "site": "acwiki"
+    }
+  ]
+}

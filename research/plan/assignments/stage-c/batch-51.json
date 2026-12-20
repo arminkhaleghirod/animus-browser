@@ -1,0 +1,64 @@
+{
+  "assignment": "stage-c",
+  "batch": 51,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "rauf",
+      "title": "Rauf",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ra/rauf.wiki",
+      "source_chars": 4558,
+      "wikipedia": null,
+      "output": "data/entities/character/rauf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Masyaf combat instructor who greets Altaïr after Solomon's Temple"
+        }
+      ]
+    },
+    {
+      "id": "pietro-rossi",
+      "title": "Pietro Rossi",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pi/pietro-rossi.wiki",
+      "source_chars": 4552,
+      "wikipedia": null,
+      "output": "data/entities/character/pietro-rossi.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Actor and Lucrezia's lover who holds the Castel Sant'Angelo key."
+        }
+      ]
+    },
+    {
+      "id": "sef-ibn-la-ahad",
+      "title": "Sef Ibn-La'Ahad",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/se/sef-ibn-la-ahad.wiki",
+      "source_chars": 4503,
+      "wikipedia": null,
+      "output": "data/entities/character/sef-ibn-la-ahad.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Altaïr's son whose memory stays with Maria"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Altaïr's murdered son; a key 1228 memory"
+        }
+      ]
+    }
+  ]
+}

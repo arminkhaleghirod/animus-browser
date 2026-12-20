@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 22,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/22.md",
+  "pages": [
+    {
+      "title": "A Sword-Shower in Anecastre",
+      "slug": "a-sword-shower-in-anecastre",
+      "path": "research/cache/acwiki/text/a-/a-sword-shower-in-anecastre.wiki",
+      "date": "c. 875",
+      "location": "Anecastre, Lincolnscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 21782
+    },
+    {
+      "title": "Reporting on Lincolnscire",
+      "slug": "reporting-on-lincolnscire",
+      "path": "research/cache/acwiki/text/re/reporting-on-lincolnscire.wiki",
+      "date": "c. 875",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 9170
+    },
+    {
+      "title": "An Uncommon Proposition",
+      "slug": "an-uncommon-proposition",
+      "path": "research/cache/acwiki/text/an/an-uncommon-proposition.wiki",
+      "date": "c. 875",
+      "location": "Essex, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 25820
+    }
+  ]
+}

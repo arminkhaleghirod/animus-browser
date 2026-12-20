@@ -1,0 +1,272 @@
+{
+  "id": "william-of-montferrat",
+  "type": "character",
+  "wiki_title": "William of Montferrat",
+  "name": "William of Montferrat",
+  "aliases": [
+    "Guglielmo V Aleramici",
+    "William the Old",
+    "William V"
+  ],
+  "tagline": "Marquess of Montferrat and Templar who governed Acre as regent after its capture in 1191",
+  "summary": "William of Montferrat was the seventh Marquess of Montferrat, a Crusader in the army of Richard I of England and a member of the Knights Templar. After the fall of Acre in 1191 Richard made him regent of the city, where he ruled by strict discipline and hoarded supplies for what he called a New World.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1115,
+    "end": 1191,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "born": {
+      "year": 1115,
+      "label": "1115",
+      "place": "March of Montferrat"
+    },
+    "died": {
+      "year": 1191,
+      "month": 8,
+      "label": "August 1191",
+      "place": "Acre",
+      "cause": "stabbed with a Hidden Blade",
+      "killer": "Altaïr Ibn-La'Ahad"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Italian",
+    "historical": true,
+    "occupations": [
+      "Marquess of Montferrat",
+      "Crusader",
+      "regent of Acre"
+    ],
+    "affiliations": [
+      {
+        "group": "Knights Templar"
+      },
+      {
+        "group": "Crusaders"
+      }
+    ],
+    "voice": "Harry Standjofski",
+    "first_appearance": "Assassin's Creed"
+  },
+  "sections": [
+    {
+      "heading": "A Templar in the Crusader host",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "William was the seventh Marquess of Montferrat and a Crusader serving King [[Richard I of England|Richard I]]. At some point he joined the [[Knights Templar]] and took part in [[Robert de Sablé]]'s scheme to wrest the Holy Land from Christians and [[Saracens]] alike by gaining an [[Apple of Eden 2|Apple of Eden]]. His part was to drill recruits for the Templars. These were slaves seized by [[Talal]], brainwashed by [[Garnier de Naplouse]] and equipped by [[Tamir]], and the plan was funded by [[Abu'l Nuqoud]], who took the money from the citizens of Damascus.\n\nAfter the fall of [[Acre]], Richard appointed William regent of the city. The Assassin [[Rafiq]] [[Jabal]] read this as a way to hold William hostage and keep his son [[Conrad of Montferrat|Conrad]], a rival of Richard's vassal [[Guy of Lusignan]] for the crown of [[Kingdom of Jerusalem|Jerusalem]], from rebelling. William had little respect for Conrad and distrusted the king, and took his anger at Richard's rebukes out on his soldiers."
+    },
+    {
+      "heading": "The Ayyadieh prisoners",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "On 20 August 1191 William authorised the massacre at Ayyadieh, the execution of 3,000 Saracen prisoners whom Richard had meant to trade for Christians held by [[Saladin]]. He thought it would frighten the enemy. Richard denounced him publicly and predicted, correctly, that it would harden Saracen resolve."
+    },
+    {
+      "heading": "Under investigation",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Rebellion",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "The [[Assassins]] of [[Masyaf]] learned of his place in the Templar plot, and [[Al Mualim]] sent [[Altaïr Ibn-La'Ahad]] to Acre. Altaïr found that William was withholding food and money from the citizens, and learned how far apart Richard and his regent had grown.\n\n*Assassin's Creed: Rebellion* adds that William learned of the investigation and laid a trap for Altaïr. Assassins sent by Al Mualim foiled it: ||@Assassin's Creed: Rebellion: they killed his bodyguard [[Isembart]] and cleared the Templar and Crusader patrols in Acre||, and William withdrew to the [[Acre Citadel]], believing himself safe.\n\nAltaïr watched Richard and William argue over the executions. William complained that the king had judged him too quickly and distrusted him, and Richard answered that regency of Acre was an honour. Back in the keep William drove his soldiers to harder training at the cost of rest and food, and had two negligent men's throats cut as a warning. *The Secret Crusade* says the two had been caught with prostitutes and drinking on duty."
+    },
+    {
+      "heading": "The Acre Citadel",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed",
+      "body": "Altaïr slipped into the fortress behind him and picked off the archers along the walls. When the soldiers left, he dropped on William with his [[Hidden Blade]] as the regent sorted his papers.\n\nAltaïr said he knew William meant to kill Richard and give Acre to Conrad. William denied it with scorn: Acre belonged to neither of them but to its people. He said he was preparing them for a New World, and that the supplies he held back were stockpiled to be rationed in lean times. Altaïr called his deeds cruel, and William's last words accused Altaïr of damning the cities he thought he was freeing. Afterward Al Mualim told Altaïr that William and his brothers had been preparing to conquer the Holy Land for the Templars."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1115,
+      "label": "1115",
+      "text": "Born in the March of Montferrat.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "March of Montferrat"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Appointed regent of Acre by Richard I after the city's fall, partly to hold him hostage against his son Conrad.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Acre",
+      "refs": [
+        "Richard I of England",
+        "Conrad of Montferrat"
+      ]
+    },
+    {
+      "year": 1191,
+      "month": 8,
+      "day": 20,
+      "label": "20 August 1191",
+      "text": "Authorises the execution of 3,000 Saracen prisoners at Ayyadieh, for which Richard denounces him.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Acre"
+    },
+    {
+      "year": 1191,
+      "month": 8,
+      "label": "August 1191",
+      "text": "Killed by Altaïr in the Acre Citadel.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Acre Citadel",
+      "refs": [
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Knights Templar",
+      "kind": "member-of",
+      "label": "Knights Templar"
+    },
+    {
+      "to": "Richard I of England",
+      "kind": "commanded-by",
+      "label": "king",
+      "note": "Appointed him regent of Acre, though the two distrusted each other."
+    },
+    {
+      "to": "Conrad of Montferrat",
+      "kind": "parent-of",
+      "label": "son",
+      "note": "William held little respect for him."
+    },
+    {
+      "to": "Acre",
+      "kind": "ruled",
+      "label": "regent",
+      "note": "Governed the city for Richard after its fall."
+    },
+    {
+      "to": "Robert de Sablé",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "Joined his plot to seize the Holy Land."
+    },
+    {
+      "to": "Talal",
+      "kind": "ally-of",
+      "label": "fellow conspirator",
+      "note": "Kidnapped the slaves William was given to train."
+    },
+    {
+      "to": "Garnier de Naplouse",
+      "kind": "ally-of",
+      "label": "fellow conspirator",
+      "note": "Brainwashed the slaves William was given to train."
+    },
+    {
+      "to": "Tamir",
+      "kind": "ally-of",
+      "label": "fellow conspirator",
+      "note": "Supplied the weapons for William's troops."
+    },
+    {
+      "to": "Abu'l Nuqoud",
+      "kind": "ally-of",
+      "label": "fellow conspirator",
+      "note": "Financed the plot with money stolen in Damascus."
+    },
+    {
+      "to": "Isembart",
+      "kind": "served-by",
+      "label": "bodyguard"
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "Levantine Assassins"
+    },
+    {
+      "to": "Al Mualim",
+      "kind": "enemy-of",
+      "label": "Mentor who ordered his death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Acre",
+      "kind": "died-in",
+      "label": "Acre",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "Regent of Acre and the fifth of Altaïr's nine targets."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "supporting",
+      "note": "Named William de Montferrat and wrongly described as French."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting",
+      "note": "Appears in The Eagle's Shadow storyline."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "Altaïr's target was chosen because Conrad of Montferrat, King of Jerusalem, was killed by Assassins in Acre in 1192. Producer Jade Raymond said Conrad was first planned for the game, but research showed he died in a different year than 1191, so William, who was in Acre in 1191, replaced him. Historically William was an old man during the Third Crusade, called William the Old to tell him from his other son, William Longsword."
+    },
+    {
+      "kind": "history",
+      "text": "In the argument with Richard, the king blames William for executing the Saracen prisoners. Historically Richard himself ordered the massacre."
+    },
+    {
+      "kind": "continuity",
+      "text": "In the mobile version of *Assassin's Creed*, William is Altaïr's second target. ||Altaïr kills him in the air as he rides with his lancers, then takes his galloping horse to escape.||",
+      "certainty": "non-canon"
+    },
+    {
+      "kind": "continuity",
+      "text": "*The Secret Crusade* calls him William de Montferrat and implies he is French, and it names Conrad as his brother instead of his son."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "||In the fight with Al Mualim, the apparition of William he conjures sometimes shouts for his men to lure Altaïr toward archers.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "William of Montferrat",
+      "url": "https://assassinscreed.fandom.com/wiki/William_of_Montferrat",
+      "site": "acwiki"
+    }
+  ]
+}

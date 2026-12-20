@@ -1,0 +1,122 @@
+{
+  "id": "tensho-iga-war",
+  "type": "event",
+  "wiki_title": "Tenshō Iga War",
+  "name": "Tenshō Iga War",
+  "aliases": [],
+  "tagline": "Oda Nobunaga's two invasions of Iga, 1579 to 1581",
+  "summary": "The Tenshō Iga War was the pair of invasions of Iga province that Oda Nobunaga launched during the Sengoku period. The second, in 1581, all but destroyed the province and left the shinobi Fujibayashi Naoe among its survivors.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1579,
+    "end": 1581,
+    "label": "Sengoku period Japan"
+  },
+  "facts": {
+    "start": {
+      "year": 1579,
+      "month": 10,
+      "day": 6,
+      "label": "6 October 1579",
+      "place": "Iga"
+    },
+    "end": {
+      "year": 1581,
+      "label": "1581",
+      "place": "Iga"
+    },
+    "place": "Iga",
+    "outcome": "Nobunaga's second invasion razed settlements across Iga and all but destroyed the province.",
+    "part_of": "Sengoku period"
+  },
+  "sections": [
+    {
+      "heading": "The first invasion",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "The war was two invasions of [[Iga]] by [[Oda Nobunaga]] during the [[Sengoku period]]. The first began on 6 October 1579 as a badly run campaign under Nobunaga's second son, [[Oda Nobukatsu|Nobukatsu]]. Shinobi of the autonomous [[Iga ikki]] set an ambush for his army and routed it."
+    },
+    {
+      "heading": "Nobunaga takes command",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Nobunaga was angry that his son had left the job unfinished, and the Igans, encouraged by their win, had gathered allies, which made the problem worse. He decided to break the resistance and took command of the army himself. He returned on 30 September 1581 with his new retainer [[Yasuke]], burned settlements throughout the province and all but wiped out Iga.\n\nOne of the shinobi who survived was [[Fujibayashi Naoe]]. She later allied with Yasuke against the [[Shinbakufu]], an enemy they shared."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1579,
+      "month": 10,
+      "day": 6,
+      "label": "6 October 1579",
+      "text": "Oda Nobukatsu's army invades Iga and is routed in an ambush by shinobi of the Iga ikki.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Iga",
+      "refs": [
+        "Oda Nobukatsu",
+        "Iga ikki"
+      ]
+    },
+    {
+      "year": 1581,
+      "month": 9,
+      "day": 30,
+      "label": "30 September 1581",
+      "text": "Oda Nobunaga returns to Iga in person with Yasuke, razes settlements and all but destroys the province.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Iga",
+      "refs": [
+        "Oda Nobunaga",
+        "Yasuke"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sengoku period",
+      "kind": "part-of",
+      "label": "era"
+    },
+    {
+      "to": "Iga",
+      "kind": "occurred-at",
+      "label": "province invaded"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "Shadows episode, the first mention of the war."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "major",
+      "note": "Nobunaga's invasions of Iga drive Naoe's story."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The war was first mentioned in the *Echoes of History* podcast during promotion for *Assassin's Creed: Shadows*, before it appeared in the game's official trailer.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tenshō Iga War",
+      "url": "https://assassinscreed.fandom.com/wiki/Tenshō_Iga_War",
+      "site": "acwiki"
+    }
+  ]
+}

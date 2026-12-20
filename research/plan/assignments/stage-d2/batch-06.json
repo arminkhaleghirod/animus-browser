@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d2",
+  "batch": 6,
+  "of": 6,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-fate-of-atlantis",
+      "title": "The Fate of Atlantis",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-fate-of-atlantis.wiki",
+      "source_chars": 3660,
+      "wikipedia": null,
+      "output": "data/entities/media/the-fate-of-atlantis.json",
+      "appears_in": []
+    }
+  ]
+}

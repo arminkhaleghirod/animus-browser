@@ -1,0 +1,216 @@
+{
+  "id": "women-s-march-on-versailles",
+  "type": "event",
+  "wiki_title": "Women's March on Versailles",
+  "name": "Women's March on Versailles",
+  "aliases": [
+    "The October March",
+    "The October Days",
+    "The March on Versailles"
+  ],
+  "tagline": "Bread protest of 5 October 1789 that took the French royal family from Versailles to Paris",
+  "summary": "On 5 October 1789 more than 700 women gathered at Les Halles in Paris over the shortage and price of bread. They looted the Hôtel de Ville for weapons, marched on the Palace of Versailles and brought Louis XVI back to Paris. In the Assassin's Creed story both Templars and Assassins sent people into the crowd.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1789,
+    "end": 1789,
+    "label": "French Revolution"
+  },
+  "facts": {
+    "start": {
+      "year": 1789,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 1789",
+      "place": "Paris"
+    },
+    "place": "Paris",
+    "outcome": "Louis XVI, the royal family and the National Assembly were forced to move to Paris.",
+    "part_of": "French Revolution"
+  },
+  "sections": [
+    {
+      "heading": "Bread and taxes",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Project Widow"
+      ],
+      "body": "Food shortages, bread above all, drove much of the unrest of the [[French Revolution]]. In the late 18th century [[France]] had about 26 million people, 22 million of them farmers who could barely feed their families, and the French would not take up the potato as English and other European diets had. A run of bad harvests in the decade before the Revolution sent desperate farmers into the cities. Drought in the summer of 1788 pushed the price of grain up, and by 1789 a single loaf cost more than half a day's pay for a common worker.\n\nTaxes added to the anger. The clergy and the nobility paid none, so the burden fell on beggars, bakers, cloth merchants and estate owners. Failed overseas campaigns drove France further into debt and taxes rose, while [[Louis XVI of France|Louis XVI]] and Queen [[Marie Antoinette]] kept spending freely. After the [[Storming of the Bastille]] and the [[Great Fear]] the clergy and aristocracy lost their privileges and feudalism was abolished, but the working class saw little real change."
+    },
+    {
+      "heading": "The march from Paris",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "On 5 October women from marketplaces across Paris, [[Les Halles]] above all, gathered to protest and resolved to take their grievances to the King. The crowd converged on the [[Hôtel de Ville]] and ransacked it, taking 1,700 muskets and 4 cannons. Workers from the Saint-Marcel and Saint-Antoine districts joined it, as did many National Guards of the [[Gilbert du Motier, Marquis de Lafayette|Marquis de Lafayette]], who sympathized with the women.\n\nThe [[Templars]] infiltrated the march to push the crowd toward violence against the royal family. The [[French Assassins|Assassins]] sent a team that included the newly recruited [[Arno Dorian]], with orders to keep the march peaceful and to protect [[Théroigne de Méricourt]], one of its most passionate speakers. They escorted Théroigne and an ally to the city gates, then dealt with obstructive guard captains and sabotaged their cannons so that the march could continue. Hours later the protesters reached the [[Palace of Versailles]] and won an audience with the King."
+    },
+    {
+      "heading": "Confrontation at Versailles",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed III"
+      ],
+      "body": "A delegation of six women set out their demands to Louis XVI, who promised to open his food stores. Some protesters then returned to Paris, but most stayed at Versailles, doubting the promise and expecting the Queen to talk him out of it.\n\nAfter an anxious night the crowd's anger returned and it tried to break into the palace. At about six o'clock it found an unguarded gate and poured through, looking for the Queen's chambers. Royal guardsmen who got in the way were badly beaten, and some were beheaded, their heads raised on pikes. When the chaos eased, the Royal Troops and the National Guard negotiated. Lafayette persuaded the King and the Queen to address the crowd, and to their surprise both were received warmly, the Queen after a slight delay. The King then agreed, with reluctance, to accept the new constitution and return to Paris.\n\nThe royal family was escorted to Paris the same day and installed in the [[Tuileries Palace]], where their reduced power made them effectively prisoners. Soon after, the [[National Assembly]] followed. With the King no longer removed from the capital's upheaval, the revolutionaries pressed for further reforms. ||@Assassin's Creed III: Lafayette, popular at first, found that the people rejected his support for a constitutional monarchy, and he had to flee France.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1788,
+      "label": "Summer 1788",
+      "text": "Droughts send the price of grain soaring.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "France",
+      "refs": [
+        "France"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 1789",
+      "text": "More than 700 women gather at Les Halles over the lack and price of bread, then ransack the Hôtel de Ville for 1,700 muskets and 4 cannons.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Les Halles",
+        "Hôtel de Ville"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 1789",
+      "text": "Arno Dorian and a team of Assassins escort Théroigne de Méricourt to the city gates and sabotage the guards' cannons while Templars try to turn the march violent.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Arno Dorian",
+        "Théroigne de Méricourt",
+        "Templars"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 1789",
+      "text": "The marchers reach the Palace of Versailles and are received by Louis XVI, who agrees to open the royal food stores.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Palace of Versailles",
+      "refs": [
+        "Palace of Versailles",
+        "Louis XVI of France"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 10,
+      "label": "October 1789",
+      "text": "The crowd breaks into the palace through an unguarded gate at about six o'clock, and royal guardsmen in its path are beaten, some decapitated. Lafayette persuades the King and Queen to address the crowd, and the King agrees to return to Paris.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Palace of Versailles",
+      "refs": [
+        "Gilbert du Motier, Marquis de Lafayette",
+        "Marie Antoinette"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 10,
+      "label": "October 1789",
+      "text": "The royal family is escorted to Paris and installed in the Tuileries Palace, and the National Assembly follows soon after.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Tuileries Palace",
+      "refs": [
+        "Tuileries Palace",
+        "National Assembly"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "French Revolution",
+      "kind": "part-of",
+      "label": "French Revolution"
+    },
+    {
+      "to": "Storming of the Bastille",
+      "kind": "successor-of",
+      "label": "Storming of the Bastille"
+    },
+    {
+      "to": "10 August",
+      "kind": "predecessor-of",
+      "label": "10 August"
+    },
+    {
+      "to": "Paris",
+      "kind": "occurred-at",
+      "label": "Where the march began"
+    },
+    {
+      "to": "Versailles",
+      "kind": "occurred-at",
+      "label": "Where the march ended"
+    },
+    {
+      "to": "Palace of Versailles",
+      "kind": "occurred-at",
+      "label": "The palace the crowd entered"
+    },
+    {
+      "to": "Les Halles",
+      "kind": "occurred-at",
+      "label": "Where the women gathered"
+    },
+    {
+      "to": "Hôtel de Ville",
+      "kind": "occurred-at",
+      "label": "Where the crowd took weapons"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "major",
+      "note": "Arno and a team of Assassins join the march to keep it peaceful and protect Théroigne de Méricourt."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned",
+      "note": "Lafayette's later flight from France."
+    },
+    {
+      "media": "Project Widow",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Women's March on Versailles",
+      "url": "https://assassinscreed.fandom.com/wiki/Women%27s_March_on_Versailles",
+      "site": "acwiki"
+    },
+    {
+      "title": "The March on Versailles - Wild Women, Worried Royals and Heads on Sticks",
+      "url": "http://assassinscreed.ubi.com/en-GB/news/news_detail.aspx?c=tcm:154-172014-16&ct=tcm:148-76770-32",
+      "site": "ubisoft"
+    }
+  ]
+}

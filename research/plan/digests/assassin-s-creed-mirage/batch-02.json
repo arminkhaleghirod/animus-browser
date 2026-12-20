@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-mirage",
+  "title": "Assassin's Creed: Mirage",
+  "batch": 2,
+  "of": 13,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-mirage/02.md",
+  "pages": [
+    {
+      "title": "A New Beginning",
+      "slug": "a-new-beginning",
+      "path": "research/cache/acwiki/text/a-/a-new-beginning.wiki",
+      "date": "February 862",
+      "location": "Alamut",
+      "source": "Basim ibn Ishaq",
+      "length": 38156
+    },
+    {
+      "title": "Taking Flight",
+      "slug": "taking-flight",
+      "path": "research/cache/acwiki/text/ta/taking-flight.wiki",
+      "date": "862",
+      "location": "Alamut",
+      "source": "Basim Ibn Ishaq",
+      "length": 14386
+    },
+    {
+      "title": "Baghdad Bound",
+      "slug": "baghdad-bound",
+      "path": "research/cache/acwiki/text/ba/baghdad-bound.wiki",
+      "date": "860s",
+      "location": "Outskirts of Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 5000
+    }
+  ]
+}

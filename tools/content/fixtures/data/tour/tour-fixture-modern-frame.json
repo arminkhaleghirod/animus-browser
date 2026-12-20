@@ -1,0 +1,32 @@
+{
+  "id": "tour-fixture-modern-frame",
+  "title": "Present-day frame",
+  "media": "Fixture's Creed",
+  "kind": "modern",
+  "period_label": "2012",
+  "years": {
+    "start": 2012,
+    "end": 2013
+  },
+  "released": "2009-11-17",
+  "protagonists": [],
+  "synopsis": "An invented modern chapter.",
+  "sections": [
+    {
+      "title": "Frame",
+      "date_label": "2012",
+      "year": 2012,
+      "places": [],
+      "featured": [],
+      "brief": "A courier wakes.",
+      "body": "A courier wakes in a lab."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

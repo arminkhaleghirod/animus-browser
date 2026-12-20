@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 101,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "port-au-prince",
+      "title": "Port-au-Prince",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/po/port-au-prince.wiki",
+      "source_chars": 4626,
+      "wikipedia": null,
+      "output": "data/entities/location/port-au-prince.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Haitian city hit by the 1751 earthquake."
+        }
+      ]
+    },
+    {
+      "id": "rhodes",
+      "title": "Rhodes",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/rh/rhodes.wiki",
+      "source_chars": 4614,
+      "wikipedia": null,
+      "output": "data/entities/location/rhodes.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Apprentice-posting city in the Mediterranean campaign"
+        }
+      ]
+    },
+    {
+      "id": "souk-al-silaah",
+      "title": "Souk Al-Silaah",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/so/souk-al-silaah.wiki",
+      "source_chars": 4496,
+      "wikipedia": null,
+      "output": "data/entities/location/souk-al-silaah.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Damascus arms market Tamir controls"
+        }
+      ]
+    },
+    {
+      "id": "the-farm",
+      "title": "The Farm",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-farm.wiki",
+      "source_chars": 4441,
+      "wikipedia": null,
+      "output": "data/entities/location/the-farm.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Desmond's childhood community in his recollection"
+        }
+      ]
+    }
+  ]
+}

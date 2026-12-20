@@ -1,0 +1,360 @@
+{
+  "id": "house-of-pazzi",
+  "type": "faction",
+  "wiki_title": "House of Pazzi",
+  "name": "House of Pazzi",
+  "aliases": [
+    "Pazzi",
+    "Pazzi family"
+  ],
+  "tagline": "Florentine banking family allied with the Templars against the Medici",
+  "summary": "The House of Pazzi was a family of Tuscan nobles who owned banks across Florence in the 15th century. They were rivals of the Medici and allies of the Templars. They are known for the Pazzi conspiracy of 1478, a plot to murder the Medici rulers of the city.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1476,
+    "end": 1478,
+    "label": "Renaissance Florence"
+  },
+  "facts": {
+    "kind": "family",
+    "headquarters": "Florence",
+    "leaders": [
+      {
+        "who": "Jacopo de' Pazzi"
+      }
+    ],
+    "creed": "Seize control of Florence from the Medici, with Templar backing."
+  },
+  "sections": [
+    {
+      "heading": "A banking house in Florence",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "The Pazzi were Tuscan nobles who owned banks across [[Florence]] in the 15th century, with their seat at the Palazzo Pazzi. [[Jacopo de' Pazzi]] headed the house, and [[Francesco de' Pazzi]] and [[Vieri de' Pazzi]], the youngest of the family, were among its members. They had less power than the [[House of Medici]] and sided with the [[Templars]]. With [[Rodrigo Borgia]], Grand Master of the Templar Order, they planned to take the city by killing the Medici's two leading figures, [[Lorenzo de' Medici|Lorenzo]] and [[Giuliano de' Medici|Giuliano]]."
+    },
+    {
+      "heading": "The Auditore stand in the way",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "In 1476 [[Giovanni Auditore da Firenze]], an Assassin and a close friend of Lorenzo, learned that the Pazzi were part of a plot against the Medici and had Francesco jailed. The conspiracy had already reached the Medici government. ||The Gonfaloniere of Justice, [[Uberto Alberti]], was secretly a Templar. He freed Francesco and had Giovanni and his sons [[Federico Auditore da Firenze]] and [[Petruccio Auditore da Firenze]] executed for treason, which drove the [[House of Auditore]] out of Florence. With Giovanni gone, nothing stood between the Pazzi and the city.||"
+    },
+    {
+      "heading": "Revenge in Tuscany and Florence",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "Giovanni's surviving son [[Ezio Auditore da Firenze]] went after them. On 14 April 1478 he joined his uncle [[Mario Auditore]] and Mario's mercenaries in an attack on [[San Gimignano]], where he overheard a meeting between the Pazzi and Borgia. ||He killed Vieri there.||\n\nBack in Florence, Ezio spied on a Templar meeting in the catacombs under [[Basilica di Santa Maria Novella]]. Borgia told the conspirators, among them Jacopo, Francesco, [[Stefano da Bagnone]], [[Bernardo Baroncelli]], [[Francesco Salviati]] and [[Antonio Maffei]], that Pope [[Sixtus IV]] would give them spiritual and military support. The next day they struck in front of the Duomo. ||Francesco and Bernardo stabbed Giuliano to death, and Stefano and Antonio wounded Lorenzo, who escaped when Ezio intervened.|| Lorenzo swore that Francesco would die and his family be erased. Francesco took the [[Palazzo della Signoria]], and ||Ezio chased him over the rooftops and killed him||. ||Jacopo arrived with citizens behind him to find Francesco's naked body hanging from the roof, and fled on horseback.||\n\nThe conspirators scattered to San Gimignano and the Tuscan countryside, and ||Ezio hunted down every one of them||. Jacopo went to plead with Borgia in an [[Antico Teatro Romano|ancient Roman theatre]]. ||Borgia wounded him mortally and used him as bait. Ezio fought his way out of the trap and ended Jacopo's suffering, and the Pazzi family with it. San Gimignano passed to the Medici.||"
+    },
+    {
+      "heading": "What was left of the family",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "||@Assassin's Creed II: Lorenzo kept his promise. He stripped the Pazzi of everything, had their names wiped from the tombstones and imprisoned them, even relatives who had played no part in the plot.|| ||@Assassin's Creed: Brotherhood: When Ezio faced Lucrezia Borgia at the Castel Sant'Angelo, she added that the women of the family were forbidden to marry and the family tombs were dismantled.|| The family lost most of its political power and standing.\n\nIn the present day the Templars look back on the Borgia and the Pazzi as a bad chapter in the Order's history. Both families, they judge, wanted power and wealth for themselves more than the Order's goal of world domination."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Giovanni Auditore learns of the Pazzi role in the plot against the Medici and has Francesco de' Pazzi jailed.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Giovanni Auditore da Firenze",
+        "Francesco de' Pazzi"
+      ]
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Uberto Alberti frees Francesco and has Giovanni, Federico and Petruccio Auditore executed for treason.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Uberto Alberti",
+        "Giovanni Auditore da Firenze"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1478,
+      "month": 4,
+      "day": 14,
+      "label": "14 April 1478",
+      "text": "Ezio joins Mario Auditore's mercenaries at San Gimignano, hears the Pazzi meet Rodrigo Borgia and kills Vieri de' Pazzi.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "San Gimignano",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Vieri de' Pazzi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1478,
+      "month": 4,
+      "label": "April 1478",
+      "text": "Ezio spies on the Templar meeting under Santa Maria Novella where the Medici murders are planned.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Basilica di Santa Maria Novella",
+      "refs": [
+        "Rodrigo Borgia",
+        "Jacopo de' Pazzi"
+      ]
+    },
+    {
+      "year": 1478,
+      "month": 4,
+      "day": 26,
+      "label": "26 April 1478",
+      "text": "The conspirators attack the Medici brothers at the Duomo. Giuliano is killed, Lorenzo escapes, and Ezio kills Francesco de' Pazzi after a chase across the roofs of Florence.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Pazzi conspiracy",
+        "Francesco de' Pazzi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Jacopo de' Pazzi, mortally wounded by Rodrigo Borgia, is finished by Ezio in an ancient Roman theatre.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "San Gimignano",
+      "refs": [
+        "Jacopo de' Pazzi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1485,
+      "label": "1485",
+      "text": "Looking back, Rodrigo Borgia remarks that one young Assassin reduced the Pazzi family to rubble.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Rodrigo Borgia"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "September to October 2012",
+      "text": "Desmond Miles relives Ezio's genetic memories in the Animus and sees the Pazzi conspiracy unfold.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Desmond Miles"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Jacopo de' Pazzi",
+      "kind": "commanded-by",
+      "label": "head of the house"
+    },
+    {
+      "to": "Francesco de' Pazzi",
+      "kind": "relative-of",
+      "label": "family member",
+      "note": "Banker and conspirator who led the attack on the Medici."
+    },
+    {
+      "to": "Vieri de' Pazzi",
+      "kind": "relative-of",
+      "label": "family member",
+      "note": "The youngest of the Pazzi, killed at San Gimignano.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "House of Medici",
+      "kind": "rival-of",
+      "label": "Florentine rulers",
+      "note": "The Pazzi were less powerful and tried to seize the city from them."
+    },
+    {
+      "to": "Templars",
+      "kind": "ally-of",
+      "label": "Templar Order",
+      "note": "The Pazzi sided with the Order."
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "ally-of",
+      "label": "Templar Grand Master",
+      "note": "Planned the conspiracy with them and led the Santa Maria Novella meeting."
+    },
+    {
+      "to": "Sixtus IV",
+      "kind": "ally-of",
+      "label": "pope",
+      "note": "Borgia told the conspirators that the pope would give spiritual and military support."
+    },
+    {
+      "to": "Uberto Alberti",
+      "kind": "ally-of",
+      "label": "Templar in the Medici government",
+      "note": "Freed Francesco from jail.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Stefano da Bagnone",
+      "kind": "ally-of",
+      "label": "fellow conspirator"
+    },
+    {
+      "to": "Bernardo Baroncelli",
+      "kind": "ally-of",
+      "label": "fellow conspirator"
+    },
+    {
+      "to": "Francesco Salviati",
+      "kind": "ally-of",
+      "label": "fellow conspirator"
+    },
+    {
+      "to": "Antonio Maffei",
+      "kind": "ally-of",
+      "label": "fellow conspirator"
+    },
+    {
+      "to": "Giovanni Auditore da Firenze",
+      "kind": "enemy-of",
+      "label": "Assassin who exposed the plot",
+      "note": "Had Francesco jailed in 1476."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "killed-by",
+      "label": "destroyer of the house",
+      "note": "Killed Vieri, Francesco and Jacopo and ended the family's power.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Pazzi conspiracy",
+      "kind": "participated-in",
+      "label": "attempted coup of 1478"
+    },
+    {
+      "to": "Florence",
+      "kind": "based-in",
+      "label": "seat of the family",
+      "note": "Their palazzo stood in Florence."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "antagonist",
+      "note": "Conspire against the Medici and are destroyed by Ezio."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "minor",
+      "note": "Lucrezia Borgia describes Lorenzo de' Medici's reprisals against the family."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned",
+      "note": "The Templars of the present day judge the Borgia and the Pazzi a poor chapter in their history."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned",
+      "note": "The house insignia is shown."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In Italian, pazzi is the masculine plural of pazzo, meaning crazy or fool. The word is older than the family name.",
+      "kind": "history"
+    },
+    {
+      "text": "The first Christian soldier over the walls of Jerusalem in the First Crusade was Pazzino Pazzi, an ancestor of the 15th-century family.",
+      "kind": "history"
+    },
+    {
+      "text": "After Piero de' Medici was overthrown, the Pazzi returned to Florence and backed Girolamo Savonarola's rule. They were banished again when the Medici came back after the friar's execution.",
+      "kind": "history"
+    },
+    {
+      "text": "The Pazzi owned the Villa di Maiano, the probable inspiration for the Villa Auditore.",
+      "kind": "history"
+    },
+    {
+      "text": "Assassin's Creed: Renaissance gives the Pazzi emblem as two dolphins on a blue field, as in real history. Assassin's Creed II shows two dolphins on red.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Pazzi guards were the only guards patrolling Florence until Sequence 4 of Assassin's Creed II. Medici guards do not appear between 1476 and 1478 although the Medici held power.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Francesco de' Pazzi is the only non-Assassin to perform a Leap of Faith in Assassin's Creed II, and his freerunning makes him hard to catch.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "An unnamed cousin of Francesco is a contract target in Venice. He may refer to Renato de' Pazzi, a real conspirator executed with Jacopo and Francesco.",
+      "kind": "history",
+      "certainty": "inferred"
+    },
+    {
+      "text": "Vieri, Jacopo, Francesco and their supporters all wear grey with white stripes, which looks like the family's chosen colours.",
+      "kind": "continuity",
+      "certainty": "inferred"
+    },
+    {
+      "text": "In Assassin's Creed: Revelations Ezio sings a song about the deaths of Vieri and Francesco while posing as a minstrel.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "House of Pazzi",
+      "url": "https://assassinscreed.fandom.com/wiki/House_of_Pazzi",
+      "site": "acwiki"
+    },
+    {
+      "title": "Italian Brotherhood of Assassins",
+      "url": "https://assassinscreed.fandom.com/wiki/Italian_Brotherhood_of_Assassins",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 25,
+  "of": 61,
+  "group": "chain 9 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/25.md",
+  "pages": [
+    {
+      "title": "Stairway to Olympos",
+      "slug": "stairway-to-olympos",
+      "path": "research/cache/acwiki/text/st/stairway-to-olympos.wiki",
+      "date": "c. 422 BCE",
+      "location": "Cave of the Forgotten Isle, Isle of Thisvi, Greece",
+      "source": "Kassandra",
+      "length": 7182
+    },
+    {
+      "title": "Romancing the Stone Garden",
+      "slug": "romancing-the-stone-garden",
+      "path": "research/cache/acwiki/text/ro/romancing-the-stone-garden.wiki",
+      "date": "c. 422 BCE",
+      "location": "Lesbos, Greece",
+      "source": "Kassandra",
+      "length": 6555
+    },
+    {
+      "title": "Love's Long Shadow",
+      "slug": "love-s-long-shadow",
+      "path": "research/cache/acwiki/text/lo/love-s-long-shadow.wiki",
+      "date": "c. 422 BCE",
+      "location": "Lesbos, Greece",
+      "source": "Kassandra",
+      "length": 6969
+    },
+    {
+      "title": "A Slithery Plea",
+      "slug": "a-slithery-plea",
+      "path": "research/cache/acwiki/text/a-/a-slithery-plea.wiki",
+      "date": "c. 422 BCE",
+      "location": "Lesbos, Greece",
+      "source": "Kassandra",
+      "length": 2642
+    },
+    {
+      "title": "Hard to Artemis",
+      "slug": "hard-to-artemis",
+      "path": "research/cache/acwiki/text/ha/hard-to-artemis.wiki",
+      "date": "c. 422 BCE",
+      "location": "Lesbos, GreeceChios, Greece",
+      "source": "Kassandra",
+      "length": 4424
+    },
+    {
+      "title": "Heavy is the Spear",
+      "slug": "heavy-is-the-spear",
+      "path": "research/cache/acwiki/text/he/heavy-is-the-spear.wiki",
+      "date": "c. 422 BCE",
+      "location": "Ancient Pearl, Lesbos, Greece",
+      "source": "Kassandra",
+      "length": 4475
+    }
+  ]
+}

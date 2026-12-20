@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 35,
+  "of": 93,
+  "group": "chain 3 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/35.md",
+  "pages": [
+    {
+      "title": "The Vault of the Ancients",
+      "slug": "the-vault-of-the-ancients",
+      "path": "research/cache/acwiki/text/th/the-vault-of-the-ancients.wiki",
+      "date": "",
+      "location": "Old City, Gullnámar, Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 23410
+    },
+    {
+      "title": "The Masters",
+      "slug": "the-masters",
+      "path": "research/cache/acwiki/text/th/the-masters.wiki",
+      "date": "",
+      "location": "Vangrinn, Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 19997
+    },
+    {
+      "title": "Forging Bonds",
+      "slug": "forging-bonds",
+      "path": "research/cache/acwiki/text/fo/forging-bonds.wiki",
+      "date": "",
+      "location": "Vangrinn, Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 11398
+    }
+  ]
+}

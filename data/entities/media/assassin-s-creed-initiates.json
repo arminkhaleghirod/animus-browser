@@ -1,0 +1,325 @@
+{
+  "id": "assassin-s-creed-initiates",
+  "type": "media",
+  "wiki_title": "Assassin's Creed: Initiates",
+  "name": "Assassin's Creed: Initiates",
+  "aliases": [
+    "Initiates",
+    "AC Initiates"
+  ],
+  "tagline": "Ubisoft's companion website with story files, a world map and a historical database",
+  "summary": "*Assassin's Creed: Initiates* was a Ubisoft website opened on 1 September 2012. It held news, forums, a timeline, a historical database and a modern-day story told in files pinned to a world map, beginning with the capture of Desmond Miles. It later added player statistics from *Assassin's Creed: Unity* and has since been retired.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 2012,
+    "end": 2015,
+    "label": "Companion website"
+  },
+  "facts": {
+    "kind": "other",
+    "released": {
+      "year": 2012,
+      "month": 9,
+      "day": 1,
+      "label": "1 September 2012"
+    },
+    "developer": "Ubisoft Entertainment",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "Web browser"
+    ],
+    "setting": {
+      "start": 2012,
+      "end": 2014,
+      "places": [
+        "New York",
+        "Rome"
+      ]
+    },
+    "protagonists": [
+      "Desmond Miles"
+    ],
+    "series_role": "transmedia",
+    "modern_day": {
+      "extent": "substantial",
+      "playable": false,
+      "lead": "Desmond Miles",
+      "note": "The Desmond Files follow Desmond Miles from his capture on 1 September 2012, and Surveillance follows the Assassins after 21 December 2012. The player reads files and does not control anyone."
+    },
+    "play": {
+      "style": "other",
+      "structure": "website with an explorable world map",
+      "standalone": "It was a companion site with no gameplay, and its original content is only partly archived.",
+      "known_for": [
+        "The Desmond Files",
+        "explorable world map",
+        "Database of historical entries",
+        "daily data recovery passcodes",
+        "Assassin styles from Unity statistics"
+      ]
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "The Desmond Files told Desmond Miles's first months after his capture, from 1 September to 21 December 2012, with new transcripts and documents."
+      },
+      {
+        "kind": "retcon",
+        "text": "||The 9 October 2012 update changed the meaning of the William M. emails copied from Brotherhood: the sender writing to Lucy Stillman was Warren Vidic.||",
+        "spoiler": "major"
+      },
+      {
+        "kind": "introduced",
+        "text": "Surveillance followed the Assassins from May 2013, after 21 December 2012, with Gavin Banks as the new leader."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "A companion site for the series",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "*Assassin's Creed: Initiates* was a website run by [[Ubisoft]], announced as the place for everything *Assassin's Creed*. The domain was filed on 21 August 2012 and the site opened on 1 September 2012 in a beta of its first version. Registration was required, and the interface came in English, French, German, Italian and Spanish.\n\nThe site carried news, forums and a link to the [[Ubiworkshop]] store. Its main feature was an explorable map of places, events, people, objects and messages from the modern-day story, with a timeline of the series' history added on 5 October 2012. Players could also track their progress in every game, redeem codes from merchandise for exclusive in-game items and unlock extra content by acting on the site. Those features later moved to the [[Ubisoft Connect|Ubisoft Club]] program."
+    },
+    {
+      "heading": "Desmond's files and the William M. emails",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed"
+      ],
+      "body": "[[The Desmond Files]] were the site's story: images, video clips, transcripts and documents that followed [[Desmond Miles]] after his capture by [[Abstergo Industries]] on 1 September 2012, from a kidnapping in New York to the [[Animus Project laboratory|Abstergo campus]] in [[Rome]]. Each file was pinned to a place on the world map and stamped with a UTC time. The map first showed six events somewhere in the [[Atlantic Ocean]] on 7 September, and zooming in returned only the message \"Map data not yet available\".\n\nTwo emails reused text from *[[Assassin's Creed: Brotherhood]]*: \"Concerns\" (26 September) to [[Lucy Stillman]] and \"Status\" (27 September) to [[Shaun Hastings]], both signed by [[William Miles|William M.]]. Asked about the repeat, *Brotherhood* writer [[Jeffrey Yohalem]] said on a podcast that the two William M.s were not necessarily the same person. ||@Assassin's Creed: Initiates: The update for 9 October settled it: the William M. writing to Lucy was Dr. [[Warren Vidic]].||\n\nTwo Desmond files were changed. The image of his flight to Rome went through three versions. The first showed his face uncovered at 18:44. Version two added a blindfold, Abstergo logos on his captors' uniforms, and a time of 16:44, and version three kept those changes but restored an evening time. The first version also showed Desmond with a courier bag and his *Brotherhood* outfit, although the scene falls around the time of *[[Assassin's Creed]]*, and the revisions hid both. The \"Animus Explained\" clip was cut to remove Desmond arguing with Vidic over whether genetic memory is the same as animal instinct, an exchange that differs from the one in *Assassin's Creed*."
+    },
+    {
+      "heading": "Outage, data recovery and Surveillance",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed III"
+      ],
+      "body": "||@Assassin's Creed III: The in-story solar flare of 21 December 2012 disrupted global communications and crashed the site.|| From 3 January 2013 users worked through [[Data Recovery Progress]], a daily question or passcode meant to restore the site's link to the Database Network Archives. The first answer was \"Initiates\", and the second was the crash date, 2012.12.21.\n\nThe site then moved to an alpha stage that ran through 31 December 2013. Its first phase was closed: users needed an activation key, answered one question a day to help restore communications, and signed a non-disclosure agreement. The alpha opened to everyone in October 2013 and the agreement was lifted.\n\n[[Surveillance]] continued the files after 21 December 2012. It tracked the [[Assassins]] and [[Templars]], and it opened in May 2013 with a message from Shaun Hastings to [[Gavin Banks]]."
+    },
+    {
+      "heading": "The Database, the dossiers and the Abstergo files",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "The reference side of the site had three parts. Dossiers held eighteen profiles of historical figures, modern Assassins and objects, including [[Altaïr Ibn-La'Ahad]], [[Ezio Auditore da Firenze]], [[Edward Thatch|Blackbeard]], [[Adéwalé]], [[Desmond Miles]] and Gavin Banks. Lineages gathered memories from eight individuals, from Altaïr (1165 to 1257) to [[Eseosa]], who was born in 1757. The [[Database]] itself ran to roughly 190 entries, starting in 33 CE and split into five periods: the Middle Ages, the Renaissance, the Golden Age of Piracy, the American Revolution and Modern Times. The timeline began in 75,010 BCE.\n\nUsers also unlocked Abstergo material: emails from [[James Morse]], Lucy Stillman and Warren Vidic, an employee passport for Abstergo Entertainment taken from *[[Assassin's Creed IV: Black Flag]]*, and an Animus project memo from the Vatican City lab dated January 2008. The seven Rosenburg Letters, from 14 August 1952 to 18 December 1984, are addressed by the Abstergo employee [[Clinton B. Rosenburg]] to \"Mr. Director\". They follow his work on DNA, from a 1952 letter about a triple-helix model of DNA to a final complaint that his laboratory had become an assembly line shipping genomes to Vidic."
+    },
+    {
+      "heading": "Relaunch, Unity and shutdown",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The site was closed on 26 June 2014 for maintenance with no end date and redesigned. It reopened on 11 November 2014 and was still reported broken on 13 November, a month marked by launch problems with *[[Assassin's Creed: Unity]]*. A patch added mobile access and let players browse the site from a console during play. Connectivity problems with *Unity* were fixed before it returned to normal use.\n\nBy then, logged-in players could see their *Unity* statistics sorted into nine \"Assassin styles\": Generalist, Brawler, Daredevil, Prowler, Trickster, Rioter, Infiltrator, Tormentor and Handler. The styles were drawn from how often a player fought, used the environment to kill or escape, avoided detection by blending, or relied on tools such as smoke bombs and the [[Phantom Blade]]. An update on 5 December added connectivity with *[[Assassin's Creed: Rogue]]*. On 24 December the site closed again for holiday maintenance. It stayed offline into February 2015, the closure was extended, and the platform was retired on 4 December."
+    }
+  ],
+  "moments": [
+    {
+      "year": 2012,
+      "month": 8,
+      "day": 21,
+      "label": "21 August 2012",
+      "text": "The domain name acinitiates was filed."
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 1,
+      "label": "1 September 2012",
+      "text": "The site launched in a beta of its first version. The Desmond Files began with the capture of Desmond Miles in New York.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 7,
+      "label": "7 September 2012",
+      "text": "The site's map showed six events in the Atlantic Ocean, with no map data available on zooming in."
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 26,
+      "label": "26 September 2012",
+      "text": "The email \"Concerns\", signed William M., reached Lucy Stillman.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 27,
+      "label": "27 September 2012",
+      "text": "The email \"Status\", signed William M., reached Shaun Hastings.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 2012",
+      "text": "A timeline section charting the series' historic events was added."
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "day": 9,
+      "label": "9 October 2012",
+      "text": "||An update showed that the William M. writing to Lucy Stillman was Warren Vidic.||",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Initiates"
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "day": 21,
+      "label": "21 December 2012",
+      "text": "||@Assassin's Creed III: The in-story solar flare disrupted global communications and crashed the site.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 2013,
+      "month": 1,
+      "day": 3,
+      "label": "3 January 2013",
+      "text": "Data Recovery Progress began: users entered a daily passcode to restore the site's synchronization with the Database Network Archives."
+    },
+    {
+      "year": 2013,
+      "month": 1,
+      "label": "January 2013",
+      "text": "The site moved to a closed alpha, limited to users with an activation key and bound by a non-disclosure agreement. It ran until 31 December."
+    },
+    {
+      "year": 2013,
+      "month": 5,
+      "label": "May 2013",
+      "text": "Surveillance opened with a message from Shaun Hastings to Gavin Banks."
+    },
+    {
+      "year": 2013,
+      "month": 10,
+      "label": "October 2013",
+      "text": "The alpha opened to all users and the non-disclosure agreement was lifted."
+    },
+    {
+      "year": 2014,
+      "month": 6,
+      "day": 26,
+      "label": "26 June 2014",
+      "text": "The site closed for maintenance for an indefinite period."
+    },
+    {
+      "year": 2014,
+      "month": 11,
+      "day": 11,
+      "label": "11 November 2014",
+      "text": "The redesigned site reopened. On 13 November it was still reportedly broken.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 12,
+      "day": 5,
+      "label": "5 December 2014",
+      "text": "An update added connectivity with Assassin's Creed: Rogue.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 12,
+      "day": 24,
+      "label": "24 December 2014",
+      "text": "The site closed for a continued state of maintenance over the holiday period."
+    },
+    {
+      "year": 2015,
+      "month": 2,
+      "label": "February 2015",
+      "text": "The site was still offline for maintenance."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Brotherhood",
+      "kind": "related-to",
+      "label": "source of the William M. emails",
+      "note": "Two emails on the site reused the text of messages from this game."
+    },
+    {
+      "to": "Assassin's Creed",
+      "kind": "related-to",
+      "label": "story reference",
+      "note": "The Desmond Files began with the capture that opens this game's modern-day story."
+    },
+    {
+      "to": "Assassin's Creed: Unity",
+      "kind": "related-to",
+      "label": "companion for Unity",
+      "note": "Players viewed their Unity statistics on the site and received an Assassin style."
+    },
+    {
+      "to": "Assassin's Creed: Rogue",
+      "kind": "related-to",
+      "label": "connected game",
+      "note": "An update on 5 December 2014 added connectivity with this game."
+    },
+    {
+      "to": "Assassin's Creed IV: Black Flag",
+      "kind": "related-to",
+      "label": "source of the employee passport",
+      "note": "The site's Abstergo files include the employee passport from this game."
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "The name The Desmond Files probably refers to the fantasy-mystery novel series The Dresden Files by Jim Butcher.",
+      "kind": "development"
+    },
+    {
+      "text": "The first version of the Desmond transfer image showed him in his Brotherhood outfit with a courier bag, although the event happens around the time of Assassin's Creed.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed: Initiates (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Initiates",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Desmond Files (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Desmond_Files",
+      "site": "acwiki"
+    },
+    {
+      "title": "Surveillance (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Surveillance",
+      "site": "acwiki"
+    },
+    {
+      "title": "Data Recovery Progress (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Data_Recovery_Progress",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,1355 @@
+{
+  "id": "thread-the-apple-of-altair",
+  "type": "thread",
+  "name": "The Apple of Altaïr",
+  "aliases": [
+    "Apple of Eden 2",
+    "The Apple that Altaïr kept",
+    "The artifact from Masyaf"
+  ],
+  "tagline": "The Apple of Eden taken from beneath Solomon's Temple in 1191, followed through every hand it passed",
+  "summary": "In 1191 Al Mualim sent three Assassins into the vault under Solomon's Temple to take a Templar treasure, an Isu Apple of Eden. The thread follows that Apple from Bayek's hiding place in Alexandria to Masyaf, through Altaïr's long life with it and Ezio's search for his library, and on to the queens, leaders and Templars who held it in later centuries.",
+  "canon": "mixed",
+  "tier": "A",
+  "era": {
+    "start": -49,
+    "end": 2012,
+    "label": "From Ptolemaic Egypt to the modern day"
+  },
+  "facts": {
+    "kind": "artifact",
+    "premise": "One Apple of Eden passes from the Templars to Al Mualim and Altaïr, rests in a sealed library, and resurfaces in later centuries.",
+    "span": {
+      "start": -49,
+      "end": 2012
+    }
+  },
+  "sections": [
+    {
+      "heading": "Overview",
+      "body": "The Apple that [[Malik Al-Sayf]] lifted from the [[Ark of the Covenant]] in July 1191 already had a long past. ||@Assassin's Creed: Origins: [[Bayek]] hid it under the [[Library of Alexandria]] in 46 BCE.|| A note in *Assassin's Creed: Mirage* has [[Rayhan]] of the Alamut Hidden Ones hearing around 862 a rumour of a powerful artifact in Jerusalem, where the Apple was later found inside the Ark beneath [[Solomon's Temple]]. A year before it surfaced, *Assassin's Creed: Altaïr's Chronicles* has [[Al Mualim]] sending [[Altaïr Ibn-La'Ahad]] after a different Piece of Eden, the Chalice.\n\n*Assassin's Creed* tells the theft and its fallout. Altaïr bungled the raid on the vault, Malik brought the Apple home to [[Masyaf]], and the Templars under [[Robert de Sablé]] followed. Al Mualim then kept it by him while Altaïr killed nine men from a list. The targets drop hints along the way: [[Garnier de Naplouse]] had once used the Apple, [[Sibrand]] lost his faith over it. ||@Assassin's Creed: Al Mualim had joined the Templar search himself and wanted the Apple for his own peace by mind control. Altaïr killed him in the Masyaf garden, and the Apple then showed Altaïr and Malik a map of the world's other Pieces of Eden.||\n\nThe years in between come mostly from smaller releases. *Assassin's Creed: Revelations* shows [[Abbas Sofian]] snatching the Apple the same day and nearly dying of it. In *Assassin's Creed: Bloodlines* Altaïr carries it to Cyprus, uses it once on a mob in Limassol, and hears [[Maria Thorpe]] warn him he walks a thin line. The [[Altaïr Ibn-La'Ahad's Codex|Codex]] pages in *Assassin's Creed II* record what he drew from it: a metal formula he destroyed, a new Hidden Blade, and the worry of Maria and Malik. The novel *Assassin's Creed: The Secret Crusade* fills in the long middle, from Mongolia to exile at Alamut. According to the official guide to *Assassin's Creed: Revelations*, the Apple led him there to the Isu temple holding the Memory Seals.\n\n||@Assassin's Creed: Revelations: In 1228 Abbas demanded the Apple, Altaïr turned it on [[Swami]], and Maria died in the struggle. Altaïr killed Abbas in 1247 with a gun built from the Apple's knowledge, and in August 1257 he sealed himself and the Apple inside his library beneath Masyaf and died there.|| [[Ezio Auditore da Firenze]], drawn by his father's letter, opened that library in 1512. ||@Assassin's Creed: Revelations: He chose to leave the Apple where it lay, and it carried a message from [[Jupiter]] to his descendant [[Desmond Miles]].||\n\nAfterwards the Apple's trail runs through the Glyphs of *Assassin's Creed II*. [[Elizabeth I of England]] held it, and *Assassin's Creed: Project Legacy* adds [[John Dee]]'s painting of her with it. A database entry cut from *Assassin's Creed III* claims Templars sent an envoy to fetch it from Masyaf late in her century, which clashes with the Glyphs' earlier date. [[Mahatma Gandhi]] owned it next, ||@Assassin's Creed II: and the Templars killed him for it in 1948||. Their labs trained [[William Greer]] with it for the 1963 plot against [[John F. Kennedy]], ||@Assassin's Creed: Bloodstone: though Greer was secretly an Assassin extremist||.\n\nThe modern end loops back to the first game. ||@Assassin's Creed: Abstergo tested the Apple beneath Denver's airport until [[Daniel Cross]] went mad near it and it was destroyed, which is why the Templars needed Desmond to find the map Altaïr once saw.||",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Mirage",
+        "Assassin's Creed: Altaïr's Chronicles",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Bloodlines",
+        "Assassin's Creed II",
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed Revelations: Official Game Guide",
+        "Assassin's Creed III",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Bloodstone"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -49,
+      "label": "49 to 47 BCE",
+      "text": "The [[Order of the Ancients]] carries the Apple to the [[Temple of Amun]] in [[Siwa]]. The Oracle [[Medunamun]] tortures villagers with it until Bayek kills him, and Bayek's wife [[Amunet|Aya]] passes it to [[Apollodorus]]. [[Flavius Metellus]] murders Apollodorus, takes it and enslaves Cyrenaica.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Order of the Ancients",
+        "Temple of Amun",
+        "Medunamun",
+        "Bayek",
+        "Amunet",
+        "Apollodorus",
+        "Flavius Metellus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -46,
+      "label": "46 BCE",
+      "text": "Having taken the Apple back from the Roman who had used it against him at Cyrene, [[Bayek]] locks it in a chest in [[Amunet|Aya]]'s old hideout beneath the [[Library of Alexandria]], meaning it to stay hidden for good.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Bayek",
+        "Amunet",
+        "Flavius Metellus",
+        "The Den",
+        "Library of Alexandria"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": 862,
+      "label": "c. 862",
+      "text": "[[Rayhan]], Mentor of the [[Hidden Ones of Alamut]], writes of a rumour that [[Jerusalem]] may hold an artifact of great power, and proposes bureaus inside the city and a stronghold to its north. The note names no Apple. The match with this one rests on the Apple turning up inside the [[Ark of the Covenant]] beneath [[Solomon's Temple]] in 1191, so it had left Alexandria by then.",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Rayhan",
+        "Hidden Ones of Alamut",
+        "Ark of the Covenant",
+        "Solomon's Temple",
+        "Notes from Basim's travels"
+      ],
+      "circa": true,
+      "certainty": "inferred"
+    },
+    {
+      "year": 1190,
+      "label": "1190",
+      "text": "A year before the Apple surfaces, [[Al Mualim]], then staying at [[Alep]], sends [[Altaïr Ibn-La'Ahad]] after another Piece of Eden, the one known as [[Adha|the Chalice]].",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles"
+      ],
+      "place": "Alep",
+      "refs": [
+        "Al Mualim",
+        "Altaïr Ibn-La'Ahad",
+        "Adha",
+        "Alep"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Ten Templars under the Grand Master [[Robert de Sablé]] find the Ark in the [[Jerusalem Vault]] beneath Solomon's Temple. ||Al Mualim is one of the ten, secretly working with the Templars to get the Apple||.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem Vault",
+      "refs": [
+        "Robert de Sablé",
+        "Al Mualim",
+        "Knights Templar",
+        "Jerusalem Vault",
+        "Ark of the Covenant"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "July 1191",
+      "text": "Al Mualim sends Altaïr with the brothers [[Malik Al-Sayf]] and [[Kadar Al-Sayf]] into the vault to seize the Templars' treasure. Altaïr kills an old man on the way, then attacks Robert openly and is thrown out of the chamber.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem Vault",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Malik Al-Sayf",
+        "Kadar Al-Sayf",
+        "Robert de Sablé",
+        "Jerusalem Vault"
+      ],
+      "month": 7
+    },
+    {
+      "year": 1191,
+      "label": "July 1191",
+      "text": "Malik lifts the Apple from the Ark and carries it to [[Masyaf]] with his left arm badly wounded. ||Kadar dies in the vault||, and the Templars trail Malik home.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Malik Al-Sayf",
+        "Kadar Al-Sayf",
+        "Ark of the Covenant",
+        "Masyaf"
+      ],
+      "month": 7,
+      "spoiler": "minor"
+    },
+    {
+      "year": 1191,
+      "label": "July 1191",
+      "text": "Robert's army attacks Masyaf to take the treasure back. Altaïr breaks the assault with a trap of felled logs, after which Al Mualim strips him of his rank for his conduct in the vault.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Defense of Masyaf",
+        "Robert de Sablé",
+        "Al Mualim",
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "month": 7
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Al Mualim keeps the Apple close and gives Altaïr nine men to kill. ||Every name on the list is a Templar who knew of Al Mualim's part in finding the Apple||.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Hunt for the Nine",
+        "Al Mualim",
+        "Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Dying in [[Acre]], the physician [[Garnier de Naplouse]] admits he once used the Apple in his experiments on the mind and has had to fall back on herbal mixtures since losing it.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Acre",
+      "refs": [
+        "Garnier de Naplouse",
+        "Acre"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "After the killing of [[Majd Addin]], Al Mualim shows Altaïr the Apple and claims it lay behind the Eden story, Moses' miracles, the Trojan War and the water turned to wine. ||He tries to bend Altaïr with it at the same time, and fails||.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Al Mualim",
+        "Altaïr Ibn-La'Ahad",
+        "Majd Addin"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Dying on his ship in Acre's port, [[Sibrand]] tells Altaïr the Piece of Eden convinced him there is no afterlife.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Acre",
+      "refs": [
+        "Sibrand",
+        "Acre"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Briefing Altaïr on his last target, Al Mualim says Robert, once he had tasted the Apple's power, wanted to use it to force peace on the world.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Al Mualim",
+        "Robert de Sablé",
+        "Jubair al Hakim"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "[[Maria Thorpe]] stands in for [[Robert de Sablé]] at [[Majd Addin]]'s funeral as a decoy. Unmasked by Altaïr, she says the Brotherhood's taking of the Templar treasure has not gone unnoticed, and that Robert has gone to Arsuf to seek a truce so the two armies can besiege Masyaf.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Maria Thorpe",
+        "Robert de Sablé",
+        "Majd Addin"
+      ],
+      "place": "Jerusalem"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "At [[Arsuf]], before [[Richard I of England]], Altaïr kills Robert in a trial by combat. ||The dying Grand Master reveals that Al Mualim was a Templar collaborator who wants the Apple for himself||.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Arsuf",
+      "refs": [
+        "Robert de Sablé",
+        "Richard I of England",
+        "Arsuf",
+        "Al Mualim"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Malik goes back to the vault and finds Robert's journal. It records the discovery of the Apple by ten Templars, ||Al Mualim among them||.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem Vault",
+      "refs": [
+        "Malik Al-Sayf",
+        "Robert de Sablé",
+        "Jerusalem Vault"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "September 1191",
+      "text": "Al Mualim uses the Apple to enthrall Masyaf. In the fortress garden he pins Altaïr with it, raises phantoms of the nine dead Templars and copies of himself, and admits he has tried and failed to control Altaïr. ||Altaïr kills him||, and the Apple, rolling free, projects a map of other Pieces of Eden as Malik arrives.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Retaking of Masyaf",
+        "Al Mualim",
+        "Altaïr Ibn-La'Ahad",
+        "Malik Al-Sayf",
+        "Eagle Vision",
+        "New World Order"
+      ],
+      "month": 9,
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 1191,
+      "label": "September 1191",
+      "text": "||@Assassin's Creed: Altaïr burns Al Mualim's body to be sure the death is no illusion||, and the Brotherhood splits. [[Abbas Sofian]] takes the Apple from the Master's study and activates it on a watchtower, where it starts to drain the life from him and others until Altaïr wrenches it away.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Abbas Sofian",
+        "Altaïr Ibn-La'Ahad",
+        "Al Mualim",
+        "The Mentor's Wake"
+      ],
+      "month": 9
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Abbas begs forgiveness and the Assassins unite under Altaïr as their new Mentor. Altaïr keeps the Apple and begins recording what he learns from it in his [[Altaïr Ibn-La'Ahad's Codex|Codex]].",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed II",
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Abbas Sofian",
+        "Altaïr Ibn-La'Ahad",
+        "Altaïr Ibn-La'Ahad's Codex",
+        "Levantine Brotherhood of Assassins"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Chasing the fleeing Templars to [[Cyprus]], Altaïr takes the Apple with him and his captive Maria. When she swears to kill him, he points out that bringing the Apple back would win her more Templar favour than his head.",
+      "media": [
+        "Assassin's Creed: Bloodlines",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Limassol",
+      "refs": [
+        "Maria Thorpe",
+        "Altaïr Ibn-La'Ahad",
+        "Armand Bouchart",
+        "Cyprus",
+        "Limassol"
+      ]
+    },
+    {
+      "year": 1192,
+      "label": "1192",
+      "text": "Infiltrating [[Saint Hilarion Castle]], Maria confronts the Templar [[Shahar]] about the Order's plans for the Apple.",
+      "media": [
+        "Assassin's Creed: Bloodlines"
+      ],
+      "place": "Saint Hilarion Castle",
+      "refs": [
+        "Maria Thorpe",
+        "Shahar",
+        "Saint Hilarion Castle"
+      ]
+    },
+    {
+      "year": 1193,
+      "label": "1193",
+      "text": "In the courtyard of Limassol Castle a crowd blames Altaïr for ||the murder of the Resistance leader [[Alexander of Limassol|Alexander]]||. He calms them with the Apple and turns them against the Templars; ||the Templar agent posing as [[Barnabas (imposter)|Barnabas]]|| then threatens to steal it and is stabbed from behind by Maria.",
+      "media": [
+        "Assassin's Creed: Bloodlines"
+      ],
+      "place": "Limassol",
+      "refs": [
+        "Alexander of Limassol",
+        "Barnabas (imposter)",
+        "Maria Thorpe",
+        "Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1193,
+      "label": "1193",
+      "text": "In the [[Templar Archive]], ||Altaïr kills the Grand Master [[Armand Bouchart]]||, who tells him with his last breath to keep the Apple close, since he will reach the Templars' conclusions in time.",
+      "media": [
+        "Assassin's Creed: Bloodlines"
+      ],
+      "place": "Templar Archive",
+      "refs": [
+        "Armand Bouchart",
+        "Templar Archive",
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Bloodlines"
+    },
+    {
+      "year": 1193,
+      "label": "1193",
+      "text": "Leaving Cyprus, Altaïr tells Maria he means to keep studying the Apple and believes it can do good. She warns him he is walking a thin line, then goes with him.",
+      "media": [
+        "Assassin's Creed: Bloodlines",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Cyprus",
+      "refs": [
+        "Maria Thorpe",
+        "Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1195,
+      "label": "1190s and after",
+      "text": "Using the Apple in small doses, Altaïr learns of a metal lighter and stronger than any known, forges an armour from it and destroys the formula. He also redesigns the Hidden Blade to fire small projectiles. Malik and Maria, uneasy at how it keeps him from food and rest, urge him to lock it away.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Armor of Altaïr",
+        "Hidden Blade",
+        "Malik Al-Sayf",
+        "Maria Thorpe",
+        "Altaïr Ibn-La'Ahad's Codex"
+      ],
+      "circa": true
+    },
+    {
+      "year": 1200,
+      "label": "Between 1193 and 1217",
+      "text": "A page of the Codex has Altaïr swear off the Apple after failing to destroy it. He plans to seal it in a hidden treasury on the island that was once the Templars' and is now the Assassins', meaning [[Cyprus]]. Later pages show him using it again.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad's Codex",
+        "Cyprus",
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "circa": true
+    },
+    {
+      "year": 1217,
+      "label": "1217",
+      "text": "Suspecting that [[Genghis Khan]] owes his conquests to a Piece of Eden, Altaïr leaves for Mongolia with Maria and their son [[Darim Ibn-La'Ahad|Darim]], naming Malik acting head of the Order.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Genghis Khan",
+        "Swords of Eden",
+        "Darim Ibn-La'Ahad",
+        "Malik Al-Sayf"
+      ]
+    },
+    {
+      "year": 1228,
+      "label": "1228",
+      "text": "Back in Masyaf, Altaïr finds Abbas ruling the Order. ||@Assassin's Creed: Revelations: Abbas has had [[Sef Ibn-La'Ahad|Sef]] and Malik killed||, and he demands the Apple, saying thirty years with it have corrupted Altaïr.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Abbas Sofian",
+        "Sef Ibn-La'Ahad",
+        "Malik Al-Sayf",
+        "A New Regime"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1228,
+      "label": "12 September 1228",
+      "text": "Altaïr offers the Apple, but when [[Swami]] taunts him with what he told Sef before killing him, Altaïr's rage pours through it and drives Swami to mutilate himself. ||@Assassin's Creed: Revelations: Swami kills Maria in the chaos||, Altaïr kills Swami, and Abbas's men, afraid of the Apple, let Altaïr flee with Darim.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Swami",
+        "Maria Thorpe",
+        "Altaïr Ibn-La'Ahad",
+        "Darim Ibn-La'Ahad",
+        "A New Regime"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations",
+      "month": 9,
+      "day": 12
+    },
+    {
+      "year": 1229,
+      "label": "From c. 1229",
+      "text": "In exile at [[Alamut]], Altaïr sinks into grief and obsession with the Apple until his family leaves him. When he takes it up again, it leads him to an Isu temple beneath the fortress, where he takes six [[Memory Seals]].",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed Revelations: Official Game Guide"
+      ],
+      "place": "Alamut",
+      "refs": [
+        "Alamut",
+        "Alamut Temple",
+        "Memory Seals",
+        "Darim Ibn-La'Ahad"
+      ],
+      "circa": true
+    },
+    {
+      "year": 1247,
+      "label": "1247",
+      "text": "Altaïr returns to Masyaf and wins back most of the Order, forbidding his followers to kill their brothers. ||@Assassin's Creed: Revelations: He shoots Abbas with the [[Hidden Gun]]||, a weapon he designed from the Apple's knowledge.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed II"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Abbas Sofian",
+        "Hidden Gun",
+        "Altaïr Ibn-La'Ahad",
+        "The Mentor's Return"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1250,
+      "label": "1247 to 1257",
+      "text": "Altaïr builds a [[Library of Altaïr Ibn-La'Ahad|library]] beneath Masyaf's fortress, sets five of his recorded seals as the keys to its door, and invites the Venetians [[Niccolò Polo]] and [[Maffeo Polo]].",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Library of Altaïr Ibn-La'Ahad",
+        "Masyaf Key",
+        "Niccolò Polo",
+        "Maffeo Polo"
+      ],
+      "circa": true
+    },
+    {
+      "year": 1257,
+      "label": "12 August 1257",
+      "text": "When the Mongols under [[Hülegü Khan]] besiege Masyaf, Altaïr gives the Polos his Codex, escorts them out while driving the attackers back with phantom soldiers raised by the Apple, and hands them five of the seals at the gates.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Fall of Masyaf",
+        "Hülegü Khan",
+        "Niccolò Polo",
+        "Maffeo Polo",
+        "Altaïr Ibn-La'Ahad's Codex",
+        "Masyaf Key"
+      ],
+      "month": 8,
+      "day": 12
+    },
+    {
+      "year": 1257,
+      "label": "12 August 1257",
+      "text": "Outside the library Darim realises it is a vault. Altaïr tells him to claim the Apple was sent to Cyprus or Cipango or thrown in the sea, then locks himself in, hides the Apple in a wall compartment, records his last moments on the sixth seal ||and dies in his chair, aged 92||.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Library of Altaïr Ibn-La'Ahad",
+      "refs": [
+        "Darim Ibn-La'Ahad",
+        "Library of Altaïr Ibn-La'Ahad",
+        "Memory Seals",
+        "Lost Legacy (memory)"
+      ],
+      "month": 8,
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations",
+      "day": 12
+    },
+    {
+      "year": 1458,
+      "label": "1458",
+      "text": "[[Giovanni Auditore da Firenze]] writes a letter describing a library under Masyaf as a sanctum of Altaïr's wisdom.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Giovanni Auditore da Firenze",
+        "Library of Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "Going through his uncle [[Mario Auditore|Mario]]'s papers, [[Ezio Auditore da Firenze]] finds his father's letter and resolves to find the library.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Mario Auditore",
+        "Giovanni Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "March 1511",
+      "text": "Ezio reaches Masyaf and finds [[Byzantine Rite of the Templar Order|Byzantine Templars]] under [[Leandros]] trying to break the library door. He kills Leandros and takes Niccolò Polo's journal, learning the Templars think the library will lead them to the [[Grand Temple]].",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Leandros",
+        "Byzantine Rite of the Templar Order",
+        "The Secret Crusade",
+        "Grand Temple",
+        "Ezio Auditore da Firenze"
+      ],
+      "month": 3,
+      "spoiler": "minor"
+    },
+    {
+      "year": 1511,
+      "label": "1511 to 1512",
+      "text": "In [[Constantinople]], with help from [[Sofia Sartor]] and the Ottoman Assassins, Ezio recovers the five keys the Polos hid, reliving one of Altaïr's memories with each.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Sofia Sartor",
+        "Masyaf Key",
+        "Constantinople",
+        "Ottoman Brotherhood of Assassins"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "May 1512",
+      "text": "Ezio opens the library and finds Altaïr's remains holding the sixth seal. Having watched Altaïr's end, he finds the Apple and leaves it on its pedestal, saying he has seen enough for one life; it then carries a message from [[Jupiter]] meant for Ezio's descendant [[Desmond Miles]].",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Library of Altaïr Ibn-La'Ahad",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Jupiter",
+        "Desmond Miles",
+        "Synch Nexus",
+        "Sofia Sartor"
+      ],
+      "month": 5,
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1535,
+      "label": "1512 to 1559",
+      "text": "The Apple leaves the library and reaches England. No release shows who removed it or when. Ezio left it on its pedestal in 1512, and the Glyphs have Elizabeth holding it from her accession in 1559.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed II"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Library of Altaïr Ibn-La'Ahad",
+        "Elizabeth I of England",
+        "Ezio Auditore da Firenze"
+      ],
+      "circa": true,
+      "certainty": "inferred"
+    },
+    {
+      "year": 1559,
+      "label": "1559 to 1603",
+      "text": "The Apple is in the hands of Queen [[Elizabeth I of England]], who hides it inside a globus cruciger and uses it to undo the Catholic turn of her predecessor [[Mary I of England|Mary I]].",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "England",
+      "refs": [
+        "Elizabeth I of England",
+        "Mary I of England",
+        "Glyphs"
+      ]
+    },
+    {
+      "year": 1595,
+      "label": "Late 16th century",
+      "text": "A database entry cut from *Assassin's Creed III* says Templars serving Elizabeth sent an envoy to Masyaf in the century's last years to take the Apple from the library. This sits awkwardly with the Glyphs, which put the Apple in her hands from early in her reign.",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed II"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Elizabeth I of England",
+        "Library of Altaïr Ibn-La'Ahad",
+        "Knights Templar"
+      ],
+      "circa": true,
+      "certainty": "disputed"
+    },
+    {
+      "year": 1603,
+      "label": "1603",
+      "text": "After the queen's death, [[John Dee]], who knew of her Apple, sends [[Elizabeth Jane Weston]] a painting of Elizabeth holding it before three goddesses, with a letter insisting the object is real.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "refs": [
+        "John Dee",
+        "Elizabeth Jane Weston",
+        "Elizabeth I of England"
+      ]
+    },
+    {
+      "year": 1930,
+      "label": "1930",
+      "text": "[[Mahatma Gandhi]] has the Apple by now, and it helps draw the crowds of the Salt March.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "India",
+      "refs": [
+        "Mahatma Gandhi",
+        "Glyphs"
+      ]
+    },
+    {
+      "year": 1948,
+      "label": "30 January 1948",
+      "text": "||Having learned the source of Gandhi's following, the Templars kill him and take the Apple from his body||.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "India",
+      "refs": [
+        "Mahatma Gandhi",
+        "Knights Templar"
+      ],
+      "day": 30,
+      "month": 1,
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1963,
+      "label": "22 November 1963",
+      "text": "The Templars hold this Apple and [[Apple of Eden 1|another]] and use them in the plot against [[John F. Kennedy]], who owns [[Apple of Eden 3|a third]]. A Templar letter says the driver [[William Greer]] was trained with \"PE2\" in their labs, ordered to take Kennedy's Apple after the shooting.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Bloodstone"
+      ],
+      "place": "Dallas",
+      "refs": [
+        "John F. Kennedy",
+        "William Greer",
+        "Apple of Eden 1",
+        "Apple of Eden 3",
+        "Assassination of John F. Kennedy"
+      ],
+      "month": 11,
+      "day": 22
+    },
+    {
+      "year": 1963,
+      "label": "1963",
+      "text": "||Greer is secretly a member of the [[Bloodstone Unit]], Assassin extremists who hijack the Templar plot||; he takes Kennedy's Apple but loses it to [[Alekseï Gavrani]].",
+      "media": [
+        "Assassin's Creed: Bloodstone"
+      ],
+      "place": "Dallas",
+      "refs": [
+        "William Greer",
+        "Bloodstone Unit",
+        "Alekseï Gavrani"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Bloodstone"
+    },
+    {
+      "year": 1998,
+      "label": "1998",
+      "text": "During a breakdown, [[Daniel Cross]] sees a flood of images that includes this Apple.",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "refs": [
+        "Daniel Cross"
+      ]
+    },
+    {
+      "year": 2011,
+      "label": "Before October 2011",
+      "text": "[[Abstergo Industries]] works with the Apple in an underground facility beneath Denver International Airport as part of the [[Eye-Abstergo]] satellite project. ||@Assassin's Creed: Daniel Cross, the project lead, falls under its influence and kills everyone there, and the Apple is destroyed||.",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Denver",
+      "refs": [
+        "Abstergo Industries",
+        "DIA satellite accident",
+        "Daniel Cross",
+        "Eye-Abstergo",
+        "Warren Vidic"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Abstergo makes Desmond relive Altaïr's life to recover the map the Apple projected in 1191. ||[[Lucy Stillman]] tells him the Templars cannot simply collect the artifact from Masyaf: they had it, and lost it in the Denver accident||.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Lucy Stillman",
+        "Abstergo Industries",
+        "Animus",
+        "Warren Vidic"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "year": 2012,
+      "label": "September 2012",
+      "text": "Desmond solves the Glyph puzzles [[Clay Kaczmarek]] hid in the Animus, among them the trail of the Apple through Elizabeth I and Gandhi.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Clay Kaczmarek",
+        "Glyphs",
+        "Desmond Miles"
+      ],
+      "month": 9
+    },
+    {
+      "year": 2012,
+      "label": "23 September 2012",
+      "text": "Still shaken by the massacre, Daniel Cross flatly refuses a new assignment in Denver.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Daniel Cross",
+        "DIA satellite accident"
+      ],
+      "day": 23,
+      "month": 9
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Comatose in the Animus 2.03, Desmond reaches the moment in the library where Altaïr's Apple and Ezio's words open a [[Synch Nexus]], and Jupiter gives him the location of the Grand Temple.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Synch Nexus",
+        "Jupiter",
+        "Grand Temple",
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Apple of Eden 2",
+      "kind": "about",
+      "label": "the Apple itself"
+    },
+    {
+      "to": "Apples of Eden",
+      "kind": "about"
+    },
+    {
+      "to": "Al Mualim",
+      "kind": "about"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "about"
+    },
+    {
+      "to": "Malik Al-Sayf",
+      "kind": "about"
+    },
+    {
+      "to": "Kadar Al-Sayf",
+      "kind": "about"
+    },
+    {
+      "to": "Robert de Sablé",
+      "kind": "about"
+    },
+    {
+      "to": "Abbas Sofian",
+      "kind": "about"
+    },
+    {
+      "to": "Maria Thorpe",
+      "kind": "about"
+    },
+    {
+      "to": "Swami",
+      "kind": "about"
+    },
+    {
+      "to": "Darim Ibn-La'Ahad",
+      "kind": "about"
+    },
+    {
+      "to": "Sef Ibn-La'Ahad",
+      "kind": "about"
+    },
+    {
+      "to": "Garnier de Naplouse",
+      "kind": "about"
+    },
+    {
+      "to": "Sibrand",
+      "kind": "about"
+    },
+    {
+      "to": "Armand Bouchart",
+      "kind": "about"
+    },
+    {
+      "to": "Shahar",
+      "kind": "about"
+    },
+    {
+      "to": "Barnabas (imposter)",
+      "kind": "about"
+    },
+    {
+      "to": "Alexander of Limassol",
+      "kind": "about"
+    },
+    {
+      "to": "Bayek",
+      "kind": "about"
+    },
+    {
+      "to": "Rayhan",
+      "kind": "about"
+    },
+    {
+      "to": "Adha",
+      "kind": "about"
+    },
+    {
+      "to": "Niccolò Polo",
+      "kind": "about"
+    },
+    {
+      "to": "Maffeo Polo",
+      "kind": "about"
+    },
+    {
+      "to": "Hülegü Khan",
+      "kind": "about"
+    },
+    {
+      "to": "Genghis Khan",
+      "kind": "about"
+    },
+    {
+      "to": "Giovanni Auditore da Firenze",
+      "kind": "about"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "about"
+    },
+    {
+      "to": "Leandros",
+      "kind": "about"
+    },
+    {
+      "to": "Sofia Sartor",
+      "kind": "about"
+    },
+    {
+      "to": "Jupiter",
+      "kind": "about"
+    },
+    {
+      "to": "Desmond Miles",
+      "kind": "about"
+    },
+    {
+      "to": "Elizabeth I of England",
+      "kind": "about"
+    },
+    {
+      "to": "John Dee",
+      "kind": "about"
+    },
+    {
+      "to": "Elizabeth Jane Weston",
+      "kind": "about"
+    },
+    {
+      "to": "Mahatma Gandhi",
+      "kind": "about"
+    },
+    {
+      "to": "William Greer",
+      "kind": "about"
+    },
+    {
+      "to": "John F. Kennedy",
+      "kind": "about"
+    },
+    {
+      "to": "Bloodstone Unit",
+      "kind": "about"
+    },
+    {
+      "to": "Daniel Cross",
+      "kind": "about"
+    },
+    {
+      "to": "Lucy Stillman",
+      "kind": "about"
+    },
+    {
+      "to": "Clay Kaczmarek",
+      "kind": "about"
+    },
+    {
+      "to": "Abstergo Industries",
+      "kind": "about"
+    },
+    {
+      "to": "Knights Templar",
+      "kind": "about"
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "about"
+    },
+    {
+      "to": "Solomon's Temple",
+      "kind": "about"
+    },
+    {
+      "to": "Jerusalem Vault",
+      "kind": "about"
+    },
+    {
+      "to": "Ark of the Covenant",
+      "kind": "about"
+    },
+    {
+      "to": "Masyaf",
+      "kind": "about"
+    },
+    {
+      "to": "Library of Altaïr Ibn-La'Ahad",
+      "kind": "about"
+    },
+    {
+      "to": "Alamut Temple",
+      "kind": "about"
+    },
+    {
+      "to": "Templar Archive",
+      "kind": "about"
+    },
+    {
+      "to": "Library of Alexandria",
+      "kind": "about"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad's Codex",
+      "kind": "about"
+    },
+    {
+      "to": "Memory Seals",
+      "kind": "about"
+    },
+    {
+      "to": "Masyaf Key",
+      "kind": "about"
+    },
+    {
+      "to": "Hidden Gun",
+      "kind": "about"
+    },
+    {
+      "to": "Armor of Altaïr",
+      "kind": "about"
+    },
+    {
+      "to": "Defense of Masyaf",
+      "kind": "about"
+    },
+    {
+      "to": "Hunt for the Nine",
+      "kind": "about"
+    },
+    {
+      "to": "Retaking of Masyaf",
+      "kind": "about"
+    },
+    {
+      "to": "Fall of Masyaf",
+      "kind": "about"
+    },
+    {
+      "to": "DIA satellite accident",
+      "kind": "about"
+    },
+    {
+      "to": "Glyphs",
+      "kind": "about"
+    },
+    {
+      "to": "Synch Nexus",
+      "kind": "about"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "minor",
+      "note": "Bayek hides the Apple beneath the Library of Alexandria."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "minor",
+      "note": "A note has Rayhan hearing of an Apple hidden in Jerusalem."
+    },
+    {
+      "media": "Assassin's Creed: Altaïr's Chronicles",
+      "role": "minor",
+      "note": "Al Mualim sends Altaïr after the Chalice a year earlier."
+    },
+    {
+      "media": "Assassin's Creed",
+      "role": "major",
+      "note": "The theft from the vault, the hunt for the nine and Al Mualim's use of the Apple."
+    },
+    {
+      "media": "Assassin's Creed: Bloodlines",
+      "role": "major",
+      "note": "Altaïr carries the Apple to Cyprus and uses it on a mob."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "minor",
+      "note": "Codex pages on Altaïr's study of the Apple, and Glyphs on its later owners."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "major",
+      "note": "Altaïr's life with the Apple from 1191 to 1257."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "major",
+      "note": "Abbas's theft, the coup of 1228, the library and Ezio's visit."
+    },
+    {
+      "media": "Assassin's Creed Revelations: Official Game Guide",
+      "role": "minor",
+      "note": "The Apple leads Altaïr to the temple beneath Alamut."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "minor",
+      "note": "A cut database entry on Elizabeth's envoy to Masyaf."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor",
+      "note": "John Dee's painting of Elizabeth I with the Apple."
+    },
+    {
+      "media": "Assassin's Creed: Bloodstone",
+      "role": "minor",
+      "note": "William Greer's part in the Kennedy plot."
+    },
+    {
+      "media": "Assassin's Creed: The Fall",
+      "role": "minor",
+      "note": "The Apple in Daniel Cross's vision."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "minor",
+      "note": "Daniel Cross's memory of Denver."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "minor",
+      "note": "A database entry dates the Denver accident."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple of Eden 2",
+      "url": "https://assassinscreed.fandom.com/wiki/Apple_of_Eden_2",
+      "site": "acwiki"
+    },
+    {
+      "title": "Apples of Eden",
+      "url": "https://assassinscreed.fandom.com/wiki/Apples_of_Eden",
+      "site": "acwiki"
+    },
+    {
+      "title": "Al Mualim",
+      "url": "https://assassinscreed.fandom.com/wiki/Al_Mualim",
+      "site": "acwiki"
+    },
+    {
+      "title": "Altaïr Ibn-La'Ahad",
+      "url": "https://assassinscreed.fandom.com/wiki/Altaïr_Ibn-La'Ahad",
+      "site": "acwiki"
+    },
+    {
+      "title": "Solomon's Temple",
+      "url": "https://assassinscreed.fandom.com/wiki/Solomon's_Temple",
+      "site": "acwiki"
+    },
+    {
+      "title": "Masyaf",
+      "url": "https://assassinscreed.fandom.com/wiki/Masyaf",
+      "site": "acwiki"
+    },
+    {
+      "title": "Library of Altaïr Ibn-La'Ahad",
+      "url": "https://assassinscreed.fandom.com/wiki/Library_of_Altaïr_Ibn-La'Ahad",
+      "site": "acwiki"
+    },
+    {
+      "title": "Ezio Auditore da Firenze",
+      "url": "https://assassinscreed.fandom.com/wiki/Ezio_Auditore_da_Firenze",
+      "site": "acwiki"
+    },
+    {
+      "title": "Jerusalem Vault",
+      "url": "https://assassinscreed.fandom.com/wiki/Jerusalem_Vault",
+      "site": "acwiki"
+    },
+    {
+      "title": "Ark of the Covenant",
+      "url": "https://assassinscreed.fandom.com/wiki/Ark_of_the_Covenant",
+      "site": "acwiki"
+    },
+    {
+      "title": "Garnier de Naplouse",
+      "url": "https://assassinscreed.fandom.com/wiki/Garnier_de_Naplouse",
+      "site": "acwiki"
+    },
+    {
+      "title": "Maria Thorpe",
+      "url": "https://assassinscreed.fandom.com/wiki/Maria_Thorpe",
+      "site": "acwiki"
+    },
+    {
+      "title": "Abbas Sofian",
+      "url": "https://assassinscreed.fandom.com/wiki/Abbas_Sofian",
+      "site": "acwiki"
+    },
+    {
+      "title": "Malik Al-Sayf",
+      "url": "https://assassinscreed.fandom.com/wiki/Malik_Al-Sayf",
+      "site": "acwiki"
+    },
+    {
+      "title": "Darim Ibn-La'Ahad",
+      "url": "https://assassinscreed.fandom.com/wiki/Darim_Ibn-La'Ahad",
+      "site": "acwiki"
+    },
+    {
+      "title": "Elizabeth I of England",
+      "url": "https://assassinscreed.fandom.com/wiki/Elizabeth_I_of_England",
+      "site": "acwiki"
+    },
+    {
+      "title": "John Dee",
+      "url": "https://assassinscreed.fandom.com/wiki/John_Dee",
+      "site": "acwiki"
+    },
+    {
+      "title": "Mahatma Gandhi",
+      "url": "https://assassinscreed.fandom.com/wiki/Mahatma_Gandhi",
+      "site": "acwiki"
+    },
+    {
+      "title": "William Greer",
+      "url": "https://assassinscreed.fandom.com/wiki/William_Greer",
+      "site": "acwiki"
+    },
+    {
+      "title": "DIA satellite accident",
+      "url": "https://assassinscreed.fandom.com/wiki/DIA_satellite_accident",
+      "site": "acwiki"
+    },
+    {
+      "title": "Daniel Cross",
+      "url": "https://assassinscreed.fandom.com/wiki/Daniel_Cross",
+      "site": "acwiki"
+    },
+    {
+      "title": "21st century conversations",
+      "url": "https://assassinscreed.fandom.com/wiki/21st_century_conversations",
+      "site": "acwiki"
+    }
+  ]
+}

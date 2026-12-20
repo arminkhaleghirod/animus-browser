@@ -1,0 +1,104 @@
+{
+  "id": "loyalists",
+  "type": "faction",
+  "wiki_title": "Loyalists",
+  "name": "Loyalists",
+  "aliases": [
+    "Tories",
+    "Royalists",
+    "King's Men"
+  ],
+  "tagline": "Colonists and allies who sided with the British Crown in the American Revolution",
+  "summary": "The Loyalists, also called Tories, Royalists or the King's Men, were the civilians of the Thirteen Colonies who sided with the British Crown during the American Revolution. As many as one colonist in five may have been among them. They appear in *Assassin's Creed III*, *Liberation* and *Forsaken*.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "creed": "Keep the Thirteen Colonies under the British Crown.",
+    "kind": "military"
+  },
+  "sections": [
+    {
+      "heading": "The King's side",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The Loyalists were the civilians of the Thirteen Colonies of [[United States|North America]] who took the side of the [[United Kingdom|British Crown]] in the [[American Revolution]] and the war that followed. Estimates put as many as one colonist in five among them. Their argument was that Britain had founded and owned the colonies, so the colonists were British subjects and the rebels were the traitors.\n\nInside [[Patriots|Patriot]] communities, Loyalists were often seized at home and beaten, burned with candles or tarred and feathered."
+    },
+    {
+      "heading": "Loyalists beyond the colonists",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "Members of the [[Iroquois]] League sided with the Crown as well, since they felt King [[George III of the United Kingdom|George III]] honored their borders. In *Assassin's Creed III* the [[Kanien'kehá:ka]] village of [[Kanatahséton]] joined the British after ||@Assassin's Creed III: [[Charles Lee]] manipulated [[Kanen'tó:kon]] into believing that [[Ratonhnhaké:ton]] had betrayed them by siding with the Patriots||.\n\nFormer slaves were another group. In *Assassin's Creed III: Liberation*, [[George Davidson]] was one of those whom [[John Murray, 4th Earl of Dunmore|Lord Dunmore]] recruited with promises of freedom."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "United Kingdom",
+      "kind": "ally-of",
+      "label": "the Crown they supported"
+    },
+    {
+      "to": "Patriots",
+      "kind": "enemy-of",
+      "label": "rebel opponents",
+      "note": "Loyalists living in Patriot communities were often attacked."
+    },
+    {
+      "to": "American Revolution",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Iroquois",
+      "kind": "ally-of",
+      "label": "Iroquois League members",
+      "note": "Some Iroquois sided with the Crown because George III respected their borders."
+    },
+    {
+      "to": "Kanatahséton",
+      "kind": "ally-of",
+      "label": "Kanien'kehá:ka village",
+      "note": "The village joined the British after a deception.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "minor",
+      "note": "First appearance."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "minor",
+      "note": "Former slaves such as George Davidson, recruited by Lord Dunmore, count as Loyalists."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Loyalists",
+      "url": "https://assassinscreed.fandom.com/wiki/Loyalists",
+      "site": "acwiki"
+    }
+  ]
+}

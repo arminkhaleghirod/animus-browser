@@ -1,0 +1,142 @@
+{
+  "id": "memphis",
+  "type": "location",
+  "wiki_title": "Memphis",
+  "name": "Memphis",
+  "aliases": [
+    "the city with the hundred doors",
+    "the white walls"
+  ],
+  "tagline": "Old Kingdom capital of Egypt and city of the god Ptah",
+  "summary": "Memphis was the capital of Egypt during the Old Kingdom and stayed one of the country's great economic centers for thousands of years, until Alexandria eclipsed it under the Ptolemies. It lay on the west bank of the Nile beside Giza. In *Assassin's Creed: Origins* it is the city where the Medjay Bayek hunts a member of the Order of the Ancients known as the Lizard.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -3100,
+    "end": -43,
+    "label": "Old Kingdom to Ptolemaic Egypt"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Egypt",
+    "real_world": true,
+    "status": "abandoned in the 7th century CE"
+  },
+  "sections": [
+    {
+      "heading": "The first capital",
+      "media": [
+        "Discovery Tour: Ancient Egypt",
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Memphis was a large city in Lower Egypt and a center of temples, above all those of [[Ptah]], the god of creation and the city's chief deity. It was known as \"the city with the hundred doors\" and as \"the white walls\", after the wall around it. The city prospered as a religious and commercial center under his protection.\n\nIn the Third Dynasty, under [[Pharaoh]] [[Djoser]], Memphis was Egypt's first capital for both religion and administration. The political capital later moved elsewhere, but pharaohs continued to be crowned in the sacred city to legitimize their rule, up to and including [[Alexander the Great|Alexander III of Macedon]]. It stood on the west bank of the [[Nile]] alongside [[Giza]], among tombs and monuments that include the Great Pyramids and the Great Sphinx. Under the [[Ptolemaic Kingdom|Ptolemies]] it shrank beside [[Alexandria]]."
+    },
+    {
+      "heading": "The Lizard's curse, 48 BCE",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 48 BCE the [[Medjay]] [[Bayek]] came from [[Siwa]] looking for the [[Order of the Ancients]] member called the Lizard. In Memphis he met [[Pasherenptah]], the High Priest of Ptah, who was struggling with the \"curses\" afflicting the city and his wife [[Taimhotep]], which were believed to be the Lizard's doing.\n\nBayek and his wife [[Amunet|Aya]] learned that the twin priestesses [[Tawe]] and [[Taous]] had been forced to poison the [[Apis]] bull, so that the people would think Ptah opposed [[Cleopatra]]'s coming visit. Bayek narrowed his suspects to a priest in Pasherenptah's inner circle who wore a blue scarf and had a bad cough. Cleopatra then arrived for the Festival of Apis, hoping to win the city's support in her war against her brother [[Ptolemy XIII]]. When she learned that the Lizard was working to ruin her name, she ordered Bayek to kill him.\n\nBayek lifted the curses and told Pasherenptah what the twins had said. ||The High Priest was shocked to hear that the culprit was [[Hetepi]], one of his closest advisors. Bayek went to the [[Temple of Ptah]] and assassinated Hetepi.||\n\nThe city had other troubles for him. He delivered amulets for Memphis's [[The Seer|Seer]], who then led a ritual that helped Bayek face a recurring nightmare. He pulled a statue of the god [[Khnum]] from the Nile, to take his place in his fight with [[Apep]], and the Seer vanished without his noticing. The baker [[Teta]] asked him to rescue her taster [[Sasobek]], who revealed that someone wanted to poison Taimhotep with the cakes, and Bayek destroyed the stock. He also found a talisman for Taimhotep's ritual to make sure her child was a boy and escorted her and her maid to the [[Pyramid of Djoser]]."
+    },
+    {
+      "heading": "The Hidden Ones in Memphis",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Escape Room Puzzle Book"
+      ],
+      "body": "By 43 BCE, after the [[Assassins|Hidden Ones]] had been formed, they kept a [[Assassin bureau|bureau]] in the city. At the initiation of [[Tahira]], one of the first recruits, she pledged herself to the cause and cut off her left ring finger. She and Bayek then went out into the night and freed a group of enslaved children.\n\nSome time after the founding, the Hidden Ones went after [[Habibah]], a physician in Memphis who belonged to the Order of the Ancients. [[Nashwa]] sent several agents to assassinate her, and all of them failed. Habibah eventually moved to the [[Temple of Philae]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -3100,
+      "circa": true,
+      "label": "31st century BCE",
+      "text": "Memphis is founded by Menes.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek reaches Memphis in search of the Lizard. Cleopatra arrives for the Festival of Apis. ||Bayek assassinates Hetepi, the Lizard, in the Temple of Ptah.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Cleopatra",
+        "Pasherenptah",
+        "Hetepi",
+        "Temple of Ptah"
+      ]
+    },
+    {
+      "year": -43,
+      "label": "43 BCE",
+      "text": "After the formation of the Hidden Ones, a bureau is established in Memphis. Tahira is initiated there and rescues enslaved children with Bayek.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Tahira",
+        "Bayek",
+        "Assassins"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Egypt",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Ptolemaic Kingdom",
+      "kind": "owned-by",
+      "label": "Ptolemaic rule",
+      "from": -305,
+      "until": -30
+    },
+    {
+      "to": "Roman Empire",
+      "kind": "owned-by",
+      "label": "Roman rule",
+      "from": -30
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "City where Bayek lifts the curses on Memphis, and where the first Hidden One recruits take their oath."
+    },
+    {
+      "media": "Discovery Tour: Ancient Egypt",
+      "role": "setting",
+      "note": "The tour covers the city's history and its role as the first capital."
+    },
+    {
+      "media": "Assassin's Creed: Escape Room Puzzle Book",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Memphis",
+      "url": "https://assassinscreed.fandom.com/wiki/Memphis",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Origins World Map",
+      "url": "https://assassinscreed.ubisoft.com/game/en-us/game-info/world/index.aspx?section=giza-memphis",
+      "site": "ubisoft"
+    }
+  ]
+}

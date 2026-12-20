@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 148,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "southwark",
+      "title": "Southwark",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/so/southwark.wiki",
+      "source_chars": 1274,
+      "wikipedia": null,
+      "output": "data/entities/location/southwark.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Borough where Evie frees Edward Bayley"
+        }
+      ]
+    },
+    {
+      "id": "izumi-settsu",
+      "title": "Izumi Settsu",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/iz/izumi-settsu.wiki",
+      "source_chars": 1249,
+      "wikipedia": null,
+      "output": "data/entities/location/izumi-settsu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Region containing the hideout and early Brotherhood activity."
+        }
+      ]
+    },
+    {
+      "id": "abbasiyah",
+      "title": "Abbasiyah",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ab/abbasiyah.wiki",
+      "source_chars": 1176,
+      "wikipedia": null,
+      "output": "data/entities/location/abbasiyah.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "District where Fazil leads the Order and holds the symposium."
+        }
+      ]
+    },
+    {
+      "id": "sakai",
+      "title": "Sakai",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sa/sakai.wiki",
+      "source_chars": 1088,
+      "wikipedia": null,
+      "output": "data/entities/location/sakai.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Port city where Yasuke arrives and Templar trade is run."
+        }
+      ]
+    }
+  ]
+}

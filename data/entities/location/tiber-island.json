@@ -1,0 +1,127 @@
+{
+  "id": "tiber-island",
+  "type": "location",
+  "wiki_title": "Tiber Island",
+  "name": "Tiber Island",
+  "aliases": [
+    "Isola Tiberina"
+  ],
+  "tagline": "River island in central Rome that held the Assassins' headquarters in the early 16th century",
+  "summary": "Tiber Island, or Isola Tiberina, is an island in the Tiber river in central Rome. In the early 16th century it was the headquarters of the Assassin Order in Rome and the base for Ezio Auditore's war against the Borgia.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1500,
+    "label": "Assassin headquarters in Rome"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Rome",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The Assassins' island",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "body": "Tiber Island lies in the [[Tiber|Tiber river]] in the middle of [[Rome]]. In the early 16th century it held the [[Tiber Island headquarters|headquarters]] of the [[Assassins]] in Rome, and [[Ezio Auditore da Firenze|Ezio]] used it as a base for his war on the [[House of Borgia|Borgia]]. While Ezio went out to undermine Borgia rule over the city, [[Niccolò Machiavelli]] stayed on the island and trained the [[Assassin apprentices|recruits]] Ezio sent him.\n\nThe island had a [[banks|bank]], a [[Pigeon coops|pigeon coop]] and four shops: a [[Blacksmiths|blacksmith]], an [[art merchants|art merchant]], a [[Doctors|doctor]] and a [[Tailors|tailor]]."
+    },
+    {
+      "heading": "The headquarters",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "The headquarters began as a storage facility owned by the Orsini family. In 1500 [[Fabio Orsini]] gave it to Machiavelli, wanting freedom from the Borgia, and it gave the Assassins a foothold in Rome after ||@Assassin's Creed: Brotherhood: the destruction of the [[Villa Auditore]] in [[Monteriggioni]]||.\n\nFrom outside it looked like a very tall, unremarkable building. The Assassins' rooms lay in its basement, and could be entered from the roof, the street, the river or the city's tunnels."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1500,
+      "label": "1500",
+      "text": "Fabio Orsini hands the Orsini storage building on Tiber Island to Niccolò Machiavelli, giving the Italian Assassins their headquarters in Rome.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "place": "Tiber Island",
+      "refs": [
+        "Fabio Orsini",
+        "Niccolò Machiavelli",
+        "Tiber Island headquarters"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Tiber",
+      "kind": "located-in",
+      "label": "river"
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "owned-by",
+      "label": "headquarters tenant",
+      "from": 1500
+    },
+    {
+      "to": "House of Orsini",
+      "kind": "owned-by",
+      "label": "original owners",
+      "note": "The storage building was theirs until Fabio Orsini handed it over.",
+      "until": 1500
+    },
+    {
+      "to": "Niccolò Machiavelli",
+      "kind": "created-by",
+      "label": "founder of the headquarters",
+      "note": "He stayed on the island and trained the recruits Ezio sent."
+    },
+    {
+      "to": "Fabio Orsini",
+      "kind": "owned-by",
+      "label": "donor of the building",
+      "note": "He gave the building to the Assassins in 1500, hoping to be free of the Borgia.",
+      "until": 1500
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "main-setting",
+      "note": "Ezio's base of operations in Rome, with the Assassin headquarters beneath the island."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In antiquity Tiber Island was a place of healing, with a temple of Asclepius before the Christian era.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tiber Island",
+      "url": "https://assassinscreed.fandom.com/wiki/Tiber_Island",
+      "site": "acwiki"
+    },
+    {
+      "title": "Tiber Island headquarters",
+      "url": "https://assassinscreed.fandom.com/wiki/Tiber_Island_headquarters",
+      "site": "acwiki"
+    }
+  ]
+}

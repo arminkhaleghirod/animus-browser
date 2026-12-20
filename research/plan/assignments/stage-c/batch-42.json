@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 42,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "gaius-cassius-longinus",
+      "title": "Gaius Cassius Longinus",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ga/gaius-cassius-longinus.wiki",
+      "source_chars": 6115,
+      "wikipedia": null,
+      "output": "data/entities/character/gaius-cassius-longinus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Recruited by Aya; joins the assassination of Caesar."
+        }
+      ]
+    },
+    {
+      "id": "arib-al-ma-muniyya",
+      "title": "Arib Al-Ma'muniyya",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ar/arib-al-ma-muniyya.wiki",
+      "source_chars": 6080,
+      "wikipedia": null,
+      "output": "data/entities/character/arib-al-ma-muniyya.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Poet investigated as a suspect for the Order's hidden leader."
+        }
+      ]
+    },
+    {
+      "id": "minotaur",
+      "title": "Minotaur",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/mi/minotaur.wiki",
+      "source_chars": 5808,
+      "wikipedia": null,
+      "output": "data/entities/character/minotaur.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Artifact-twisted hybrid beast from the Atlantis artifact quest"
+        }
+      ]
+    }
+  ]
+}

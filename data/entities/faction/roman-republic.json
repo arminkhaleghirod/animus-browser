@@ -1,0 +1,173 @@
+{
+  "id": "roman-republic",
+  "type": "faction",
+  "wiki_title": "Roman Republic",
+  "name": "Roman Republic",
+  "aliases": [],
+  "tagline": "Consular republic of ancient Rome, founded in 509 BCE after the overthrow of the Roman Kingdom",
+  "summary": "The Roman Republic was the period of Roman civilization in which the state was a republic, with consuls at the head of government and assemblies as its legislature. It was founded in 509 BCE after the overthrow of the Roman Kingdom and came before the Roman Empire. The Order of the Ancients heavily influenced its government.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -509,
+    "end": -27,
+    "label": "Ancient Rome"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": -509,
+      "label": "509 BCE"
+    },
+    "dissolved": {
+      "year": -27,
+      "label": "27 BCE"
+    },
+    "headquarters": "Rome",
+    "creed": "Govern Rome through elected consuls and assemblies."
+  },
+  "sections": [
+    {
+      "heading": "A republic shaped by the Order",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The Roman Republic began in 509 BCE, after the [[Roman Kingdom]] was overthrown. Its founders were Lucius Junius Brutus and Lucius Tarquinius Collatinus. [[Rome]] was its capital, a consul headed the government and the assemblies held legislative power. Its military was the [[Roman army]].\n\nThe [[Order of the Ancients]] influenced its government heavily. ||@Assassin's Creed: Origins: When the consul [[Flavius Metellus]], the Order's leader, was killed in [[Egypt]], the Order recruited the Republic's prominent general [[Gaius Julius Caesar|Julius Caesar]] to lead it in Rome.||"
+    },
+    {
+      "heading": "The fall of the Republic",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed II"
+      ],
+      "body": "||@Assassin's Creed: Origins: Caesar declared himself dictator perpetuo, and the Hidden Ones [[Amunet|Aya]], [[Marcus Junius Brutus]] and [[Gaius Cassius Longinus]] plotted his [[Assassination of Julius Caesar|assassination]] with Senators who called themselves the Liberatores. They killed him in the curia of the [[Theatre of Pompey]] on 15 March 44 BCE.||\n\n||@Assassin's Creed: Project Legacy: Brutus and Cassius fled Rome and were pursued by the combined armies of [[Marcus Antonius]] and [[Augustus|Octavian]]. The Liberatores were crushed, and Brutus killed himself during the [[Battle of Philippi]] in [[Makedonia]].||\n\n||@Assassin's Creed: Origins: As Caesar's adopted son, Octavian became the Order's new leader and gathered more power over the following years, gradually dissolving the Republic. After a [[War of Actium|civil war]] against Antonius that ended with his defeat and Rome's annexation of Egypt, Octavian proclaimed himself Emperor in 27 BCE and founded the Roman Empire.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -509,
+      "label": "509 BCE",
+      "text": "The Roman Republic is founded after the overthrow of the Roman Kingdom.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome"
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "text": "||@Assassin's Creed: Origins: Hidden Ones and Senators known as the Liberatores kill Julius Caesar in the curia of the Theatre of Pompey.||",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Theatre of Pompey",
+        "Gaius Julius Caesar"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -27,
+      "label": "27 BCE",
+      "text": "||Octavian proclaims himself Emperor and establishes the Roman Empire.||",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Roman civilization",
+      "kind": "part-of",
+      "label": "nation"
+    },
+    {
+      "to": "Rome",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "ally-of",
+      "label": "influenced by",
+      "note": "The Order heavily influenced its government."
+    },
+    {
+      "to": "Flavius Metellus",
+      "kind": "served-by",
+      "label": "consul and Order leader",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Gaius Julius Caesar",
+      "kind": "served-by",
+      "label": "general recruited by the Order",
+      "note": "The Order recruited him as its leader in Rome.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Roman Empire",
+      "kind": "predecessor-of",
+      "label": "successor state",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Roman Kingdom",
+      "kind": "successor-of",
+      "label": "predecessor state"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "major",
+      "note": "Rome's power under Caesar, which the Order manipulates."
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Jade",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Roman Republic",
+      "url": "https://assassinscreed.fandom.com/wiki/Roman_Republic",
+      "site": "acwiki"
+    }
+  ]
+}

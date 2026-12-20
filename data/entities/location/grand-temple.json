@@ -1,0 +1,364 @@
+{
+  "id": "grand-temple",
+  "type": "location",
+  "wiki_title": "Grand Temple",
+  "name": "Grand Temple",
+  "aliases": [
+    "Central Vault"
+  ],
+  "tagline": "Buried Isu complex in New York where six plans to save the world were tested",
+  "summary": "The Grand Temple, also called the Central Vault, is an Isu complex buried beneath what is now Turin, New York. The Isu gathered the findings of their other temples there and tested six ways to survive a solar flare. Several people found its entrance over the centuries without learning its purpose.",
+  "canon": "canon",
+  "tier": "A",
+  "facts": {
+    "kind": "temple",
+    "parent": "Turin, New York",
+    "real_world": false,
+    "status": "Buried beneath Turin, New York"
+  },
+  "sections": [
+    {
+      "heading": "A vault for six experiments",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed III"
+      ],
+      "body": "The Grand Temple is an [[Isu]] complex buried beneath what is now [[Turin, New York]]. [[Jupiter]] told [[Desmond Miles]] that each Isu vault sent its knowledge here, where the [[Capitoline Triad]] of Jupiter, [[Minerva]] and [[Juno]] tested [[Six methods of salvation|six experiments]] against a solar flare. A statue of the Triad over the complex fell in the [[Great Catastrophe]], and Minerva's eroded head became the cave to the entrance. ||@Assassin's Creed III: Minerva later found that Juno had tampered with a further solution, the [[Global aurora borealis device|global aurora borealis device]], to gain total control. The solution was abandoned and Juno's consciousness was imprisoned in the Temple||."
+    },
+    {
+      "heading": "Eivor and the Kanien'kehá:ka",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed III"
+      ],
+      "body": "Around 875 the Viking [[Eivor Varinsdottir]] followed [[Gorm Kjotvesson]] to [[Vinland]]. Gorm had come with a [[Crystal Balls|Crystal Ball]] to find the Temple and free Juno, and ||@Assassin's Creed: Valhalla: Eivor killed him||. The ball led Eivor to the sealed door, but Eivor thought Juno's message was meant for someone else and gave it to [[Konwahawíhshon]] of the [[Kanien'kehá:ka]] village of [[Karonhiakèn:iate']]. The villagers later spoke to Juno through it and guarded the sanctuary at her order."
+    },
+    {
+      "heading": "Messages for Desmond",
+      "media": [
+        "Assassin's Creed II",
+        "The Da Vinci Disappearance",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1499 a hologram of [[Minerva]] told Ezio Auditore in the [[Vatican Vault]] that a Desmond must find the Grand Temple. Ezio and [[Leonardo da Vinci]] found its coordinates under the [[Temple of Pythagoras]] in 1506. ||@Assassin's Creed: Revelations: At [[Masyaf]] in 1512 Ezio spoke to Desmond through Altaïr's Apple, which in 2012 opened a [[Synch Nexus]] where Jupiter gave Desmond the same task||."
+    },
+    {
+      "heading": "The Templars' search, 1722 to 1782",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Forsaken",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III"
+      ],
+      "body": "In 1722 ||@Assassin's Creed IV: Black Flag: the dying pirate [[Bartholomew Roberts]] spoke of visiting Juno, which puzzled his killer [[Edward Kenway]]||. Edward's [[Edward Kenway's journal|journal]] on the Temple ||@Assassin's Creed: Forsaken: reached [[Reginald Birch]] in 1735, who had hired mercenaries to kill Edward||. Birch's agent [[Lawrence Washington]] searched the colonies for over a decade without success (*Assassin's Creed: Rogue*). In 1754 Birch's protégé [[Haytham Kenway]] reached the door with the help of [[Kaniehtí:io]], but his [[Grand Temple Key]] did not fit. In 1760 [[Charles Lee]] led another expedition and attacked a boy on the way, [[Ratonhnhaké:ton]], ||@Assassin's Creed III: the secret son of Haytham and Kaniehtí:io. By 1782 he had destroyed the Colonial Templars, killed Lee and hidden the Key at the [[Davenport Homestead]] on Juno's instruction||."
+    },
+    {
+      "heading": "The Temple opened, 2012",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III",
+      "body": "[[William Miles]], [[Shaun Hastings]] and [[Rebecca Crane]] found the coordinates in Ezio's memories and brought Desmond there. He opened the door with Ezio's [[Apple of Eden 6|Apple]]. To open the inner gate he relived Haytham's and Ratonhnhaké:ton's memories to find the Key. Minerva appeared through a second [[Eye]] and told him to refuse Juno's request to activate the device. Activating it would free Juno and cost his life, she said, while refusing would leave him and many others alive after another disaster. Desmond activated it. The world was saved, he died and Juno was freed."
+    }
+  ],
+  "moments": [
+    {
+      "year": 875,
+      "circa": true,
+      "label": "c. 875",
+      "text": "Eivor Varinsdottir tracks Gorm Kjotvesson to Vinland, finds the Temple's entrance with his Crystal Ball and leaves without opening it. ||@Assassin's Creed: Valhalla: Eivor kills Gorm at Narfljot Camp||.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Eivor Varinsdottir",
+        "Gorm Kjotvesson",
+        "Vinland"
+      ]
+    },
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "A hologram of Minerva speaks to Ezio Auditore in the Vatican Vault and urges Desmond to find the Grand Temple.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Vatican Vault",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Minerva"
+      ]
+    },
+    {
+      "year": 1506,
+      "label": "1506",
+      "text": "Ezio and Leonardo da Vinci find the coordinates 43° 39' 19\" N, 75° 27' 42\" W in a vault beneath the Temple of Pythagoras.",
+      "media": [
+        "The Da Vinci Disappearance"
+      ],
+      "place": "Temple of Pythagoras",
+      "refs": [
+        "Leonardo da Vinci",
+        "Pythagorean Vault"
+      ]
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "Ahmet, Grand Master of the Byzantine Templars, begins looking for the Temple's location and organizes an excavation to find Altaïr's library at Masyaf.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Ahmet",
+        "Altaïr Ibn-La'Ahad",
+        "Masyaf"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Ezio keeps the Masyaf keys from Ahmet's Templars, opens Altaïr's library and speaks through the Apple to Desmond.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Desmond Miles"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1722,
+      "label": "1722",
+      "text": "Bartholomew Roberts, a Sage of Juno's late husband Aita, learns of the Temple and Juno's imprisonment through visions of a past life. ||@Assassin's Creed IV: Black Flag: His dying words puzzle his killer Edward Kenway||.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Bartholomew Roberts",
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 1735,
+      "label": "1735",
+      "text": "Reginald Birch takes Edward Kenway's journal and learns of the Temple in the New World.",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "refs": [
+        "Reginald Birch",
+        "Edward Kenway's journal"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Forsaken"
+    },
+    {
+      "year": 1754,
+      "label": "1754",
+      "text": "Haytham Kenway, sent by Birch with a key from Miko, is led to the Temple door by Kaniehtí:io and gives up when the key does not fit.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Frontier",
+      "refs": [
+        "Haytham Kenway",
+        "Kaniehtí:io",
+        "Miko"
+      ]
+    },
+    {
+      "year": 1760,
+      "label": "1760",
+      "text": "A Templar expedition under Charles Lee travels toward Kanatahséton to question its elders and attacks a boy on the way. ||@Assassin's Creed III: The boy is Ratonhnhaké:ton, the son of Haytham and Kaniehtí:io||.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Charles Lee",
+        "Kanatahséton",
+        "Ratonhnhaké:ton"
+      ]
+    },
+    {
+      "year": 1782,
+      "label": "By 1782",
+      "text": "Ratonhnhaké:ton has destroyed the Colonial Templars, killed Lee and taken the Key, which he hides at the Davenport Homestead on Juno's instruction.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Ratonhnhaké:ton",
+        "Charles Lee",
+        "Davenport Homestead"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "day": 21,
+      "label": "21 December 2012",
+      "text": "The date William Miles expects the second disaster to arrive.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "William Miles",
+        "Second Disaster"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Desmond Miles and his Assassin cell open the Temple. Desmond activates the global aurora borealis device and dies, and Juno is freed.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Juno",
+        "Global aurora borealis device"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 2012,
+      "label": "2012, hours later",
+      "text": "Abstergo Industries finds the Temple and takes Desmond's body and belongings, including his Hidden Blade, which is broken into pieces.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Abstergo Industries",
+        "Case Fisher"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Turin, New York",
+      "kind": "located-in",
+      "label": "town"
+    },
+    {
+      "to": "Frontier",
+      "kind": "located-in",
+      "label": "colonial region",
+      "note": "The entrance lies in the Black Creek region of the Frontier in the 18th century."
+    },
+    {
+      "to": "Temple (Isu)",
+      "kind": "part-of",
+      "label": "Isu temples",
+      "note": "It received the knowledge held by the other temples."
+    },
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "builders"
+    },
+    {
+      "to": "Capitoline Triad",
+      "kind": "owned-by",
+      "label": "overseers",
+      "note": "Jupiter, Minerva and Juno sorted and tested the solutions collected here."
+    },
+    {
+      "to": "Kanien'kehá:ka",
+      "kind": "served-by",
+      "label": "guardians",
+      "note": "They guarded the sanctuary on Juno's instruction."
+    },
+    {
+      "to": "Global aurora borealis device",
+      "kind": "owner-of",
+      "label": "device"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "The Da Vinci Disappearance",
+      "role": "mentioned",
+      "note": "Ezio and Leonardo find its coordinates beneath the Temple of Pythagoras."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Jupiter's holographic account shows the Temple and its location in the Synch Nexus."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "main-setting",
+      "note": "Haytham and Ratonhnhaké:ton are drawn to its entrance, and Desmond opens it in 2012."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "setting",
+      "note": "Only the entrance appears."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "Roberts speaks of visiting Juno there."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Letters tell of Lawrence Washington's search for it."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "Eivor reaches the entrance in Vinland."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In *Assassin's Creed III* the entrance can be visited during Ratonhnhaké:ton's and Haytham's memories, though the door stays closed. In *The Tyranny of King Washington* it is missing from the cave.",
+      "kind": "development"
+    },
+    {
+      "text": "The Temple's shape in Jupiter's holographic flashback in *Revelations* was an elevator shaft and a lobby. In *Assassin's Creed III* it became much larger and was divided into sections.",
+      "kind": "continuity"
+    },
+    {
+      "text": "*The Art of Assassin's Creed III* says the three sections of the Temple are meant as a computer server, sleeping quarters and a research facility.",
+      "kind": "development"
+    },
+    {
+      "text": "The barrier over the inner chambers carries an ouroboros circling a tetractys, and the Grand Temple Key that deactivates it also bears an ouroboros.",
+      "kind": "development"
+    },
+    {
+      "text": "Some fans took Jotunheim in *Assassin's Creed: Valhalla* for North America, which would make Gunnlod's vault there the Grand Temple. *Valhalla*'s lead writer Darby McDevitt rejected this and said Jotunheim was not in North America.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Grand Temple",
+      "url": "https://assassinscreed.fandom.com/wiki/Grand_Temple",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "islamic-golden-age",
+  "type": "event",
+  "wiki_title": "Islamic Golden Age",
+  "name": "Islamic Golden Age",
+  "aliases": [],
+  "tagline": "Era of scientific and cultural growth in the Abbasid Caliphate, 8th to 13th century",
+  "summary": "The Islamic Golden Age was a period of scientific and cultural growth, with a strong economy, in the history of Islam. It is traditionally dated from the founding of the House of Wisdom and ran to the 13th century, with Baghdad as its centre. It appears in *Assassin's Creed: Initiates* and *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 700,
+    "end": 1299,
+    "label": "Abbasid Caliphate, 8th to 13th century"
+  },
+  "facts": {
+    "place": "Abbasid Caliphate",
+    "outcome": "The era is traditionally taken to end with the Sack of Baghdad and the fall of the Abbasid Caliphate in the 13th century."
+  },
+  "sections": [
+    {
+      "heading": "The period and its limits",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The era is traditionally dated from the establishment of the [[House of Wisdom]] in the early 8th century. It lasted until the [[Sack of Baghdad]] and the collapse of the [[Abbasid Caliphate]] in the 13th century. Its setting was the Abbasid Caliphate, and the conflicts that ran alongside it include the [[Fourth Fitna]], the [[Anarchy at Samarra]], the [[Zanj Rebellion]], the [[Viking expansion]] and the [[Crusades]]."
+    },
+    {
+      "heading": "A family of Baghdad scholars",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "[[Thābit ibn Qurra]] emerged near the height of the period as a leading scholar of mathematics and mechanical engineering, and of medicine and the astral sciences. He moved to [[Baghdad]], then the centre of the Islamic world, and spent his years there teaching and studying, and he kept innovating. ||@Assassin's Creed: Initiates: He died in 901.||\n\nHis son [[Sinan ibn Thabit|Sinan]] became one of the city's most important [[Doctor|physicians]] and helped maintain and develop its public hospitals. His grandson [[Ibrahim ibn Sinan|Ibrahim]] went on to distinction as a mathematician."
+    }
+  ],
+  "moments": [
+    {
+      "year": 901,
+      "label": "901",
+      "text": "||Thābit ibn Qurra dies in Baghdad after a career of teaching and invention.||",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Thābit ibn Qurra"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Initiates"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "occurred-at",
+      "label": "Abbasid Caliphate"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "occurred-at",
+      "label": "Baghdad, centre of the Islamic world"
+    },
+    {
+      "to": "House of Wisdom",
+      "kind": "occurred-at",
+      "label": "House of Wisdom"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned",
+      "note": "Described in the Database entry Forward Thinker."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Islamic Golden Age",
+      "url": "https://assassinscreed.fandom.com/wiki/Islamic_Golden_Age",
+      "site": "acwiki"
+    }
+  ]
+}

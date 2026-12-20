@@ -1,0 +1,260 @@
+{
+  "id": "fall-of-masyaf",
+  "type": "event",
+  "wiki_title": "Fall of Masyaf",
+  "name": "Fall of Masyaf",
+  "aliases": [],
+  "tagline": "Mongol assault of 1257 on the Assassins' mountain fortress in Syria",
+  "summary": "In 1257 the Mongol army under Hülegü Khan marched on Masyaf, the fortress of the Levantine Brotherhood of Assassins in Syria. Its Mentor was Altaïr Ibn-La'Ahad, and the Mongols had come to avenge the death of Genghis Khan thirty years before.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1257,
+    "end": 1257,
+    "label": "Mongol invasion of the Levant"
+  },
+  "facts": {
+    "start": {
+      "year": 1257,
+      "month": 8,
+      "label": "August 1257",
+      "place": "Masyaf"
+    },
+    "place": "Masyaf",
+    "outcome": "The Assassins abandoned Masyaf and afterwards worked from Guilds spread across the world."
+  },
+  "sections": [
+    {
+      "heading": "Why the Mongols came",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Memories",
+        "Assassin's Creed: Reflections"
+      ],
+      "body": "[[Hülegü Khan]], grandson of [[Genghis Khan]], led the assault on the Assassin fortress of [[Masyaf]] to destroy the Order for the death of his grandfather in 1227. By then most Assassin strongholds east of the [[Levant]] had already fallen to the Mongols.\n\nThe Assassins had set that death in motion themselves. [[Altaïr Ibn-La'Ahad]], his wife [[Maria Thorpe|Maria]] and their son [[Darim Ibn-La'Ahad|Darim]] travelled to [[Western Xia]] to stop the Khan, together with the Mongolian Assassins [[Qulan Gal]] and [[Nergüi]]. They drove Genghis out of his camp, and ||@Assassin's Creed: The Secret Crusade: Darim and Qulan Gal killed him||. The party had to flee before they could take his [[Sword of Eden 2|Sword of Eden]], and the vengeful Mongols recovered it."
+    },
+    {
+      "heading": "The attack, August 1257",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "As the Mongol army moved through the Levant, razing Assassin fortresses on the way, the Mentor Altaïr was being interviewed at Masyaf by the brothers [[Niccolò Polo]] and [[Maffeo Polo]], who were recording his life and the history of the Order. In August 1257 a small Mongol skirmishing party reached Masyaf, with the main force close behind.\n\nMany Assassins had already gone out into the wider world to build up their numbers, yet a garrison remained and kept the Mongols at bay for a while. The attackers hit the village walls and fought along the ramparts until they were thrown back. In the middle of the fighting Altaïr called the Polos to the main courtyard and gave them his [[Altaïr Ibn-La'Ahad's Codex|Codex]]. He then led them out of the fortress, using the [[Apple of Eden 2|Apple of Eden]] to keep the Mongols away, and handed over his [[Memory Seals]]. The Seals doubled as the [[Masyaf Key|keys]] to his underground [[Library of Altaïr Ibn-La'Ahad|library]], and he told the brothers to hide them if they had to. When the Polos had gone, Altaïr led the remaining Assassins back into the fight."
+    },
+    {
+      "heading": "The sealed library",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "With the brothers away, Altaïr had the remaining Assassins and the villagers evacuated before the main Mongol army arrived to level the citadel. He stayed behind, meaning to shut himself in the library.\n\nHe told Darim that the library had to stay hidden at all costs and that Darim should be gone before the Mongols returned. After embracing his son he went in and sealed the Apple away. He pressed this last memory into the sixth and final Seal, and ||died there at the age of 92||."
+    },
+    {
+      "heading": "After the fall",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Memories",
+        "Assassin's Creed: Reflections"
+      ],
+      "body": "Masyaf stayed empty. The Assassins no longer worked from a single fortress but from [[Assassins Guild|Guilds]] in cities across the known world.\n\nThe Polos set out for [[Italy]] by way of [[Constantinople]], where they meant to hide the Seals. Two days into the journey a Mongol attacking party took the Codex from them and left only the Seals. In Constantinople they hid the Seals around the city, opened a trading post somewhere northwest of the [[Hagia Sophia]] and founded an [[Ottoman Brotherhood of Assassins|Assassin Guild]]. Their journal ends on the day the last Seal was hidden.\n\nHülegü kept campaigning in the [[Middle East]] for two more years. ||@Assassin's Creed: Memories: Nergüi hunted him down and killed him in 1265||, in revenge for the abandonment of Masyaf and for the torture Nergüi had suffered at the hands of the Khan's army while he was an [[Assassin apprentice|apprentice]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1227,
+      "label": "1227",
+      "text": "Genghis Khan dies in Western Xia after Altaïr's party drives him from his camp; the Mongols retake his Sword of Eden.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Memories",
+        "Assassin's Creed: Reflections"
+      ],
+      "place": "Western Xia",
+      "refs": [
+        "Genghis Khan",
+        "Darim Ibn-La'Ahad",
+        "Qulan Gal",
+        "Sword of Eden 2"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    },
+    {
+      "year": 1257,
+      "month": 8,
+      "label": "August 1257",
+      "text": "A Mongol skirmishing party reaches Masyaf and attacks the village walls and ramparts; the main army is not far behind.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Hülegü Khan",
+        "Niccolò Polo",
+        "Maffeo Polo"
+      ]
+    },
+    {
+      "year": 1257,
+      "label": "1257",
+      "text": "During the assault Altaïr gives his Codex to the Polo brothers in the courtyard, then escorts them out and hands them the Memory Seals.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad's Codex",
+        "Memory Seals",
+        "Niccolò Polo",
+        "Maffeo Polo"
+      ]
+    },
+    {
+      "year": 1257,
+      "label": "1257",
+      "text": "Altaïr seals the Apple of Eden in his library and dies there at 92.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Library of Altaïr Ibn-La'Ahad",
+        "Apple of Eden 2",
+        "Darim Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1257,
+      "circa": true,
+      "label": "c. 1257",
+      "text": "Two days into their journey from Masyaf, a Mongol party steals the Codex from the Polos, who keep the Seals and go on to hide them in Constantinople.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Memory Seals",
+        "Niccolò Polo",
+        "Maffeo Polo"
+      ]
+    },
+    {
+      "year": 1265,
+      "label": "1265",
+      "text": "Nergüi kills Hülegü Khan.",
+      "media": [
+        "Assassin's Creed: Memories",
+        "Assassin's Creed: Reflections"
+      ],
+      "refs": [
+        "Hülegü Khan",
+        "Nergüi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Memories"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Masyaf",
+      "kind": "occurred-at",
+      "label": "Assassin fortress"
+    },
+    {
+      "to": "Hülegü Khan",
+      "kind": "commanded-by",
+      "label": "Mongol commander"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "participated-in",
+      "label": "Mentor of the Levantine Assassins"
+    },
+    {
+      "to": "Darim Ibn-La'Ahad",
+      "kind": "participated-in",
+      "label": "Altaïr's son"
+    },
+    {
+      "to": "Niccolò Polo",
+      "kind": "participated-in",
+      "label": "chronicler of Altaïr's life",
+      "note": "Received Altaïr's Codex and Memory Seals."
+    },
+    {
+      "to": "Maffeo Polo",
+      "kind": "participated-in",
+      "label": "chronicler of Altaïr's life",
+      "note": "Travelled with his brother Niccolò."
+    },
+    {
+      "to": "Mongol Empire",
+      "kind": "enemy-of",
+      "label": "attacking power"
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "defenders of Masyaf"
+    },
+    {
+      "to": "Medieval Inquisition",
+      "kind": "successor-of",
+      "label": "preceding event"
+    },
+    {
+      "to": "Siege of Diaoyu Castle",
+      "kind": "predecessor-of",
+      "label": "following event"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "major",
+      "note": "First appearance; Niccolò Polo's journal records the attack."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "major",
+      "note": "Shows Altaïr handing over his Codex and sealing the library."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Reflections",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Blade of Shao Jun",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Fall of Masyaf",
+      "url": "https://assassinscreed.fandom.com/wiki/Fall_of_Masyaf",
+      "site": "acwiki"
+    }
+  ]
+}

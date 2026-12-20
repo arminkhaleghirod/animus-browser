@@ -1,0 +1,175 @@
+{
+  "id": "human-isu-war",
+  "type": "event",
+  "wiki_title": "Human-Isu War",
+  "name": "Human-Isu War",
+  "aliases": [],
+  "tagline": "Revolt of the Isu's engineered human workforce against its makers",
+  "summary": "The Human-Isu War was the conflict between the Isu and the humans they had bred as a docile workforce. It began when two humans, Adam and Eve, escaped their masters with a Piece of Eden, and it was fought across the whole world.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -75010,
+    "end": -75000,
+    "label": "First Civilization"
+  },
+  "facts": {
+    "start": {
+      "year": -75010,
+      "label": "75,010 BCE"
+    },
+    "end": {
+      "year": -75000,
+      "label": "75,000 BCE"
+    },
+    "place": "Earth",
+    "outcome": "The fighting ended abruptly, with both sides devastated."
+  },
+  "sections": [
+    {
+      "heading": "Why the humans rose",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "The [[Isu]] were few but technologically far ahead of their world, and they wanted a docile workforce. They accelerated the genetic evolution of an existing species and produced [[Human|humans]] (see [[Project Anthropos]]). Every human was born with a [[Neurotransmitter|neurotransmitter]] deep in the brain that left them open to the illusions and mind control of the [[Adamant|adamant]] in certain [[Piece of Eden|Pieces of Eden]].\n\nOver time, interbreeding between humans and the Isu produced individuals whose neurotransmitter was inactive or missing altogether. These [[Hybrid|hybrids]] developed an immunity to the control of the Pieces. In 75,010 BCE the humans [[Adam]] and [[Eve]] escaped their masters with a Piece of Eden known as the [[Apple of Eden 1|Apple]]. Their flight began the series of events that led to open war."
+    },
+    {
+      "heading": "The fighting",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The Isu were outnumbered, since they had bred humans in great numbers to work for them. The human side was led by those born immune to the Pieces, and hybrids with an acquired immunity fought beside them. On one side stood the human rebels under Adam and Eve, on the other the Isu, whose commanders are unknown.\n\nThe war kept most Isu from noticing a danger coming from the sky, a coronal mass ejection. A few of them saw that the war was futile and that extinction was near, and turned to making [[Six methods of salvation|six attempts]] to avert a future catastrophe. They sent what they learned to [[Temple (Isu)|temples]] built underground, both as shelter from the fighting and as warnings in case the Isu were wiped out.\n\n||@Assassin's Creed II: A solar flare then struck and burned much of the planet. The [[Great Catastrophe]] stopped the war at once, and both sides lost far more than they had expected.||"
+    },
+    {
+      "heading": "Aftermath and what survived",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "||@Assassin's Creed II: Both species were driven to the edge of extinction in the last days. The Isu, for all their technology, could not be saved from it, while humans came through because, as [[Minerva]] said in 1499, \"we built you to survive.\" Working together, the two species recovered and began preparing to prevent another such catastrophe, the [[Second Disaster|Second Disaster]]. Later still, the Isu died out entirely.||\n\nVery little evidence of the war survived into recorded history. By the late 12th century all knowledge of the Isu was gone, though their Pieces of Eden still shaped events as religious relics or as sources of miracles. By the early 21st century the [[Templars]] had rediscovered and reverse-engineered some Isu technology, which they used to bring about advances such as television and the Internet."
+    }
+  ],
+  "moments": [
+    {
+      "year": -75010,
+      "label": "75,010 BCE",
+      "text": "Adam and Eve escape their Isu masters with the Apple, and war between the two species follows.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Adam",
+        "Eve",
+        "Apple of Eden 1"
+      ]
+    },
+    {
+      "year": -75000,
+      "label": "75,000 BCE",
+      "text": "A solar flare strikes and ends the war abruptly with heavy losses on both sides.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Great Catastrophe"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1190,
+      "circa": true,
+      "label": "Late 12th century",
+      "text": "Knowledge of the Isu has been forgotten, and their Pieces of Eden are taken for religious relics or sources of miracles.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Piece of Eden"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "War of Unification",
+      "kind": "successor-of",
+      "label": "preceding war"
+    },
+    {
+      "to": "Great Catastrophe",
+      "kind": "predecessor-of",
+      "label": "catastrophe that interrupted it",
+      "note": "A solar flare ended the fighting.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Adam",
+      "kind": "commanded-by",
+      "label": "human commander"
+    },
+    {
+      "to": "Eve",
+      "kind": "commanded-by",
+      "label": "human commander"
+    },
+    {
+      "to": "Isu",
+      "kind": "enemy-of",
+      "label": "opposing side"
+    },
+    {
+      "to": "Earth",
+      "kind": "occurred-at",
+      "label": "worldwide"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Human-Isu War",
+      "url": "https://assassinscreed.fandom.com/wiki/Human-Isu_War",
+      "site": "acwiki"
+    }
+  ]
+}

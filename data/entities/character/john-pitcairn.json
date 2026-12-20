@@ -1,0 +1,276 @@
+{
+  "id": "john-pitcairn",
+  "type": "character",
+  "wiki_title": "John Pitcairn",
+  "name": "John Pitcairn",
+  "aliases": [],
+  "tagline": "Scottish Royal Marines officer who commanded British troops in Massachusetts in 1775",
+  "summary": "John Pitcairn was a Scottish-born Royal Marines officer stationed in Boston before the American Revolutionary War. A veteran soldier with a reputation as a peacekeeper, he led British troops at Lexington and Concord and at Bunker Hill. He is a historical figure and a member of the Colonial Rite of the Templar Order.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1722,
+    "end": 1775,
+    "label": "Colonial America"
+  },
+  "facts": {
+    "born": {
+      "year": 1722,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1722",
+      "place": "Dysart"
+    },
+    "died": {
+      "year": 1775,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1775",
+      "place": "Charlestown",
+      "cause": "assassinated at the Battle of Bunker Hill",
+      "killer": "Ratonhnhaké:ton"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Scottish",
+    "occupations": [
+      "Royal Marines officer",
+      "British Army officer"
+    ],
+    "affiliations": [
+      {
+        "group": "British Army"
+      },
+      {
+        "group": "American Rite of the Templar Order",
+        "from": 1754,
+        "to": 1775
+      }
+    ],
+    "historical": true,
+    "voice": "Robert Lawrenson",
+    "first_appearance": "Assassin's Creed III"
+  },
+  "sections": [
+    {
+      "heading": "A marine and a Templar",
+      "body": "John Pitcairn grew up in Scotland and left in 1746 to join the Royal Marines as a lieutenant, sent to colonial America as French and British tension grew. He rose to captain and did reconnaissance work. By 1754 he was also a Templar. Through the [[British Rite of the Templar Order]] he was a useful man for the new group in the colonies, and early that year [[Jeffery Amherst, 1st Baron Amherst|Commander Amherst]] had him moved to [[Copp's Hill Battery]] in [[Boston]] to help the other Templars.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "heading": "In Haytham Kenway's circle",
+      "body": "In Boston, General [[Edward Braddock]] noticed Pitcairn's unauthorised presence and had him arrested for desertion and treason. [[Haytham Kenway]] and [[Charles Lee]] arrived and revealed that both Lee and Pitcairn served Haytham on Templar orders. Lee pelted Braddock with horse manure, posing as an angry citizen, and drew him and his patrol into a dead end, where the three Templars killed the patrol. Haytham spared Braddock, and Pitcairn went with the pair to the [[Green Dragon Tavern]].\n\nThere he joined [[William Johnson]], [[Thomas Hickey]], [[Benjamin Church]] and Lee in Haytham's plan to infiltrate [[Southgate Fort]], kill the slaver [[Silas Thatcher]] and free his Kanien'kehá:ka slaves. They ambushed a slave convoy and entered the fort in the escorts' uniforms. Pitcairn mingled with the guards and kept them occupied while Haytham freed the captives. When Silas raised the alarm, Pitcairn fought off the guards, and Haytham and Church killed Silas.\n\nPitcairn then served in Canada in the [[French and Indian War]]. In July 1755 he rejoined the group at [[Lexington]] and helped attack Braddock's expedition to [[Fort Duquesne]]. ||In the chaos Haytham assassinated Braddock and learned where the Precursor site lay.|| He stayed in the army, built his name as a peacekeeper and was a Major by 1771.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "heading": "Lexington, Concord and Bunker Hill",
+      "body": "Unlike Braddock, Pitcairn preferred peace to fighting. His men liked him and his enemies respected him. He believed Britain had to remain in authority over the colonies and hoped diplomacy would replace war, and he was sent to settle the colonial rebellion.\n\nIn 1775 he led troops to Lexington and [[Concord]] to seize rebel weapons and arrest [[Samuel Adams]] and [[John Hancock]], intending to reach a negotiated settlement. At Lexington he ordered the rebels to disperse, and his first attack drove them back toward Concord. Beside a river with one bridge his men formed firing lines, but [[Ratonhnhaké:ton]], an Assassin, directed the opposing militia, and Pitcairn lost heavily and retreated.\n\nOn Bunker Hill the Continental Army under [[Israel Putnam]] besieged Boston while British frigates fired from the harbour. Pitcairn stayed inside the city until Ratonhnhaké:ton sabotaged the ships, which forced him out to a camp on [[Moulton's Hill]]. ||Ratonhnhaké:ton slipped through the firing lines into the camp and killed him as he addressed his men. Dying, he said he had wanted a truce and blamed the Assassin for the worse war to come. Ratonhnhaké:ton took a letter from his body, which exposed a Templar plot to assassinate [[George Washington]].||",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1722,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1722",
+      "text": "John Pitcairn is born in Dysart, Scotland.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Dysart"
+    },
+    {
+      "year": 1746,
+      "label": "1746",
+      "text": "Pitcairn leaves Scotland and enlists in the Royal Marines as a lieutenant.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 1754,
+      "label": "1754",
+      "text": "A Templar by now, Pitcairn is transferred to Copp's Hill Battery in Boston at Commander Amherst's arrangement.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Jeffery Amherst, 1st Baron Amherst"
+      ]
+    },
+    {
+      "year": 1754,
+      "label": "1754",
+      "text": "General Braddock has Pitcairn arrested in Boston for desertion and treason, and Haytham Kenway and Charles Lee free him.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Edward Braddock",
+        "Haytham Kenway",
+        "Charles Lee"
+      ]
+    },
+    {
+      "year": 1755,
+      "month": 7,
+      "label": "July 1755",
+      "text": "Pitcairn helps attack Braddock's expedition to Fort Duquesne, during which Haytham assassinates Braddock.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Fort Duquesne",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1771,
+      "label": "By 1771",
+      "text": "Pitcairn holds the rank of Major in the British Army.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 1775,
+      "label": "1775",
+      "text": "Pitcairn leads British troops at Lexington and Concord and retreats after Ratonhnhaké:ton directs the militia at the bridge.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Concord"
+    },
+    {
+      "year": 1775,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1775",
+      "text": "Pitcairn is killed by Ratonhnhaké:ton at the Battle of Bunker Hill.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Bunker Hill",
+      "refs": [
+        "Battle of Bunker Hill"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Haytham Kenway",
+      "kind": "served",
+      "label": "Templar leader",
+      "note": "Pitcairn served Haytham on Templar orders and joined his group in Boston."
+    },
+    {
+      "to": "Charles Lee",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "Lee and Pitcairn were both in Haytham's service when they met in Boston."
+    },
+    {
+      "to": "William Johnson",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "Thomas Hickey",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "Benjamin Church",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "Edward Braddock",
+      "kind": "enemy-of",
+      "label": "general who arrested him",
+      "note": "Braddock had Pitcairn arrested for desertion and treason in Boston."
+    },
+    {
+      "to": "Jeffery Amherst, 1st Baron Amherst",
+      "kind": "commanded-by",
+      "note": "Amherst arranged Pitcairn's move to Boston.",
+      "label": "commander"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "killed-by",
+      "label": "Assassin",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "enemy-of",
+      "label": "Assassin",
+      "note": "Ratonhnhaké:ton directed the militia against Pitcairn's troops at Concord."
+    },
+    {
+      "to": "American Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Colonial Rite"
+    },
+    {
+      "to": "British Army",
+      "kind": "member-of",
+      "label": "army"
+    },
+    {
+      "to": "Battle of Bunker Hill",
+      "kind": "participated-in",
+      "label": "British commander"
+    },
+    {
+      "to": "Battles of Lexington and Concord",
+      "kind": "participated-in",
+      "label": "British commander"
+    },
+    {
+      "to": "Boston",
+      "kind": "lived-in",
+      "label": "stationed there"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "British commander at Lexington, Concord and Bunker Hill, and a Templar in Haytham Kenway's group."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Pitcairn is a historical figure, voiced in Assassin's Creed III by Robert Lawrenson. In history ||he was shot dead at Bunker Hill by Peter Salem, a freed slave serving in the Continental Army, while leading the final British charge||. The painting *The Death of General Warren* shows this scene.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "John Pitcairn",
+      "url": "https://assassinscreed.fandom.com/wiki/John_Pitcairn",
+      "site": "acwiki"
+    }
+  ]
+}

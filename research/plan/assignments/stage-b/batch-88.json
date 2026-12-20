@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-b",
+  "batch": 88,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "sanctuary-of-delphi",
+      "title": "Sanctuary of Delphi",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sa/sanctuary-of-delphi.wiki",
+      "source_chars": 4707,
+      "wikipedia": null,
+      "output": "data/entities/location/sanctuary-of-delphi.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Oracle site and hidden Cult lair beneath the sanctuary"
+        }
+      ]
+    },
+    {
+      "id": "montreal",
+      "title": "Montreal",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/mo/montreal.wiki",
+      "source_chars": 4496,
+      "wikipedia": null,
+      "output": "data/entities/location/montreal.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Abstergo's facility where the analyst's hacking takes place"
+        }
+      ]
+    },
+    {
+      "id": "honno-ji",
+      "title": "Honnō-ji",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ho/honno-ji.wiki",
+      "source_chars": 4257,
+      "wikipedia": null,
+      "output": "data/entities/location/honno-ji.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Temple where Nobunaga is attacked and killed in 1582."
+        }
+      ]
+    },
+    {
+      "id": "palace-of-versailles",
+      "title": "Palace of Versailles",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pa/palace-of-versailles.wiki",
+      "source_chars": 4084,
+      "wikipedia": null,
+      "output": "data/entities/location/palace-of-versailles.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Where Shay finds and takes the box from Dorian."
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Where Charles Dorian is killed and Arno meets Élise."
+        }
+      ]
+    }
+  ]
+}

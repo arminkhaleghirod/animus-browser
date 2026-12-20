@@ -1,0 +1,205 @@
+{
+  "id": "train-hideout",
+  "type": "location",
+  "wiki_title": "Train Hideout",
+  "name": "Train Hideout",
+  "aliases": [
+    "Bertha"
+  ],
+  "tagline": "Steam train that was the mobile headquarters of the Frye twins in Victorian London",
+  "summary": "The Train Hideout is a private passenger train hauled by a steam locomotive. Its engineer Agnes MacBean named it Bertha. In 1868 it became the base of operations of the British Assassins Jacob and Evie Frye in London.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1831,
+    "end": 1868,
+    "label": "From a Scottish ironworks to the Rooks' base"
+  },
+  "facts": {
+    "kind": "hideout",
+    "parent": "London",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "From Garnkirk to Whitechapel",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "[[Mungo MacBean]], an ironworker and expert in steam-engine construction, built the train in Garnkirk, [[Scotland]], around 1831. He operated and owned it on the Garnkirk and Glasgow lines. In 1834 the English and Scottish rail lines merged and his health began to fail, so his eldest daughter [[Agnes MacBean|Agnes]] took his place on the locomotive under his name. The ruse lasted two years, until she was found out to be a woman. As punishment she was transferred to [[Starrick Industries]], where she worked directly for [[Rexford Kaylock]], the cruel [[Whitechapel]] leader of the Templar-allied [[Blighters]]. Agnes called the locomotive Bertha, and under Kaylock they worked for his illegal ends."
+    },
+    {
+      "heading": "The Assassins' base",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Forsaken"
+      ],
+      "body": "In early 1868 the Blighters and the new [[Rooks]], led by the British Assassins [[Jacob Frye|Jacob]] and [[Evie Frye]], fought a gang war for Whitechapel. Before the final fight Kaylock staked the train on a bet that his side would win. The Rooks won. ||@Assassin's Creed: Syndicate: Kaylock died, and the twins took Whitechapel and the locomotive.|| Agnes was still aboard, and they hired her to keep running it. [[Jayadeep Mir|Henry Green]], the only other Assassin in London, helped set it up as a mobile hideout. The city had lacked one since [[Reginald Birch]] and [[Haytham Kenway]] all but dismantled the British Brotherhood there over a century earlier.\n\nThe twins used the train to plan and track every known active Templar in London, and took a carriage to live in. [[Nigel Bumble]], found stalking Agnes in an attempt to join the Rooks, was allowed in after Evie questioned him and worked under Agnes tidying the train. Once a fire broke out in the engine after the driver's apprentice [[Bob]] fitted the wrong part, and the brakeless train ran burning through London until Evie and the driver regained control. Later the Blighters tracked Nigel to the train after he stole a [[Gatling gun]] from them. After the twins helped Maharaja [[Duleep Singh]] return stolen Punjabi gold to India, the Blighters hijacked the locomotive at [[Southwark]] station, and the twins chased them down and recovered it."
+    },
+    {
+      "heading": "The four carriages",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The first carriage, coupled to the locomotive, was the twins' living quarters, with a bed, a seat, a small fireplace, a study and a wardrobe. The second held the wall on which they pinned their Templar targets, the safe for the Rooks' earnings, a small library and Agnes's desk. Rooks gathered in the third, which had a small bar serving beer and ale and a booth for planning. Equipment and crafting materials went in the fourth, which also housed a black market dealer selling goods at reduced prices."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1831,
+      "circa": true,
+      "label": "c. 1831",
+      "text": "Mungo MacBean builds the train in Garnkirk, Scotland, and runs it on the Garnkirk and Glasgow lines.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Scotland"
+    },
+    {
+      "year": 1834,
+      "label": "1834",
+      "text": "The English and Scottish rail lines merge. With Mungo ill, his daughter Agnes takes his place on the locomotive in his name.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1836,
+      "circa": true,
+      "label": "c. 1836",
+      "text": "Agnes is found out to be a woman and transferred to Starrick Industries, where she works under Rexford Kaylock.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Whitechapel"
+    },
+    {
+      "year": 1868,
+      "month": 1,
+      "circa": true,
+      "label": "Early 1868",
+      "text": "The Rooks win the Whitechapel gang war, and Jacob and Evie Frye take possession of the train after Kaylock wagers it. Agnes stays on as its engineer.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Whitechapel",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city",
+      "note": "The train ran through the city."
+    },
+    {
+      "to": "Mungo MacBean",
+      "kind": "created-by",
+      "label": "builder and first owner"
+    },
+    {
+      "to": "Agnes MacBean",
+      "kind": "served-by",
+      "label": "engineer",
+      "note": "She named it Bertha and kept it running for the Assassins."
+    },
+    {
+      "to": "Rexford Kaylock",
+      "kind": "owned-by",
+      "label": "former owner",
+      "note": "He staked it on the Whitechapel gang war.",
+      "until": 1868
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "owned-by",
+      "label": "Assassin owner"
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "owned-by",
+      "label": "Assassin owner"
+    },
+    {
+      "to": "Jayadeep Mir",
+      "kind": "served-by",
+      "label": "Assassin ally",
+      "note": "Henry Green helped set up the train as a mobile hideout."
+    },
+    {
+      "to": "Nigel Bumble",
+      "kind": "served-by",
+      "label": "Rook and cleaner",
+      "note": "He tidied the train under Agnes."
+    },
+    {
+      "to": "Bob",
+      "kind": "served-by",
+      "label": "driver's apprentice"
+    },
+    {
+      "to": "Rooks",
+      "kind": "based-in",
+      "label": "gang",
+      "note": "The Rooks used the third carriage as their lounge."
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "based-in",
+      "label": "Assassin headquarters"
+    },
+    {
+      "to": "Blighters",
+      "kind": "enemy-of",
+      "label": "former owners and attackers",
+      "note": "They hijacked the locomotive at Southwark station."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "main-setting",
+      "note": "The Frye twins use it as their headquarters, and the Blighters attack it."
+    },
+    {
+      "media": "The Last Maharaja",
+      "role": "setting",
+      "note": "The Blighters hijack the locomotive at Southwark station and the twins recover it."
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Bertha is lettered for the Great Northern Railway Co. and looks loosely based on the Rover class built for the Great Western Railway between 1871 and 1888.",
+      "kind": "development"
+    },
+    {
+      "text": "In its final upgrade the locomotive appears to have been to Crewe, Doncaster and Horwich. Horwich carries builder's plates naming the London, Midland and Scottish Railway, which was not formed until 1923, when Horwich Works belonged to the Lancashire and Yorkshire Railway.",
+      "kind": "history"
+    },
+    {
+      "text": "The carriages resemble those of King Edward VII's Royal Train, though they are much shorter and use a different wheel arrangement.",
+      "kind": "development"
+    },
+    {
+      "text": "After its second upgrade the locomotive gains a nameplate reading Herdwicke, although Agnes still calls it Bertha. It may refer to the real locomotive Hardwicke, built in the 1890s for the London and North Western Railway.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Train Hideout",
+      "url": "https://assassinscreed.fandom.com/wiki/Train_Hideout",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": "jean-jacques-blaise-d-abbadie",
+  "type": "character",
+  "wiki_title": "Jean-Jacques Blaise d'Abbadie",
+  "name": "Jean-Jacques Blaise d'Abbadie",
+  "aliases": [],
+  "tagline": "French governor of Louisiana who ran New Orleans from 1763",
+  "summary": "D'Abbadie was a French naval officer who became governor of Louisiana in 1763 and lived in a luxurious mansion in New Orleans. He is an antagonist of *Assassin's Creed III: Liberation* and is mentioned in *Assassin's Creed: Rogue*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1726,
+    "end": 1765,
+    "label": "Colonial Louisiana"
+  },
+  "facts": {
+    "born": {
+      "year": 1726,
+      "label": "1726",
+      "place": "Audaux"
+    },
+    "died": {
+      "year": 1765,
+      "month": 2,
+      "day": 4,
+      "label": "4 February 1765",
+      "place": "New Orleans",
+      "cause": "musket wound",
+      "killer": "Aveline de Grandpré"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "naval officer",
+      "colonial administrator",
+      "governor of Louisiana"
+    ],
+    "affiliations": [
+      {
+        "group": "French Navy"
+      },
+      {
+        "group": "Kingdom of France",
+        "role": "Governor of Louisiana",
+        "from": 1763,
+        "to": 1765
+      },
+      {
+        "group": "Louisiana Rite of the Templar Order"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed III: Liberation"
+  },
+  "sections": [
+    {
+      "heading": "From naval prisoner to bureaucrat",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "D'Abbadie served in the [[French Navy]] during the [[War of the Austrian Succession]]. British forces captured him in 1746 and he was held as a prisoner of war until 1748, when the Treaty of Aix-la-Chapelle freed him. ||The Templar [[Charles Gabriel Sivert]] had helped secure his release.||\n\n||Sivert then found him a post in the naval bureaucracy, because the Templars wanted eyes and ears there. He told d'Abbadie nothing of the cause he was serving, judging him deeply stupid, but d'Abbadie did as he was told and his position and prominence grew.||"
+    },
+    {
+      "heading": "Governor of Louisiana",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "D'Abbadie became governor of [[Louisiana]] in 1763, after the secret Treaty of Fontainebleau, in which France ceded the territory to [[Spain]], and the Treaty of Paris. He was sent to [[New Orleans]] to run down the French garrison gradually. ||His orders were to prepare the colony for handover to Templar agents inside the Spanish government.|| He lived in the [[Governor's Mansion (New Orleans)|governor's mansion]].\n\n||His own wish was to keep the colony French. He struck a bargain with the Templar [[Rafael Joaquín de Ferrer]]: d'Abbadie would stay on as governor if he oversaw the handover to the Templars and supplied de Ferrer with [[Slavery|slaves]] and vagrants for an operation in [[Mexico]].|| They settled the terms at a soirée held at the mansion in February 1765."
+    },
+    {
+      "heading": "The soirée of February 1765",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "spoiler": "major",
+      "body": "The [[Assassins|Assassin]] [[Aveline de Grandpré]], who had learned of de Ferrer's activities in New Orleans, eavesdropped on the talks. Once de Ferrer had left for the party, d'Abbadie was alone in his office and Aveline attacked him. His guards came to his call, but they could not save him, and she mortally wounded him with a [[Firearms|musket]].\n\n[[Antonio de Ulloa]], another Templar, replaced him as governor in 1766."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1746,
+      "label": "1746",
+      "text": "Captured by British forces during the War of the Austrian Succession and held as a prisoner of war.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "French Navy",
+        "War of the Austrian Succession"
+      ]
+    },
+    {
+      "year": 1748,
+      "label": "1748",
+      "text": "Freed after the Treaty of Aix-la-Chapelle; ||the Templar Charles Gabriel Sivert helps arrange his release and a post in the naval bureaucracy||.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Charles Gabriel Sivert"
+      ]
+    },
+    {
+      "year": 1763,
+      "label": "1763",
+      "text": "Made Governor of Louisiana and sent to New Orleans to prepare the handover of the colony to Spain.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Louisiana",
+        "Spain"
+      ]
+    },
+    {
+      "year": 1765,
+      "month": 2,
+      "label": "February 1765",
+      "text": "Meets Rafael Joaquín de Ferrer at a soirée at his mansion to settle a deal over slaves, vagrants and the handover of the colony.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Governor's Mansion (New Orleans)",
+      "refs": [
+        "Rafael Joaquín de Ferrer"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1765,
+      "month": 2,
+      "day": 4,
+      "label": "4 February 1765",
+      "text": "||Shot dead in his office by Aveline de Grandpré after the meeting.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1766,
+      "label": "1766",
+      "text": "||Antonio de Ulloa replaces him as governor.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Antonio de Ulloa"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Charles Gabriel Sivert",
+      "kind": "served",
+      "label": "Templar patron",
+      "note": "Sivert freed him in 1748 and placed him in the naval bureaucracy.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "to": "Rafael Joaquín de Ferrer",
+      "kind": "ally-of",
+      "label": "Templar partner in a deal",
+      "note": "They agreed that d'Abbadie would keep his post in return for slaves and vagrants for Mexico.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "killed-by",
+      "label": "Assassin",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Antonio de Ulloa",
+      "kind": "predecessor-of",
+      "label": "successor as governor",
+      "note": "Ulloa took over the governorship in 1766."
+    },
+    {
+      "to": "French Navy",
+      "kind": "member-of",
+      "label": "officer"
+    },
+    {
+      "to": "Louisiana",
+      "kind": "ruled",
+      "label": "colony he governed",
+      "from": 1763,
+      "until": 1765
+    },
+    {
+      "to": "New Orleans",
+      "kind": "based-in"
+    },
+    {
+      "to": "Governor's Mansion (New Orleans)",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Louisiana Rite of the Templar Order",
+      "kind": "member-of",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "antagonist",
+      "note": "First appearance."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "His early career appears in the War Letters."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "||@Assassin's Creed III: Liberation: The real d'Abbadie died of a nervous disorder. In the game Aveline kills him.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jean-Jacques Blaise d'Abbadie",
+      "url": "https://assassinscreed.fandom.com/wiki/Jean-Jacques_Blaise_d'Abbadie",
+      "site": "acwiki"
+    }
+  ]
+}

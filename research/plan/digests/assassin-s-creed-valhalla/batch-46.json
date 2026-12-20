@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 46,
+  "of": 93,
+  "group": "chain 12 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/46.md",
+  "pages": [
+    {
+      "title": "Last Goodbyes",
+      "slug": "last-goodbyes",
+      "path": "research/cache/acwiki/text/la/last-goodbyes.wiki",
+      "date": "c. 889",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 7770
+    },
+    {
+      "title": "Fare Thee Well, Young Eagle",
+      "slug": "fare-thee-well-young-eagle",
+      "path": "research/cache/acwiki/text/fa/fare-thee-well-young-eagle.wiki",
+      "date": "c. 889",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 3551
+    },
+    {
+      "title": "Fare Thee Well, My Ravens",
+      "slug": "fare-thee-well-my-ravens",
+      "path": "research/cache/acwiki/text/fa/fare-thee-well-my-ravens.wiki",
+      "date": "c. 889",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 3823
+    }
+  ]
+}

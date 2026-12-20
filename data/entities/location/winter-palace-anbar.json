@@ -1,0 +1,77 @@
+{
+  "id": "winter-palace-anbar",
+  "type": "location",
+  "wiki_title": "Winter Palace, Anbar",
+  "name": "Winter Palace",
+  "aliases": [],
+  "tagline": "Palace in Anbar that housed Abbasid caliphs before Baghdad became the capital",
+  "summary": "The Winter Palace was a palace in Anbar where the Abbasid caliphs lived before Baghdad was founded as the empire's capital. In 861 it was the setting of a meeting between a caliph and his allies, and of a theft carried out by the thief Basim Ibn Ishaq.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 861,
+    "end": 861,
+    "label": "Abbasid Iraq, 861"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Anbar",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "A caliph's residence and a night in 861",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The Winter Palace stood in [[Anbar]] and housed the [[Abbasid Caliphate|Abbasid]] [[caliph]]s until [[Baghdad]] was founded as the capital.\n\nOn 11 December 861 the caliph [[al-Mutawakkil]] came to the palace with an envoy to meet his allies in the [[Order of the Ancients]]. He had been asked to find an artifact, and that night he showed them a large chest holding it. The Order confirmed the find and warned him never to look inside the chest.\n\nThe same night the thief [[Basim Ibn Ishaq]] and his friend [[Nehal]] broke into the palace to take the artifact for the Hidden Ones. Al-Mutawakkil caught Basim with it. ||Basim killed al-Mutawakkil with a dagger in self-defense||, then fled with the artifact while the caliph's son [[Al-Mu'tazz|Abu 'Abdallah]] called the guards after him."
+    }
+  ],
+  "moments": [
+    {
+      "year": 861,
+      "month": 12,
+      "day": 11,
+      "label": "11 December 861",
+      "text": "Al-Mutawakkil meets the Order of the Ancients at the palace and presents the chest. Later that night Basim and Nehal break in to steal it.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Anbar"
+    },
+    {
+      "year": 861,
+      "month": 12,
+      "day": 11,
+      "label": "11 December 861",
+      "text": "||Basim kills al-Mutawakkil in self-defense and escapes with the artifact.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Anbar",
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Anbar",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "Al-Mutawakkil meets the Order of the Ancients here, and Basim and Nehal break in to steal the artifact."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Winter Palace, Anbar",
+      "url": "https://assassinscreed.fandom.com/wiki/Winter_Palace,_Anbar",
+      "site": "acwiki"
+    }
+  ]
+}

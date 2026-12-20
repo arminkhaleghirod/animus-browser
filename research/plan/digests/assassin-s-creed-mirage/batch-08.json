@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-mirage",
+  "title": "Assassin's Creed: Mirage",
+  "batch": 8,
+  "of": 13,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-mirage/08.md",
+  "pages": [
+    {
+      "title": "The Return (Mirage)",
+      "slug": "the-return-mirage",
+      "path": "research/cache/acwiki/text/th/the-return-mirage.wiki",
+      "date": "860s",
+      "location": "Sharqiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 4498
+    },
+    {
+      "title": "The Head of the Snake",
+      "slug": "the-head-of-the-snake",
+      "path": "research/cache/acwiki/text/th/the-head-of-the-snake.wiki",
+      "date": "860s",
+      "location": "Anbar, Abbasid CaliphateBaghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 8728
+    },
+    {
+      "title": "Valley of Memory (memory)",
+      "slug": "valley-of-memory-memory",
+      "path": "research/cache/acwiki/text/va/valley-of-memory-memory.wiki",
+      "date": "860s",
+      "location": "Baghdad, Abbasid CaliphateAl-Ula, Abbasid Caliphate",
+      "source": "Basim ibn Ishaq",
+      "length": 4101
+    },
+    {
+      "title": "The Ones Who Remain",
+      "slug": "the-ones-who-remain",
+      "path": "research/cache/acwiki/text/th/the-ones-who-remain.wiki",
+      "date": "860s",
+      "location": "Southern Wilds, Abbasid Caliphate",
+      "source": "Basim ibn Ishaq",
+      "length": 13815
+    },
+    {
+      "title": "Wares and Shadows",
+      "slug": "wares-and-shadows",
+      "path": "research/cache/acwiki/text/wa/wares-and-shadows.wiki",
+      "date": "860s",
+      "location": "AlUla, Abbasid Caliphate",
+      "source": "Basim ibn Ishaq",
+      "length": 4122
+    },
+    {
+      "title": "The Heart of Corruption",
+      "slug": "the-heart-of-corruption",
+      "path": "research/cache/acwiki/text/th/the-heart-of-corruption.wiki",
+      "date": "860s",
+      "location": "AlUla, Abbasid Caliphate",
+      "source": "Basim ibn Ishaq",
+      "length": 15078
+    },
+    {
+      "title": "House of Memories",
+      "slug": "house-of-memories",
+      "path": "research/cache/acwiki/text/ho/house-of-memories.wiki",
+      "date": "860s",
+      "location": "al-Ula Oasis, Abbasid Caliphate",
+      "source": "Basim ibn Ishaq",
+      "length": 5188
+    }
+  ]
+}

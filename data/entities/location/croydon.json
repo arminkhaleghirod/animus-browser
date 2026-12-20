@@ -1,0 +1,129 @@
+{
+  "id": "croydon",
+  "type": "location",
+  "wiki_title": "Croydon",
+  "name": "Croydon",
+  "aliases": [
+    "Croindene"
+  ],
+  "tagline": "Town in southeast England, home to a Templar ironworks and laboratory in 1868",
+  "summary": "Croydon is a town and borough in southeast England. It was known as Croindene in the Middle Ages and lay in Sussex before it became part of Greater London. Raven Clan Vikings met there in 875, and in 1868 it was home to a Templar factory and laboratory.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 875,
+    "end": 1868,
+    "label": "Viking Age to Victorian era"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "England",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Croindene, 875",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "In 875 the [[Raven Clan]] shieldmaiden [[Eivor Varinsdottir]] called her allies to Croindene, then part of Sussex, and worked out the [[Siege of Portcestre|attack]] on [[Portcestre]] with them. The target there was the [[Order of the Ancients]] [[Maegester]] [[Fulke]], and Eivor also meant to free her adoptive brother [[Sigurd Styrbjornsson]]."
+    },
+    {
+      "heading": "Templar Croydon, 1868",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The [[Templars]] had a strong hold on the town in the 19th century. [[Ferris Ironworks]], their iron factory, stood there, and so did a laboratory where the Templar scientist [[David Brewster]] carried out experiments on [[Piece of Eden|Pieces of Eden]]. In February 1868 the [[Assassins]] gave the twins [[Jacob Frye|Jacob]] and [[Evie Frye]] the job of eliminating Brewster and [[Rupert Ferris]], who owned the ironworks. ||The twins killed both men||.\n\nThe twins then reported to [[George Westhouse]] and said they wanted to hit the Templars in [[London]]. George told them they were not ready, so they went behind his back and took a train from Croydon to London."
+    }
+  ],
+  "moments": [
+    {
+      "year": 875,
+      "label": "875",
+      "text": "Eivor meets her allies in Croindene to plan the assault on Portcestre.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Eivor Varinsdottir",
+        "Portcestre",
+        "Fulke",
+        "Sigurd Styrbjornsson"
+      ]
+    },
+    {
+      "year": 1868,
+      "month": 2,
+      "label": "February 1868",
+      "text": "Jacob and Evie Frye are sent to Croydon to eliminate Rupert Ferris and David Brewster.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye",
+        "Rupert Ferris",
+        "David Brewster"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "After the assassinations the twins report to George Westhouse, then secretly take a train from Croydon to London.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye",
+        "George Westhouse",
+        "London"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "relations": [
+    {
+      "to": "England",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Sussex",
+      "kind": "located-in",
+      "label": "county",
+      "note": "The town was originally part of Sussex before becoming part of Greater London."
+    },
+    {
+      "to": "Templars",
+      "kind": "owned-by",
+      "label": "Templars",
+      "note": "The Templars ran Ferris Ironworks and the Brewster laboratory there in the 19th century.",
+      "certainty": "inferred"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "The twins eliminate Rupert Ferris and David Brewster here, then leave for London."
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "Eivor meets her allies in Croindene to plan the assault on Portcestre."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Croydon",
+      "url": "https://assassinscreed.fandom.com/wiki/Croydon",
+      "site": "acwiki"
+    }
+  ]
+}

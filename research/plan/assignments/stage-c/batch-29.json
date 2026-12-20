@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 29,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "talal",
+      "title": "Talal",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ta/talal.wiki",
+      "source_chars": 8509,
+      "wikipedia": null,
+      "output": "data/entities/character/talal.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Jerusalem slaver and Templar, one of the nine targets"
+        }
+      ]
+    },
+    {
+      "id": "leandros",
+      "title": "Leandros",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/le/leandros.wiki",
+      "source_chars": 8430,
+      "wikipedia": null,
+      "output": "data/entities/character/leandros.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "antagonist",
+          "note": "Templar captain who captures Ezio at Masyaf"
+        }
+      ]
+    },
+    {
+      "id": "chrysis",
+      "title": "Chrysis",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ch/chrysis.wiki",
+      "source_chars": 8253,
+      "wikipedia": null,
+      "output": "data/entities/character/chrysis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Asklepios priestess who abducted Alexios for the Cult"
+        }
+      ]
+    }
+  ]
+}

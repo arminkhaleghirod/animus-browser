@@ -1,0 +1,24 @@
+[
+  {
+    "path": "fixtures/testa-bust.jpg",
+    "title": "Bust of Testa Fixturo",
+    "author": "A. Fixture",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://fixture.invalid/commons/testa-bust",
+    "width": 0,
+    "height": 1200,
+    "caption": "A marble bust."
+  },
+  {
+    "path": "fixtures/testa-coin.png",
+    "title": "Coin of Testa Fixturo",
+    "author": "B. Fixture",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_url": "https://fixture.invalid/commons/testa-coin",
+    "width": 600,
+    "height": 600,
+    "caption": "A silver coin."
+  }
+]

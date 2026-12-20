@@ -1,0 +1,175 @@
+{
+  "id": "valkyrie",
+  "type": "faction",
+  "wiki_title": "Valkyrie",
+  "name": "Valkyrie",
+  "aliases": [
+    "Valkyries"
+  ],
+  "tagline": "Elite guard of the Isu Æsir, later remembered in Norse myth as escorts of the dead",
+  "summary": "The Valkyries were an elite unit of protectors that the Æsir used in the Isu Era to guard people and places of high value. Norse mythology later remembered them as an all-female band who led fallen warriors to Valhalla. Their name and image return in the Viking age in *Assassin's Creed: Valhalla*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "end": -75000,
+    "label": "Isu Era"
+  },
+  "facts": {
+    "kind": "military",
+    "dissolved": {
+      "year": -75000,
+      "circa": true,
+      "label": "c. 75,000 BCE"
+    },
+    "headquarters": "Ásgarðr",
+    "parent": "Æsir",
+    "creed": "To guard the people and places the Æsir valued most."
+  },
+  "sections": [
+    {
+      "heading": "Guardians of the Æsir",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed III"
+      ],
+      "body": "The Valkyries were an elite unit of protectors that the [[Æsir]] used during the [[Isu Era]], founded by [[Odin]] and [[Freyja]] and based in [[Ásgarðr]]. After the [[Great Catastrophe]], [[Norse mythology]] remembered them as an all-female group of psychopomps who led the spirits of fallen warriors to [[Valhalla (afterlife)|Valhalla]]. They were active until about 75,000 BCE.\n\nOne Valkyrie, [[Hildr]], was Chief Guardian of [[Eden Ring Station]] and bodyguard to Freyja, ||@Assassin's Creed: Valhalla: and later entered a secret relationship with her client||. Staff at the station watched the activity of the [[Sun]] and projected that a coronal mass ejection would hit the [[Earth]] and cause an extinction event unless the energy was diverted or dispersed. The Isu who had not fallen to infighting tried [[Six methods of salvation|many methods]]. The second attempt was to stretch the personal energy shield of the [[Rings of Eden]] over the whole planet. Its power demand was out of reach: it could not have saved even one city in time, and the project was dropped, which meant the Station would close. Hildr asked the Isu [[High Council]] for an extension and more resources, and never went back to her post."
+    },
+    {
+      "heading": "Hildr, Odin and Freyja's medallion",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "About then Hildr learned that ||Odin had a secret plan for himself and eight others to survive the catastrophe while Ásgarðr and the [[Nine Realms]] burned||. She was furious and organized the Valkyries into a revolt. ||Freyja told her husband of the plan, and Odin put down the resistance, imprisoned Hildr, locked away her [[armor]] and took her immortality||.\n\nFreyja later regretted her part and [[Smuggling|smuggled]] her [[Freya's medallion|medallion]] into Hildr's cell. Hildr resented the gift and had it sent to her daughters. They handed it down to their own descendants together with a burning wish for revenge on Odin and on whatever form he would take in the future. ||Hildr survived the Sun's devastation in her underground cell, but starved to death||."
+    },
+    {
+      "heading": "Hildiran and the modern echo",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Dawn of Ragnarök"
+      ],
+      "body": "Hildr's line eventually reached [[Hildiran]], a [[Norse people|Norse]] woman living in [[England]] in the 9th century. ||@Assassin's Creed: Valhalla: She manipulated the [[Vikings|Viking]] [[Eivor Varinsdottir]], an [[Isu incarnation|incarnation]] of Odin, into helping her find and open [[Odin's Vault]], so that she could take Hildr's armor and use it to try to kill Eivor in her family's ancestral revenge. Eivor defeated her, and Hildiran made peace once she saw that Eivor was a different person from Odin||.\n\nOther Valkyries are [[Brunhild]] and [[Kára]]. Kára's domain lay in [[Svaladal]] in [[Svartálfaheimr]]. In 2020, while [[Layla Hassan]] relived Eivor's [[Genetic memory|genetic memories]], she added Valkyrie-themed [[Animus mod]]s to her [[Animus]] session. With them Eivor could wear a Valkyrie [[Valkyrie Set|armor set]], decorate [[Ravensthorpe]] with Valkyrie statues, and display Valkyrie sails on her [[longship]], the ''[[Sea-Chariot]]''."
+    }
+  ],
+  "moments": [
+    {
+      "year": -75000,
+      "circa": true,
+      "label": "Until c. 75,000 BCE",
+      "text": "The Valkyries remain active until about this time, the era of the Great Catastrophe.",
+      "place": "Ásgarðr"
+    },
+    {
+      "year": 2020,
+      "label": "2020",
+      "text": "Layla Hassan adds Valkyrie-themed Animus mods to her session of Eivor's memories: an armor set, statues for Ravensthorpe and sails for the Sea-Chariot.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Layla Hassan",
+        "Eivor Varinsdottir",
+        "Ravensthorpe"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Æsir",
+      "kind": "part-of",
+      "label": "parent group"
+    },
+    {
+      "to": "Odin",
+      "kind": "created-by",
+      "label": "founder"
+    },
+    {
+      "to": "Freyja",
+      "kind": "created-by",
+      "label": "founder"
+    },
+    {
+      "to": "Ásgarðr",
+      "kind": "based-in",
+      "label": "headquarters"
+    },
+    {
+      "to": "Eden Ring Station",
+      "kind": "based-in",
+      "label": "post",
+      "note": "Hildr was the station's Chief Guardian."
+    },
+    {
+      "to": "Hildr",
+      "kind": "served-by",
+      "label": "Chief Guardian of Eden Ring Station",
+      "note": "She was also Freyja's bodyguard."
+    },
+    {
+      "to": "Brunhild",
+      "kind": "served-by",
+      "label": "Valkyrie"
+    },
+    {
+      "to": "Kára",
+      "kind": "served-by",
+      "label": "Valkyrie"
+    },
+    {
+      "to": "Odin",
+      "kind": "enemy-of",
+      "label": "founder",
+      "note": "Hildr led the Valkyries in revolt against his secret plan.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Freyja",
+      "kind": "betrayed-by",
+      "label": "informer",
+      "note": "She told Odin of the planned revolt.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Hildiran",
+      "kind": "predecessor-of",
+      "label": "successor",
+      "note": "Hildiran descends from Hildr."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "First mention."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "supporting",
+      "note": "Valkyrie statues, an armor set and ship sails come from Animus mods. The Mastery Challenge tells Hildr's story."
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "supporting",
+      "note": "First appearance."
+    },
+    {
+      "media": "The Forgotten Saga",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned",
+      "note": "In The Ravens' Wound."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Valkyrie",
+      "url": "https://assassinscreed.fandom.com/wiki/Valkyrie",
+      "site": "acwiki"
+    }
+  ]
+}

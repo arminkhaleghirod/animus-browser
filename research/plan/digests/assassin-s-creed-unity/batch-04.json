@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-unity",
+  "title": "Assassin's Creed: Unity",
+  "batch": 4,
+  "of": 6,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-unity/04.md",
+  "pages": [
+    {
+      "title": "The King's Correspondence",
+      "slug": "the-king-s-correspondence",
+      "path": "research/cache/acwiki/text/th/the-king-s-correspondence.wiki",
+      "date": "10 August 1792",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 11129
+    },
+    {
+      "title": "September Massacres (memory)",
+      "slug": "september-massacres-memory",
+      "path": "research/cache/acwiki/text/se/september-massacres-memory.wiki",
+      "date": "2 September 1792",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 8311
+    },
+    {
+      "title": "Starving Times",
+      "slug": "starving-times",
+      "path": "research/cache/acwiki/text/st/starving-times.wiki",
+      "date": "31 October 1792",
+      "location": "Paris, French Republic",
+      "source": "Arno Dorian",
+      "length": 3670
+    },
+    {
+      "title": "Hoarders",
+      "slug": "hoarders",
+      "path": "research/cache/acwiki/text/ho/hoarders.wiki",
+      "date": "31 October 1792",
+      "location": "Paris, French Republic",
+      "source": "Arno Dorian",
+      "length": 10778
+    },
+    {
+      "title": "The Escape (Unity)",
+      "slug": "the-escape-unity",
+      "path": "research/cache/acwiki/text/th/the-escape-unity.wiki",
+      "date": "31 October 1792",
+      "location": "Paris, French Republic",
+      "source": "Arno Dorian",
+      "length": 5839
+    },
+    {
+      "title": "A Dinner Engagement",
+      "slug": "a-dinner-engagement",
+      "path": "research/cache/acwiki/text/a-/a-dinner-engagement.wiki",
+      "date": "20 January 1793",
+      "location": "Paris, French Republic",
+      "source": "Arno Dorian",
+      "length": 10672
+    },
+    {
+      "title": "The Execution",
+      "slug": "the-execution",
+      "path": "research/cache/acwiki/text/th/the-execution.wiki",
+      "date": "21 January 1793",
+      "location": "Paris, French Republic",
+      "source": "Arno Dorian",
+      "length": 7115
+    }
+  ]
+}

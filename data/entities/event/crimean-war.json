@@ -1,0 +1,186 @@
+{
+  "id": "crimean-war",
+  "type": "event",
+  "wiki_title": "Crimean War",
+  "name": "Crimean War",
+  "aliases": [],
+  "tagline": "War of 1853 to 1856 in which Britain, France and the Ottomans stopped Russian expansion",
+  "summary": "The Crimean War was fought from 1853 to 1856, mostly in the Crimea. Britain, France, the Ottoman Empire and Sardinia allied against the Russian Empire. In *Assassin's Creed: Syndicate* it is told through database entries, and the Templar Lord Cardigan led the Charge of the Light Brigade.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1853,
+    "end": 1856,
+    "label": "Victorian Era"
+  },
+  "facts": {
+    "start": {
+      "year": 1853,
+      "label": "1853"
+    },
+    "end": {
+      "year": 1856,
+      "label": "1856"
+    },
+    "place": "Black Sea",
+    "outcome": "The allies took Sevastopol, the Black Sea was declared neutral, and Moldavia and Wallachia became independent."
+  },
+  "sections": [
+    {
+      "heading": "Why the war began",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The war began as a quarrel over whether Catholic or Orthodox Christians should control the churches of the Holy Land. The historian [[Shaun Hastings]] argued that it was really about whether Britain or Russia was allowed the bigger empire. Emperor [[Napoleon III]] sent a warship into the [[Black Sea]] to force Sultan [[Abdülmecid I]] to recognize French Catholicism as the authority over the Christian sites there, which the Eastern Orthodox Church had controlled. Tsar [[Nicholas I of Russia]] answered by sending two corps to the banks of the Danube. Relations soured, and Britain and France, wary of Russian expansion and with troops already in the area, allied with the [[Ottoman Empire]]. [[Sardinia]] joined them as well.\n\nThe allies checked the [[Russian Empire]]'s advance into Ottoman territory and secured the neutrality of the Black Sea. Behind the religious quarrel lay the balance of power in Europe, and the war effectively dismantled the Concert of Europe, which had kept the continent relatively peaceful since the Napoleonic Wars."
+    },
+    {
+      "heading": "The fighting",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Britain entered the war in 1854. [[Florence Nightingale]] went to the front as a nurse leading 38 volunteer nurses and 15 nuns whom she had recruited personally. She went home in 1855 and founded the Nightingale Fund for nurse training.\n\nOn 24 October 1854 the allies had settled in for a long winter siege of the Russian port of Sevastopol when the [[Battle of Balaclava]] was fought. Its outcome was undecided, and the British suffered many deaths. The [[British Rite of the Templar Order|British]] [[Templars|Templar]] [[James Brudenell, 7th Earl of Cardigan|Lord Cardigan]] led the Charge of the Light Brigade. Once he judged the battle lost, he withdrew to his own yacht and dined on champagne.\n\nCommanders on every side were widely seen as incompetent. Exploding artillery shells, railways and the telegraph shaped it, and it was among the first wars covered by the press, and photographs showed the public the horrors of the front. It ended in 1856 when the allies took Sevastopol. Russia sued for peace, the Black Sea was declared neutral, and Moldavia and Wallachia were made independent. About half a million people died, and the war brought demands for military reform and fed nationalist movements in Eastern Europe."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1853,
+      "label": "1853",
+      "text": "The Crimean War begins as a dispute over which Christians control the Holy Land's churches.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Black Sea",
+      "refs": []
+    },
+    {
+      "year": 1854,
+      "label": "1854",
+      "text": "Britain enters the war. Florence Nightingale goes to the front as a nurse with 38 volunteers and 15 nuns.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "United Kingdom",
+        "Florence Nightingale"
+      ]
+    },
+    {
+      "year": 1854,
+      "month": 10,
+      "day": 24,
+      "label": "24 October 1854",
+      "text": "The Battle of Balaclava is fought while the allies settle in to besiege Sevastopol. Lord Cardigan leads the Charge of the Light Brigade and then retires to his yacht.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Battle of Balaclava",
+        "James Brudenell, 7th Earl of Cardigan"
+      ]
+    },
+    {
+      "year": 1855,
+      "label": "1855",
+      "text": "Florence Nightingale returns home and founds the Nightingale Fund to train nurses.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Florence Nightingale"
+      ]
+    },
+    {
+      "year": 1856,
+      "label": "1856",
+      "text": "The allies take Sevastopol and Russia sues for peace. The Black Sea is declared neutral, and Moldavia and Wallachia become independent.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Wallachia",
+        "Black Sea"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Black Sea",
+      "kind": "occurred-at",
+      "label": "sea it left neutral"
+    },
+    {
+      "to": "United Kingdom",
+      "kind": "participated-in",
+      "label": "member of the allied side"
+    },
+    {
+      "to": "France",
+      "kind": "participated-in",
+      "label": "member of the allied side"
+    },
+    {
+      "to": "Ottoman Empire",
+      "kind": "participated-in",
+      "label": "member of the allied side"
+    },
+    {
+      "to": "Sardinia",
+      "kind": "participated-in",
+      "label": "member of the allied side"
+    },
+    {
+      "to": "Russian Empire",
+      "kind": "enemy-of",
+      "label": "opposing empire"
+    },
+    {
+      "to": "Napoleon III",
+      "kind": "participated-in",
+      "label": "French emperor who sent a warship into the Black Sea"
+    },
+    {
+      "to": "Abdülmecid I",
+      "kind": "participated-in",
+      "label": "Ottoman sultan"
+    },
+    {
+      "to": "Nicholas I of Russia",
+      "kind": "participated-in",
+      "label": "Russian tsar who sent two corps to the Danube"
+    },
+    {
+      "to": "James Brudenell, 7th Earl of Cardigan",
+      "kind": "participated-in",
+      "label": "Templar who led the Charge of the Light Brigade"
+    },
+    {
+      "to": "Florence Nightingale",
+      "kind": "participated-in",
+      "label": "nurse at the front"
+    },
+    {
+      "to": "Battle of Balaclava",
+      "kind": "participated-in",
+      "label": "battle of the siege of Sevastopol"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned",
+      "note": "Described in the database entries on the war, Balaclava, Lord Cardigan and Florence Nightingale."
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Crimean War",
+      "url": "https://assassinscreed.fandom.com/wiki/Crimean_War",
+      "site": "acwiki"
+    }
+  ]
+}

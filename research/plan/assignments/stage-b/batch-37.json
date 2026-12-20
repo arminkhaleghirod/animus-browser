@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 37,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "wasif-al-turki",
+      "title": "Wasif al-Turki",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/wa/wasif-al-turki.wiki",
+      "source_chars": 10453,
+      "wikipedia": null,
+      "output": "data/entities/character/wasif-al-turki.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Order leader in Sharqiyah who executes Beshi."
+        }
+      ]
+    },
+    {
+      "id": "john-standish",
+      "title": "John Standish",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/jo/john-standish.wiki",
+      "source_chars": 10424,
+      "wikipedia": null,
+      "output": "data/entities/character/john-standish.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "antagonist",
+          "note": "Abstergo IT head who hacks, tries to poison the analyst"
+        }
+      ]
+    },
+    {
+      "id": "beshi",
+      "title": "Beshi",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/be/beshi.wiki",
+      "source_chars": 9891,
+      "wikipedia": null,
+      "output": "data/entities/character/beshi.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Ali's second-in-command, executed by Wasif al-Turki."
+        }
+      ]
+    }
+  ]
+}

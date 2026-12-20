@@ -1,0 +1,42 @@
+{
+  "assignment": "stage-b",
+  "batch": 65,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "1751-port-au-prince-earthquake",
+      "title": "1751 Port-au-Prince earthquake",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/17/1751-port-au-prince-earthquake.wiki",
+      "source_chars": 1973,
+      "wikipedia": null,
+      "output": "data/entities/event/1751-port-au-prince-earthquake.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Haiti quake that the box is tied to."
+        }
+      ]
+    },
+    {
+      "id": "islamic-golden-age",
+      "title": "Islamic Golden Age",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/is/islamic-golden-age.wiki",
+      "source_chars": 1722,
+      "wikipedia": null,
+      "output": "data/entities/event/islamic-golden-age.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "The scholarly era that frames Baghdad's House of Wisdom and science."
+        }
+      ]
+    }
+  ]
+}

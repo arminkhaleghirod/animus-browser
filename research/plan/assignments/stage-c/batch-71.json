@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 71,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "da-irat-al-mal",
+      "title": "Da'irat Al-mal",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/da/da-irat-al-mal.wiki",
+      "source_chars": 2092,
+      "wikipedia": null,
+      "output": "data/entities/concept/da-irat-al-mal.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Baghdad's grand annual auction where Ning is unmasked."
+        }
+      ]
+    },
+    {
+      "id": "alligator",
+      "title": "Alligator",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/al/alligator.wiki",
+      "source_chars": 1887,
+      "wikipedia": null,
+      "output": "data/entities/concept/alligator.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Bayou predators that shape the route through the trees"
+        }
+      ]
+    },
+    {
+      "id": "cyclops",
+      "title": "Cyclops",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/cy/cyclops.wiki",
+      "source_chars": 1886,
+      "wikipedia": null,
+      "output": "data/entities/concept/cyclops.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Mythic race behind the Cyclops of Kephallonia and Brontes"
+        }
+      ]
+    },
+    {
+      "id": "ra-s-al-af-a",
+      "title": "Ra's Al-Af'a",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ra/ra-s-al-af-a.wiki",
+      "source_chars": 1532,
+      "wikipedia": null,
+      "output": "data/entities/concept/ra-s-al-af-a.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "The Order's hidden leader that Basim tries to unmask."
+        }
+      ]
+    }
+  ]
+}

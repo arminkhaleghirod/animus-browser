@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "batch": 5,
+  "of": 12,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-iii/05.md",
+  "pages": [
+    {
+      "title": "On Johnson's Trail",
+      "slug": "on-johnson-s-trail",
+      "path": "research/cache/acwiki/text/on/on-johnson-s-trail.wiki",
+      "date": "12 October - 6 November 1773",
+      "location": "Davenport Homestead, Massachusetts Bay, British AmericaBoston, Massachusetts Bay, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 11141
+    },
+    {
+      "title": "The Angry Chef",
+      "slug": "the-angry-chef",
+      "path": "research/cache/acwiki/text/th/the-angry-chef.wiki",
+      "date": "3 December 1773",
+      "location": "Boston, Massachusetts Bay, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 5290
+    },
+    {
+      "title": "The Tea Party",
+      "slug": "the-tea-party",
+      "path": "research/cache/acwiki/text/th/the-tea-party.wiki",
+      "date": "16 December 1773",
+      "location": "Boston, Massachusetts Bay, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 6257
+    },
+    {
+      "title": "Hostile Negotiations",
+      "slug": "hostile-negotiations",
+      "path": "research/cache/acwiki/text/ho/hostile-negotiations.wiki",
+      "date": "11 July 1774",
+      "location": "John's Town, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 6753
+    },
+    {
+      "title": "The Midnight Ride",
+      "slug": "the-midnight-ride",
+      "path": "research/cache/acwiki/text/th/the-midnight-ride.wiki",
+      "date": "18 April 1775",
+      "location": "Davenport Homestead, Massachusetts Bay, British America Boston, Massachusetts Bay, British America Massachusetts Bay, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 10893
+    },
+    {
+      "title": "Lexington and Concord",
+      "slug": "lexington-and-concord",
+      "path": "research/cache/acwiki/text/le/lexington-and-concord.wiki",
+      "date": "19 April 1775",
+      "location": "Frontier, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 6786
+    },
+    {
+      "title": "Conflict Looms",
+      "slug": "conflict-looms",
+      "path": "research/cache/acwiki/text/co/conflict-looms.wiki",
+      "date": "15 – 17 June 1775",
+      "location": "Philadelphia, Pennsylvania, British America Charlestown, Massachusetts Bay, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 7827
+    }
+  ]
+}

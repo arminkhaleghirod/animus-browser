@@ -1,0 +1,198 @@
+{
+  "id": "library-of-altair-ibn-la-ahad",
+  "type": "location",
+  "wiki_title": "Library of Altaïr Ibn-La'Ahad",
+  "name": "Library of Altaïr Ibn-La'Ahad",
+  "aliases": [],
+  "tagline": "Hidden chamber beneath the fortress of Masyaf, sealed behind a door with five keyholes",
+  "summary": "A hidden chamber beneath the gardens of Masyaf, built by the Mentor Altaïr Ibn-La'Ahad to hold the knowledge he gathered in his lifetime. Rumor held that it also hid a powerful weapon and a way to find the Grand Temple, and in the early sixteenth century both Assassins and Templars went looking for the five keys that open it. It is the destination of *Assassin's Creed: Revelations*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1257,
+    "end": 1512,
+    "label": "Masyaf, 1257 to 1512"
+  },
+  "facts": {
+    "kind": "vault",
+    "parent": "Masyaf",
+    "real_world": false,
+    "status": "opened by Ezio Auditore in 1512"
+  },
+  "sections": [
+    {
+      "heading": "A door with five keyholes",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "The library lay under the fortress of [[Masyaf]]. Rumor said it held hundreds of books and the wisdom the Assassin [[Altaïr Ibn-La'Ahad]] had gained from an [[Apple of Eden 2|Apple of Eden]]. It was also said to hide a powerful weapon and a way to find the [[Grand Temple]]. That drew the [[Templars]] and the [[Assassins]] to it in the [[Renaissance]].\n\nA stone door described as harder than steel guarded it, engraved with Arabic script and an [[Assassin insignia]]. Its five keyholes were stars of the constellation [[Aquila (constellation)|Aquila]], the eagle, and it opened only when the five [[Masyaf Keys]] were set in them."
+    },
+    {
+      "heading": "Altaïr seals his knowledge away",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "Before 1257 Altaïr, Mentor of the [[Levantine Assassins]], had the library built to store what the Apple taught him. During the 1257 Mongol siege ([[Fall of Masyaf]]) he feared the fortress would fall and scattered its contents. His son [[Darim Ibn-La'Ahad|Darim]] took books to [[Alexandria]]. Others went to [[Niccolò Polo|Niccolò]] and [[Maffeo Polo]], with the five keys, to hide in [[Constantinople]]. The Assassins abandoned the fortress, but Altaïr stayed to keep the Apple hidden. ||@Assassin's Creed: Revelations: He set it at the back, sat in his chair, imprinted his last moments into the sixth [[Memory Seals|Memory Seal]] left by the [[Isu]], and died peacefully||."
+    },
+    {
+      "heading": "The search for the keys",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1509 [[Ezio Auditore da Firenze|Ezio Auditore]] found a letter his father [[Giovanni Auditore da Firenze|Giovanni]] had written in 1458 that spoke of Altaïr's library. He set out for Masyaf the next year, but a [[Byzantine Empire|Byzantine]] Templar force under [[Leandros]] had taken the fortress after finding Niccolò Polo's journal, which also mentioned the library.\n\nThe Templars needed a year to find the door, and three months later, in March 1511, their workers had still not dented it. Leandros' men captured Ezio at Masyaf that month. After escaping execution he went to Constantinople to find the keys first, and learned that the Templars wanted the library for the location of the Grand Temple, which they believed would bring a [[New World Order]]. In early 1512 he had all five keys and returned to Masyaf."
+    },
+    {
+      "heading": "Ezio opens the library",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed II"
+      ],
+      "body": "In 1512 Ezio and [[Sofia Sartor]] came to the door with the five keys. [[Eagle Vision]] showed Ezio where each key belonged and how it turned, and the door opened. ||@Assassin's Creed: Revelations: Inside were no books, only Altaïr's skeleton, undisturbed for two hundred years, and the sixth seal showed Ezio Altaïr's last moments||.\n\nEzio would not touch the Apple. ||@Assassin's Creed: Revelations: He said he had seen enough for one life, the words Altaïr had spoken centuries before||. Leaving his sword and [[Hidden Blade]]s behind, he spoke aloud to his descendant [[Desmond Miles]]. ||@Assassin's Creed: Revelations: After a vision of Desmond he walked out and gave up the Assassin's life||.\n\n||@Assassin's Creed II: Later in the sixteenth century the Apple was taken from the library and eventually reached Queen [[Elizabeth I of England|Elizabeth I]]||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1257,
+      "circa": true,
+      "label": "Before 1257",
+      "text": "Altaïr Ibn-La'Ahad has the library built under the gardens of Masyaf to hold the knowledge he gained from the Apple of Eden.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1257,
+      "label": "1257",
+      "text": "As the Mongols besiege Masyaf, Altaïr sends his son Darim to Alexandria with books and gives the Polo brothers the five keys to hide in Constantinople. ||@Assassin's Creed: Revelations: Altaïr seals the Apple in the library and dies there||.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Darim Ibn-La'Ahad",
+        "Niccolò Polo",
+        "Maffeo Polo"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1458,
+      "label": "1458",
+      "text": "Giovanni Auditore writes the letter that later tells his son Ezio of Altaïr's library.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Giovanni Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "Ezio discovers his father's letter about the library.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1510,
+      "label": "1510",
+      "text": "Ezio sets out on a pilgrimage to Masyaf, which takes many months. The Templars under Leandros already hold the fortress.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Leandros"
+      ]
+    },
+    {
+      "year": 1511,
+      "month": 3,
+      "label": "March 1511",
+      "text": "The Templars' workers have made no impression on the library door after three months. Ezio arrives at Masyaf and is captured by Leandros' forces.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Leandros",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "Early 1512",
+      "text": "Ezio has collected all five keys and returns to Masyaf. He opens the door with Sofia Sartor beside him.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Sofia Sartor",
+        "Masyaf Keys"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Masyaf",
+      "kind": "located-in",
+      "label": "fortress above it",
+      "note": "The library lies under the gardens of the fortress."
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "created-by",
+      "label": "builder",
+      "note": "Altaïr had it built to store what he learned from the Apple."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "main-setting",
+      "note": "Ezio collects the five Masyaf keys and opens the library in 1512."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "setting"
+    },
+    {
+      "media": "Roma (expansion pack)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Arabic script on the door is classical Arabic (Fus'ha). Its lines translate as 'Revere the blood of the innocent, nothing is absolute, everything is possible', 'Hide in the midst of the crowds' and 'We are the ones who have entrusted you, do not betray our trust', which paraphrase the tenets and maxim of the Creed.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Library of Altaïr Ibn-La'Ahad",
+      "url": "https://assassinscreed.fandom.com/wiki/Library_of_Altaïr_Ibn-La'Ahad",
+      "site": "acwiki"
+    }
+  ]
+}

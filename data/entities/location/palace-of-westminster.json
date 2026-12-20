@@ -1,0 +1,121 @@
+{
+  "id": "palace-of-westminster",
+  "type": "location",
+  "wiki_title": "Palace of Westminster",
+  "name": "Palace of Westminster",
+  "aliases": [
+    "House of Parliament"
+  ],
+  "tagline": "Meeting place of the British Parliament in London, beside the clock tower of Big Ben",
+  "summary": "The Palace of Westminster is the meeting place of the British Parliament in London. The Clock Tower, home to Big Ben, was built alongside it between 1840 and 1870. In the series it was once the seat of the secret Star Chamber, and in 1868 it was the scene of two Syndicate missions.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1840,
+    "end": 1870,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "London",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The Star Chamber",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "During the [[Renaissance]] the palace housed a secret court, the [[Star Chamber]], named for the stars painted on the ceiling of its meeting room. Members of the court could try powerful people whom ordinary courts were unable to convict. [[Henry VII of England|King Henry VII]] offered the [[Italian Brotherhood of Assassins|Italian Assassins]] a seat in the Chamber after ||they killed his enemy [[Margaret of York]]||.",
+      "certainty": "canon"
+    },
+    {
+      "heading": "Victorian London, 1868",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 1868 ||[[James Brudenell, 7th Earl of Cardigan|James Brudenell]], a Conservative politician and secret [[Templars|Templar]], was killed inside the palace by [[Jacob Frye]]||, an [[Assassins|Assassin]] of the [[British Brotherhood of Assassins|local Brotherhood]].\n\nLater that year, ||after the death of [[Crawford Starrick]], Grand Master of the [[British Rite of the Templar Order|British Templars]]||, a group of Templar terrorists tried to blow up the palace. Jacob and his sister [[Evie Frye]] stopped them, working for the [[Order of the Sacred Garter]].",
+      "certainty": "canon"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "||Jacob Frye assassinates James Brudenell, Earl of Cardigan, a secret Templar, inside the palace.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Jacob Frye",
+        "James Brudenell, 7th Earl of Cardigan"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Templar terrorists try to blow up the palace. Jacob and Evie Frye, acting for the Order of the Sacred Garter, stop them.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye",
+        "Order of the Sacred Garter"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Star Chamber",
+      "kind": "based-in",
+      "label": "secret court",
+      "note": "The court met in the palace during the Renaissance."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "mentioned",
+      "note": "Seat of the Star Chamber, which offered the Italian Assassins a place."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Where Jacob assassinates the Earl of Cardigan and where the Fryes stop the Templar bomb plot."
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Highlands Children",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Palace of Westminster",
+      "url": "https://assassinscreed.fandom.com/wiki/Palace_of_Westminster",
+      "site": "acwiki"
+    }
+  ]
+}

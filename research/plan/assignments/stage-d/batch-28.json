@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 28,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "claws-of-awaji",
+      "title": "Claws of Awaji",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/cl/claws-of-awaji.wiki",
+      "source_chars": 4787,
+      "wikipedia": null,
+      "output": "data/entities/media/claws-of-awaji.json",
+      "appears_in": []
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "batch": 7,
+  "of": 12,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-iii/07.md",
+  "pages": [
+    {
+      "title": "The Foam and the Flames",
+      "slug": "the-foam-and-the-flames",
+      "path": "research/cache/acwiki/text/th/the-foam-and-the-flames.wiki",
+      "date": "26 January 1778",
+      "location": "New York City, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 5898
+    },
+    {
+      "title": "A Bitter End",
+      "slug": "a-bitter-end",
+      "path": "research/cache/acwiki/text/a-/a-bitter-end.wiki",
+      "date": "February 1778",
+      "location": "Coast of Martinique, Caribbean Sea",
+      "source": "Ratonhnhaké:ton",
+      "length": 7174
+    },
+    {
+      "title": "Alternate Methods",
+      "slug": "alternate-methods",
+      "path": "research/cache/acwiki/text/al/alternate-methods.wiki",
+      "date": "16 June 1778",
+      "location": "New York City, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 7984
+    },
+    {
+      "title": "Broken Trust",
+      "slug": "broken-trust",
+      "path": "research/cache/acwiki/text/br/broken-trust.wiki",
+      "date": "17 June 1778",
+      "location": "Frontier, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 7058
+    },
+    {
+      "title": "Battle of Monmouth (memory)",
+      "slug": "battle-of-monmouth-memory",
+      "path": "research/cache/acwiki/text/ba/battle-of-monmouth-memory.wiki",
+      "date": "28 June 1778",
+      "location": "Monmouth, New Jersey, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 5060
+    },
+    {
+      "title": "Battle of the Chesapeake (memory)",
+      "slug": "battle-of-the-chesapeake-memory",
+      "path": "research/cache/acwiki/text/ba/battle-of-the-chesapeake-memory.wiki",
+      "date": "5 September 1781",
+      "location": "Chesapeake Bay, Virginia, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 9044
+    },
+    {
+      "title": "Lee's Last Stand",
+      "slug": "lee-s-last-stand",
+      "path": "research/cache/acwiki/text/le/lee-s-last-stand.wiki",
+      "date": "16 September 1781",
+      "location": "New York City, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 9393
+    },
+    {
+      "title": "Laid to Rest",
+      "slug": "laid-to-rest",
+      "path": "research/cache/acwiki/text/la/laid-to-rest.wiki",
+      "date": "1782",
+      "location": "New York City, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 5866
+    }
+  ]
+}

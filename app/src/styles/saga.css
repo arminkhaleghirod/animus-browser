@@ -1,0 +1,156 @@
+/* The saga index: memory logs listed as ruled lines, grouped by era or by release. */
+
+.loglist {
+  display: flex;
+  flex-direction: column;
+}
+
+.logline {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+  column-gap: var(--s4);
+  align-items: baseline;
+  padding: var(--s4) 0;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.logline:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.logline__no {
+  font-family: var(--font-machine);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+}
+
+.logline__title {
+  font-family: var(--font-text);
+  font-size: var(--text-lead);
+  font-weight: 650;
+  line-height: 1.25;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: transparent;
+  transition:
+    color var(--t-state) var(--ease-out),
+    text-decoration-color var(--t-state) var(--ease-out);
+}
+
+.logline__title:hover {
+  color: var(--cyan-ink);
+  text-decoration-color: var(--cyan);
+}
+
+.logline__meta {
+  margin-top: 0.2rem;
+  font-size: var(--text-small);
+  color: var(--ink-3);
+}
+
+.logline__synopsis {
+  margin-top: var(--s2);
+  max-width: 58ch;
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.logline__state {
+  font-size: var(--text-label);
+  font-weight: 600;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ink-3);
+}
+
+.logline.is-done .logline__title {
+  color: var(--ink-2);
+}
+
+.logline.is-done .logline__state {
+  color: var(--ink);
+}
+
+/* A two-way choice printed on the form */
+.choice {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s4);
+  margin-top: var(--s4);
+}
+
+.choice__option {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  padding: var(--s4) var(--s5) var(--s5);
+  text-align: left;
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-paper);
+  background: var(--sheet);
+  transition:
+    background-color var(--t-state) var(--ease-out),
+    color var(--t-state) var(--ease-out);
+}
+
+.choice__option:hover {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.choice__name {
+  font-family: var(--font-machine);
+  font-size: 0.875rem;
+  letter-spacing: var(--track-machine);
+  text-transform: uppercase;
+}
+
+.choice__text {
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  line-height: 1.5;
+}
+
+/* ---------- Where to start, or carry on, at the head of the index ---------- */
+
+.saga-start {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s5);
+  max-width: 46rem;
+  padding: var(--s4) var(--s5);
+  background: var(--sheet-sunk);
+  border: 1px solid var(--sheet-edge);
+  border-radius: var(--radius-paper);
+}
+
+.saga-start h2 {
+  margin-bottom: 0.2rem;
+}
+
+/* ---------- A side story in the index: set in from the chapters it sits between ---------- */
+
+.logline--side {
+  margin-left: 2.25rem;
+  padding: var(--s3) 0 var(--s3) var(--s4);
+  border-top-style: dotted;
+}
+
+.logline--side .logline__title {
+  font-size: var(--text-note);
+}
+
+.logline--side .logline__synopsis {
+  font-size: var(--text-small);
+}
+
+.logline--side .logline__no {
+  color: var(--steel);
+}

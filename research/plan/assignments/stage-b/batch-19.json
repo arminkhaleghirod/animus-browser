@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 19,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "kaniehti-io",
+      "title": "Kaniehtí:io",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ka/kaniehti-io.wiki",
+      "source_chars": 19616,
+      "wikipedia": null,
+      "output": "data/entities/character/kaniehti-io.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "major",
+          "note": "Connor's mother and Haytham's lover; dies in the village fire"
+        }
+      ]
+    },
+    {
+      "id": "anne-bonny",
+      "title": "Anne Bonny",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/an/anne-bonny.wiki",
+      "source_chars": 19283,
+      "wikipedia": null,
+      "output": "data/entities/character/anne-bonny.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Pirate tried alongside Mary Read; spared while pregnant"
+        }
+      ]
+    },
+    {
+      "id": "malik-al-sayf",
+      "title": "Malik Al-Sayf",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/malik-al-sayf.wiki",
+      "source_chars": 19034,
+      "wikipedia": null,
+      "output": "data/entities/character/malik-al-sayf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "major",
+          "note": "Altaïr's fellow Assassin who loses an arm and recovers the artifact"
+        }
+      ]
+    }
+  ]
+}

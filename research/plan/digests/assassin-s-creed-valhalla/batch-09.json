@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 9,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/09.md",
+  "pages": [
+    {
+      "title": "Heavy is the Head",
+      "slug": "heavy-is-the-head",
+      "path": "research/cache/acwiki/text/he/heavy-is-the-head.wiki",
+      "date": "873 CE",
+      "location": "Ledecestrescire, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 24259
+    },
+    {
+      "title": "Hunted (Valhalla)",
+      "slug": "hunted-valhalla",
+      "path": "research/cache/acwiki/text/hu/hunted-valhalla.wiki",
+      "date": "873 CE",
+      "location": "Venonis, Ledecestrescire, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2237
+    },
+    {
+      "title": "Reporting on Ledecestrescire",
+      "slug": "reporting-on-ledecestrescire",
+      "path": "research/cache/acwiki/text/re/reporting-on-ledecestrescire.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 3448
+    },
+    {
+      "title": "A Toast to our Success",
+      "slug": "a-toast-to-our-success",
+      "path": "research/cache/acwiki/text/a-/a-toast-to-our-success.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6882
+    },
+    {
+      "title": "Uninvited Guests",
+      "slug": "uninvited-guests",
+      "path": "research/cache/acwiki/text/un/uninvited-guests.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 8039
+    }
+  ]
+}

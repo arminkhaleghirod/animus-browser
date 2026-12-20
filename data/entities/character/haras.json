@@ -1,0 +1,238 @@
+{
+  "id": "haras",
+  "type": "character",
+  "wiki_title": "Haras",
+  "name": "Haras",
+  "aliases": [],
+  "tagline": "Levantine Assassin apprentice at Masyaf in 1189",
+  "summary": "Haras was an apprentice of the Levantine Brotherhood of Assassins at Masyaf in 1189, impatient with how slowly he rose through the ranks. He appears in the *Assassin's Creed: Revelations* memory The Mentor's Keeper and in its novelization, and is mentioned in *Assassin's Creed: Rogue*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1189,
+    "end": 1189,
+    "label": "Third Crusade era, Levant"
+  },
+  "facts": {
+    "died": {
+      "year": 1189,
+      "label": "1189",
+      "place": "Masyaf",
+      "killer": "Altaïr Ibn-La'Ahad"
+    },
+    "gender": "male",
+    "species": "human",
+    "occupations": [
+      "Assassin apprentice"
+    ],
+    "affiliations": [
+      {
+        "group": "Levantine Brotherhood of Assassins",
+        "role": "apprentice",
+        "to": 1189
+      },
+      {
+        "group": "Levantine Rite of the Templar Order",
+        "from": 1189,
+        "to": 1189
+      }
+    ],
+    "voice": "Michael Benyaer",
+    "first_appearance": "Assassin's Creed: Revelations"
+  },
+  "sections": [
+    {
+      "heading": "An apprentice in a hurry",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "body": "Haras was an apprentice of the [[Levantine Brotherhood of Assassins|Levantine Brotherhood]] who grew dissatisfied with his slow climb through the [[Assassin rank|ranks]]. [[Altaïr Ibn-La'Ahad|Altaïr]] suspected that he was arrogant and impatient and wanted the easy route to a place he had not earned. The *Revelations* novel adds that Haras had a reputation for changing his manner to suit whoever he was with, so as to draw out their secrets.\n\n||@Assassin's Creed: Revelations: Haras left the Assassins for the [[Templars]].|| ||@Assassin's Creed: Revelations (novel): The novel has him hasten to join the [[Crusaders]], wearing their uniform as he betrayed his brothers.||"
+    },
+    {
+      "heading": "The assault on Masyaf",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "body": "||@Assassin's Creed: Revelations: In 1189 Haras led an army of Templars against the Assassin fortress of [[Masyaf]]. Many Assassins died in the assault and the [[Mentor]], [[Al Mualim]], was taken prisoner. Altaïr, returning to Masyaf, fought through the village and met Haras, who threatened Altaïr with Al Mualim's death.||\n\n||@Assassin's Creed: Revelations: Haras withdrew into the fortress, now in Templar hands, and shot the captive Assassins [[Vahid Ahmedi]], [[Raşit El Zübeydi]] and [[Fahd El Fehmi]] with a [[crossbow]]. A portcullis shut Altaïr out. He climbed the walls and killed Haras.|| ||@Assassin's Creed: Revelations: As he died Haras insisted that the Templars knew the truth about humanity and that the [[The Creed|Creed]] was wrong.|| ||@Assassin's Creed: Revelations (novel): The novel shows Haras willing to murder Al Mualim if the Mentor would not say what he knew of a relic, and has the executions meant to frighten Al Mualim into talking.||"
+    },
+    {
+      "heading": "Afterward",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "In 2012 [[Abstergo Industries]] used Haras's [[Genetic memory|genetic memories]] as an Animi Avatar, the Crusader, to train [[Animus]] recruits. ||@Assassin's Creed: Rogue: In 2014 the Master Templar [[Juhani Otso Berg]] took Haras's defection as a sign that some Assassins will always be ready to abandon their cause and serve the Templars.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1189,
+      "label": "1189",
+      "text": "Haras leads Templar forces against Masyaf, where Al Mualim is captured.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Al Mualim",
+        "Assault on Masyaf"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1189,
+      "label": "1189",
+      "text": "Altaïr returns to Masyaf and kills Haras after Haras executes three captive Assassins.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Vahid Ahmedi",
+        "Raşit El Zübeydi",
+        "Fahd El Fehmi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Abstergo Industries uses Haras's genetic memories as the Crusader Animi Avatar for training Animus recruits.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Abstergo Industries"
+      ]
+    },
+    {
+      "year": 2014,
+      "label": "2014",
+      "text": "Juhani Otso Berg acknowledges Haras's betrayal of the Assassins.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Juhani Otso Berg"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "apprentice",
+      "until": 1189
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "betrayed",
+      "label": "former brotherhood",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Levantine Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Templar rite",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "enemy-of",
+      "label": "opponent at Masyaf"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Al Mualim",
+      "kind": "enemy-of",
+      "label": "Mentor taken prisoner",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Vahid Ahmedi",
+      "kind": "killed",
+      "label": "hostage",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Raşit El Zübeydi",
+      "kind": "killed",
+      "label": "hostage",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Fahd El Fehmi",
+      "kind": "killed",
+      "label": "hostage",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Masyaf",
+      "kind": "died-in",
+      "label": "fortress",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "antagonist",
+      "note": "Antagonist of the memory The Mentor's Keeper."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Mentioned by Juhani Otso Berg."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Haras's armour bears the emblem of the [[Kingdom of Jerusalem]], though its colours are those of the [[Knights Hospitalier]]."
+    },
+    {
+      "kind": "continuity",
+      "text": "||@Assassin's Creed: Revelations: In the game Altaïr is shown sheathing a sword after killing Haras with the Hidden Blade. The novel has him kill Haras with a sword.||",
+      "certainty": "disputed"
+    },
+    {
+      "kind": "continuity",
+      "text": "Haras speaks of a master. Gerard de Ridefort died in October 1189 and the month of the assault on Masyaf is not given, so the master may be either [[Gerard de Ridefort]] or [[Basilisk]]."
+    },
+    {
+      "kind": "development",
+      "text": "Haras's character design was reused for [[Horacio de Heredia]], an Assassin and former Knight Hospitaller in *Assassin's Creed: Rebellion*."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Haras",
+      "url": "https://assassinscreed.fandom.com/wiki/Haras",
+      "site": "acwiki"
+    }
+  ]
+}

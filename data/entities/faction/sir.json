@@ -1,0 +1,106 @@
+{
+  "id": "sir",
+  "type": "faction",
+  "wiki_title": "Æsir",
+  "name": "Æsir",
+  "aliases": [],
+  "tagline": "Group of Scandinavian Isu remembered as the main pantheon of Norse mythology",
+  "summary": "The Æsir were a group of powerful Isu who held dominion over Scandinavia. After the Great Catastrophe they were remembered as the principal gods of Norse and Germanic religion, with Odin as their leader and Asgard as their seat.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "government",
+    "headquarters": "Asgard",
+    "leaders": [
+      {
+        "who": "Odin"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "The Isu pantheon",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The Æsir were Isu who ruled over [[Scandinavia]] in [[Europe]]. After the [[Great Catastrophe]], people remembered them as the chief gods of the religion of the [[Norsemen|Norse]] and Germanic peoples. [[Odin]] led them from [[Asgard]]. *Assassin's Creed: Valhalla* names among them Odin, [[Frigg]], Höðr, [[Thor]], [[Baldr]] and [[Týr]]. Others listed among the Æsir are [[Freyja]], [[Loki]], [[Heimdall]], [[Idun]], [[Búri]], [[Sif]], [[Sigyn]], [[Vé]], [[Víðarr]] and [[Vili]], and [[Minerva]], under the name Vör."
+    },
+    {
+      "heading": "War and union with the Vanir",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The Æsir were at first enemies of the [[Vanir]], another pantheon of the Norse religion, and the two groups went to war. A political marriage between Odin and Freyja brought peace, and the pantheons were united as one Æsir and Vanir pantheon."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Odin",
+      "kind": "commanded-by",
+      "label": "leader"
+    },
+    {
+      "to": "Vanir",
+      "kind": "enemy-of",
+      "label": "rival pantheon",
+      "note": "Went to war with the Vanir, then made peace after Odin married Freyja."
+    },
+    {
+      "to": "Asgard",
+      "kind": "based-in"
+    },
+    {
+      "to": "Scandinavia",
+      "kind": "ruled"
+    },
+    {
+      "to": "Isu",
+      "kind": "part-of",
+      "label": "Scandinavian group of the Isu"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major",
+      "note": "The Norse gods behind the Isu pantheon of the Viking story."
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "mentioned"
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "supporting"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Forgotten Myths",
+      "role": "supporting"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Æsir",
+      "url": "https://assassinscreed.fandom.com/wiki/Æsir",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 88,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "ayyubid-dynasty",
+      "title": "Ayyubid dynasty",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ay/ayyubid-dynasty.wiki",
+      "source_chars": 3596,
+      "wikipedia": null,
+      "output": "data/entities/faction/ayyubid-dynasty.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Sultanate ruling Damascus and Jerusalem in 1191"
+        }
+      ]
+    },
+    {
+      "id": "eye-abstergo",
+      "title": "Eye-Abstergo",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ey/eye-abstergo.wiki",
+      "source_chars": 3531,
+      "wikipedia": null,
+      "output": "data/entities/faction/eye-abstergo.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Abstergo's satellite plan tied to the 2012 ending"
+        }
+      ]
+    },
+    {
+      "id": "sir",
+      "title": "Æsir",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/si/sir.wiki",
+      "source_chars": 2875,
+      "wikipedia": null,
+      "output": "data/entities/faction/sir.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The Norse gods whose plans run through the mythology plot."
+        }
+      ]
+    },
+    {
+      "id": "jesuits",
+      "title": "Jesuits",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/je/jesuits.wiki",
+      "source_chars": 2640,
+      "wikipedia": null,
+      "output": "data/entities/faction/jesuits.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Jesuit missionaries who rescued and employed Yasuke."
+        }
+      ]
+    }
+  ]
+}

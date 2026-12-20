@@ -1,0 +1,243 @@
+{
+  "id": "colosseum",
+  "type": "location",
+  "wiki_title": "Colosseum",
+  "name": "Colosseum",
+  "aliases": [
+    "Anfiteatro Flavio"
+  ],
+  "tagline": "Rome's great amphitheatre, a ruin in the Borgia years and a Lair of Romulus",
+  "summary": "The Colosseum, also called the Anfiteatro Flavio, is the Roman amphitheatre completed in 80 CE. In the Renaissance it was a dilapidated ruin that sheltered the Followers of Romulus, and it stands over a vault built by the Isu. Ezio Auditore explores it in *Assassin's Creed: Brotherhood*, and Desmond Miles returns to it in 2012.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 72,
+    "end": 2016,
+    "label": "Imperial Rome to the modern day"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Rome",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "An amphitheatre left to ruin",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "The Colosseum stands in the [[Antico District]] of [[Rome]]. Work began in 72 CE and ended in 80, and the arena held up to 50,000 spectators. In the [[Middle Ages]] one of Rome's noble families made it a [[Fort|fortress]]. A massive earthquake in 1349 did damage that was never repaired, and by the 16th century the ruin was a [[Lair of Romulus|lair]] of the [[Followers of Romulus]]. [[Sixtus V]] later planned to convert it into a wool factory that would employ the city's [[Courtesan|prostitutes]], but he died in 1590 before work began."
+    },
+    {
+      "heading": "Ezio in the arena",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "In 1500 [[Ezio Auditore da Firenze]] went down to the lower levels to investigate the Followers of Romulus and find the shrines of [[Romulus]]. Their leader, in a [[Jubilee]] costume, fled on horseback and Ezio followed on a horse of his own. ||@Assassin's Creed: Brotherhood: Ezio assassinated him||. A [[Leap of Faith]] then took Ezio to [[Colosseum Vault|Juno's temple]], where he claimed a [[Scrolls of Romulus|Scroll of Romulus]] and a key to the [[Armor of Brutus]].\n\nIn 1503 the arena staged a passion play. [[Micheletto Corella]] attended disguised as an actor to kill [[Pietro Rossi]], a lover of [[Lucrezia Borgia]], and Ezio and his [[Assassin apprentice|apprentices]] disguised themselves too and started a riot. ||@Assassin's Creed: Brotherhood: The plot failed, and mercenaries sent by [[Niccolò Machiavelli]] helped Ezio escape||. Later, ||@Assassin's Creed: Brotherhood: after the death of Rodrigo Borgia, [[Cesare Borgia]] met cardinals here to regain power, and they told him they had chosen [[Julius II]] as pope||. In 1506 ||@Assassin's Creed: Brotherhood: Ezio hid his [[Apple of Eden 6|Apple of Eden]] in the Isu vault below||.\n\nAround then Machiavelli sent [[Lo Sparviero]] to look into strange happenings at the site. The Assassin found the [[Crows]] and ||@Assassin's Creed: Identity: killed one of their leaders, [[Matteo Favero]] at the top of the building||."
+    },
+    {
+      "heading": "The Isu vault and the present day",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "An ancient [[Colosseum Vault|vault]] built by the [[Isu]] lies beneath the Colosseum, and [[Clay Kaczmarek]] inscribed a [[Rifts|Rift]] at the site. In 2012 [[Desmond Miles]] and his allies climbed through the scaffolding of a reconstruction project to reach it. ||@Assassin's Creed: Brotherhood: Juno took control of Desmond when he retrieved the Apple, and he stabbed [[Lucy Stillman]], a secret Templar, before falling into a coma||.\n\nIn 2016 [[Abstergo Entertainment]] used the Colosseum as a simulated location in its [[Identity Project]], at dawn or dusk, set during the [[War of the League of Cambrai]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 72,
+      "label": "72 CE",
+      "text": "Construction of the Colosseum begins.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome"
+    },
+    {
+      "year": 80,
+      "label": "80 CE",
+      "text": "The Colosseum is finished.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome"
+    },
+    {
+      "year": 1349,
+      "label": "1349",
+      "text": "A massive earthquake damages the amphitheatre beyond repair and it is left to ruin.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome"
+    },
+    {
+      "year": 1500,
+      "label": "1500",
+      "text": "Ezio explores the lower levels, confronts the Followers of Romulus and takes a Scroll of Romulus and a key to the Armor of Brutus.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Followers of Romulus"
+      ]
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Micheletto Corella attends the passion play in disguise to kill Pietro Rossi, and Ezio and his apprentices turn the performance into a riot.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Micheletto Corella",
+        "Pietro Rossi"
+      ]
+    },
+    {
+      "year": 1506,
+      "circa": true,
+      "label": "c. 1506",
+      "text": "Guided by the Apple of Eden, Ezio takes it into the Isu vault beneath the Colosseum and hides it.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Apple of Eden 6"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1506,
+      "circa": true,
+      "label": "c. 1506",
+      "text": "Lo Sparviero investigates the Colosseum for Machiavelli and chases Matteo Favero, one of the Crow leaders, to the top of the building.",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Lo Sparviero",
+        "Matteo Favero"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1590,
+      "label": "1590",
+      "text": "Pope Sixtus V dies before his plan to turn the Colosseum into a wool factory can begin.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Sixtus V"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Desmond Miles and his allies enter the vault below the Colosseum to recover Ezio's Apple of Eden.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Desmond Miles"
+      ]
+    },
+    {
+      "year": 2016,
+      "label": "2016",
+      "text": "Abstergo Entertainment uses the Colosseum as a simulated location in the Identity Project.",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "refs": [
+        "Abstergo Entertainment",
+        "Identity Project"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city",
+      "note": "The Colosseum stands in the Antico District."
+    },
+    {
+      "to": "Colosseum Vault",
+      "kind": "located-in",
+      "label": "Isu vault beneath",
+      "note": "The amphitheatre is built above the vault, and the vault is entered from below it."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "setting",
+      "note": "Seen in the distance during the memory In Bocca al Lupo."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "main-setting",
+      "note": "Explorable landmark with a Lair of Romulus, the site of the passion play and the cardinals' meeting, and where Desmond enters the vault in 2012."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "setting",
+      "note": "Appears as a territory that can be bought."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "setting",
+      "note": "Playable location during the War of the League of Cambrai, with dawn and dusk variations."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "setting",
+      "note": "Appears in the Roma expansion."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The real Colosseum is elliptical, but it was drawn circular for *Assassin's Creed: Brotherhood*, because devising shadows for the different sides of the building would have driven the designers mad.",
+      "kind": "history"
+    },
+    {
+      "text": "The Colosseum first appears in *Assassin's Creed II* (2009), where it is only visible in the distance, and became an explorable location in *Brotherhood* (2010). Players buy it for 34,650 florins after destroying the nearby Borgia tower, which makes it the most expensive building in the game.",
+      "kind": "development"
+    },
+    {
+      "text": "In the 2010 Facebook game *Assassin's Creed: Project Legacy* it is a territory costing 40,000 florins, available after buying Trajan's Market.",
+      "kind": "development"
+    },
+    {
+      "text": "The Colosseum joined *Assassin's Creed: Identity* in the 26 November 2014 update, after the open beta began in September 2014. Players can roam only a small area near the Acquedotto Claudio, the Arch of Constantine and the Palatine Hill, unlike the freely explorable version in *Brotherhood*.",
+      "kind": "development"
+    },
+    {
+      "text": "The Colosseum looks much larger when Desmond visits in 2012 than in Ezio's time, because most of its underground sections have since been unearthed. Inside, Desmond sees visions of Ezio's visit to the Lair of Romulus, his fight with the Followers and the chase on horseback.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Colosseum",
+      "url": "https://assassinscreed.fandom.com/wiki/Colosseum",
+      "site": "acwiki"
+    }
+  ]
+}

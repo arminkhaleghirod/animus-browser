@@ -1,0 +1,352 @@
+{
+  "id": "achaemenid-empire",
+  "type": "faction",
+  "wiki_title": "Achaemenid Empire",
+  "name": "Achaemenid Empire",
+  "aliases": [],
+  "tagline": "First Persian empire, founded by Cyrus the Great in 550 BCE",
+  "summary": "The Achaemenid Empire was the first Persian empire, founded by Cyrus the Great in 550 BCE. It ruled Western Asia, conquered the Neo-Babylonian Empire, annexed Egypt and reached Greece. Its kings fought the Greeks in the Greco-Persian Wars, and the Order of the Ancients backed some of its kings.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -550,
+    "end": -330,
+    "label": "Persian rule, 550 to 330 BCE"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": -550,
+      "label": "550 BCE"
+    },
+    "dissolved": {
+      "year": -330,
+      "label": "330 BCE"
+    },
+    "headquarters": "Babylon",
+    "leaders": [
+      {
+        "who": "Cambyses II of Persia",
+        "from": -530,
+        "to": -522
+      },
+      {
+        "who": "Gaumata",
+        "from": -522,
+        "to": -522
+      },
+      {
+        "who": "Darius I of Persia",
+        "from": -522,
+        "to": -486
+      },
+      {
+        "who": "Xerxes I of Persia",
+        "from": -486,
+        "to": -465
+      },
+      {
+        "who": "Artaxerxes I of Persia",
+        "from": -465,
+        "to": -424
+      },
+      {
+        "who": "Darius II of Persia",
+        "from": -423,
+        "to": -405
+      },
+      {
+        "who": "Artaxerxes II of Persia",
+        "from": -404,
+        "to": -358
+      },
+      {
+        "who": "Artaxerxes III of Persia",
+        "from": -358,
+        "to": -338
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kings and conquests",
+      "body": "Cyrus the Great founded the empire in 550 BCE. Its conquests swallowed the entire Neo-Babylonian Empire and [[Egypt]], and its power extended to [[Greece]]. Its official capital was [[Babylon]], with Pasargadae the seat under Cyrus and Persepolis the ceremonial capital.\n\nAround 524 BCE Cambyses II, campaigning in Egypt, sent an army of 50,000 men, the [[Lost Army of Cambyses]], to destroy the [[Oracle of Amun]] at [[Siwa]]. ||@Assassin's Creed: Origins: A sandstorm buried it in the [[Isolated Desert]]||. In 522 BCE ||@Assassin's Creed II: Gaumata usurped the throne and Cambyses died before he could confront him||. [[Darius I of Persia|Darius I]], backed by the [[Order of the Ancients]], ||@Assassin's Creed II: overthrew Gaumata||.\n\nThe Persians twice tried to subdue the rebellious Greeks in the first half of the 5th century BCE, in the [[Greco-Persian Wars]]. In 465 BCE ||@Assassin's Creed II: the Emperor [[Xerxes I of Persia|Xerxes I]] was assassinated by [[Darius]], in the first recorded use of the [[Hidden Blade]]||. ||@Assassin's Creed II: His eldest son [[Artaxerxes I of Persia|Artaxerxes I]] succeeded him and reigned from 465 BCE||.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Origins",
+        "Assassin's Creed II",
+        "Assassin's Creed: Initiates"
+      ]
+    },
+    {
+      "heading": "Plots of the 420s BCE",
+      "body": "In the 420s BCE Artaxerxes' younger brother [[Hystaspes]] conspired to kill him with backing from the Order of the Ancients, paying assassins to poison the king. The plot was pinned on Darius, by then a fugitive. ||@Assassin's Creed: Odyssey: Artaxerxes survived but lost his sight, faked his death and fled to Greece||.\n\nIn the same decade [[Mestor (Samian)|Mestor of Samos]] struck a deal with the Persians: they would invade the Greek island of [[Samos]] and he would govern it. ||@Assassin's Creed: Odyssey: [[Herodotos]] and the mercenary [[Kassandra]] discovered the plot and stopped it||.\n\nIn 429 BCE Persian [[Immortals]] travelled with the Order of the Ancients to [[Makedonia]], hunting a \"Tainted One\" known as the Eagle Bearer, and joined forces with a detachment of the [[Spartan army]]. ||@Assassin's Creed: Rebellion: Darius and a group of mercenaries who wanted to join the Eagle Bearer's crew killed the Immortals and the Spartans. The Order captured Darius' son [[Natakas]], but his father and the mercenaries freed him and destroyed the Order members||.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Rebellion"
+      ]
+    },
+    {
+      "heading": "Egypt and the last king",
+      "body": "Around 343 BCE [[Artaxerxes III of Persia|Artaxerxes III]] invaded Egypt with his generals [[Mentor of Rhodes]] and [[Bagoas]]. The empire fell to [[Alexander the Great]] of Macedon in 330 BCE, under its last king, Darius III. ||@Assassin's Creed: Initiates: The restive locals helped [[Iltani]] of the [[Babylonian Brotherhood]] to poison Alexander fatally||.",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed Chronicles: India"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -550,
+      "label": "550 BCE",
+      "text": "Cyrus the Great founds the Achaemenid Empire."
+    },
+    {
+      "year": -524,
+      "label": "c. 524 BCE",
+      "circa": true,
+      "text": "Cambyses II sends 50,000 soldiers against the Oracle of Amun in Siwa. The army is buried in a sandstorm in the Isolated Desert.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Lost Army of Cambyses",
+        "Oracle of Amun"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -522,
+      "label": "522 BCE",
+      "text": "Gaumata usurps the throne from Cambyses II, who dies before he can confront him. Darius I, supported by the Order of the Ancients, overthrows Gaumata.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Cambyses II of Persia",
+        "Gaumata",
+        "Darius I of Persia",
+        "Order of the Ancients"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": -465,
+      "label": "465 BCE",
+      "text": "Xerxes I is assassinated by Darius, the first recorded use of the Hidden Blade. His son Artaxerxes I takes the throne.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Xerxes I of Persia",
+        "Darius",
+        "Artaxerxes I of Persia",
+        "Hidden Blade"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "Persian Immortals travel with the Order of the Ancients to Makedonia to hunt the Eagle Bearer.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Makedonia",
+      "refs": [
+        "Immortals",
+        "Order of the Ancients",
+        "Natakas"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rebellion"
+    },
+    {
+      "year": -425,
+      "label": "420s BCE",
+      "circa": true,
+      "text": "Hystaspes plots to poison his brother Artaxerxes I with the Order's support. Darius is framed for the attempt.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Hystaspes",
+        "Artaxerxes I of Persia",
+        "Darius"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -425,
+      "label": "420s BCE",
+      "circa": true,
+      "text": "Mestor of Samos plans with the Persians to invade Samos in return for rule of the island. Herodotos and Kassandra uncover the plot.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Samos",
+      "refs": [
+        "Mestor (Samian)",
+        "Herodotos",
+        "Kassandra"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -343,
+      "label": "c. 343 BCE",
+      "circa": true,
+      "text": "Artaxerxes III invades Egypt with his generals Mentor of Rhodes and Bagoas.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "Artaxerxes III of Persia",
+        "Mentor of Rhodes",
+        "Bagoas"
+      ]
+    },
+    {
+      "year": -330,
+      "label": "330 BCE",
+      "text": "Alexander the Great of Macedon conquers the empire. Iltani of the Babylonian Brotherhood poisons him with help from local people.",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed Chronicles: India"
+      ],
+      "refs": [
+        "Alexander the Great",
+        "Iltani"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Initiates"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Cambyses II of Persia",
+      "kind": "commanded-by",
+      "label": "king"
+    },
+    {
+      "to": "Darius I of Persia",
+      "kind": "commanded-by",
+      "label": "king"
+    },
+    {
+      "to": "Xerxes I of Persia",
+      "kind": "commanded-by",
+      "label": "king"
+    },
+    {
+      "to": "Artaxerxes I of Persia",
+      "kind": "commanded-by",
+      "label": "king"
+    },
+    {
+      "to": "Artaxerxes III of Persia",
+      "kind": "commanded-by",
+      "label": "king"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "ally-of",
+      "note": "The Order backed Darius I and later Hystaspes."
+    },
+    {
+      "to": "Protectors of Persia",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Babylon",
+      "kind": "based-in",
+      "label": "official capital"
+    },
+    {
+      "to": "Egypt",
+      "kind": "ruled"
+    },
+    {
+      "to": "Greco-Persian Wars",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Alexander the Great",
+      "kind": "enemy-of",
+      "note": "The empire fell to him in 330 BCE.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Initiates"
+    },
+    {
+      "to": "Darius",
+      "kind": "enemy-of",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "enemy-of",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: India",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Persian forces fight at the Battle of Thermopylae, and Persian plots run through the 420s BCE."
+    },
+    {
+      "media": "Legacy of the First Blade",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting",
+      "note": "In The Hunter's Hounds, Persian Immortals hunt the Eagle Bearer."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Immortals in *Assassin's Creed: Odyssey* wear black, although the real Immortals were very colourful. Their look appears to be inspired by the 2006 film *300*, itself based on Frank Miller's 1996 comic.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Achaemenid Empire",
+      "url": "https://assassinscreed.fandom.com/wiki/Achaemenid_Empire",
+      "site": "acwiki"
+    }
+  ]
+}

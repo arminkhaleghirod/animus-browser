@@ -1,0 +1,189 @@
+{
+  "id": "tulum",
+  "type": "location",
+  "wiki_title": "Tulum",
+  "name": "Tulum",
+  "aliases": [],
+  "tagline": "Abandoned Maya city on the Yucatan coast, headquarters of the Caribbean Assassins",
+  "summary": "Tulum is a former Maya city on the east coast of Mexico. Until 1722 it was the base of the Caribbean Assassins, who trained their recruits in its jungle and temples. A vault there held a set of armor made from Isu metal.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1673,
+    "end": 1722,
+    "label": "Caribbean Assassin stronghold"
+  },
+  "facts": {
+    "kind": "hideout",
+    "parent": "Mexico",
+    "real_world": true,
+    "coordinates": {
+      "lat": 20.2147,
+      "lon": -87.4289
+    },
+    "status": "main Assassin base until 1722, when the Assassins moved to Great Inagua"
+  },
+  "sections": [
+    {
+      "heading": "A Maya city becomes an Assassin base",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "The [[Maya]] founded Tulum on the coast of the [[Yucatán Peninsula]] thousands of years ago. The largest temple, at the center of the city, covered an underground cavern, and inside the cavern stood a smaller temple topped with a stone bust of [[Aita]], whom the local people took for a god.\n\nAfter European explorers reached the [[Americas]], branches of the Assassin Order in Europe sent members across the [[Atlantic Ocean]] to expand the Order and to oppose the [[Templars]]. The newcomers found the [[The Creed|Creed]] close to the ideals of the native people and allied with several Maya, [[Aztec Empire|Aztec]] and [[Taíno]] tribes. Tulum grew into the largest Assassin settlement in the region and its local base of operations.\n\nIn 1673 the Caribbean [[Mentor]] [[Bahlam]] rescued the [[Sage]] [[Thomas Kavanagh, Jr.|Thom Kavanagh]] from the [[West Indies Rite of the Templar Order|Caribbean Templars]] and brought him to Tulum to rest and to focus on the [[Observatory (Isu)|Observatory]]. After Bahlam explained the [[Assassin-Templar War|secret war]] to him, Bahlam and his son [[Ah Tabai]] saw Kavanagh off as he sailed for the hidden Observatory."
+    },
+    {
+      "heading": "Training ground and exposure",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "By 1713 Ah Tabai had succeeded his father as Mentor of the Caribbean Assassins. He trained recruits, among them [[Mary Read]] and [[Duncan Walpole]], in Tulum's jungles and temples. In 1715 he sent Walpole to free the newest Sage, [[Bartholomew Roberts]], from the Templars. ||@Assassin's Creed IV: Black Flag: Walpole was about to betray the Assassins, and the pirate [[Edward Kenway]] killed him first. Edward took his identity and sold the papers Walpole carried to the Templars, including the location of Tulum.||\n\nA year later Edward came to Tulum at the invitation of his friend Mary Read and met the Assassins. The Templars struck while he was there. [[Laurens Prins]] led [[Slavery|slavers]] into the settlement, and most of the population and Edward's crew were killed or taken prisoner. Edward and Mary freed the captives and drove the slavers off."
+    },
+    {
+      "heading": "Years of siege and the move to Great Inagua",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "For the next five years the Templars used both the [[Royal Navy|British]] and [[Spanish Navy|Spanish navies]] against Tulum. The Assassins held out at the cost of heavy casualties. When the Spanish Navy made a final attack in 1721, Edward returned, hoping to make amends. Ah Tabai accepted him into the Brotherhood, and after Edward helped repel the assault he set out to eliminate the Templars in the region.\n\nIn 1722, ||@Assassin's Creed IV: Black Flag: after Edward assassinated [[Laureano de Torres y Ayala]],|| he offered his hideout on [[Great Inagua]] to Ah Tabai. The Mentor accepted, since Tulum would stay a Templar target. The Assassins went on using Tulum as a base of operations.\n\nA vault in the city held an armor set of [[Isu]] metal, the [[Mayan Armor|Mayan armor]]. A door sealed the vault, and it opened only for someone who had gathered the [[Mayan stele|Mayan stelae]] scattered across the [[Caribbean]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1673,
+      "label": "1673",
+      "text": "Bahlam rescues the Sage Thom Kavanagh from the Caribbean Templars and brings him to Tulum. Bahlam and Ah Tabai later see him off toward the Observatory.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Tulum"
+    },
+    {
+      "year": 1715,
+      "label": "1715",
+      "text": "Ah Tabai sends Duncan Walpole from Tulum to free the Sage Bartholomew Roberts from the Templars.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Tulum"
+    },
+    {
+      "year": 1716,
+      "label": "1716",
+      "text": "Laurens Prins leads slavers in an attack on Tulum. Edward Kenway and Mary Read free the captives and drive them out.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Tulum"
+    },
+    {
+      "year": 1721,
+      "label": "1721",
+      "text": "The Spanish Navy makes a final attack on Tulum. Edward Kenway returns, is accepted into the Brotherhood and helps repel it.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Tulum"
+    },
+    {
+      "year": 1722,
+      "label": "1722",
+      "text": "Edward Kenway offers his Great Inagua hideout to Ah Tabai, and the Assassins move their main base there.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Great Inagua"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Mexico",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "West Indies Brotherhood of Assassins",
+      "kind": "based-in",
+      "label": "Caribbean Assassins",
+      "note": "The Brotherhood used Tulum as its headquarters until 1722."
+    },
+    {
+      "to": "Maya",
+      "kind": "created-by",
+      "label": "founders"
+    },
+    {
+      "to": "Ah Tabai",
+      "kind": "lived-in",
+      "label": "Mentor",
+      "note": "He trained recruits in Tulum."
+    },
+    {
+      "to": "Bahlam",
+      "kind": "lived-in",
+      "label": "Mentor",
+      "note": "He brought Thom Kavanagh to Tulum in 1673."
+    },
+    {
+      "to": "Mary Read",
+      "kind": "lived-in",
+      "label": "trained Assassin"
+    },
+    {
+      "to": "Duncan Walpole",
+      "kind": "lived-in",
+      "label": "trained Assassin"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "lived-in",
+      "label": "Assassin",
+      "note": "He first came in 1716 and helped defend it in 1721."
+    },
+    {
+      "to": "Laurens Prins",
+      "kind": "enemy-of",
+      "label": "slaver",
+      "note": "He led the Templar attack of 1716."
+    },
+    {
+      "to": "Mayan Armor",
+      "kind": "owner-of",
+      "label": "Isu-metal armor",
+      "note": "The armor lay in a vault behind a stele-locked door."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "main-setting",
+      "note": "Edward Kenway meets the Assassins here, helps defend it and unlocks the Mayan armor."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag Resynced",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The relief on the door of the Mayan armor vault copies a prop made for Ridley Scott's film Prometheus. The prop was a doctored version of the sarcophagus lid of the Maya ruler K'inich Janaab' Pakal from Palenque, a lid cited as evidence for the unfounded ancient astronauts theory. Ubisoft digitally rendered the prop for Black Flag and used it as an overworld asset.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tulum",
+      "url": "https://assassinscreed.fandom.com/wiki/Tulum",
+      "site": "acwiki"
+    }
+  ]
+}

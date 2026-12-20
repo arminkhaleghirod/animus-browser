@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 20,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "lucrezia-borgia",
+      "title": "Lucrezia Borgia",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lu/lucrezia-borgia.wiki",
+      "source_chars": 18583,
+      "wikipedia": null,
+      "output": "data/entities/character/lucrezia-borgia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Borgia daughter from whom Cesare forces the Apple's location."
+        }
+      ]
+    },
+    {
+      "id": "ahmet",
+      "title": "Ahmet",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ah/ahmet.wiki",
+      "source_chars": 18504,
+      "wikipedia": null,
+      "output": "data/entities/character/ahmet.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "antagonist",
+          "note": "Ottoman prince and Byzantine Templar leader"
+        }
+      ]
+    },
+    {
+      "id": "akechi-mitsuhide",
+      "title": "Akechi Mitsuhide",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ak/akechi-mitsuhide.wiki",
+      "source_chars": 18322,
+      "wikipedia": null,
+      "output": "data/entities/character/akechi-mitsuhide.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "antagonist",
+          "note": "Nobunaga's vassal who betrays and kills him at Honnō-ji."
+        }
+      ]
+    }
+  ]
+}

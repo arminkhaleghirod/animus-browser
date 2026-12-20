@@ -1,0 +1,60 @@
+{
+  "id": "emile-fixturo",
+  "type": "character",
+  "wiki_title": "Émile Fixtûro",
+  "name": "Émile Fixtûro",
+  "aliases": [
+    "Emile"
+  ],
+  "tagline": "Invented courier and student of Testa Fixturo",
+  "summary": "Émile Fixtûro is an invented courier. He trains under [[Testa Fixturo]].",
+  "canon": "canon",
+  "tier": "C",
+  "facts": {
+    "species": "human",
+    "first_appearance": "Fixture's Creed"
+  },
+  "sections": [
+    {
+      "heading": "Service",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "body": "Émile carried messages between the districts."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Testa Fixturo",
+      "kind": "student-of",
+      "label": "mentor",
+      "note": "Taught him to read cipher."
+    },
+    {
+      "to": "Testa Fixturo",
+      "kind": "ally-of",
+      "label": "elder",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Mario Mockito",
+      "kind": "killed",
+      "label": "victim",
+      "note": "The killing happens on the warehouse stairs.",
+      "spoiler": "major"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Fixture's Creed",
+      "role": "major"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

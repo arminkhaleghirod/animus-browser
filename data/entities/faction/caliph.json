@@ -1,0 +1,337 @@
+{
+  "id": "caliph",
+  "type": "faction",
+  "wiki_title": "Caliph",
+  "name": "Caliph",
+  "aliases": [
+    "Caliphs"
+  ],
+  "tagline": "Title of the Muslim head of state, shown in the games through the Abbasid caliphs of Baghdad",
+  "summary": "A caliph was the head of state of a caliphate and the political and religious successor of Muhammad. The series follows the Abbasid line from al-Saffah in 750 through the founding of Baghdad and the court of Harun al-Rashid to the civil wars of the 860s, and the title ended with the Ottoman conquest of the Mamluks in 1517.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 750,
+    "end": 1517,
+    "label": "Abbasid Caliphate"
+  },
+  "facts": {
+    "kind": "government",
+    "dissolved": {
+      "year": 1517,
+      "label": "1517"
+    },
+    "headquarters": "Baghdad",
+    "leaders": [
+      {
+        "who": "al-Saffah",
+        "from": 750,
+        "to": 754
+      },
+      {
+        "who": "al-Mansur",
+        "from": 754
+      },
+      {
+        "who": "al-Mahdi",
+        "from": 775,
+        "to": 785
+      },
+      {
+        "who": "al-Hadi",
+        "from": 785
+      },
+      {
+        "who": "Harun al-Rashid"
+      },
+      {
+        "who": "al-Amin"
+      },
+      {
+        "who": "al-Ma'mun"
+      },
+      {
+        "who": "al-Mu'tasim"
+      },
+      {
+        "who": "al-Mutawakkil"
+      },
+      {
+        "who": "al-Muntasir"
+      },
+      {
+        "who": "al-Musta'in"
+      },
+      {
+        "who": "Al-Mu'tazz",
+        "from": 866
+      }
+    ],
+    "creed": "Rule a caliphate as steward and successor to the Prophet Muhammad, as head of state and of the faith."
+  },
+  "sections": [
+    {
+      "heading": "The Abbasid founders",
+      "media": [
+        "Assassin's Creed: Dynasty",
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "A caliph was the head of state of a caliphate, a steward regarded as the political and religious successor of [[Muhammad]], the prophet who founded [[Islam]]. Their domains later grew into multi-ethnic empires.\n\nIn 750 [[al-Saffah]] founded the [[Abbasid Caliphate]] by [[Abbasid Revolution|deposing]] the [[Umayyad Caliphate|Umayyad dynasty]], and became its first caliph. He campaigned east into the [[Western Regions]] and came into conflict with the [[Tang dynasty]]. In 754 his brother [[al-Mansur]] succeeded him. Eight years later al-Mansur surveyed a region of what is now central [[Iraq]], chose a fertile plain by the [[Tigris]] and founded [[Baghdad]] as the new capital. He gave the city's core his own name, and the city was also called Madinat al-Salam, \"the city of peace\", and the [[Round City]]."
+    },
+    {
+      "heading": "Baghdad under Harun al-Rashid",
+      "media": [
+        "Echoes of History",
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The third caliph, [[al-Mahdi]], reigned from 775 to 785 and was followed by his son [[al-Hadi]]. ||@Echoes of History: Al-Hadi tried to curb the power of his mother, [[al-Khayzuran]], and she had him assassinated. She then placed his younger brother [[Harun al-Rashid]] on the throne.|| Harun married [[Zubaydah bint Ja'far]], a granddaughter of al-Mansur. He sent envoys to the court of [[Charlemagne]] in [[Francia]], carrying gifts that included an elaborate water clock and the elephant Abul-Abbas."
+    },
+    {
+      "heading": "Civil war and the Turkic guard",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "body": "Harun's reign ended in 809, and his sons [[al-Amin]] and [[al-Ma'mun]] fought the [[Fourth Fitna]] for the throne. Al-Ma'mun won. ||@Assassin's Creed: Mirage: He executed his brother and had al-Amin's head displayed at the [[Iron Gate]] in Baghdad.|| He also created the *ghilman*, a military force loyal only to the caliph, made up of enslaved boys and men from the Turkic-speaking tribes of Central Asia. In 832 he led his army into [[Egypt]] to crush the last great Bashmurian revolt, and plundered the [[Great Pyramid of Giza]] in search of knowledge and treasure.\n\nHis successor, [[al-Mu'tasim]], kept strengthening the army and the *ghilman* and moved the court to the newly built city of [[Samarra]], 130 kilometres north of Baghdad."
+    },
+    {
+      "heading": "Al-Mutawakkil and his successors",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Echoes of History"
+      ],
+      "body": "The tenth Abbasid caliph, [[al-Mutawakkil]], expanded the empire to its greatest extent and ordered monuments such as the Great Mosque of Samarra. ||@Assassin's Creed: Mirage: He fell under the sway of the [[Order of the Ancients]], who wanted to control the Caliphate and use its resources to search for [[Isu]] technology in and around Baghdad. In 861 a young [[thief]], [[Basim ibn Ishaq]], killed him. The succession crisis that followed began the decade-long [[Anarchy at Samarra]].||\n\n||@Assassin's Creed: Mirage: His eldest son [[al-Muntasir]] took the throne, but his reign lasted six months and he left no heir.|| The [[Turkic Army|Turkic military]] leaders then appointed al-Muntasir's cousin [[al-Musta'in]] caliph instead of al-Mutawakkil's other son, [[Al-Mu'tazz|Abu 'Abdallah]]. Abu 'Abdallah, who had already chosen his regnal name, called this a usurpation. Al-Musta'in put him under house arrest to keep civilian support from him, but that backfired, and a new civil war broke out, a second civil war after the Fourth Fitna a generation earlier. ||@Echoes of History: By 866 al-Musta'in had been deposed and exiled from Baghdad.|| Abu 'Abdallah became the thirteenth caliph and reigned as al-Mu'tazz."
+    },
+    {
+      "heading": "The end of the Abbasid line",
+      "body": "The Abbasid caliphs continued for about four more centuries, until the [[Mongol Empire]] invaded the Caliphate and [[Sack of Baghdad|sacked Baghdad]] in 1258. A caliphate survived for a time in Egypt under the protection of the [[Mamluk Sultanate]], with little of its former spiritual authority, and was largely left to crown each new sultan. When the [[Ottoman Empire]] conquered the Mamluks in 1517, the age of the Caliphate ended."
+    }
+  ],
+  "moments": [
+    {
+      "year": 750,
+      "label": "750",
+      "text": "Al-Saffah founds the Abbasid Caliphate after deposing the Umayyad dynasty, and becomes its first caliph.",
+      "refs": [
+        "al-Saffah",
+        "Abbasid Caliphate",
+        "Umayyad Caliphate"
+      ]
+    },
+    {
+      "year": 754,
+      "label": "754",
+      "text": "Al-Mansur succeeds his brother al-Saffah as caliph.",
+      "refs": [
+        "al-Mansur",
+        "al-Saffah"
+      ]
+    },
+    {
+      "year": 762,
+      "label": "762",
+      "text": "Al-Mansur founds Baghdad on a fertile plain by the Tigris and makes it the Abbasid capital.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "al-Mansur",
+        "Baghdad",
+        "Round City"
+      ]
+    },
+    {
+      "year": 775,
+      "label": "775 to 785",
+      "text": "Al-Mahdi, the third Abbasid caliph, reigns for a decade.",
+      "refs": [
+        "al-Mahdi"
+      ]
+    },
+    {
+      "year": 809,
+      "label": "809",
+      "text": "The Fourth Fitna begins between Harun al-Rashid's sons al-Amin and al-Ma'mun.",
+      "place": "Baghdad",
+      "refs": [
+        "Fourth Fitna",
+        "al-Amin",
+        "al-Ma'mun"
+      ]
+    },
+    {
+      "year": 832,
+      "label": "832",
+      "text": "Al-Ma'mun leads his army into Egypt to crush the last great Bashmurian revolt and plunders the Great Pyramid of Giza.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "al-Ma'mun",
+        "Egypt",
+        "Great Pyramid of Giza"
+      ]
+    },
+    {
+      "year": 861,
+      "label": "861",
+      "text": "Al-Mutawakkil is killed by the young thief Basim ibn Ishaq, and the Anarchy at Samarra begins.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Samarra",
+      "refs": [
+        "al-Mutawakkil",
+        "Basim ibn Ishaq",
+        "Anarchy at Samarra"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "year": 866,
+      "label": "866",
+      "text": "After the civil war, al-Musta'in is deposed and exiled from Baghdad, and Abu 'Abdallah becomes the thirteenth caliph as al-Mu'tazz.",
+      "media": [
+        "Echoes of History"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "al-Musta'in",
+        "Al-Mu'tazz"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Echoes of History"
+    },
+    {
+      "year": 1258,
+      "label": "1258",
+      "text": "The Mongol Empire sacks Baghdad.",
+      "place": "Baghdad",
+      "refs": [
+        "Mongol Empire",
+        "Sack of Baghdad"
+      ]
+    },
+    {
+      "year": 1517,
+      "label": "1517",
+      "text": "The Ottoman Empire conquers the Mamluk Sultanate, and the age of the Caliphate ends.",
+      "refs": [
+        "Ottoman Empire",
+        "Mamluk Sultanate"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "leader-of",
+      "label": "caliphate under al-Saffah's line",
+      "note": "The games follow its caliphs from 750 to the Mongol sack of 1258."
+    },
+    {
+      "to": "Umayyad Caliphate",
+      "kind": "successor-of",
+      "label": "deposed dynasty",
+      "note": "Al-Saffah deposed the Umayyads in 750."
+    },
+    {
+      "to": "al-Saffah",
+      "kind": "commanded-by",
+      "label": "first Abbasid caliph"
+    },
+    {
+      "to": "al-Mansur",
+      "kind": "commanded-by",
+      "label": "second Abbasid caliph",
+      "note": "Founded Baghdad in 762."
+    },
+    {
+      "to": "Harun al-Rashid",
+      "kind": "commanded-by",
+      "label": "caliph who sent envoys to Charlemagne"
+    },
+    {
+      "to": "al-Ma'mun",
+      "kind": "commanded-by",
+      "label": "winner of the Fourth Fitna"
+    },
+    {
+      "to": "al-Mu'tasim",
+      "kind": "commanded-by",
+      "label": "caliph who moved the court to Samarra"
+    },
+    {
+      "to": "al-Mutawakkil",
+      "kind": "commanded-by",
+      "label": "tenth Abbasid caliph"
+    },
+    {
+      "to": "Al-Mu'tazz",
+      "kind": "commanded-by",
+      "label": "thirteenth Abbasid caliph",
+      "note": "Reigned from 866."
+    },
+    {
+      "to": "Baghdad",
+      "kind": "based-in",
+      "label": "capital from 762"
+    },
+    {
+      "to": "Samarra",
+      "kind": "based-in",
+      "label": "court under al-Mu'tasim"
+    },
+    {
+      "to": "Tang dynasty",
+      "kind": "enemy-of",
+      "label": "eastern rival",
+      "note": "Al-Saffah's campaigns brought conflict with it."
+    },
+    {
+      "to": "Fourth Fitna",
+      "kind": "participated-in",
+      "label": "civil war between al-Amin and al-Ma'mun"
+    },
+    {
+      "to": "Anarchy at Samarra",
+      "kind": "participated-in",
+      "label": "decade-long succession crisis",
+      "note": "It began after al-Mutawakkil's death in 861.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Mamluk Sultanate",
+      "kind": "ally-of",
+      "label": "protector in Egypt",
+      "note": "The Caliphate survived under its protection after 1258."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "major",
+      "note": "Caliphs in the court of the Abbasid Caliphate in the 9th century."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Caliph",
+      "url": "https://assassinscreed.fandom.com/wiki/Caliph",
+      "site": "acwiki"
+    }
+  ]
+}

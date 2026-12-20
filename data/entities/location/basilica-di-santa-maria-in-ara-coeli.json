@@ -1,0 +1,125 @@
+{
+  "id": "basilica-di-santa-maria-in-ara-coeli",
+  "type": "location",
+  "wiki_title": "Basilica di Santa Maria in Ara Coeli",
+  "name": "Basilica di Santa Maria in Ara Coeli",
+  "aliases": [
+    "Santa Maria in Ara Coeli"
+  ],
+  "tagline": "Franciscan church in Rome built over a temple and above a hidden Vault",
+  "summary": "The Basilica di Santa Maria in Ara Coeli, or Basilica of Saint Mary on the Altar of Heaven, is a Franciscan church in Rome's Centro District, dedicated to Mary and dating from the 13th century. In *Assassin's Creed: Brotherhood* it sits over a hidden entrance to a Vault.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1200,
+    "end": 2012,
+    "label": "Rome, 13th century to 2012"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Rome",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A church over a temple",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "The church was built in the 13th century, supposedly on top of the Temple of Juno Moneta. By the [[Renaissance]] the temple held a [[Lair of Romulus]], which the Italian Assassin [[Ezio Auditore da Firenze|Ezio Auditore]] found in the early 1500s. In the same period Ezio paid for the [[renovation]] of the church, one of many buildings in [[Rome]] that earned income for the Assassins.\n\n||After the [[liberation of Rome]] from [[House of Borgia|Borgia]] oppression, Ezio went through the church into the [[Colosseum Vault|Vault]] below and left his [[Apple of Eden 6|Apple of Eden]] there.||\n\nIn 2012 [[Desmond Miles]] entered the basilica from the [[Colosseum]] by an underground passage and hidden doors. He solved a puzzle by pulling a lever, which raised a [[Vault pedestal|strange device]]. When he touched it, a secret entrance to the Vault opened under the church, and he and his fellow Assassins could get in."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1200,
+      "circa": true,
+      "label": "13th century",
+      "text": "The church is built, supposedly on top of the Temple of Juno Moneta.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome"
+    },
+    {
+      "year": 1500,
+      "circa": true,
+      "label": "Early 1500s",
+      "text": "Ezio Auditore finds a Lair of Romulus beneath the church and pays for the church's renovation as one of the Assassins' income properties.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Basilica di Santa Maria in Ara Coeli",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Lair of Romulus"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Desmond Miles reaches the basilica from the Colosseum, raises a pedestal by solving a puzzle and opens the entrance to the Vault below.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Basilica di Santa Maria in Ara Coeli",
+      "refs": [
+        "Desmond Miles",
+        "Colosseum Vault",
+        "Vault pedestal"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Centro District",
+      "kind": "located-in",
+      "label": "district"
+    },
+    {
+      "to": "Franciscans",
+      "kind": "owned-by",
+      "label": "order",
+      "note": "It is a Franciscan church."
+    },
+    {
+      "to": "Colosseum Vault",
+      "kind": "based-in",
+      "label": "Vault beneath the church",
+      "note": "The church gives access to the Vault below it."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "setting",
+      "note": "Ezio finds a Lair of Romulus beneath it, and Desmond raises the pedestal that opens the Vault."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "According to legend, Emperor Augustus was foretold the birth of Jesus of Nazareth in the Temple of Juno on the Capitol and commissioned a \"heavenly altar\" (ara coeli) inside it. The church was then said to be built directly on that altar.",
+      "kind": "history"
+    },
+    {
+      "text": "As Ezio the player can see the church only from outside, but as Desmond in the modern day the interior is larger than the outside suggests.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Basilica di Santa Maria in Ara Coeli",
+      "url": "https://assassinscreed.fandom.com/wiki/Basilica_di_Santa_Maria_in_Ara_Coeli",
+      "site": "acwiki"
+    },
+    {
+      "title": "Santa Maria in Ara Coeli",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_in_Ara_Coeli",
+      "site": "wikipedia"
+    }
+  ]
+}

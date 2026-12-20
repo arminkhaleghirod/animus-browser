@@ -1,0 +1,21 @@
+[package]
+name = "lore-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.21"
+tiny_http = { version = "0.12.0", optional = true }
+unicode-normalization = "0.1.26"
+
+[features]
+# Dev-only HTTP bridge so the web UI can run in a plain browser against the real Rust queries.
+devserver = ["dep:tiny_http"]
+
+[[bin]]
+name = "devserver"
+path = "src/bin/devserver.rs"
+required-features = ["devserver"]

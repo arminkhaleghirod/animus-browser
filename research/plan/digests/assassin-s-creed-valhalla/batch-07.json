@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 7,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/07.md",
+  "pages": [
+    {
+      "title": "The Sons of Ragnar",
+      "slug": "the-sons-of-ragnar",
+      "path": "research/cache/acwiki/text/th/the-sons-of-ragnar.wiki",
+      "date": "873 CE",
+      "location": "Ledecestrescire, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 37351
+    },
+    {
+      "title": "Bartering",
+      "slug": "bartering",
+      "path": "research/cache/acwiki/text/ba/bartering.wiki",
+      "date": "873 CE",
+      "location": "Tonnastadir, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 15875
+    }
+  ]
+}

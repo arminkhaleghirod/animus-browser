@@ -1,0 +1,357 @@
+{
+  "id": "assassination-of-julius-caesar",
+  "type": "event",
+  "wiki_title": "Assassination of Julius Caesar",
+  "name": "Assassination of Julius Caesar",
+  "aliases": [],
+  "tagline": "Senators' conspiracy against Caesar in the Theatre of Pompey, 15 March 44 BCE",
+  "summary": "On the Ides of March, 44 BCE, a group of Roman senators stabbed the dictator Gaius Julius Caesar to death in the Curia of the Theatre of Pompey during a Senate meeting. Marcus Junius Brutus and Gaius Cassius Longinus led the plot. The events are told in *Assassin's Creed: Origins* and the Origins comic, and Brutus's journal in *Brotherhood* adds his side.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -44,
+    "end": -42,
+    "label": "Fall of the Roman Republic"
+  },
+  "facts": {
+    "start": {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "place": "Rome"
+    },
+    "end": {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "place": "Rome"
+    },
+    "place": "Rome",
+    "outcome": "Caesar was killed, and Brutus and Cassius fled Rome.",
+    "part_of": "Roman Republic"
+  },
+  "sections": [
+    {
+      "heading": "The plot",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "body": "In 44 BCE [[Gaius Julius Caesar|Caesar]] was the de facto ruler of the [[Roman Republic]], and after his appointment as dictator for life many senators feared he meant to replace the Senate with tyranny. ||@Assassin's Creed: Brotherhood: The plotters were the newly founded [[Roman Hidden Ones]], spearheaded by [[Marcus Junius Brutus]], [[Gaius Cassius Longinus]] and [[Amunet|Aya]]. They met in a vault below the Temple of [[Juno]], where Cassius told Brutus to devise the plan.|| Brutus chose the Ides of March, a date that came to him in visions in the vault, because Caesar would then sit alone in the Senate, away from his inner circle. The conspirators agreed to strike together, so that each was committed, and recruited at least 40 senators, who called themselves the *Liberatores*.\n\n||@Assassin's Creed: Origins (comic): The day before, Aya and Brutus killed [[Magnus]], an orator spreading pro-Caesar propaganda. It hardened Caesar's resolve, and Aya wanted to kill him at once. Brutus persuaded her to wait for the Ides, arguing that Romans responded to spectacle and that a public killing would carry their message.||"
+    },
+    {
+      "heading": "The Ides of March",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "On 15 March [[Calpurnia]], Caesar's wife, sensing danger, tried to keep him from the Senate. The delay made the conspirators fear the plot had been found out, but Brutus waited at the Theatre of Pompey. When Aya and Cassius joined him, they saw [[Lucius Septimius]] telling Caesar outside the Curia that the people of Rome loved him as a god. Caesar replied that the Senate would be harder to win, and Septimius promised to be his wolf in that body. After Caesar went in to prepare, Brutus and Cassius went to delay him and Aya fought Septimius.\n\n||@Assassin's Creed: Origins: Aya won the duel and killed Septimius. She then cloaked herself and entered the Curia.|| ||@Assassin's Creed: Origins (comic): Brutus offered her the [[Dagger of Brutus|dagger]] he had been given by Caesar himself, but she told him to keep it and stabbed Caesar with her [[Hidden Blade]].|| ||@Assassin's Creed: Origins: The others followed with their daggers, twenty-three wounds in all.|| ||@Assassin's Creed: Brotherhood: Caesar fought back until he recognized Brutus, who struck the last blow.|| ||@Assassin's Creed: Origins: Brutus raised his bloody dagger and proclaimed the people of Rome free, and Aya spoke briefly to the dying Caesar before leaving with the other Hidden Ones.||"
+    },
+    {
+      "heading": "Aftermath",
+      "media": [
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Caesar was popular with ordinary Romans, and the city turned on his killers, demanding the heads of Brutus and Cassius above all. [[Marcus Antonius]], Caesar's friend and fellow consul, used the anger to rally the people against the conspirators. ||@Assassin's Creed: Origins (comic): Aya, Brutus and Cassius defeated him but spared his life, regretting the public killing and fearing another would further alienate the people.|| The Senate passed an amnesty for the assassins at Antonius's proposal, yet the uproar still drove Brutus and Cassius out of Rome, and the Republic broke into civil wars.\n\n||@Assassin's Creed: Project Legacy: In 42 BCE their armies met those of Caesar's allies at the [[Battle of Philippi]] in [[Makedonia|Macedonia]]. Facing certain defeat, they fled and took their own lives.||\n\n||@Assassin's Creed: Origins: The Hidden Ones had hoped to rob the [[Order of the Ancients]], whose figurehead in Rome was Caesar, of its leader, but underestimated its reach. It named Caesar's grandnephew and adopted son [[Augustus|Octavian]] as its new leader and helped him bring the Republic and the Order under his control, and he founded the Roman Empire in 27 BCE.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -44,
+      "label": "44 BCE",
+      "text": "Caesar declares himself dictator for life, and many senators come to fear his growing power.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Gaius Julius Caesar"
+      ]
+    },
+    {
+      "year": -44,
+      "label": "44 BCE",
+      "text": "The Roman Hidden Ones meet in the vault beneath the Temple of Juno, where Cassius tasks Brutus with planning the assassination and at least 40 senators are recruited.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Roman Hidden Ones",
+        "Marcus Junius Brutus",
+        "Gaius Cassius Longinus",
+        "Juno"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 14,
+      "label": "14 March 44 BCE",
+      "text": "Aya and Brutus kill the orator Magnus, whose killing hardens Caesar's resolve. Brutus persuades Aya to wait for the Ides.",
+      "media": [
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Amunet",
+        "Marcus Junius Brutus",
+        "Magnus"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "text": "Calpurnia tries to persuade Caesar not to attend the Senate, delaying his arrival at the Theatre of Pompey.",
+      "media": [
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "place": "Theatre of Pompey",
+      "refs": [
+        "Calpurnia",
+        "Gaius Julius Caesar"
+      ]
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "text": "Aya kills Lucius Septimius in a duel outside the Curia.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Theatre of Pompey",
+      "refs": [
+        "Amunet",
+        "Lucius Septimius"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "text": "Caesar is stabbed twenty-three times in the Curia of the Theatre of Pompey. Aya delivers the first blow and Brutus the last.",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Theatre of Pompey",
+      "refs": [
+        "Amunet",
+        "Marcus Junius Brutus",
+        "Gaius Julius Caesar"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -44,
+      "circa": true,
+      "label": "After 15 March 44 BCE",
+      "text": "Marcus Antonius turns the Roman crowd against the Hidden Ones but is defeated by Aya, Brutus and Cassius, who spare him. The Senate passes an amnesty for the assassins, and Brutus and Cassius flee Rome.",
+      "media": [
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Marcus Antonius",
+        "Amunet",
+        "Marcus Junius Brutus",
+        "Gaius Cassius Longinus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins (comic)"
+    },
+    {
+      "year": -42,
+      "label": "42 BCE",
+      "text": "Armies of Caesar's allies defeat those of Brutus and Cassius at the Battle of Philippi in Macedonia. The two flee and commit suicide.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Makedonia",
+      "refs": [
+        "Battle of Philippi",
+        "Marcus Junius Brutus",
+        "Gaius Cassius Longinus"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -27,
+      "label": "27 BCE",
+      "text": "Octavian, Caesar's adopted son, founds the Roman Empire after taking control of the Republic and the Order of the Ancients.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Augustus",
+        "Order of the Ancients"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rome",
+      "kind": "occurred-at",
+      "label": "city"
+    },
+    {
+      "to": "Theatre of Pompey",
+      "kind": "occurred-at",
+      "label": "site of the Curia"
+    },
+    {
+      "to": "Colosseum Vault",
+      "kind": "occurred-at",
+      "label": "vault where the plot took shape",
+      "note": "It lay beneath the Temple of Juno."
+    },
+    {
+      "to": "Roman Republic",
+      "kind": "part-of",
+      "label": "fall of the Republic"
+    },
+    {
+      "to": "Battle of the Nile",
+      "kind": "successor-of",
+      "label": "previous event"
+    },
+    {
+      "to": "Liberators' civil war",
+      "kind": "predecessor-of",
+      "label": "next event",
+      "note": "The Republic broke into civil war after the assassins fled Rome."
+    },
+    {
+      "to": "Gaius Julius Caesar",
+      "kind": "participated-in",
+      "label": "dictator and target"
+    },
+    {
+      "to": "Marcus Junius Brutus",
+      "kind": "participated-in",
+      "label": "conspirator and planner"
+    },
+    {
+      "to": "Gaius Cassius Longinus",
+      "kind": "participated-in",
+      "label": "conspirator"
+    },
+    {
+      "to": "Amunet",
+      "kind": "participated-in",
+      "label": "Hidden One",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Decimus Junius Brutus",
+      "kind": "participated-in",
+      "label": "conspirator"
+    },
+    {
+      "to": "Servilius Casca",
+      "kind": "participated-in",
+      "label": "conspirator"
+    },
+    {
+      "to": "Lucius Septimius",
+      "kind": "participated-in",
+      "label": "Order of the Ancients member at Caesar's side",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Calpurnia",
+      "kind": "participated-in",
+      "label": "Caesar's wife",
+      "note": "She tried to keep him from the Senate."
+    },
+    {
+      "to": "Marcus Antonius",
+      "kind": "participated-in",
+      "label": "Caesar's friend and co-consul",
+      "note": "He rallied the crowd against the Hidden Ones afterward."
+    },
+    {
+      "to": "Roman Hidden Ones",
+      "kind": "participated-in",
+      "label": "conspirators",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "participated-in",
+      "label": "Caesar's backers",
+      "note": "Caesar was its figurehead in Rome.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "mentioned",
+      "note": "First mention."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned",
+      "note": "Told in Brutus's journal, the Scrolls of Romulus."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "major",
+      "note": "Shown in the mission Fall of an Empire, Rise of Another."
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "major"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In *Assassin's Creed: Brotherhood*, Brutus's journal in the Scrolls of Romulus says the conspirators, himself included, numbered exactly 40. Historical records count the perpetrators at upwards of 60 men.",
+      "kind": "history"
+    },
+    {
+      "text": "In the French version of *Assassin's Creed: Origins*, Caesar's last words are the Latin \"Tu quoque, mi fili?\". The original version leaves out the Latin and gives only the English translation.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassination of Julius Caesar",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassination_of_Julius_Caesar",
+      "site": "acwiki"
+    }
+  ]
+}

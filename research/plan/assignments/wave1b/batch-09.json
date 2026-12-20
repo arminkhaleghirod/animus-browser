@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 9,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "arno-dorian",
+      "title": "Arno Dorian",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ar/arno-dorian.wiki",
+      "source_chars": 120022,
+      "wikipedia": "research/cache/wikipedia/text/ar/arno-dorian.wiki",
+      "output": "data/entities/character/arno-dorian.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "protagonist",
+          "note": "Playable lead, an orphan raised by a Templar who joins the Assassins."
+        }
+      ]
+    }
+  ]
+}

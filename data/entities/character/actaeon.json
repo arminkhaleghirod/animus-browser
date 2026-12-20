@@ -1,0 +1,151 @@
+{
+  "id": "actaeon",
+  "type": "character",
+  "wiki_title": "Actaeon",
+  "name": "Actaeon",
+  "aliases": [
+    "The Vulture"
+  ],
+  "tagline": "Egyptian nobleman and member of the Order of the Ancients, called the Vulture",
+  "summary": "Actaeon was an Egyptian nobleman of Alexandria who belonged to the Order of the Ancients under Ptolemy XIII. He used his standing among the city's elite to win support for Ptolemy against his sister Cleopatra.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "died": {
+      "year": -48,
+      "label": "48 BCE",
+      "place": "Alexandria",
+      "killer": "Aya"
+    },
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "nobleman"
+    ],
+    "affiliations": [
+      {
+        "group": "Order of the Ancients",
+        "role": "member, cryptonym the Vulture"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "The Vulture of Alexandria",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Actaeon was an [[Egypt]]ian nobleman in [[Alexandria]] and a member of the [[Order of the Ancients]]. His cryptonym in the order was the Vulture. During the civil war between [[Ptolemy XIII]] and his sister [[Cleopatra]], he used his influence among the city's elite to gather support for Ptolemy.\n\n||In 48 BCE [[Amunet|Aya]] killed him. She had been hunting the Order in Alexandria since the death of her son [[Khemu]], and she and her husband [[Bayek]] wrongly took Actaeon for one of the five masked men behind it, a failed attempt to open an [[Isu]] [[Siwa Vault|vault]] in [[Siwa]]. They did not yet know the Order had more members.||\n\n||When news of his murder reached another member, [[Ktesos]], known as the Ram, he tracked Aya to her [[Aya's Home|home]] to avenge him, and she killed him instead.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Actaeon rallies Alexandria's elite behind Ptolemy XIII in the civil war against Cleopatra VII.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Ptolemy XIII",
+        "Cleopatra",
+        "Order of the Ancients"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "||Aya kills Actaeon in Alexandria. Ktesos later comes to her home to avenge him and is killed by her.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Amunet",
+        "Ktesos"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "order"
+    },
+    {
+      "to": "Ptolemy XIII",
+      "kind": "ally-of",
+      "label": "king he supported",
+      "note": "He rallied Alexandria's elite for Ptolemy in the civil war."
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "enemy-of",
+      "label": "sister of Ptolemy XIII",
+      "note": "He worked against her in the civil war."
+    },
+    {
+      "to": "Ktesos",
+      "kind": "ally-of",
+      "label": "fellow member of the Order"
+    },
+    {
+      "to": "Amunet",
+      "kind": "enemy-of",
+      "label": "Aya"
+    },
+    {
+      "to": "Amunet",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Alexandria",
+      "kind": "lived-in",
+      "label": "city"
+    },
+    {
+      "to": "Alexandria",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "mentioned",
+      "note": "Named among the Order's targets; Aya has already killed him."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "Actaeon shares his name with the Theban hero of Greek myth who angered Artemis and died for it."
+    },
+    {
+      "kind": "development",
+      "text": "In the target menu the pictures for Ktesos and Actaeon are swapped, so Ktesos' image is labelled the Vulture and Actaeon's the Ram. The descriptions show the mistake: ||the Vulture is said to have died in his Order mask, which does not match the corpse in Aya's home, and the Ram is said to have tracked her down.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Actaeon",
+      "url": "https://assassinscreed.fandom.com/wiki/Actaeon",
+      "site": "acwiki"
+    }
+  ]
+}

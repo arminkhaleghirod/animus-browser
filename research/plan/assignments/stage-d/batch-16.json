@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 16,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "dead-kings",
+      "title": "Dead Kings",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/de/dead-kings.wiki",
+      "source_chars": 6692,
+      "wikipedia": null,
+      "output": "data/entities/media/dead-kings.json",
+      "appears_in": []
+    }
+  ]
+}

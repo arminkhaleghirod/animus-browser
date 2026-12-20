@@ -1,0 +1,123 @@
+{
+  "id": "tomiko-s-homestead",
+  "type": "location",
+  "wiki_title": "Tomiko's Homestead",
+  "name": "Tomiko's Homestead",
+  "aliases": [],
+  "tagline": "Farm in the Katano Foothills, later the hideout of the Kakushiba ikki",
+  "summary": "Tomiko's Homestead is the family farm of the farmer Tomiko in the Katano Foothills of Izumi Settsu, in 16th-century Japan. In *Assassin's Creed: Shadows* it shelters the shinobi Fujibayashi Naoe and later grows into the headquarters of the league she founds.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1581,
+    "end": 1582,
+    "label": "Sengoku Japan, 1581 to 1582"
+  },
+  "facts": {
+    "kind": "hideout",
+    "parent": "Katano Foothills",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "A farm and a refuge",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "During the 16th century the homestead was a farm belonging to [[Tomiko]]'s family. Her parents died in the civil war between the clans, and she inherited the land and slowly rebuilt it.\n\nOn 30 September 1581, during [[Oda Nobunaga]]'s [[Tenshō Iga War|invasion]] of [[Iga]], the shinobi [[Fujibayashi Nagato]], a friend of her family, rode in with his daughter [[Fujibayashi Naoe|Naoe]] on his horse. Both were injured, Nagato by an arrow in the back, and Tomiko took them in and treated them. Naoe woke first and left to chase a [[Ido Yoshihiro|masked samurai]] who had stolen a box she was meant to retrieve. Nagato followed later to help her. ||@Assassin's Creed: Shadows: He was killed, and the masked samurai's companions wounded Naoe badly. The monk [[Sorin]] and his apprentice [[Junjiro]] nursed her back to health.||\n\nA few months later Naoe came back, ||@Assassin's Creed: Shadows: told Tomiko that her father was dead|| and showed her a drawing of the killers, whom she called the [[Shinbakufu|Onryo]]. Tomiko gave her full control of the land so she could build a hideout from which to pursue them."
+    },
+    {
+      "heading": "Headquarters of the Kakushiba ikki",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Naoe brought her allies to live on the land, among them the samurai [[Yasuke]] after the [[Honnō-ji incident]] of June 1582. The homestead grew into a steady community. Naoe, Yasuke, Tomiko and Junjiro founded a league of their own, the [[Japanese Brotherhood of Assassins|Kakushiba ikki]], to fight the Onryo and other threats to Japan, and the homestead became its headquarters.\n\nThe player can rebuild the hideout by renovating acquired buildings and rearranging its layout and decoration. Its main hall, the hiroma, is where decisions are made and new rooms are built. Other rooms include a stable, the kakurega that manages safehouses across Japan, a study for gathering information, a forge and a dojo for training allies. Themed rooms such as a Shinto shrine and a tea room give small bonuses."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1581,
+      "month": 9,
+      "day": 30,
+      "label": "30 September 1581",
+      "text": "Fujibayashi Nagato and his daughter Naoe, both wounded, reach the homestead during Oda Nobunaga's invasion of Iga, and Tomiko treats them.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Fujibayashi Nagato",
+        "Fujibayashi Naoe",
+        "Tomiko",
+        "Tenshō Iga War"
+      ]
+    },
+    {
+      "year": 1581,
+      "circa": true,
+      "label": "Some months after September 1581",
+      "text": "Naoe returns after a few months and Tomiko gives her control of the land for a hideout.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Fujibayashi Naoe",
+        "Tomiko"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "year": 1582,
+      "month": 6,
+      "label": "June 1582",
+      "text": "After the Honnō-ji incident, Naoe brings Yasuke to live at the homestead.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Yasuke",
+        "Honnō-ji incident"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Katano Foothills",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Tomiko",
+      "kind": "owned-by",
+      "label": "original owner",
+      "note": "Inherited from her parents and rebuilt by her."
+    },
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "owned-by",
+      "label": "later keeper",
+      "note": "Tomiko gave Naoe full control of the land."
+    },
+    {
+      "to": "Japanese Brotherhood of Assassins",
+      "kind": "part-of",
+      "label": "league headquarters",
+      "note": "The Kakushiba ikki based itself here."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "main-setting",
+      "note": "Hidden valley base that becomes the hideout of the Kakushiba ikki."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Tomiko's Homestead",
+      "url": "https://assassinscreed.fandom.com/wiki/Tomiko%27s_Homestead",
+      "site": "acwiki"
+    }
+  ]
+}

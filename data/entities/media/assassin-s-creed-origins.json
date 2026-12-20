@@ -1,0 +1,548 @@
+{
+  "id": "assassin-s-creed-origins",
+  "type": "media",
+  "wiki_title": "Assassin's Creed: Origins",
+  "name": "Assassin's Creed: Origins",
+  "aliases": [
+    "Assassin's Creed Origins",
+    "ACO",
+    "Empire"
+  ],
+  "tagline": "Action RPG in Ptolemaic Egypt that follows the Medjay Bayek and Aya to the founding of the Hidden Ones",
+  "summary": "Assassin's Creed: Origins is the tenth main game in the series, released in 2017 by Ubisoft Montreal. It follows the Medjay Bayek and his wife Aya through Egypt in the final years of the Ptolemaic dynasty, while the Abstergo researcher Layla Hassan relives their memories in the present. It reworks the series as an action role-playing game.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": -49,
+    "end": 2017,
+    "label": "Ptolemaic Egypt, with a 2017 frame"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2017,
+      "month": 10,
+      "day": 27,
+      "label": "27 October 2017 (PlayStation 4, Xbox One, Windows)"
+    },
+    "developer": "Ubisoft Montreal, with other Ubisoft studios",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 4",
+      "Xbox One",
+      "Microsoft Windows",
+      "Google Stadia"
+    ],
+    "setting": {
+      "start": -49,
+      "end": -34,
+      "places": [
+        "Siwa",
+        "Giza",
+        "Alexandria",
+        "Memphis",
+        "Cyrene",
+        "Rome",
+        "Sinai",
+        "Thebes"
+      ]
+    },
+    "protagonists": [
+      "Bayek",
+      "Amunet",
+      "Layla Hassan"
+    ],
+    "antagonists": [
+      "Order of the Ancients",
+      "Flavius Metellus",
+      "Lucius Septimius"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "brief",
+      "playable": true,
+      "lead": "Layla Hassan",
+      "note": "Layla Hassan reads Bayek and Aya's memories in a modified Animus. The present-day scenes are short and are played in a few segments."
+    },
+    "play": {
+      "style": "action-rpg",
+      "structure": "open world with quests",
+      "standalone": "The story stands on its own, since it is the earliest chapter of the Hidden Ones and a new present-day lead takes over. It can be played before any other game in the series.",
+      "known_for": [
+        "Egyptian open world",
+        "hitbox-based combat",
+        "Senu the eagle",
+        "tombs and pyramids",
+        "Discovery Tour mode"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "Xbox One",
+          "score": "85/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PC",
+          "score": "84/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 4",
+          "score": "81/100"
+        },
+        {
+          "source": "IGN",
+          "score": "9/10"
+        },
+        {
+          "source": "GamesRadar+",
+          "score": "5/5"
+        },
+        {
+          "source": "Game Informer",
+          "score": "8.5/10"
+        },
+        {
+          "source": "Polygon",
+          "score": "8.5/10"
+        },
+        {
+          "source": "Destructoid",
+          "score": "8/10"
+        },
+        {
+          "source": "PC Gamer",
+          "score": "84/100"
+        },
+        {
+          "source": "GameSpot",
+          "score": "7/10"
+        },
+        {
+          "source": "VentureBeat",
+          "score": "75/100"
+        },
+        {
+          "source": "Eurogamer",
+          "score": "Recommended"
+        }
+      ],
+      "sales": "More than 10 million copies over the eighth console generation; first ten days double those of Assassin's Creed Syndicate",
+      "awards": [
+        "Visual Effects Society Awards 2018: Outstanding Visual Effects in a Real-Time Project (won)",
+        "British Academy Games Awards 2018: nominated for Best Game, Game Design and Performer (Abubakar Salim)",
+        "The Game Awards 2017: Best Action/Adventure Game (nominated)",
+        "D.I.C.E. Awards 2018: Adventure Game of the Year, Outstanding Achievement in Character and Outstanding Technical Achievement (nominated)",
+        "Golden Joystick Awards 2017: Ultimate Game of the Year (nominated)"
+      ],
+      "critics": "Reviewers called it an improvement over earlier entries and praised the story, Bayek, the voice acting, the world and its historical accuracy. They criticised the pacing, repetitive side quests, the grinding that levels demanded and some technical problems.",
+      "players": "Reviewers noted that levels gated main missions and made players grind. Some cosmetic items could be bought only with real-money Helix credits, although loot boxes were purchasable with in-game currency alone. Ubisoft added an Animus Control Panel for PC in April 2018 to adjust gameplay values.",
+      "standing": "Fan discussion in 2023 often named it the best of the three RPG-era games, though not everyone agrees, and some fans now point to Assassin's Creed: Mirage as the series' return to form."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "The founding of the Hidden Ones, the first form of the Assassin Brotherhood, by Bayek and Aya, and the Order of the Ancients as the forerunner of the Templars."
+      },
+      {
+        "kind": "introduced",
+        "text": "Layla Hassan as the present-day protagonist, and the Isu structures in the Animus whose messages suggest she has a part in a coming apocalyptic event."
+      },
+      {
+        "kind": "introduced",
+        "text": "||@The Hidden Ones (DLC): The Hidden Ones' first tenet, forbidding harm to the innocent, is written in the expansion.||"
+      },
+      {
+        "kind": "departure",
+        "text": "The series' shift from stealth action to action role-playing: levels, loot, a skill tree and hitbox combat, with a compass in place of the mini-map and Senu in place of Eagle Vision."
+      },
+      {
+        "kind": "departure",
+        "text": "It is the first main game with difficulty settings, and the first to drop mission desynchronization for quests that can be picked up and left at will."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Bayek and Aya's war on the Order",
+      "body": "The story runs from 49 BCE to 43 BCE, in the last years of the [[Ptolemaic Kingdom]]. [[Bayek]] is a [[Medjay]] who guards [[Siwa]], and his wife is Aya, later known as [[Amunet]]. In 49 BCE five masked men take Bayek and his son [[Khemu]] to the vault under the Temple of Amun and demand that Bayek open it with a golden orb, an [[Apple of Eden 2|Apple of Eden]]. ||Khemu helps his father escape and dies in the struggle, killed by Bayek's own blade by accident.|| A year later Bayek leaves Siwa to hunt the masked men. In [[Alexandria]] he finds that Aya has been hunting them too.\n\nTheir trail runs through the royal scribe [[Eudoros]] to Queen [[Cleopatra]], who has been pushed off the throne. She tells them the masked men are the [[Order of the Ancients]], who mean to rule Egypt through her brother [[Ptolemy XIII]]. The game presents the Order as the forerunner of the [[Templars]]. Bayek hunts Order members across Egypt while Aya negotiates with [[Pompey]]. ||Pompey is murdered by the Order's [[Lucius Septimius]]||, so Cleopatra turns to [[Gaius Julius Caesar]] and is smuggled into the palace to meet him. The [[Alexandrine war]] follows. ||Ptolemy drowns in the Nile while crocodiles attack his boat, with Aya watching.|| ||Cleopatra takes the throne, cuts ties with Bayek and Aya, and they conclude that the Order has reached her and Caesar as well.||\n\nBayek gathers his allies into a secret brotherhood. ||The Order's leader in Egypt turns out to be Caesar's lieutenant [[Flavius Metellus]], whom Bayek kills in [[Cyrene]] after Flavius uses the Apple on the city.|| ||Aya goes to [[Rome]] and, on 15 March 44 BCE, takes part in the [[Assassination of Julius Caesar|assassination of Caesar]]. She and Bayek part for good, and in 43 BCE she takes the name Amunet.|| Together they found the [[Hidden Ones]], the earliest form of the [[Assassins]]. Bayek recruits apprentices in Egypt, among them his friend [[Tahira]], and Amunet builds a brotherhood in Rome.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "heading": "Sinai and Thebes, later years",
+      "body": "Two expansions place Bayek in later years. In 38 BCE, *The Hidden Ones* sends him to the Sinai after a letter from Tahira, who runs the local bureau, and he joins the rebel Gamilat against the Roman invasion under [[Gaius Julius Rufio]], an Order member. ||@The Hidden Ones (DLC): Tahira dies of her wounds. Bayek kills Rufio, whose last words suggest the Order is an idea and cannot be killed, then kills Gamilat for sacrificing villagers to make martyrs. Bayek and Amunet then write the Hidden Ones' first tenet, which forbids harming the innocent.||\n\nIn 34 BCE, *The Curse of the Pharaohs* brings Bayek to Thebes on a letter from Amunet, who suspects another Piece of Eden. A curse has raised dead pharaohs, and the trail leads to Isidora, High Priestess and God's Wife of Amun. ||@The Curse of the Pharaohs: Isidora is using the Piece of Eden to avenge her mother, who was killed by tomb robbers. Bayek kills her and gives the Piece to the thief Sutekh to hide.||",
+      "media": [
+        "The Hidden Ones (DLC)",
+        "The Curse of the Pharaohs"
+      ]
+    },
+    {
+      "heading": "Layla Hassan's present-day frame",
+      "body": "In the present, [[Layla Hassan]], a researcher in [[Abstergo Industries]]' [[Historical Research Division]], is sent to Egypt for an artifact and finds the mummies of Bayek and Aya instead. She reads their memories in a modified [[Animus]] without telling her superiors, watched by her colleague [[Deanna Geary]]. ||When Abstergo's [[Sigma Team]] attacks, Layla kills the attackers and hears Deanna seemingly shot.|| ||Afterwards [[William Miles]], the Assassin Mentor, finds Layla and takes her to Alexandria.|| Structures built by the [[Isu]] in Bayek's world carry messages suggesting Layla has a part in a coming apocalyptic event.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "heading": "What it changed in the series",
+      "body": "Origins is a soft reboot that moves the series from stealth action toward action role-playing: levels, a skill tree, loot, hitbox combat in place of paired animations, quests in place of missions, and Bayek's eagle [[Senu]] in place of [[Eagle Vision]]. It added the series' first difficulty settings and brought back diving, absent since *Assassin's Creed IV: Black Flag*. Layla Hassan is the new present-day lead, and *Assassin's Creed: Odyssey* continues the new format.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "heading": "Development and release",
+      "body": "Development began after *Black Flag* and ran about four years. [[Ubisoft]] Montreal led, and directors [[Jean Guesdon]] and [[Ashraf Ismail]] both came back from *Black Flag*. Egyptologists and historians were consulted, with [[Maxime Durand]] working alongside them. [[Alain Mercieca]] wrote it. Ubisoft skipped 2016 after weak *Syndicate* sales and the troubled *Unity* launch.\n\nKotaku reported the working title *Empire* in January 2016, and Ubisoft announced the game at E3 in June 2017. It came out on 27 October 2017 for PlayStation 4, Xbox One and Windows, and reached Stadia on 15 December 2020. Later additions were the two expansions and, from February 2018, *Discovery Tour: Ancient Egypt*, a combat-free educational mode that became a free standalone in May 2020. [[Sarah Schachner]] composed the score. [[Abubakar Salim]] voiced Bayek, [[Alix Wilton Regan]] Aya and [[Chantel Riley]] Layla.",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Discovery Tour: Ancient Egypt"
+      ]
+    },
+    {
+      "heading": "Reception",
+      "body": "Reviewers called it a clear improvement and praised the story, Bayek and the historical detail. They faulted the pacing, repetitive side quests and some technical problems. PC Gamer's Andy Kelly said eight of his 28 hours went on side content he did not want to play. Metacritic gave 85 on Xbox One, 84 on PC and 81 on PlayStation 4. Ubisoft said that in its first ten days sales were double those of *Syndicate*, and that digital copies made up 35 percent against 12 percent for that game. It topped the UK retail chart in its first week and has sold over ten million copies.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Five masked men take Bayek and his son Khemu to the vault beneath the Temple of Amun in Siwa and demand he open it with an Apple of Eden.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek",
+        "Khemu",
+        "Siwa Vault"
+      ]
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Bayek kills Khemu by accident while escaping.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek",
+        "Khemu"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek, exiled from Siwa, starts tracking the five masked men and finds Aya in Alexandria.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Bayek",
+        "Amunet"
+      ]
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "text": "Aya takes part in the assassination of Julius Caesar at the Theatre of Pompey.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Assassination of Julius Caesar",
+        "Amunet"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -43,
+      "label": "43 BCE",
+      "text": "Aya writes to Bayek and takes the name Amunet, and the Hidden Ones grow in Egypt and Rome.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Amunet",
+        "Bayek",
+        "Tahira"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Bayek goes to the Sinai to fight Rufio's Roman invasion alongside the rebels and the local Hidden Ones.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "place": "Sinai",
+      "refs": [
+        "Bayek",
+        "Tahira",
+        "Gaius Julius Rufio"
+      ]
+    },
+    {
+      "year": -34,
+      "label": "34 BCE",
+      "text": "Bayek travels to Thebes to investigate a curse that has apparently raised dead pharaohs.",
+      "media": [
+        "The Curse of the Pharaohs"
+      ],
+      "place": "Thebes",
+      "refs": [
+        "Bayek",
+        "Amunet"
+      ]
+    },
+    {
+      "year": 2017,
+      "label": "2017",
+      "text": "Layla Hassan finds the mummies of Bayek and Aya in Egypt and begins reliving their memories.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Layla Hassan",
+        "Deanna Geary"
+      ]
+    },
+    {
+      "year": 2016,
+      "month": 1,
+      "day": 3,
+      "label": "January 2016",
+      "text": "Kotaku reports the game under the working title Empire, set in ancient Egypt.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "year": 2017,
+      "month": 6,
+      "day": 11,
+      "label": "11 June 2017",
+      "text": "Ubisoft announces Origins at E3 2017.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "day": 27,
+      "label": "27 October 2017",
+      "text": "The game is released on PlayStation 4, Xbox One and Windows.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "year": 2017,
+      "month": 12,
+      "label": "December 2017",
+      "text": "A free update adds a Cyrene gladiator arena, Horde mode, the Nightmare difficulty and enemy scaling.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "day": 23,
+      "label": "23 January 2018",
+      "text": "The Hidden Ones expansion is released.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "day": 20,
+      "label": "February 2018",
+      "text": "Discovery Tour: Ancient Egypt, a combat-free educational mode with 75 guided tours, is released, and New Game Plus arrives the same month.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "day": 13,
+      "label": "13 March 2018",
+      "text": "The Curse of the Pharaohs expansion is released, a week later than the planned 6 March.",
+      "media": [
+        "The Curse of the Pharaohs"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "label": "April 2018",
+      "text": "An update adds the Animus Control Panel for PC players.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 2018",
+      "text": "Assassin's Creed: Odyssey is released as the next main game.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 5,
+      "label": "May 2020",
+      "text": "A free standalone Discovery Tour is released.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "day": 15,
+      "label": "15 December 2020",
+      "text": "The game is released on Google Stadia.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "day": 9,
+      "label": "9 January 2022",
+      "text": "Origins is bundled with Odyssey and Valhalla in the digital Mythology Pack for Xbox.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 6,
+      "label": "June 2022",
+      "text": "A patch lifts the game to 60 frames per second on PlayStation 5 and Xbox Series X and S.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Syndicate",
+      "kind": "successor-of",
+      "label": "previous main game",
+      "note": "No game was released in 2016 between them."
+    },
+    {
+      "to": "Assassin's Creed: Odyssey",
+      "kind": "predecessor-of",
+      "label": "next main game",
+      "note": "Set in Classical Greece and released on 5 October 2018."
+    },
+    {
+      "to": "The Hidden Ones (DLC)",
+      "kind": "related-to",
+      "label": "expansion",
+      "note": "Set in the Sinai in 38 BCE."
+    },
+    {
+      "to": "The Curse of the Pharaohs",
+      "kind": "related-to",
+      "label": "expansion",
+      "note": "Set in Thebes in 34 BCE."
+    },
+    {
+      "to": "Assassin's Creed: Origins (comic)",
+      "kind": "related-to",
+      "label": "comic book"
+    },
+    {
+      "to": "Assassin's Creed: Origins soundtrack",
+      "kind": "related-to",
+      "label": "soundtrack",
+      "note": "Composed by Sarah Schachner."
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "Alex Hutchinson, creative director of Assassin's Creed III, called Egypt, feudal Japan and World War II the worst choices for a setting in 2012. Ashraf Ismail later said the team wanted to explore Egypt and that earlier technology had held it back.",
+      "kind": "development"
+    },
+    {
+      "text": "The team began from the world map of Black Flag and turned its water into land.",
+      "kind": "development"
+    },
+    {
+      "text": "A 2020 Bloomberg report alleged that Bayek was first planned to be injured or killed early in the game, leaving Aya as the lead.",
+      "kind": "development"
+    },
+    {
+      "text": "Abubakar Salim auditioned believing the part was for an animated series that needed motion capture.",
+      "kind": "development"
+    },
+    {
+      "text": "Consultant Evelyne Ferron persuaded Ubisoft to change a scene of public mummification in a temple, which went against Egyptian attitudes of the time. The designers took Pergamon in Turkey as a model for Alexandria.",
+      "kind": "history"
+    },
+    {
+      "text": "Accounts of the team size differ: one gives nearly 700 people from Ubisoft studios, another nearly 1,000, with only 300 of them in Montreal.",
+      "kind": "development",
+      "certainty": "disputed"
+    },
+    {
+      "text": "||@Assassin's Creed II: Amunet is described as a famed Assassin who killed Cleopatra in 30 BCE.|| Origins shows Aya warning Cleopatra that she will share Caesar's fate if she rules unfairly.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Two Italian outlets, WebTrek and Multiplayer.it, criticised Discovery Tour: Ancient Egypt for showing a mixed-gender school, which they called inaccurate for the period.",
+      "kind": "reception"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed: Origins (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Origins",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Origins (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Origins",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Assassin's Creed Origins hailed as best of RPG trilogy (GamingBible)",
+      "url": "https://www.gamingbible.com/news/assassins-creed-origins-hailed-best-of-rpg-trilogy-833053-20230531",
+      "site": "press"
+    },
+    {
+      "title": "Eight years later Origins remains the best Assassin's Creed RPG (GFinity)",
+      "url": "https://www.gfinityesports.com/article/eight-years-later-origins-remains-the-best-assassins-creed-rpg",
+      "site": "press"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "josiah-burgess",
+  "type": "character",
+  "wiki_title": "Josiah Burgess",
+  "name": "Josiah Burgess",
+  "aliases": [],
+  "tagline": "English pirate of Nassau who took the pardon and hunted pirates for the Templars",
+  "summary": "Josiah Burgess was an English pirate based in Nassau and a friend of Benjamin Hornigold. After accepting the Crown's pardon he joined the Templars as a pirate hunter, working with John Cockram. He is voiced by Christopher Hatherall in *Assassin's Creed IV: Black Flag*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1689,
+    "end": 1719,
+    "label": "Golden Age of Piracy"
+  },
+  "facts": {
+    "born": {
+      "year": 1689,
+      "label": "1689",
+      "place": "Kingdom of England"
+    },
+    "died": {
+      "year": 1719,
+      "month": 6,
+      "day": 19,
+      "label": "19 June 1719",
+      "place": "Príncipe",
+      "cause": "killed by Edward Kenway",
+      "killer": "Edward Kenway"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "English",
+    "occupations": [
+      "pirate",
+      "pirate hunter",
+      "privateer"
+    ],
+    "affiliations": [
+      {
+        "group": "Republic of Pirates",
+        "to": 1718
+      },
+      {
+        "group": "West Indies Rite of the Templar Order",
+        "role": "pirate hunter",
+        "from": 1718,
+        "to": 1719
+      }
+    ],
+    "historical": true,
+    "voice": "Christopher Hatherall",
+    "first_appearance": "Assassin's Creed IV: Black Flag"
+  },
+  "sections": [
+    {
+      "heading": "From Nassau to the Templars",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Burgess was an English pirate based in [[Nassau]] and, like [[John Cockram]], was close to [[Benjamin Hornigold]], one of the leaders of the [[Republic of Pirates]]. By 1718 the three of them had come to see Nassau as an unbearable slum. Burgess took the Crown's pardon, offered by [[Woodes Rogers]], and was invited to join the [[Templars]], who wanted to restore order in the region. He became a pirate hunter and went after his former allies."
+    },
+    {
+      "heading": "Príncipe",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In 1719 the Templars sent Burgess and Cockram to [[Príncipe]], an island off west Africa, after the Sage [[Bartholomew Roberts]]. Their Templar contacts brought the Portuguese garrison onto their side, and together they ambushed a crew that Roberts sailed with. Roberts slipped away.\n\n||As the pair prepared to leave and tell their Templar brethren, [[Edward Kenway]] killed them. Kenway had teamed up with Roberts in exchange for the location of the [[Observatory (Isu)|Observatory]]. With their last words Burgess and Cockram said the Templars had been a family to them and accused Kenway of selfish motives.||"
+    },
+    {
+      "heading": "Later records",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 2013, while [[Abstergo Entertainment]] researched the film [[Devils of the Caribbean]], Chief Creative Officer [[Melanie Lemay]] judged Burgess a minor character in Kenway's story. She suggested giving him a strange secret and ||@Assassin's Creed IV: Black Flag: changing his date of death||, and his database entry was then altered to give ||@Assassin's Creed IV: Black Flag: 1721 instead of the historical 1719||.\n\nThe [[Initiates]] kept their own database entry on him. In 2015 his surname appeared on a list of known [[British Rite of the Templar Order|British Templars]] in the office of the Templar [[Isabelle Ardant]], which the Assassins [[Rebecca Crane]] and [[Shaun Hastings]] found when they went in to plant a bug."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1689,
+      "label": "1689",
+      "text": "Born in the Kingdom of England.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 1718,
+      "label": "1718",
+      "text": "Takes the Crown's pardon from Woodes Rogers and joins the Templars as a pirate hunter.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Woodes Rogers"
+      ]
+    },
+    {
+      "year": 1719,
+      "month": 6,
+      "day": 19,
+      "label": "19 June 1719",
+      "text": "Killed on Príncipe by Edward Kenway, together with John Cockram.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Príncipe",
+      "refs": [
+        "Edward Kenway",
+        "John Cockram"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2013,
+      "label": "2013",
+      "text": "Abstergo changes his database date of death to 1721 during research for Devils of the Caribbean.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Melanie Lemay",
+        "Devils of the Caribbean"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2015,
+      "label": "2015",
+      "text": "His surname appears on a list of British Templars in Isabelle Ardant's office.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Isabelle Ardant",
+        "Rebecca Crane",
+        "Shaun Hastings"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "John Cockram",
+      "kind": "ally-of",
+      "label": "fellow pirate hunter",
+      "note": "Sent with him to Príncipe."
+    },
+    {
+      "to": "Benjamin Hornigold",
+      "kind": "ally-of",
+      "label": "close associate"
+    },
+    {
+      "to": "Woodes Rogers",
+      "kind": "served",
+      "label": "offered him the pardon"
+    },
+    {
+      "to": "Templars",
+      "kind": "member-of"
+    },
+    {
+      "to": "West Indies Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "Republic of Pirates",
+      "kind": "member-of",
+      "until": 1718
+    },
+    {
+      "to": "Bartholomew Roberts",
+      "kind": "enemy-of",
+      "label": "Sage he hunted"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Nassau",
+      "kind": "based-in"
+    },
+    {
+      "to": "Príncipe",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "supporting",
+      "note": "Templar pirate hunter sent to Príncipe to find Bartholomew Roberts."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned",
+      "note": "Has a database entry."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned",
+      "note": "His name is on a list of British Templars."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "||Historically Burgess drowned off the Bahamas in 1719 when his ship was lost at sea.||"
+    },
+    {
+      "kind": "development",
+      "text": "Development art shows Burgess in a red colour scheme like a redcoat, as with Cockram, but the game gives him blue and gold. In combat he uses the Brute move set."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Josiah Burgess",
+      "url": "https://assassinscreed.fandom.com/wiki/Josiah_Burgess",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 96,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-initiates",
+      "title": "Assassin's Creed: Initiates",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-initiates.wiki",
+      "source_chars": 102207,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-initiates.json",
+      "appears_in": []
+    }
+  ]
+}

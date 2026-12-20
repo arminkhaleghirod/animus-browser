@@ -1,0 +1,829 @@
+{
+  "id": "roman-rite-of-the-templar-order",
+  "type": "faction",
+  "wiki_title": "Roman Rite of the Templar Order",
+  "name": "Roman Rite of the Templar Order",
+  "aliases": [
+    "Italian Rite of the Templar Order"
+  ],
+  "tagline": "Italian branch of the Templar Order, from the Order of the Ancients in Rome to the House of Borgia",
+  "summary": "The Roman Rite, also called the Italian Rite, is the Templar Order's branch in Italy. It descends from the Order of the Ancients, which influenced Julius Caesar and later Roman emperors, and it reached its height under the Borgia popes of the late 15th century. Its modern-day front is the Abstergo Industries laboratory in Rome.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -47,
+    "end": 1794,
+    "label": "Ancient Rome to the Revolution, with a modern Abstergo base"
+  },
+  "facts": {
+    "kind": "rite",
+    "founded": {
+      "year": -50,
+      "circa": true,
+      "label": "c. 1st century BCE",
+      "place": "Rome"
+    },
+    "headquarters": "Castel Sant'Angelo",
+    "parent": "Templars",
+    "leaders": [
+      {
+        "who": "Gaius Julius Caesar",
+        "from": -47,
+        "to": -44
+      },
+      {
+        "who": "Augustus",
+        "from": -44,
+        "to": 14
+      },
+      {
+        "who": "Louis II of Italy",
+        "from": 870
+      },
+      {
+        "who": "Rodrigo Borgia",
+        "from": 1476,
+        "to": 1503
+      },
+      {
+        "who": "Cesare Borgia",
+        "from": 1503,
+        "to": 1507
+      }
+    ],
+    "creed": "Unify Italy under the Order and find the Isu vault beneath the Vatican."
+  },
+  "sections": [
+    {
+      "heading": "From the Order of the Ancients to the Middle Ages",
+      "media": [
+        "Assassin's Creed: Origins",
+        "The Hidden Ones (DLC)",
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed II",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The Roman Rite descends from the [[Order of the Ancients]], founded in Egypt around 1334 BCE to build a [[New World Order]] with the help of [[Piece of Eden|Pieces of Eden]]. By the 1st century BCE the Order had reached Rome, where the generals [[Flavius Metellus]] and [[Lucius Septimius]] advised [[Gaius Julius Caesar|Julius Caesar]] until he joined it. In 47 BCE [[Bayek]] and [[Amunet|Aya]] founded the Hidden Ones against it. Aya went to Rome with [[Marcus Junius Brutus]] and [[Gaius Cassius Longinus]], ||@Assassin's Creed: Origins: killed Septimius, and helped the senators assassinate Caesar on the Ides of March in 44 BCE||. Control of the Order passed to Caesar's adopted son [[Augustus|Octavian]], who allied with [[Marcus Antonius]] against the conspirators. ||@Assassin's Creed: Origins (comic): Brutus and Cassius lost the [[Battle of Philippi]] in 42 BCE and both took their own lives||. In 38 BCE [[Gaius Julius Rufio]] set up the Order's hold on the Sinai; ||@The Hidden Ones (DLC): Bayek killed him and his three generals||. Octavian took the title Augustus in 27 BCE. The Order later held influence over the emperor [[Caligula]], and ||@Assassin's Creed II: the Hidden One [[Leonius]] stabbed him to death on 24 January 41 CE||.\n\nBy the 870s [[Louis II of Italy]], King of Italy and Holy Roman Emperor, was one of the Order's leaders, following his great-grandfather [[Charlemagne]], another prominent member. When the Order was destroyed and reformed as the Templars in the late 9th century, its Italian branch became the Roman Rite. In 1320 the Templars paid for the renovation of the [[Arsenale di Venezia]], which became their base in Venice. ||@Assassin's Creed II: In 1321 they killed the Assassin [[Dante Alighieri]], which told the Assassins that the Templars, believed wiped out by the [[Persecution of the Templars]], still existed; in 1324 they killed [[Marco Polo]] and the father of [[Domenico Auditore]] in a failed hunt for [[Altaïr Ibn-La'Ahad's Codex|Altaïr's Codex]], which Domenico had destroyed and hidden||."
+    },
+    {
+      "heading": "The Borgia and the plots against Florence and Venice",
+      "media": [
+        "Assassin's Creed: Lineage",
+        "Assassin's Creed II",
+        "Assassin's Creed II: Discovery",
+        "Assassin's Creed: Renaissance",
+        "Battle of Forlì (DLC)",
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "body": "By the second half of the 15th century the Rite rested on three Italian houses: the [[House of Pazzi]], the [[House of Barbarigo]] with [[Carlo Grimaldi]], and the [[House of Borgia]], whose head [[Rodrigo Borgia]] was Grand Master. He wanted to unify Italy under the Order and to find an Isu vault beneath the Vatican, which the Templars wrongly believed held great power.\n\nIn 1476 the Rite moved against the [[House of Sforza]] in [[Milan]] to unsettle the city's relations with [[Florence]]. The Assassin [[Giovanni Auditore da Firenze]] followed Rodrigo out of Florence, captured a henchman and brought him to the Medici, where [[Lorenzo de' Medici]] and Alberti interrogated him. ||@Assassin's Creed: Lineage: Giovanni reached Milan too late, and [[Giovanni Andrea Lampugnani]], [[Carlo Visconti]] and [[Gerolamo Olgiati]] killed the duke, [[Galeazzo Maria Sforza]], at the twelfth stroke of the church bell||. ||@Assassin's Creed II: Alberti had meanwhile gone over to the Templars in secret. He tried Giovanni and his sons [[Federico Auditore da Firenze|Federico]] and [[Petruccio Auditore da Firenze|Petruccio]], who were hanged before the [[Palazzo della Signoria]], and Giovanni's remaining son [[Ezio Auditore da Firenze|Ezio]] later killed Alberti||.\n\nRodrigo planned the [[Pazzi conspiracy]] of 1478 with [[Jacopo de' Pazzi|Jacopo]], [[Francesco de' Pazzi|Francesco]] and [[Vieri de' Pazzi]] at [[San Gimignano]], and [[Sixtus IV]] blessed it on condition that nobody was killed. The Pazzi struck during High Mass in the [[Basilica di Santa Maria del Fiore]]. ||@Assassin's Creed II: Francesco killed [[Giuliano de' Medici]] but Lorenzo escaped with Ezio's help; Ezio killed Vieri, Francesco and every other conspirator in turn, and in 1480 Rodrigo stabbed Jacopo for his failure||.\n\nBy 1480 [[Emilio Barbarigo]] was uniting the merchants of Venice's [[San Polo District]] under his own banner against the local [[Thieves|Thieves Guild]]. ||@Assassin's Creed II: With Ezio's help the Guild killed him in 1485. Rodrigo then ordered Carlo Grimaldi to kill Doge [[Giovanni Mocenigo]], who was poisoned, so that [[Marco Barbarigo]] could take the office; Ezio killed Carlo, then Marco at the Carnevale of 1486, then [[Silvio Barbarigo]] and [[Dante Moro]] at the Arsenal||. Their stand was a distraction while Rodrigo's ship fetched an [[Apple of Eden 6|Apple of Eden]] from [[Cyprus]].\n\nWhen the ship returned in 1488 ||@Assassin's Creed II: Ezio killed the guard carrying the Apple, took his place, reached Rodrigo and fought him until other Assassins arrived, and Rodrigo fled without the Apple||. Opening the vault needed two Pieces of Eden, so Rodrigo had the Templar [[Girolamo Riario]] draw a map to the missing Codex pages. ||@Battle of Forlì (DLC): Riario's wife [[Caterina Sforza]] had him killed, and the mercenaries [[Ludovico Orsi|Ludovico]] and [[Checco Orsi]], hired to take the map and the Apple from Forlì, died at Ezio's hands||."
+    },
+    {
+      "heading": "The Borgia popes and the fall of the Rite",
+      "media": [
+        "Assassin's Creed II: Discovery",
+        "Assassin's Creed: Renaissance",
+        "Bonfire of the Vanities (DLC)",
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood (novel)",
+        "Assassin's Creed (Titan Comics)"
+      ],
+      "body": "In 1491 Rodrigo stood in the papal conclave, steered the Inquisitor General [[Tomás de Torquemada]] into attacking the Assassins of [[Barcelona]], and tried to stop [[Christoffa Corombo]]'s voyage so that Templars would reach the New World first. ||@Assassin's Creed II: Discovery: Ezio, who had gone to Spain, foiled each plan||. On 11 August 1492 Rodrigo bribed most of the cardinals and became Pope Alexander VI, which gave him the [[Papal Staff of Eden|Papal Staff]], the second Piece needed for the vault. In the late 1490s the Templars sent soldiers to Florence, where [[Girolamo Savonarola]] ruled with the Apple, ||@Bonfire of the Vanities (DLC): and lost their chance when Savonarola was overthrown and executed||. ||@Assassin's Creed II: On 28 December 1499 Ezio attacked Rodrigo in the [[Sistine Chapel]], was stabbed and left for dead, and followed him into the Vatican Vault. Rodrigo learned there that only the Prophet could pass the inner door and that Ezio was the Prophet; Ezio beat him in a fist fight and spared him||.\n\nRodrigo's son [[Cesare Borgia]], Captain General of the Papal Army, led the [[Siege of Monteriggioni]] on 2 January 1500 to punish the Assassins and take the Apple. ||@Assassin's Creed: Brotherhood: He executed [[Mario Auditore]] and took Caterina captive||. Control of the Rite shifted to Cesare, who put four generals in charge of Rome: his sister [[Lucrezia Borgia]], his cousin [[Juan Borgia the Elder]], [[Octavian de Valois]] and [[Micheletto Corella]]. The kings of France, Aragon and Portugal answered to the Borgia. While Cesare campaigned, Ezio rebuilt the Brotherhood in Rome. ||@Assassin's Creed: Brotherhood: He destroyed Cesare's war machines and the Assassins killed most of Cesare's generals, Juan and Octavian among them. On 18 August 1503 Rodrigo tried to poison Cesare in the [[Castel Sant'Angelo]] and died when Cesare forced a poisoned apple down his throat; Ezio took the Apple, and Pope [[Julius II]] had Cesare arrested||. ||@Assassin's Creed: Brotherhood (novel): Cesare escaped in 1504 and was recaptured, escaped again in 1506 and killed Micheletto at Valencia||. ||@Assassin's Creed: Brotherhood: In March 1507 Ezio threw him from the walls at the [[Siege of Viana]]||.\n\nIn 1515 the Templar [[Dei Petrucci]] fled with an Apple of Eden through Florence after the Assassins [[Hiram Stoddard]] and [[Giovanni Borgia]] ambushed him."
+    },
+    {
+      "heading": "Revolutionary Paris and the present",
+      "media": [
+        "Assassin's Creed: Unity (novel)",
+        "Assassin's Creed",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "||@Assassin's Creed: Unity (novel): Before his 1789 coup in the [[Parisian Rite of the Templar Order|Parisian Rite]], [[François-Thomas Germain]] probably contacted the Roman Rite to win support against Grand Master [[François de la Serre]]||. In 1794 [[Frederick Weatherall]] asked it to back the overthrown [[De la Serre family]]; the Roman Rite offered sympathy and no help.\n\nBy the early 21st century the Rite had regained prominence through an [[Abstergo Industries]] [[Animus Project laboratory|laboratory]] in Rome. Modern Templars call the Borgia years a dark age and think of the family as tyrants who bent the Order's goals to private gain. Yet a statue of Rodrigo stood outside [[Abstergo Entertainment]], and some Templars count him among the Order's great minds, a man who valued family and was slandered by Ezio."
+    }
+  ],
+  "moments": [
+    {
+      "year": -1334,
+      "circa": true,
+      "label": "c. 1334 BCE",
+      "text": "The Order of the Ancients is founded in Egypt.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Order of the Ancients"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Bayek and Aya found the Hidden Ones in answer to the Order of the Ancients.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Amunet"
+      ]
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "label": "Ides of March, 44 BCE",
+      "text": "Aya, Brutus and Cassius lead the plot that kills Julius Caesar; Aya has already killed Septimius.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Assassination of Julius Caesar",
+        "Lucius Septimius",
+        "Marcus Junius Brutus",
+        "Gaius Cassius Longinus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -42,
+      "label": "42 BCE",
+      "text": "Octavian and Marcus Antonius defeat Brutus and Cassius at Philippi; both take their own lives.",
+      "media": [
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Philippi",
+      "refs": [
+        "Battle of Philippi",
+        "Augustus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins (comic)"
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Gaius Julius Rufio establishes the Order's presence in the Sinai, where Bayek later kills him and his three generals.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "place": "Sinai",
+      "refs": [
+        "Gaius Julius Rufio",
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "The Hidden Ones (DLC)"
+    },
+    {
+      "year": -27,
+      "label": "27 BCE",
+      "text": "Octavian declares himself Emperor as Augustus, beginning the Roman Empire.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "refs": [
+        "Augustus"
+      ]
+    },
+    {
+      "year": 41,
+      "month": 1,
+      "day": 24,
+      "label": "24 January 41 CE",
+      "text": "The Hidden One Leonius stabs the emperor Caligula, whom the Order influenced, to death.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Caligula",
+        "Leonius"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 259,
+      "label": "259 CE",
+      "text": "The Hidden One Aquilus hunts Order members in the Roman Empire, kills the senator Caïus Fulvus Vultur in Rome and recovers the Ankh.",
+      "media": [
+        "Assassin's Creed – The Ankh of Isis Trilogy"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Aquilus",
+        "Caïus Fulvus Vultur",
+        "Ankh"
+      ],
+      "certainty": "non-canon",
+      "spoiler": "major"
+    },
+    {
+      "year": 870,
+      "circa": true,
+      "label": "870s",
+      "text": "Louis II of Italy leads the Order of the Ancients, following his great-grandfather Charlemagne.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Louis II of Italy",
+        "Charlemagne"
+      ]
+    },
+    {
+      "year": 1320,
+      "label": "1320",
+      "text": "The Templars secretly finance the renovation of the Arsenale di Venezia as their Venetian base.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Arsenale di Venezia"
+      ]
+    },
+    {
+      "year": 1321,
+      "label": "1321",
+      "text": "The Templars kill the Assassin Dante Alighieri. The Assassins learn that the Order still exists.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Dante Alighieri"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1324,
+      "label": "1324",
+      "text": "The Templars kill Marco Polo and Domenico Auditore's father while hunting Altaïr's Codex.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Marco Polo",
+        "Domenico Auditore",
+        "Altaïr Ibn-La'Ahad's Codex"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Lampugnani, Visconti and Olgiati kill Galeazzo Maria Sforza in Milan on the Feast of Santo Stefano.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ],
+      "place": "Milan",
+      "refs": [
+        "Galeazzo Maria Sforza",
+        "Giovanni Andrea Lampugnani",
+        "Giovanni Auditore da Firenze"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Lineage"
+    },
+    {
+      "year": 1476,
+      "circa": true,
+      "label": "After the Milan plot",
+      "text": "Uberto Alberti, secretly a Templar, tries Giovanni Auditore and his sons, who are hanged in Florence.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Uberto Alberti",
+        "Giovanni Auditore da Firenze",
+        "Palazzo della Signoria"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Rodrigo meets the Pazzi at San Gimignano and Santa Maria Novella, then the Pazzi attack the Medici at the cathedral in Florence.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Pazzi conspiracy",
+        "Jacopo de' Pazzi",
+        "Francesco de' Pazzi",
+        "Vieri de' Pazzi"
+      ]
+    },
+    {
+      "year": 1480,
+      "label": "1480",
+      "text": "Rodrigo stabs Jacopo de' Pazzi at San Gimignano for his failure.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "San Gimignano",
+      "refs": [
+        "Jacopo de' Pazzi",
+        "Rodrigo Borgia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1485,
+      "circa": true,
+      "label": "1485",
+      "text": "Emilio Barbarigo is killed in the Palazzo della Seta; Doge Giovanni Mocenigo is poisoned soon after.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Emilio Barbarigo",
+        "Giovanni Mocenigo",
+        "Carlo Grimaldi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1486,
+      "label": "Carnevale 1486",
+      "text": "Doge Marco Barbarigo is shot at his Carnevale party.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Marco Barbarigo"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1488,
+      "label": "1488",
+      "text": "The Templar ship returns to Venice from Cyprus with an Apple of Eden.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Apple of Eden 6",
+        "Rodrigo Borgia"
+      ]
+    },
+    {
+      "year": 1491,
+      "label": "1491",
+      "text": "Rodrigo stands for the papal conclave and sets Torquemada against the Assassins of Barcelona.",
+      "media": [
+        "Assassin's Creed II: Discovery"
+      ],
+      "place": "Spain",
+      "refs": [
+        "Tomás de Torquemada",
+        "Christoffa Corombo"
+      ]
+    },
+    {
+      "year": 1492,
+      "month": 8,
+      "day": 11,
+      "label": "11 August 1492",
+      "text": "Rodrigo Borgia becomes Pope Alexander VI after bribing most of the cardinals.",
+      "media": [
+        "Assassin's Creed: Renaissance"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Rodrigo Borgia",
+        "Papal Staff of Eden"
+      ]
+    },
+    {
+      "year": 1499,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1499",
+      "text": "Ezio confronts Rodrigo in the Sistine Chapel and the Vatican Vault.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Vatican Vault",
+        "Sistine Chapel"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1500,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1500",
+      "text": "Cesare Borgia besieges Monteriggioni and executes Mario Auditore.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Siege of Monteriggioni",
+        "Cesare Borgia",
+        "Mario Auditore"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1503,
+      "month": 8,
+      "day": 18,
+      "label": "18 August 1503",
+      "text": "Rodrigo's attempt to poison Cesare in the Castel Sant'Angelo ends with Rodrigo dead.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Castel Sant'Angelo",
+      "refs": [
+        "Rodrigo Borgia",
+        "Cesare Borgia",
+        "Lucrezia Borgia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1504,
+      "label": "1504",
+      "text": "Cesare escapes from the Castel Sant'Angelo, is recaptured by Ezio and sent to the Castillo de la Mota in Aragon.",
+      "media": [
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "place": "Castel Sant'Angelo",
+      "refs": [
+        "Cesare Borgia",
+        "Castillo de la Mota"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood (novel)"
+    },
+    {
+      "year": 1506,
+      "label": "1506",
+      "text": "Cesare escapes again with Micheletto Corella and raises an army in Valencia.",
+      "media": [
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "place": "Valencia",
+      "refs": [
+        "Cesare Borgia",
+        "Micheletto Corella"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood (novel)"
+    },
+    {
+      "year": 1507,
+      "month": 3,
+      "label": "March 1507",
+      "text": "Cesare leads John III's forces at the Siege of Viana and dies when Ezio throws him from the walls.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Viana Castle",
+      "refs": [
+        "Siege of Viana",
+        "Cesare Borgia",
+        "John III of Navarre"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1515,
+      "label": "1515",
+      "text": "Dei Petrucci flees Florence with an Apple of Eden after an ambush by Hiram Stoddard and Giovanni Borgia.",
+      "media": [
+        "Assassin's Creed (Titan Comics)"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Dei Petrucci",
+        "Hiram Stoddard",
+        "Giovanni Borgia"
+      ]
+    },
+    {
+      "year": 1794,
+      "label": "1794",
+      "text": "Frederick Weatherall asks the Roman Rite to support the overthrown De la Serre family; it offers sympathy only.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "refs": [
+        "Frederick Weatherall",
+        "De la Serre family"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Templars",
+      "kind": "part-of",
+      "label": "Templar Order",
+      "note": "One of the oldest Rites of the Order."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "successor-of",
+      "label": "predecessor",
+      "note": "The Order of the Ancients ruled Rome before the Templar reform of the late 9th century."
+    },
+    {
+      "to": "Assassins",
+      "kind": "enemy-of",
+      "label": "Assassin Brotherhood",
+      "note": "Opposed by the Hidden Ones and then the Assassins from antiquity on."
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "Italian Assassins",
+      "note": "Systematically eliminated by them between 1476 and 1507.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of",
+      "label": "Assassin who dismantled the Rite"
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "note": "Led the Rite as Grand Master and then as Pope Alexander VI.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood",
+      "from": 1476,
+      "until": 1503
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "note": "Took the leadership from his father after 1500.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood",
+      "from": 1503,
+      "until": 1507
+    },
+    {
+      "to": "Gaius Julius Caesar",
+      "kind": "commanded-by",
+      "label": "leader of the Order of the Ancients"
+    },
+    {
+      "to": "Augustus",
+      "kind": "commanded-by",
+      "label": "leader of the Order of the Ancients"
+    },
+    {
+      "to": "Louis II of Italy",
+      "kind": "commanded-by",
+      "label": "leader of the Order of the Ancients"
+    },
+    {
+      "to": "Uberto Alberti",
+      "kind": "served-by",
+      "label": "Templar and gonfaloniere of Florence",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Carlo Grimaldi",
+      "kind": "served-by",
+      "label": "Barbarigo ally"
+    },
+    {
+      "to": "Lucrezia Borgia",
+      "kind": "served-by",
+      "label": "general of Cesare Borgia in Rome"
+    },
+    {
+      "to": "Juan Borgia the Elder",
+      "kind": "served-by",
+      "label": "general and banker of Cesare Borgia"
+    },
+    {
+      "to": "Octavian de Valois",
+      "kind": "served-by",
+      "label": "French general in Rome"
+    },
+    {
+      "to": "Micheletto Corella",
+      "kind": "served-by",
+      "label": "Cesare Borgia's right-hand man"
+    },
+    {
+      "to": "Girolamo Riario",
+      "kind": "served-by",
+      "label": "Lord of Forlì"
+    },
+    {
+      "to": "House of Borgia",
+      "kind": "part-of",
+      "label": "ruling family of the Rite"
+    },
+    {
+      "to": "House of Pazzi",
+      "kind": "part-of",
+      "label": "Florentine family of the Rite"
+    },
+    {
+      "to": "House of Barbarigo",
+      "kind": "part-of",
+      "label": "Venetian family of the Rite"
+    },
+    {
+      "to": "Spanish Rite of the Templar Order",
+      "kind": "ally-of",
+      "label": "Spanish Rite",
+      "note": "Torquemada followed Rodrigo's orders against the Spanish Assassins."
+    },
+    {
+      "to": "Abstergo Industries",
+      "kind": "owner-of",
+      "label": "laboratory in Rome",
+      "note": "The modern front company runs an Animus laboratory in Rome."
+    },
+    {
+      "to": "Castel Sant'Angelo",
+      "kind": "based-in",
+      "label": "headquarters"
+    },
+    {
+      "to": "Rome",
+      "kind": "based-in",
+      "label": "headquarters"
+    },
+    {
+      "to": "Pazzi conspiracy",
+      "kind": "participated-in",
+      "label": "plot against the Medici of 1478"
+    },
+    {
+      "to": "Siege of Monteriggioni",
+      "kind": "participated-in",
+      "label": "attack of January 1500"
+    },
+    {
+      "to": "Siege of Viana",
+      "kind": "participated-in",
+      "label": "last stand of Cesare Borgia",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Apple of Eden 6",
+      "kind": "owner-of",
+      "label": "Apple of Eden",
+      "note": "Held it for a time, then lost it to the Assassins."
+    },
+    {
+      "to": "Papal Staff of Eden",
+      "kind": "owner-of",
+      "label": "Papal Staff",
+      "note": "Rodrigo gained it on becoming Pope."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "minor",
+      "note": "Abstergo's laboratory in Rome."
+    },
+    {
+      "media": "Assassin's Creed: Lineage",
+      "role": "major",
+      "note": "The Sforza plot and Rodrigo's flight from Florence."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "antagonist",
+      "note": "The Borgia plots against Florence and Venice and the hunt for the Vatican Vault."
+    },
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "antagonist",
+      "note": "Rodrigo's Spanish campaign."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "supporting",
+      "note": "Rodrigo becomes Pope."
+    },
+    {
+      "media": "Assassin's Creed: Ascendance",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "antagonist",
+      "note": "Cesare Borgia's rule of Rome."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "antagonist",
+      "note": "Cesare's escapes and defeat."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed – The Ankh of Isis Trilogy",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor",
+      "note": "Alessandro Valignano in Japan."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Unity (novel)",
+      "role": "mentioned",
+      "note": "Contacted by Germain and Weatherall."
+    },
+    {
+      "media": "Assassin's Creed (Titan Comics)",
+      "role": "supporting",
+      "note": "Dei Petrucci's ambush in 1515."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Appears as the Order of the Ancients."
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "supporting",
+      "note": "Rufio in the Sinai."
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "supporting",
+      "note": "Appears as the Order of the Ancients."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Roman Rite of the Templar Order",
+      "url": "https://assassinscreed.fandom.com/wiki/Roman_Rite_of_the_Templar_Order",
+      "site": "acwiki"
+    }
+  ]
+}

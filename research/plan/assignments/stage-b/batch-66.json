@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 66,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "british-rite-of-the-templar-order",
+      "title": "British Rite of the Templar Order",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/br/british-rite-of-the-templar-order.wiki",
+      "source_chars": 118298,
+      "wikipedia": null,
+      "output": "data/entities/faction/british-rite-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Templar branch that controls London under Starrick"
+        }
+      ]
+    },
+    {
+      "id": "japanese-brotherhood-of-assassins",
+      "title": "Japanese Brotherhood of Assassins",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ja/japanese-brotherhood-of-assassins.wiki",
+      "source_chars": 40275,
+      "wikipedia": null,
+      "output": "data/entities/faction/japanese-brotherhood-of-assassins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Kakushiba ikki that Naoe and Yasuke rebuild."
+        }
+      ]
+    },
+    {
+      "id": "abbasid-caliphate",
+      "title": "Abbasid Caliphate",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ab/abbasid-caliphate.wiki",
+      "source_chars": 10409,
+      "wikipedia": null,
+      "output": "data/entities/faction/abbasid-caliphate.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "The state whose capital, politics and succession the story turns on."
+        }
+      ]
+    }
+  ]
+}

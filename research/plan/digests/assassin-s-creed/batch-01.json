@@ -1,0 +1,82 @@
+{
+  "game": "assassin-s-creed",
+  "title": "Assassin's Creed",
+  "batch": 1,
+  "of": 10,
+  "group": "chain 1 of 10",
+  "output": "research/digests/assassin-s-creed/01.md",
+  "pages": [
+    {
+      "title": "Acquisition",
+      "slug": "acquisition",
+      "path": "research/cache/acwiki/text/ac/acquisition.wiki",
+      "date": "July 1191",
+      "location": "Jerusalem, Ayyubid Sultanate",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 6430
+    },
+    {
+      "title": "Failure",
+      "slug": "failure",
+      "path": "research/cache/acwiki/text/fa/failure.wiki",
+      "date": "July 1191",
+      "location": "Masyaf, Assassin territory",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 5720
+    },
+    {
+      "title": "Guardian (memory)",
+      "slug": "guardian-memory",
+      "path": "research/cache/acwiki/text/gu/guardian-memory.wiki",
+      "date": "July 1191",
+      "location": "Masyaf, Assassin territory",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 2741
+    },
+    {
+      "title": "Glory",
+      "slug": "glory",
+      "path": "research/cache/acwiki/text/gl/glory.wiki",
+      "date": "July 1191",
+      "location": "Masyaf, Assassin territory",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 6751
+    },
+    {
+      "title": "Eavesdropping (Masun)",
+      "slug": "eavesdropping-masun",
+      "path": "research/cache/acwiki/text/ea/eavesdropping-masun.wiki",
+      "date": "July 1191",
+      "location": "Masyaf, Assassin territory",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 6426
+    },
+    {
+      "title": "Pickpocketing (Masun)",
+      "slug": "pickpocketing-masun",
+      "path": "research/cache/acwiki/text/pi/pickpocketing-masun.wiki",
+      "date": "July 1191",
+      "location": "Masyaf, Assassin territory",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 3292
+    },
+    {
+      "title": "Interrogation (Masun)",
+      "slug": "interrogation-masun",
+      "path": "research/cache/acwiki/text/in/interrogation-masun.wiki",
+      "date": "July 1191",
+      "location": "Masyaf, Assassin territory",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 3200
+    },
+    {
+      "title": "Knowledge (Masun)",
+      "slug": "knowledge-masun",
+      "path": "research/cache/acwiki/text/kn/knowledge-masun.wiki",
+      "date": "July 1191",
+      "location": "Masyaf, Assassin territory",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 4629
+    }
+  ]
+}

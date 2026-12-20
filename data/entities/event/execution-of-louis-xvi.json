@@ -1,0 +1,156 @@
+{
+  "id": "execution-of-louis-xvi",
+  "type": "event",
+  "wiki_title": "Execution of Louis XVI",
+  "name": "Execution of Louis XVI",
+  "aliases": [],
+  "tagline": "The public guillotining of the French king in Paris on 21 January 1793",
+  "summary": "On 21 January 1793 the National Convention carried out its death sentence on Louis XVI at the Place de la Révolution in Paris. In *Assassin's Creed: Unity* the Assassin Arno Dorian watches it while pursuing a leader of the French Templars.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1791,
+    "end": 1793,
+    "label": "French Revolution"
+  },
+  "facts": {
+    "start": {
+      "year": 1793,
+      "month": 1,
+      "day": 21,
+      "label": "21 January 1793",
+      "place": "Paris"
+    },
+    "end": {
+      "year": 1793,
+      "month": 1,
+      "day": 21,
+      "label": "21 January 1793",
+      "place": "Paris"
+    },
+    "place": "Paris",
+    "outcome": "The Revolutionary government carried out its death sentence on the king.",
+    "part_of": "French Revolution"
+  },
+  "sections": [
+    {
+      "heading": "The road to the scaffold",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "King [[Louis XVI of France|Louis XVI]] was sentenced to death by the [[National Convention]] and beheaded by [[guillotine]] at the [[Place de la Concorde|Place de la Révolution]] in [[Paris]] on 21 January 1793. In *Unity* ||the Convention acted under the influence of the [[Templars]], and [[François-Thomas Germain]], a [[Sage]] and Grand Master of the [[Parisian Rite of the Templar Order|French Templars]], planned the execution as a step toward controlling France and as revenge for the death of [[Jacques de Molay]]||.\n\n||In March 1791 Germain and his followers settled the last details of the plan. [[Frédéric Rouille]] had found evidence that the king was scheming against the [[National Assembly]] and gave it to [[Louis-Michel le Peletier]], who was to reveal it to the Assembly. [[Marie Lévesque]] and [[Flavigny]] kept back the food reaching Paris, starving the populace and deepening the disorder.|| That unrest led to the storming of the [[Tuileries Palace]] and the king's arrest by the Convention in August 1792.\n\nThe Convention then abolished the [[monarchy]] and declared the first republic under [[Maximilien de Robespierre]], ||who was secretly a Templar||. In January 1793 it sentenced the king to death, with le Peletier casting the deciding vote for execution."
+    },
+    {
+      "heading": "Arno and Germain",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "On the day of the execution ||Germain stood watching his work|| until the Assassin [[Arno Dorian]] found him. Arno wanted revenge for ||the death of his foster father||, [[François de la Serre]]. ||Germain told him that the Templar Order was reborn and that, with the monarchy and aristocracy gone, it would rule society through [[capitalism]]. After the king was beheaded Germain escaped and left Arno to fight his guards||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1791,
+      "month": 3,
+      "label": "March 1791",
+      "text": "Germain and his followers prepare the last details of the plan against the king.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "François-Thomas Germain",
+        "Frédéric Rouille",
+        "Louis-Michel le Peletier"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1792,
+      "month": 8,
+      "label": "August 1792",
+      "text": "The Convention arrests King Louis after the storming of the Tuileries Palace.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Tuileries Palace",
+        "Louis XVI of France"
+      ]
+    },
+    {
+      "year": 1793,
+      "month": 1,
+      "label": "January 1793",
+      "text": "The Convention sentences the king to death, with le Peletier holding the deciding vote.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Louis-Michel le Peletier",
+        "Maximilien de Robespierre"
+      ]
+    },
+    {
+      "year": 1793,
+      "month": 1,
+      "day": 21,
+      "label": "21 January 1793",
+      "text": "Louis XVI is guillotined at the Place de la Révolution while Arno confronts Germain.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Louis XVI of France",
+        "Arno Dorian",
+        "François-Thomas Germain"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "French Revolution",
+      "kind": "part-of",
+      "label": "conflict"
+    },
+    {
+      "to": "September Massacres",
+      "kind": "successor-of",
+      "label": "preceding event"
+    },
+    {
+      "to": "Reign of Terror",
+      "kind": "predecessor-of",
+      "label": "following event"
+    },
+    {
+      "to": "Paris",
+      "kind": "occurred-at",
+      "label": "city"
+    },
+    {
+      "to": "Place de la Concorde",
+      "kind": "occurred-at",
+      "label": "Place de la Révolution"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "major",
+      "note": "The execution Arno witnesses while pursuing Germain."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Execution of Louis XVI",
+      "url": "https://assassinscreed.fandom.com/wiki/Execution_of_Louis_XVI",
+      "site": "acwiki"
+    }
+  ]
+}

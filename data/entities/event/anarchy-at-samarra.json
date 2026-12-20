@@ -1,0 +1,124 @@
+{
+  "id": "anarchy-at-samarra",
+  "type": "event",
+  "wiki_title": "Anarchy at Samarra",
+  "name": "Anarchy at Samarra",
+  "aliases": [],
+  "tagline": "Nine years of army factions and short-lived caliphs in the Abbasid Caliphate, 861 to 870",
+  "summary": "The Anarchy at Samarra was a period of instability in the Abbasid Caliphate from 861 to 870. Military factions competed for control, and the caliphs fell under their sway. Few caliphs of the time reigned for more than a few years.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 861,
+    "end": 870,
+    "label": "Abbasid Caliphate"
+  },
+  "facts": {
+    "start": {
+      "year": 861,
+      "label": "861"
+    },
+    "end": {
+      "year": 870,
+      "label": "870"
+    },
+    "place": "Abbasid Caliphate",
+    "outcome": "The instability ended in 870 after the death of the caliph al-Muhtadi."
+  },
+  "sections": [
+    {
+      "heading": "Caliphs under the soldiers",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Echoes of History"
+      ],
+      "body": "The troubles began with the murder of the caliph [[al-Mutawakkil]] in 861. Rumors later put the attack on the [[Turkic Army|Turkic]] soldiers. ||@Assassin's Creed: Mirage: In the game the killer is a young thief, [[Basim Ibn Ishaq]].||\n\nAfter al-Mutawakkil, a series of caliphs reigned, and few lasted more than a few years. [[al-Musta'in]] took the throne in 862 after the death of al-Mutawakkil's successor, [[al-Muntasir]]. To secure his rule he put his cousin Abu 'Abdallah, another son of al-Mutawakkil, under house arrest for opposing him. That started another civil war within the empire.\n\nBy early 866 al-Musta'in had been deposed and exiled. Abu 'Abdallah, as caliph, ordered his execution near the end of the year. The anarchy ceased in 870, after the death of the caliph al-Muhtadi."
+    },
+    {
+      "heading": "The Order in Baghdad",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "||The Turkic Army came under the control of the [[Order of the Ancients]], and its general [[Wasif al-Turki]] was a member of that Order. [[Qabiha]] held the position of [[Ra's Al-Af'a]] and restarted the Order's plan to take over [[Baghdad]], even after her own personal and political fall. The [[Hidden Ones of Alamut|Alamut Hidden Ones]] and their newest member Basim got in the way, and Basim assassinated the four Order leaders who were corrupting the city.||",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "moments": [
+    {
+      "year": 861,
+      "label": "861",
+      "text": "The caliph al-Mutawakkil is murdered, and the Anarchy at Samarra begins.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "al-Mutawakkil"
+      ]
+    },
+    {
+      "year": 862,
+      "label": "862",
+      "text": "Al-Musta'in becomes caliph after the death of al-Muntasir.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "al-Musta'in",
+        "al-Muntasir"
+      ]
+    },
+    {
+      "year": 866,
+      "label": "Early 866",
+      "text": "Al-Musta'in is deposed and exiled as caliph.",
+      "refs": [
+        "al-Musta'in"
+      ]
+    },
+    {
+      "year": 866,
+      "label": "Late 866",
+      "text": "On the orders of his successor Abu 'Abdallah, al-Musta'in is executed.",
+      "refs": [
+        "al-Musta'in",
+        "Al-Mu'tazz"
+      ]
+    },
+    {
+      "year": 870,
+      "label": "870",
+      "text": "The anarchy ends after the death of the caliph al-Muhtadi."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "occurred-at",
+      "label": "state in turmoil"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "occurred-at",
+      "label": "city whose troubles began with the murder"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "major"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Anarchy at Samarra",
+      "url": "https://assassinscreed.fandom.com/wiki/Anarchy_at_Samarra",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 82,
+  "of": 93,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-valhalla/82.md",
+  "pages": [
+    {
+      "title": "Road to Hamartia",
+      "slug": "road-to-hamartia",
+      "path": "research/cache/acwiki/text/ro/road-to-hamartia.wiki",
+      "date": "876",
+      "location": "Eurvicscire. Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 23624
+    },
+    {
+      "title": "Rowdy Raiders",
+      "slug": "rowdy-raiders",
+      "path": "research/cache/acwiki/text/ro/rowdy-raiders.wiki",
+      "date": "c. 876",
+      "location": "Hemthorpe, Snotinghamscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 11840
+    },
+    {
+      "title": "Royal Fox Hunt",
+      "slug": "royal-fox-hunt",
+      "path": "research/cache/acwiki/text/ro/royal-fox-hunt.wiki",
+      "date": "886",
+      "location": "Paris, West FranciaAmiens, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 15444
+    },
+    {
+      "title": "Scorched Earth",
+      "slug": "scorched-earth",
+      "path": "research/cache/acwiki/text/sc/scorched-earth.wiki",
+      "date": "c. 875",
+      "location": "Crawleah, Suthsexe, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 6245
+    }
+  ]
+}

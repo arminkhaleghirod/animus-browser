@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 26,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "valley-of-memory",
+      "title": "Valley of Memory",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/va/valley-of-memory.wiki",
+      "source_chars": 6674,
+      "wikipedia": null,
+      "output": "data/entities/media/valley-of-memory.json",
+      "appears_in": []
+    }
+  ]
+}

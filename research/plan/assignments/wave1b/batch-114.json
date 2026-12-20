@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 114,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "unification-of-norway",
+      "title": "Unification of Norway",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/un/unification-of-norway.wiki",
+      "source_chars": 2997,
+      "wikipedia": null,
+      "output": "data/entities/event/unification-of-norway.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Kjotve's conquest that drives Eivor's clan from Norway."
+        }
+      ]
+    },
+    {
+      "id": "anarchy-at-samarra",
+      "title": "Anarchy at Samarra",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/an/anarchy-at-samarra.wiki",
+      "source_chars": 2866,
+      "wikipedia": null,
+      "output": "data/entities/event/anarchy-at-samarra.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Succession chaos after al-Mutawakkil's death that the Order exploits."
+        }
+      ]
+    },
+    {
+      "id": "industrial-revolution",
+      "title": "Industrial Revolution",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/in/industrial-revolution.wiki",
+      "source_chars": 2230,
+      "wikipedia": null,
+      "output": "data/entities/event/industrial-revolution.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Drives London's inequality and Templar industrial control"
+        }
+      ]
+    },
+    {
+      "id": "1755-lisbon-earthquake",
+      "title": "1755 Lisbon earthquake",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/17/1755-lisbon-earthquake.wiki",
+      "source_chars": 2053,
+      "wikipedia": null,
+      "output": "data/entities/event/1755-lisbon-earthquake.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Quake Shay triggers by taking the Piece in Lisbon."
+        }
+      ]
+    }
+  ]
+}

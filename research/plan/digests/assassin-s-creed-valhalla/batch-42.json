@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 42,
+  "of": 93,
+  "group": "chain 8 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/42.md",
+  "pages": [
+    {
+      "title": "Sigrblot Festival",
+      "slug": "sigrblot-festival",
+      "path": "research/cache/acwiki/text/si/sigrblot-festival.wiki",
+      "date": "c. 886",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2734
+    },
+    {
+      "title": "The War Effort",
+      "slug": "the-war-effort",
+      "path": "research/cache/acwiki/text/th/the-war-effort.wiki",
+      "date": "886",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 3203
+    },
+    {
+      "title": "Feeding the Wolf",
+      "slug": "feeding-the-wolf",
+      "path": "research/cache/acwiki/text/fe/feeding-the-wolf.wiki",
+      "date": "886",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6557
+    },
+    {
+      "title": "Final Offering",
+      "slug": "final-offering",
+      "path": "research/cache/acwiki/text/fi/final-offering.wiki",
+      "date": "886",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2765
+    },
+    {
+      "title": "Test Your Metal",
+      "slug": "test-your-metal",
+      "path": "research/cache/acwiki/text/te/test-your-metal.wiki",
+      "date": "886",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 3541
+    },
+    {
+      "title": "War Games",
+      "slug": "war-games",
+      "path": "research/cache/acwiki/text/wa/war-games.wiki",
+      "date": "886",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1679
+    }
+  ]
+}

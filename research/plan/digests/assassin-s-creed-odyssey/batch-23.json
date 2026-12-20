@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 23,
+  "of": 61,
+  "group": "chain 7 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/23.md",
+  "pages": [
+    {
+      "title": "A Great Escape",
+      "slug": "a-great-escape",
+      "path": "research/cache/acwiki/text/a-/a-great-escape.wiki",
+      "date": "421 BCE",
+      "location": "Kephallonia, Greece",
+      "source": "Kassandra",
+      "length": 3631
+    },
+    {
+      "title": "No Rest For the Misthios",
+      "slug": "no-rest-for-the-misthios",
+      "path": "research/cache/acwiki/text/no/no-rest-for-the-misthios.wiki",
+      "date": "420 BCE",
+      "location": "Korfu, Greece",
+      "source": "Kassandra",
+      "length": 16727
+    },
+    {
+      "title": "Not All Treasure Should Be Found",
+      "slug": "not-all-treasure-should-be-found",
+      "path": "research/cache/acwiki/text/no/not-all-treasure-should-be-found.wiki",
+      "date": "420 BCE",
+      "location": "Korfu, Greece",
+      "source": "Kassandra",
+      "length": 9573
+    },
+    {
+      "title": "A Message Delivered",
+      "slug": "a-message-delivered",
+      "path": "research/cache/acwiki/text/a-/a-message-delivered.wiki",
+      "date": "c. 420 BCE",
+      "location": "Korfu, Greece",
+      "source": "Kassandra",
+      "length": 11780
+    },
+    {
+      "title": "Power Corrupts All",
+      "slug": "power-corrupts-all",
+      "path": "research/cache/acwiki/text/po/power-corrupts-all.wiki",
+      "date": "c. 420 BCE",
+      "location": "Korfu, Greece",
+      "source": "Kassandra",
+      "length": 3644
+    },
+    {
+      "title": "A New Horizon",
+      "slug": "a-new-horizon",
+      "path": "research/cache/acwiki/text/a-/a-new-horizon.wiki",
+      "date": "420 BCEc. 887 CE",
+      "location": "Korfu, GreeceAlexandria, Ptolemaic KingdomIsle of Skye",
+      "source": "Kassandra",
+      "length": 7890
+    }
+  ]
+}

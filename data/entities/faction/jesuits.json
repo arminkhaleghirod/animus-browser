@@ -1,0 +1,188 @@
+{
+  "id": "jesuits",
+  "type": "faction",
+  "wiki_title": "Jesuits",
+  "name": "Jesuits",
+  "aliases": [
+    "Society of Jesus"
+  ],
+  "tagline": "Catholic order of clerics founded in 1540, active in missions, education and culture",
+  "summary": "The Jesuits, officially the Society of Jesus, are a Catholic order of clerics founded in 1540. They work mainly in evangelization, education and cultural pursuits. In the games they appear as missionaries in Japan and in the French, Canarian and African colonies of the early 18th century.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1540,
+    "end": 1720,
+    "label": "16th to early 18th century"
+  },
+  "facts": {
+    "kind": "order",
+    "founded": {
+      "year": 1540,
+      "label": "1540"
+    }
+  },
+  "sections": [
+    {
+      "heading": "Missions in Asia",
+      "media": [
+        "Assassin's Creed: Memories",
+        "Assassin's Creed: Pirates",
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "In the 16th century, during the Protestant Reformation, a number of Jesuit priests were driven out of the [[British Empire]]. The order kept up its evangelization all the same and spread into [[Asia]], chiefly [[China]], [[Japan]] and [[India]].\n\nIn Japan the Portuguese Jesuit [[Francisco Cabral]] held the post of Superior of the Jesuit Mission. The Italian Jesuit [[Alessandro Valignano]], who had been put in charge of the Jesuits of the East Indies as Visitor in 1572, was sent to help him introduce Catholicism. ||@Assassin's Creed: Memories: Valignano was a [[Templars|Templar]] and used his Jesuit connections to search Japan for Templar recruits.|| Cabral confronted him, and Valignano used his influence to push Cabral out of the post in 1581.\n\nA group of European Jesuits later rescued [[Yasuke]] after he escaped execution by jumping into the sea, and made him serve Valignano. In 1579 they brought him to [[Sakai]]. In March 1581, when Valignano met [[Oda Nobunaga]] in Kyoto, Nobunaga took a liking to Yasuke and agreed to Valignano's request only if Yasuke entered his own service."
+    },
+    {
+      "heading": "Colonies and the Atlantic",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In the early 18th century Jesuits joined secular priests and Ursuline nuns in building the young French colony of [[Quebec City|Quebec]]. Their churches made the [[Canary Islands]] a popular stop for European Jesuits and missionaries in those years. In the African colony of [[Ziguinchor]] the Jesuits, nuns and missionaries wanted supplies to improve their settlements and paid sailors to fetch goods, among them the Welsh pirate [[Edward Kenway]], who sold them cocoa pods for a good price."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1540,
+      "label": "1540",
+      "text": "The Society of Jesus is founded as a Catholic order of clerics."
+    },
+    {
+      "year": 1572,
+      "label": "1572",
+      "text": "Alessandro Valignano is given charge of the Jesuits as Visitor of the East Indies.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Alessandro Valignano"
+      ]
+    },
+    {
+      "year": 1579,
+      "label": "1579",
+      "text": "Jesuits bring Yasuke, whom they had rescued and put in Valignano's service, to the port city of Sakai.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Sakai",
+      "refs": [
+        "Yasuke",
+        "Alessandro Valignano"
+      ]
+    },
+    {
+      "year": 1581,
+      "label": "1581",
+      "text": "Valignano forces Francisco Cabral to resign as Superior of the Jesuit Mission in Japan.",
+      "media": [
+        "Assassin's Creed: Memories"
+      ],
+      "place": "Japan",
+      "refs": [
+        "Alessandro Valignano",
+        "Francisco Cabral"
+      ]
+    },
+    {
+      "year": 1710,
+      "circa": true,
+      "label": "Early 18th century",
+      "text": "Jesuits, secular priests and Ursuline nuns help build the French colony of Quebec.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Quebec City"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Alessandro Valignano",
+      "kind": "served-by",
+      "label": "Italian Jesuit, Visitor of the East Indies",
+      "note": "Sent to Japan to help Cabral and forced him to resign in 1581."
+    },
+    {
+      "to": "Francisco Cabral",
+      "kind": "served-by",
+      "label": "Portuguese Jesuit missionary",
+      "note": "Superior of the Jesuit Mission in Japan until Valignano forced him out."
+    },
+    {
+      "to": "Yasuke",
+      "kind": "rescued",
+      "label": "rescued him from the sea",
+      "note": "Later made him serve Valignano."
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "ally-of",
+      "label": "trading partner at Ziguinchor",
+      "note": "Traded cocoa pods with the Jesuits and nuns there."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "major",
+      "note": "Valignano and Cabral's quarrel over the Jesuit Mission in Japan."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "Jesuits in Quebec, the Canary Islands and Ziguinchor."
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "mentioned",
+      "note": "Jesuit priests expelled from the British Empire."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "supporting",
+      "note": "Jesuits rescue Yasuke and bring him to Sakai in 1579."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows – Tales of Iga",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Jesuits",
+      "url": "https://assassinscreed.fandom.com/wiki/Jesuits",
+      "site": "acwiki"
+    },
+    {
+      "title": "Francisco Cabral",
+      "url": "https://assassinscreed.fandom.com/wiki/Francisco_Cabral",
+      "site": "acwiki"
+    },
+    {
+      "title": "Alessandro Valignano",
+      "url": "https://assassinscreed.fandom.com/wiki/Alessandro_Valignano",
+      "site": "acwiki"
+    },
+    {
+      "title": "Yasuke",
+      "url": "https://assassinscreed.fandom.com/wiki/Yasuke",
+      "site": "acwiki"
+    }
+  ]
+}

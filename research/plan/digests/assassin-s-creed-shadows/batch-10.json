@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "batch": 10,
+  "of": 23,
+  "group": "chain 7 of 8",
+  "output": "research/digests/assassin-s-creed-shadows/10.md",
+  "pages": [
+    {
+      "title": "The Peasant Who Would Be King",
+      "slug": "the-peasant-who-would-be-king",
+      "path": "research/cache/acwiki/text/th/the-peasant-who-would-be-king.wiki",
+      "date": "1 July 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 2511
+    },
+    {
+      "title": "Topple the Traitor",
+      "slug": "topple-the-traitor",
+      "path": "research/cache/acwiki/text/to/topple-the-traitor.wiki",
+      "date": "2 July 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 8088
+    },
+    {
+      "title": "The Man Behind the Mask",
+      "slug": "the-man-behind-the-mask",
+      "path": "research/cache/acwiki/text/th/the-man-behind-the-mask.wiki",
+      "date": "July 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi Naoe and Yasuke",
+      "length": 6895
+    }
+  ]
+}

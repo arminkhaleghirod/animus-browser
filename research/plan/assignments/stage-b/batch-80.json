@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 80,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "seismic-temple",
+      "title": "Seismic Temple",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/se/seismic-temple.wiki",
+      "source_chars": 11027,
+      "wikipedia": null,
+      "output": "data/entities/location/seismic-temple.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Underground Lisbon temple where the earthquake is triggered."
+        }
+      ]
+    },
+    {
+      "id": "sparta",
+      "title": "Sparta",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sp/sparta.wiki",
+      "source_chars": 10726,
+      "wikipedia": null,
+      "output": "data/entities/location/sparta.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Kassandra's birthplace and the Spartan seat of power"
+        }
+      ]
+    },
+    {
+      "id": "sanctuary",
+      "title": "Sanctuary",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sa/sanctuary.wiki",
+      "source_chars": 10563,
+      "wikipedia": null,
+      "output": "data/entities/location/sanctuary.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Hidden present-day base beneath the Villa Auditore."
+        }
+      ]
+    },
+    {
+      "id": "kingston",
+      "title": "Kingston",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ki/kingston.wiki",
+      "source_chars": 10407,
+      "wikipedia": null,
+      "output": "data/entities/location/kingston.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Torres, Prins and Rogers hunting ground"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "san-gimignano",
+  "type": "location",
+  "wiki_title": "San Gimignano",
+  "name": "San Gimignano",
+  "aliases": [],
+  "tagline": "Tuscan tower town where Ezio hunted Pazzi conspirators",
+  "summary": "San Gimignano is a real Tuscan town known for its many watch towers. In 1478 it was the site of a Templar meeting and a hiding place for conspirators against the Medici, and Ezio Auditore da Firenze went there to deal with them.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1199,
+    "end": 1478,
+    "label": "Tuscan commune under Florence"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Tuscany",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A town of towers",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "The town takes its name from [[Geminianus|Saint Geminianus]], who is said to have raised a thick fog to save Modena from Attila the Hun. The Database dates its founding to the third century, while the location infobox names the Etruscans as founders in the third century BCE. From the tenth century it grew as a stop on the pilgrim road to [[Rome]].\n\nIn 1199 its wealthy citizens broke away from the bishops of Volterra and ran the town themselves. They competed in building towers to show off their money, and at its height the town had [[72]]. The plague of 1348 gutted the town. Unable to pay for upkeep, the council appealed to [[Florence]], which took the town over."
+    },
+    {
+      "heading": "The Pazzi conspirators, 1478",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "In 1478 [[Ezio Auditore da Firenze]] came to spy on a secret Templar meeting where [[Rodrigo Borgia]], [[Francesco de' Pazzi]], [[Jacopo de' Pazzi]] and [[Vieri de' Pazzi]] discussed their [[Pazzi conspiracy|plot]] to destroy the [[House of Medici]] and take Florence. When the others had left, [[Mario Auditore]] and his mercenaries attacked Vieri and his guards in a courtyard while Ezio dueled Vieri from the ramparts. ||Ezio killed him.||\n\nBack in Florence, [[Lorenzo de' Medici]] gave Ezio the names of the remaining conspirators, two of whom were hiding in San Gimignano. The monk [[Antonio Maffei]] had barricaded himself on top of a tall tower with archers, and ||Ezio climbed it and killed him||. The banker [[Bernardo Baroncelli]] had escaped from prison. Frightened by Maffei's death, he walked the streets with a guard, but ||Ezio still killed him and slipped away||.\n\nEzio then followed Jacopo from the church of [[Santa Maria Assunta]] to the [[Antico Teatro Romano]] ruins outside town, where Jacopo met [[Emilio Barbarigo]] and Rodrigo. Rodrigo blamed Jacopo for the failed plot and ||stabbed him||. He then claimed he had expected Ezio to follow, and had his guards seize him. Ezio killed the soldiers, and ||ended Jacopo's suffering with his Hidden Blade||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1199,
+      "label": "1199",
+      "text": "San Gimignano separates from the bishops of Volterra and governs itself.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 1348,
+      "label": "1348",
+      "text": "The plague devastates the town, and the council turns to Florence for help.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Ezio spies on a Templar meeting of Rodrigo Borgia and the Pazzi, and Vieri de' Pazzi is killed.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Vieri de' Pazzi",
+        "Rodrigo Borgia"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Ezio kills the conspirators Antonio Maffei and Bernardo Baroncelli in the town.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Antonio Maffei",
+        "Bernardo Baroncelli"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Rodrigo Borgia stabs Jacopo de' Pazzi at the Antico Teatro Romano, and Ezio finishes him.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Antico Teatro Romano",
+      "refs": [
+        "Jacopo de' Pazzi"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Tuscany",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Italy",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "setting",
+      "note": "Ezio kills Vieri de' Pazzi, Antonio Maffei, Bernardo Baroncelli and Jacopo de' Pazzi here"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "No Roman amphitheater stands near the real San Gimignano. The Antico Teatro Romano appears to be modeled on the one at Volterra.",
+      "kind": "history"
+    },
+    {
+      "text": "Medici guards still patrol San Gimignano during Sequence 13, when Savonarola's guards have replaced them in Florence.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "San Gimignano",
+      "url": "https://assassinscreed.fandom.com/wiki/San_Gimignano",
+      "site": "acwiki"
+    }
+  ]
+}

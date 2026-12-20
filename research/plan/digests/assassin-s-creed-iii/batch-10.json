@@ -1,0 +1,82 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "batch": 10,
+  "of": 12,
+  "group": "chain 2 of 3",
+  "output": "research/digests/assassin-s-creed-iii/10.md",
+  "pages": [
+    {
+      "title": "Dive Bomb",
+      "slug": "dive-bomb",
+      "path": "research/cache/acwiki/text/di/dive-bomb.wiki",
+      "date": "",
+      "location": "Boston, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 3426
+    },
+    {
+      "title": "Consequences (III)",
+      "slug": "consequences-iii",
+      "path": "research/cache/acwiki/text/co/consequences-iii.wiki",
+      "date": "",
+      "location": "Boston, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 6566
+    },
+    {
+      "title": "Return to Sender",
+      "slug": "return-to-sender",
+      "path": "research/cache/acwiki/text/re/return-to-sender.wiki",
+      "date": "",
+      "location": "Boston, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 9522
+    },
+    {
+      "title": "Man of Mettle",
+      "slug": "man-of-mettle",
+      "path": "research/cache/acwiki/text/ma/man-of-mettle.wiki",
+      "date": "",
+      "location": "Boston, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 7273
+    },
+    {
+      "title": "Pieces in Motion",
+      "slug": "pieces-in-motion",
+      "path": "research/cache/acwiki/text/pi/pieces-in-motion.wiki",
+      "date": "",
+      "location": "Boston, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 7515
+    },
+    {
+      "title": "Aquila Unchained",
+      "slug": "aquila-unchained",
+      "path": "research/cache/acwiki/text/aq/aquila-unchained.wiki",
+      "date": "",
+      "location": "Boston, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 7320
+    },
+    {
+      "title": "Escape to New York",
+      "slug": "escape-to-new-york",
+      "path": "research/cache/acwiki/text/es/escape-to-new-york.wiki",
+      "date": "",
+      "location": "Boston, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 6475
+    },
+    {
+      "title": "Dark Waters",
+      "slug": "dark-waters",
+      "path": "research/cache/acwiki/text/da/dark-waters.wiki",
+      "date": "",
+      "location": "East Coast, Kingdom of the United States",
+      "source": "Ratonhnhaké:ton",
+      "length": 6572
+    }
+  ]
+}

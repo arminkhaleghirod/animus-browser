@@ -1,0 +1,219 @@
+{
+  "id": "stentor",
+  "type": "character",
+  "wiki_title": "Stentor",
+  "name": "Stentor",
+  "aliases": [],
+  "tagline": "Spartan officer and adopted son of the general Nikolaos",
+  "summary": "Stentor was a Spartan officer of the 5th century BCE, orphaned young and adopted by the general Nikolaos. He fought under Nikolaos at the start of the Peloponnesian War and later commanded the Spartan army in Boeotia. He is a supporting character in *Assassin's Creed: Odyssey*, where he is voiced by Simon Kassianides.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -461,
+    "end": -422,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "born": {
+      "year": -461,
+      "circa": true,
+      "label": "before 461 BCE",
+      "place": "Sparta"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Spartan",
+    "occupations": [
+      "Spartan officer",
+      "polemarch"
+    ],
+    "affiliations": [
+      {
+        "group": "Spartan army"
+      },
+      {
+        "group": "Adrestia",
+        "role": "crew",
+        "from": -422
+      }
+    ],
+    "historical": false,
+    "voice": "Simon Kassianides",
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Adopted son of a general",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "body": "Stentor was born in [[Sparta]], apparently in the 460s BCE, and lost his parents young. The Spartan general [[Nikolaos]] noticed his skill and adopted him. The novel says he was at least 30 when first introduced, as Spartan officers customarily were. Once old enough he joined the Spartan army and followed Nikolaos through his battles, hoping to make him proud. Nikolaos's first family always overshadowed him:  ||@Assassin's Creed: Odyssey: his wife [[Myrrine]] and their children [[Kassandra]] and [[Alexios]]||."
+    },
+    {
+      "heading": "Megaris and Boeotia",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "body": "In 431 BCE, at the start of the [[Peloponnesian War]], Stentor joined Nikolaos in the invasion of [[Megaris]], held by [[Athens]]. The Athenian navy blockaded the harbor and soldiers surrounded the Spartans. The mercenary Kassandra arrived in her trireme, the [[Adrestia]], destroyed the blockade and turned the fight. Stentor thanked her ||@Assassin's Creed: Odyssey: without knowing that she was Nikolaos's step-daughter, long believed dead||. ||@Assassin's Creed: Odyssey: After the decisive battle, Nikolaos left, and Stentor took command of his men.|| Sparta reclaimed the family's home to await his return, as the last verifiably living family member with Spartan citizenship.\n\nAround 427 BCE Stentor was *[[polemarch]]* of the Spartan army in [[Boeotia]]. [[Kleon]] had taken Athens and pushed the Spartans out of [[Attika]], so they turned to Boeotia, which had agreed a temporary alliance with Athens. King [[Archidamos of Sparta|Archidamos]] sent Kassandra there with a royal edict. At the [[Spartan Military Camp]] in the [[Ruins of Plataia]], Stentor punched her on arrival and complained that the gods were punishing him by sending her. He ordered her to hunt the four [[Champions of Boeotia]] who fought for Athens, [[Aristaios]], [[Deianeira]], [[Drakon]] and [[Nesaia]], hoping they would kill her. When she returned victorious he was furious, but they still beat the Athenians together and won the region.\n\nStentor then challenged her to a duel, thinking she had killed Nikolaos. ||@Assassin's Creed: Odyssey: Nikolaos appeared alive and stopped the fight, telling Stentor that he would make a better commander than he had been.|| ||@Assassin's Creed: Odyssey: In 422 BCE, Stentor and Nikolaos came to a family dinner in Sparta given by Kassandra and Myrrine, then joined the crew of the Adrestia.||"
+    },
+    {
+      "heading": "Variations in his story",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "body": "The game changes his story according to whether the player kills or spares Nikolaos in the mission The Wolf of Sparta. If Nikolaos dies, Stentor attacks the player at once and returns in Boeotia with a scarred face. After the player defeats him, his men desert him and he begs for death. If he is killed, the player gains a clue to the Sage of the Peloponnesian League branch of the [[Cult of Kosmos]], which may show he was being groomed to join it. If Nikolaos lives, the same events can still play out when the player tells him to stay away from Stentor in The Last Fight of Aristaios. A spared Stentor is exiled and becomes a mercenary called The Fallen, who hunts the player until killed or recruited as a hostile lieutenant on the Adrestia. The novel settles the canon version: Nikolaos is reunited with Stentor, and Stentor survives."
+    }
+  ],
+  "moments": [
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Stentor accompanies Nikolaos in the Spartan invasion of Megaris and is saved from the Athenian blockade by Kassandra.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Megaris",
+      "refs": [
+        "Nikolaos",
+        "Kassandra",
+        "Blockade of Megaris"
+      ]
+    },
+    {
+      "year": -427,
+      "circa": true,
+      "label": "c. 427 BCE",
+      "text": "As polemarch of the Spartan army in Boeotia, Stentor receives Kassandra at the Spartan Military Camp and sends her after the Champions of Boeotia.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Boeotia",
+      "refs": [
+        "Spartan Military Camp",
+        "Champions of Boeotia"
+      ]
+    },
+    {
+      "year": -427,
+      "circa": true,
+      "label": "c. 427 BCE",
+      "text": "Stentor challenges Kassandra to a duel that Nikolaos interrupts.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Boeotia",
+      "refs": [
+        "Nikolaos"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "Stentor and Nikolaos attend a family dinner in Sparta and join the crew of the Adrestia.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sparta",
+      "refs": [
+        "Adrestia",
+        "Myrrine"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Nikolaos",
+      "kind": "child-of",
+      "label": "adoptive father",
+      "note": "Nikolaos adopted him after meeting him as an orphan."
+    },
+    {
+      "to": "Nikolaos",
+      "kind": "commanded-by",
+      "label": "general",
+      "note": "He fought under him from his youth."
+    },
+    {
+      "to": "Kassandra",
+      "kind": "sibling-of",
+      "label": "step-sister",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Alexios",
+      "kind": "sibling-of",
+      "label": "step-brother",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Myrrine",
+      "kind": "relative-of",
+      "label": "step-mother",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "rival-of",
+      "label": "mercenary",
+      "note": "He resented her and challenged her to a duel."
+    },
+    {
+      "to": "Spartan army",
+      "kind": "member-of"
+    },
+    {
+      "to": "Adrestia",
+      "kind": "member-of",
+      "label": "crew",
+      "from": -422
+    },
+    {
+      "to": "Sparta",
+      "kind": "born-in"
+    },
+    {
+      "to": "Peloponnesian War",
+      "kind": "participated-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting",
+      "note": "Nikolaos' adopted son, Spartan commander and rival duelist"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Stentor shares his name with the herald of the Greek forces in Homer's Iliad, known for his powerful voice. In the poem, the goddess Hera takes his shape.",
+      "kind": "development"
+    },
+    {
+      "text": "In the game, scanning Stentor with Ikaros shows that he carries a letter of the Cult of Kosmos, but his allegiance to the Cult and his awareness of it are unknown in the canon timeline.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stentor",
+      "url": "https://assassinscreed.fandom.com/wiki/Stentor",
+      "site": "acwiki"
+    }
+  ]
+}

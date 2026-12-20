@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 84,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-blade-of-shao-jun",
+      "title": "Assassin's Creed: Blade of Shao Jun",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-blade-of-shao-jun.wiki",
+      "source_chars": 13560,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-blade-of-shao-jun.json",
+      "appears_in": []
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "id": "guthrum",
+  "type": "character",
+  "wiki_title": "Guthrum",
+  "name": "Guthrum",
+  "aliases": [],
+  "tagline": "Danish Viking commander in the Great Heathen Army who fought Alfred of Wessex",
+  "summary": "Guthrum was a Danish Viking and one of the leaders of the Great Heathen Army, the coalition that invaded England in the 9th century. In Assassin's Creed: Valhalla he meets Eivor Varinsdottir in 875 and fights beside her against the Saxons of Wessex.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 835,
+    "end": 890,
+    "label": "Viking Age England"
+  },
+  "facts": {
+    "born": {
+      "year": 835,
+      "circa": true,
+      "label": "c. 835",
+      "place": "Denmark"
+    },
+    "died": {
+      "year": 890,
+      "circa": true,
+      "label": "c. 890",
+      "place": "East Anglia"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Danish",
+    "occupations": [
+      "Viking leader"
+    ],
+    "affiliations": [
+      {
+        "group": "Great Heathen Army"
+      },
+      {
+        "group": "Great Summer Army"
+      }
+    ],
+    "historical": true,
+    "voice": "Erik Madsen",
+    "first_appearance": "Echoes of History"
+  },
+  "sections": [
+    {
+      "heading": "Commander of the Danish host",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Guthrum was a Dane and one of the leaders of the [[Great Heathen Army]]. In 873 he and his second-in-command [[Soma]] were based outside Grantebridge, in Grantebridgescire, when [[Eivor Varinsdottir]] of the [[Raven Clan]] came to help the army defeat a man named [[Wigmund]].\n\nGuthrum met Eivor in person in 875, at Croindene in Suthsexe. She asked for his help against the Paladin [[Fulke]], and with the [[Hidden Ones|Hidden One]] [[Basim Ibn Ishaq|Basim]] they planned to kill the scouts Fulke had settled around the shire. Guthrum disapproved of her haste, and an assault on their camp led by [[Fulke's Champion]] made him angrier still. Soma then arrived with [[Ubba Ragnarsson]]. Before he left Suthsexe, Guthrum gave Eivor some parting advice."
+    },
+    {
+      "heading": "War against Aelfred",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "In January 878 Guthrum and Ubba planned a strike on King [[Alfred the Great|Aelfred]], who was holding Hamtunscire, the last Saxon stronghold. At Werham, with Eivor beside him, Guthrum tried to negotiate with Aelfred and his reeve [[Goodwin]] in a church. Aelfred meant to pay the Vikings to leave and sent Goodwin for the money. Before walking out he taunted them with ||the news that Ubba had died at the [[Battle of Cynwit]]||. Guthrum and Eivor ignored the offer and ordered an attack that threw the town into chaos. They then freed Guthrum's warriors at the [[Hamtun Blockade]], and Guthrum remarked on how far Eivor had come.\n\nHe rode to a camp near Cippanhamm, where Aelfred was keeping Christmas. Once Eivor's allies arrived, the army took the town in the [[Battle of Chippenham]]. Guthrum, [[Deorlaf]] and [[Tewdwr]] meanwhile met the [[Thegn|thegns]] arriving outside the walls to win their favor, and Eivor helped fetch one who had shut himself inside the village hall. Guthrum was then told that ||Soma had died in the fighting||, and the army buried Soma and two other men, [[Hjorr Halfsson]] and [[Hunwald]]."
+    },
+    {
+      "heading": "After Chippenham",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed Valhalla: Geirmund's Saga",
+        "Discovery Tour: Viking Age",
+        "The Siege of Paris"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla",
+      "body": "After the funeral Guthrum looked at a Christian cross and told Eivor he was drawn to Aelfred's religion, admiring the strength the king drew from his faith. *Geirmund's Saga* also has him turning to his enemies' faith for answers. In May 878 Aelfred defeated him at the [[Battle of Edington]]. Guthrum yielded, converted and was baptized by Aelfred himself under the name Æthelstan, which made the king his godfather.\n\nBy 879 he was King of East Anglia, successor to [[Oswald of East Anglia|Oswald]]. Aelfred gave him the land though it was not Aelfred's to give, and Guthrum had to steady a country in turmoil since the death of [[Edmund the Martyr]]. In the 880s he made a treaty with Aelfred, who by then claimed west Mercia after his return from [[The Poor Fellow-Soldier|exile]].\n\nIn 885 [[Toka Sinricsdottir]] came to [[Ravensthorpe]] claiming she wanted Guthrum's help at the siege of [[Paris]]. She did not know of his new name, and Eivor and [[Randvi]] grew suspicious. Four years later Æthelstan received Eivor at [[Norwich|Northwic]], told her of his conversion and offered to share his faith. She refused, saying she had come to say goodbye before leaving for [[Vinland]]. Guthrum died around 890."
+    }
+  ],
+  "moments": [
+    {
+      "year": 835,
+      "circa": true,
+      "label": "c. 835",
+      "text": "Born in Denmark.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Denmark"
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "Based with Soma outside Grantebridge when Eivor arrives to help the army against Wigmund.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Grantebridge",
+      "refs": [
+        "Soma",
+        "Eivor Varinsdottir",
+        "Wigmund"
+      ]
+    },
+    {
+      "year": 875,
+      "label": "875",
+      "text": "Meets Eivor at Croindene in Suthsexe and plans the move against Fulke's scouts.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Croydon",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Fulke",
+        "Basim Ibn Ishaq"
+      ]
+    },
+    {
+      "year": 878,
+      "month": 1,
+      "label": "January 878",
+      "text": "Negotiates with Aelfred at Werham, then attacks the town with Eivor.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Wareham",
+      "refs": [
+        "Alfred the Great",
+        "Goodwin"
+      ]
+    },
+    {
+      "year": 878,
+      "month": 5,
+      "label": "May 878",
+      "text": "Defeated at the Battle of Edington, he yields to Aelfred, converts and is baptized as Æthelstan.",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Discovery Tour: Viking Age"
+      ],
+      "refs": [
+        "Battle of Edington",
+        "Alfred the Great"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 879,
+      "label": "879",
+      "text": "Becomes King of East Anglia, succeeding Oswald.",
+      "media": [
+        "Discovery Tour: Viking Age"
+      ],
+      "place": "East Anglia",
+      "refs": [
+        "Oswald of East Anglia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 885,
+      "label": "885",
+      "text": "Toka Sinricsdottir comes to Ravensthorpe claiming to seek his help at the siege of Paris, unaware he now rules East Anglia.",
+      "media": [
+        "The Siege of Paris"
+      ],
+      "refs": [
+        "Toka Sinricsdottir",
+        "Ravensthorpe"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 889,
+      "label": "889",
+      "text": "Receives Eivor at Northwic and tells her of his conversion; she leaves for Vinland.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Norwich",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Vinland"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 890,
+      "circa": true,
+      "label": "c. 890",
+      "text": "Dies in East Anglia.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "East Anglia",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Denmark",
+      "kind": "born-in",
+      "label": "homeland"
+    },
+    {
+      "to": "Great Heathen Army",
+      "kind": "member-of",
+      "label": "army he helped lead"
+    },
+    {
+      "to": "Great Summer Army",
+      "kind": "member-of",
+      "label": "Viking army"
+    },
+    {
+      "to": "Soma",
+      "kind": "commanded",
+      "label": "second-in-command",
+      "note": "Soma served beside him from at least 873."
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "They fought together against Fulke in 875 and against Aelfred in 878."
+    },
+    {
+      "to": "Ubba Ragnarsson",
+      "kind": "ally-of",
+      "label": "fellow commander",
+      "note": "Planned the strike on Aelfred with him in January 878."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "ally-of",
+      "label": "Hidden One",
+      "note": "Planned the move against Fulke's scouts with him and Eivor in 875."
+    },
+    {
+      "to": "Deorlaf",
+      "kind": "ally-of",
+      "label": "fellow Viking",
+      "note": "Went out with him to win over Saxon thegns at Chippenham."
+    },
+    {
+      "to": "Tewdwr",
+      "kind": "ally-of",
+      "label": "fellow Viking",
+      "note": "Went out with him to win over Saxon thegns at Chippenham."
+    },
+    {
+      "to": "Fulke",
+      "kind": "enemy-of",
+      "label": "Paladin",
+      "note": "His men were attacked by Fulke's forces in Suthsexe."
+    },
+    {
+      "to": "Alfred the Great",
+      "kind": "enemy-of",
+      "label": "king of Wessex",
+      "note": "They opposed each other in the war for Wessex in 878."
+    },
+    {
+      "to": "Alfred the Great",
+      "kind": "relative-of",
+      "label": "godfather",
+      "note": "Aelfred baptized him and became his godfather.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Oswald of East Anglia",
+      "kind": "successor-of",
+      "label": "predecessor as king",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "East Anglia",
+      "kind": "ruled",
+      "label": "his kingdom from 879",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Battle of Chippenham",
+      "kind": "participated-in",
+      "label": "battle"
+    },
+    {
+      "to": "Battle of Edington",
+      "kind": "participated-in",
+      "label": "battle",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "minor",
+      "note": "Voice only, in the 2020 episodes on the Vikings; the performer is uncredited."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major",
+      "note": "Voiced by Erik Madsen."
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Last Chapter",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Valhalla: Geirmund's Saga",
+      "role": "minor"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "minor"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Guthrum is a historical figure. He first appeared in the 2020 *Echoes of History* podcast episodes on the Vikings, where his voice actor is uncredited, and then in *Assassin's Creed: Valhalla*, where the Norwegian actor Erik Madsen voices him.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guthrum",
+      "url": "https://assassinscreed.fandom.com/wiki/Guthrum",
+      "site": "acwiki"
+    }
+  ]
+}

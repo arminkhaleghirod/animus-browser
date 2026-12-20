@@ -1,0 +1,330 @@
+{
+  "id": "house-of-medici",
+  "type": "faction",
+  "wiki_title": "House of Medici",
+  "name": "House of Medici",
+  "aliases": [
+    "Medici",
+    "Medicis"
+  ],
+  "tagline": "Banking family that ruled Renaissance Florence and befriended the Auditore",
+  "summary": "The House of Medici was the de facto ruling family of Florence for much of the Renaissance, and later the Dukes of Florence and Grand Dukes of Tuscany. In the late 15th century its head, Lorenzo de' Medici, was a close ally of the Assassins of the House of Auditore, and the family was a target of the Templars of the House of Pazzi.",
+  "canon": "mixed",
+  "tier": "B",
+  "era": {
+    "start": 1230,
+    "end": 1737,
+    "label": "From the Mugello to the end of the Grand Duchy"
+  },
+  "facts": {
+    "kind": "family",
+    "dissolved": {
+      "year": 1737,
+      "label": "1737"
+    },
+    "headquarters": "Florence",
+    "leaders": [
+      {
+        "who": "Cosimo de' Medici",
+        "to": 1464
+      },
+      {
+        "who": "Piero di Cosimo de' Medici",
+        "from": 1464
+      },
+      {
+        "who": "Lorenzo de' Medici"
+      },
+      {
+        "who": "Giuliano de' Medici"
+      },
+      {
+        "who": "Piero de' Medici"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "From the Mugello to the rule of Florence",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "The family came from the farming country of the Mugello, north of [[Florence]], and appears in records from 1230. Their earliest probable ancestor was a man named Medico (literally \"doctor\"), who lived in the mid-to-late 11th century and was castellan of Potrone under the Ubaldini, the feudal lords of the Mugello. Later Medici kept supporting the church at Potrone until at least the late 14th century. Giovanni di Bicci de' Medici founded the family bank, and [[Cosimo de' Medici]] made the Medici the ruling dynasty of Florence. The family later became Dukes of Florence and then Grand Dukes of Tuscany, and the house collapsed in 1737.\n\nCosimo's power rested on his great wealth, and he ruled until 1464, when his son [[Piero di Cosimo de' Medici|Piero]] succeeded him. Piero's reign lasted five years. ||@Assassin's Creed II: He died of gout.|| His sons [[Lorenzo de' Medici|Lorenzo]] and [[Giuliano de' Medici|Giuliano]] then became joint heads. Lorenzo, like his father and grandfather, governed through proxies on the city councils, intimidation, bribes and calculated marriages. Under him the family patronized the arts on a large scale, and Florence became a center of culture and innovation."
+    },
+    {
+      "heading": "Allies of the Auditore and the Pazzi Conspiracy",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "Lorenzo was a close ally of the Assassins of the [[House of Auditore]]. Because the Medici controlled the Florentine government, the Templars of the [[House of Pazzi]] targeted them.\n\nIn 1478 the Pazzi and their allies struck at Lorenzo and Giuliano during High Mass in the [[Cattedrale di Santa Maria del Fiore]], the event later called the [[Pazzi conspiracy|Pazzi Conspiracy]]. ||@Assassin's Creed II: The conspirators killed Giuliano, but [[Ezio Auditore da Firenze|Ezio Auditore]] saved Lorenzo and brought him to safety at the [[Basilica di San Lorenzo]]. There Lorenzo told Ezio to kill the main conspirator, [[Francesco de' Pazzi]]. When Ezio had done it, he met Lorenzo on the [[Ponte Vecchio]], where Lorenzo gave him a page of [[Altaïr Ibn-La'Ahad's Codex|the codex]] and the names of Francesco's fellow conspirators.|| Ezio then went into the Tuscan countryside after the head of the Pazzi, Francesco's uncle [[Jacopo de' Pazzi]], and the rest. ||@Assassin's Creed II: When all of them were dead, he returned to Lorenzo, who presented him with the [[Assassin's Creed II outfits|Medici cape]] to show his trust.|| The two parted, but Lorenzo kept sending Ezio assignments across Italy by courier [[Pigeon coop|pigeon]] until at least the late 1480s."
+    },
+    {
+      "heading": "Savonarola and the return in 1512",
+      "media": [
+        "Assassin's Creed: Renaissance",
+        "Assassin's Creed II",
+        "Bonfire of the Vanities (DLC)",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "body": "||@Assassin's Creed II: After Lorenzo died in 1492||, his son [[Piero de' Medici|Piero]] took control of the house. Under Piero, Florence fell into the hands of [[Girolamo Savonarola]], ||@Assassin's Creed: Renaissance: who bewitched the citizens with a [[Piece of Eden]]||. Ezio came back to Florence in 1497 and found that Savonarola had taken the city from the Medici. Through that year he worked to free Florence and recover the Piece of Eden, ||@Bonfire of the Vanities (DLC): and in 1498 he assassinated Savonarola||.\n\nThe Medici did not regain Florence after Savonarola's fall. [[Piero Soderini]], a former favorite of Piero, filled the gap. When the Medici returned in 1512 they exiled him, together with [[Niccolò Machiavelli]], a senior figure in Soderini's administration (*Assassin's Creed: Brotherhood* novel)."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1230,
+      "label": "1230",
+      "text": "The Medici family is first mentioned, in the Mugello region north of Florence."
+    },
+    {
+      "year": 1464,
+      "label": "1464",
+      "text": "Cosimo de' Medici's rule over Florence ends and his son Piero succeeds him.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Cosimo de' Medici",
+        "Piero di Cosimo de' Medici"
+      ]
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "The Pazzi and their allies attack Lorenzo and Giuliano de' Medici at High Mass in the Cattedrale di Santa Maria del Fiore.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Pazzi conspiracy",
+        "Cattedrale di Santa Maria del Fiore",
+        "Lorenzo de' Medici",
+        "Giuliano de' Medici"
+      ]
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Giuliano is killed in the attack, and Ezio Auditore saves Lorenzo and takes him to the Basilica di San Lorenzo.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Giuliano de' Medici",
+        "Ezio Auditore da Firenze",
+        "Basilica di San Lorenzo"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1492,
+      "label": "1492",
+      "text": "Lorenzo dies and his son Piero takes control of the house.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Lorenzo de' Medici",
+        "Piero de' Medici"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1497,
+      "label": "1497",
+      "text": "Ezio returns to Florence and finds that Savonarola has taken control of the city from the Medici.",
+      "media": [
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Girolamo Savonarola",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1498,
+      "label": "1498",
+      "text": "Ezio assassinates Savonarola.",
+      "media": [
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Girolamo Savonarola",
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "The Medici return to Florence and exile Piero Soderini and Niccolò Machiavelli.",
+      "media": [
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Piero Soderini",
+        "Niccolò Machiavelli"
+      ]
+    },
+    {
+      "year": 1737,
+      "label": "1737",
+      "text": "The house collapses."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Florence",
+      "kind": "based-in",
+      "label": "seat of the family",
+      "note": "The Medici were the de facto rulers of the city-state."
+    },
+    {
+      "to": "Florence",
+      "kind": "ruled",
+      "label": "de facto rulers"
+    },
+    {
+      "to": "Tuscany",
+      "kind": "ruled",
+      "label": "Grand Dukes of Tuscany",
+      "note": "Later members of the house became Grand Dukes."
+    },
+    {
+      "to": "Cosimo de' Medici",
+      "kind": "commanded-by",
+      "label": "head who made the family the ruling dynasty"
+    },
+    {
+      "to": "Piero di Cosimo de' Medici",
+      "kind": "commanded-by",
+      "label": "head after Cosimo",
+      "note": "His reign lasted five years."
+    },
+    {
+      "to": "Lorenzo de' Medici",
+      "kind": "commanded-by",
+      "label": "head in the late 15th century"
+    },
+    {
+      "to": "Giuliano de' Medici",
+      "kind": "commanded-by",
+      "label": "joint head with his brother Lorenzo"
+    },
+    {
+      "to": "Piero de' Medici",
+      "kind": "commanded-by",
+      "label": "head after Lorenzo",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Clement VII",
+      "kind": "relative-of",
+      "label": "Giulio de' Medici, son of Giuliano and later pope"
+    },
+    {
+      "to": "Leo X",
+      "kind": "relative-of",
+      "label": "Giovanni de' Medici, son of Lorenzo and later pope"
+    },
+    {
+      "to": "House of Auditore",
+      "kind": "ally-of",
+      "label": "Assassin family",
+      "note": "Lorenzo was a close ally of its Assassin members."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "Assassin ally",
+      "note": "Lorenzo sent him assignments across Italy until at least the late 1480s."
+    },
+    {
+      "to": "House of Pazzi",
+      "kind": "enemy-of",
+      "label": "Templar rivals",
+      "note": "The Pazzi attacked the Medici in the Pazzi Conspiracy."
+    },
+    {
+      "to": "Girolamo Savonarola",
+      "kind": "enemy-of",
+      "label": "took Florence from the Medici"
+    },
+    {
+      "to": "Piero Soderini",
+      "kind": "enemy-of",
+      "label": "exiled in 1512",
+      "note": "Soderini had been a favorite of Piero and filled the power vacuum."
+    },
+    {
+      "to": "Pazzi conspiracy",
+      "kind": "participated-in",
+      "label": "targets of the attack"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Lineage",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "major",
+      "note": "Lorenzo de' Medici's alliance with Ezio during the Pazzi Conspiracy."
+    },
+    {
+      "media": "Bonfire of the Vanities (DLC)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned",
+      "note": "Mentioned in a database entry."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned",
+      "note": "Mentioned in a database entry."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The friendship between the Auditore and Medici families began when Giovanni Auditore da Firenze saved a six-year-old Lorenzo from drowning in the river Arno.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Records show Cosimo de' Medici appointing a friend named Ilario Auditore as gonfaloniere before 1442, but it is unclear whether Ilario was a kinsman of Giovanni.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "House of Medici",
+      "url": "https://assassinscreed.fandom.com/wiki/House_of_Medici",
+      "site": "acwiki"
+    }
+  ]
+}

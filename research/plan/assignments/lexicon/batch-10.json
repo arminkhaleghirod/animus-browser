@@ -1,0 +1,136 @@
+{
+  "assignment": "lexicon",
+  "batch": 10,
+  "of": 16,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "animus-project",
+      "title": "Animus Project",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/an/animus-project.wiki",
+      "source_chars": 29930,
+      "wikipedia": null,
+      "output": "data/entities/event/animus-project.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Abstergo's ancestral-memory experiment that traps Desmond"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Abstergo program that Desmond is held in"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Abstergo's program that Desmond's memory-reliving runs on."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Abstergo program whose scheduled deletion ends the Animus Island"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Modern Animus program that frames Edward's memories"
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Abstergo's genetic-memory program framing the present-day sections."
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Abstergo program in which Layla relives Bayek's memories."
+        }
+      ]
+    },
+    {
+      "id": "great-catastrophe",
+      "title": "Great Catastrophe",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gr/great-catastrophe.wiki",
+      "source_chars": 22942,
+      "wikipedia": null,
+      "output": "data/entities/event/great-catastrophe.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Celestial disaster Minerva says wiped out the Isu"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "The earlier catastrophe the Second Disaster is named after."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Isu-era calamity the temples tried to avert"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Ancient cataclysm Juno describes to Desmond"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Isu-era planetary disaster that the Yggdrasil anomalies echo."
+        }
+      ]
+    },
+    {
+      "id": "great-purge",
+      "title": "Great Purge",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gr/great-purge.wiki",
+      "source_chars": 12908,
+      "wikipedia": null,
+      "output": "data/entities/event/great-purge.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Assassin purge launched by Cross after Mentor's death"
+        }
+      ]
+    },
+    {
+      "id": "second-disaster",
+      "title": "Second Disaster",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/se/second-disaster.wiki",
+      "source_chars": 11967,
+      "wikipedia": null,
+      "output": "data/entities/event/second-disaster.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "The 21 December 2012 date the wall messages warn of"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "The cosmic catastrophe Minerva warns of; the story's endgame threat."
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Predicted 2012 solar cataclysm the Temple must avert"
+        }
+      ]
+    }
+  ]
+}

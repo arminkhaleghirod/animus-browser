@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 108,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "damascus-gate-prison",
+      "title": "Damascus Gate Prison",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/da/damascus-gate-prison.wiki",
+      "source_chars": 2957,
+      "wikipedia": null,
+      "output": "data/entities/location/damascus-gate-prison.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Prison where Basim rescues Ali ibn Muhammad."
+        }
+      ]
+    },
+    {
+      "id": "hot-gates-of-thermopylai",
+      "title": "Hot Gates of Thermopylai",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ho/hot-gates-of-thermopylai.wiki",
+      "source_chars": 2940,
+      "wikipedia": null,
+      "output": "data/entities/location/hot-gates-of-thermopylai.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Opening battle where Leonidas holds the pass"
+        }
+      ]
+    },
+    {
+      "id": "alhambra-music-hall",
+      "title": "Alhambra Music Hall",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/al/alhambra-music-hall.wiki",
+      "source_chars": 2903,
+      "wikipedia": null,
+      "output": "data/entities/location/alhambra-music-hall.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Theatre where Roth sets fire to the audience"
+        }
+      ]
+    },
+    {
+      "id": "phokis",
+      "title": "Phokis",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ph/phokis.wiki",
+      "source_chars": 2855,
+      "wikipedia": null,
+      "output": "data/entities/location/phokis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Region where Kassandra eliminates Elpenor"
+        }
+      ]
+    }
+  ]
+}

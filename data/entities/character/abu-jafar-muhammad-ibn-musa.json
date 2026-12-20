@@ -1,0 +1,196 @@
+{
+  "id": "abu-jafar-muhammad-ibn-musa",
+  "type": "character",
+  "wiki_title": "Abu Jafar Muhammad ibn Musa",
+  "name": "Abu Jafar Muhammad ibn Musa",
+  "aliases": [
+    "Abū Jaʿfar, Muḥammad ibn Mūsā ibn Shākir"
+  ],
+  "tagline": "Persian inventor of the Banu Musa brothers who equips the Hidden Ones in Baghdad",
+  "summary": "Abu Jafar Muhammad ibn Musa was a Persian inventor who lived in Baghdad during the Islamic Golden Age. With his brothers Ahmad and Al-Hasan he joined the Hidden Ones of Alamut and supplied the brotherhood with inventions and knowledge. In *Assassin's Creed: Mirage* he runs a workshop at the Harbiyah bureau and upgrades Basim's equipment.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 800,
+    "end": 873,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "born": {
+      "year": 800,
+      "circa": true,
+      "label": "Early 9th century",
+      "place": "Abbasid Caliphate"
+    },
+    "died": {
+      "year": 873,
+      "month": 2,
+      "label": "February 873"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Persian",
+    "occupations": [
+      "inventor",
+      "mathematician",
+      "scholar",
+      "architect",
+      "city planner"
+    ],
+    "affiliations": [
+      {
+        "group": "Abbasid Caliphate",
+        "role": "court scholar and inventor"
+      },
+      {
+        "group": "Hidden Ones of Alamut",
+        "role": "inventor"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "A scholar of the Abbasid court",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Abu Jafar was born in the early 9th century, the eldest son of the astronomer Musa ibn Shakir, who governed Khurasan. His father's rank paid for a first-rate schooling for him and his brothers [[Ahmad ibn Musa|Ahmad]] and [[Al-Hasan ibn Musa|Al-Hasan]]. All three later worked for the [[Abbasid Caliphate|Abbasid]] court in [[Baghdad]] during the [[Islamic Golden Age]], as mathematicians, inventors and scholars. According to [[Tabid Al-Nubi]], they grew close to the caliph [[Al-Mutawakkil]].\n\nAround 830 the brothers took part in [[Muhammad ibn Musa al-Khwarizmi]]'s calculation of the Earth's circumference. They financed trips to buy manuscripts in the [[Byzantine Empire]] and wrote twenty books, the best known of which is the [[Book of Ingenious Devices]] (*Kitab al-Hiyal*). Through the caliph's favor they also held lucrative posts as architects and city planners overseeing canal construction.\n\nThe brothers eventually turned against the Caliphate, for reasons they would not state, and joined the [[Hidden Ones of Alamut]] to oppose the corruption and injustice rampant in Baghdad."
+    },
+    {
+      "heading": "The workshop at the Harbiyah bureau",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In 862 Abu Jafar met [[Basim Ibn Ishaq]], a new recruit who often took him for one of his brothers, since the three look identical. Before Basim's initiation into the [[Assassins|Hidden Ones]], Abu Jafar sent him to Al-Hasan to collect the [[Hidden Blade]] for the ceremony.\n\nAbu Jafar later left [[Alamut]] for Baghdad and set up in the [[Harbiyah bureau]], which [[Fuladh Al Haami]] headed. While Basim hunted [[Mas'ood Al-Ya'qoob|Al-Ghul]] of the [[Order of the Ancients]], Abu Jafar told him about the [[Contracts (Mirage)|contracts]] posted at every bureau in Baghdad and asked him to bring any materials he found, so that he could upgrade Basim's equipment. ||After Basim killed Al-Ghul, Abu Jafar called it the first of many achievements and offered him a new tool from his wares.|| Basim thanked him by calling him Ahmad as a joke, and Abu Jafar noticed.\n\nOf the three, Abu Jafar was the most level-headed: Ahmad was aloof, and Al-Hasan was drawn to spiritual questions. They quarreled as siblings do, yet their joint work produced marvels. He corrected every slip of the name until Basim learned to tell them apart, and he found the later jokes amusing."
+    }
+  ],
+  "moments": [
+    {
+      "year": 800,
+      "circa": true,
+      "label": "Early 9th century",
+      "text": "Born in the Abbasid Caliphate, the eldest son of the astronomer Musa ibn Shakir, governor of Khurasan.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Abbasid Caliphate"
+    },
+    {
+      "year": 830,
+      "circa": true,
+      "label": "c. 830",
+      "text": "Takes part with his brothers in Muhammad ibn Musa al-Khwarizmi's calculation of the Earth's circumference.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Muhammad ibn Musa al-Khwarizmi"
+      ]
+    },
+    {
+      "year": 862,
+      "label": "862",
+      "text": "Meets the new recruit Basim Ibn Ishaq and sends him to Al-Hasan for his Hidden Blade before his initiation.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Al-Hasan ibn Musa"
+      ]
+    },
+    {
+      "year": 873,
+      "month": 2,
+      "label": "February 873",
+      "text": "Dies.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ahmad ibn Musa",
+      "kind": "sibling-of",
+      "label": "younger brother",
+      "note": "The brothers look identical, and Basim jokingly calls Abu Jafar by this name."
+    },
+    {
+      "to": "Al-Hasan ibn Musa",
+      "kind": "sibling-of",
+      "label": "younger brother",
+      "note": "Abu Jafar sends Basim to him for the Hidden Blade before the initiation."
+    },
+    {
+      "to": "Hidden Ones of Alamut",
+      "kind": "member-of",
+      "note": "He joined with his brothers to fight corruption in Baghdad."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "ally-of",
+      "label": "Hidden One he equips",
+      "note": "He upgrades Basim's tools from the materials Basim brings him."
+    },
+    {
+      "to": "Fuladh Al Haami",
+      "kind": "ally-of",
+      "label": "bureau head",
+      "note": "He works from the Harbiyah bureau that Fuladh heads."
+    },
+    {
+      "to": "Al-Mutawakkil",
+      "kind": "friend-of",
+      "label": "caliph",
+      "note": "The brothers grew close to the caliph, according to Tabid Al-Nubi."
+    },
+    {
+      "to": "Muhammad ibn Musa al-Khwarizmi",
+      "kind": "ally-of",
+      "label": "fellow scholar",
+      "note": "The brothers took part in his calculation of the Earth's circumference around 830."
+    },
+    {
+      "to": "Harbiyah bureau",
+      "kind": "based-in",
+      "note": "His workshop is here."
+    },
+    {
+      "to": "Baghdad",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "supporting",
+      "note": "Inventor who upgrades Basim's tools at the Harbiyah bureau."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "Abu Jafar was historically born in the early 800s, which would make him in his late 50s or early 60s during the events of *Assassin's Creed: Mirage*. The game appears to have aged him down."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Abu Jafar Muhammad ibn Musa",
+      "url": "https://assassinscreed.fandom.com/wiki/Abu_Jafar_Muhammad_ibn_Musa",
+      "site": "acwiki"
+    }
+  ]
+}

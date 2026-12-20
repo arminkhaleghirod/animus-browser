@@ -1,0 +1,109 @@
+{
+  "assignment": "wave1b",
+  "batch": 53,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "juhani-otso-berg",
+      "title": "Juhani Otso Berg",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ju/juhani-otso-berg.wiki",
+      "source_chars": 54984,
+      "wikipedia": null,
+      "output": "data/entities/character/juhani-otso-berg.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Multiplayer recruit whose arc sends agents after William Miles"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Master Templar who directs the present-day memory upload."
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Abstergo guard escorting Isabelle Ardant"
+        }
+      ]
+    },
+    {
+      "id": "daniel-cross",
+      "title": "Daniel Cross",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/da/daniel-cross.wiki",
+      "source_chars": 54874,
+      "wikipedia": null,
+      "output": "data/entities/character/daniel-cross.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Abstergo agent who implants Berg with a tracker"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "antagonist",
+          "note": "Templar mole who kills Mentor and starts the purge"
+        }
+      ]
+    },
+    {
+      "id": "shaun-hastings",
+      "title": "Shaun Hastings",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sh/shaun-hastings.wiki",
+      "source_chars": 54405,
+      "wikipedia": null,
+      "output": "data/entities/character/shaun-hastings.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Present-day Assassin running the Animus team's research"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Team member who decodes the Vault password from the seventy-two names."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Present-day Abstergo team member supporting Desmond"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Present-day ally who guides Desmond through the Temple"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Assassin running the Abstergo lobby coffee stand drop"
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Present-day Assassin who works with Bishop and speaks to the player."
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "major",
+          "note": "Present-day Assassin who recovers the Shroud vault"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "supporting",
+          "note": "Present-day Assassin in Layla's cell, guiding the Animus work."
+        }
+      ]
+    }
+  ]
+}

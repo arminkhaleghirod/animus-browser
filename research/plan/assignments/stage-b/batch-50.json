@@ -1,0 +1,106 @@
+{
+  "assignment": "stage-b",
+  "batch": 50,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "greek-mythology",
+      "title": "Greek mythology",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gr/greek-mythology.wiki",
+      "source_chars": 24373,
+      "wikipedia": null,
+      "output": "data/entities/concept/greek-mythology.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Myth creatures and gods the game treats as real artifact effects"
+        }
+      ]
+    },
+    {
+      "id": "human",
+      "title": "Human",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/hu/human.wiki",
+      "source_chars": 16424,
+      "wikipedia": null,
+      "output": "data/entities/concept/human.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Al Mualim's and the Templars' plan to brainwash humanity into peace"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Humanity created as Isu workers who revolted"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Humanity's fate, which Juno frames as the central question."
+        }
+      ]
+    },
+    {
+      "id": "voynich-manuscript",
+      "title": "Voynich manuscript",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/vo/voynich-manuscript.wiki",
+      "source_chars": 15996,
+      "wikipedia": null,
+      "output": "data/entities/concept/voynich-manuscript.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Manuscript needed to interpret the Precursor box."
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Ancient manuscript the Order wants translated for the Alruh."
+        }
+      ]
+    },
+    {
+      "id": "slavery",
+      "title": "Slavery",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sl/slavery.wiki",
+      "source_chars": 14538,
+      "wikipedia": null,
+      "output": "data/entities/concept/slavery.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Central theme; Aveline's mission is freeing enslaved people"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Slave trade drives the Tulum rescue and plantation raids"
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Core issue behind the Zanj uprising and Order dig-site labour."
+        },
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Templar slave trade behind Yasuke's past and Caro's plans."
+        }
+      ]
+    }
+  ]
+}

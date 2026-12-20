@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 102,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-secret-crusade",
+      "title": "The Secret Crusade",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/th/the-secret-crusade.wiki",
+      "source_chars": 5458,
+      "wikipedia": null,
+      "output": "data/entities/concept/the-secret-crusade.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "The book that points Ezio to the Masyaf keys"
+        }
+      ]
+    },
+    {
+      "id": "pythia",
+      "title": "Pythia",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/py/pythia.wiki",
+      "source_chars": 5204,
+      "wikipedia": null,
+      "output": "data/entities/concept/pythia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Delphi oracle the Cult manipulates to start the war"
+        }
+      ]
+    },
+    {
+      "id": "vikings",
+      "title": "Vikings",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/vi/vikings.wiki",
+      "source_chars": 5023,
+      "wikipedia": null,
+      "output": "data/entities/concept/vikings.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The Norse raiders and settlers at the centre of the game."
+        }
+      ]
+    },
+    {
+      "id": "liberation",
+      "title": "Liberation",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/li/liberation.wiki",
+      "source_chars": 4511,
+      "wikipedia": null,
+      "output": "data/entities/concept/liberation.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "The in-universe Abstergo product and its censored memories"
+        }
+      ]
+    }
+  ]
+}

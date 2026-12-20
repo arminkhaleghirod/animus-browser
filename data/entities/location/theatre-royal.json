@@ -1,0 +1,145 @@
+{
+  "id": "theatre-royal",
+  "type": "location",
+  "wiki_title": "Theatre Royal",
+  "name": "Theatre Royal",
+  "aliases": [
+    "Covent Garden",
+    "Royal Opera House"
+  ],
+  "tagline": "London theatre opened in 1732, later the Royal Opera House",
+  "summary": "The Theatre Royal, also called Covent Garden and in time the Royal Opera House, is a theatre in London opened in 1732. It stages plays, operas and dances. It appears in *Assassin's Creed III* and *Assassin's Creed IV: Black Flag*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1732,
+    "end": 1754,
+    "label": "Georgian London"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "London",
+    "real_world": true,
+    "status": "renovated in the 1990s after fires in 1808 and 1857"
+  },
+  "sections": [
+    {
+      "heading": "A London playhouse",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The theatre opened in 1732. Handel's music, operas, dances and acrobatics were all staged there. Plays dominated its first hundred years, because [[Charles II of England|King Charles II]] had given it the sole right to stage spoken drama in London.\n\nThe original building burned down in 1808. The rebuilt theatre burned to the ground in 1857. A full renovation in the 1990s added smoke alarms and other safety measures."
+    },
+    {
+      "heading": "The Kenway family at the theatre",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed III",
+        "Assassin's Creed: Forsaken",
+        "Assassin's Creed: Black Flag Resynced"
+      ],
+      "body": "In the 1730s the Assassin [[Edward Kenway]] took his children [[Jennifer Scott]] and [[Haytham Kenway]] to the theatre to see *The Beggar's Opera*.\n\n||@Assassin's Creed III: On 18 April 1754 [[Haytham Kenway|Haytham]] met the Templar [[Grand Master of the Templar Order|Grand Master]] [[Reginald Birch]] at the theatre and the two planned the killing of [[Miko]], leader of the [[British Brotherhood of Assassins|British Assassins]], who carried a [[Isu|Precursor]] amulet.|| Miko sat in a third-floor booth nearest the stage on the right, with his young nephew [[Duncan Little]]. ||@Assassin's Creed III: Haytham climbed the walls, picked the lock of the booth and drove his Hidden Blade into Miko's back through the chair, then pulled the amulet from his neck.|| The audience was evacuated as he left, and some of them were so traumatized that they left London.\n\nIn the twenty-first century the Templar artificial intelligence Ego built a simulation of the theatre. She invited several Animus users whose will she had broken to join the Templars' grand vision. ||@Assassin's Creed: Black Flag Resynced: The Eagle intervened, and one user rebelled and escaped the simulation back into the Dark Animus.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1732,
+      "label": "1732",
+      "text": "The Theatre Royal opens in London.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1735,
+      "circa": true,
+      "label": "The 1730s",
+      "text": "Edward Kenway takes Jennifer Scott and Haytham Kenway to see The Beggar's Opera.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed III"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1754,
+      "month": 4,
+      "day": 18,
+      "label": "18 April 1754",
+      "text": "Haytham Kenway meets Reginald Birch at the theatre and kills Miko during a performance, taking his amulet.",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Forsaken"
+      ],
+      "place": "London",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1808,
+      "label": "1808",
+      "text": "The original building is destroyed by fire.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1857,
+      "label": "1857",
+      "text": "The rebuilt theatre burns to the ground.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "London"
+    }
+  ],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "main-setting",
+      "note": "||Haytham Kenway kills Miko during a performance of The Beggar's Opera.||"
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "mentioned",
+      "note": "A dated entry places Haytham's visit on 18 April 1754."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting",
+      "note": "Edward Kenway attends a performance with Jennifer and Haytham in the post-credits sequence."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned",
+      "note": "Absent from the game, but named in the database entry for St. Paul's, Covent Garden."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag Resynced",
+      "role": "setting",
+      "note": "Ego simulates the theatre in the Animus."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Royal Opera House is missing from Assassin's Creed: Syndicate, although it appeared in Assassin's Creed III. The database entry for St. Paul's, Covent Garden mentions it several times.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Theatre Royal",
+      "url": "https://assassinscreed.fandom.com/wiki/Theatre_Royal",
+      "site": "acwiki"
+    }
+  ]
+}

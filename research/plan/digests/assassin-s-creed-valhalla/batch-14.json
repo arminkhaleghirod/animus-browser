@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 14,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/14.md",
+  "pages": [
+    {
+      "title": "Brewing Rebellion",
+      "slug": "brewing-rebellion",
+      "path": "research/cache/acwiki/text/br/brewing-rebellion.wiki",
+      "date": "c. 874",
+      "location": "Oxenefordscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 34365
+    },
+    {
+      "title": "Chipping Away",
+      "slug": "chipping-away",
+      "path": "research/cache/acwiki/text/ch/chipping-away.wiki",
+      "date": "c. 874 CE",
+      "location": "Oxenefordscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6640
+    },
+    {
+      "title": "Ringing Cyne Belle",
+      "slug": "ringing-cyne-belle",
+      "path": "research/cache/acwiki/text/ri/ringing-cyne-belle.wiki",
+      "date": "c. 874",
+      "location": "Derelict Shrine of Camulus, Oxenefordscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 5613
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 35,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "alexander-graham-bell",
+      "title": "Alexander Graham Bell",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/al/alexander-graham-bell.wiki",
+      "source_chars": 7458,
+      "wikipedia": null,
+      "output": "data/entities/character/alexander-graham-bell.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Inventor who repairs the rope launcher"
+        }
+      ]
+    },
+    {
+      "id": "mary-anne-disraeli",
+      "title": "Mary Anne Disraeli",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ma/mary-anne-disraeli.wiki",
+      "source_chars": 7441,
+      "wikipedia": null,
+      "output": "data/entities/character/mary-anne-disraeli.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Prime Minister's wife who exposes Cardigan"
+        }
+      ]
+    },
+    {
+      "id": "samuel-smith",
+      "title": "Samuel Smith",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sa/samuel-smith.wiki",
+      "source_chars": 7269,
+      "wikipedia": null,
+      "output": "data/entities/character/samuel-smith.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Credited cast member tied to the New York story."
+        }
+      ]
+    }
+  ]
+}

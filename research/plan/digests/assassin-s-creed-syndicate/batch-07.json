@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-syndicate",
+  "title": "Assassin's Creed: Syndicate",
+  "batch": 7,
+  "of": 15,
+  "group": "chain 3 of 10",
+  "output": "research/digests/assassin-s-creed-syndicate/07.md",
+  "pages": [
+    {
+      "title": "Prologue (Syndicate)",
+      "slug": "prologue-syndicate",
+      "path": "research/cache/acwiki/text/pr/prologue-syndicate.wiki",
+      "date": "30 September 1888",
+      "location": "London, United Kingdom",
+      "source": "Jack the Ripper",
+      "length": 5234
+    },
+    {
+      "title": "Autumn of Terror",
+      "slug": "autumn-of-terror",
+      "path": "research/cache/acwiki/text/au/autumn-of-terror.wiki",
+      "date": "October 1888",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 7133
+    },
+    {
+      "title": "The Unfortunates",
+      "slug": "the-unfortunates",
+      "path": "research/cache/acwiki/text/th/the-unfortunates.wiki",
+      "date": "October 1888",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 10190
+    },
+    {
+      "title": "The Lady Talks",
+      "slug": "the-lady-talks",
+      "path": "research/cache/acwiki/text/th/the-lady-talks.wiki",
+      "date": "2 November 1888",
+      "location": "Northwest of London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 9112
+    },
+    {
+      "title": "Letters of Intent",
+      "slug": "letters-of-intent",
+      "path": "research/cache/acwiki/text/le/letters-of-intent.wiki",
+      "date": "3 November 1888",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 7561
+    },
+    {
+      "title": "Prisoners",
+      "slug": "prisoners",
+      "path": "research/cache/acwiki/text/pr/prisoners.wiki",
+      "date": "9 November 1888",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 7517
+    },
+    {
+      "title": "Loose Ends",
+      "slug": "loose-ends",
+      "path": "research/cache/acwiki/text/lo/loose-ends.wiki",
+      "date": "9 November 1888",
+      "location": "London, United Kingdom",
+      "source": "Jack the Ripper",
+      "length": 4560
+    }
+  ]
+}

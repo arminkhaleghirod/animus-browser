@@ -1,0 +1,94 @@
+{
+  "type": "faction",
+  "canon": "canon",
+  "tier": "B",
+  "trivia": [],
+  "id": "order-of-the-sacred-garter",
+  "wiki_title": "Order of the Sacred Garter",
+  "name": "Order of the Sacred Garter",
+  "aliases": [],
+  "tagline": "British order of chivalry founded in 1348",
+  "summary": "The Order of the Sacred Garter is a British order of chivalry founded in 1348. Its members take the title Sir or Dame.",
+  "era": {
+    "start": 1348,
+    "label": "Britain, from 1348"
+  },
+  "facts": {
+    "kind": "order",
+    "founded": {
+      "year": 1348,
+      "label": "1348"
+    }
+  },
+  "sections": [
+    {
+      "heading": "A British order of chivalry",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The Order was founded in 1348 and belongs to the [[United Kingdom|British]] honours system. A member is called Sir or Dame, depending on gender.\n\nIn 1868 Queen [[Victoria]] invested three [[Assassins]] into the Order: [[Jayadeep Mir|Henry Green]], [[Jacob Frye]] and [[Evie Frye]]. It was her reward for ||their part in ending the plot of [[Crawford Starrick]], Grand Master of the [[British Rite of the Templar Order|British Templars]], to seize power. Starrick was dead by then||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1348,
+      "label": "1348",
+      "text": "The Order of the Sacred Garter is founded in Britain.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Queen Victoria invests Henry Green, Jacob Frye and Evie Frye into the Order as a reward for helping end Crawford Starrick's plot to seize power.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Victoria",
+        "Jayadeep Mir",
+        "Jacob Frye",
+        "Evie Frye",
+        "Crawford Starrick"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Jayadeep Mir",
+      "kind": "served-by",
+      "label": "Assassin invested as Sir Henry Green"
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "served-by",
+      "label": "Assassin invested into the Order"
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "served-by",
+      "label": "Assassin invested into the Order"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "minor",
+      "note": "First mentioned in the memory A Night to Remember."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Order of the Sacred Garter",
+      "url": "https://assassinscreed.fandom.com/wiki/Order_of_the_Sacred_Garter",
+      "site": "acwiki"
+    }
+  ]
+}

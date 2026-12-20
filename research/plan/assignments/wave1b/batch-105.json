@@ -1,0 +1,111 @@
+{
+  "assignment": "wave1b",
+  "batch": 105,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "hunt-for-the-nine",
+      "title": "Hunt for the Nine",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/hu/hunt-for-the-nine.wiki",
+      "source_chars": 50210,
+      "wikipedia": null,
+      "output": "data/entities/event/hunt-for-the-nine.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Altaïr's nine assassinations across three cities"
+        }
+      ]
+    },
+    {
+      "id": "french-revolution",
+      "title": "French Revolution",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fr/french-revolution.wiki",
+      "source_chars": 46163,
+      "wikipedia": null,
+      "output": "data/entities/event/french-revolution.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "The backdrop of the whole story."
+        }
+      ]
+    },
+    {
+      "id": "animus-project",
+      "title": "Animus Project",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/an/animus-project.wiki",
+      "source_chars": 29930,
+      "wikipedia": null,
+      "output": "data/entities/event/animus-project.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Abstergo's ancestral-memory experiment that traps Desmond"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Abstergo program that Desmond is held in"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Abstergo's program that Desmond's memory-reliving runs on."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Abstergo program whose scheduled deletion ends the Animus Island"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Modern Animus program that frames Edward's memories"
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Abstergo's genetic-memory program framing the present-day sections."
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Abstergo program in which Layla relives Bayek's memories."
+        }
+      ]
+    },
+    {
+      "id": "sigma-team",
+      "title": "Sigma Team",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/si/sigma-team.wiki",
+      "source_chars": 26200,
+      "wikipedia": null,
+      "output": "data/entities/event/sigma-team.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Templar research team Juhani Otso Berg belongs to."
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Abstergo paramilitary team that attacks Layla and Deanna."
+        }
+      ]
+    }
+  ]
+}

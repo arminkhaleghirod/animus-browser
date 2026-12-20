@@ -1,0 +1,64 @@
+{
+  "assignment": "stage-c",
+  "batch": 7,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "halfdan-ragnarsson",
+      "title": "Halfdan Ragnarsson",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ha/halfdan-ragnarsson.wiki",
+      "source_chars": 18216,
+      "wikipedia": null,
+      "output": "data/entities/character/halfdan-ragnarsson.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "antagonist",
+          "note": "Great Heathen Army co-leader and Ivarr's brother in England."
+        }
+      ]
+    },
+    {
+      "id": "kanen-to-kon",
+      "title": "Kanen'tó:kon",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ka/kanen-to-kon.wiki",
+      "source_chars": 17787,
+      "wikipedia": null,
+      "output": "data/entities/character/kanen-to-kon.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Childhood friend Connor is forced to kill"
+        }
+      ]
+    },
+    {
+      "id": "marcus-junius-brutus",
+      "title": "Marcus Junius Brutus",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ma/marcus-junius-brutus.wiki",
+      "source_chars": 16844,
+      "wikipedia": null,
+      "output": "data/entities/character/marcus-junius-brutus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Ancient figure whose armor and dagger are kept in the Lairs of Romulus."
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Recruited by Aya; joins the assassination of Caesar."
+        }
+      ]
+    }
+  ]
+}

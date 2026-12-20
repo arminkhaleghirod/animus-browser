@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 41,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-nexus-vr",
+      "title": "Assassin's Creed: Nexus VR",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-nexus-vr.wiki",
+      "source_chars": 14241,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-nexus-vr.json",
+      "appears_in": []
+    }
+  ]
+}

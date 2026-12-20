@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 124,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "raven-clan",
+      "title": "Raven Clan",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ra/raven-clan.wiki",
+      "source_chars": 4837,
+      "wikipedia": null,
+      "output": "data/entities/faction/raven-clan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Eivor's Norse clan and the centre of the story."
+        }
+      ]
+    },
+    {
+      "id": "continental-army",
+      "title": "Continental Army",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/co/continental-army.wiki",
+      "source_chars": 4138,
+      "wikipedia": null,
+      "output": "data/entities/faction/continental-army.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Washington's army, which Connor fights alongside and against"
+        }
+      ]
+    },
+    {
+      "id": "iga-ikki",
+      "title": "Iga ikki",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ig/iga-ikki.wiki",
+      "source_chars": 3783,
+      "wikipedia": null,
+      "output": "data/entities/faction/iga-ikki.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Autonomous shinobi league of Iga that Naoe's family serves."
+        }
+      ]
+    },
+    {
+      "id": "roman-republic",
+      "title": "Roman Republic",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ro/roman-republic.wiki",
+      "source_chars": 3733,
+      "wikipedia": null,
+      "output": "data/entities/faction/roman-republic.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Invading power under Caesar that the Order manipulates."
+        }
+      ]
+    }
+  ]
+}

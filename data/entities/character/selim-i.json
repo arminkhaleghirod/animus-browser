@@ -1,0 +1,227 @@
+{
+  "id": "selim-i",
+  "type": "character",
+  "wiki_title": "Selim I",
+  "name": "Selim I",
+  "aliases": [
+    "Selim bin Bayezid",
+    "Yavuz Sultan Selim Khan",
+    "Prince Selim"
+  ],
+  "tagline": "Youngest son of Sultan Bayezid II and Ahmet's rival for the Ottoman throne",
+  "summary": "Selim was an Ottoman prince, the youngest son of Bayezid II and father of Suleiman I. He was a hard, war-minded man loyal to the empire, and the Janissaries preferred him to his brother Ahmet. He is a historical figure who appears in *Assassin's Creed: Revelations* during Ezio's stay in Constantinople.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1470,
+    "end": 1520,
+    "label": "Ottoman Empire"
+  },
+  "facts": {
+    "born": {
+      "year": 1470,
+      "month": 10,
+      "day": 10,
+      "label": "10 October 1470",
+      "place": "Amasya"
+    },
+    "died": {
+      "year": 1520,
+      "month": 9,
+      "day": 22,
+      "label": "22 September 1520",
+      "place": "Çorlu"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Ottoman",
+    "occupations": [
+      "Sultan of the Ottoman Empire",
+      "soldier"
+    ],
+    "affiliations": [
+      {
+        "group": "Ottoman Empire",
+        "role": "Sultan",
+        "from": 1512,
+        "to": 1520
+      }
+    ],
+    "historical": true,
+    "voice": "Shawn Baichoo",
+    "first_appearance": "Assassin's Creed: Revelations"
+  },
+  "sections": [
+    {
+      "heading": "The youngest prince",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Selim was the youngest son of Sultan [[Bayezid II]] and the younger brother of [[Ahmet]] and [[Korkut]]. As the last in line he had little prospect of inheriting the throne. By 1509 two of his brothers were dead and Korkut, weak and politically isolated, posed no danger, which left Ahmet as the only obstacle to the succession.\n\nSelim set about winning the support of the [[Janissaries]], the protectors of the Sultanate, without his father's knowledge. They held him in high regard and resented Bayezid's choice of Ahmet as heir, remarking that he had picked a cat over a lion. Selim was fierce and hungry for war. He was loyal to the [[Ottoman Empire]] and wanted it to expand across the known world."
+    },
+    {
+      "heading": "The bid for Constantinople",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "spoiler": "major",
+      "body": "For what he called the glory of the empire, Selim raised an army against his father. Bayezid was staying at [[Edirne]], in the northwest, so Selim marched on [[Constantinople]] from the north. He expected the Janissaries to welcome him in and demand that Bayezid stand aside. Bayezid learned of the plot and sent a large army that stopped the advance quickly, and Selim fell back to Kefe to rethink his plan.\n\nHe lost many men, but in 1512 he deposed his father and took the title of Sultan. His reign was the first in Ottoman history in which the succeeding Sultan was chosen by the Janissaries."
+    },
+    {
+      "heading": "Ahmet and Ezio",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "spoiler": "major",
+      "body": "While leading his forces back to Constantinople, Selim came upon Ahmet confronting the [[Assassins|Assassin]] [[Ezio Auditore da Firenze]] and [[Sofia Sartor]]. Their father had made his choice, Selim said, and he began to strangle Ahmet. Selim knew that Ahmet had betrayed the Ottomans and allied himself with the [[Byzantine Empire|Byzantine]] [[Templars]]. In the struggle he pushed his brother off a nearby cliff to his death.\n\nSelim then turned to Ezio, who had watched. He said his son [[Suleiman I|Suleiman]] spoke well of the Assassin and that only his son's respect for the Order was sparing Ezio's life, and he ordered him to leave Constantinople and never return. Ezio started toward him with his sword drawn, but Sofia held him back. Selim laughed and marched on toward the city."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1470,
+      "month": 10,
+      "day": 10,
+      "label": "10 October 1470",
+      "text": "Born in Amasya, the youngest son of Bayezid II.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Amasya",
+      "refs": [
+        "Bayezid II"
+      ]
+    },
+    {
+      "year": 1509,
+      "label": "By 1509",
+      "text": "Two of his brothers are dead and Korkut is no threat, leaving Ahmet as his only rival for the throne.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Ahmet",
+        "Korkut"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "||Deposes his father, Bayezid II, and becomes Sultan after a failed first advance on Constantinople.||",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Bayezid II",
+        "Constantinople"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "||Strangles his brother Ahmet and pushes him off a cliff, then spares Ezio on condition that he leave Constantinople.||",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ahmet",
+        "Ezio Auditore da Firenze",
+        "Sofia Sartor"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1520,
+      "month": 9,
+      "day": 22,
+      "label": "22 September 1520",
+      "text": "||Dies at Çorlu, aged 49, after eight years as Sultan.||",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Bayezid II",
+      "kind": "child-of",
+      "label": "father",
+      "note": "He deposed Bayezid in 1512.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Ahmet",
+      "kind": "sibling-of",
+      "label": "older brother and rival for the throne"
+    },
+    {
+      "to": "Korkut",
+      "kind": "sibling-of",
+      "label": "older brother"
+    },
+    {
+      "to": "Suleiman I",
+      "kind": "parent-of",
+      "label": "son",
+      "note": "Suleiman's respect for the Assassins is the reason Selim spares Ezio."
+    },
+    {
+      "to": "Ahmet",
+      "kind": "killed",
+      "label": "brother",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "rival-of",
+      "label": "Assassin he orders out of Constantinople"
+    },
+    {
+      "to": "Janissary",
+      "kind": "ally-of",
+      "label": "supporters",
+      "note": "They preferred him to Ahmet and, in the game's telling, chose him as Sultan."
+    },
+    {
+      "to": "Ottoman Empire",
+      "kind": "ruled",
+      "label": "empire he ruled as Sultan",
+      "from": 1512,
+      "until": 1520,
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Amasya",
+      "kind": "born-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "antagonist",
+      "note": "Only appearance."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Selim is a Turkish form of the Arabic name Salim, from the root salima, meaning to be safe."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Selim I",
+      "url": "https://assassinscreed.fandom.com/wiki/Selim_I",
+      "site": "acwiki"
+    }
+  ]
+}

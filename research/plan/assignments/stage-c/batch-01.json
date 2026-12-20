@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 1,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "koh-i-noor",
+      "title": "Koh-i-Noor",
+      "type": "artifact",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ko/koh-i-noor.wiki",
+      "source_chars": 19305,
+      "wikipedia": null,
+      "output": "data/entities/artifact/koh-i-noor.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Diamond tied to Duleep Singh's birthright"
+        }
+      ]
+    },
+    {
+      "id": "vault-pedestal",
+      "title": "Vault pedestal",
+      "type": "artifact",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/va/vault-pedestal.wiki",
+      "source_chars": 8883,
+      "wikipedia": null,
+      "output": "data/entities/artifact/vault-pedestal.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Platform Desmond raises to reach the Apple in the Vault."
+        }
+      ]
+    },
+    {
+      "id": "atlantis-artifact",
+      "title": "Atlantis artifact",
+      "type": "artifact",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/at/atlantis-artifact.wiki",
+      "source_chars": 6599,
+      "wikipedia": null,
+      "output": "data/entities/artifact/atlantis-artifact.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Four relics Pythagoras orders Kassandra to retrieve"
+        }
+      ]
+    },
+    {
+      "id": "silica",
+      "title": "Silica",
+      "type": "artifact",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/si/silica.wiki",
+      "source_chars": 5747,
+      "wikipedia": null,
+      "output": "data/entities/artifact/silica.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Substance Khaliset tests to resurrect her daughter."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 99,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "book-shop",
+      "title": "Book shop",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/bo/book-shop.wiki",
+      "source_chars": 5205,
+      "wikipedia": null,
+      "output": "data/entities/location/book-shop.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Sofia's book shop, former Polo trading post"
+        }
+      ]
+    },
+    {
+      "id": "naxos-island",
+      "title": "Naxos Island",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/na/naxos-island.wiki",
+      "source_chars": 5143,
+      "wikipedia": null,
+      "output": "data/entities/location/naxos-island.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Island ruled by Phoenix, Myrrine's alias"
+        }
+      ]
+    },
+    {
+      "id": "arsuf",
+      "title": "Arsuf",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ar/arsuf.wiki",
+      "source_chars": 5126,
+      "wikipedia": null,
+      "output": "data/entities/location/arsuf.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Where Robert goes to propose a truce against Masyaf"
+        }
+      ]
+    },
+    {
+      "id": "hordaland",
+      "title": "Hordaland",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ho/hordaland.wiki",
+      "source_chars": 4912,
+      "wikipedia": null,
+      "output": "data/entities/location/hordaland.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Norwegian county housing the Yggdrasil Chamber in the present day."
+        }
+      ]
+    }
+  ]
+}

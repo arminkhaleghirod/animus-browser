@@ -1,0 +1,153 @@
+{
+  "id": "gateway-to-the-lost-city",
+  "type": "location",
+  "wiki_title": "Gateway to the Lost City",
+  "name": "Gateway to the Lost City",
+  "aliases": [],
+  "tagline": "Isu vault beneath Thera that opens onto the underwater city of Atlantis",
+  "summary": "The Gateway to the Lost City is an Isu vault under the Greek island of Thera, reached from the Minoan Ruins. It leads to Atlantis, and the philosopher Pythagoras spent decades studying it. It appears in *Assassin's Creed: Odyssey* and its expansion *The Fate of Atlantis*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -450,
+    "end": 2018,
+    "label": "Classical Greece to the modern day"
+  },
+  "facts": {
+    "kind": "vault",
+    "parent": "Thera",
+    "real_world": false,
+    "status": "sealed by Kassandra in the 5th century BCE; entered again by Layla Hassan in 2018"
+  },
+  "sections": [
+    {
+      "heading": "Pythagoras and the vault",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The entrance to the vault is among the [[Minoan Ruins]] of [[Thera]], and the ruins were what first caught the attention of the philosopher [[Pythagoras]]. In the middle of the 5th century BCE he got inside and spent the following decades studying the Gateway and how it worked with the [[Staff of Hermes Trismegistus]] in his possession. By the time of the [[Peloponnesian War]] he had worked out how to seal it, so that others, above all the [[Cult of Kosmos]], could not misuse the secrets of [[Atlantis]].\n\nAfter meeting [[Kassandra]], ||@Assassin's Creed: Odyssey: his daughter||, he sent her to collect the four Atlantis relics needed for the sealing."
+    },
+    {
+      "heading": "The message of Aletheia",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "The Fate of Atlantis"
+      ],
+      "body": "Once Kassandra had the relics, the vault projected a hologram of the Earth and played messages left by the Isu [[Aletheia]]. They told of her people's history and of [[Olympos Project|Project Olympos]], where the Atlantis artifacts were first put to use. Aletheia spoke to Pythagoras by name and asked him to give up the Staff. She also noted that [[Layla Hassan|someone]] far in the future was reliving Kassandra's memories through the [[Animus]].\n\nPythagoras first refused, wanting to keep studying the [[Project Anthropos|origins]] of humankind. ||@Assassin's Creed: Odyssey: Kassandra persuaded him. When he passed the Staff to her, he died and she gained biological immortality. She then used the Staff to seal Atlantis for good.||\n\n||@The Fate of Atlantis: Kassandra later came back on Aletheia's instructions, Aletheia's consciousness being preserved inside the Staff, to reach the [[Great Seal to Atlantis]], a separate chamber adjoining the vault.||"
+    },
+    {
+      "heading": "Layla in the vault, 2018",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "The Lost Tales of Greece"
+      ],
+      "body": "In 2018 the Assassin [[Layla Hassan]] pinpointed the Gateway by reliving Kassandra's memories in the Animus, and swam through flooded caverns to enter the vault. ||@Assassin's Creed: Odyssey: She met Kassandra, still alive thanks to the Staff. Kassandra called Layla the \"Heir of Memories\", warned her about the [[Piece of Eden|Pieces of Eden]], told her to destroy them all, and handed her the Staff.||\n\n||@The Lost Tales of Greece: After Kassandra's death, Layla kept searching her memories for a way into the Great Seal, where she could train with Aletheia to master the Staff.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -450,
+      "circa": true,
+      "label": "Mid-5th century BCE",
+      "text": "Pythagoras finds his way into the vault and begins decades of research on the Gateway.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Thera",
+      "refs": [
+        "Pythagoras"
+      ]
+    },
+    {
+      "year": -431,
+      "circa": true,
+      "label": "During the Peloponnesian War",
+      "text": "Pythagoras has found a way to seal the Gateway and sends Kassandra to gather the four relics needed.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Thera",
+      "refs": [
+        "Pythagoras",
+        "Kassandra"
+      ]
+    },
+    {
+      "year": 2018,
+      "label": "2018",
+      "text": "Layla Hassan finds the Gateway's location through Kassandra's memories and enters the vault.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Thera",
+      "refs": [
+        "Layla Hassan"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Thera",
+      "kind": "located-in",
+      "label": "island"
+    },
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "builders",
+      "certainty": "canon"
+    },
+    {
+      "to": "Atlantis",
+      "kind": "based-in",
+      "label": "city it opens onto"
+    },
+    {
+      "to": "Pythagoras",
+      "kind": "lived-in",
+      "label": "researcher",
+      "note": "He studied the Gateway for decades."
+    },
+    {
+      "to": "Kassandra",
+      "kind": "lived-in",
+      "label": "relic gatherer",
+      "note": "She collected the relics that seal the vault."
+    },
+    {
+      "to": "Layla Hassan",
+      "kind": "lived-in",
+      "label": "2018 visitor"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "main-setting",
+      "note": "Pythagoras studies the vault, Kassandra seals Atlantis there, and Layla visits in 2018."
+    },
+    {
+      "media": "The Lost Tales of Greece",
+      "role": "setting",
+      "note": "Layla continues to search for a way into the Great Seal."
+    },
+    {
+      "media": "The Fate of Atlantis",
+      "role": "setting",
+      "note": "Kassandra returns on Aletheia's instructions to reach the Great Seal."
+    },
+    {
+      "media": "Assassin's Creed: Blade of Shao Jun",
+      "role": "setting",
+      "note": "The Gateway appears in flashbacks."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Gateway to the Lost City",
+      "url": "https://assassinscreed.fandom.com/wiki/Gateway_to_the_Lost_City",
+      "site": "acwiki"
+    }
+  ]
+}

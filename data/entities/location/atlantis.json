@@ -1,0 +1,142 @@
+{
+  "id": "atlantis",
+  "type": "location",
+  "wiki_title": "Atlantis",
+  "name": "Atlantis",
+  "aliases": [],
+  "tagline": "Isu city beneath the Aegean, ruled by Poseidon and built as an archive of Isu knowledge",
+  "summary": "Atlantis was an ancient and advanced Isu city in the Aegean Sea, beneath the island of Thera. It was ruled by Poseidon and stood alongside the Underworld and Elysium as one of three linked Isu domains. It appears in *Assassin's Creed: Odyssey* and its episodes *The Fate of Atlantis*, and is named in earlier games.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -422,
+    "end": -422,
+    "label": "Isu city, entered by Kassandra c. 422 BCE"
+  },
+  "facts": {
+    "kind": "realm",
+    "parent": "Aegean Sea",
+    "real_world": false,
+    "status": "sealed from the surface in the 5th century BCE"
+  },
+  "sections": [
+    {
+      "heading": "An archive of the Isu",
+      "media": [
+        "Assassin's Creed: The Essential Guide",
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Atlantis was an Isu city under the [[Aegean Sea]], beneath the island of [[Thera]] in [[Greece]]. It formed the [[Sister Realms]] together with the [[Underworld]] and [[Elysium]], and the three appeared to defer to the authority of [[Mount Olympos]].\n\nIn the [[Isu Era]] it was built as an indestructible repository of Isu knowledge, a place where the Isu and [[Human|humans]] could live side by side. The Greek philosopher [[Pythagoras]] compared it to a library holding everything the Isu knew about their physiology, science, history, culture and beliefs."
+    },
+    {
+      "heading": "Poseidon, the Archons and the cycles",
+      "media": [
+        "The Fate of Atlantis: Judgment of Atlantis"
+      ],
+      "body": "The Isu [[Atlas (Isu)|Atlas]] first ruled the city. His power-hungry father Poseidon, the Trident King, supplanted him and gave Atlas and his nine brothers the lesser post of Archon, in charge of the city's daily affairs.\n\nPoseidon, as Dikastes Basileus or Grand Adjudicator, introduced a cycle system. Every seven years the city was destroyed and rebuilt from nothing if it was judged imperfect, a process that could erase individuals from existence. Early cycles were not recorded, and at least one was rumored to have been abandoned before its end. In an Atlantean myth, Poseidon's brother [[Jupiter|Zeus]] came to the city to reprimand him in person, and Poseidon was so enraged that he destroyed the cycle in which the visit took place.\n\nPoseidon later banned experiments on the city's human residents and meant to enforce the ban from the eleventh recorded cycle. Atlas was judged not yet ready to rule, so Poseidon created the post of [[Dikastes]], second only to himself, to keep the treatment of the Isu and human populations impartial. The Isu [[Aletheia]] became one of the Dikastes."
+    },
+    {
+      "heading": "Kassandra at the gateway",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Around 422 BCE the Spartan [[Mercenary|misthios]] [[Kassandra]] came to the [[Gateway to the Lost City]], which joined Atlantis to the surface. ||There she found her biological father, Pythagoras, and the [[Staff of Hermes Trismegistus|Staff of Hermes]], which had kept him alive for more than fifty years after his disappearance.|| The two of them used the [[Atlantis artifact]]s to seal the entrance to the city."
+    },
+    {
+      "heading": "Aletheia's simulation",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "The Fate of Atlantis: Judgment of Atlantis",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "To help Kassandra master the Staff, she visited a [[Aletheia's simulations|simulated]] version of the city. It was assembled from Isu memories, including those of the former Dikastes Aletheia, and Kassandra perceived it through the Ancient Greek imagery she knew. ||@The Fate of Atlantis: Judgment of Atlantis: After she completed her trials, Kassandra and Poseidon sank the city by using the Staff together with the [[Prize of Cerberos]] and the [[Prize of the Hekatonchires]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -422,
+      "circa": true,
+      "label": "c. 422 BCE",
+      "text": "Kassandra reaches the Gateway to the Lost City. ||She finds Pythagoras there and seals the entrance with him.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Gateway to the Lost City",
+      "refs": [
+        "Kassandra",
+        "Pythagoras"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Thera",
+      "kind": "located-in",
+      "label": "island above it"
+    },
+    {
+      "to": "Poseidon",
+      "kind": "owned-by",
+      "label": "ruler",
+      "note": "He took the city from his son Atlas and ruled it as Grand Adjudicator."
+    },
+    {
+      "to": "Atlas (Isu)",
+      "kind": "owned-by",
+      "label": "original ruler",
+      "note": "Atlas was supplanted by Poseidon and became an Archon."
+    },
+    {
+      "to": "Sister Realms",
+      "kind": "part-of",
+      "label": "with the Underworld and Elysium"
+    },
+    {
+      "to": "Aletheia",
+      "kind": "served-by",
+      "label": "Dikastes",
+      "note": "She held the judicial post Poseidon created."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "main-setting",
+      "note": "Kassandra finds the gateway to the lost city and seals it with Pythagoras."
+    },
+    {
+      "media": "The Fate of Atlantis: Judgment of Atlantis",
+      "role": "main-setting",
+      "note": "Kassandra trains in a simulation of the city built from Isu memories."
+    },
+    {
+      "media": "Assassin's Creed: The Essential Guide",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The exact nature of the cycle system is unclear. Later releases (*Project Legacy*, *Assassin's Creed III*, *Rogue*, *Syndicate* and *Conspiracies*) keep the Isu away from time travel and reviving the dead, which earlier works such as the *Assassin's Creed* emails and the *Ankh of Isis* trilogy had hinted at. *Valhalla* indicates that the Isu could simulate and inhabit alternate futures through Yggdrasil, where earlier games had them only predict.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Atlantis",
+      "url": "https://assassinscreed.fandom.com/wiki/Atlantis",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "jubair-al-hakim",
+  "type": "character",
+  "wiki_title": "Jubair al Hakim",
+  "name": "Jubair al Hakim",
+  "aliases": [],
+  "tagline": "Chief Scholar of Damascus who led a campaign to burn the city's books",
+  "summary": "Jubair al Hakim was Chief Scholar of Damascus in 1191 and served at the court of Saladin. He directed the city's scholars in a campaign to destroy every book and scroll in Damascus. He appears in *Assassin's Creed* and *Assassin's Creed: The Secret Crusade*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1150,
+    "end": 1191,
+    "label": "Third Crusade, Damascus"
+  },
+  "facts": {
+    "born": {
+      "year": 1150,
+      "circa": true,
+      "label": "c. 1150s"
+    },
+    "died": {
+      "year": 1191,
+      "month": 8,
+      "label": "August 1191",
+      "place": "Damascus",
+      "cause": "Hidden Blade",
+      "killer": "Altaïr Ibn-La'Ahad"
+    },
+    "gender": "male",
+    "species": "human",
+    "occupations": [
+      "Chief Scholar of Damascus",
+      "Templar"
+    ],
+    "affiliations": [
+      {
+        "group": "Levantine Rite of the Templar Order"
+      },
+      {
+        "group": "Ayyubid dynasty",
+        "role": "Chief Scholar at the court of Saladin"
+      }
+    ],
+    "historical": false,
+    "voice": "Fred Tatasciore",
+    "first_appearance": "Assassin's Creed"
+  },
+  "sections": [
+    {
+      "heading": "Chief Scholar of Damascus",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "Jubair al Hakim led the scholars of [[Damascus]] and served at the court of [[Saladin]], working from the [[Madrasah Al-Kallāsah]] in the Middle District. The city's heralds presented him as a former teacher of falsehoods who had been shown the truth. ||@Assassin's Creed: In secret he was one of the nine Templar leaders in the [[Levant]], a member of the [[Levantine Rite of the Templar Order|Levantine Rite]], and knew the Order's plans for the [[Apple of Eden 2|Apple of Eden]].||\n\nHe taught that written works poisoned the mind, tying people to the past and hiding the world as it was, and he persuaded the other scholars to hunt down and burn every book and parchment in the city. He blamed the [[Third Crusade]] on scrolls that inspired both [[Crusaders]] and [[Saracens]]. ||@Assassin's Creed: The purge also cleared the way for the Templars' planned [[New World Order|New World]].|| *The Secret Crusade* adds that he despised the writings of [[Plato]] and Socrates. He called education an illness and tolerated no dissent. His own wife hid several books in a small garden to keep them from the fire."
+    },
+    {
+      "heading": "Altaïr in Damascus",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "In 1191 [[Altaïr Ibn-La'Ahad]] came to Damascus with Jubair as his eighth target. ||@Assassin's Creed: [[Al Mualim]] had ordered the killing, part of his plan to remove those who knew of the Templar alliance and so secure the Apple of Eden.|| Inquiries led Altaïr to the planned burnings and to a gathering of scholars at the madrasah. He watched Jubair and his followers feed scrolls to a bonfire, and in *The Secret Crusade* he has to hold himself back, because the Assassins and their Creed abhor the destruction of knowledge. ||@Assassin's Creed: When one scholar protested that the scrolls were tools of learning, Jubair pushed him into the flames and warned the rest that they would share his fate.||\n\nThe scholars all dressed alike. Altaïr picked Jubair out by his golden robes and a large pouch, and found him in a small garden with a sundial and a bench, overseeing a burning. ||@Assassin's Creed: Altaïr killed him with the [[Hidden Blade]]. Jubair said he wanted to free people from the poison of the past, compared himself to the books Altaïr wished to save, and called his own death a small sacrifice. Altaïr answered that only knowledge can free humanity.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1150,
+      "circa": true,
+      "label": "c. 1150s",
+      "text": "Born.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 1191,
+      "month": 8,
+      "label": "August 1191",
+      "text": "||@Assassin's Creed: Killed by Altaïr Ibn-La'Ahad in a garden of Damascus, after his scholars had burned books across the city.||",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Damascus",
+      "refs": [
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Levantine Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Templar"
+    },
+    {
+      "to": "Saladin",
+      "kind": "served",
+      "label": "sultan",
+      "note": "Jubair was Chief Scholar at his court."
+    },
+    {
+      "to": "Damascus",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Madrasah Al-Kallāsah",
+      "kind": "based-in",
+      "note": "He led the city's scholars from this madrasah."
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "enemy-of",
+      "label": "Assassin sent against him"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Damascus",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "Eighth assassination target."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "The mobile adaptation of *Assassin's Creed* leaves him out and says there were only eight Templars. Its Tamir has an extra level in Damascus that may have been built for Jubair.",
+      "certainty": "non-canon"
+    },
+    {
+      "kind": "development",
+      "text": "He is the first target in the series to be surrounded by decoys dressed like him, so the player must identify the right man before striking. *Assassin's Creed: Origins* used the idea for Hetepi and *Assassin's Creed: Valhalla* for Ingeborg."
+    },
+    {
+      "kind": "development",
+      "text": "Fans have suggested the Arab-Spanish geographer and poet Ibn Jubayr as an inspiration for the name.",
+      "certainty": "theory"
+    },
+    {
+      "kind": "development",
+      "text": "Jubair is an Arabic name meaning mender, from a root that can also mean force or compulsion. Al Hakim means the wise one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jubair al Hakim",
+      "url": "https://assassinscreed.fandom.com/wiki/Jubair_al_Hakim",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "zahra",
+  "type": "character",
+  "wiki_title": "Zahra",
+  "name": "Zahra",
+  "aliases": [
+    "Al-Zarik",
+    "The Book Burner"
+  ],
+  "tagline": "Abbasid scholar and Order of the Ancients member who frequented Baghdad's House of Wisdom",
+  "summary": "Zahra was a scholar of the Abbasid Caliphate and a member of the Order of the Ancients in 9th-century Baghdad. She served under Fazil Fahim al-Kemsa and held an estate in the city. Her Order cryptonym was Al-Zarik, \"The Angel of Destruction\".",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "died": {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "place": "Scholar's Estate",
+      "cause": "assassination"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Abbasid",
+    "occupations": [
+      "scholar",
+      "Order of the Ancients member"
+    ],
+    "affiliations": [
+      {
+        "group": "Order of the Ancients",
+        "role": "member serving under Fazil Fahim al-Kemsa"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "A scholar of the Order",
+      "body": "By the 860s Zahra belonged to the [[Order of the Ancients]] in [[Baghdad]] and answered to [[Fazil Fahim al-Kemsa]] in the [[Abbasiyah]] district. An [[Abbasid Caliphate|Abbasid]] scholar, she frequented the [[House of Wisdom]]. Inside the Order she went by the cryptonym Al-Zarik, \"The Angel of Destruction\", or the Book Burner.\n\nFazil's machine, the [[Alruh]], and a [[Memory Seals|strange disk]] he had found both struck her as a waste of effort, and she said so in front of her guards. Her own aim was ambition: a translation of the right book, she hoped, would prove her worth and raise her within the Order.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "heading": "The stolen manuscript",
+      "body": "In the House of Wisdom's library Zahra came across a [[Voynich manuscript|manuscript]] written in an [[Isu script|unknown language]]. Fazil caused a distraction by burning books, and in the confusion she took it unnoticed. Both of them believed it held what the Alruh needed to function properly.\n\nZahra could not read it. She kidnapped the scholar [[Hunayn ibn Ishaq]] and held him in the [[Scriptorium]], ordering him to translate it on pain of death. To cover her tracks ||she killed the House of Wisdom's caretaker of books and left the body in the library||. Hunayn could not decipher the text and lied about his progress to buy more time.\n\n||The [[Hidden Ones of Alamut|Alamut Hidden One]] [[Basim Ibn Ishaq]] discovered the plot and freed Hunayn from the Scriptorium. He then entered her [[Scholar's Estate|estate]] and waited. When Zahra came home with her servants and a number of [[Turkic Army|Turkic]] guards, she sat down on a bench and Basim [[Assassination|assassinated]] her.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Zahra steals a manuscript in an unknown language from the House of Wisdom's library while Fazil's book burning draws attention away.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "House of Wisdom",
+      "refs": [
+        "Fazil Fahim al-Kemsa"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "She kidnaps Hunayn ibn Ishaq and imprisons him in the Scriptorium to force a translation.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Scriptorium",
+      "refs": [
+        "Hunayn ibn Ishaq"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "||Basim Ibn Ishaq assassinates Zahra at her estate.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Scholar's Estate",
+      "refs": [
+        "Basim Ibn Ishaq"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "Order of the Ancients"
+    },
+    {
+      "to": "Fazil Fahim al-Kemsa",
+      "kind": "served",
+      "label": "superior in the Order",
+      "note": "She served under him in the Abbasiyah district of Baghdad."
+    },
+    {
+      "to": "Hunayn ibn Ishaq",
+      "kind": "enemy-of",
+      "label": "captive translator",
+      "note": "She kidnapped him and held him in the Scriptorium."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    },
+    {
+      "to": "Hassan",
+      "kind": "ally-of",
+      "label": "fellow Order member",
+      "note": "He wrote her a love letter quoting the poet Arib Al-Ma'muniyya."
+    },
+    {
+      "to": "Scholar's Estate",
+      "kind": "lived-in",
+      "label": "estate in Baghdad"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "antagonist",
+      "note": "Takes the manuscript and holds Hunayn captive in the mission Follow the Fiery Trail."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Her cryptonym Al-Zarik refers to Zarik, a daeva of Persian mythology who embodied aging and poison and served the destructive spirit Ahriman of Zoroastrianism.",
+      "kind": "history"
+    },
+    {
+      "text": "Her fellow Order member Hassan wrote her a love letter that quotes the poet Arib Al-Ma'muniyya: \"You are my law, You are my Order.\"",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zahra",
+      "url": "https://assassinscreed.fandom.com/wiki/Zahra",
+      "site": "acwiki"
+    }
+  ]
+}

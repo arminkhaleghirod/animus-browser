@@ -1,0 +1,59 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 13,
+  "of": 14,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "pazzi-conspiracy",
+      "title": "Pazzi conspiracy",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pa/pazzi-conspiracy.wiki",
+      "source_chars": 34223,
+      "wikipedia": null,
+      "output": "data/entities/event/pazzi-conspiracy.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Florentine plot that kills Giuliano de' Medici"
+        }
+      ]
+    },
+    {
+      "id": "bonfire-of-the-vanities",
+      "title": "Bonfire of the Vanities",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/bo/bonfire-of-the-vanities.wiki",
+      "source_chars": 15977,
+      "wikipedia": null,
+      "output": "data/entities/event/bonfire-of-the-vanities.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Florentine event in Ezio's late memories"
+        }
+      ]
+    },
+    {
+      "id": "battle-of-forli",
+      "title": "Battle of Forlì",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ba/battle-of-forli.wiki",
+      "source_chars": 15617,
+      "wikipedia": null,
+      "output": "data/entities/event/battle-of-forli.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Assault on Forlì, shown in the story DLC"
+        }
+      ]
+    }
+  ]
+}

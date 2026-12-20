@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 45,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-black-flag-resynced",
+      "title": "Assassin's Creed: Black Flag Resynced",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-black-flag-resynced.wiki",
+      "source_chars": 12368,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-black-flag-resynced.json",
+      "appears_in": []
+    }
+  ]
+}

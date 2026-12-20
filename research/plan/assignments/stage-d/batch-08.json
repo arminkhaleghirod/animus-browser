@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 8,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-tyranny-of-king-washington-the-infamy",
+      "title": "The Tyranny of King Washington: The Infamy",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-tyranny-of-king-washington-the-infamy.wiki",
+      "source_chars": 5292,
+      "wikipedia": null,
+      "output": "data/entities/media/the-tyranny-of-king-washington-the-infamy.json",
+      "appears_in": []
+    }
+  ]
+}

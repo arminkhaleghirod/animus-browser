@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 135,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "house-of-wisdom",
+      "title": "House of Wisdom",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ho/house-of-wisdom.wiki",
+      "source_chars": 9727,
+      "wikipedia": null,
+      "output": "data/entities/location/house-of-wisdom.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Order infiltration site where the Alruh is built."
+        }
+      ]
+    },
+    {
+      "id": "train-hideout",
+      "title": "Train Hideout",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/tr/train-hideout.wiki",
+      "source_chars": 9489,
+      "wikipedia": null,
+      "output": "data/entities/location/train-hideout.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Mobile Assassin headquarters crossing the city"
+        }
+      ]
+    },
+    {
+      "id": "library-of-altair-ibn-la-ahad",
+      "title": "Library of Altaïr Ibn-La'Ahad",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/li/library-of-altair-ibn-la-ahad.wiki",
+      "source_chars": 8647,
+      "wikipedia": null,
+      "output": "data/entities/location/library-of-altair-ibn-la-ahad.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Hidden library behind the five Masyaf keys"
+        }
+      ]
+    },
+    {
+      "id": "cyrene",
+      "title": "Cyrene",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/cy/cyrene.wiki",
+      "source_chars": 8240,
+      "wikipedia": null,
+      "output": "data/entities/location/cyrene.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Flavius Metellus enthralls the city with the Apple."
+        }
+      ]
+    }
+  ]
+}

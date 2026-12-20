@@ -1,0 +1,270 @@
+{
+  "id": "ninja",
+  "type": "concept",
+  "wiki_title": "Ninja",
+  "name": "Ninja",
+  "aliases": [
+    "Shinobi"
+  ],
+  "tagline": "Covert agents of feudal Japan, trained in espionage, deception and surprise attack",
+  "summary": "Ninja, or shinobi, were spies and irregular fighters from the Iga and Koga provinces of Japan. In the series they are drawn into the war between Assassins and Templars, from the Sengoku period to the 19th century, and Naoe of *Assassin's Creed: Shadows* is trained in their arts.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1400,
+    "end": 2020,
+    "label": "Sengoku Japan to the modern day"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Who the ninja were",
+      "media": [
+        "Assassin's Creed: Memories",
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Ninja, also called shinobi, were covert agents of feudal [[Japan]] who specialized in espionage and surprise attacks. The tradition came from the [[Iga]] and [[Kōga]] provinces. The [[samurai]] despised their irregular methods, yet some ninja were samurai sent by their lords on special missions. By the 15th century ninja proper had emerged as trained spies or [[Mercenary|mercenaries]]. A female ninja was a kunoichi."
+    },
+    {
+      "heading": "The Sengoku period and the Iga ikki",
+      "media": [
+        "Assassin's Creed: Memories",
+        "Echoes of History",
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "During the [[Sengoku period]] the ninja were pulled into the [[Assassin-Templar War|war between Assassins and Templars]], which reached Japan through Portuguese traders in a time of turmoil. [[Hattori Hanzō]] sided with the Brotherhood, and [[Mochizuki Chiyome]] with the Templars.\n\nIga was home to the [[Iga ikki]], a military confederation of ninja formed in the wake of the [[Ōnin War]]. It answered to no [[daimyō]] and kept its own code of honor, and for more than a century it turned invaders away with guerrilla tactics. In 1581 the daimyo [[Oda Nobunaga]] conquered Iga in the [[Tenshō Iga War]] and the ikki was decimated. Some members were spared and went on working across Japan, mostly for [[Tokugawa Ieyasu]].\n\nThe Assassin [[Fujibayashi Naoe]] was one survivor of the ikki. Both the league's leader [[Momochi Sandayu]] and her father [[Fujibayashi Nagato]] trained her. In her campaign to destroy the [[Shinbakufu]] and rebuild the [[Japanese Brotherhood of Assassins|Japanese Brotherhood]], she used her shinobi training, above all in deception and infiltration."
+    },
+    {
+      "heading": "Macau in 1725",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "body": "In 1725 the [[Shimazu clan]] sent ninja to [[Macau]] to serve the Japanese Templar [[Shimazu Saito]]. On her orders they hunted the British Assassin [[Edward Kenway]] for [[Hendrik's sea log]], which held information on [[Angkor]], a lost [[Khmer Empire|Khmer]] city believed to be an [[Isu]] site. Saito also hired mixed-blood ninja who were not native to the mainland. The Japanese ninja already resented taking orders from a woman of mixed heritage, and the hiring made them desert.\n\nThe Japanese ninja, led by [[Fuma Sukuna]], and Saito's faction fought each other in the streets of Macau, and the fighting grew into the [[Shimazu clan civil war]]. ||All of Saito's subordinates died in it. Saito then made a truce with Edward and joined his organization, the [[Zhawang Corporation|Zhang Wei Union]]. She later took revenge in the Philippines, where she killed Sukuna and all of his ninja.||"
+    },
+    {
+      "heading": "The 19th century and after",
+      "media": [
+        "Assassin's Creed: Fragments – The Blade of Aizu",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The shinobi arts remained part of the Japanese Brotherhood into the 19th century. The noblewoman [[Shiba Atsuko]] was trained as a shinobi by the Japanese Assassins. In late 1867, on the eve of the [[Boshin War]], the shinobi Assassin [[Issa]] was sent to kill the British consul [[Harry Parkes]] at the consulate. The Templar [[William Lloyd]] defended the consul. ||@Assassin's Creed: Fragments – The Blade of Aizu: Issa died in the attempt.||\n\nBy the 21st century ninja had become a figure of popular culture. In 2020 [[Layla Hassan]] modified her [[Animus]] to include a digital armor pack styled on ninja dress and weapons while she relived the genetic memories of the Viking [[Eivor Varinsdottir]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1581,
+      "label": "1581",
+      "text": "Oda Nobunaga conquers Iga in the Tensho Iga War and the Iga ikki is decimated. Some survivors go on serving across Japan, mostly under Tokugawa Ieyasu.",
+      "media": [
+        "Echoes of History"
+      ],
+      "refs": [
+        "Oda Nobunaga",
+        "Tenshō Iga War",
+        "Iga ikki",
+        "Tokugawa Ieyasu"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Shimazu clan ninja serve the Templar Shimazu Saito in Macau and hunt Edward Kenway for Hendrik's sea log.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Macau",
+      "refs": [
+        "Shimazu Saito",
+        "Edward Kenway",
+        "Hendrik's sea log"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Japanese ninja desert Saito, and the conflict between Fuma Sukuna's ninja and her faction grows into the Shimazu clan civil war.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Macau",
+      "refs": [
+        "Fuma Sukuna",
+        "Shimazu clan civil war"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Forgotten Temple"
+    },
+    {
+      "year": 1867,
+      "label": "Late 1867",
+      "text": "Issa, a shinobi Assassin, tries to assassinate the British consul Harry Parkes at the consulate and is stopped by William Lloyd.",
+      "media": [
+        "Assassin's Creed: Fragments – The Blade of Aizu"
+      ],
+      "refs": [
+        "Issa",
+        "Harry Parkes",
+        "William Lloyd"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Fragments – The Blade of Aizu"
+    },
+    {
+      "year": 2020,
+      "label": "2020",
+      "text": "Layla Hassan adds a ninja-styled armor pack to her Animus while reliving Eivor's memories.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Layla Hassan",
+        "Eivor Varinsdottir"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Hattori Hanzō",
+      "kind": "served-by",
+      "label": "ninja allied with the Brotherhood",
+      "note": "He sided with the Assassins in the Sengoku period."
+    },
+    {
+      "to": "Mochizuki Chiyome",
+      "kind": "served-by",
+      "label": "ninja allied with the Templars",
+      "note": "She chose the Templars."
+    },
+    {
+      "to": "Fujibayashi Naoe",
+      "kind": "served-by",
+      "label": "Assassin and Iga survivor",
+      "note": "Trained by Momochi Sandayu and her father Fujibayashi Nagato."
+    },
+    {
+      "to": "Momochi Sandayu",
+      "kind": "served-by",
+      "label": "leader of the Iga ikki"
+    },
+    {
+      "to": "Issa",
+      "kind": "served-by",
+      "label": "shinobi Assassin"
+    },
+    {
+      "to": "Fuma Sukuna",
+      "kind": "served-by",
+      "label": "leader of the Japanese ninja in Macau"
+    },
+    {
+      "to": "Shimazu Saito",
+      "kind": "commanded-by",
+      "label": "Templar employer",
+      "note": "She employed ninja of the Shimazu clan in Macau in 1725."
+    },
+    {
+      "to": "Shimazu clan",
+      "kind": "served",
+      "label": "Shimazu clan",
+      "note": "The clan sent ninja to serve Saito."
+    },
+    {
+      "to": "Iga ikki",
+      "kind": "relative-of",
+      "label": "Iga ikki",
+      "note": "The Iga confederation of ninja, destroyed in 1581."
+    },
+    {
+      "to": "Tenshō Iga War",
+      "kind": "participated-in",
+      "label": "Tenshō Iga War"
+    },
+    {
+      "to": "Japanese Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Japanese Brotherhood",
+      "note": "The shinobi arts stayed part of the Brotherhood into the 19th century."
+    },
+    {
+      "to": "samurai",
+      "kind": "rival-of",
+      "label": "samurai",
+      "note": "Samurai despised the ninja's irregular methods."
+    },
+    {
+      "to": "Iga",
+      "kind": "based-in",
+      "label": "Iga province",
+      "note": "One of the two provinces the ninja came from."
+    },
+    {
+      "to": "Kōga",
+      "kind": "based-in",
+      "label": "Kōga province",
+      "note": "The other province the ninja came from."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "First mention of ninja in the series."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "major",
+      "note": "First appearance. Hattori Hanzo and Mochizuki Chiyome take sides in the Assassin-Templar war."
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "role": "minor",
+      "note": "Issa and Shiba Atsuko are shinobi of the Japanese Brotherhood."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned",
+      "note": "The Shinobi Pack is a Helix armor pack styled after ninja."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "major",
+      "note": "Shimazu clan ninja in Macau in 1725."
+    },
+    {
+      "media": "Assassin's Creed: Visionaries",
+      "role": "minor",
+      "note": "Listed as a non-canon appearance."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "Episode 6 covers the Tensho Iga War."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "major",
+      "note": "Naoe's shinobi training and the Iga ikki."
+    },
+    {
+      "media": "Assassin's Creed: Shadows – Tales of Iga",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Ninja",
+      "url": "https://assassinscreed.fandom.com/wiki/Ninja",
+      "site": "acwiki"
+    },
+    {
+      "title": "Issa",
+      "url": "https://assassinscreed.fandom.com/wiki/Issa",
+      "site": "acwiki"
+    }
+  ]
+}

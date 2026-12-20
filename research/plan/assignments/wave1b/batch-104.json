@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 104,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "norse-mythology",
+      "title": "Norse mythology",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/no/norse-mythology.wiki",
+      "source_chars": 3192,
+      "wikipedia": null,
+      "output": "data/entities/concept/norse-mythology.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The gods and myths the plot draws on and reinterprets."
+        }
+      ]
+    },
+    {
+      "id": "samurai",
+      "title": "Samurai",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sa/samurai.wiki",
+      "source_chars": 2619,
+      "wikipedia": null,
+      "output": "data/entities/concept/samurai.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Warrior class that Yasuke joins and the story contests."
+        }
+      ]
+    },
+    {
+      "id": "valhalla-afterlife",
+      "title": "Valhalla (afterlife)",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/va/valhalla-afterlife.wiki",
+      "source_chars": 2213,
+      "wikipedia": null,
+      "output": "data/entities/concept/valhalla-afterlife.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The afterlife Eivor's journey is measured against."
+        }
+      ]
+    }
+  ]
+}

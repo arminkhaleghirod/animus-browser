@@ -1,0 +1,455 @@
+{
+  "id": "jack-the-ripper-dlc",
+  "type": "media",
+  "wiki_title": "Jack the Ripper (DLC)",
+  "name": "Jack the Ripper",
+  "aliases": [
+    "Assassin's Creed Syndicate: Jack the Ripper"
+  ],
+  "tagline": "Single-player Syndicate expansion in which Evie Frye returns to London in 1888 to hunt Jack the Ripper",
+  "summary": "*Jack the Ripper* is a single-player expansion for *Assassin's Creed: Syndicate*, released in December 2015 by Ubisoft Montpellier. It is set in London in 1888, twenty years after the base game. Evie Frye comes back from India to find her missing brother Jacob and stop the Whitechapel murders.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1888,
+    "end": 1888,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "dlc",
+    "released": {
+      "year": 2015,
+      "month": 12,
+      "day": 15,
+      "label": "15 December 2015 (PlayStation 4, Xbox One); 22 December 2015 (Windows)"
+    },
+    "developer": "Ubisoft Montpellier",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 4",
+      "Xbox One",
+      "Microsoft Windows"
+    ],
+    "setting": {
+      "start": 1888,
+      "end": 1888,
+      "places": [
+        "London",
+        "Whitechapel",
+        "Lambeth Asylum",
+        "Deptford"
+      ]
+    },
+    "protagonists": [
+      "Evie Frye"
+    ],
+    "antagonists": [
+      "Jack the Ripper"
+    ],
+    "series_role": "expansion",
+    "expands": "Assassin's Creed: Syndicate",
+    "modern_day": {
+      "extent": "framing",
+      "playable": false,
+      "note": "Database entries only. They place an Initiate in 2015 reviewing genetic memories of the Autumn of Terror before the Assassins cut contact for the Initiate's safety. None of it is played."
+    },
+    "play": {
+      "style": "action-adventure",
+      "structure": "open-world London with linear story scenarios and side missions",
+      "standalone": "It has a separate campaign set twenty years after Syndicate, and the base game gives the background of Evie and Jacob, so Syndicate is the one to play first.",
+      "known_for": [
+        "fear tactics as a new mechanic",
+        "crime-scene investigations",
+        "a grim gothic tone",
+        "Evie Frye as the lead",
+        "Bear McCreary's score"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic (critics)",
+          "platform": "Xbox One",
+          "score": "77/100"
+        },
+        {
+          "source": "Metacritic (critics)",
+          "platform": "PlayStation 4",
+          "score": "72/100"
+        },
+        {
+          "source": "Metacritic (users)",
+          "platform": "PlayStation 4",
+          "score": "7.0/10"
+        },
+        {
+          "source": "Hardcore Gamer",
+          "score": "8/10"
+        },
+        {
+          "source": "Official Xbox Magazine UK",
+          "platform": "Xbox One",
+          "score": "8/10"
+        },
+        {
+          "source": "IGN Spain",
+          "score": "7.8/10"
+        },
+        {
+          "source": "Electronic Gaming Monthly",
+          "score": "7.5/10"
+        },
+        {
+          "source": "Destructoid",
+          "score": "7/10"
+        },
+        {
+          "source": "Push Square",
+          "platform": "PlayStation 4",
+          "score": "7/10"
+        },
+        {
+          "source": "Eurogamer Italy",
+          "score": "7/10"
+        }
+      ],
+      "critics": "Xbox One reviews were mostly positive and PlayStation 4 reviews mixed. Critics praised the somber atmosphere, which contrasts with the lighter base game, and the fear mechanic. Eurogamer Italy found the fear mechanic and the AI poorly implemented, Eurogamer Italy and EGM both thought the Ripper fell short as a villain, and Hardcore Gamer disliked folding the real Ripper history into the series. Putting a middle-aged Evie in the lead drew wide praise, and Kotaku called its treatment of prostitution unexpectedly bold.",
+      "players": "Metacritic users on PlayStation 4 praised the story, the mood and the fear mechanic. Complaints named repetitive play, a fear mechanic that wore thin, dull side missions, AI problems, and frame-rate drops and texture pop-in in carriage missions.",
+      "standing": "The PlayStation 4 user score on Metacritic is 7.0 from 113 ratings, listed as mixed or average: 49 percent positive, 36 percent mixed and 15 percent negative. VG247 called it the best Assassin's Creed expansion since Freedom Cry when it came out."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "||@Jack the Ripper (DLC): The Ripper is written as a rogue British Assassin and former apprentice of Jacob Frye, and the Whitechapel victims as Assassins posing as prostitutes.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "It adds the fear tactics of the Indian Brotherhood of Assassins, which Evie learned in India after the base game. ||@Jack the Ripper (DLC): Jack uses them to extremes.||"
+      },
+      {
+        "kind": "retcon",
+        "text": "Lambeth Asylum had a Syndicate database entry noting its demolition in 1869. The updated entry in this expansion drops that fact so the building can be used again in 1888; the original entry was left unchanged."
+      },
+      {
+        "kind": "departure",
+        "text": "The tone is bleak and gothic. Bear McCreary believed the developers wanted a tone unusual for the series, and critics set it against the lighter base game."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Premise and setting",
+      "body": "*Jack the Ripper* is a single-player expansion for *Assassin's Creed: Syndicate*, developed by [[Ubisoft|Ubisoft Montpellier]]. It is set in [[London]] in 1888, twenty years after the base game, with its own campaign, loosely joined to the main story. A killer calling himself Jack the Ripper is terrorizing the city and threatening the existence of the Brotherhood of [[Assassins]].\n\nThe base game supplies the background. In 1868 the twins [[Jacob Frye]] and [[Evie Frye]] broke Templar control of the city. Evie then married [[Jayadeep Mir]], who went by Henry Green, and moved to [[India]], where she joined the [[Indian Brotherhood of Assassins|local Brotherhood]]. Jacob stayed in London and went on leading the [[Rooks]]. The player controls Evie for most of the campaign, and controls the Ripper in set story segments.",
+      "media": [
+        "Jack the Ripper (DLC)",
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "heading": "Whitechapel, autumn 1888",
+      "body": "The campaign opens with Jacob telling the publisher [[Arthur Weaversbrook]] not to print the Ripper's letters, since they spread fear. [[Nellie]] brings word of the next victim, and at the scene Jacob finds two murdered women. The Ripper chases him, attacks, and later reaches his lodgings to finish the job.\n\nEvie reaches London in October. Inspector [[Frederick Abberline]] of the [[Metropolitan Police Service]] tells her that Jacob is missing and may be dead, and that she could be the last Assassin in the city. In Jacob's lodgings she takes the non-lethal fear tools of the Indian Brotherhood and begins her hunt. The Rooks have gone over to the Ripper, so she works through his [[Jack's lieutenants|lieutenants]] and frees the prisoners he holds. On 2 November ||she kills [[Olwyn Owers]], a philanthropist who supplies women to high society, at [[Owers Manor]], and the Ripper then murders everyone left in the house to frame her||. On 3 November Abberline warns that he cannot protect her forever.\n\nWeaversbrook had been printing the letters under duress, because the Ripper held his son. Evie rescues the boy and learns that more hostages are kept on prison hulks and in a garrison at [[Deptford]]. There ||she kills the chief warder, [[John Billingsworth]]||, and telephones the police to free the captives.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ]
+    },
+    {
+      "heading": "The trail to Lambeth",
+      "body": "In Jacob's lodgings Evie finds a photograph taken in India around 1873. It pictures Jacob, Evie, Henry and a young initiate nicknamed Jack the Lad. She concludes that the Ripper is one of Jacob's apprentices. Jack was a boy from [[Whitechapel]] whose mother had been murdered by the Templar men of [[Crawford Starrick]]. He was put in [[Lambeth Asylum]], and after Starrick's death in 1868 Jacob freed him and trained him. Around 1873 Jacob took his initiates to India to learn the Indian Brotherhood's fear tactics. Jack came home convinced that the Assassins must be feared, even at the cost of innocents. In 1888, with help from dangerous criminals, he took the Rooks from Jacob.\n\nThe Whitechapel murders were part of that struggle. Jacob had sent women initiates after Jack, disguised as prostitutes, and Jack killed them. The first died on 31 August, posing as [[Mary Ann Nichols]]. On 8 September came an initiate posing as [[Annie Chapman]], and on 30 September two more, posing as [[Elizabeth Stride]] and [[Catherine Eddowes]]. He removed at least some of their Assassin rings to keep the Brotherhood from being exposed. That night he beat Jacob and locked him beneath Lambeth Asylum. On 9 November he killed [[Mary Jane Kelly]] at her home and left Evie a message. At the earlier scenes Evie finds the discarded rings, and the messages lead her to the place where Jack's mother died, where a fear bomb makes her hallucinate. She concludes that Jack is waiting at the asylum.\n\nJack has already killed the staff who knew of his confinement there, the nurse [[Whitney]], Doctor [[Archer (doctor)|Archer]] and Director [[Bradford]], and has freed the inmates of the violent wing to slow her down. Evie finds Jacob alive but badly wounded in a cell. She fights Jack in the undercroft, ambushes him, and kills him with his own dagger. As he dies he tells her she is no different from him. Abberline arrives with journalists. Evie asks him to keep Jack's identity and death from the public so that the Assassins are not exposed. He agrees.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "heading": "Later references",
+      "body": "||@Jack the Ripper (DLC): Database entries set in 2015 say that the Assassins had recovered Jack's DNA and sent an Initiate to review his genetic memories of the Autumn of Terror. They then issued a Rooftop Garden Protocol and cut contact with the Initiate for their own safety.||\n\nIn October 2016, in *Fate of the Gods* from the *Last Descendants* series, [[Sebastian Monroe]] raises the subject with [[Griffin (Assassin)|Griffin]]. ||@Jack the Ripper (DLC): Griffin answers angrily that Jack was never a true Assassin and that the Brotherhood was the one that stopped him.||",
+      "media": [
+        "Jack the Ripper (DLC)",
+        "Assassin's Creed: Last Descendants – Fate of the Gods"
+      ]
+    },
+    {
+      "heading": "Release and score",
+      "body": "It was released on 15 December 2015 for PlayStation 4 and Xbox One and on 22 December for Windows. It was sold on its own or through the season pass. An interactive 360-degree trailer promoted it; it began as a VR experiment with no plan for release.\n\n[[Bear McCreary]] composed the music in place of [[Austin Wintory]], who scored the base game. He worked without hearing Wintory's score, which was still in progress, and aimed for a dark, gothic sound with electronic elements. Evie's themes are more beautiful and exotic, with a sad undertone. A five-track album came out on release day. [[Alec Newman]] voices the Ripper, [[Victoria Atkin]] Evie, [[Paul Amos]] Jacob and [[Sam Crane]] Abberline.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "After Crawford Starrick's death Jacob Frye takes a boy named Jack out of Lambeth Asylum to train as an Assassin.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "Lambeth Asylum",
+      "refs": [
+        "Jacob Frye",
+        "Crawford Starrick"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    },
+    {
+      "year": 1873,
+      "circa": true,
+      "label": "c. 1873",
+      "text": "Jacob takes his initiates, Jack among them, to India to learn the fear tactics of the Indian Brotherhood. Evie and her husband Henry host them and a photograph is taken.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "India",
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye",
+        "Indian Brotherhood of Assassins"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    },
+    {
+      "year": 1888,
+      "month": 3,
+      "label": "March 1888",
+      "text": "Jacob meets the prostitute Nellie when she defends a friend on Dorset Street, and the two become friends.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "London",
+      "refs": [
+        "Jacob Frye",
+        "Nellie"
+      ]
+    },
+    {
+      "year": 1888,
+      "month": 8,
+      "day": 31,
+      "label": "31 August 1888",
+      "text": "An initiate posing as Mary Ann Nichols is killed, the first of the Autumn of Terror murders.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "Whitechapel",
+      "refs": [
+        "Mary Ann Nichols",
+        "Whitechapel murders"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    },
+    {
+      "year": 1888,
+      "month": 9,
+      "day": 8,
+      "label": "8 September 1888",
+      "text": "An initiate posing as Annie Chapman is killed and her ring finger cut off.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "Whitechapel",
+      "refs": [
+        "Annie Chapman"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    },
+    {
+      "year": 1888,
+      "month": 9,
+      "day": 30,
+      "label": "30 September 1888",
+      "text": "Jacob warns Arthur Weaversbrook against printing the letters. Two initiates posing as Elizabeth Stride and Catherine Eddowes are killed, and that night Jacob is beaten and imprisoned beneath Lambeth Asylum.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "Whitechapel",
+      "refs": [
+        "Arthur Weaversbrook",
+        "Elizabeth Stride",
+        "Catherine Eddowes",
+        "Lambeth Asylum"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    },
+    {
+      "year": 1888,
+      "month": 10,
+      "label": "October 1888",
+      "text": "Evie Frye arrives in London from India and meets Inspector Frederick Abberline.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "London",
+      "refs": [
+        "Evie Frye",
+        "Frederick Abberline",
+        "India"
+      ]
+    },
+    {
+      "year": 1888,
+      "month": 11,
+      "day": 2,
+      "label": "2 November 1888",
+      "text": "Evie assassinates Olwyn Owers at Owers Manor, and the manor's occupants are massacred soon after.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "Owers Manor",
+      "refs": [
+        "Olwyn Owers",
+        "Owers Manor"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    },
+    {
+      "year": 1888,
+      "month": 11,
+      "day": 9,
+      "label": "9 November 1888",
+      "text": "Mary Jane Kelly is killed in her home.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "Whitechapel",
+      "refs": [
+        "Mary Jane Kelly"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    },
+    {
+      "year": 1888,
+      "month": 11,
+      "label": "November 1888",
+      "text": "Evie kills Jack in the undercroft of Lambeth Asylum and frees Jacob. Abberline agrees to hide Jack's identity and death.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "Lambeth Asylum",
+      "refs": [
+        "Evie Frye",
+        "Jacob Frye",
+        "Frederick Abberline",
+        "Lambeth Asylum"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    },
+    {
+      "year": 2015,
+      "month": 12,
+      "day": 15,
+      "label": "15 December 2015",
+      "text": "The expansion is released on PlayStation 4 and Xbox One, together with Bear McCreary's five-track soundtrack album.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ]
+    },
+    {
+      "year": 2015,
+      "month": 12,
+      "day": 22,
+      "label": "22 December 2015",
+      "text": "The Windows version is released.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ]
+    },
+    {
+      "year": 2016,
+      "month": 10,
+      "label": "October 2016",
+      "text": "In Fate of the Gods, Griffin insists that Jack was never a true Assassin.",
+      "media": [
+        "Assassin's Creed: Last Descendants – Fate of the Gods"
+      ],
+      "refs": [
+        "Griffin (Assassin)",
+        "Sebastian Monroe"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Syndicate",
+      "kind": "successor-of",
+      "label": "main game",
+      "note": "Set twenty years after the base game, with a separate campaign."
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "Unused database text in the game files gives a different backstory for Jack: his mother is murdered on 18 August 1870, he is taken to Lambeth Asylum, and he escapes about a year later with outside help. It conflicts with the finished story, where Jacob frees him in 1868.",
+      "kind": "development",
+      "certainty": "non-canon"
+    },
+    {
+      "text": "The Ripper's hidden messages for Evie appear in different shapes under Eagle Vision, but each contains the full text of the From Hell letter, which is dated October 1888.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The expansion calls Evie \"Miss Frye\" although she is presumably married to Henry by then.",
+      "kind": "continuity"
+    },
+    {
+      "text": "VG247 named it the best Assassin's Creed expansion since Freedom Cry, and Push Square preferred it to Dead Kings for Unity.",
+      "kind": "reception"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jack the Ripper (DLC) (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Jack_the_Ripper_(DLC)",
+      "site": "acwiki"
+    },
+    {
+      "title": "Jack the Ripper (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Jack_the_Ripper",
+      "site": "acwiki"
+    },
+    {
+      "title": "Lambeth Asylum (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Lambeth_Asylum",
+      "site": "acwiki"
+    },
+    {
+      "title": "Frederick Abberline (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Frederick_Abberline",
+      "site": "acwiki"
+    },
+    {
+      "title": "Evie Frye (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Evie_Frye",
+      "site": "acwiki"
+    },
+    {
+      "title": "Jacob Frye (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Jacob_Frye",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Syndicate downloadable content (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin%27s_Creed:_Syndicate_downloadable_content",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Syndicate: Jack the Ripper (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin%27s_Creed_Syndicate:_Jack_the_Ripper",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Assassin's Creed Syndicate: Jack the Ripper (Metacritic)",
+      "url": "https://www.metacritic.com/game/assassins-creed-syndicate-jack-the-ripper/",
+      "site": "press"
+    }
+  ]
+}

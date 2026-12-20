@@ -1,0 +1,202 @@
+{
+  "id": "notre-dame",
+  "type": "location",
+  "wiki_title": "Notre-Dame",
+  "name": "Notre-Dame",
+  "aliases": [
+    "Notre-Dame Cathedral",
+    "Notre-Dame de Paris"
+  ],
+  "tagline": "Gothic cathedral on the Île de la Cité in Paris, a stage of the French Revolution story in Unity",
+  "summary": "Notre-Dame is the Gothic cathedral on the Île de la Cité in Paris. In *Assassin's Creed: Unity* it is a major landmark of the French Revolution, where Templars and Assassins fight over keys, relics and a secret laboratory.",
+  "canon": "mixed",
+  "tier": "A",
+  "era": {
+    "start": 1163,
+    "end": 2019,
+    "label": "Gothic cathedral of Paris"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Paris",
+    "real_world": true,
+    "status": "Standing; damaged by fire on 15 April 2019"
+  },
+  "sections": [
+    {
+      "heading": "A vision in Greece",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "During the [[Peloponnesian War]] the Spartan [[Kassandra]] touched the [[Pyramid (Isu)|pyramid]] built from collected [[Artifact Fragment|fragments]] at the center of the [[Sanctuary of Kosmos]] beneath the [[Sanctuary of Delphi]], and saw an [[eagle]] fly toward Notre-Dame. She had no idea where the cathedral was or when the vision would come to pass."
+    },
+    {
+      "heading": "Construction",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Notre-Dame stands on the [[Île de la Cité]] in [[Paris]], on the site of the former [[Saint-Étienne]]. Building began in 1163 and was complete in 1250, and the cathedral then changed repeatedly over the next century. It was one of the first buildings in [[Europe]] to use flying buttresses, which allowed taller, thinner walls around the choir and nave and supported the rose windows."
+    },
+    {
+      "heading": "The French Revolution",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Project Widow"
+      ],
+      "body": "In 1791 the French Templar [[Charles Gabriel Sivert]] arranged to meet his associate [[Duchesneau]] in the cathedral during Mass. His men stole the master keys from a priest and took positions through the building. The Assassin [[Arno Dorian]] recovered the keys, got inside and ||@Assassin's Creed: Unity: assassinated Sivert in a confessional booth||.\n\nBeneath the cathedral Arno later found a secret laboratory once used by the alchemist [[Nicolas Flamel]]. Templars stole many relics during the Revolution and smuggled them out through the sewers of the nearby [[Hôtel-Dieu]]. The [[Parisian Brotherhood of Assassins]] sent agents to recover them and bring them back.\n\nBy 1793 dechristianization had reached the cathedral, which was rededicated to the [[Cult of Reason]] and then the [[Cult of the Supreme Being]]. The new [[National Guard (France)|National Guard]] was formally established at a benediction there. Many treasures were looted and the statues of the Kings of Judah were beheaded, having been mistaken for French kings. The great bells survived. The troops then used the building for storage, and the damage went unrepaired until 1845."
+    },
+    {
+      "heading": "Fire in 2019",
+      "media": [
+        "Assassin's Creed: Atlas",
+        "Assassin's Creed: Gold"
+      ],
+      "body": "On 15 April 2019 a fire broke out in the attic at about 6:30 p.m., started by an electrical short circuit, and the spire caught fire. French authorities said the cathedral came within 15 to 30 minutes of damage severe enough to collapse it. The Assassin [[Gavin Banks]] kept an [[Animus]] in the church, which the blaze destroyed. *Assassin's Creed: Gold* attributes the fire to a clash between modern-day Assassins and Templars.",
+      "certainty": "disputed"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1163,
+      "label": "1163",
+      "text": "Construction of Notre-Dame begins on the site of the former Saint-Étienne.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris"
+    },
+    {
+      "year": 1250,
+      "label": "1250",
+      "text": "The cathedral is completed, then undergoes numerous changes over the following century.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 1791,
+      "label": "1791",
+      "text": "Charles Gabriel Sivert arranges to meet Duchesneau in the cathedral during Mass. ||Arno Dorian assassinates Sivert in a confessional booth.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Charles Gabriel Sivert",
+        "Duchesneau",
+        "Arno Dorian"
+      ]
+    },
+    {
+      "year": 1793,
+      "label": "1793",
+      "text": "The cathedral is rededicated to the Cult of Reason, later the Cult of the Supreme Being, and the National Guard is established at a benediction there.",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Project Widow"
+      ],
+      "refs": [
+        "Cult of Reason",
+        "Cult of the Supreme Being"
+      ]
+    },
+    {
+      "year": 1845,
+      "label": "1845",
+      "text": "The damage from the Revolution is finally repaired.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "day": 15,
+      "label": "15 April 2019",
+      "text": "A fire starts in the attic and spreads to the spire. Gavin Banks's Animus, stored in the church, is destroyed.",
+      "media": [
+        "Assassin's Creed: Atlas",
+        "Assassin's Creed: Gold"
+      ],
+      "refs": [
+        "Gavin Banks"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Île de la Cité",
+      "kind": "located-in",
+      "label": "island"
+    },
+    {
+      "to": "Paris",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "France",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "setting",
+      "note": "Sivert's meeting with Duchesneau, Flamel's laboratory and the relic thefts"
+    },
+    {
+      "media": "Project Widow",
+      "role": "mentioned",
+      "note": "Appears in an illustration"
+    },
+    {
+      "media": "Assassin's Creed: Gold",
+      "role": "mentioned",
+      "note": "Gavin Banks's Animus is destroyed in the 2019 fire"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned",
+      "note": "Seen only in Kassandra's vision"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Atlas",
+      "role": "mentioned",
+      "note": "Entry on Paris covers the 2019 fire"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Senior Level Artist Caroline Miousse built Notre-Dame for *Unity* on her own, having never visited the building, and spent more than two years on it. Most of the cathedral is faithful to the original, but the artwork that decorates it is copyrighted, so most of it had to be altered.",
+      "kind": "development"
+    },
+    {
+      "text": "The model in *Unity* shows the cathedral as it looked after the 1844 to 1864 renovations. The cathedral looked more worn during the Revolution. Its spire is the more ornate one, about 60 feet taller than the original spire, which was removed between 1786 and 1792.",
+      "kind": "history"
+    },
+    {
+      "text": "After the 2019 fire Ubisoft pledged 500,000 euros towards the reconstruction and made the PC version of *Unity* free to download from 17 to 25 April, urging donations to the restoration.",
+      "kind": "reception"
+    },
+    {
+      "text": "Several outlets reported that *Unity*'s detailed model could help rebuild the cathedral. A Ubisoft spokesperson told The Guardian the company was not involved in the reconstruction, and described the game's version as an artistic vision and no scientific reconstruction.",
+      "kind": "reception"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Notre-Dame",
+      "url": "https://assassinscreed.fandom.com/wiki/Notre-Dame",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d2",
+  "batch": 1,
+  "of": 6,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "wrath-of-the-druids",
+      "title": "Wrath of the Druids",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/wr/wrath-of-the-druids.wiki",
+      "source_chars": 5235,
+      "wikipedia": null,
+      "output": "data/entities/media/wrath-of-the-druids.json",
+      "appears_in": []
+    }
+  ]
+}

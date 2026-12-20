@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 61,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "mary-read",
+      "title": "Mary Read",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/mary-read.wiki",
+      "source_chars": 24304,
+      "wikipedia": null,
+      "output": "data/entities/character/mary-read.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "major",
+          "note": "Pirate hiding as Kidd; dies in Port Royal after childbirth"
+        }
+      ]
+    },
+    {
+      "id": "liam-o-brien",
+      "title": "Liam O'Brien",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/li/liam-o-brien.wiki",
+      "source_chars": 24192,
+      "wikipedia": null,
+      "output": "data/entities/character/liam-o-brien.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Shay's best friend; Shay blames him, then kills him in the Arctic."
+        }
+      ]
+    },
+    {
+      "id": "herodotos",
+      "title": "Herodotos",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/he/herodotos.wiki",
+      "source_chars": 22922,
+      "wikipedia": null,
+      "output": "data/entities/character/herodotos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Historian and mentor who guides Kassandra through Delphi"
+        }
+      ]
+    }
+  ]
+}

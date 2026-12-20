@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 96,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "lambeth-asylum",
+      "title": "Lambeth Asylum",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/la/lambeth-asylum.wiki",
+      "source_chars": 6963,
+      "wikipedia": null,
+      "output": "data/entities/location/lambeth-asylum.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Clinic Evie supplies so Nightingale can treat Clara"
+        }
+      ]
+    },
+    {
+      "id": "rome-hideout",
+      "title": "Rome hideout",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ro/rome-hideout.wiki",
+      "source_chars": 6921,
+      "wikipedia": null,
+      "output": "data/entities/location/rome-hideout.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Present-day Assassin base in a warehouse"
+        }
+      ]
+    },
+    {
+      "id": "argolis",
+      "title": "Argolis",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ar/argolis.wiki",
+      "source_chars": 6837,
+      "wikipedia": null,
+      "output": "data/entities/location/argolis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Argolid region home to the Asklepios Temple"
+        }
+      ]
+    },
+    {
+      "id": "fort-duquesne",
+      "title": "Fort Duquesne",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fo/fort-duquesne.wiki",
+      "source_chars": 6553,
+      "wikipedia": null,
+      "output": "data/entities/location/fort-duquesne.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Where Haytham kills Braddock during the retreat"
+        }
+      ]
+    }
+  ]
+}

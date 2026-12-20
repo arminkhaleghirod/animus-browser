@@ -1,0 +1,74 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 12,
+  "of": 14,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "apple-of-eden-6",
+      "title": "Apple of Eden 6",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ap/apple-of-eden-6.wiki",
+      "source_chars": 32701,
+      "wikipedia": null,
+      "output": "data/entities/artifact/apple-of-eden-6.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "The Apple Rodrigo steals and Ezio recovers"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Ezio's Apple, sealed in the Colosseum Vault at the end."
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Ezio's Apple opens the Grand Temple and kills Vidic's guards"
+        }
+      ]
+    },
+    {
+      "id": "altair-ibn-la-ahad-s-codex",
+      "title": "Altaïr Ibn-La'Ahad's Codex",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/altair-ibn-la-ahad-s-codex.wiki",
+      "source_chars": 31810,
+      "wikipedia": null,
+      "output": "data/entities/artifact/altair-ibn-la-ahad-s-codex.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Altaïr's pages, translated by Leonardo for new skills"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Altaïr's Codex passed to the Polo brothers"
+        }
+      ]
+    },
+    {
+      "id": "papal-staff-of-eden",
+      "title": "Papal Staff of Eden",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pa/papal-staff-of-eden.wiki",
+      "source_chars": 5069,
+      "wikipedia": null,
+      "output": "data/entities/artifact/papal-staff-of-eden.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Piece of Eden Rodrigo uses to open the Vault"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-c",
+  "batch": 102,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "eden",
+      "title": "Eden",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ed/eden.wiki",
+      "source_chars": 4433,
+      "wikipedia": null,
+      "output": "data/entities/location/eden.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Garden where Adam and Eve escape in the video"
+        }
+      ]
+    },
+    {
+      "id": "palazzo-auditore",
+      "title": "Palazzo Auditore",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pa/palazzo-auditore.wiki",
+      "source_chars": 4407,
+      "wikipedia": null,
+      "output": "data/entities/location/palazzo-auditore.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Florentine family home where Ezio finds the chest"
+        }
+      ]
+    },
+    {
+      "id": "theatre-royal",
+      "title": "Theatre Royal",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/theatre-royal.wiki",
+      "source_chars": 4353,
+      "wikipedia": null,
+      "output": "data/entities/location/theatre-royal.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "London theatre where Haytham murders Miko"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Post-credits venue where Edward, Jennifer and Haytham attend"
+        }
+      ]
+    },
+    {
+      "id": "acre-harbor",
+      "title": "Acre harbor",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ac/acre-harbor.wiki",
+      "source_chars": 4192,
+      "wikipedia": null,
+      "output": "data/entities/location/acre-harbor.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Port where Sibrand oversees the naval blockade"
+        }
+      ]
+    }
+  ]
+}

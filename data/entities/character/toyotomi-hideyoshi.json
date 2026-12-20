@@ -1,0 +1,203 @@
+{
+  "id": "toyotomi-hideyoshi",
+  "type": "character",
+  "wiki_title": "Toyotomi Hideyoshi",
+  "name": "Toyotomi Hideyoshi",
+  "aliases": [
+    "Hashiba Hideyoshi"
+  ],
+  "tagline": "Oda general who rose to rule Japan in the late Sengoku period",
+  "summary": "Toyotomi Hideyoshi (1537 to 1598) was a daimyō of the Sengoku period and the second of Japan's three great unifiers. He began as a general under Oda Nobunaga and later ruled the country himself. He is a real historical figure, named in *Assassin's Creed: Memories* and *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1537,
+    "end": 1598,
+    "label": "Sengoku period Japan"
+  },
+  "facts": {
+    "born": {
+      "year": 1537,
+      "month": 2,
+      "day": 16,
+      "label": "16 February 1537",
+      "place": "Owari"
+    },
+    "died": {
+      "year": 1598,
+      "month": 9,
+      "day": 18,
+      "label": "18 September 1598",
+      "place": "Kyoto",
+      "cause": "assassinated",
+      "killer": "Yamauchi Taka"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Japanese",
+    "occupations": [
+      "daimyō",
+      "general"
+    ],
+    "affiliations": [
+      {
+        "group": "Oda clan",
+        "role": "general"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Memories"
+  },
+  "sections": [
+    {
+      "heading": "Retainer of the Oda",
+      "media": [
+        "Assassin's Creed: Memories",
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Hideyoshi was born on 16 February 1537 in Nakamura-ku, Nagoya, in the province of [[Owari]]. He was also known as Hashiba Hideyoshi. In the [[Sengoku period]] he was a general in the service of [[Oda Nobunaga]] of the [[Oda clan]].\n\nHis lord's career ended at the [[Honnō-ji incident]] in 1582, an event both *Assassin's Creed: Memories* and *Assassin's Creed: Shadows* place in their stories. ||@Assassin's Creed: Shadows: Nobunaga died there||. The *Shadows* memory [[Temple of the Horseman]] and the *Memories* memory [[Oda Nobunaga (memory)]] both deal with it."
+    },
+    {
+      "heading": "Ruler of Japan",
+      "media": [
+        "Assassin's Creed: Memories"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Memories",
+      "body": "After 1582 Hideyoshi brought Japan under his rule. ||@Assassin's Creed: Memories: The Assassin [[Yamauchi Taka]] of the [[Japanese Brotherhood of Assassins]] killed him on 18 September 1598 at Fushimi Castle in [[Kyoto]]||, in the memory [[Last Days of the Taikō]].\n\nThe country then split between the forces loyal to the Toyotomi and those of [[Tokugawa Ieyasu]]. ||@Assassin's Creed: Memories: On 21 October 1600 the [[Battle of Sekigahara]] ended in a victory for Ieyasu over the Toyotomi side led by [[Ishida Mitsunari]], and he took over Hideyoshi's position||, which began the [[Tokugawa shogunate]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1537,
+      "month": 2,
+      "day": 16,
+      "label": "16 February 1537",
+      "text": "Born in Nakamura-ku, Nagoya, in Owari.",
+      "place": "Owari",
+      "refs": [
+        "Owari"
+      ]
+    },
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Oda Nobunaga dies in the Honnō-ji incident and Hideyoshi, his general, goes on to unify Japan under his own rule.",
+      "media": [
+        "Assassin's Creed: Memories",
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Oda Nobunaga",
+        "Honnō-ji incident"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "year": 1598,
+      "month": 9,
+      "day": 18,
+      "label": "18 September 1598",
+      "text": "Killed by the Assassin Yamauchi Taka at Fushimi Castle in Kyoto.",
+      "media": [
+        "Assassin's Creed: Memories"
+      ],
+      "place": "Kyoto",
+      "refs": [
+        "Yamauchi Taka"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Memories"
+    },
+    {
+      "year": 1600,
+      "month": 10,
+      "day": 21,
+      "label": "21 October 1600",
+      "text": "Tokugawa Ieyasu defeats the Toyotomi forces at the Battle of Sekigahara, two years after Hideyoshi's death.",
+      "media": [
+        "Assassin's Creed: Memories"
+      ],
+      "refs": [
+        "Battle of Sekigahara",
+        "Tokugawa Ieyasu",
+        "Ishida Mitsunari"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Memories"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Oda Nobunaga",
+      "kind": "served",
+      "label": "lord",
+      "note": "Hideyoshi was a general under him."
+    },
+    {
+      "to": "Oda clan",
+      "kind": "member-of",
+      "label": "clan"
+    },
+    {
+      "to": "Yamauchi Taka",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Memories"
+    },
+    {
+      "to": "Tokugawa Ieyasu",
+      "kind": "predecessor-of",
+      "label": "successor in rule",
+      "note": "Ieyasu took over Hideyoshi's position after Sekigahara.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Memories"
+    },
+    {
+      "to": "Owari",
+      "kind": "born-in",
+      "label": "birthplace"
+    },
+    {
+      "to": "Kyoto",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Memories"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "supporting",
+      "note": "First appearance."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "supporting"
+    },
+    {
+      "media": "Claws of Awaji",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Toyotomi Hideyoshi",
+      "url": "https://assassinscreed.fandom.com/wiki/Toyotomi_Hideyoshi",
+      "site": "acwiki"
+    },
+    {
+      "title": "Battle of Sekigahara",
+      "url": "https://assassinscreed.fandom.com/wiki/Battle_of_Sekigahara",
+      "site": "acwiki"
+    }
+  ]
+}

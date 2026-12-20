@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 104,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "buckingham-palace-vault",
+      "title": "Buckingham Palace vault",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/bu/buckingham-palace-vault.wiki",
+      "source_chars": 3924,
+      "wikipedia": null,
+      "output": "data/entities/location/buckingham-palace-vault.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Crypt where Starrick is finally confronted"
+        }
+      ]
+    },
+    {
+      "id": "san-danje",
+      "title": "San Danje",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sa/san-danje.wiki",
+      "source_chars": 3670,
+      "wikipedia": null,
+      "output": "data/entities/location/san-danje.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Maroon village where Aveline consults the houngan"
+        }
+      ]
+    },
+    {
+      "id": "katano-castle",
+      "title": "Katano Castle",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ka/katano-castle.wiki",
+      "source_chars": 3572,
+      "wikipedia": null,
+      "output": "data/entities/location/katano-castle.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Castle in the Kansai campaigns against Nobunaga's enemies."
+        }
+      ]
+    },
+    {
+      "id": "basilica-di-santa-maria-in-ara-coeli",
+      "title": "Basilica di Santa Maria in Ara Coeli",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ba/basilica-di-santa-maria-in-ara-coeli.wiki",
+      "source_chars": 3531,
+      "wikipedia": null,
+      "output": "data/entities/location/basilica-di-santa-maria-in-ara-coeli.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Church where Desmond raises the pedestal that lowers to the Vault."
+        }
+      ]
+    }
+  ]
+}

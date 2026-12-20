@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 12,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-battle-hardened-pack",
+      "title": "The Battle Hardened Pack",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-battle-hardened-pack.wiki",
+      "source_chars": 1018,
+      "wikipedia": null,
+      "output": "data/entities/media/the-battle-hardened-pack.json",
+      "appears_in": []
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "aita",
+  "type": "character",
+  "wiki_title": "Aita",
+  "name": "Aita",
+  "tagline": "Isu scientist of Atlantis, husband of Juno and overseer of the Observatory",
+  "summary": "Aita was an Isu scientist of the Illuminat caste and the husband of Juno. He built the Observatory on the island that became Jamaica and was banned from Atlantis for experimenting on humans. He is seen as a hologram in *Assassin's Creed III* and in a simulation of Atlantis in *Odyssey*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -75000,
+    "end": -75000,
+    "label": "Isu Era"
+  },
+  "facts": {
+    "died": {
+      "year": -75000,
+      "circa": true,
+      "label": "c. 75,000 BCE (c. 2306 IE)",
+      "cause": "stabbed by his wife Juno at his own request",
+      "killer": "Juno"
+    },
+    "gender": "male",
+    "species": "isu",
+    "occupations": [
+      "scientist",
+      "overseer of the Pieces of Eden"
+    ],
+    "affiliations": [
+      {
+        "group": "Illuminat",
+        "role": "member, later stripped of his caste position"
+      }
+    ],
+    "first_appearance": "Assassin's Creed III"
+  },
+  "sections": [
+    {
+      "heading": "Scientist and exile",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "The Fate of Atlantis: Judgment of Atlantis",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Aita was an [[Isu]] scientist of the [[Illuminat]] caste and the husband of [[Juno]]. He helped make the [[Wings of Hermes]] safer to use and worked under the school of [[Consus]] on medicine for [[Atlantis]]. He oversaw the building of the [[Observatory (Isu)|Observatory]] on the island that became [[Jamaica]], and acted as an overseer of the [[Piece of Eden|Pieces of Eden]]. His DNA opened the Observatory's entrance.\n\nPride was his flaw. He experimented on humans, among them eight people kept underground from birth. One of them, [[Otus]], killed the others and escaped. When it came out that he had acted on a theory of his own and tampered with human DNA, he lost his place in the caste. [[Poseidon]] banned him from Atlantis, and he and Juno went back to [[Feyan]]."
+    },
+    {
+      "heading": "The fifth solution",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "After the human rebellion began in 2296 [[Isu Era|IE]], Aita worked with Juno, [[Minerva]] and [[Jupiter]] at the [[Grand Temple]], testing proposed answers to the [[Great Catastrophe]]. The fifth moved a mind into another body, and Juno talked him into volunteering.\n\n||@Assassin's Creed III: The transfer ruined him. His mind turned brittle and catatonic while his body survived, and he asked Juno to end his suffering.|| Juno and [[Odin]], who wanted a way to save his own people, stole the [[Mead of poetry|Mead]], a serum the [[Capitoline Triad]] was developing as a seventh method of salvation. ||@Assassin's Creed IV: Black Flag: Juno altered it so that the rebirths would recur, planting a hidden trigger in human genes that changed a person's appearance and gave them Aita's memories.|| ||@Assassin's Creed III: She then told him what she had done and stabbed him in the heart.||"
+    },
+    {
+      "heading": "The Sages",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Uprising"
+      ],
+      "body": "The humans who carry Aita's memories are called [[Sage]]s, and some share his face. By the early 21st century at least twelve were confirmed. The memories come gradually and often bring confusion or madness. ||@Assassin's Creed IV: Black Flag: The 17th-century carpenter [[Thomas Kavanagh, Jr.]] could not make sense of his two sets of memories until he reached the Observatory. Two more Sages were the pirate [[Bartholomew Roberts]] and [[John Standish]].|| ||@Assassin's Creed: Unity: So was the Parisian silversmith and Templar [[François-Thomas Germain]].||\n\nMost Sages want to be reunited with Juno, and some join cults that worship her, such as the [[Instruments of the First Will]]. ||@Assassin's Creed: Uprising: [[Elijah]], the son of [[Desmond Miles]], resisted that pull, used Aita's knowledge to sabotage Juno's attempts at resurrection and helped bring about her final death.||"
+    },
+    {
+      "heading": "Atlantis in Aletheia's simulations",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "The Fate of Atlantis: Judgment of Atlantis"
+      ],
+      "body": "During the [[Peloponnesian War]], [[Kassandra]] met Aita in [[Aletheia's simulations|simulations]] built from the memories of [[Aletheia]]. In the Atlantis simulation she traced kidnappings to the [[Olympos Project]], where test tubes held copies of the [[Minotaur]], the Cyclops [[Brontes]], the [[Writhing Dread]] and the [[Sphinx]]. Aita, who led the project, appeared as a hologram. Her spear passed through him.\n\nHe and Juno later told Poseidon they had made the hybrid creatures for a future war against humanity, and had rejected Kassandra as a template because she was too human. They released the [[Hekatonchires]] to put down any rebellion. Poseidon restrained the couple, and ||@Assassin's Creed: Odyssey: Kassandra killed the creature||."
+    }
+  ],
+  "moments": [
+    {
+      "year": -75000,
+      "circa": true,
+      "label": "c. 75,000 BCE (c. 2306 IE)",
+      "text": "Juno stabs Aita in the heart at his request, after he has been reduced to a catatonic state by the failed mind transfer.",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Juno"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Juno",
+      "kind": "spouse-of",
+      "label": "wife"
+    },
+    {
+      "to": "Juno",
+      "kind": "killed-by",
+      "label": "killed by his wife",
+      "note": "She ended his life at his own request after the failed transfer.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Illuminat",
+      "kind": "member-of",
+      "label": "caste",
+      "note": "He lost his position in the caste over his human experiments."
+    },
+    {
+      "to": "Observatory (Isu)",
+      "kind": "created",
+      "label": "Observatory",
+      "note": "Its entrance opens only to his DNA."
+    },
+    {
+      "to": "Minerva",
+      "kind": "ally-of",
+      "label": "fellow Isu scientist",
+      "note": "He helped her, Juno and Jupiter weigh the solutions to the Great Catastrophe."
+    },
+    {
+      "to": "Jupiter",
+      "kind": "ally-of",
+      "label": "fellow Isu scientist",
+      "note": "He helped him, Juno and Minerva weigh the solutions to the Great Catastrophe."
+    },
+    {
+      "to": "Poseidon",
+      "kind": "enemy-of",
+      "label": "Isu who banned him",
+      "note": "Poseidon banned him from Atlantis over his human experiments."
+    },
+    {
+      "to": "Kassandra",
+      "kind": "enemy-of",
+      "label": "opponent in the Atlantis simulation"
+    },
+    {
+      "to": "Atlantis",
+      "kind": "lived-in",
+      "label": "Atlantis",
+      "note": "He was banned from the city and returned to Feyan."
+    },
+    {
+      "to": "Feyan",
+      "kind": "lived-in",
+      "label": "Feyan"
+    },
+    {
+      "to": "Human-Isu War",
+      "kind": "participated-in",
+      "label": "Human-Isu War"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "Appears as a hologram beside Juno."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Uprising",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Fate of Atlantis: Judgment of Atlantis",
+      "role": "major",
+      "note": "Appears only inside Aletheia's simulation of Atlantis."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "In Etruscan religion, Aita was the name of the underworld and of the god who ruled it, a figure that borrowed from the Greek Hades and the Roman Pluto. Etruscans showed him as a bearded man in a wolfskin cap."
+    },
+    {
+      "kind": "continuity",
+      "text": "In some of his incarnations Aita wears a portrait necklace showing an unknown woman, presumably Juno."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aita",
+      "url": "https://assassinscreed.fandom.com/wiki/Aita",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "shadya",
+  "type": "character",
+  "wiki_title": "Shadya",
+  "name": "Shadya",
+  "aliases": [],
+  "tagline": "Young daughter of an informant in Euhemeria, Faiyum, in 48 BCE",
+  "summary": "Shadya was the young daughter of Hotephres, an informant of Apollodorus, and his wife Khenut. She lived with her parents in a villa in Euhemeria in the Faiyum, and a stolen ledger came into her hands in 48 BCE.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "died": {
+      "year": -48,
+      "label": "48 BCE",
+      "place": "Euhemeria",
+      "cause": "drowning"
+    },
+    "species": "human",
+    "nationality": "Egyptian",
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "A child of Euhemeria",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Shadya lived with her parents [[Hotephres]] and [[Khenut]] in their [[Khenut's Villa|villa]] in [[Euhemeria]]. She was gentle and innocent, and she loved feeding the fish, which she often did with her parents. When [[Bayek]] gave her a new doll made by her father, she named it Iset and said it would protect all of the Faiyum."
+    },
+    {
+      "heading": "The ledger",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 48 BCE a ledger that Hotephres had stolen from a [[Greece|Greek]] magistrate came into Shadya's keeping. It was believed to reveal who the [[Order of the Ancients]] member known as the Crocodile was, and more. As punishment for the theft, soldiers under the Crocodile's orders seized Shadya and Khenut and took them to the [[Euhemeria Lighthouse Camp|lighthouse]] of Euhemeria. ||The Crocodile had Shadya killed: her feet were weighted with rocks and she was lowered into the water by the pier to drown. Bayek, a [[Medjay]] of [[Siwa]], later helped to recover her body.||"
+    },
+    {
+      "heading": "Aftermath",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "body": "Her death devastated her parents. Hotephres at first believed nothing could be done, but Bayek persuaded him to help the hunt for the Crocodile and the Order, and Hotephres sent him to the [[Krokodilopolis Arena|arena]] in [[Krokodilopolis]]. Bayek fought through its champions, learned that the Crocodile was [[Berenike]], the nomarch of the Faiyum, and killed her in the [[Kerkesoucha Granary]]. Khenut wished that her daughter's spirit would swim freely in the [[Nile]] as her little tadpole."
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "A ledger stolen by Hotephres from a Greek magistrate comes into Shadya's possession. Soldiers of the Crocodile seize her and Khenut and take them to the Euhemeria lighthouse.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Euhemeria",
+      "refs": [
+        "Hotephres",
+        "Khenut",
+        "Euhemeria Lighthouse Camp"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "The Crocodile drowns Shadya by the lighthouse pier, and Bayek helps to recover her body.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Euhemeria",
+      "spoiler": "major",
+      "refs": [
+        "Bayek"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Hotephres",
+      "kind": "child-of",
+      "label": "father"
+    },
+    {
+      "to": "Khenut",
+      "kind": "child-of",
+      "label": "mother"
+    },
+    {
+      "to": "Berenike",
+      "kind": "killed-by",
+      "label": "the Crocodile",
+      "note": "Berenike was the Crocodile, who had Shadya drowned.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Bayek",
+      "kind": "friend-of",
+      "label": "Medjay",
+      "note": "He gave her a doll and later helped recover her body."
+    },
+    {
+      "to": "Euhemeria",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Euhemeria",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Young daughter of Hotephres and Khenut."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Shadya is an Arabic name meaning singer.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shadya",
+      "url": "https://assassinscreed.fandom.com/wiki/Shadya",
+      "site": "acwiki"
+    }
+  ]
+}

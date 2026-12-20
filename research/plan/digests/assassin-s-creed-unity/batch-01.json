@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-unity",
+  "title": "Assassin's Creed: Unity",
+  "batch": 1,
+  "of": 6,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-unity/01.md",
+  "pages": [
+    {
+      "title": "The Tragedy of Jacques de Molay",
+      "slug": "the-tragedy-of-jacques-de-molay",
+      "path": "research/cache/acwiki/text/th/the-tragedy-of-jacques-de-molay.wiki",
+      "date": "13 October 130718 March 1314",
+      "location": "Paris, Kingdom of France",
+      "source": "Jacques de Molay's advisor",
+      "length": 6142
+    },
+    {
+      "title": "Memories of Versailles",
+      "slug": "memories-of-versailles",
+      "path": "research/cache/acwiki/text/me/memories-of-versailles.wiki",
+      "date": "27 December 17765 May 1789",
+      "location": "Versailles, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 10375
+    },
+    {
+      "title": "The Estates General",
+      "slug": "the-estates-general",
+      "path": "research/cache/acwiki/text/th/the-estates-general.wiki",
+      "date": "5 May 1789",
+      "location": "Versailles, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 10406
+    },
+    {
+      "title": "High Society",
+      "slug": "high-society",
+      "path": "research/cache/acwiki/text/hi/high-society.wiki",
+      "date": "5 May 1789",
+      "location": "Versailles, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 13772
+    },
+    {
+      "title": "Imprisoned",
+      "slug": "imprisoned",
+      "path": "research/cache/acwiki/text/im/imprisoned.wiki",
+      "date": "5 May – 14 July 178925 July 1789",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 15444
+    }
+  ]
+}

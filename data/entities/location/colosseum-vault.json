@@ -1,0 +1,160 @@
+{
+  "id": "colosseum-vault",
+  "type": "location",
+  "wiki_title": "Colosseum Vault",
+  "name": "Colosseum Vault",
+  "aliases": [],
+  "tagline": "Isu vault beneath a Roman basilica, built to hold an Apple of Eden",
+  "summary": "The Colosseum Vault is a chamber the Isu built beneath the Basilica di Santa Maria in Ara Coeli in Rome, reached by a secret entrance under the Colosseum. It was made to hold an Apple of Eden on a pedestal, and it holds a projection of the Isu Juno. Roman Hidden Ones, Ezio Auditore and a team of modern Assassins all came to it.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -44,
+    "end": 1506,
+    "label": "Roman antiquity to the Renaissance"
+  },
+  "facts": {
+    "kind": "vault",
+    "parent": "Rome",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "The chamber",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "The [[Isu]] built the vault under the [[Basilica di Santa Maria in Ara Coeli]], though its entrance lies beneath the [[Colosseum]]. A large central chamber holds a [[Vault pedestal|pedestal]] meant for an [[Apples of Eden|Apple of Eden]], and a projection of the Isu [[Juno]] is kept there.\n\nTo enter the central chamber a visitor must say the number \"[[72]]\" aloud. A higher tier, where the [[Piece of Eden]] is set, is reached by pulling the right series of levers, which sit across thin platforms that have to be crossed by [[Freerunning|freerunning]]. When all the levers are pulled, stairs rise to the Apple. Pedestals and levers answer only to the touch of an Isu descendant."
+    },
+    {
+      "heading": "Brutus and the Hidden Ones",
+      "media": [
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "The earliest known visitor was the Roman [[Roman Hidden Ones|Hidden One]] [[Marcus Junius Brutus]], who recorded the visit in the [[Scrolls of Romulus]]. In the vault he saw visions of what would follow the [[Assassination of Julius Caesar|assassination]] of [[Gaius Julius Caesar|Julius Caesar]] and drew inspiration from them. He and his fellow Hidden Ones, all senators, plotted Caesar's downfall inside its chambers. Brutus also drew the vault and its pedestal, one of which would later hold an Apple of Eden.\n\n||@Assassin's Creed: Origins (comic): Brutus killed himself in 42 BCE after his defeat at the [[Battle of Philippi]], which ended the [[Liberators' civil war]]||. His fellow Hidden One [[Amunet]] later found the vault and read his scrolls."
+    },
+    {
+      "heading": "Ezio seals the Apple",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "The next known visitor was the Assassin [[Ezio Auditore da Firenze|Ezio Auditore]]. While looking for the scroll hidden in one of the [[Lairs of Romulus]] he passed the entrance hall. Once he held the [[Apple of Eden 6|Apple of Eden]], he came back in 1506 and left it on the pedestal. He knew the password on entering, though how he learned it is unknown. Afterward he inscribed it on the wall of the [[Sanctuary]] at the [[Villa Auditore]]."
+    },
+    {
+      "heading": "Desmond and Juno",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood",
+      "body": "The last known visitors were the modern Assassin team of [[Desmond Miles]], [[Lucy Stillman]], [[Shaun Hastings]] and [[Rebecca Crane]], who worked out the password from Ezio's etching in the villa. On the way in Desmond met Juno, who spoke to him four times as he went for the Apple. Of everyone present, only he could see and hear her.\n\nAfter Desmond activated the stairs and climbed to the Apple, symbols appeared around the team. When he touched it the others froze in time and Desmond lost control of his body. Juno told him that Lucy was a Templar turncoat and, controlling him, made him stab Lucy fatally in the abdomen with his [[Hidden Blade]]. Both collapsed to the floor."
+    }
+  ],
+  "moments": [
+    {
+      "year": -42,
+      "label": "42 BCE",
+      "text": "||@Assassin's Creed: Origins (comic): Marcus Junius Brutus kills himself after the Battle of Philippi||. His fellow Hidden One Amunet later discovers the vault and reads his scrolls.",
+      "media": [
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Marcus Junius Brutus",
+        "Amunet",
+        "Battle of Philippi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins (comic)"
+    },
+    {
+      "year": 1506,
+      "label": "1506",
+      "text": "Ezio Auditore enters the vault with an Apple of Eden and leaves it on the pedestal.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Apple of Eden 6"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Basilica di Santa Maria in Ara Coeli",
+      "kind": "located-in",
+      "label": "basilica above it",
+      "note": "The vault lies beneath the basilica, but its entrance is under the Colosseum."
+    },
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "builders"
+    },
+    {
+      "to": "Colosseum",
+      "kind": "located-in",
+      "label": "site of the secret entrance"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "setting",
+      "note": "Brutus' account of the vault appears in the Scrolls of Romulus."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "setting",
+      "note": "Ezio leaves the Apple on the pedestal in 1506, and Desmond's team opens the vault in the present."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "setting",
+      "note": "Amunet finds the vault and reads Brutus' scrolls."
+    },
+    {
+      "media": "Roma (expansion pack)",
+      "role": "setting"
+    },
+    {
+      "media": "Tokyo XXI",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Shaun starts to remark on two of the symbols shown when the Apple wakes, a Phrygian cap and a Masonic eye, before he freezes. The two appear together only on the Declaration of the Rights of Man and of the Citizen, written in August 1789 during the French Revolution.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "Many of the symbols also occur in the glyphs and in the cryptic messages Clay Kaczmarek left: a Shinto torii, the Eye of Horus, the Eye of Providence, an inverted pentacle, the Monkey Nazca Line, the Borromean Rings, a barcode and date, three triangles, a mountain valley, a Mandelbrot set, the Hebrew phrase for \"the world to come\" and a Chinese phrase about remembering what came before.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The triangle on the vault door and in Monteriggioni is the Tetractys, which Pythagoras devised. Eagle Vision at the entrance of the Temple of Juno shows the Lorenz system on the gate, a symbol also present in Clay's messages.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Colosseum Vault",
+      "url": "https://assassinscreed.fandom.com/wiki/Colosseum_Vault",
+      "site": "acwiki"
+    }
+  ]
+}

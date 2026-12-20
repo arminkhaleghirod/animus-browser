@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-c",
+  "batch": 81,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "west-indies-brotherhood-of-assassins",
+      "title": "West Indies Brotherhood of Assassins",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/we/west-indies-brotherhood-of-assassins.wiki",
+      "source_chars": 20732,
+      "wikipedia": null,
+      "output": "data/entities/faction/west-indies-brotherhood-of-assassins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Caribbean Assassins who lost the box after the Haiti quake."
+        }
+      ]
+    },
+    {
+      "id": "roman-hidden-ones",
+      "title": "Roman Hidden Ones",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ro/roman-hidden-ones.wiki",
+      "source_chars": 20603,
+      "wikipedia": null,
+      "output": "data/entities/faction/roman-hidden-ones.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Aya's new brotherhood founded in Rome."
+        }
+      ]
+    },
+    {
+      "id": "thief",
+      "title": "Thief",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/thief.wiki",
+      "source_chars": 18126,
+      "wikipedia": null,
+      "output": "data/entities/faction/thief.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "La Volpe's guild, a key Roman ally in the liberation."
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Basim's street network in Anbar, which the caliph's guards destroy."
+        }
+      ]
+    },
+    {
+      "id": "children-of-danu",
+      "title": "Children of Danu",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ch/children-of-danu.wiki",
+      "source_chars": 16181,
+      "wikipedia": null,
+      "output": "data/entities/faction/children-of-danu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Druidic cult Eivor fights in Dublin."
+        }
+      ]
+    }
+  ]
+}

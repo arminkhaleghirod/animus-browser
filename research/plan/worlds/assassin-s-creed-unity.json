@@ -1,0 +1,109 @@
+{
+  "game": "assassin-s-creed-unity",
+  "title": "Assassin's Creed: Unity",
+  "setting": {
+    "start": 1776,
+    "end": 1808,
+    "places": "Paris, Versailles and Saint-Denis in France, during the Revolution"
+  },
+  "characters": [
+    { "title": "Arno Dorian", "tier": "S", "role": "protagonist", "why": "Playable lead, an orphan raised by a Templar who joins the Assassins." },
+    { "title": "Élise de la Serre", "tier": "S", "role": "major", "why": "Templar heiress and Arno's love interest, whose father's death drives the plot." },
+    { "title": "François-Thomas Germain", "tier": "S", "role": "antagonist", "why": "Sage-Templar who wields the Sword of Eden; the final villain." },
+    { "title": "Charles Dorian", "tier": "A", "role": "supporting", "why": "Arno's father, murdered at Versailles in 1776, starting the story." },
+    { "title": "François de la Serre", "tier": "A", "role": "supporting", "why": "Templar Grand Master and Élise's father, killed with a Templar pin." },
+    { "title": "Charles Gabriel Sivert", "tier": "A", "role": "antagonist", "why": "Templar who frames Arno for the murder and is assassinated at Notre-Dame." },
+    { "title": "Pierre Bellec", "tier": "A", "role": "major", "why": "Arno's Assassin mentor who turns against the Brotherhood." },
+    { "title": "Bishop", "tier": "A", "role": "supporting", "why": "Assassin handler who briefs the present-day Initiate and sends them into memories." },
+    { "title": "Napoleon Bonaparte", "tier": "A", "role": "supporting", "why": "Artillery officer Arno meets at the Tuileries; returns with him in 1808." },
+    { "title": "Maximilien de Robespierre", "tier": "A", "role": "antagonist", "why": "Reign of Terror leader and Germain's final conspirator." },
+    { "title": "Honoré Gabriel Riqueti, comte de Mirabeau", "tier": "A", "role": "supporting", "why": "Deputy in contact with the King; murdered by Bellec." },
+    { "title": "Louis XVI of France", "tier": "A", "role": "supporting", "why": "King executed in the Revolution; the Templar plot targets his death." },
+    { "title": "Marie Lévesque", "tier": "A", "role": "antagonist", "why": "Templar plotter behind the grain-starvation scheme; killed at Luxembourg Palace." },
+    { "title": "Roi des Thunes", "tier": "A", "role": "antagonist", "why": "Cour des Miracles crime lord and Sivert's accomplice, killed by Arno." },
+    { "title": "Chrétien Lafrenière", "tier": "A", "role": "antagonist", "why": "Gunpowder plotter named as the pin's buyer, killed at Holy Innocents'." },
+    { "title": "Donatien Alphonse François, Marquis de Sade", "tier": "A", "role": "supporting", "why": "Informant who guides Arno through Paris and Saint-Denis." },
+    { "title": "Louis-Michel le Peletier", "tier": "A", "role": "antagonist", "why": "Templar who plans the King's execution; killed at the Palais-Royal." },
+    { "title": "Jacques de Molay", "tier": "B", "role": "supporting", "why": "Last Templar Grand Master; the 1307 prologue opens on his fall." },
+    { "title": "Jacques de Molay's advisor", "tier": "B", "role": "supporting", "why": "Hides the Sword and Codex in the 1307 prologue." },
+    { "title": "Thomas de Carneillon", "tier": "B", "role": "supporting", "why": "Assassin who fights de Molay's advisor during the 1307 Temple attack." },
+    { "title": "Philip IV of France", "tier": "B", "role": "antagonist", "why": "King whose forces storm the Temple in 1307." },
+    { "title": "Aloys la Touche", "tier": "B", "role": "antagonist", "why": "Roi des Thunes' lieutenant who hosts executions in Versailles." },
+    { "title": "Frédéric Rouille", "tier": "B", "role": "antagonist", "why": "Captain executing prisoners at the Grand Châtelet; Arno's target." },
+    { "title": "Perrault", "tier": "B", "role": "supporting", "why": "Templar messenger whose urgent letter Arno fails to deliver." },
+    { "title": "Duchesneau", "tier": "B", "role": "supporting", "why": "Accomplice Arno impersonates in the Notre-Dame confessional." },
+    { "title": "Shaun Hastings", "tier": "B", "role": "supporting", "why": "Present-day Assassin who works with Bishop and speaks to the player." },
+    { "title": "Helix Initiate", "tier": "B", "role": "supporting", "why": "The player's present-day avatar, watching Arno's memories through the Helix." },
+    { "title": "Philippe Rose", "tier": "B", "role": "antagonist", "why": "Tomb raider captain in Dead Kings chasing the Saint-Denis artifact." },
+    { "title": "Léon", "tier": "B", "role": "supporting", "why": "Child thief in Dead Kings who holds the stolen manuscript." },
+    { "title": "Sage", "tier": "B", "role": "supporting", "why": "Genetic-line figures the Templars and Abstergo hunt; Germain is one." }
+  ],
+  "locations": [
+    { "title": "Paris", "tier": "A", "why": "Main setting; rooftops, streets and districts across the whole story." },
+    { "title": "Palace of Versailles", "tier": "A", "why": "Where Charles Dorian is killed and Arno meets Élise." },
+    { "title": "Saint-Denis", "tier": "A", "why": "Second area and the Dead Kings tomb-raiding grounds." },
+    { "title": "Bastille", "tier": "A", "why": "Prison where Arno is framed, and its 1789 storming." },
+    { "title": "Notre-Dame", "tier": "A", "why": "Site of Sivert's assassination and the Assassins' church confrontation." },
+    { "title": "Temple, Paris", "tier": "A", "why": "Templar base; Germain's lair and the Sword's explosion." },
+    { "title": "Tuileries Palace", "tier": "A", "why": "Where Mirabeau's correspondence is recovered and Napoleon is met." }
+  ],
+  "factions": [
+    { "title": "Assassins", "tier": "A", "why": "Arno's order, split between its Paris branch and the Council." },
+    { "title": "Parisian Brotherhood of Assassins", "tier": "A", "why": "The Paris cell Arno is inducted into." },
+    { "title": "Assassin Council", "tier": "A", "why": "Governing council that gives Arno his targets." },
+    { "title": "Abstergo Entertainment", "tier": "A", "why": "Present-day company running the Helix and Animus frame." }
+  ],
+  "artifacts": [
+    { "title": "Sword of Eden 1", "tier": "A", "why": "Piece of Eden hidden in 1307, wielded by Germain, and it kills Élise." }
+  ],
+  "events": [
+    { "title": "French Revolution", "tier": "A", "why": "The backdrop of the whole story." },
+    { "title": "Reign of Terror", "tier": "A", "why": "Robespierre's regime that Arno works to bring down." },
+    { "title": "Storming of the Bastille", "tier": "A", "why": "Revolutionaries free Arno and Bellec from the Bastille." },
+    { "title": "Execution of Louis XVI", "tier": "A", "why": "The execution Arno witnesses while pursuing Germain." },
+    { "title": "Persecution of the Templars", "tier": "B", "why": "The 1307 prologue assault on the Paris Temple." },
+    { "title": "Estates-General of 1789", "tier": "B", "why": "Opening political event leading into the Revolution." },
+    { "title": "Women's March on Versailles", "tier": "B", "why": "Parisian women march on the palace during the Revolution." },
+    { "title": "Thermidorian Reaction", "tier": "B", "why": "Robespierre's fall after his arrest and the Terror's end." },
+    { "title": "Animus Project", "tier": "B", "why": "Abstergo's genetic-memory program framing the present-day sections." },
+    { "title": "World War II", "tier": "B", "why": "A time-anomaly sweep through Paris during the Second World War." }
+  ],
+  "concepts": [
+    { "title": "Codex Pater Intellectus", "tier": "A", "why": "Jacques de Molay's codex, hidden with the Sword in 1307." },
+    { "title": "Isu", "tier": "A", "why": "Precursor race whose genome and Pieces of Eden drive the Templar and Abstergo goals." },
+    { "title": "Phoenix Project", "tier": "A", "why": "Abstergo's Isu-genome project, targeted by Bishop's Initiates in the present day." },
+    { "title": "The Creed", "tier": "B", "why": "Arno's reflection on the Creed as a responsibility, not permission." },
+    { "title": "Initiation into the Assassin Order", "tier": "B", "why": "Arno's induction into the Brotherhood after he leaves the Templars." }
+  ],
+  "modern_day": {
+    "extent": "brief",
+    "playable": false,
+    "characters": ["Bishop", "Shaun Hastings", "Helix Initiate"],
+    "note": "The present-day Helix frame has Bishop briefing the Initiate and Shaun Hastings in the background. Short server sweeps have Arno dodge Abstergo detection by portal, passing through Belle Époque and WWII Paris."
+  },
+  "expansions": [
+    { "title": "Dead Kings", "story": true, "why": "Story DLC: Arno hunts tomb raiders in Saint-Denis and decides to stay in France." }
+  ],
+  "threads": [
+    {
+      "idea": "The Sword of Eden hidden by de Molay's advisor in 1307 is the weapon Germain wields in 1794 and that later sits in Templar hands.",
+      "titles": ["Sword of Eden 1", "Jacques de Molay's advisor", "François-Thomas Germain"]
+    },
+    {
+      "idea": "Bishop's present-day Initiates fight the Phoenix Project in Unity, the same project the Instruments of the First Will hijack in 2018.",
+      "titles": ["Phoenix Project", "Bishop"]
+    },
+    {
+      "idea": "Sage remains are the Phoenix Project's target, and Germain's Sage status makes him the Sage Unity's Templars chase.",
+      "titles": ["Sage", "Phoenix Project", "François-Thomas Germain"]
+    },
+    {
+      "idea": "Shaun Hastings leads Bishop's team against Templars and the Shroud of Eden the Phoenix Project needs, running on past Unity's present day.",
+      "titles": ["Shaun Hastings", "Bishop"]
+    },
+    {
+      "idea": "The Saint-Denis Piece of Eden from Dead Kings is sent to Egypt to keep it away from Napoleon.",
+      "titles": ["Head of Saint Denis", "Napoleon Bonaparte"]
+    }
+  ]
+}

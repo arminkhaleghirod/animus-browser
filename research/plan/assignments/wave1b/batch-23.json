@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 23,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "alexios",
+      "title": "Alexios",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/al/alexios.wiki",
+      "source_chars": 19712,
+      "wikipedia": "research/cache/wikipedia/text/al/alexios-and-kassandra.wiki",
+      "output": "data/entities/character/alexios.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "protagonist",
+          "note": "Alternate playable lead; brainwashed as Cult agent Deimos"
+        }
+      ]
+    }
+  ]
+}

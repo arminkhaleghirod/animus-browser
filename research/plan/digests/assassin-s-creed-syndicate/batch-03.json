@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-syndicate",
+  "title": "Assassin's Creed: Syndicate",
+  "batch": 3,
+  "of": 15,
+  "group": "chain 1 of 10",
+  "output": "research/digests/assassin-s-creed-syndicate/03.md",
+  "pages": [
+    {
+      "title": "Driving Mrs. Disraeli",
+      "slug": "driving-mrs-disraeli",
+      "path": "research/cache/acwiki/text/dr/driving-mrs-disraeli.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 10117
+    },
+    {
+      "title": "Change of Plans",
+      "slug": "change-of-plans",
+      "path": "research/cache/acwiki/text/ch/change-of-plans.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 8669
+    },
+    {
+      "title": "Unbreaking the Bank",
+      "slug": "unbreaking-the-bank",
+      "path": "research/cache/acwiki/text/un/unbreaking-the-bank.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 7520
+    },
+    {
+      "title": "Motion to Impeach",
+      "slug": "motion-to-impeach",
+      "path": "research/cache/acwiki/text/mo/motion-to-impeach.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 6690
+    },
+    {
+      "title": "Strange Bedfellows",
+      "slug": "strange-bedfellows",
+      "path": "research/cache/acwiki/text/st/strange-bedfellows.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 7134
+    },
+    {
+      "title": "Triple Theft",
+      "slug": "triple-theft",
+      "path": "research/cache/acwiki/text/tr/triple-theft.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 9106
+    },
+    {
+      "title": "Fun and Games",
+      "slug": "fun-and-games",
+      "path": "research/cache/acwiki/text/fu/fun-and-games.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 4449
+    }
+  ]
+}

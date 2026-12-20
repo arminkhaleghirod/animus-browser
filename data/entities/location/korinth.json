@@ -1,0 +1,125 @@
+{
+  "id": "korinth",
+  "type": "location",
+  "wiki_title": "Korinth",
+  "name": "Korinth",
+  "aliases": [],
+  "tagline": "Greek trading city on the isthmus of the Peloponnese, famous for its pottery and its hetairai",
+  "summary": "Korinth is a city in Greece and the capital of the Korinthia regional unit in the Peloponnese. By the 5th century BCE it had more than 90,000 inhabitants and prospered from two ports. It is a setting of *Assassin's Creed: Odyssey* and of the *Assassin's Creed: Rebellion* story *For Democracy!*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -431,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Korinthia",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A city on two seas",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "Korinth was a coastal *polis* that controlled the [[Isthmus of Poseidon]] and the [[Diolkos]] across it, through the [[Port of Lechaion]] on the [[Gulf of Korinth]] and the [[Port of Kechries]] on the [[Aegean Sea]]. Trade passed through both harbors. The [[Akrokorinth]] rose above the town, and the [[Fountain of Peirene]] stood at the center, near the [[Agora, Korinth|agora]]. The city also had a [[porneion]] and a [[Dromos, Korinth|dromos]].\n\nIts [[Pottery Workshop|pottery industry]] was famous, supplied by clay pits across Korinthia. The *hetairai* who worked in the porneion and in the [[Temple of Aphrodite, Korinth|Temple of Aphrodite]] on the Akrokorinth brought in notable wealth."
+    },
+    {
+      "heading": "Myth and ancient history",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "In myth, [[Helios]] and [[Poseidon]] both claimed the city. Helios received the Akrokorinth and Poseidon the Isthmus, where the Korinthians built him a [[Temple of Poseidon, Isthmia|temple]]. After the voyage of the [[Argonauts]], [[Jason]] dedicated the ship [[Argo]] to Poseidon. Later the city was the setting of his quarrel with his first wife [[Medea]] and his second wife [[Glauke]]: Medea poisoned her rival and then killed her own sons, [[Mermeros and Pheres]]. [[Bellerophon]], son of King [[Glaukos]], was said to have tamed the winged horse [[Pegasos]] at the [[Spring of Peirene]] on the Akrokorinth.\n\nBy the 5th century BCE the population exceeded 90,000. The Romans burned the city to the ground in 146 BCE and built a new one on the ruins in 44 BCE, making it the provincial capital of Greece."
+    },
+    {
+      "heading": "The Monger and the Peloponnesian War",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Some time before the [[Peloponnesian War]], a thug lord known only as [[The Monger]] set out to take over the city. He used threats to make people serve him, and he tortured and killed anyone who would not. Once the war began he targeted the hetairai, whose fame brought money into the city. ||The Spartan *misthios* [[Kassandra]] and the Spartan general [[Brasidas]] stopped the attempt, and the Monger was killed.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -900,
+      "circa": true,
+      "label": "c. 900 BCE",
+      "text": "Ancient Korinth, as an independent state, dates from about this year until the Roman destruction of 146 BCE.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Kassandra describes the city in the Peloponnesian War as a place of pots and prostitutes.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Kassandra"
+      ]
+    },
+    {
+      "year": -146,
+      "label": "146 BCE",
+      "text": "The Romans burn Korinth to the ground.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "refs": [
+        "Roman Republic"
+      ]
+    },
+    {
+      "year": -44,
+      "label": "44 BCE",
+      "text": "The Romans build a new city on the ruins and make it the provincial capital of Greece.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Korinthia",
+      "kind": "part-of",
+      "label": "regional unit",
+      "note": "Korinth is its capital."
+    },
+    {
+      "to": "Peloponnese",
+      "kind": "located-in",
+      "label": "peninsula"
+    },
+    {
+      "to": "Greece",
+      "kind": "part-of",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "A trade city where Kassandra and Brasidas deal with the Monger."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "setting",
+      "note": "Appears in the story For Democracy!."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Korinth",
+      "url": "https://assassinscreed.fandom.com/wiki/Korinth",
+      "site": "acwiki"
+    }
+  ]
+}

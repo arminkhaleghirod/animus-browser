@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-b",
+  "batch": 89,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "giza",
+      "title": "Giza",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gi/giza.wiki",
+      "source_chars": 4028,
+      "wikipedia": null,
+      "output": "data/entities/location/giza.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Bent Pyramid and Great Pyramid; Rudjek's death."
+        }
+      ]
+    },
+    {
+      "id": "river-valley",
+      "title": "River Valley",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ri/river-valley.wiki",
+      "source_chars": 3674,
+      "wikipedia": null,
+      "output": "data/entities/location/river-valley.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Hudson River Valley, main land region of the game."
+        }
+      ]
+    },
+    {
+      "id": "viana-castle",
+      "title": "Viana Castle",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/vi/viana-castle.wiki",
+      "source_chars": 3588,
+      "wikipedia": null,
+      "output": "data/entities/location/viana-castle.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Spanish castle where Ezio finally defeats Cesare in 1507."
+        }
+      ]
+    },
+    {
+      "id": "england",
+      "title": "England",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/en/england.wiki",
+      "source_chars": 3566,
+      "wikipedia": null,
+      "output": "data/entities/location/england.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Where Edward sails with Jennifer at the end"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The main theatre: the broken Anglo-Saxon kingdoms Eivor invades."
+        }
+      ]
+    }
+  ]
+}

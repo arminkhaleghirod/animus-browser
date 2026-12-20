@@ -1,0 +1,151 @@
+{
+  "id": "yucatan-peninsula",
+  "type": "location",
+  "wiki_title": "Yucatán Peninsula",
+  "name": "Yucatán Peninsula",
+  "aliases": [],
+  "tagline": "Peninsula of southeast Mexico between the Caribbean Sea and the Gulf of Mexico",
+  "summary": "The Yucatán Peninsula in southeast Mexico separates the Caribbean Sea from the Gulf of Mexico. It holds the Maya cities of Tulum and Chichen Itza, and appears in *Assassin's Creed III: Liberation*, *Black Flag* and *Rogue*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1719,
+    "end": 1772,
+    "label": "Eighteenth century"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Mexico",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Maya cities and the Prophecy Disk",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "The ancient [[Maya]] city of [[Tulum]] stands on the peninsula's east coast. It was the headquarters of the [[Caribbean Assassins]] until 1722, when they moved to [[Great Inagua]] in [[the Bahamas]].\n\nThe pirate [[Edward Kenway]] came to the peninsula in 1719. After a short meeting with [[Bartholomew Roberts]], he found that the [[Templars|Templar]] [[Benjamin Hornigold]] had been following him. Edward crippled Hornigold's ship, slipped past its crew and ||@Assassin's Creed IV: Black Flag: killed Hornigold in [[Santanillas]]||.\n\nIn 1751 the Templar [[Rafael Joaquín de Ferrer]] found two [[Isu|First Civilization]] [[Chichen Itza Temples|temples]] beneath [[Chichen Itza]]. The Templars afterwards opened a worksite and excavated the ruins in search of a [[Prophecy Disk]]. The Assassin [[Aveline de Grandpré]] went to Chichen Itza in 1769 and again in 1772, and between the two visits recovered both halves of the disk."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1719,
+      "label": "1719",
+      "text": "Edward Kenway travels to the peninsula, meets Bartholomew Roberts and is followed by Benjamin Hornigold.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "Benjamin Hornigold"
+      ]
+    },
+    {
+      "year": 1722,
+      "label": "1722",
+      "text": "The Caribbean Assassins leave Tulum for Great Inagua.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Caribbean Assassins",
+        "Great Inagua"
+      ]
+    },
+    {
+      "year": 1751,
+      "label": "1751",
+      "text": "Rafael Joaquín de Ferrer discovers two First Civilization temples under Chichen Itza, and the Templars begin a worksite.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Rafael Joaquín de Ferrer",
+        "Chichen Itza"
+      ]
+    },
+    {
+      "year": 1769,
+      "label": "1769",
+      "text": "Aveline de Grandpré visits Chichen Itza and recovers part of the Prophecy Disk.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Aveline de Grandpré",
+        "Prophecy Disk"
+      ]
+    },
+    {
+      "year": 1772,
+      "label": "1772",
+      "text": "Aveline returns to Chichen Itza, and the two halves of the Prophecy Disk are recovered across her visits.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Aveline de Grandpré",
+        "Prophecy Disk"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Mexico",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Caribbean Sea",
+      "kind": "located-in",
+      "label": "adjoining sea"
+    },
+    {
+      "to": "Tulum",
+      "kind": "located-in",
+      "label": "east-coast Maya city"
+    },
+    {
+      "to": "Chichen Itza",
+      "kind": "located-in",
+      "label": "Maya city"
+    },
+    {
+      "to": "Caribbean Assassins",
+      "kind": "based-in",
+      "label": "headquartered at Tulum until 1722"
+    },
+    {
+      "to": "Templars",
+      "kind": "based-in",
+      "label": "worksite at Chichen Itza"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "setting",
+      "note": "Aveline recovers the two halves of the Prophecy Disk at Chichen Itza."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting",
+      "note": "Edward Kenway travels to the peninsula in 1719; Tulum is the Assassins' headquarters."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Ferrer finds the temples under Chichen Itza."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Yucatán Peninsula",
+      "url": "https://assassinscreed.fandom.com/wiki/Yucat%C3%A1n_Peninsula",
+      "site": "acwiki"
+    }
+  ]
+}

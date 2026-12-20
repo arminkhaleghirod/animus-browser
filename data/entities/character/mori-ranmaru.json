@@ -1,0 +1,227 @@
+{
+  "id": "mori-ranmaru",
+  "type": "character",
+  "wiki_title": "Mori Ranmaru",
+  "name": "Mori Ranmaru",
+  "aliases": [],
+  "tagline": "Young samurai of the Mori clan, retainer and lover of Oda Nobunaga",
+  "summary": "Mori Ranmaru (森 蘭丸) was a teenage retainer of the warlord Oda Nobunaga and his lover. In *Assassin's Creed Shadows* he receives the Jesuit visitors at Honnō-ji and guides Yasuke through Azuchi Castle.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1565,
+    "end": 1582,
+    "label": "Sengoku period Japan"
+  },
+  "facts": {
+    "born": {
+      "year": 1565,
+      "label": "1565",
+      "place": "Japan"
+    },
+    "died": {
+      "year": 1582,
+      "month": 6,
+      "label": "June 1582",
+      "place": "Azuchi Castle",
+      "cause": "seppuku"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Japanese",
+    "occupations": [
+      "retainer",
+      "samurai"
+    ],
+    "affiliations": [
+      {
+        "group": "Oda clan",
+        "role": "retainer of Oda Nobunaga"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Shadows"
+  },
+  "sections": [
+    {
+      "heading": "Nobunaga's retainer",
+      "body": "Ranmaru was born in Japan in 1565 and belonged to the Mori clan. He served [[Oda Nobunaga]] as a retainer and was his lover.\n\nOn 8 March 1581 he stood beside Nobunaga at [[Honnō-ji]] in [[Kyoto]] when the *daimyō* received a [[Jesuits|Jesuit]] delegation of [[Alessandro Valignano]] and [[Luís Fróis]]. They had come with their sword-bearer Diogo, later known as [[Yasuke]], to ask for free movement for the priests in Japan. Nobunaga took an interest in Diogo and asked to speak with him in private, and Ranmaru walked Valignano and Fróis outside. When they were brought back, Nobunaga agreed to the request on one condition: Diogo had to enter his service.\n\nAbout six months later Ranmaru met Yasuke at [[Azuchi Castle]], where Yasuke had come to see Nobunaga. He led Yasuke through Nobunaga's collection of weapons, artifacts and paintings, explained where some of the pieces came from, and left him at the room where Nobunaga was bathing.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "heading": "June 1582",
+      "body": "||@Assassin's Creed: Shadows: On 21 June 1582 Ranmaru was with Yasuke and Nobunaga when [[Akechi Mitsuhide]] betrayed the *daimyō* and surrounded Honnō-ji with his army. Nobunaga ordered him to take the women and Fróis away to safety. Ranmaru refused at first, then obeyed.||\n\n||@Assassin's Creed: Shadows: Once everyone was safe he went back to Honnō-ji and found it burned to the ground. Grieving and full of guilt, he returned to Azuchi Castle and killed himself by *[[seppuku]]*. His body was cremated, and his remains were kept in an urn in the castle's *tenshu*. [[Niwa Nagahide]] later took Yasuke to see it.||\n\n||@Echoes of History: The podcast gives the legend differently. After Nobunaga took his own life, Ranmaru cut off his lover's head, then killed himself too, and Yasuke took off Ranmaru's head in turn.||",
+      "media": [
+        "Assassin's Creed: Shadows",
+        "Echoes of History"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1565,
+      "label": "1565",
+      "text": "Born in Japan.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Japan"
+    },
+    {
+      "year": 1581,
+      "month": 3,
+      "day": 8,
+      "label": "8 March 1581",
+      "text": "Beside Nobunaga at Honnō-ji when the Jesuit delegation of Valignano and Fróis arrives with Diogo. He escorts the two priests outside while Nobunaga speaks with Diogo, then brings them back.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Honnō-ji",
+      "refs": [
+        "Oda Nobunaga",
+        "Alessandro Valignano",
+        "Luís Fróis",
+        "Yasuke"
+      ]
+    },
+    {
+      "year": 1581,
+      "month": 9,
+      "circa": true,
+      "label": "c. September 1581",
+      "text": "Greets Yasuke at Azuchi Castle and takes him through Nobunaga's collection to the room where the daimyō is bathing.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Azuchi Castle",
+      "refs": [
+        "Yasuke",
+        "Oda Nobunaga"
+      ]
+    },
+    {
+      "year": 1582,
+      "month": 6,
+      "day": 21,
+      "label": "21 June 1582",
+      "text": "At Honnō-ji with Nobunaga and Yasuke when Akechi Mitsuhide surrounds the temple. Nobunaga sends him to lead the women and Luís Fróis to safety.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Honnō-ji",
+      "refs": [
+        "Akechi Mitsuhide",
+        "Honnō-ji incident",
+        "Luís Fróis"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "year": 1582,
+      "month": 6,
+      "label": "June 1582",
+      "text": "Dies by seppuku at Azuchi Castle after returning from the burned ruins of Honnō-ji.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Azuchi Castle",
+      "refs": [
+        "Niwa Nagahide"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Oda Nobunaga",
+      "kind": "served",
+      "label": "lord",
+      "note": "He was Nobunaga's retainer."
+    },
+    {
+      "to": "Oda Nobunaga",
+      "kind": "partner-of",
+      "label": "lover"
+    },
+    {
+      "to": "Yasuke",
+      "kind": "ally-of",
+      "label": "fellow retainer",
+      "note": "He guided Yasuke around Azuchi Castle and was with him at Honnō-ji.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Alessandro Valignano",
+      "kind": "ally-of",
+      "label": "Jesuit visitor",
+      "note": "He escorted Valignano out of Honnō-ji in 1581.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Luís Fróis",
+      "kind": "ally-of",
+      "label": "Jesuit visitor",
+      "note": "He escorted Fróis out of Honnō-ji in 1581 and led him to safety in 1582."
+    },
+    {
+      "to": "Akechi Mitsuhide",
+      "kind": "enemy-of",
+      "label": "Nobunaga's betrayer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Oda clan",
+      "kind": "member-of",
+      "label": "retainers"
+    },
+    {
+      "to": "Honnō-ji incident",
+      "kind": "participated-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Azuchi Castle",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "supporting",
+      "note": "First appearance."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "Briefly introduced in the podcast promoting the game."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Mori Ranmaru was a real person. He was first introduced in the Shadows episode of the Echoes of History podcast, released to promote the game.",
+      "kind": "development"
+    },
+    {
+      "text": "||@Echoes of History: According to legend, after Nobunaga's seppuku he removed his lover's head, killed himself, and was then beheaded by Yasuke. The game has him lead others to safety first and die later at Azuchi Castle.||",
+      "kind": "history",
+      "certainty": "disputed"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mori Ranmaru",
+      "url": "https://assassinscreed.fandom.com/wiki/Mori_Ranmaru",
+      "site": "acwiki"
+    }
+  ]
+}

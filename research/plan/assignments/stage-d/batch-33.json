@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 33,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-ii-discovery",
+      "title": "Assassin's Creed II: Discovery",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-ii-discovery.wiki",
+      "source_chars": 17058,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-ii-discovery.json",
+      "appears_in": []
+    }
+  ]
+}

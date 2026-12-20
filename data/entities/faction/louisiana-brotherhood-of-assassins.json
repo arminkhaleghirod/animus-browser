@@ -1,0 +1,411 @@
+{
+  "id": "louisiana-brotherhood-of-assassins",
+  "type": "faction",
+  "wiki_title": "Louisiana Brotherhood of Assassins",
+  "name": "Louisiana Brotherhood of Assassins",
+  "aliases": [
+    "Assassin Brotherhood of New Orleans"
+  ],
+  "tagline": "Small Assassin cell founded in French Louisiana in 1759, home order of Aveline de Grandpré",
+  "summary": "The Louisiana Brotherhood of Assassins was the Assassin guild of French and then Spanish Louisiana. Agaté, a survivor of the Saint-Domingue Brotherhood, founded it in 1759 with two apprentices, Aveline de Grandpré and Gérald Blanc. It fought the Templars of New Orleans and the slave trade that fed them, and sought the pieces of an Isu artifact, the Prophecy Disk.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1759,
+    "end": 1865,
+    "label": "Colonial Louisiana to the Civil War"
+  },
+  "facts": {
+    "kind": "brotherhood",
+    "founded": {
+      "year": 1759,
+      "label": "1759"
+    },
+    "headquarters": "De Grandpré warehouse",
+    "parent": "Assassins",
+    "leaders": [
+      {
+        "who": "Agaté",
+        "from": 1759
+      }
+    ],
+    "creed": "Free the slaves, defeat the Templars and impose justice in Louisiana."
+  },
+  "sections": [
+    {
+      "heading": "Agaté comes to New Orleans",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "In 1758 the [[Saint-Domingue Brotherhood of Assassins]] nearly collapsed. ||@Assassin's Creed III: Liberation: Its Mentor, [[François Mackandal]], had been executed.|| ||@Assassin's Creed: Rogue: The Templar [[Madeleine de L'Isle]] had secretly arranged the execution.|| One of Mackandal's apprentices, [[Agaté]], left Saint-Domingue in pursuit of his former lover [[Jeanne]], who had stolen the [[Heart of the Brotherhood]] from the Assassins. She was living in [[New Orleans]] with the French merchant [[Philippe de Grandpré]], who had bought her years earlier and made her his placée bride. Philippe had also married Madeleine, to ease his company's debts. Soon after Agaté arrived he found that Jeanne had fled the city.\n\nAgaté learned that Jeanne had a daughter with Philippe, [[Aveline de Grandpré]], and stayed to watch over her. In 1759 he stepped in when she got into trouble for trying to free a slave. Impressed, he trained her for a few months and inducted her. The same year he recruited her childhood friend [[Gérald Blanc]] as a spy and information officer, which founded the Brotherhood with Agaté as Mentor. The [[Templars]] of New Orleans soon learned he was in the city, and he withdrew to the [[Louisiana Bayou]]. From there he directed the two apprentices, who built a network of informants in the city."
+    },
+    {
+      "heading": "Slaves, governors and a false Mackandal",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "In 1765 slaves began to vanish in New Orleans. Aveline traced the disappearances to the Templar [[Rafael Joaquín de Ferrer]] and to Governor [[Jean-Jacques Blaise d'Abbadie]], who sent slaves to a Templar called the Company Man. In return the Order was to use its influence to keep Louisiana French, despite the 1763 Treaty of Paris, which gave the colony to [[Spain]]. ||Aveline killed d'Abbadie, which broke Templar control of the city for a time, and then hid in the bayou until the stir died down.||\n\nIn 1766 Agaté heard that a man calling himself Mackandal was taking over the bayou's smuggling trade, and sent Aveline to find him. With the smugglers [[Élise Lafleur]] and [[Toussaint Roussillon]] she reached a ceremony on the Eve of Saint John. ||The false Mackandal was [[Baptiste]], a former Assassin and Agaté's brother-in-arms. He ran a voodoo cult, planned to poison the nobles of New Orleans to avenge the slaves of Saint-Domingue, and worked with de Ferrer to track Agaté. Aveline killed him, and with his last words he hinted that Agaté was hiding things about her mother.||"
+    },
+    {
+      "heading": "The Louisiana Rebellion and the Prophecy Disk",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "By 1768 the Templar [[Antonio de Ulloa]] was Spanish Governor, and his trade restrictions favoured the Templars. The French Creoles rose against him in the [[Louisiana Rebellion]]. Aveline and Gérald used the unrest to force Ulloa out of his fort at [[La Balize]]. Agaté then came to the city and ordered Ulloa killed. ||Aveline disobeyed. Ulloa told her the missing slaves were at a work camp in [[Chichen Itza]], gave her a lens for reading coded Templar papers, and resigned.|| Agaté, furious, forbade her to go to [[Mexico]]. She went anyway, disguised as a slave, and left her weapons with Gérald.\n\nIn 1769 she found the camp, where the slaves lived and worked freely under Templar protection while de Ferrer brutalized any who stepped out of line. A map in her mother's diary led her to an Isu temple and to the first piece of the [[Prophecy Disk]], a [[Piece of Eden]]. ||She killed de Ferrer in the temple as it collapsed. Jeanne, whom she met outside, rejected her on learning she was an Assassin.|| Back in Louisiana in 1771 she dealt with the Templar [[Diego Vázquez]], whose rogue Spanish soldiers were pushing into the bayou. Agaté was already planning against them, and Aveline helped by poisoning the soldiers into thinking a voodoo curse lay on them. When she showed Agaté the disk piece he told her to hide it, saying it would doom them. In 1772 she returned to Chichen Itza, found the second piece with Jeanne and went home."
+    },
+    {
+      "heading": "The Company Man",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation",
+      "body": "In 1776 Aveline resumed the hunt for the Company Man. Believing it was Vázquez, she killed him at a soiree in New Orleans, and was wrong. Her father Philippe had died of an illness, leaving his business to Gérald and his mansion to Madeleine. In 1777 Gérald learned that a Loyalist officer named Davidson served the Company Man. In New York Aveline and the Colonial Assassin [[Ratonhnhaké:ton]] entered his fort, and she found Davidson was [[George Davidson|George]], a slave she had helped escape Louisiana the year before. She mortally wounded him as he fled, and he named the Company Man as Madeleine.\n\nMadeleine admitted she had known Aveline was an Assassin and had been grooming her for the Templars. She asked Aveline to kill her Mentor as a last test before the [[Initiation into the Templar Order|induction]]. Aveline told Agaté the truth at his hideout, and he attacked her, believing she had betrayed the Brotherhood. She beat him in a fight but would not kill him. Agaté jumped from the top of his hideout, thinking the humiliation worse than death.\n\nIn the [[Saint Louis Cathedral]] Aveline gave Madeleine his necklace and the two halves of the disk. The assembled [[Louisiana Rite of the Templar Order|Louisiana Rite]] welcomed her. Madeleine could not activate the disk without the Heart of the Brotherhood. Aveline killed the guards and mortally wounded Madeleine, wiping out the Louisiana Rite, then set the Heart, which she wore as a necklace, into the disk. The disk played a recording of the election of [[Eve]] as leader of the human rebellion in the [[Human-Isu War]], and Gérald walked in and watched it with her."
+    },
+    {
+      "heading": "Later years",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed (film)"
+      ],
+      "body": "Aveline kept working in Louisiana and helped Ratonhnhaké:ton rebuild the Colonial Brotherhood. In 1784 he asked her to recruit the escaped slave [[Patience Gibbs]], whom he had traced to [[Newport]]. In Newport the Templar [[Edmund Judge]] had captured Patience for her charm, a Piece of Eden. ||@Assassin's Creed IV: Black Flag: Aveline killed Judge, Patience recovered the charm and the two went to the [[Davenport Homestead]].|| In the film, [[Hubert Marchand]] is a member of the Louisiana Brotherhood in the late 18th century, and Abstergo Madrid shows several Louisianan Assassin ancestors of [[Callum Lynch]] who fought in the [[American Civil War]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1758,
+      "label": "1758",
+      "text": "The Saint-Domingue Brotherhood nearly collapses after the execution of its Mentor, François Mackandal. His apprentice Agaté leaves for New Orleans.",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Saint-Domingue",
+      "refs": [
+        "François Mackandal",
+        "Agaté"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1759,
+      "label": "1759",
+      "text": "Agaté inducts Aveline de Grandpré and recruits Gérald Blanc, founding the Louisiana Brotherhood.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Agaté",
+        "Aveline de Grandpré",
+        "Gérald Blanc"
+      ]
+    },
+    {
+      "year": 1765,
+      "label": "1765",
+      "text": "Aveline traces the vanishing slaves to Rafael Joaquín de Ferrer and Governor d'Abbadie.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Rafael Joaquín de Ferrer",
+        "Jean-Jacques Blaise d'Abbadie"
+      ]
+    },
+    {
+      "year": 1765,
+      "label": "1765",
+      "text": "Aveline kills Governor d'Abbadie.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Jean-Jacques Blaise d'Abbadie"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1766,
+      "label": "1766",
+      "text": "On the Eve of Saint John, Aveline unmasks the false Mackandal as Baptiste and kills him.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Louisiana Bayou",
+      "refs": [
+        "Baptiste"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "The Louisiana Rebellion drives Governor Antonio de Ulloa from New Orleans.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Louisiana Rebellion",
+        "Antonio de Ulloa"
+      ]
+    },
+    {
+      "year": 1769,
+      "label": "1769",
+      "text": "Aveline reaches the Templar excavation at Chichen Itza and finds the first piece of the Prophecy Disk.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Chichen Itza",
+      "refs": [
+        "Prophecy Disk"
+      ]
+    },
+    {
+      "year": 1772,
+      "label": "1772",
+      "text": "Aveline and Jeanne recover the second piece of the Prophecy Disk.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Chichen Itza",
+      "refs": [
+        "Prophecy Disk",
+        "Jeanne"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Aveline learns in New York that Madeleine is the Company Man.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New York",
+      "refs": [
+        "Ratonhnhaké:ton",
+        "George Davidson"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Agaté dies after his fight with Aveline, and she destroys the Louisiana Templars in the Saint Louis Cathedral.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Agaté",
+        "Saint Louis Cathedral"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1784,
+      "label": "1784",
+      "text": "Ratonhnhaké:ton asks Aveline to recruit Patience Gibbs in Newport.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Newport",
+      "refs": [
+        "Patience Gibbs",
+        "Ratonhnhaké:ton"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassins",
+      "kind": "part-of",
+      "label": "parent order"
+    },
+    {
+      "to": "Saint-Domingue Brotherhood of Assassins",
+      "kind": "successor-of",
+      "label": "earlier Assassin guild",
+      "note": "Its founder was a survivor of the Saint-Domingue Brotherhood's collapse.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Agaté",
+      "kind": "commanded-by",
+      "label": "founder and Mentor"
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "served-by",
+      "label": "apprentice"
+    },
+    {
+      "to": "Gérald Blanc",
+      "kind": "served-by",
+      "label": "spy and information officer"
+    },
+    {
+      "to": "Hubert Marchand",
+      "kind": "served-by",
+      "label": "member in the late 18th century",
+      "note": "Shown in the film."
+    },
+    {
+      "to": "Carlos Dominguez",
+      "kind": "ally-of",
+      "label": "ally"
+    },
+    {
+      "to": "Houngan (San Danje)",
+      "kind": "ally-of",
+      "label": "ally"
+    },
+    {
+      "to": "Élise Lafleur",
+      "kind": "ally-of",
+      "label": "bayou smuggler"
+    },
+    {
+      "to": "Toussaint Roussillon",
+      "kind": "ally-of",
+      "label": "bayou smuggler"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "ally-of",
+      "label": "Colonial Assassin"
+    },
+    {
+      "to": "American Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Colonial Brotherhood",
+      "note": "Aveline helped Ratonhnhaké:ton rebuild it."
+    },
+    {
+      "to": "Patience Gibbs",
+      "kind": "ally-of",
+      "label": "recruit for the Colonial Brotherhood"
+    },
+    {
+      "to": "Louisiana",
+      "kind": "based-in",
+      "label": "home territory"
+    },
+    {
+      "to": "New Orleans",
+      "kind": "based-in",
+      "label": "city of operations"
+    },
+    {
+      "to": "Louisiana Bayou",
+      "kind": "based-in",
+      "label": "Agaté's refuge"
+    },
+    {
+      "to": "Louisiana Rebellion",
+      "kind": "participated-in",
+      "label": "1768 uprising"
+    },
+    {
+      "to": "Louisiana Rite of the Templar Order",
+      "kind": "enemy-of",
+      "label": "local Templars",
+      "note": "Aveline wiped out the rite in 1777.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Madeleine de L'Isle",
+      "kind": "enemy-of",
+      "label": "leader of the Louisiana Templars",
+      "note": "The Company Man, killed by Aveline.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Baptiste",
+      "kind": "enemy-of",
+      "label": "the false Mackandal",
+      "note": "A former Assassin who ran a voodoo cult; Aveline killed him.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Rafael Joaquín de Ferrer",
+      "kind": "enemy-of",
+      "label": "Templar overseer at Chichen Itza"
+    },
+    {
+      "to": "Jean-Jacques Blaise d'Abbadie",
+      "kind": "enemy-of",
+      "label": "Templar-aligned governor"
+    },
+    {
+      "to": "Antonio de Ulloa",
+      "kind": "enemy-of",
+      "label": "Spanish governor"
+    },
+    {
+      "to": "Diego Vázquez",
+      "kind": "enemy-of",
+      "label": "Templar commander"
+    },
+    {
+      "to": "Edmund Judge",
+      "kind": "enemy-of",
+      "label": "Templar in Newport"
+    },
+    {
+      "to": "George Davidson",
+      "kind": "enemy-of",
+      "label": "Loyalist officer in New York"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "protagonist",
+      "note": "Aveline and Agaté lead the Brotherhood against the Louisiana Templars."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major",
+      "note": "In the Aveline DLC she recruits Patience Gibbs in Newport."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed (film)",
+      "role": "mentioned",
+      "note": "Hubert Marchand and Callum Lynch's Louisianan ancestors."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Louisiana Brotherhood of Assassins",
+      "url": "https://assassinscreed.fandom.com/wiki/Louisiana_Brotherhood_of_Assassins",
+      "site": "acwiki"
+    }
+  ]
+}

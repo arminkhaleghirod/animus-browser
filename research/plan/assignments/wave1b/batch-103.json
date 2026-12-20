@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 103,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "djinn",
+      "title": "Djinn",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/dj/djinn.wiki",
+      "source_chars": 4080,
+      "wikipedia": null,
+      "output": "data/entities/concept/djinn.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Basim's recurring visions, revealed as Loki's repressed memories."
+        }
+      ]
+    },
+    {
+      "id": "codex-pater-intellectus",
+      "title": "Codex Pater Intellectus",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/co/codex-pater-intellectus.wiki",
+      "source_chars": 3918,
+      "wikipedia": null,
+      "output": "data/entities/concept/codex-pater-intellectus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Jacques de Molay's codex, hidden with the Sword in 1307."
+        }
+      ]
+    },
+    {
+      "id": "maya",
+      "title": "Maya",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/maya.wiki",
+      "source_chars": 3720,
+      "wikipedia": null,
+      "output": "data/entities/concept/maya.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Mayan ruins and Tulum's ancient Assassin roots"
+        }
+      ]
+    },
+    {
+      "id": "project-anthropos",
+      "title": "Project Anthropos",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pr/project-anthropos.wiki",
+      "source_chars": 3375,
+      "wikipedia": null,
+      "output": "data/entities/concept/project-anthropos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Abstergo plan to recreate an Isu from the Shroud"
+        }
+      ]
+    }
+  ]
+}

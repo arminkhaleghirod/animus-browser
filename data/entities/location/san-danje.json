@@ -1,0 +1,111 @@
+{
+  "id": "san-danje",
+  "type": "location",
+  "wiki_title": "San Danje",
+  "name": "San Danje",
+  "aliases": [],
+  "tagline": "Settlement of escaped slaves in the northeast of the Louisiana Bayou",
+  "summary": "San Danje was a small settlement of escaped slaves in the northeastern Louisiana Bayou in the 18th century. A houngan watched over it, and smugglers used it as a staging point. Aveline de Grandpré visits it in *Assassin's Creed III: Liberation*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1766,
+    "end": 1776,
+    "label": "Colonial Louisiana"
+  },
+  "facts": {
+    "kind": "hideout",
+    "parent": "Louisiana Bayou",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "A refuge in the swamp",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "San Danje lay in the northeast of the [[Louisiana Bayou]]. Most of its residents stayed only for a time on their way elsewhere, though some lived there permanently. The [[Houngan (San Danje)|houngan]] acted as a guardian of the settlement. It had a [[Tailors|tailor shop]], a [[Weapon shops|weapon shop]] and a [[Dressing chambers|dressing chamber]]. [[Élise Lafleur]] described it to [[Aveline de Grandpré]] in 1766 as a cramped, miserable shanty town.\n\nIn 1766 some of the residents joined a growing [[Baptiste's followers|cult]] in the swamp. The houngan distrusted its leader, [[Baptiste]], and thought him a dark influence on the settlement. On Saint John's Eve, Aveline, an [[Assassins|Assassin]], came to the village with Élise, a smuggler. The houngan agreed to help them remove the cult from the bayou and divined where Baptiste would hold his voodoo ceremony.\n\nPeople kept vanishing from San Danje after that. In 1768 Aveline came back to ask the houngan about it. He said that so many rested in the village before moving on that it was hard to tell where or why a man had gone, and he sent her to Élise, who was in town and often hired men from San Danje to work for her.\n\nIn 1776 the governor of [[Louisiana]], [[Luis de Unzaga]], sent supplies for the [[Patriots]] of the [[American Revolutionary War]] that passed through San Danje. Smugglers then carried them to the rebels at the edge of the swamp."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1766,
+      "label": "Saint John's Eve, 1766",
+      "text": "Aveline de Grandpré and Élise Lafleur visit San Danje, and the houngan agrees to help them remove Baptiste's cult from the bayou by divining where its leader will hold his voodoo ceremony.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "San Danje",
+      "refs": [
+        "Aveline de Grandpré",
+        "Élise Lafleur",
+        "Baptiste's followers"
+      ]
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "Aveline returns to ask the houngan about new disappearances, and he sends her to Élise Lafleur, who hires men from the village.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "San Danje",
+      "refs": [
+        "Aveline de Grandpré",
+        "Élise Lafleur"
+      ]
+    },
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "Supplies for the Patriots, sent by Governor Luis de Unzaga of Louisiana, pass through San Danje and are delivered by smugglers to the rebels at the edge of the swamp.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "San Danje",
+      "refs": [
+        "Luis de Unzaga",
+        "Patriots",
+        "American Revolutionary War"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Louisiana Bayou",
+      "kind": "located-in",
+      "label": "region",
+      "note": "The village was in the northeast of the bayou."
+    },
+    {
+      "to": "Houngan (San Danje)",
+      "kind": "based-in",
+      "label": "houngan",
+      "note": "The houngan guarded the settlement."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "setting",
+      "note": "Aveline consults the houngan about Baptiste's cult in 1766 and about the disappearances in 1768."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The name is phonetically identical to the French \"sans danger\", meaning safe or without danger, which fits the village's status as a haven for refugees.",
+      "kind": "development"
+    },
+    {
+      "text": "San Danje was the only location in the bayou where Aveline could reduce her notoriety.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "San Danje",
+      "url": "https://assassinscreed.fandom.com/wiki/San_Danje",
+      "site": "acwiki"
+    }
+  ]
+}

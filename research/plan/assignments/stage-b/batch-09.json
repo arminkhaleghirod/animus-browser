@@ -1,0 +1,79 @@
+{
+  "assignment": "stage-b",
+  "batch": 9,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "alfred-the-great",
+      "title": "Alfred the Great",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/alfred-the-great.wiki",
+      "source_chars": 35655,
+      "wikipedia": null,
+      "output": "data/entities/character/alfred-the-great.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "antagonist",
+          "note": "King of Wessex who brands the Norse heathens and rules England."
+        }
+      ]
+    },
+    {
+      "id": "napoleon-bonaparte",
+      "title": "Napoleon Bonaparte",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/na/napoleon-bonaparte.wiki",
+      "source_chars": 34157,
+      "wikipedia": null,
+      "output": "data/entities/character/napoleon-bonaparte.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Artillery officer Arno meets at the Tuileries; returns with him in 1808."
+        }
+      ]
+    },
+    {
+      "id": "warren-vidic",
+      "title": "Warren Vidic",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/wa/warren-vidic.wiki",
+      "source_chars": 33618,
+      "wikipedia": null,
+      "output": "data/entities/character/warren-vidic.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "antagonist",
+          "note": "Abstergo executive who runs the Animus Project"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "antagonist",
+          "note": "Abstergo chief hunting Desmond and the Assassins"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Abstergo figure in the present-day cast."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "antagonist",
+          "note": "Abstergo figure running the multiplayer training arc"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "antagonist",
+          "note": "Abstergo head who traps William and seeks the Apple"
+        }
+      ]
+    }
+  ]
+}

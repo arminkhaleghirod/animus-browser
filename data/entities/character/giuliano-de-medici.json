@@ -1,0 +1,201 @@
+{
+  "id": "giuliano-de-medici",
+  "type": "character",
+  "wiki_title": "Giuliano de' Medici",
+  "name": "Giuliano de' Medici",
+  "aliases": [
+    "Giuliano di Piero de' Medici"
+  ],
+  "tagline": "Florentine nobleman, younger brother of Lorenzo de' Medici, known for jousting and looks",
+  "summary": "Giuliano di Piero de' Medici (1453 to 1478) was a Florentine nobleman of the House of Medici and the brother of Lorenzo de' Medici. He lived as a sportsman and a man about town while Lorenzo handled the affairs of the state. He was the father of Giulio de' Medici, later a pope.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1453,
+    "end": 1478,
+    "label": "Renaissance Italy"
+  },
+  "facts": {
+    "born": {
+      "year": 1453,
+      "month": 3,
+      "day": 25,
+      "label": "25 March 1453",
+      "place": "Florence"
+    },
+    "died": {
+      "year": 1478,
+      "month": 4,
+      "day": 26,
+      "label": "26 April 1478",
+      "place": "Florence",
+      "killer": "Francesco de' Pazzi"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Florentine",
+    "occupations": [
+      "nobleman"
+    ],
+    "affiliations": [
+      {
+        "group": "House of Medici"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed II"
+  },
+  "sections": [
+    {
+      "heading": "The playboy brother",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "Giuliano was born in [[Florence]] on 25 March 1453, the younger brother of [[Lorenzo de' Medici]]. Lorenzo played the statesman, while Giuliano gained a name as a playboy, famous for his jousting tournaments and his handsome physique. His mistress was his cousin [[Fioretta Gorini]], and she bore him a son, Giulio."
+    },
+    {
+      "heading": "High Mass at Santa Maria del Fiore",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "On 26 April 1478 Giuliano went to High Mass in Florence with his mistress and with Lorenzo. Before they could enter the [[Basilica di Santa Maria del Fiore|Santa Maria del Fiore]], the [[Pazzi conspiracy|Pazzi conspirators]] attacked them.\n\n||[[Bernardo Baroncelli]] delivered the first blow and slashed Giuliano in the chest. [[Francesco de' Pazzi]] then closed in. Giuliano begged for mercy, but Francesco refused and stabbed him nineteen times in the chest, killing him.||"
+    },
+    {
+      "heading": "Giulio",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "||A month after Giuliano's death his son [[Clement VII|Giulio]] was born.|| Canon law had a loophole that allowed a marriage to be made in private, with the two partners simply agreeing that they were married and telling no one, and on that basis Giulio was regarded as legitimate. Giulio later became a [[cardinal]] and then reigned as [[Papacy|Pope]] Clement VII."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1453,
+      "month": 3,
+      "day": 25,
+      "label": "25 March 1453",
+      "text": "Born in Florence.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence"
+    },
+    {
+      "year": 1478,
+      "month": 4,
+      "day": 26,
+      "label": "26 April 1478",
+      "text": "Attacked by the Pazzi conspirators outside Santa Maria del Fiore while attending High Mass; ||Bernardo Baroncelli wounds him first and Francesco de' Pazzi stabs him to death||.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Basilica di Santa Maria del Fiore",
+      "refs": [
+        "Pazzi conspiracy",
+        "Bernardo Baroncelli",
+        "Francesco de' Pazzi",
+        "Lorenzo de' Medici"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1478,
+      "month": 5,
+      "circa": true,
+      "label": "c. May 1478",
+      "text": "His son Giulio, later Pope Clement VII, is born about a month after his death.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Clement VII"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Lorenzo de' Medici",
+      "kind": "sibling-of",
+      "label": "brother"
+    },
+    {
+      "to": "House of Medici",
+      "kind": "member-of"
+    },
+    {
+      "to": "Clement VII",
+      "kind": "parent-of",
+      "label": "son",
+      "note": "Born a month after Giuliano's death, to Fioretta Gorini."
+    },
+    {
+      "to": "Fioretta Gorini",
+      "kind": "partner-of",
+      "label": "mistress",
+      "note": "She was also his cousin."
+    },
+    {
+      "to": "Florence",
+      "kind": "born-in",
+      "label": "birthplace"
+    },
+    {
+      "to": "Francesco de' Pazzi",
+      "kind": "killed-by",
+      "label": "killer",
+      "note": "He stabbed Giuliano nineteen times in the chest.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Bernardo Baroncelli",
+      "kind": "enemy-of",
+      "label": "attacker",
+      "note": "He delivered the first blow.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Florence",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "Appears in the Pazzi conspiracy mission."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "easter-egg",
+      "text": "||After Ezio saves Lorenzo in the mission, he can loot and pick up Giuliano's dead body.||"
+    },
+    {
+      "kind": "continuity",
+      "text": "The blood on the left side of Giuliano's neck, where ||Baroncelli first stabs him||, disappears when ||Francesco begins stabbing his chest||."
+    },
+    {
+      "kind": "history",
+      "text": "||In history Francesco de' Pazzi also stabbed Giuliano in the skull, a detail the game leaves out.||"
+    },
+    {
+      "kind": "easter-egg",
+      "text": "A portrait of Giuliano by Sandro Botticelli can be seen in art shops in Rome, but cannot be bought."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Giuliano de' Medici",
+      "url": "https://assassinscreed.fandom.com/wiki/Giuliano_de'_Medici",
+      "site": "acwiki"
+    }
+  ]
+}

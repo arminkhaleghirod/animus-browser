@@ -1,0 +1,1666 @@
+{
+  "id": "italian-brotherhood-of-assassins",
+  "type": "faction",
+  "wiki_title": "Italian Brotherhood of Assassins",
+  "name": "Italian Brotherhood of Assassins",
+  "aliases": [
+    "Italian Assassins",
+    "Italian Brotherhood",
+    "Auditore Brotherhood"
+  ],
+  "tagline": "Assassin guild of Italy, from the Polos' Venice to Ezio's Rome",
+  "summary": "The Italian Brotherhood of Assassins was the guild of Assassins in Italy. It grew from the Roman Hidden Ones and was reorganized in the 13th century by the Venetian explorers Niccolò and Maffeo Polo. For two centuries its base was the Auditore villa at Monteriggioni, and in the late 15th century it fought the Borgia family, who led the Templar Order, and tried to keep Isu relics out of their hands.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -46,
+    "end": 2012,
+    "label": "Roman origins to the modern day"
+  },
+  "facts": {
+    "kind": "brotherhood",
+    "founded": {
+      "year": 1269,
+      "label": "1269",
+      "place": "Venice"
+    },
+    "headquarters": "Rome",
+    "parent": "Assassins",
+    "leaders": [
+      {
+        "who": "Mario Auditore",
+        "to": 1500
+      },
+      {
+        "who": "Niccolò Machiavelli",
+        "from": 1500,
+        "to": 1503
+      },
+      {
+        "who": "Ezio Auditore da Firenze",
+        "from": 1503,
+        "to": 1513
+      },
+      {
+        "who": "Lodovico Ariosto",
+        "from": 1513
+      }
+    ],
+    "creed": "Keep Italy and the Isu relics hidden in it out of the hands of the Templar Order."
+  },
+  "sections": [
+    {
+      "heading": "Roman roots and the Polo guild",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed II"
+      ],
+      "body": "The Italian Brotherhood descends from the [[Roman Hidden Ones]], founded in 46 BCE by the senators [[Marcus Junius Brutus]] and [[Gaius Cassius Longinus]] and the Greco-Egyptian [[Amunet]], who killed [[Gaius Julius Caesar]] on 15 March 44 BCE. The Rome bureau outlived the empire.\n\nIts Renaissance form dates from the 13th century. In 1257 the Venetian explorers [[Niccolò Polo]] and [[Maffeo Polo]] stayed at Masyaf as guests of Darim Ibn-La'Ahad, Altaïr's son, and trained as Assassins. The elderly [[Altaïr Ibn-La'Ahad]] told them to found guilds abroad and to guard his Codex, his [[Masyaf Key|keys]] and the books of his library. The [[Mongol Empire|Mongols]] took the Codex soon after the brothers left. They founded the [[Ottoman Brotherhood of Assassins|Constantinople guild]] in 1258 and returned to Venice in 1269 to found another. There Niccolò trained his son [[Marco Polo]], who recovered the Codex and brought it to Italy in 1295."
+    },
+    {
+      "heading": "The Auditore and Monteriggioni",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "Marco gave the Codex to [[Dante Alighieri]], who took [[Domenico Auditore]] as his apprentice in 1296. Templars killed Dante in 1321. On the road to Spain with the Codex, Domenico was attacked by Templar-hired pirates at [[Otranto]] and broke it into pages so they could not take it whole. ||@Assassin's Creed II: Domenico's wife was murdered, and in 1324 Templars killed Marco Polo and Domenico's father in Venice.|| Domenico settled in Florence under the name Auditore. In 1327 he bought a villa in [[Monteriggioni]], the [[Villa Auditore]], which was the guild's headquarters for nearly two centuries. Beneath it he built a [[Sanctuary]] for the [[Armor of Altaïr]], locked with six [[Assassin Seals]] hidden in shrines in four cities. His son [[Renato Auditore]] hid a [[Shroud of Eden 1|Shroud of Eden]], stolen from the Templars in 1355, under the villa."
+    },
+    {
+      "heading": "Mario, Giovanni and the Medici",
+      "media": [
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed II",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "By 1454 Renato's great-grandsons [[Mario Auditore]] and [[Giovanni Auditore da Firenze]] led the house. Mario held Monteriggioni against Florentine troops who were after the Shroud, and Giovanni took it to Assassins near [[Agnadello]]. Giovanni moved to Florence, married [[Maria Auditore da Firenze]] and trained his son [[Federico Auditore da Firenze]] as an Assassin. In 1455 he saved the drowning [[Lorenzo de' Medici]], which sealed the alliance between the [[House of Medici]] and the Auditore. [[Paola]] and [[La Volpe]] joined the guild in Florence. The brothers also hunted Codex pages, and in 1458 Giovanni wrote to Mario about Altaïr's library."
+    },
+    {
+      "heading": "Giovanni's last year and Ezio's training",
+      "media": [
+        "Assassin's Creed: Lineage",
+        "Assassin's Creed II"
+      ],
+      "body": "*Assassin's Creed: Lineage* covers Giovanni's last year. In December 1476 he raided a meeting of Templars under [[Rodrigo Borgia]] in Florence and traced a plot against [[Galeazzo Maria Sforza]], Duke of Milan, from Milan through Venice to Rome. In St. Peter's Basilica Borgia offered him a place among the Templars, and Giovanni refused. Back in Florence he jailed the banker [[Francesco de' Pazzi]] to expose the conspiracy at a trial. His friend [[Uberto Alberti]], Gonfaloniere of Justice, ||@Assassin's Creed II: was a Templar and had Giovanni, Federico and Petruccio hanged for treason.||\n\n[[Paola]] hid his widow [[Maria Auditore da Firenze|Maria]] and daughter [[Claudia Auditore da Firenze]] in her brothel and trained his son [[Ezio Auditore da Firenze]]. At Monteriggioni [[Mario Auditore|Mario]] told Ezio about the Brotherhood and trained him for a year. In April 1478 [[La Volpe]] led Ezio into the hidden meeting under the [[Basilica di Santa Maria Novella]] where the Templars planned the [[Pazzi conspiracy]]. ||@Assassin's Creed II: Ezio killed Francesco on 26 April, and the mercenaries hunted down the other conspirators.|| The Medici stayed allies of the Assassins for years afterward."
+    },
+    {
+      "heading": "Venice, Forlì and the Prophet",
+      "media": [
+        "Assassin's Creed II",
+        "Battle of Forlì (DLC)",
+        "Bonfire of the Vanities (DLC)",
+        "Assassin's Creed: Renaissance"
+      ],
+      "body": "In Venice Assassins held the heads of several factions: [[Antonio de Magianis]] the thieves, [[Teodora Contanto]] a religious sect and [[Bartolomeo d'Alviano]] the mercenaries. Between 1485 and 1486 Ezio helped them ||@Assassin's Creed II: kill three men of the Templar [[House of Barbarigo]]||.\n\nOn 25 June 1488 Assassins including the young [[Niccolò Machiavelli]] gathered in Venice to test the Codex's prophecy. They took an Apple of Eden from Borgia, and Ezio learned he was the Prophet and was inducted. The Assassins hid the Apple at [[Forlì]] with [[Caterina Sforza]]. ||@Battle of Forlì (DLC): A monk with a missing finger took it during the [[Battle of Forlì]]. Ezio traced him to [[Girolamo Savonarola]].|| ||@Bonfire of the Vanities (DLC): In 1497 Ezio and the Florentine Assassins rose against Savonarola, and Ezio recovered the Apple and killed him in May 1498.||"
+    },
+    {
+      "heading": "Spain and the Borgia pope",
+      "media": [
+        "Assassin's Creed II: Discovery",
+        "Assassin's Creed: Rebellion",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "In 1491 Ezio took on a request from [[Luis de Santángel]], passed on through Antonio de Magianis, to protect the explorer [[Christoffa Corombo]], and ended up in Spain. The [[Spanish Brotherhood of Assassins]] was being hunted by the [[Spanish Inquisition]]. With [[Raphael Sánchez]] he rescued Assassins in Zaragoza, learned that Borgia had informed the Inquisition, and in Granada ended a Templar scheme to prolong the [[Granada War]]. The two branches stayed close afterward and sent Assassins to each other when needed.\n\nBorgia became Pope Alexander VI in late 1492, and the Assassins placed d'Alviano in Rome and a spy, [[Perotto Calderon]], at court. ||@Assassin's Creed: Project Legacy: Perotto fell in love with [[Lucrezia Borgia]], used the Shroud of Eden to heal their son [[Giovanni Borgia]] and was killed as a traitor.||"
+    },
+    {
+      "heading": "The fall of Monteriggioni and the rebuilt Rome",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Rebellion",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "By 1499 the Assassins held every Codex page, and the Apple and the Codex map placed the Vatican Vault under the [[Sistine Chapel]]. ||@Assassin's Creed II: On 28 December Ezio opened it and met the Isu [[Minerva]].|| In January 1500 [[Cesare Borgia]] attacked Monteriggioni. ||@Assassin's Creed: Brotherhood: He executed Mario and took the Apple, and the town fell.|| [[Niccolò Machiavelli]] took over as leader in effect and the Assassins rebuilt in Rome, with a headquarters on [[Tiber Island]].\n\nEzio rebuilt the network from La Volpe's thieves, d'Alviano's mercenaries and Claudia's courtesans, and joined them with Machiavelli in the [[Assassin Council]]. He recruited apprentices from citizens the Borgia had harassed and sent them on missions across Europe and Asia. [[Francesco Vecellio]] trained a team against Cesare's allies. In August 1503 ||@Assassin's Creed: Brotherhood: Cesare killed his father Rodrigo, Ezio recovered the Apple, and by December the Borgia had lost Rome.||"
+    },
+    {
+      "heading": "Ezio as Mentor",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Identity",
+        "Assassin's Creed: Brotherhood of Venice"
+      ],
+      "body": "Machiavelli stepped back in 1503 and gave Ezio the title of Mentor for rebuilding the Brotherhood. In 1506 the Apple told Ezio the time had come to give it up, and he and Machiavelli sealed it in the [[Colosseum Vault]]. During these years the Assassins also met the Crows, Cesare's own Assassins, trained by Sánchez, who believed he worked for his Italian brethren. In March 1507 ||@Assassin's Creed: Brotherhood: Ezio killed Cesare in Navarre||, helped by a team that included [[Bastiano da Mezzo]] and [[Alessandra d'Avanzago]]. The team took over a Templar stronghold in Venice and had made it their headquarters by 1509."
+    },
+    {
+      "heading": "Masyaf and the succession",
+      "media": [
+        "Assassin's Creed: Brotherhood of Venice",
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "body": "The Venetian Assassins protected [[Leonardo da Vinci]] and handed a [[Venetian Staff of Eden|Staff of Eden]] to Ezio, who locked it in the Colosseum vault. In May 1510 Ezio left for Masyaf to find Altaïr's library. In the novel *Assassin's Creed: Revelations* he resigned afterward and named [[Lodovico Ariosto]] his successor, over Claudia's objections."
+    },
+    {
+      "heading": "Later years and the modern day",
+      "media": [
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "Giovanni Borgia, raised by Cesare and recruited by Vecellio, took a [[Crystal Skulls|Crystal Skull]] from Tenochtitlan in 1519 and studied it for decades. ||@Assassin's Creed: Project Legacy: Years later, in the Pythagorean temple Ezio had found, he was possessed by the Isu scientist [[Consus]].|| The [[Great Purge]] of 2000 nearly wiped out the guild. By 2012 one cell remained in Florence under [[Adriano Maestranzi]], who corresponded with [[William Miles]]. ||@Assassin's Creed: Initiates: A Templar strike team under [[Juhani Otso Berg]] attacked the hideout on 30 November 2012. Adriano blew it up, killing himself and most of the team, and [[Harlan Cunningham]] was the only Assassin to survive.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -46,
+      "label": "46 BCE",
+      "text": "The Roman Hidden Ones, the Italian branch's ancestor, are founded by Brutus, Cassius and Amunet.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Roman Hidden Ones",
+        "Amunet"
+      ]
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "text": "The Roman Hidden Ones kill Julius Caesar, leader of the Order of the Ancients.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Assassination of Julius Caesar"
+      ]
+    },
+    {
+      "year": 870,
+      "label": "870",
+      "text": "The Rome bureau is one of the Brotherhood's main points of contact for neighbouring branches.",
+      "media": [
+        "Assassin's Creed: The Silk Road"
+      ],
+      "place": "Rome"
+    },
+    {
+      "year": 878,
+      "label": "878",
+      "text": "Marcella is sent from the Rome bureau to Lunden to rebuild the Brotherhood's presence in England.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "London",
+      "refs": [
+        "Marcella"
+      ]
+    },
+    {
+      "year": 1257,
+      "label": "1257",
+      "text": "Niccolò and Maffeo Polo are invited to Masyaf by Darim Ibn-La'Ahad, train as Assassins and are charged with founding guilds and guarding Altaïr's Codex, keys and library.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Niccolò Polo",
+        "Maffeo Polo",
+        "Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1258,
+      "label": "1258",
+      "text": "After losing the Codex to the Mongols, the Polos reach Constantinople, found a guild and hide library keys across the city.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ottoman Brotherhood of Assassins"
+      ]
+    },
+    {
+      "year": 1259,
+      "label": "1259",
+      "text": "Niccolò and Maffeo travel to the Mongol Empire to recover the Codex and fail.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Mongol Empire"
+      ]
+    },
+    {
+      "year": 1269,
+      "label": "1269",
+      "text": "The Polos return to Venice and found an Assassin guild there. Niccolò trains his son Marco.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed Encyclopedia"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Marco Polo"
+      ]
+    },
+    {
+      "year": 1271,
+      "label": "1271",
+      "text": "The Polos make a second journey to the Mongol Empire, in which Marco later retrieves the Codex.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Marco Polo"
+      ]
+    },
+    {
+      "year": 1295,
+      "label": "1295",
+      "text": "Marco Polo brings the Codex back to Italy and passes it to Dante Alighieri.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Marco Polo",
+        "Dante Alighieri"
+      ]
+    },
+    {
+      "year": 1296,
+      "label": "1296",
+      "text": "Dante takes Domenico Auditore as an apprentice.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Dante Alighieri",
+        "Domenico Auditore"
+      ]
+    },
+    {
+      "year": 1321,
+      "label": "1321",
+      "text": "Templars kill Dante. On the road to Spain, Templar-hired pirates attack Domenico's family at Otranto, and Domenico breaks the Codex into pages to keep it from them.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Otranto",
+      "refs": [
+        "Domenico Auditore"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1324,
+      "label": "1324",
+      "text": "Templars kill Marco Polo and Domenico's father in Venice. Domenico moves to Florence under the name Auditore.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Domenico Auditore",
+        "Marco Polo"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1327,
+      "label": "1327",
+      "text": "Domenico buys and renovates a villa at Monteriggioni, the Villa Auditore, and builds the Sanctuary and crypt beneath it.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Villa Auditore",
+        "Sanctuary"
+      ]
+    },
+    {
+      "year": 1355,
+      "label": "1355",
+      "text": "Assassins steal a Shroud of Eden from the French Templar Geoffroy de Charny, and Renato Auditore hides it under the villa.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Geoffroy de Charny",
+        "Renato Auditore",
+        "Shroud of Eden 1"
+      ]
+    },
+    {
+      "year": 1454,
+      "label": "1454",
+      "text": "Mario Auditore defends Monteriggioni against Federico da Montefeltro's Florentine troops and passes the Shroud to Giovanni, who entrusts it to Assassins near Agnadello.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Mario Auditore",
+        "Giovanni Auditore da Firenze",
+        "Defense of Monteriggioni"
+      ]
+    },
+    {
+      "year": 1455,
+      "label": "1455",
+      "text": "Giovanni Auditore saves the young Lorenzo de' Medici from drowning in the Arno, which strengthens the alliance between the Medici and the Assassins.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Lorenzo de' Medici"
+      ]
+    },
+    {
+      "year": 1456,
+      "label": "1456",
+      "text": "Giovanni wins Paola's acquittal in court. She joins the Assassins and becomes madam of La Rosa Colta.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Paola",
+        "La Rosa Colta"
+      ]
+    },
+    {
+      "year": 1458,
+      "label": "1458",
+      "text": "Giovanni finds that Altaïr's library exists and writes to Mario about it.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Library of Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "label": "December 1476",
+      "text": "Giovanni attacks Rodrigo Borgia's Templars in Florence and, from a captured henchman, learns of the plan to kill Galeazzo Maria Sforza.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Rodrigo Borgia",
+        "Galeazzo Maria Sforza"
+      ]
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "day": 26,
+      "label": "26 December 1476",
+      "text": "Giovanni arrives too late in Milan to stop the killing of the Duke by the Templars Carlo Visconti, Gerolamo Olgiati and Giovanni Andrea Lampugnani.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ],
+      "place": "Milan",
+      "refs": [
+        "Assassination of Galeazzo Maria Sforza"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Lineage"
+    },
+    {
+      "year": 1476,
+      "label": "Late 1476",
+      "text": "In St. Peter's Basilica Borgia offers Giovanni a place among the Templars. Giovanni refuses and breaks his Hidden Blade in the fight.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Rodrigo Borgia",
+        "St. Peter's Basilica"
+      ]
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Uberto Alberti has Giovanni, Federico and Petruccio Auditore hanged for treason after Giovanni jails Francesco de' Pazzi.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Uberto Alberti",
+        "Francesco de' Pazzi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1478,
+      "month": 4,
+      "day": 14,
+      "label": "14 April 1478",
+      "text": "Mario's mercenaries and Ezio attack the Templar-held San Gimignano.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "San Gimignano",
+      "refs": [
+        "Mario Auditore",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1478,
+      "month": 4,
+      "label": "April 1478",
+      "text": "La Volpe shows Ezio the hidden entrance under Santa Maria Novella, where the Templars plan the Pazzi conspiracy.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "La Volpe",
+        "Pazzi conspiracy"
+      ]
+    },
+    {
+      "year": 1478,
+      "month": 4,
+      "day": 26,
+      "label": "26 April 1478",
+      "text": "Ezio prevents the murder of Lorenzo de' Medici and kills Francesco de' Pazzi.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Pazzi conspiracy",
+        "Francesco de' Pazzi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1481,
+      "label": "1481",
+      "text": "Antonio de Magianis's attack on the palazzo of the Templar merchant Emilio Barbarigo fails and many thieves are captured. Ezio later helps rebuild the guild.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Antonio de Magianis",
+        "Emilio Barbarigo"
+      ]
+    },
+    {
+      "year": 1485,
+      "month": 9,
+      "day": 11,
+      "label": "11 September 1485",
+      "text": "Ezio kills Emilio Barbarigo while the thieves' guild takes over the Palazzo della Seta as guards.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Emilio Barbarigo",
+        "Palazzo della Seta"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1485,
+      "month": 9,
+      "day": 14,
+      "label": "14 September 1485",
+      "text": "Ezio kills the Templar Carlo Grimaldi at the Palazzo Ducale, but the Doge Giovanni Mocenigo is already dead.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Carlo Grimaldi",
+        "Giovanni Mocenigo"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1486,
+      "label": "Carnevale 1486",
+      "text": "Ezio kills the Doge Marco Barbarigo during the Carnevale.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Marco Barbarigo"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1486,
+      "month": 7,
+      "label": "July 1486",
+      "text": "Ezio and d'Alviano's mercenaries take the Arsenale and Ezio kills Silvio Barbarigo.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Silvio Barbarigo",
+        "Arsenale di Venezia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1488,
+      "month": 6,
+      "day": 25,
+      "label": "25 June 1488",
+      "text": "Assassins ambush Rodrigo Borgia in the Arsenale and take an Apple of Eden. Ezio is told he is the Prophet and is inducted.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Mario Auditore",
+        "Rodrigo Borgia",
+        "Apple of Eden 6"
+      ]
+    },
+    {
+      "year": 1490,
+      "circa": true,
+      "label": "c. 1490",
+      "text": "Ezio recruits Girolamo da Lucca, the Ghost of Florence, in Florence.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Girolamo da Lucca"
+      ]
+    },
+    {
+      "year": 1491,
+      "label": "1491",
+      "text": "In Venice Antonio de Magianis meets Luis de Santángel, who asks him to protect Christoffa Corombo.",
+      "media": [
+        "Assassin's Creed II: Discovery"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Luis de Santángel",
+        "Christoffa Corombo"
+      ]
+    },
+    {
+      "year": 1491,
+      "month": 11,
+      "label": "November 1491",
+      "text": "The Treaty of Granada ends the Granada War. Ezio stops soldiers, manipulated by the Templars, from sacking and burning the city.",
+      "media": [
+        "Assassin's Creed II: Discovery"
+      ],
+      "place": "Granada",
+      "refs": [
+        "Granada War",
+        "Raphael Sánchez"
+      ]
+    },
+    {
+      "year": 1492,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1492",
+      "text": "Ezio and Helene Dufranc stop the Templars killing Queen Isabella at the capitulation ceremony.",
+      "media": [
+        "Assassin's Creed II: Discovery"
+      ],
+      "place": "Granada",
+      "refs": [
+        "Helene Dufranc",
+        "Isabella I of Castile"
+      ]
+    },
+    {
+      "year": 1492,
+      "month": 8,
+      "label": "August 1492",
+      "text": "Ezio leaves Spain after saving Sánchez and de Santángel from the Inquisition. His attempt on Torquemada fails.",
+      "media": [
+        "Assassin's Creed II: Discovery"
+      ],
+      "place": "Zaragoza",
+      "refs": [
+        "Tomas Torquemada",
+        "Raphael Sánchez"
+      ]
+    },
+    {
+      "year": 1492,
+      "label": "Late 1492",
+      "text": "Rodrigo Borgia is elected Pope Alexander VI, and Bartolomeo d'Alviano moves to Rome to watch him.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Rodrigo Borgia",
+        "Bartolomeo d'Alviano"
+      ]
+    },
+    {
+      "year": 1493,
+      "label": "Spring 1493",
+      "text": "Italian and Spanish Assassins free captured merchants in Florence and kill the Templar Bonacolto Contarini.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Bonacolto Contarini",
+        "Corvo Antonelli",
+        "Perina di Bastian"
+      ]
+    },
+    {
+      "year": 1495,
+      "month": 2,
+      "day": 25,
+      "label": "25 February 1495",
+      "text": "Assassins in Capua kill the exiled Ottoman prince Cem, a Templar who planned to conquer Constantinople for the Order.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "place": "Capua",
+      "refs": [
+        "Cem"
+      ]
+    },
+    {
+      "year": 1496,
+      "label": "1496",
+      "text": "d'Alviano allies with his Orsini cousin Carlo Orsini against the Borgia and wounds Cesare's face in battle.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Bartolomeo d'Alviano",
+        "Cesare Borgia",
+        "Carlo Orsini"
+      ]
+    },
+    {
+      "year": 1497,
+      "month": 2,
+      "label": "February 1497",
+      "text": "Ezio, Paola, La Volpe and Machiavelli begin a revolt in Florence against Savonarola, who rules the city's leaders with the Apple.",
+      "media": [
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Girolamo Savonarola",
+        "Bonfire of the Vanities"
+      ]
+    },
+    {
+      "year": 1498,
+      "month": 4,
+      "day": 8,
+      "label": "8 April 1498",
+      "text": "Ezio recovers the Apple after the mob arrests Savonarola.",
+      "media": [
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Girolamo Savonarola"
+      ]
+    },
+    {
+      "year": 1498,
+      "month": 5,
+      "label": "May 1498",
+      "text": "Ezio kills Savonarola before the burning crowd and tells the people to follow their own free will.",
+      "media": [
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Girolamo Savonarola"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Bonfire of the Vanities (DLC)"
+    },
+    {
+      "year": 1498,
+      "label": "1498",
+      "text": "Perotto Calderon's son Giovanni is born to Lucrezia Borgia. Perotto escapes prison and kills his brethren to reach the Shroud of Eden, then is killed as a traitor.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Agnadello",
+      "refs": [
+        "Perotto Calderon",
+        "Lucrezia Borgia",
+        "Giovanni Borgia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Project Legacy"
+    },
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Assassins gather every Codex page at Monteriggioni and use the Apple to locate the Vatican Vault. In Naples a group with Claudia kills the Templar ally Armilia Guardato to recover the mercenaries' weapons.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Armilia Guardato",
+        "Claudia Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1499,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1499",
+      "text": "Ezio opens the Vatican Vault under the Sistine Chapel with the Apple and the Papal Staff and meets Minerva.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Minerva",
+        "Vatican Vault"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1500,
+      "month": 1,
+      "label": "January 1500",
+      "text": "Cesare Borgia's army bombards Monteriggioni. Mario is executed, the Apple is taken, and Ezio escapes with his family and the citizens.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Siege of Monteriggioni",
+        "Cesare Borgia",
+        "Mario Auditore"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1500,
+      "month": 11,
+      "label": "November 1500",
+      "text": "Ezio protects the astronomer Copernicus from the Borgia and kills the Master of the Sacred Palace.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Nicolaus Copernicus",
+        "Master of the Sacred Palace"
+      ]
+    },
+    {
+      "year": 1501,
+      "month": 6,
+      "day": 30,
+      "label": "30 June 1501",
+      "text": "Ezio infiltrates the Castel Sant'Angelo to find the Apple and kill the pope, but can only free Caterina Sforza.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Caterina Sforza"
+      ]
+    },
+    {
+      "year": 1501,
+      "month": 9,
+      "label": "September 1501",
+      "text": "Tessa Varzi of Vecellio's team poisons Agostino Barbarigo for his betrayal of the Brotherhood.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Tessa Varzi",
+        "Agostino Barbarigo"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Project Legacy"
+    },
+    {
+      "year": 1501,
+      "label": "1501",
+      "text": "Lo Sparviero guards the Auditore crypt at Monteriggioni and kills the Templar doctor Pietro de Galencia.",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Lo Sparviero",
+        "Pietro de Galencia"
+      ]
+    },
+    {
+      "year": 1502,
+      "label": "1502",
+      "text": "Venetian Assassins work with the Ottoman Assassin Yusuf Tazim to secure peace in the Ottoman-Venetian War, which is signed the next year.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Greece",
+      "refs": [
+        "Yusuf Tazim",
+        "Ottoman-Venetian War"
+      ]
+    },
+    {
+      "year": 1503,
+      "month": 2,
+      "label": "February 1503",
+      "text": "Vecellio's team poisons the troops of Charles de la Motte at the challenge of Barletta to damage Cesare's relationship with France.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Barletta",
+      "refs": [
+        "Francesco Vecellio",
+        "Charles de la Motte",
+        "Barletta"
+      ]
+    },
+    {
+      "year": 1503,
+      "month": 8,
+      "day": 1,
+      "label": "1 August 1503",
+      "text": "Ezio kills Cesare's banker, Cardinal Juan Borgia, while Claudia's courtesans take his money.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Juan Borgia the Elder",
+        "Egidio Troche"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1503,
+      "month": 8,
+      "day": 18,
+      "label": "18 August 1503",
+      "text": "Cesare kills his father Rodrigo in the Castel Sant'Angelo. Lucrezia tells Ezio where the Apple is.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Cesare Borgia",
+        "Rodrigo Borgia",
+        "Lucrezia Borgia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Machiavelli steps back and gives Ezio the title of Mentor. Claudia is inducted at the same ceremony.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Niccolò Machiavelli",
+        "Ezio Auditore da Firenze",
+        "Mentor"
+      ]
+    },
+    {
+      "year": 1503,
+      "month": 12,
+      "label": "December 1503",
+      "text": "The Assassins attack Cesare's troops at the Piazza del Popolo and Fabio Orsini imprisons him on the orders of Julius II.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Cesare Borgia",
+        "Julius II",
+        "Fabio Orsini"
+      ]
+    },
+    {
+      "year": 1504,
+      "label": "1504",
+      "text": "Ezio, hurt in a fight near Florence, is nursed by Lisa del Giocondo. He becomes a councilor to Julius II.",
+      "media": [
+        "Assassin's Creed: Reflections",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Lisa del Giocondo",
+        "Julius II"
+      ]
+    },
+    {
+      "year": 1506,
+      "label": "1506",
+      "text": "The Apple tells Ezio to give it up, and he and Machiavelli seal it in the vault under the Colosseum.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Colosseum Vault"
+      ]
+    },
+    {
+      "year": 1506,
+      "label": "1506",
+      "text": "Ezio and Leonardo open the Temple of Pythagoras, defeat the Hermeticists under Ercole Massimo and find only a set of coordinates.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Temple of Pythagoras",
+        "Ercole Massimo",
+        "Leonardo da Vinci"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1507,
+      "month": 3,
+      "label": "March 1507",
+      "text": "Ezio kills Cesare Borgia at Viana in Navarre, helped by a team of Assassins.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood of Venice"
+      ],
+      "place": "Viana Castle",
+      "refs": [
+        "Cesare Borgia",
+        "Viana Castle"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "Bastiano da Mezzo's team completes its Venice headquarters in an old Templar stronghold.",
+      "media": [
+        "Assassin's Creed: Brotherhood of Venice"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Bastiano da Mezzo"
+      ]
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "Bartolomeo d'Alviano is captured at the Battle of Agnadello while protecting the Shroud, and Niccolò di Pitigliano takes it.",
+      "media": [
+        "Assassin's Creed: Brotherhood of Venice"
+      ],
+      "place": "Agnadello",
+      "refs": [
+        "Battle of Agnadello",
+        "Niccolò di Pitigliano"
+      ]
+    },
+    {
+      "year": 1510,
+      "label": "1510",
+      "text": "Vecellio kills Niccolò di Pitigliano at Lonigo, and the Shroud of Eden he wears tears him apart.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Lonigo",
+      "refs": [
+        "Francesco Vecellio",
+        "Niccolò di Pitigliano"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Project Legacy"
+    },
+    {
+      "year": 1510,
+      "month": 5,
+      "label": "May 1510",
+      "text": "Ezio leaves Italy for Masyaf to search for Altaïr's library.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Library of Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1511,
+      "month": 3,
+      "label": "March 1511",
+      "text": "Ezio reaches Masyaf, escapes the Byzantine Templars under Leandros and later opens Altaïr's library.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Leandros",
+        "Library of Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1513,
+      "label": "1513",
+      "text": "Ezio resigns and names Lodovico Ariosto his successor as Mentor. Claudia objects.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Lodovico Ariosto",
+        "Claudia Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1515,
+      "label": "1515",
+      "text": "Hiram Stoddard and Giovanni Borgia train under Ezio. A fight over an Apple ends with Giovanni possessed by Consus and Elena's death.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Hiram Stoddard",
+        "Giovanni Borgia",
+        "Consus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Project Legacy"
+    },
+    {
+      "year": 1519,
+      "label": "1519",
+      "text": "Giovanni Borgia sails to the New World with Hernán Cortés and takes a Crystal Skull from an Aztec priest in Tenochtitlan.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Tenochtitlan",
+      "refs": [
+        "Giovanni Borgia",
+        "Hernán Cortés",
+        "Crystal Skulls"
+      ]
+    },
+    {
+      "year": 1542,
+      "label": "1542",
+      "text": "Giovanni Borgia hears foreign words and sees visions of a man in Chinese dress when his Crystal Skull glows, and with Maria Amiel starts looking for the missing half of Nicolas Flamel's Divine Science.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "refs": [
+        "Giovanni Borgia",
+        "Maria Amiel",
+        "Nicolas Flamel",
+        "Crystal Skulls"
+      ]
+    },
+    {
+      "year": 2000,
+      "label": "2000",
+      "text": "The Great Purge nearly destroys the Italian Assassins along with the other guilds.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Great Purge"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Initiates"
+    },
+    {
+      "year": 2002,
+      "label": "2002",
+      "text": "The Templar Daniel Cross finds Ezio's Prophet's Codex in Ivan the Terrible's hidden library under the Bolshoi Theatre in Moscow.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Moscow",
+      "refs": [
+        "Daniel Cross",
+        "Prophet's Codex"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 5,
+      "label": "5 September 2012",
+      "text": "Adriano Maestranzi tracks Desmond Miles to Rome and offers William Miles a rescue, which William declines.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Adriano Maestranzi",
+        "William Miles",
+        "Desmond Miles"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "day": 27,
+      "label": "27 October 2012",
+      "text": "Harlan Cunningham ambushes Abstergo's Delta Team so that William Miles's group can escape.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Harlan Cunningham",
+        "Delta Team"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 11,
+      "day": 28,
+      "label": "28 November 2012",
+      "text": "Adriano's cell raids the Abstergo campus in Rome and destroys its servers.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Adriano Maestranzi"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 11,
+      "day": 30,
+      "label": "30 November 2012",
+      "text": "A Templar strike team under Juhani Otso Berg attacks the Florence hideout. Adriano blows it up, killing himself and most of the team, and Harlan Cunningham flees to Bologna.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Juhani Otso Berg",
+        "Adriano Maestranzi",
+        "Harlan Cunningham"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Initiates"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassins",
+      "kind": "part-of",
+      "label": "Assassin Brotherhood",
+      "note": "One of the regional guilds built on the system set up by Altaïr."
+    },
+    {
+      "to": "Roman Hidden Ones",
+      "kind": "successor-of",
+      "label": "Roman branch of the Hidden Ones",
+      "note": "The Italian guild descends from the Roman branch founded in 46 BCE."
+    },
+    {
+      "to": "Niccolò Polo",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "Founded the Venetian guild with his brother on Altaïr's orders."
+    },
+    {
+      "to": "Maffeo Polo",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "Founded the Venetian guild with his brother Niccolò."
+    },
+    {
+      "to": "Mario Auditore",
+      "kind": "commanded-by",
+      "label": "Mentor",
+      "note": "Led the guild from Monteriggioni until the siege of 1500.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood",
+      "until": 1500
+    },
+    {
+      "to": "Niccolò Machiavelli",
+      "kind": "commanded-by",
+      "label": "Mentor",
+      "note": "Took over after Mario's death and handed the title to Ezio.",
+      "from": 1500,
+      "until": 1503
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "commanded-by",
+      "label": "Mentor",
+      "note": "Rebuilt the Brotherhood in Rome and held the title until he resigned.",
+      "from": 1503,
+      "until": 1513
+    },
+    {
+      "to": "Lodovico Ariosto",
+      "kind": "commanded-by",
+      "label": "Mentor",
+      "note": "Named by Ezio as his successor, over Claudia's objections.",
+      "from": 1513
+    },
+    {
+      "to": "Venice",
+      "kind": "based-in",
+      "label": "first headquarters",
+      "from": 1269,
+      "until": 1324
+    },
+    {
+      "to": "Monteriggioni",
+      "kind": "based-in",
+      "label": "headquarters",
+      "note": "The Villa Auditore was the headquarters for nearly two centuries.",
+      "from": 1324,
+      "until": 1500
+    },
+    {
+      "to": "Rome",
+      "kind": "based-in",
+      "label": "headquarters",
+      "note": "Ezio rebuilt the guild here after the siege, with a base on Tiber Island.",
+      "from": 1500
+    },
+    {
+      "to": "Templars",
+      "kind": "enemy-of",
+      "label": "Templar Order",
+      "note": "The Italian Assassins fought the Order's Italian branch throughout the Renaissance."
+    },
+    {
+      "to": "House of Borgia",
+      "kind": "enemy-of",
+      "label": "Templar rulers of Rome",
+      "note": "The Borgia led the Templars in Renaissance Italy and tried to take every city-state."
+    },
+    {
+      "to": "House of Pazzi",
+      "kind": "enemy-of",
+      "label": "Florentine Templar allies",
+      "note": "The Pazzi conspiracy brought them into conflict with Ezio."
+    },
+    {
+      "to": "Crows",
+      "kind": "enemy-of",
+      "label": "Cesare Borgia's Assassins",
+      "note": "Trained by Raphael Sánchez, who believed he was working for the Italian brethren."
+    },
+    {
+      "to": "House of Medici",
+      "kind": "ally-of",
+      "label": "Florentine rulers",
+      "note": "Giovanni's rescue of Lorenzo in 1455 sealed the alliance, and the Medici stayed allies after the Pazzi conspiracy."
+    },
+    {
+      "to": "Spanish Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Spanish branch",
+      "note": "Ezio's campaign in Spain in 1491 and 1492 began a friendship in which each branch sent Assassins when needed."
+    },
+    {
+      "to": "Ottoman Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "Constantinople branch",
+      "note": "Founded by the Polos in 1258 and aided by Italian Assassins in 1502 and by Ezio in 1511."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "served-by",
+      "label": "Assassin and Mentor"
+    },
+    {
+      "to": "Giovanni Auditore da Firenze",
+      "kind": "served-by",
+      "label": "Assassin",
+      "note": "Led the house in Florence with his brother Mario.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Claudia Auditore da Firenze",
+      "kind": "served-by",
+      "label": "Assassin",
+      "note": "Led the courtesans of Rome and was inducted in 1503."
+    },
+    {
+      "to": "Niccolò Machiavelli",
+      "kind": "served-by",
+      "label": "Assassin",
+      "note": "A Florentine who joined by 1488 and led the Brotherhood from 1500 to 1503."
+    },
+    {
+      "to": "Bartolomeo d'Alviano",
+      "kind": "served-by",
+      "label": "mercenary commander"
+    },
+    {
+      "to": "La Volpe",
+      "kind": "served-by",
+      "label": "thieves' leader"
+    },
+    {
+      "to": "Paola",
+      "kind": "served-by",
+      "label": "madam of La Rosa Colta"
+    },
+    {
+      "to": "Antonio de Magianis",
+      "kind": "served-by",
+      "label": "leader of the Venetian thieves"
+    },
+    {
+      "to": "Teodora Contanto",
+      "kind": "served-by",
+      "label": "leader of a religious sect in Venice"
+    },
+    {
+      "to": "Domenico Auditore",
+      "kind": "served-by",
+      "label": "founder of the Auditore line",
+      "note": "Moved the guild to Monteriggioni."
+    },
+    {
+      "to": "Francesco Vecellio",
+      "kind": "served-by",
+      "label": "Assassin",
+      "note": "Trained by Perotto Calderon, then by Ezio."
+    },
+    {
+      "to": "Perotto Calderon",
+      "kind": "served-by",
+      "label": "Assassin who betrayed the guild",
+      "note": "Killed by his brethren after using the Shroud of Eden.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Project Legacy"
+    },
+    {
+      "to": "Giovanni Borgia",
+      "kind": "served-by",
+      "label": "Assassin",
+      "note": "Son of Perotto Calderon and Lucrezia Borgia."
+    },
+    {
+      "to": "Lo Sparviero",
+      "kind": "served-by",
+      "label": "Assassin"
+    },
+    {
+      "to": "Alessandra d'Avanzago",
+      "kind": "served-by",
+      "label": "Assassin in Venice"
+    },
+    {
+      "to": "Bastiano da Mezzo",
+      "kind": "served-by",
+      "label": "leader of the Venice team"
+    },
+    {
+      "to": "Adriano Maestranzi",
+      "kind": "served-by",
+      "label": "leader of the Florence cell in 2012"
+    },
+    {
+      "to": "Harlan Cunningham",
+      "kind": "served-by",
+      "label": "Assassin in the Florence cell"
+    },
+    {
+      "to": "Siege of Monteriggioni",
+      "kind": "participated-in",
+      "label": "attack of January 1500",
+      "note": "Cesare Borgia's army destroyed the guild's headquarters.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Liberation of Rome",
+      "kind": "participated-in",
+      "label": "campaign of 1500 to 1503"
+    },
+    {
+      "to": "Pazzi conspiracy",
+      "kind": "participated-in",
+      "label": "plot foiled in 1478"
+    },
+    {
+      "to": "Venetian conspiracy",
+      "kind": "participated-in",
+      "label": "campaign against House Barbarigo"
+    },
+    {
+      "to": "Bonfire of the Vanities",
+      "kind": "participated-in",
+      "label": "uprising against Savonarola"
+    },
+    {
+      "to": "Great Purge",
+      "kind": "participated-in",
+      "label": "attack of 2000",
+      "note": "The Italian guild was nearly wiped out along with the others.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Initiates"
+    },
+    {
+      "to": "Villa Auditore",
+      "kind": "owner-of",
+      "label": "headquarters",
+      "note": "Bought by Domenico in 1327."
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad's Codex",
+      "kind": "owner-of",
+      "label": "Codex",
+      "note": "Brought to Italy by Marco Polo in 1295 and scattered by Domenico in 1321."
+    },
+    {
+      "to": "Armor of Altaïr",
+      "kind": "owner-of",
+      "label": "armor",
+      "note": "Kept in the Sanctuary beneath the Villa Auditore."
+    },
+    {
+      "to": "Apple of Eden 6",
+      "kind": "owner-of",
+      "label": "Apple of Eden",
+      "note": "Taken from the Templars in 1488 and lost with Monteriggioni in 1500."
+    },
+    {
+      "to": "Shroud of Eden 1",
+      "kind": "owner-of",
+      "label": "Shroud of Eden",
+      "note": "Stolen from Geoffroy de Charny in 1355 and hidden at the villa."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Lineage",
+      "role": "major",
+      "note": "Giovanni Auditore's last year as an Assassin."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "major",
+      "note": "Ezio joins the guild and rises to its leadership."
+    },
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "major",
+      "note": "Ezio aids the Spanish branch."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "supporting",
+      "note": "Ezio chases Savonarola from Florence to Venice."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "major",
+      "note": "Perotto Calderon, Francesco Vecellio and Giovanni Borgia."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major",
+      "note": "Ezio rebuilds the Brotherhood in Rome."
+    },
+    {
+      "media": "Assassin's Creed: Ascendance",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "major",
+      "note": "Ezio's years as Mentor after Cesare's fall."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Embers",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "supporting",
+      "note": "Ezio's journey to Masyaf and his succession."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "major",
+      "note": "The Florence cell of 2012."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "major",
+      "note": "Lo Sparviero and the Crows."
+    },
+    {
+      "media": "Assassin's Creed Chronicles: China",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed (Titan Comics)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting",
+      "note": "Marked as a mention on the wiki's list, but its database entries and missions supply many details of the guild's members and campaigns."
+    },
+    {
+      "media": "Assassin's Creed: Reflections",
+      "role": "supporting",
+      "note": "Ezio, Lisa del Giocondo and Leonardo da Vinci in 1504 and 1505."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "As the Roman Hidden Ones."
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "supporting",
+      "note": "As the Roman Hidden Ones."
+    },
+    {
+      "media": "Assassin's Creed: Blade of Shao Jun",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "major",
+      "note": "The Venice branch under Bastiano da Mezzo."
+    },
+    {
+      "media": "Assassin's Creed: The Last Quest of Leonardo da Vinci",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Italian apprentices wore white robes with a red sash like the Levantine Assassins, and a full Assassin earned white robes like Ezio's. Machiavelli, d'Alviano, Claudia, Paola, de Magianis, Contanto, La Volpe and Rosa wore their own clothes.",
+      "kind": "development"
+    },
+    {
+      "text": "In play the Italian Assassins used stealth, combat, pickpocketing, blending and parkour. Apprentices began with only a hidden blade, could earn armor, weapons and a hidden gun, and carried crossbows after reaching the rank of Assassin.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Italian Brotherhood of Assassins",
+      "url": "https://assassinscreed.fandom.com/wiki/Italian_Brotherhood_of_Assassins",
+      "site": "acwiki"
+    },
+    {
+      "title": "House of Pazzi",
+      "url": "https://assassinscreed.fandom.com/wiki/House_of_Pazzi",
+      "site": "acwiki"
+    }
+  ]
+}

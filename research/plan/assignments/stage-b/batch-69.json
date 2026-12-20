@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 69,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "louisiana-rite-of-the-templar-order",
+      "title": "Louisiana Rite of the Templar Order",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lo/louisiana-rite-of-the-templar-order.wiki",
+      "source_chars": 27508,
+      "wikipedia": null,
+      "output": "data/entities/faction/louisiana-rite-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Louisiana Templar cell that Madeleine secretly leads"
+        }
+      ]
+    },
+    {
+      "id": "erudito",
+      "title": "Erudito",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/er/erudito.wiki",
+      "source_chars": 22807,
+      "wikipedia": null,
+      "output": "data/entities/faction/erudito.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Hacker collective that breached Liberation and exposed censored memories"
+        }
+      ]
+    },
+    {
+      "id": "ottoman-empire",
+      "title": "Ottoman Empire",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ot/ottoman-empire.wiki",
+      "source_chars": 12947,
+      "wikipedia": null,
+      "output": "data/entities/faction/ottoman-empire.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Sultan's court and Janissaries shape Constantinople's politics"
+        }
+      ]
+    },
+    {
+      "id": "blighters",
+      "title": "Blighters",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/bl/blighters.wiki",
+      "source_chars": 12891,
+      "wikipedia": null,
+      "output": "data/entities/faction/blighters.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Templar-run gang the Rooks must overthrow"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 37,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-chronicles-russia",
+      "title": "Assassin's Creed Chronicles: Russia",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-chronicles-russia.wiki",
+      "source_chars": 3686,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-chronicles-russia.json",
+      "appears_in": []
+    }
+  ]
+}

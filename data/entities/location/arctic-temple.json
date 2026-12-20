@@ -1,0 +1,90 @@
+{
+  "id": "arctic-temple",
+  "type": "location",
+  "wiki_title": "Arctic Temple",
+  "name": "Arctic Temple",
+  "aliases": [],
+  "tagline": "Isu seismic temple buried under Arctic ice, rediscovered by Colonial Assassins and Templars in 1760",
+  "summary": "The Arctic Temple was a Seismic Temple built by the Isu in the Arctic. By the 18th century its ruins lay mostly under ice. A Piece of Eden was kept inside.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1760,
+    "end": 1760,
+    "label": "Colonial Assassins and Templars in the Arctic"
+  },
+  "facts": {
+    "kind": "temple",
+    "parent": "Arctic Ocean",
+    "real_world": false,
+    "status": "largely collapsed in 1760"
+  },
+  "sections": [
+    {
+      "heading": "Rediscovery in 1760",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The temple was a [[Seismic Temple]] of the Isu, and by the 18th century ice covered most of its ruins. In 1760 the [[American Brotherhood of Assassins|Colonial Assassins]] found it with a [[Precursor box]] and the [[Voynich manuscript]], and the [[American Rite of the Templar Order|Colonial Templars]] found it as well. The [[Mentor]] [[Achilles Davenport]] and [[Liam O'Brien]] reached the central structure and met [[Haytham Kenway]], the [[Grand Master of the Templar Order|Grand Master]], and [[Shay Cormac]].\n\nAchilles held Liam back from killing Shay, ||who had betrayed the Assassins and helped with their [[Great Purge (1757-1763)|purge]]||. In the struggle Liam disturbed the [[Piece of Eden]] kept in the temple. The disturbance set off an earthquake that brought down most of the surrounding area. ||The four fled the ruins, Shay chased Liam to a cliffside, and the cliff gave way, killing Liam and wounding Shay.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1760,
+      "label": "1760",
+      "text": "The Colonial Assassins and Templars rediscover the temple. Liam disturbs the Piece of Eden inside and an earthquake collapses most of the area.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Arctic Ocean",
+      "refs": [
+        "Achilles Davenport",
+        "Liam O'Brien",
+        "Haytham Kenway",
+        "Shay Cormac",
+        "Piece of Eden"
+      ]
+    },
+    {
+      "year": 1760,
+      "label": "1760",
+      "text": "||Liam dies when a cliff collapses during Shay's pursuit, and Shay is wounded.||",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Arctic Ocean",
+      "refs": [
+        "Liam O'Brien",
+        "Shay Cormac"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Arctic Ocean",
+      "kind": "located-in",
+      "label": "region"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting",
+      "note": "Achilles, Liam, Haytham and Shay meet in the central structure, and Liam disturbs the Piece of Eden held there."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Arctic Temple",
+      "url": "https://assassinscreed.fandom.com/wiki/Arctic_Temple",
+      "site": "acwiki"
+    }
+  ]
+}

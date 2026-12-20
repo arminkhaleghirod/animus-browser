@@ -1,0 +1,181 @@
+{
+  "id": "buddhism",
+  "type": "concept",
+  "wiki_title": "Buddhism",
+  "name": "Buddhism",
+  "tagline": "Religion founded on the teachings of the Buddha, a purported Isu, met in China and Burma",
+  "summary": "Buddhism is a religion from India based on the teachings of Siddhartha Gautama, whom the series presents as a purported Isu. It spread along the Silk Road across Asia. Its monks appear in Nan'an in 1529 and at the Shwedagon Pagoda in Yangon in 1725.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1529,
+    "end": 2023,
+    "label": "16th century to 2023"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Origins and doctrine",
+      "body": "Buddhism arose in [[India]] from the teachings of Siddhartha Gautama, [[Shakyamuni|the Buddha]], whom the series calls a purported [[Isu]]. Travelling the [[Silk Road]], it reached much of [[Asia]] and became a major faith in places such as [[China]], [[Japan]] and [[Myanmar]].\n\nMost schools list three marks of existence, called seals: *dukkha*, which is unease and suffering, *anicca*, which is impermanence, and *anattā*, the absence of any permanent soul or essence in living things. Suffering is born of impermanence, and the remedy taught is *paññā*, wisdom or insight. The usual goal is Nirvana, a higher state reached by extinguishing one's passions and giving up earthly attachments. In 2023 [[Shimazu Sei]] compared reaching Nirvana to the effect of a [[Lantern (Piece of Eden)|lantern-shaped]] [[Piece of Eden]], said to heal any psychic damage and settle a mind.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple",
+        "Assassin's Creed: Dynasty"
+      ]
+    },
+    {
+      "heading": "Monks at Nan'an in 1529",
+      "body": "In 1529 the Chinese Mentor [[Wang Yangming]] traveled to [[Nan'an]] to meet a Buddhist monk with deep knowledge of the Pieces of Eden, hoping he could decipher a [[Precursor box]] that Yangming carried. ||The Templars [[Zhang Yong]] and [[Qiu Ju]] ambushed and killed Yangming before the monk arrived.|| His apprentice [[Shao Jun]] reached the town soon after and fought the Templars and their guards, until a group of monks stopped the fight and threatened retaliation if violence came to a temple of the Buddha.\n\nWhen the Templars had gone, ||the monks offered to help Shao Jun hold Yangming's funeral.|| Their leader spoke with her at length about the gifts she had inherited from the Isu. She thanked the monks for their hospitality and left Nan'an to resume her fight against the Templars.",
+      "media": [
+        "Assassin's Creed: Blade of Shao Jun"
+      ]
+    },
+    {
+      "heading": "The Shwedagon Pagoda in 1725",
+      "body": "In 1725 the [[Zhawang Corporation|Zhang Wei Union]] went to [[Yangon]] in Burma after learning that a Piece of Eden was kept in the [[Shwedagon Pagoda]]. [[Zhang (Macanese)|Zhang]] had contacted the pagoda's monks beforehand, and they agreed to guide the Union into the city. After the Union members slipped in disguised, [[Shimazu Saito]] spoke with one of the monks. He said that he and his fellows believed the Piece of Eden could cause great suffering in the wrong hands and that it would be safer with the Union.\n\n||After Saito and [[Edward Kenway]] took the Piece of Eden, the monks got them past the temple guards by handing out disguises. They said they wanted to avoid a pointless fight with the guards. Edward thanked them and promised to return the artifact to the pagoda when he was finished with it.||",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1529,
+      "label": "1529",
+      "text": "Wang Yangming travels to Nan'an to meet a Buddhist monk who knows the Pieces of Eden. Zhang Yong and Qiu Ju ambush and kill him before the monk arrives, and monks later help Shao Jun hold Yangming's funeral.",
+      "media": [
+        "Assassin's Creed: Blade of Shao Jun"
+      ],
+      "place": "Nan'an",
+      "refs": [
+        "Wang Yangming",
+        "Zhang Yong",
+        "Qiu Ju",
+        "Shao Jun"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Blade of Shao Jun"
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "The Zhang Wei Union travels to Yangon, where monks of the Shwedagon Pagoda agree to guide them in. After Saito and Edward Kenway take the Piece of Eden, the monks help them escape the guards.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Yangon",
+      "refs": [
+        "Zhawang Corporation",
+        "Zhang (Macanese)",
+        "Shimazu Saito",
+        "Edward Kenway",
+        "Shwedagon Pagoda"
+      ]
+    },
+    {
+      "year": 2023,
+      "label": "2023",
+      "text": "Shimazu Sei compares reaching Nirvana to the effect of a lantern-shaped Piece of Eden.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "refs": [
+        "Shimazu Sei",
+        "Lantern (Piece of Eden)"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Shakyamuni",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "Siddhartha Gautama, a purported Isu, is the source of its teachings."
+    },
+    {
+      "to": "India",
+      "kind": "based-in",
+      "label": "place of origin"
+    },
+    {
+      "to": "Silk Road",
+      "kind": "occurred-at",
+      "label": "route of its spread across Asia"
+    },
+    {
+      "to": "Shwedagon Pagoda",
+      "kind": "based-in",
+      "label": "temple holding a Piece of Eden",
+      "note": "Its monks guarded the artifact in 1725."
+    },
+    {
+      "to": "Nan'an",
+      "kind": "based-in",
+      "label": "temple town of 1529",
+      "note": "Its monks stopped her fight with the Templars and offered her hospitality."
+    },
+    {
+      "to": "Shao Jun",
+      "kind": "ally-of",
+      "label": "hosts at Nan'an",
+      "note": "The monks stopped her fight with the Templars and helped with the funeral.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Blade of Shao Jun"
+    },
+    {
+      "to": "Zhawang Corporation",
+      "kind": "ally-of",
+      "label": "monks of the Shwedagon Pagoda",
+      "note": "They agreed to guide the Union into Yangon and believed the Piece of Eden would be safer with it."
+    },
+    {
+      "to": "Shimazu Saito",
+      "kind": "ally-of",
+      "label": "monk who spoke with him in Yangon"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: China",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Blade of Shao Jun",
+      "role": "supporting",
+      "note": "Monks at Nan'an stop the fight and help Shao Jun."
+    },
+    {
+      "media": "Assassin's Creed: Dynasty",
+      "role": "minor",
+      "note": "Named among the countries where the faith became prominent."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "major",
+      "note": "Monks of the Shwedagon Pagoda in Yangon; a monk explains the three seals."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Buddhism",
+      "url": "https://assassinscreed.fandom.com/wiki/Buddhism",
+      "site": "acwiki"
+    }
+  ]
+}

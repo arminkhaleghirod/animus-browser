@@ -1,0 +1,173 @@
+{
+  "id": "rupert-ferris",
+  "type": "character",
+  "wiki_title": "Rupert Ferris",
+  "name": "Rupert Ferris",
+  "aliases": [],
+  "tagline": "Croydon ironworks owner and member of the British Rite of the Templars",
+  "summary": "Rupert Ferris, born in 1830, owned Ferris Ironworks in Croydon and sat in the British Rite of the Templar Order. After Grand Master Crawford Starrick bought his factory in 1862, its output fed Starrick's hold over London's industry. The British Assassins marked him for his Templar ties and his use of child labor. He appears in *Assassin's Creed: Syndicate*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1830,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "born": {
+      "year": 1830,
+      "month": 8,
+      "day": 15,
+      "label": "15 August 1830",
+      "place": "United Kingdom"
+    },
+    "died": {
+      "year": 1868,
+      "month": 2,
+      "day": 10,
+      "label": "10 February 1868",
+      "place": "Croydon",
+      "cause": "assassination",
+      "killer": "Jacob Frye"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "British",
+    "occupations": [
+      "factory owner",
+      "Templar"
+    ],
+    "affiliations": [
+      {
+        "group": "Ferris Ironworks",
+        "role": "owner"
+      },
+      {
+        "group": "British Rite of the Templar Order",
+        "from": 1862
+      }
+    ],
+    "voice": "Allan Cooke",
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "Owner of the ironworks",
+      "body": "Rupert Ferris was born to older parents who hoped a child would save their marriage; they divorced soon afterward. As an adult he owned an ordinary iron factory, the Bow Rail Works, which he renamed [[Ferris Ironworks]]. Workers there often died of exhaustion, and the works became notorious for it. Ferris responded by taking on younger laborers.\n\nIn 1862 [[Crawford Starrick]] bought the ironworks, and Ferris joined the [[British Rite of the Templar Order|British Rite]] of the [[Templars|Templar Order]]. His wealth grew a great deal. A large share went to a charitable society, thought to have been mere lip service, and to a local [[brothel]]. The factory, set in [[Croydon]], became part of the empire through which Starrick controlled the industries of [[London]]. The [[British Brotherhood of Assassins]] targeted Ferris for his Templar membership and for the way he used child workers.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "heading": "February 1868",
+      "body": "In February 1868 Ferris dealt with a child laborer injured by fallen machinery and went back to his office. He dictated a letter to his secretary for Starrick, reporting that he had found a source of iron ore that would keep supplying them for years. When the letter was finished he asked the secretary about his father's health.\n\n||The Assassin [[Jacob Frye]] killed Ferris soon afterward for his part in Starrick's schemes. Dying, Ferris mocked the British Brotherhood for refusing to confront the Templars in London. Jacob soaked a handkerchief in the blood and left.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1830,
+      "month": 8,
+      "day": 15,
+      "label": "15 August 1830",
+      "text": "Rupert Ferris is born in the United Kingdom to ageing parents who divorce soon afterward.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1862,
+      "label": "1862",
+      "text": "Crawford Starrick buys Ferris Ironworks, and Ferris joins the British Rite of the Templar Order.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Croydon",
+      "refs": [
+        "Crawford Starrick",
+        "Ferris Ironworks"
+      ]
+    },
+    {
+      "year": 1868,
+      "month": 2,
+      "day": 10,
+      "label": "10 February 1868",
+      "text": "Jacob Frye assassinates Ferris at Ferris Ironworks, and takes a handkerchief soaked in his blood.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Croydon",
+      "refs": [
+        "Jacob Frye",
+        "Ferris Ironworks"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Rite"
+    },
+    {
+      "to": "Crawford Starrick",
+      "kind": "served",
+      "label": "Grand Master",
+      "note": "Starrick bought his factory in 1862 and used its output to control London's industry."
+    },
+    {
+      "to": "Ferris Ironworks",
+      "kind": "owner-of",
+      "label": "factory"
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "targeting Brotherhood",
+      "note": "The Brotherhood marked him for his Templar ties and his child workers."
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Croydon",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "antagonist",
+      "note": "Owner of the Croydon iron factory, targeted by Jacob Frye."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Ferris is voiced by the Canadian actor Allan Cooke.",
+      "kind": "development"
+    },
+    {
+      "text": "The surname Ferris is an Anglicization of the Gaelic O'Fearghusa, and it resembles the word ferrous, possibly an intentional reference to his iron factory.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rupert Ferris",
+      "url": "https://assassinscreed.fandom.com/wiki/Rupert_Ferris",
+      "site": "acwiki"
+    }
+  ]
+}

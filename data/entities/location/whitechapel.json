@@ -1,0 +1,134 @@
+{
+  "id": "whitechapel",
+  "type": "location",
+  "wiki_title": "Whitechapel",
+  "name": "Whitechapel",
+  "aliases": [],
+  "tagline": "Destitute East London borough held by the Templar-backed Blighters in 1868",
+  "summary": "Whitechapel is one of London's seven boroughs. During the Industrial Revolution it was a place of poverty and crime, and in 1868 it was controlled by the Templars through the Blighters gang. It is one of the districts of *Assassin's Creed: Syndicate*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1868,
+    "end": 1888,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "district",
+    "parent": "London",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A borough of the poor",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Whitechapel is one of [[London]]'s seven boroughs. During the [[Industrial Revolution]] it became a place of destitution, where inhabitants often turned to begging, [[Thief|thievery]], murder and [[Courtesan|prostitution]]. In the game, Queen [[Victoria]] rules it and five factions are active there: the [[Blighters]], [[Clinkers]], [[Rooks]], [[Templars]] and [[Assassins]]. Its landmarks include [[Bishopsgate station]], [[Jayadeep Mir|Henry Green]]'s curiosity shop, [[Radclyffe Mill]], [[Spitalfields Market]] and [[St. Mary Matfelon]]."
+    },
+    {
+      "heading": "The Blighters' borough, 1868",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 1868 the Templars held Whitechapel through their gang, the Blighters, led by [[Rexford Kaylock]], the Templar overseer. The Templar [[Harold Drake]] and the Blighter [[Homer Dalton]] also had a part in that hold. [[Spitalfields]] was the borough's stronghold and [[Radclyffe Mill]] its factory.\n\n||Later that year the Rooks, a gang led by the Assassins [[Jacob Frye|Jacob]] and [[Evie Frye]], conquered the borough. First the twins had to remove several threats. Then a [[Gang War (Whitechapel)|gang war]] broke the Templars' hold on it for good||."
+    },
+    {
+      "heading": "The murders of 1888",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "body": "In 1888 Whitechapel was the site of a series of [[Whitechapel murders|murders]] of prostitutes, attributed to a serial killer dubbed [[Jack the Ripper]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1868,
+      "label": "February 1868",
+      "text": "The Rooks, led by the Assassins Jacob and Evie Frye, take Whitechapel from the Templar-backed Blighters after a gang war.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Whitechapel",
+      "refs": [
+        "Rooks",
+        "Blighters",
+        "Jacob Frye",
+        "Evie Frye",
+        "Gang War (Whitechapel)"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate",
+      "month": 2
+    },
+    {
+      "year": 1888,
+      "label": "1888",
+      "text": "A series of murders of prostitutes in Whitechapel is attributed to a serial killer dubbed Jack the Ripper.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "refs": [
+        "Whitechapel murders",
+        "Jack the Ripper"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Blighters",
+      "kind": "owned-by",
+      "label": "Templar-backed gang",
+      "note": "They held the borough for the Templars until 1868.",
+      "until": 1868,
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Rooks",
+      "kind": "owned-by",
+      "label": "Assassin-led gang",
+      "note": "Jacob and Evie Frye's gang conquered the borough in 1868.",
+      "from": 1868,
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Gang War (Whitechapel)",
+      "kind": "participated-in",
+      "label": "gang war",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Whitechapel murders",
+      "kind": "occurred-at",
+      "label": "1888 murders"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "The twins take the borough from the Templar-backed Blighters."
+    },
+    {
+      "media": "Jack the Ripper (DLC)",
+      "role": "setting",
+      "note": "The setting of the 1888 murders."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Whitechapel",
+      "url": "https://assassinscreed.fandom.com/wiki/Whitechapel",
+      "site": "acwiki"
+    }
+  ]
+}

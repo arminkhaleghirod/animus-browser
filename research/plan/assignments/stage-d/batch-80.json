@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 80,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-uprising",
+      "title": "Assassin's Creed: Uprising",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-uprising.wiki",
+      "source_chars": 6164,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-uprising.json",
+      "appears_in": []
+    }
+  ]
+}

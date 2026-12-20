@@ -1,0 +1,123 @@
+{
+  "id": "prophecy-disk",
+  "type": "artifact",
+  "wiki_title": "Prophecy Disk",
+  "name": "Prophecy Disk",
+  "aliases": [],
+  "tagline": "Two-part Isu device that records audio-visual messages",
+  "summary": "The Prophecy Disk is an Isu artifact that records audio-visual messages. It splits into two parts and needs an amulet to start it. In *Assassin's Creed III: Liberation* Aveline de Grandpré finds both halves in the ruins beneath Chichen Itza.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1750,
+    "end": 1777,
+    "label": "Mid-18th century to 1777"
+  },
+  "facts": {
+    "kind": "isu-technology",
+    "made_by": "Isu",
+    "powers": [
+      "records audio-visual messages",
+      "splits into two parts",
+      "needs an amulet to activate"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Chichen Itza and New Orleans",
+      "body": "In the mid-18th century [[Jeanne]], an African slave, came across two halves of a Prophecy Disk in Isu ruins under the Mayan city of [[Chichen Itza]]. Because they looked like her own amulet, the [[Heart of the Brotherhood]], she kept them out of the hands of her superiors, [[Rafael Joaquín de Ferrer]] among them.\n\nHer daughter, the Louisianan Assassin [[Aveline de Grandpré]], later made two trips to Chichen Itza and returned with both halves. In 1777 she took them to [[New Orleans]] and presented them to her stepmother [[Madeleine de L'Isle]], the senior Master Templar of the [[Louisiana Rite of the Templar Order|Louisianan Templars]], while pretending to join the Order.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "The recorded message",
+      "body": "||[[Aveline de Grandpré|Aveline]] killed [[Madeleine de L'Isle|Madeleine]] and the other Templars in the room, then set the [[Heart of the Brotherhood|amulet]] her mother had given her into the Disk to activate it.|| ||She watched a message recorded during the human rebellion against the Isu: the election of [[Eve]] as the rebel leader.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1750,
+      "circa": true,
+      "label": "Mid-18th century",
+      "text": "Jeanne finds the two halves of the Disk beneath Chichen Itza and hides them from her superiors.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Chichen Itza",
+      "refs": [
+        "Jeanne",
+        "Rafael Joaquín de Ferrer"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Aveline brings the halves to New Orleans and offers them to Madeleine de L'Isle during her feigned conversion to the Templars.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré",
+        "Madeleine de L'Isle"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Aveline kills Madeleine and the other Templars, activates the Disk and sees the recorded election of Eve.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré",
+        "Madeleine de L'Isle",
+        "Eve"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "makers"
+    },
+    {
+      "to": "Jeanne",
+      "kind": "owned-by",
+      "label": "finder who hid it",
+      "note": "She found both halves in Chichen Itza."
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "owned-by",
+      "label": "holder in 1777",
+      "note": "She collected both halves from Chichen Itza."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Prophecy Disk",
+      "url": "https://assassinscreed.fandom.com/wiki/Prophecy_Disk",
+      "site": "acwiki"
+    }
+  ]
+}

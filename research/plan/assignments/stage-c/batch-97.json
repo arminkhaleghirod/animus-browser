@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 97,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "arkadia",
+      "title": "Arkadia",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ar/arkadia.wiki",
+      "source_chars": 6078,
+      "wikipedia": null,
+      "output": "data/entities/location/arkadia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Region where Lagos is dealt with"
+        }
+      ]
+    },
+    {
+      "id": "korinth",
+      "title": "Korinth",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ko/korinth.wiki",
+      "source_chars": 5923,
+      "wikipedia": null,
+      "output": "data/entities/location/korinth.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Trade city where Anthousa and the Monger appear"
+        }
+      ]
+    },
+    {
+      "id": "palazzo-della-signoria",
+      "title": "Palazzo della Signoria",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pa/palazzo-della-signoria.wiki",
+      "source_chars": 5548,
+      "wikipedia": null,
+      "output": "data/entities/location/palazzo-della-signoria.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Florentine seat of government in the Pazzi plot"
+        }
+      ]
+    },
+    {
+      "id": "north-america",
+      "title": "North America",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/no/north-america.wiki",
+      "source_chars": 5394,
+      "wikipedia": null,
+      "output": "data/entities/location/north-america.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Colonial setting of the central campaign."
+        }
+      ]
+    }
+  ]
+}

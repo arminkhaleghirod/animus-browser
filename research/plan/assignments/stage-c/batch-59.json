@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 59,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "annetta",
+      "title": "Annetta",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/an/annetta.wiki",
+      "source_chars": 3189,
+      "wikipedia": null,
+      "output": "data/entities/character/annetta.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Housemaid who gives Ezio shelter after the arrests"
+        }
+      ]
+    },
+    {
+      "id": "shadya",
+      "title": "Shadya",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sh/shadya.wiki",
+      "source_chars": 3185,
+      "wikipedia": null,
+      "output": "data/entities/character/shadya.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Hotephres' daughter, killed by the Crocodile's men."
+        }
+      ]
+    },
+    {
+      "id": "ghupa",
+      "title": "Ghupa",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gh/ghupa.wiki",
+      "source_chars": 3144,
+      "wikipedia": null,
+      "output": "data/entities/character/ghupa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "supporting",
+          "note": "Investigator kidnapped by the Scarab, rescued by Bayek."
+        }
+      ]
+    }
+  ]
+}

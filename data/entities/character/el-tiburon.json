@@ -1,0 +1,219 @@
+{
+  "id": "el-tiburon",
+  "type": "character",
+  "wiki_title": "El Tiburón",
+  "name": "El Tiburón",
+  "aliases": [
+    "The Shark"
+  ],
+  "tagline": "Mute, armored bodyguard of the Templar governor Laureano de Torres y Ayala in Havana",
+  "summary": "El Tiburón, \"the Shark\", was the personal bodyguard of Laureano de Torres y Ayala, Governor of Cuba and Grand Master of the Caribbean Templars. A huge man in old-fashioned armor, he was feared in Havana. He is a supporting character in *Assassin's Creed IV: Black Flag*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1715,
+    "end": 1722,
+    "label": "Golden Age of Piracy"
+  },
+  "facts": {
+    "died": {
+      "year": 1722,
+      "month": 8,
+      "label": "August 1722",
+      "place": "Havana",
+      "cause": "shot by Edward Kenway's pistols",
+      "killer": "Edward Kenway"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Spanish",
+    "occupations": [
+      "bodyguard",
+      "soldier",
+      "executioner"
+    ],
+    "affiliations": [
+      {
+        "group": "Spanish Army"
+      },
+      {
+        "group": "West Indies Rite of the Templar Order",
+        "role": "bodyguard to the Grand Master, not a member"
+      }
+    ],
+    "first_appearance": "Assassin's Creed IV: Black Flag"
+  },
+  "sections": [
+    {
+      "heading": "Torres's bodyguard",
+      "body": "Little is known of El Tiburón before he entered the service of [[Laureano de Torres y Ayala]]. As the governor's bodyguard he earned a frightening reputation in [[Havana]], the capital of [[Cuba]]. He was a hulking man in armor out of date for the period, trained as a soldier, and he liked to watch the hangings of local criminals. He was mute. Though no Templar himself, his loyalty to Torres made him an asset to the [[West Indies Rite of the Templar Order|Caribbean Templars]].\n\nIn July 1715 he attended an execution in Havana where the pirate [[Edward Kenway]] was also in the crowd. They met properly at Torres's mansion, where Edward posed as the Assassin-turned-Templar [[Duncan Walpole]]. El Tiburón watched him closely, suspicious of his motives.\n\nThe next day El Tiburón went with the Templars to their meeting with the Sage [[Bartholomew Roberts]] and fought off a group of Assassins who came to free him. His armor shielded him from their [[poison darts]], and he hurled his axe into one attacker from a meter away. ||That night Roberts escaped, and the Templars found Edward in his cell. El Tiburón knocked down the impostor and was about to beat him when Torres stopped him. He and [[Julien du Casse]] then handed Edward over as a prisoner to the [[Spanish Treasure Fleet]].||\n\nHe was with Torres again in May 1719, when they met [[Woodes Rogers]] and [[Benjamin Hornigold]] at [[Kingston]] to discuss where Roberts had been seen. In November 1720 he stood by as Torres and Rogers questioned the imprisoned Edward at [[Port Royal]] about the location of the [[Observatory (Isu)|Observatory]]. They learned nothing.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "heading": "Havana, 1722",
+      "body": "||In August 1722 El Tiburón was told to guard a body double of Torres at the [[Castillo de San Salvador de la Punta]] in Havana, to delay Edward, by then an Assassin, from following the governor to the Observatory. On the way he killed two pirates who were threatening some soldiers. When Edward assassinated the double, El Tiburón came out and fought him, and his soldier's training gave him the early advantage. Spanish soldiers who joined in mostly got in the way, since Edward used them as shields. Edward finally shot through his armor with pistols. As El Tiburón lay dying, Edward gave him his last rites and thanked him for the lesson he had taught him years before.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1715,
+      "month": 7,
+      "label": "July 1715",
+      "text": "El Tiburón attends an execution in Havana where Edward Kenway is also present.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Havana",
+      "refs": [
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 1715,
+      "label": "1715",
+      "text": "He guards the Templars at their meeting with Bartholomew Roberts and defends them against Assassins. Roberts escapes that night, and El Tiburón and Julien du Casse hand Edward over as a prisoner to the Spanish Treasure Fleet.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Havana",
+      "refs": [
+        "Bartholomew Roberts",
+        "Julien du Casse"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1719,
+      "month": 5,
+      "label": "May 1719",
+      "text": "He accompanies Torres to Kingston to meet Woodes Rogers and Benjamin Hornigold.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Kingston",
+      "refs": [
+        "Woodes Rogers",
+        "Benjamin Hornigold"
+      ]
+    },
+    {
+      "year": 1720,
+      "month": 11,
+      "label": "November 1720",
+      "text": "He is present when Torres and Rogers interrogate the imprisoned Edward Kenway at Port Royal.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Port Royal"
+    },
+    {
+      "year": 1722,
+      "month": 8,
+      "label": "August 1722",
+      "text": "El Tiburón is killed by Edward Kenway at the Castillo de San Salvador de la Punta in Havana.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Havana",
+      "refs": [
+        "Edward Kenway"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Laureano de Torres y Ayala",
+      "kind": "served",
+      "label": "employer and Templar Grand Master",
+      "note": "He was Torres's personal bodyguard."
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "killed-by",
+      "label": "Assassin who killed him",
+      "note": "Edward shot him at the Castillo de San Salvador de la Punta.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "enemy-of",
+      "label": "pirate and later Assassin"
+    },
+    {
+      "to": "Julien du Casse",
+      "kind": "ally-of",
+      "label": "fellow captor of Edward",
+      "note": "Together they handed Edward over to the Spanish Treasure Fleet in 1715.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "West Indies Rite of the Templar Order",
+      "kind": "ally-of",
+      "label": "Caribbean Templars",
+      "note": "He was no Templar himself."
+    },
+    {
+      "to": "Spanish Army",
+      "kind": "member-of",
+      "label": "Spanish soldier"
+    },
+    {
+      "to": "Havana",
+      "kind": "died-in"
+    },
+    {
+      "to": "Havana",
+      "kind": "based-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "supporting",
+      "note": "Torres's bodyguard and the decoy's guard in Havana"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "supporting",
+      "note": "The novelization includes a fight between Edward and El Tiburón."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag Resynced",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "A boss fight between Edward and El Tiburón, which Edward would lose, was planned for the end of Sequence 2. Darby McDevitt said it was cut because it was too easy to exploit. The novelization keeps the fight, and ||Edward's last words to El Tiburón still refer to it||.",
+      "kind": "development"
+    },
+    {
+      "text": "His Animus database entry never gained the date of ||his death in 1722||.",
+      "kind": "continuity"
+    },
+    {
+      "text": "The Abstergo Entertainment employee who wrote his database entry speculated that he and Torres might be related, because of his loyalty.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "El Tiburón",
+      "url": "https://assassinscreed.fandom.com/wiki/El_Tibur%C3%B3n",
+      "site": "acwiki"
+    }
+  ]
+}

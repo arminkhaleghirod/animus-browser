@@ -1,0 +1,113 @@
+{
+  "id": "perrault",
+  "type": "character",
+  "wiki_title": "Perrault",
+  "name": "Perrault",
+  "aliases": [],
+  "tagline": "Messenger of the French Templar Chrétien Lafrenière",
+  "summary": "Perrault was a courier in the service of the Templar Chrétien Lafrenière. In May 1789 he went to Versailles with a letter for Grand Master François de la Serre.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1789,
+    "end": 1789,
+    "label": "Revolutionary France"
+  },
+  "facts": {
+    "gender": "male",
+    "nationality": "French",
+    "occupations": [
+      "messenger",
+      "courier"
+    ],
+    "affiliations": [
+      {
+        "group": "Parisian Rite of the Templar Order",
+        "role": "messenger for Chrétien Lafrenière"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Unity"
+  },
+  "sections": [
+    {
+      "heading": "The letter to Versailles",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Perrault carried messages for [[Chrétien Lafrenière]], a Templar of the [[Parisian Rite of the Templar Order|French Rite]]. On 5 May 1789 Lafrenière sent him to [[Versailles]] with a letter to be put into the hands of [[François de la Serre]], the Grand Master, at the [[De la Serre estate, Versailles|de la Serre estate]]. Its message was that members of the [[Templars|Templar Order]] meant to murder the Grand Master and hand his post to [[François-Thomas Germain]].\n\nWhen Perrault got to the estate, de la Serre was already leaving by carriage for the [[Estates-General of 1789]]. His adopted son [[Arno Dorian]] took charge of the letter and promised to place it in the Grand Master's own hands.\n\n||Arno had to flee the Estates-General after a fight, and he later left the letter in de la Serre's office, distracted by his courtship of de la Serre's daughter [[Élise de la Serre|Élise]]. De la Serre was killed by [[Charles Gabriel Sivert]] and the [[Roi des Thunes]], and the Order passed largely under Germain's control.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1789,
+      "month": 5,
+      "day": 5,
+      "label": "5 May 1789",
+      "text": "Lafrenière sends Perrault to deliver a letter warning François de la Serre of a Templar plot against him.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Versailles",
+      "refs": [
+        "Chrétien Lafrenière",
+        "François de la Serre"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 5,
+      "day": 5,
+      "label": "5 May 1789",
+      "text": "Perrault reaches the estate as the Grand Master leaves for the Estates-General, and Arno Dorian agrees to carry the letter.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Versailles",
+      "refs": [
+        "Arno Dorian"
+      ]
+    },
+    {
+      "year": 1789,
+      "label": "1789",
+      "text": "Arno leaves the letter undelivered in de la Serre's office; the Grand Master is later killed.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Arno Dorian",
+        "François de la Serre"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Chrétien Lafrenière",
+      "kind": "served",
+      "label": "employer",
+      "note": "Lafrenière sent him to carry a warning to the Grand Master."
+    },
+    {
+      "to": "Parisian Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "French Templar messenger"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "supporting",
+      "note": "Brings the letter to Versailles and hands it to Arno."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Perrault",
+      "url": "https://assassinscreed.fandom.com/wiki/Perrault",
+      "site": "acwiki"
+    }
+  ]
+}

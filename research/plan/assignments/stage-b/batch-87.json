@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 87,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "megaris",
+      "title": "Megaris",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/me/megaris.wiki",
+      "source_chars": 5191,
+      "wikipedia": null,
+      "output": "data/entities/location/megaris.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Border region where Kassandra first meets the Spartans"
+        }
+      ]
+    },
+    {
+      "id": "kephallonia",
+      "title": "Kephallonia",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ke/kephallonia.wiki",
+      "source_chars": 4810,
+      "wikipedia": null,
+      "output": "data/entities/location/kephallonia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Island where Kassandra's journey begins with Markos"
+        }
+      ]
+    },
+    {
+      "id": "temple-paris",
+      "title": "Temple, Paris",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/te/temple-paris.wiki",
+      "source_chars": 4800,
+      "wikipedia": null,
+      "output": "data/entities/location/temple-paris.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Templar base; Germain's lair and the Sword's explosion."
+        }
+      ]
+    },
+    {
+      "id": "alamut-temple",
+      "title": "Alamut Temple",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/alamut-temple.wiki",
+      "source_chars": 4724,
+      "wikipedia": null,
+      "output": "data/entities/location/alamut-temple.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Isu temple under Alamut that reveals Basim's true nature."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "game": "assassin-s-creed-revelations",
+  "title": "Assassin's Creed: Revelations",
+  "count": 55,
+  "chains": [
+    [
+      {
+        "title": "A Narrow Escape",
+        "slug": "a-narrow-escape",
+        "path": "research/cache/acwiki/text/a-/a-narrow-escape.wiki",
+        "date": "March 1511",
+        "location": "Masyaf, Mamluk Sultanate",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3251
+      },
+      {
+        "title": "A Journal of Some Kind",
+        "slug": "a-journal-of-some-kind",
+        "path": "research/cache/acwiki/text/a-/a-journal-of-some-kind.wiki",
+        "date": "March 1511",
+        "location": "Masyaf, Mamluk Sultanate",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5214
+      },
+      {
+        "title": "A Hard Ride",
+        "slug": "a-hard-ride",
+        "path": "research/cache/acwiki/text/a-/a-hard-ride.wiki",
+        "date": "March 1511",
+        "location": "Orontes Valley, Mamluk Sultanate",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3124
+      },
+      {
+        "title": "The Wounded Eagle",
+        "slug": "the-wounded-eagle",
+        "path": "research/cache/acwiki/text/th/the-wounded-eagle.wiki",
+        "date": "March 1511",
+        "location": "Atlas Village, Mamluk Sultanate",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5517
+      },
+      {
+        "title": "A Warm Welcome (Revelations)",
+        "slug": "a-warm-welcome-revelations",
+        "path": "research/cache/acwiki/text/a-/a-warm-welcome-revelations.wiki",
+        "date": "May 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 9711
+      },
+      {
+        "title": "Upgrade and Explore",
+        "slug": "upgrade-and-explore",
+        "path": "research/cache/acwiki/text/up/upgrade-and-explore.wiki",
+        "date": "May 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2776
+      },
+      {
+        "title": "The Hookblade",
+        "slug": "the-hookblade",
+        "path": "research/cache/acwiki/text/th/the-hookblade.wiki",
+        "date": "May 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3678
+      },
+      {
+        "title": "The View from Galata",
+        "slug": "the-view-from-galata",
+        "path": "research/cache/acwiki/text/th/the-view-from-galata.wiki",
+        "date": "May 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2443
+      },
+      {
+        "title": "Advanced Tactics",
+        "slug": "advanced-tactics",
+        "path": "research/cache/acwiki/text/ad/advanced-tactics.wiki",
+        "date": "May 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3333
+      },
+      {
+        "title": "On the Defense",
+        "slug": "on-the-defense",
+        "path": "research/cache/acwiki/text/on/on-the-defense.wiki",
+        "date": "May 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2375
+      },
+      {
+        "title": "On the Attack",
+        "slug": "on-the-attack",
+        "path": "research/cache/acwiki/text/on/on-the-attack.wiki",
+        "date": "May 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5781
+      },
+      {
+        "title": "The Prisoner",
+        "slug": "the-prisoner",
+        "path": "research/cache/acwiki/text/th/the-prisoner.wiki",
+        "date": "May 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3313
+      },
+      {
+        "title": "The Sentinel, Part 1",
+        "slug": "the-sentinel-part-1",
+        "path": "research/cache/acwiki/text/th/the-sentinel-part-1.wiki",
+        "date": "May 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3524
+      },
+      {
+        "title": "Guild Contracts",
+        "slug": "guild-contracts",
+        "path": "research/cache/acwiki/text/gu/guild-contracts.wiki",
+        "date": "May 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 1083
+      },
+      {
+        "title": "Bomb Crafting",
+        "slug": "bomb-crafting",
+        "path": "research/cache/acwiki/text/bo/bomb-crafting.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6058
+      },
+      {
+        "title": "A Familiar Face",
+        "slug": "a-familiar-face",
+        "path": "research/cache/acwiki/text/a-/a-familiar-face.wiki",
+        "date": "22 June 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3593
+      },
+      {
+        "title": "The Yerebatan Cistern",
+        "slug": "the-yerebatan-cistern",
+        "path": "research/cache/acwiki/text/th/the-yerebatan-cistern.wiki",
+        "date": "22 June 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3549
+      },
+      {
+        "title": "Quid Pro Quo",
+        "slug": "quid-pro-quo",
+        "path": "research/cache/acwiki/text/qu/quid-pro-quo.wiki",
+        "date": "22 June 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4327
+      },
+      {
+        "title": "The Mentor's Keeper",
+        "slug": "the-mentor-s-keeper",
+        "path": "research/cache/acwiki/text/th/the-mentor-s-keeper.wiki",
+        "date": "1189",
+        "location": "Masyaf, Assassin territory",
+        "source": "Ezio Auditore da Firenze",
+        "length": 8050
+      },
+      {
+        "title": "Curse of the Romani",
+        "slug": "curse-of-the-romani",
+        "path": "research/cache/acwiki/text/cu/curse-of-the-romani.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5024
+      },
+      {
+        "title": "The Sentinel, Part 2",
+        "slug": "the-sentinel-part-2",
+        "path": "research/cache/acwiki/text/th/the-sentinel-part-2.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3475
+      },
+      {
+        "title": "The Prince's Banquet",
+        "slug": "the-prince-s-banquet",
+        "path": "research/cache/acwiki/text/th/the-prince-s-banquet.wiki",
+        "date": "4 August 1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 10514
+      },
+      {
+        "title": "An Uneasy Meeting",
+        "slug": "an-uneasy-meeting",
+        "path": "research/cache/acwiki/text/an/an-uneasy-meeting.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4961
+      },
+      {
+        "title": "The Fourth Part of the World",
+        "slug": "the-fourth-part-of-the-world",
+        "path": "research/cache/acwiki/text/th/the-fourth-part-of-the-world.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5491
+      },
+      {
+        "title": "Signs and Symbols, Part I",
+        "slug": "signs-and-symbols-part-i",
+        "path": "research/cache/acwiki/text/si/signs-and-symbols-part-i.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 1664
+      },
+      {
+        "title": "Galata Tower (memory)",
+        "slug": "galata-tower-memory",
+        "path": "research/cache/acwiki/text/ga/galata-tower-memory.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2001
+      },
+      {
+        "title": "The Mentor's Wake",
+        "slug": "the-mentor-s-wake",
+        "path": "research/cache/acwiki/text/th/the-mentor-s-wake.wiki",
+        "date": "September 1191",
+        "location": "Masyaf, Assassin territory",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7090
+      },
+      {
+        "title": "The Janissaries",
+        "slug": "the-janissaries",
+        "path": "research/cache/acwiki/text/th/the-janissaries.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4267
+      },
+      {
+        "title": "The Arsenal Gates",
+        "slug": "the-arsenal-gates",
+        "path": "research/cache/acwiki/text/th/the-arsenal-gates.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4615
+      },
+      {
+        "title": "Arsenal Infiltration",
+        "slug": "arsenal-infiltration",
+        "path": "research/cache/acwiki/text/ar/arsenal-infiltration.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2726
+      },
+      {
+        "title": "Portrait of a Lady",
+        "slug": "portrait-of-a-lady",
+        "path": "research/cache/acwiki/text/po/portrait-of-a-lady.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4996
+      },
+      {
+        "title": "Signs and Symbols, Part II",
+        "slug": "signs-and-symbols-part-ii",
+        "path": "research/cache/acwiki/text/si/signs-and-symbols-part-ii.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 1381
+      },
+      {
+        "title": "The Forum of the Ox",
+        "slug": "the-forum-of-the-ox",
+        "path": "research/cache/acwiki/text/th/the-forum-of-the-ox.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2763
+      },
+      {
+        "title": "A New Regime",
+        "slug": "a-new-regime",
+        "path": "research/cache/acwiki/text/a-/a-new-regime.wiki",
+        "date": "12 September 1228",
+        "location": "Masyaf, Assassin territory",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7439
+      },
+      {
+        "title": "Into the Shadows",
+        "slug": "into-the-shadows",
+        "path": "research/cache/acwiki/text/in/into-the-shadows.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3997
+      },
+      {
+        "title": "Honor, Lost and Won",
+        "slug": "honor-lost-and-won",
+        "path": "research/cache/acwiki/text/ho/honor-lost-and-won.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6646
+      },
+      {
+        "title": "Bearer of Mixed Tidings",
+        "slug": "bearer-of-mixed-tidings",
+        "path": "research/cache/acwiki/text/be/bearer-of-mixed-tidings.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3989
+      },
+      {
+        "title": "A Little Errand",
+        "slug": "a-little-errand",
+        "path": "research/cache/acwiki/text/a-/a-little-errand.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5146
+      },
+      {
+        "title": "Signs and Symbols, Part III",
+        "slug": "signs-and-symbols-part-iii",
+        "path": "research/cache/acwiki/text/si/signs-and-symbols-part-iii.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 1574
+      },
+      {
+        "title": "The Maiden's Tower",
+        "slug": "the-maiden-s-tower",
+        "path": "research/cache/acwiki/text/th/the-maiden-s-tower.wiki",
+        "date": "1511",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 1518
+      },
+      {
+        "title": "The Mentor's Return",
+        "slug": "the-mentor-s-return",
+        "path": "research/cache/acwiki/text/th/the-mentor-s-return.wiki",
+        "date": "1247",
+        "location": "Masyaf, Assassin territory",
+        "source": "Ezio Auditore da Firenze",
+        "length": 7897
+      },
+      {
+        "title": "Setting Sail",
+        "slug": "setting-sail",
+        "path": "research/cache/acwiki/text/se/setting-sail.wiki",
+        "date": "1512",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4713
+      },
+      {
+        "title": "The Hidden City",
+        "slug": "the-hidden-city",
+        "path": "research/cache/acwiki/text/th/the-hidden-city.wiki",
+        "date": "March 1512",
+        "location": "Derinkuyu, Cappadocia",
+        "source": "Ezio Auditore da Firenze",
+        "length": 2350
+      },
+      {
+        "title": "The Spy Who Shunned Me",
+        "slug": "the-spy-who-shunned-me",
+        "path": "research/cache/acwiki/text/th/the-spy-who-shunned-me.wiki",
+        "date": "March 1512",
+        "location": "Derinkuyu, Cappadocia",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4256
+      },
+      {
+        "title": "The Renegade",
+        "slug": "the-renegade",
+        "path": "research/cache/acwiki/text/th/the-renegade.wiki",
+        "date": "March 1512",
+        "location": "Derinkuyu, Cappadocia",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3824
+      },
+      {
+        "title": "Decommissioned",
+        "slug": "decommissioned",
+        "path": "research/cache/acwiki/text/de/decommissioned.wiki",
+        "date": "March 1512",
+        "location": "Derinkuyu, Cappadocia",
+        "source": "Ezio Auditore da Firenze",
+        "length": 1938
+      },
+      {
+        "title": "Last of the Palaiologi",
+        "slug": "last-of-the-palaiologi",
+        "path": "research/cache/acwiki/text/la/last-of-the-palaiologi.wiki",
+        "date": "March 1512",
+        "location": "Derinkuyu, Cappadocia",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4377
+      },
+      {
+        "title": "Escape (Revelations)",
+        "slug": "escape-revelations",
+        "path": "research/cache/acwiki/text/es/escape-revelations.wiki",
+        "date": "March 1512",
+        "location": "Derinkuyu, Cappadocia",
+        "source": "Ezio Auditore da Firenze",
+        "length": 3242
+      },
+      {
+        "title": "Passing the Torch",
+        "slug": "passing-the-torch",
+        "path": "research/cache/acwiki/text/pa/passing-the-torch.wiki",
+        "date": "12 August 1257",
+        "location": "Masyaf, Assassin territory",
+        "source": "Ezio Auditore da Firenze (indirectly Altaïr Ibn-La'Ahad)",
+        "length": 4329
+      },
+      {
+        "title": "Discovery (memory)",
+        "slug": "discovery-memory",
+        "path": "research/cache/acwiki/text/di/discovery-memory.wiki",
+        "date": "April 1512",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 6008
+      },
+      {
+        "title": "The Exchange",
+        "slug": "the-exchange",
+        "path": "research/cache/acwiki/text/th/the-exchange.wiki",
+        "date": "25 April 1512",
+        "location": "Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4865
+      },
+      {
+        "title": "End of the Road",
+        "slug": "end-of-the-road",
+        "path": "research/cache/acwiki/text/en/end-of-the-road.wiki",
+        "date": "25 April 1512",
+        "location": "Outside Constantinople, Ottoman Empire",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4225
+      },
+      {
+        "title": "A Homecoming",
+        "slug": "a-homecoming",
+        "path": "research/cache/acwiki/text/a-/a-homecoming.wiki",
+        "date": "May 1512",
+        "location": "Masyaf, Mamluk Sultanate",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4926
+      },
+      {
+        "title": "Lost Legacy (memory)",
+        "slug": "lost-legacy-memory",
+        "path": "research/cache/acwiki/text/lo/lost-legacy-memory.wiki",
+        "date": "12 August 1257",
+        "location": "Masyaf, Levant",
+        "source": "Ezio Auditore da Firenze",
+        "length": 4534
+      },
+      {
+        "title": "The Message",
+        "slug": "the-message",
+        "path": "research/cache/acwiki/text/th/the-message.wiki",
+        "date": "May 1512",
+        "location": "Masyaf, Mamluk Sultanate",
+        "source": "Ezio Auditore da Firenze",
+        "length": 5744
+      }
+    ]
+  ],
+  "loose": []
+}

@@ -1,0 +1,315 @@
+{
+  "id": "roi-des-thunes",
+  "type": "character",
+  "wiki_title": "Roi des Thunes",
+  "name": "Roi des Thunes",
+  "aliases": [
+    "Le Roi des Thunes",
+    "King of Beggars"
+  ],
+  "tagline": "Ruler of the Parisian Cour des Miracles, feared for his cruelty to the beggars who paid him tribute",
+  "summary": "The Roi des Thunes was the slang title of the leader of the Cour des Miracles, the criminal underworld of Paris. In the 1780s the man who held it asked to join the Templars and was turned away by Grand Master François de la Serre. He is an antagonist of *Assassin's Creed: Unity*, and also appears in its tie-in novel.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1778,
+    "end": 1791,
+    "label": "Revolutionary Paris"
+  },
+  "facts": {
+    "died": {
+      "year": 1791,
+      "month": 1,
+      "day": 19,
+      "label": "19 January 1791",
+      "place": "Paris",
+      "cause": "Hidden Blade",
+      "killer": "Arno Dorian"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "first_appearance": "Assassin's Creed: Unity",
+    "voice": "Ivan Sherry",
+    "occupations": [
+      "leader of the Cour des Miracles",
+      "crime lord"
+    ],
+    "affiliations": [
+      {
+        "group": "Cour des Miracles",
+        "role": "Roi des Thunes"
+      },
+      {
+        "group": "Templars"
+      },
+      {
+        "group": "Parisian Rite of the Templar Order",
+        "role": "member of Germain's faction",
+        "to": 1791,
+        "from": 1789
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "King of the Cour des Miracles",
+      "body": "Le Roi des Thunes is a slang title held by whoever rules the [[Cour des Miracles]], the Parisian counter-society of criminals, beggars and [[thieves]]. By anecdote, the man who held it from at least 1789 was the unacknowledged illegitimate son of a minor nobleman. He took power in the late 1770s and was soon known for his cruelty: beggars who paid him tribute and missed their quota could lose limbs, a punishment meant to frighten the rest.\n\nThe [[Parisian Brotherhood of Assassins|French Brotherhood]] made him a target and sent several Assassins after him. None came back. He later hired the former tax assessor [[Aloys la Touche]] as his enforcer, valuing his cruelty and his head for money.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "heading": "Refused by the Templars",
+      "body": "Around 1789 the Roi des Thunes learned that the [[Templars|Templar Order]] existed and applied to join, offering his underground connections. Grand Master [[François de la Serre]] refused, seeing no use in his position. The Roi took offence at de la Serre's remark that the Order had no need for the scheming of rats, and swore revenge.\n\n||@Assassin's Creed: Unity: [[Charles Gabriel Sivert]] then offered him a way to carry it out: join the secret coup against the Grand Master led by [[François-Thomas Germain]]. The Roi was admitted into the Order together with la Touche and was given the task of helping Sivert kill de la Serre, so that Germain could take over the Templars.||\n\n||@Assassin's Creed: Unity: At a party given by the Grand Master in May 1789, Sivert lured de la Serre into the palace gardens and attacked him. De la Serre drove Sivert off and wounded him, and the Roi des Thunes crept up behind and stabbed him with a [[Templar pin]] that Germain had poisoned. The Grand Master was dead within moments. As the pair escaped, Sivert accused de la Serre's adoptive son, [[Arno Dorian]], who had seen it happen.||\n\nThe novel of *Assassin's Creed: Unity* adds a later episode. ||@Assassin's Creed: Unity (novel): In 1789 the former Assassin [[Bernard Ruddock]] falsely named the Roi des Thunes as the man behind a failed attempt in 1776 on the life of [[Julie de la Serre]], [[Élise de la Serre]]'s mother, to cover for his real employers, the [[Carroll family]]. When Élise also learned of the Roi's part in her father's murder, she swore to take revenge on him, and never got it.||",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Unity (novel)"
+      ]
+    },
+    {
+      "heading": "The hunt for the King",
+      "body": "||By 1791 the [[Assassin Council]] had sent at least three apprentices to find and kill the Roi des Thunes. All three failed, and he personally murdered one of them, [[Brasseur]], the apprentice of the Master Assassin [[Guillaume Beylier]]. Once the Council knew of his part in de la Serre's death, it gave the job to Arno Dorian, who had just been inducted.||\n\n||The Marquis de Sade, who wanted the Roi's criminal empire for himself, helped Arno find him. La Touche warned his master that Arno was coming, which startled the Roi, who had not expected to be found so soon. He told la Touche to raise the guard and bring him the Assassin's head.||\n\n||When Arno attacked the figure on the throne, he saw it was a trap. Brasseur's body had been propped up as a decoy and the Roi's snipers opened fire. Arno slipped past them and killed the Roi with his [[Hidden Blade]], on 19 January 1791. Through the Roi's memories he learned that the Roi and Sivert had been acting on someone else's orders when they killed de la Serre.||\n\n||Arno took the [[Officer's Pistol]], the gun Brasseur had carried, as his trophy. The remains of the Roi's kingdom passed to the [[Donatien Alphonse François, Marquis de Sade|Marquis de Sade]], who wrote a letter hinting at the death: \"the King is dead, and none of his miracles can now save him.\"||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "The failed assassination attempt on Julie de la Serre that Bernard Ruddock later pins falsely on the Roi des Thunes.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "refs": [
+        "Julie de la Serre",
+        "Bernard Ruddock"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Unity (novel)"
+    },
+    {
+      "year": 1778,
+      "circa": true,
+      "label": "Late 1770s",
+      "text": "Rises to power in the Cour des Miracles and earns a reputation for cruelty toward the beggars who pay him tribute.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Cour des Miracles"
+    },
+    {
+      "year": 1789,
+      "circa": true,
+      "label": "c. 1789",
+      "text": "Asks to join the Templar Order and is refused by Grand Master François de la Serre. ||Sivert then recruits him into Germain's coup.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "François de la Serre",
+        "Charles Gabriel Sivert",
+        "François-Thomas Germain"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 5,
+      "label": "May 1789",
+      "text": "||Kills de la Serre with a poisoned Templar pin at a party at Versailles while Sivert fights the Grand Master.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Palace of Versailles",
+      "refs": [
+        "François de la Serre",
+        "Charles Gabriel Sivert"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1789,
+      "label": "Later in 1789",
+      "text": "||Bernard Ruddock falsely names him as the man behind the 1776 attempt on Julie de la Serre. Élise de la Serre vows revenge on him and cannot take it.||",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "refs": [
+        "Bernard Ruddock",
+        "Élise de la Serre",
+        "Carroll family"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity (novel)"
+    },
+    {
+      "year": 1791,
+      "label": "Before January 1791",
+      "text": "||Murders Brasseur, one of the Assassin apprentices the Council sent after him.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Brasseur",
+        "Guillaume Beylier"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1791,
+      "month": 1,
+      "day": 19,
+      "label": "19 January 1791",
+      "text": "||Killed by Arno Dorian with a Hidden Blade in Paris.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Arno Dorian"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Cour des Miracles",
+      "kind": "leader-of",
+      "label": "ruler"
+    },
+    {
+      "to": "Parisian Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Templar rite"
+    },
+    {
+      "to": "Templars",
+      "kind": "member-of",
+      "label": "order"
+    },
+    {
+      "to": "Paris",
+      "kind": "based-in",
+      "label": "home city"
+    },
+    {
+      "to": "Paris",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Aloys la Touche",
+      "kind": "served-by",
+      "label": "enforcer",
+      "note": "He hired la Touche for his cruelty and head for money."
+    },
+    {
+      "to": "Charles Gabriel Sivert",
+      "kind": "ally-of",
+      "label": "fellow conspirator",
+      "note": "Sivert recruited him into Germain's coup.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "François-Thomas Germain",
+      "kind": "served",
+      "label": "faction leader",
+      "note": "Germain's coup against de la Serre was the means of his entry into the Templars.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "François de la Serre",
+      "kind": "enemy-of",
+      "label": "Grand Master",
+      "note": "De la Serre refused him membership of the Order."
+    },
+    {
+      "to": "François de la Serre",
+      "kind": "killed",
+      "label": "Grand Master",
+      "note": "He struck him with a poisoned pin.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Brasseur",
+      "kind": "killed",
+      "label": "Assassin apprentice",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Parisian Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "hunters",
+      "note": "They sent several Assassins after him and none returned."
+    },
+    {
+      "to": "Donatien Alphonse François, Marquis de Sade",
+      "kind": "betrayed-by",
+      "label": "successor",
+      "note": "He helped Arno find the Roi and took over his empire; the Marquis wanted it for himself.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Élise de la Serre",
+      "kind": "enemy-of",
+      "label": "avenger",
+      "note": "She vowed revenge after learning of his part in her father's murder.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity (novel)"
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "antagonist",
+      "note": "First appearance; voiced by Ivan Sherry."
+    },
+    {
+      "media": "Assassin's Creed: Unity (novel)",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "The British actor Ivan Sherry voices the Roi des Thunes in *Assassin's Creed: Unity*."
+    },
+    {
+      "kind": "history",
+      "text": "The in-game database translates the title as King of Beggars. The French word thune is an old five-franc coin, so the title is closer to King of Thunes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Roi des Thunes",
+      "url": "https://assassinscreed.fandom.com/wiki/Roi_des_Thunes",
+      "site": "acwiki"
+    },
+    {
+      "title": "Charles Gabriel Sivert",
+      "url": "https://assassinscreed.fandom.com/wiki/Charles_Gabriel_Sivert",
+      "site": "acwiki"
+    },
+    {
+      "title": "Thune (French Wikipedia)",
+      "url": "https://fr.wikipedia.org/wiki/Thune",
+      "site": "wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 12,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/12.md",
+  "pages": [
+    {
+      "title": "Wedding Horns",
+      "slug": "wedding-horns",
+      "path": "research/cache/acwiki/text/we/wedding-horns.wiki",
+      "date": "873 CE",
+      "location": "Elmenham, Kingdom of East Anglia",
+      "source": "Eivor Varinsdottir",
+      "length": 33994
+    },
+    {
+      "title": "Reporting on East Anglia",
+      "slug": "reporting-on-east-anglia",
+      "path": "research/cache/acwiki/text/re/reporting-on-east-anglia.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2869
+    }
+  ]
+}

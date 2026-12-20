@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 79,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "nuno-caro",
+      "title": "Nuno Caro",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/nu/nuno-caro.wiki",
+      "source_chars": 12607,
+      "wikipedia": null,
+      "output": "data/entities/character/nuno-caro.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "antagonist",
+          "note": "Portuguese Templar slaver exploiting Japan's trade and people."
+        }
+      ]
+    },
+    {
+      "id": "kjotve-the-cruel",
+      "title": "Kjotve the Cruel",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/kj/kjotve-the-cruel.wiki",
+      "source_chars": 12583,
+      "wikipedia": null,
+      "output": "data/entities/character/kjotve-the-cruel.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "antagonist",
+          "note": "Norwegian tyrant whose conquest sets Eivor's clan out to sea."
+        }
+      ]
+    },
+    {
+      "id": "maxwell-roth",
+      "title": "Maxwell Roth",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/maxwell-roth.wiki",
+      "source_chars": 12448,
+      "wikipedia": null,
+      "output": "data/entities/character/maxwell-roth.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Blighter leader who sets the Alhambra fire"
+        }
+      ]
+    }
+  ]
+}

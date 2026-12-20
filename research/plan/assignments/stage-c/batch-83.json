@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 83,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-cell",
+      "title": "Assassin cell",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-cell.wiki",
+      "source_chars": 11129,
+      "wikipedia": null,
+      "output": "data/entities/faction/assassin-cell.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Layla's present-day team operating from London"
+        }
+      ]
+    },
+    {
+      "id": "historical-research-division",
+      "title": "Historical Research Division",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/hi/historical-research-division.wiki",
+      "source_chars": 10553,
+      "wikipedia": null,
+      "output": "data/entities/faction/historical-research-division.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Abstergo unit that sends Layla into the Animus."
+        }
+      ]
+    },
+    {
+      "id": "spanish-army",
+      "title": "Spanish Army",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sp/spanish-army.wiki",
+      "source_chars": 9476,
+      "wikipedia": null,
+      "output": "data/entities/faction/spanish-army.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Soldiers Vázquez bribes and sends to seize the bayou"
+        }
+      ]
+    },
+    {
+      "id": "house-of-medici",
+      "title": "House of Medici",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ho/house-of-medici.wiki",
+      "source_chars": 7788,
+      "wikipedia": null,
+      "output": "data/entities/faction/house-of-medici.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Florentine rulers in the Pazzi plot"
+        }
+      ]
+    }
+  ]
+}

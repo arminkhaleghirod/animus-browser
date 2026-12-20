@@ -1,0 +1,148 @@
+{
+  "id": "edward-bayley",
+  "type": "character",
+  "wiki_title": "Edward Bayley",
+  "name": "Edward Bayley",
+  "aliases": [
+    "Edward Hodson Bayley"
+  ],
+  "tagline": "English omnibus manufacturer and politician in Victorian London",
+  "summary": "Edward Hodson Bayley (1841 to 1938) was an English businessman, omnibus manufacturer and politician. In *Assassin's Creed: Syndicate* he is a London omnibus maker who wants to unite the city's transport firms under the London General Omnibus Company.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1841,
+    "end": 1938,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "born": {
+      "year": 1841,
+      "label": "1841"
+    },
+    "died": {
+      "year": 1938,
+      "month": 3,
+      "day": 7,
+      "label": "7 March 1938"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "English",
+    "occupations": [
+      "businessman",
+      "omnibus manufacturer",
+      "politician"
+    ],
+    "affiliations": [
+      {
+        "group": "London General Omnibus Company"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "An omnibus maker in London",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Bayley was an English businessman and omnibus manufacturer. By 1868 he meant to bring most of the transport companies in [[London]] under the London General Omnibus Company, an idea he took from American practice. The [[Templars]] thwarted the plan."
+    },
+    {
+      "heading": "The deed",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "As the only omnibus manufacturer left in London, Bayley was harassed and threatened by the [[Blighters]], a gang with Templar ties, after the downfall of the omnibus firms [[Attaway Transport]] and [[Millner Company]]. The Blighters chased him through the streets by carriage until [[Evie Frye]] of the [[British Brotherhood of Assassins]] rescued him. The two rode to [[Pearl Attaway]]'s former omnibus factory, took the deed there and gave it back to Bayley, which made his family safe.\n\nIn return he introduced Evie to the founders of the London General Omnibus Company and told her they would begin supplying omnibuses to the city. The episode is the [[One Good Deed]] memory."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1841,
+      "label": "1841",
+      "text": "Born."
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Bayley plans to unite London's transport firms under the London General Omnibus Company. The Templars block him, and Evie Frye helps him recover a deed from Pearl Attaway's former factory.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Evie Frye",
+        "Templars",
+        "Pearl Attaway",
+        "One Good Deed"
+      ]
+    },
+    {
+      "year": 1938,
+      "month": 3,
+      "day": 7,
+      "label": "7 March 1938",
+      "text": "Dies."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Evie Frye",
+      "kind": "rescued-by",
+      "label": "rescuer",
+      "note": "She saved him from a Blighter chase and retrieved his deed."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "ally-of",
+      "label": "Assassin",
+      "note": "He introduced her to the founders of the London General Omnibus Company."
+    },
+    {
+      "to": "Blighters",
+      "kind": "enemy-of",
+      "label": "gang that threatened him"
+    },
+    {
+      "to": "Templars",
+      "kind": "enemy-of",
+      "label": "opponents of his plan",
+      "note": "They thwarted his scheme for the omnibus company."
+    },
+    {
+      "to": "London",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "supporting",
+      "note": "Omnibus maker who needs Evie's help in the One Good Deed memory."
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "mentioned",
+      "note": "Listed in a dossier on known Templars in London."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "*Assassin's Creed: Underworld* lists Bayley in a dossier of known Templars in London, though *Assassin's Creed: Syndicate* gives no evidence of such a tie."
+    },
+    {
+      "kind": "development",
+      "text": "A database entry was written for Bayley but cut from *Assassin's Creed: Syndicate*. It remains in the game's internal files."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Edward Bayley",
+      "url": "https://assassinscreed.fandom.com/wiki/Edward_Bayley",
+      "site": "acwiki"
+    }
+  ]
+}

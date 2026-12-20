@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 32,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-bloodlines",
+      "title": "Assassin's Creed: Bloodlines",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-bloodlines.wiki",
+      "source_chars": 21989,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-bloodlines.json",
+      "appears_in": []
+    }
+  ]
+}

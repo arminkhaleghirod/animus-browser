@@ -1,0 +1,81 @@
+{
+  "assignment": "wave1b",
+  "batch": 143,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "england",
+      "title": "England",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/en/england.wiki",
+      "source_chars": 3566,
+      "wikipedia": null,
+      "output": "data/entities/location/england.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Where Edward sails with Jennifer at the end"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The main theatre: the broken Anglo-Saxon kingdoms Eivor invades."
+        }
+      ]
+    },
+    {
+      "id": "anbar",
+      "title": "Anbar",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/an/anbar.wiki",
+      "source_chars": 3467,
+      "wikipedia": null,
+      "output": "data/entities/location/anbar.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Opening city of the thief life and the Winter Palace theft."
+        }
+      ]
+    },
+    {
+      "id": "fort-george",
+      "title": "Fort George",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fo/fort-george.wiki",
+      "source_chars": 3121,
+      "wikipedia": null,
+      "output": "data/entities/location/fort-george.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Charles Lee's refuge; Connor and Haytham duel there"
+        }
+      ]
+    },
+    {
+      "id": "mount-taygetos",
+      "title": "Mount Taygetos",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/mo/mount-taygetos.wiki",
+      "source_chars": 3102,
+      "wikipedia": null,
+      "output": "data/entities/location/mount-taygetos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Mountain where Kassandra was dropped and Alexios was lost"
+        }
+      ]
+    }
+  ]
+}

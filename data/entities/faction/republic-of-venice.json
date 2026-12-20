@@ -1,0 +1,296 @@
+{
+  "id": "republic-of-venice",
+  "type": "faction",
+  "wiki_title": "Republic of Venice",
+  "name": "Republic of Venice",
+  "aliases": [
+    "La Serenissima",
+    "Serene Republic",
+    "Most Serene Republic of Venice"
+  ],
+  "tagline": "Maritime city-state of northern Italy, ruled by a Doge and the Council of Ten",
+  "summary": "The Republic of Venice was a city-state in northern Italy, made up of the lands around Venice and many overseas possessions. A Doge headed the state and a web of councils governed it. In the Renaissance the Assassins and the Templars fought for control of the city.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 697,
+    "end": 1797,
+    "label": "Venetian Republic"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 697,
+      "label": "697"
+    },
+    "dissolved": {
+      "year": 1797,
+      "label": "1797"
+    },
+    "headquarters": "Palazzo Ducale di Venezia",
+    "leaders": [
+      {
+        "who": "Giovanni Mocenigo",
+        "from": 1478,
+        "to": 1485
+      },
+      {
+        "who": "Marco Barbarigo",
+        "from": 1485,
+        "to": 1486
+      },
+      {
+        "who": "Agostino Barbarigo",
+        "from": 1486,
+        "to": 1501
+      },
+      {
+        "who": "Leonardo Loredan"
+      }
+    ],
+    "creed": "To keep Venice free of the rule of any single lord."
+  },
+  "sections": [
+    {
+      "heading": "Government of the Serene Republic",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Lineage"
+      ],
+      "body": "The Republic of Venice, called La Serenissima, was founded in 697 and lasted until 1797. Its capital was [[Venice]]. Its currency was the [[Ducat|Venetian ducat]] and it kept a navy.\n\nThe Doge, an elder of the nobility held in the highest respect, was head of state and chief magistrate, and lived in the [[Palazzo Ducale di Venezia|Palazzo Ducale]]. The Great Council, also called the Major Council, was the main governing body and appointed him; its seats were hereditary. It elected the Pregadi, a senate that handled everyday legislation. As in [[Florence]], a Signoria existed: the Doge, his councilors and advisors (the Minor Council) and the leaders of the Quarantine, which acted as the supreme court for criminal and civil cases. The Collegio worked as the executive, much like a cabinet.\n\nThe Council of Ten sat from 1310 to 1797. It often worked in secret, but citizens generally judged its government of the city fair and effective. The three State Inquisitors guarded the Republic's security through spies, counterespionage and informers, so that no single lord could take Venice. One of them, Il Rosso (the red one, for his scarlet dress), came from the Doge's councilors. The other two, Il Negri (the black ones), came from the Ten."
+    },
+    {
+      "heading": "Doges and officers of the Renaissance",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Brotherhood of Venice"
+      ],
+      "body": "Four Doges took part in the Renaissance struggle between the [[Assassins]] and the [[Templars]] for the city. [[Giovanni Mocenigo]] ruled from 1478 to 1485, and ||@Assassin's Creed II: was poisoned by [[Carlo Grimaldi]]||. [[Marco Barbarigo]] held the office from 1485 to 1486, and ||@Assassin's Creed II: [[Ezio Auditore da Firenze]] assassinated him||. [[Agostino Barbarigo]] ruled from 1486 to 1501, and ||@Assassin's Creed: Project Legacy: [[Tessa Varzi]] and [[Francesco Vecellio]] poisoned him||. [[Leonardo Loredan]], who lived from 1436 to 1521, is the fourth, and appears in *Assassin's Creed: Brotherhood of Venice*.\n\nGrimaldi sat on the Council of Ten ||@Assassin's Creed II: until his death in 1485||. [[Silvio Barbarigo]] was the red State Inquisitor, which made him one of the Doge's councilors. ||@Assassin's Creed II: After Agostino's death the Inquisitors of the Great Council charged Agostino with taking bottles of wine as gifts and reselling them tax free \"beneath the staircase of the prisons\"||."
+    },
+    {
+      "heading": "War with the Ottomans",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "In 1683 the Republic joined the Great Turkish War against the [[Ottoman Empire]], in the Holy League organized by Pope Innocent XI. Venetian forces besieged [[Athens]], and the siege did great damage to the [[Parthenon]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 697,
+      "label": "697",
+      "text": "The Republic of Venice is founded.",
+      "place": "Venice"
+    },
+    {
+      "year": 1310,
+      "label": "1310",
+      "text": "The Council of Ten begins its sittings as one of the major governing bodies of the Republic.",
+      "place": "Venice"
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Giovanni Mocenigo begins his rule as Doge.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Giovanni Mocenigo"
+      ]
+    },
+    {
+      "year": 1485,
+      "label": "1485",
+      "text": "Marco Barbarigo becomes Doge. ||Mocenigo has been poisoned by Carlo Grimaldi of the Council of Ten, who dies the same year||.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Marco Barbarigo",
+        "Giovanni Mocenigo",
+        "Carlo Grimaldi"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1486,
+      "label": "1486",
+      "text": "Agostino Barbarigo becomes Doge. ||Marco Barbarigo's rule ends when Ezio Auditore da Firenze assassinates him||.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Agostino Barbarigo",
+        "Marco Barbarigo",
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1501,
+      "label": "1501",
+      "text": "Agostino Barbarigo's rule as Doge ends.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Agostino Barbarigo"
+      ]
+    },
+    {
+      "year": 1683,
+      "label": "1683",
+      "text": "The Republic joins the Great Turkish War against the Ottoman Empire, in the Holy League organized by Pope Innocent XI.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "refs": [
+        "Ottoman Empire"
+      ]
+    },
+    {
+      "year": 1687,
+      "label": "1687 to 1688",
+      "text": "Venetian forces besiege and occupy Athens, and the siege badly damages the Parthenon.",
+      "media": [
+        "Discovery Tour: Ancient Greece"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Parthenon"
+      ]
+    },
+    {
+      "year": 1797,
+      "label": "1797",
+      "text": "The Republic ends. Ludovico Manin is its last ruler.",
+      "place": "Venice"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Venice",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Italy",
+      "kind": "located-in",
+      "label": "nation"
+    },
+    {
+      "to": "Palazzo Ducale di Venezia",
+      "kind": "based-in",
+      "label": "Doge's residence"
+    },
+    {
+      "to": "Giovanni Mocenigo",
+      "kind": "commanded-by",
+      "label": "Doge",
+      "from": 1478,
+      "until": 1485
+    },
+    {
+      "to": "Marco Barbarigo",
+      "kind": "commanded-by",
+      "label": "Doge",
+      "from": 1485,
+      "until": 1486
+    },
+    {
+      "to": "Agostino Barbarigo",
+      "kind": "commanded-by",
+      "label": "Doge",
+      "from": 1486,
+      "until": 1501
+    },
+    {
+      "to": "Leonardo Loredan",
+      "kind": "commanded-by",
+      "label": "Doge"
+    },
+    {
+      "to": "Carlo Grimaldi",
+      "kind": "served-by",
+      "label": "member of the Council of Ten",
+      "note": "He sat on the Council until 1485."
+    },
+    {
+      "to": "Silvio Barbarigo",
+      "kind": "served-by",
+      "label": "red State Inquisitor",
+      "note": "As Il Rosso he was one of the Doge's councilors."
+    },
+    {
+      "to": "Assassins",
+      "kind": "enemy-of",
+      "label": "contending order",
+      "note": "Assassins and Templars struggled for control of Venice in the Renaissance."
+    },
+    {
+      "to": "Templars",
+      "kind": "enemy-of",
+      "label": "contending order",
+      "note": "Assassins and Templars struggled for control of Venice in the Renaissance."
+    },
+    {
+      "to": "Ottoman Empire",
+      "kind": "enemy-of",
+      "label": "opponent in the Great Turkish War",
+      "from": 1683
+    },
+    {
+      "to": "Papacy",
+      "kind": "ally-of",
+      "label": "Holy League organizer",
+      "note": "Pope Innocent XI organized the Holy League that Venice joined in 1683.",
+      "from": 1683
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Lineage",
+      "role": "minor",
+      "note": "First appearance."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "major",
+      "note": "Venetian state where Ezio hunts Barbarigo."
+    },
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor"
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Republic of Venice",
+      "url": "https://assassinscreed.fandom.com/wiki/Republic_of_Venice",
+      "site": "acwiki"
+    }
+  ]
+}

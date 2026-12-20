@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 67,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-the-imperial-jade-seal",
+      "title": "Assassin's Creed: The Imperial Jade Seal",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-the-imperial-jade-seal.wiki",
+      "source_chars": 3944,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-the-imperial-jade-seal.json",
+      "appears_in": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 48,
+  "of": 93,
+  "group": "chain 14 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/48.md",
+  "pages": [
+    {
+      "title": "The Huntress",
+      "slug": "the-huntress",
+      "path": "research/cache/acwiki/text/th/the-huntress.wiki",
+      "date": "873 CE",
+      "location": "Ledecestrescire, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 9384
+    },
+    {
+      "title": "Have You Seen This Man?",
+      "slug": "have-you-seen-this-man",
+      "path": "research/cache/acwiki/text/ha/have-you-seen-this-man.wiki",
+      "date": "c. 873 CE",
+      "location": "Ledecestrescire, Danish MerciaLincolnscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 18626
+    },
+    {
+      "title": "Archery Contest",
+      "slug": "archery-contest",
+      "path": "research/cache/acwiki/text/ar/archery-contest.wiki",
+      "date": "c. 873 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1110
+    }
+  ]
+}

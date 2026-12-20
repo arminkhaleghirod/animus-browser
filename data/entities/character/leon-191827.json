@@ -1,0 +1,161 @@
+{
+  "id": "leon-191827",
+  "type": "character",
+  "wiki_title": "Léon",
+  "name": "Léon",
+  "aliases": [],
+  "tagline": "Orphan and young thief of Saint-Denis who helped Arno Dorian in 1794",
+  "summary": "Léon was a boy thief raised in Madame Margot's orphanage in Saint-Denis, born in the 1780s. In August 1794 he spied on a band of raiders in the town's catacombs and ended up helping the Assassin Arno Dorian search for an artifact that Napoleon Bonaparte wanted. He appears in the *Dead Kings* expansion for *Assassin's Creed: Unity*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1780,
+    "end": 1794,
+    "label": "Revolutionary France"
+  },
+  "facts": {
+    "born": {
+      "year": 1780,
+      "circa": true,
+      "label": "1780s",
+      "place": "Kingdom of France"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "thief"
+    ],
+    "voice": "Eamon Stocks",
+    "first_appearance": "Dead Kings"
+  },
+  "sections": [
+    {
+      "heading": "An orphan in Saint-Denis",
+      "media": [
+        "Dead Kings"
+      ],
+      "body": "Léon was born in the 1780s to a Moorish mother and a Caucasian father. When he was two his parents left [[France]], because his mother was forced to go back to [[Spain]]. He was left outside the cloister of [[Saint-Denis]] with a note pinned to his shirt, and the monks took him to the orphanage run by Madame [[Margot]].\n\nHe was a difficult baby who kept Margot awake with his crying, and he stayed apart from the other children, playing alone at imaginary knights. By seven he knew every way out of the orphanage. He set himself dares: skinning hens while their owners hung out the laundry, taking pliers from the doctor before a tooth could be pulled, swimming rivers underwater.\n\nThe dares changed after he followed an aristocratic boy and girl whom a gang of [[Jacobins]] was chasing into the town's catacombs. ||The girl fell into a crevice and died||, but Léon's knowledge of the tunnels let him save her brother. He returned the boy to his mother in tears and came away convinced that he was meant to see justice done."
+    },
+    {
+      "heading": "Helping Arno Dorian",
+      "media": [
+        "Dead Kings"
+      ],
+      "body": "On 3 August 1794 Léon went into the catacombs to spy on the raiders who had lately arrived in town. He stayed hidden for a day before they caught him and took him to their captain, [[Philippe Rose]]. [[Napoleon Bonaparte]] appeared and told Rose to escort the boy to the surface, but once Napoleon had gone Rose ordered his men to kill him. The Assassin [[Arno Dorian]] reached the cell while the raiders were arguing over who would do it, and Léon's excitement gave away Arno's hiding place. Arno fought the raiders and freed him.\n\nArno had come for a manuscript by [[Nicolas de Condorcet]], which Léon had. The boy promised to hand it over later and gave Arno a [[Guillotine Gun]] he had stolen the day before. The two overheard Napoleon speaking with his lieutenant. Léon wanted to act on it, Arno held him back, and the argument ended with Léon crawling off through a hole in the wall. He later surrendered the manuscript in the orphanage garden, though Arno's cynicism disappointed him.\n\nArno came back, having decided to keep Napoleon from the [[Head of Saint Denis]]. He needed three paten plates from [[Dom Poirier]]'s list, had leads to only two, and Léon already held the third. Under the light of Margot's candle the plates turned out to form a map of the catacombs. Arno found the [[Saint-Denis Temple|temple]] but lacked a key, and Léon told him he had seen Napoleon's lieutenant at the market. Léon then followed Arno underground and watched from hiding as ||Rose ambushed Arno, who fell into a deep pit||. When the raiders left, Léon threw down the lantern Arno had dropped. The two embraced at the orphanage and parted."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1780,
+      "circa": true,
+      "label": "1780s",
+      "text": "Born to a Moorish mother and a Caucasian father in the Kingdom of France.",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Kingdom of France"
+    },
+    {
+      "year": 1782,
+      "circa": true,
+      "label": "Around 1782",
+      "text": "At the age of two he is left with a note outside the cloister of Saint-Denis after his mother is forced to return to Spain, and the monks take him to Margot's orphanage.",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Saint-Denis",
+      "refs": [
+        "Margot"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 8,
+      "day": 3,
+      "label": "3 August 1794",
+      "text": "Goes into the catacombs to spy on the raiders, is caught after a day and taken to Captain Philippe Rose, who orders him killed once Napoleon has left; Arno Dorian frees him.",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Saint-Denis",
+      "refs": [
+        "Philippe Rose",
+        "Arno Dorian",
+        "Napoleon Bonaparte"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 8,
+      "label": "August 1794, a few days later",
+      "text": "Léon and Arno combine the three paten plates, Arno finds the temple in the catacombs, and Léon tells him where to look for the key. Léon follows Arno down and throws him the lantern after the ambush.",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Saint-Denis Temple",
+      "refs": [
+        "Dom Poirier",
+        "Head of Saint Denis"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Arno Dorian",
+      "kind": "ally-of",
+      "label": "Assassin he helped",
+      "note": "Léon gave him the Condorcet manuscript and a stolen Guillotine Gun, and helped him find the temple."
+    },
+    {
+      "to": "Margot",
+      "kind": "ally-of",
+      "label": "keeper of the orphanage",
+      "note": "He grew up in her orphanage and left the plates and the manuscript in its care."
+    },
+    {
+      "to": "Philippe Rose",
+      "kind": "enemy-of",
+      "label": "raider captain",
+      "note": "Rose had him held captive and ordered his death."
+    },
+    {
+      "to": "Napoleon Bonaparte",
+      "kind": "enemy-of",
+      "label": "commandant",
+      "note": "Léon wanted to stop Napoleon's plans for the artifact."
+    },
+    {
+      "to": "Saint-Denis",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Kingdom of France",
+      "kind": "born-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Dead Kings",
+      "role": "supporting",
+      "note": "Child thief who holds Condorcet's stolen manuscript and works with Arno in the catacombs."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Léon is voiced by the Canadian actor Eamon Stocks and is one of the few characters in the game with a French accent."
+    },
+    {
+      "kind": "development",
+      "text": "His name comes from the Greek word leon, meaning lion. Lead scriptwriter Jeffrey Yohalem said the name and the boy's bond with Arno were meant to recall the 1994 film *Léon: The Professional*."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Léon",
+      "url": "https://assassinscreed.fandom.com/wiki/L%C3%A9on",
+      "site": "acwiki"
+    }
+  ]
+}

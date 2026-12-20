@@ -1,0 +1,239 @@
+{
+  "id": "river-thames",
+  "type": "location",
+  "wiki_title": "River Thames",
+  "name": "River Thames",
+  "aliases": [
+    "Tamesis"
+  ],
+  "tagline": "The main waterway of London, from the Viking occupation to the Victorian gang wars",
+  "summary": "The River Thames flows through southern England and is the main waterway of London. It is a setting in *Assassin's Creed: Syndicate* and its Jack the Ripper expansion, in *Assassin's Creed: Valhalla* and its Geirmund's Saga story, and in the modern-day story of *Assassin's Creed: Gold*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 871,
+    "end": 2019,
+    "label": "Viking Age to the present day"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "England",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A working river",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Valhalla – Sword of the White Horse"
+      ],
+      "body": "The River Thames crosses southern [[England]], and in the 19th century it was the busiest waterway of [[London]]. Industrial growth fouled its water. To get across, a riverboat was usually a better bet than swimming. The Latin name, Tamesis, appears in the Valhalla story *Sword of the White Horse*."
+    },
+    {
+      "heading": "The river under the Vikings",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Valhalla – Geirmund's Saga"
+      ],
+      "body": "In 871 [[Geirmund Hel-hide]] and the jarl [[Sidroc the Elder]] rode toward Readingum and met a fight between [[Vikings|Danes]] and [[Anglo-Saxons|Saxons]] by the river. Geirmund withdrew with the Danes but was clubbed and thrown into the water. He came round later and [[Guthrum]] found him in Readingum.\n\nIn 873 the reeves [[Erke Bodilsson]] and [[Stowe]] and the [[Raven Clan]] shieldmaiden [[Eivor Varinsdottir]] found several bodies in the Thames. The [[Order of the Ancients]] member [[Frideswid]] had dumped them there. ||@Assassin's Creed: Valhalla: Eivor kills Frideswid.|| Frideswid's fellow Order member [[Vicelin]], a Frankish sailor, then attacked Lunden from the river, meaning to raze the city. ||@Assassin's Creed: Valhalla: Eivor foils the plan by assassinating Vicelin aboard his longship.||\n\nIn 878, shortly ahead of the [[Battle of Chippenham]], [[Alfred the Great]] stationed the fyrds of [[Wiltshire]] and [[Berkshire]] along the Thames, since he thought Guthrum's army would approach that way."
+    },
+    {
+      "heading": "Templars, Blighters and the hulks",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Jack the Ripper (DLC)"
+      ],
+      "body": "In 1868 the [[Templars|Templar]] [[Edith Swinebourne]] oversaw the river. To win the borough from her, [[Jacob Frye|Jacob]] and [[Evie Frye]] had to clear out Templars and [[Blighters]]. Among them was [[Samuel Hargrave]], paid to patrol the Thames, where he drowned many victims. At the request of [[Jayadeep Mir|Henry Green]], the twins ||@Assassin's Creed: Syndicate: assassinated Hargrave and dumped his body in the river||. Once the Templars were gone, a [[gang war]] was staged to break the Blighters' grip on the borough for good, and ||@Assassin's Creed: Syndicate: Edith was killed during it||.\n\nIn the mid-1880s an unknown party bought the [[Deptford]] prison hulks. In 1888 [[John Billingsworth]] became chief warder of the Deptford hulk and went to work for [[Jack the Ripper]]. Evie boarded the hulk to release Jack's prisoners, and ||@Jack the Ripper (DLC): she assassinated Billingsworth||."
+    },
+    {
+      "heading": "Escape by boat in 2019",
+      "media": [
+        "Assassin's Creed: Gold"
+      ],
+      "body": "In 2019 an [[Abstergo Industries]] agent found the Assassins' hideout in London, and [[Gavin Banks]] killed the agent. Banks and [[Aliyah Khan]] then got away from the Templars by boat on the Thames."
+    }
+  ],
+  "moments": [
+    {
+      "year": 871,
+      "label": "871",
+      "text": "Geirmund Hel-hide meets a battle between Danes and Saxons near the Thames on the way to Readingum, is knocked into the river and is later found by Guthrum.",
+      "media": [
+        "Assassin's Creed: Valhalla – Geirmund's Saga"
+      ],
+      "refs": [
+        "Geirmund Hel-hide",
+        "Sidroc the Elder",
+        "Guthrum"
+      ]
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "Erke Bodilsson, Stowe and Eivor find bodies in the Thames dumped by the Order of the Ancients member Frideswid.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Erke Bodilsson",
+        "Stowe",
+        "Eivor Varinsdottir",
+        "Frideswid"
+      ]
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "Vicelin attacks Lunden from the river to raze it, and Eivor stops him by assassinating him aboard his longship.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Vicelin",
+        "Eivor Varinsdottir"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 878,
+      "circa": true,
+      "label": "c. 878",
+      "text": "Shortly before the Battle of Chippenham, Alfred the Great posts the fyrds of Wiltshire and Berkshire to watch the Thames against an attack by Guthrum's army.",
+      "media": [
+        "Assassin's Creed: Valhalla – Geirmund's Saga"
+      ],
+      "refs": [
+        "Alfred the Great",
+        "Battle of Chippenham",
+        "Guthrum"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "The Templar Edith Swinebourne oversees the Thames. Jacob and Evie Frye remove Samuel Hargrave, who had been hired to patrol it.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Edith Swinebourne",
+        "Samuel Hargrave",
+        "Jacob Frye",
+        "Evie Frye"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "A gang war is arranged to break the Blighters' hold on the borough. Edith Swinebourne is killed during it.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Edith Swinebourne",
+        "Blighters"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1885,
+      "circa": true,
+      "label": "Mid-1880s",
+      "text": "An unknown party buys the Deptford prison hulks.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "refs": [
+        "Deptford"
+      ]
+    },
+    {
+      "year": 1888,
+      "label": "1888",
+      "text": "John Billingsworth becomes chief warder of the Deptford hulk and works for Jack the Ripper. Evie Frye boards the hulk to free the prisoners and assassinates him.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "refs": [
+        "John Billingsworth",
+        "Jack the Ripper",
+        "Evie Frye"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    },
+    {
+      "year": 2019,
+      "label": "2019",
+      "text": "Gavin Banks and Aliyah Khan escape Abstergo's agents in London by taking a boat on the Thames.",
+      "media": [
+        "Assassin's Creed: Gold"
+      ],
+      "refs": [
+        "Gavin Banks",
+        "Aliyah Khan"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city on its banks",
+      "note": "It is the city's main waterway."
+    },
+    {
+      "to": "England",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Templar-held waterway that Jacob and Evie Frye clear."
+    },
+    {
+      "media": "Jack the Ripper (DLC)",
+      "role": "setting",
+      "note": "Site of the Deptford hulk where Evie Frye confronts John Billingsworth."
+    },
+    {
+      "media": "Assassin's Creed: Gold",
+      "role": "setting",
+      "note": "Gavin Banks and Aliyah Khan escape along it by boat."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "setting",
+      "note": "Geirmund is knocked into the river during a battle."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "Eivor deals with the Order of the Ancients along the river at Lunden."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Sword of the White Horse",
+      "role": "mentioned",
+      "note": "Named in its Latin form, Tamesis."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "River Thames",
+      "url": "https://assassinscreed.fandom.com/wiki/River_Thames",
+      "site": "acwiki"
+    }
+  ]
+}

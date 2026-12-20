@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 26,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "crawford-starrick",
+      "title": "Crawford Starrick",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/cr/crawford-starrick.wiki",
+      "source_chars": 21492,
+      "wikipedia": null,
+      "output": "data/entities/character/crawford-starrick.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Templar Grand Master controlling 1868 London"
+        }
+      ]
+    }
+  ]
+}

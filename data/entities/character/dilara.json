@@ -1,0 +1,169 @@
+{
+  "id": "dilara",
+  "type": "character",
+  "wiki_title": "Dilara",
+  "name": "Dilara",
+  "aliases": [],
+  "tagline": "Ottoman spy who led an informant cell inside the Byzantine Templars' base in Cappadocia",
+  "summary": "Dilara was raised in the harem of Topkapı Palace and became an envoy for the Janissaries. In 1512 she led a small group of Ottoman spies in Derinkuyu, Cappadocia, on the orders of the Janissary captain Tarik Barleti. She is a supporting character in *Assassin's Creed: Revelations*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1512,
+    "end": 1512,
+    "label": "Ottoman Empire, early 16th century"
+  },
+  "facts": {
+    "gender": "female",
+    "species": "human",
+    "nationality": "Ottoman",
+    "occupations": [
+      "spy",
+      "envoy for the Janissaries"
+    ],
+    "affiliations": [
+      {
+        "group": "Ottoman Empire"
+      },
+      {
+        "group": "Janissaries",
+        "role": "envoy"
+      }
+    ],
+    "voice": "Nadia Verrucci",
+    "first_appearance": "Assassin's Creed: Revelations"
+  },
+  "sections": [
+    {
+      "heading": "From the harem to the Janissaries",
+      "body": "Dilara was born and raised in the harem of [[Topkapı Palace]] in [[Constantinople]], where girls were taught to honor the Sultan and his family and to aim for a respectable place and a good husband. She rebelled against those limits and gained a name for bad manners and boldness, which she did not mind.\n\nThe [[Janissaries|Janissary]] [[Tarik Barleti]] admired her nerve and charm. Partly out of kindness and partly to win her affection, he arranged her release from the harem so that she could work as an envoy for the Janissaries. She did not return his feelings, and that remained a grief to him in later years.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "heading": "The spies of Derinkuyu",
+      "body": "In 1512 Tarik sent Dilara and several other Ottomans to spy on the [[Byzantine Rite of the Templar Order|Byzantine Templars]] in their base at [[Derinkuyu]] in [[Cappadocia]]. She was the only woman among them and counted herself their leader. Tarik had gained the allegiance of the Byzantine leader [[Manuel Palaiologos]] and had sold him rifles that did not work, without Manuel knowing. The spies were to watch Manuel's movements and the rifles, then follow the Templars to [[Bursa]], where a Janissary ambush waited.\n\n||[[Ezio Auditore da Firenze]] believed Tarik's Templar pretense and assassinated him.|| ||With his dying words Tarik sent the Assassin to Cappadocia to help the spies bring the Templars down.||\n\nIn March 1512 the Byzantines discovered the spies and captured them. Dilara was dressed as a slave and slipped away. A week later Ezio arrived and picked her out with Eagle Vision. She led him to a quiet corner and drew a dagger on him before he persuaded her that Tarik had sent him.\n\nSoon afterwards she was seized by guards and locked in a cell. Ezio found her there and the two overheard Manuel talking to the Turkmen renegade [[Shahkulu]]. Shahkulu called some of the prisoners \"fragile\", ||admitting he had killed them||, and ordered Dilara brought to the chapel, where he meant to beat several of the spies to death. Ezio freed her first. She blessed the dead, then ran to the chapel with a vow to kill Shahkulu and found him beating another spy, [[Janos]]. Ezio talked her out of attacking and ||killed Shahkulu himself||.\n\nDilara admitted the rifles were fake but the gunpowder was real. Ezio told her and the surviving spies to stay hidden until they heard explosions from the powder stores. She objected that the blasts would panic the city, but he needed them to draw out Manuel, and she left with the others to find safety.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "heading": "Character",
+      "body": "Dilara was brash and strong-willed, loyal to Tarik and protective of her men, and she stayed hidden among the enemy even after her companions were taken. She told Ezio she was there to rescue her men, not to make friends, and did not thank him for the release. She showed real concern for the spies and for the people of Derinkuyu. Her weapon was a [[Romani Stiletto]].",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Dilara and several other Ottoman spies infiltrate the Byzantine Templar base at Derinkuyu on Tarik Barleti's orders.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Derinkuyu"
+    },
+    {
+      "year": 1512,
+      "month": 3,
+      "label": "March 1512",
+      "text": "The Byzantines capture the spies. Dilara escapes notice dressed as a slave, and a week later meets Ezio, who then frees her from a cell and stops her attack on Shahkulu.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Derinkuyu",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Shahkulu"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Tarik Barleti",
+      "kind": "served",
+      "label": "Janissary captain",
+      "note": "She spied for him and served him loyally without returning his affection."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "Assassin ally",
+      "note": "They worked together to drive the Byzantine Templars out of Derinkuyu."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "rescued-by",
+      "label": "Assassin who freed her",
+      "note": "Ezio freed her from a cell in Derinkuyu."
+    },
+    {
+      "to": "Shahkulu",
+      "kind": "enemy-of",
+      "label": "Turkmen renegade",
+      "note": "He had her fellow spies killed and meant to have her brought to the chapel for a beating."
+    },
+    {
+      "to": "Manuel Palaiologos",
+      "kind": "enemy-of",
+      "label": "Byzantine Templar leader",
+      "note": "The spies watched him on Tarik's orders."
+    },
+    {
+      "to": "Janos",
+      "kind": "ally-of",
+      "label": "fellow spy",
+      "note": "She helped him up after Shahkulu's attack."
+    },
+    {
+      "to": "Janissaries",
+      "kind": "member-of",
+      "label": "Envoy"
+    },
+    {
+      "to": "Topkapı Palace",
+      "kind": "born-in"
+    },
+    {
+      "to": "Derinkuyu",
+      "kind": "based-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "supporting",
+      "note": "Tarik's informant who aids Ezio in Cappadocia"
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Her clothes resemble those of the beggars of Constantinople.",
+      "kind": "development"
+    },
+    {
+      "text": "In the memory \"The Spy Who Shunned Me\", Dilara glows red under Eagle Sense although she is an ally. In \"The Hidden City\" the marker over her head is blue while her footstep trail is red.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Dilara is a Turkish name that traditionally means 'lover', and can also be rendered 'she who delights the heart'.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dilara",
+      "url": "https://assassinscreed.fandom.com/wiki/Dilara",
+      "site": "acwiki"
+    }
+  ]
+}

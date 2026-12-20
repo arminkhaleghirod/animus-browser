@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 72,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-fragments-the-highlands-children",
+      "title": "Assassin's Creed: Fragments – The Highlands Children",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-fragments-the-highlands-children.wiki",
+      "source_chars": 62702,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-fragments-the-highlands-children.json",
+      "appears_in": []
+    }
+  ]
+}

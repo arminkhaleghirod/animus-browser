@@ -1,0 +1,113 @@
+{
+  "id": "krokodilopolis",
+  "type": "location",
+  "wiki_title": "Krokodilopolis",
+  "name": "Krokodilopolis",
+  "aliases": [
+    "Shedet",
+    "Crocodile City"
+  ],
+  "tagline": "Egyptian city of the Faiyum Oasis, centre of crocodile-god worship and home to a gladiatorial arena",
+  "summary": "Krokodilopolis was an ancient Egyptian city in the Faiyum Oasis, west of the Nile. It was a centre of the cult of the crocodile-god Sobek and had a gladiatorial arena. Under Ptolemy XIII its nomarch was Berenike.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Faiyum Oasis",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "City of the crocodile-god",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The city was called Shedet until the [[Ptolemaic dynasty]]. It was the main seat of the cult of [[Sobek]], the crocodile-god, and had a large [[Temple of Sobek|temple]] for him, and for this reason it was later renamed Krokodilopolis, \"Crocodile City\". Its landmarks include the [[Krokodilopolis Arena]] and an [[Obelisk, Krokodilopolis|obelisk]]."
+    },
+    {
+      "heading": "The Guardians of Siwa, 48 BCE",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 48 BCE, under [[Ptolemy XIII]], the nomarch of the region was [[Berenike]]. The [[Medjay]] [[Bayek]] of [[Siwa]] came to the city looking for whoever had killed [[Shadya]], the daughter of [[Hotephres]]. He met his old friend [[Kensa]] there, and the two fought as the gladiator duo called the Guardians of Siwa, climbing the ranks of the arena. ||Bayek learned that Berenike was the Crocodile and Shadya's killer, and assassinated her at her villa in the [[Kerkesoucha Granary]]||."
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek of Siwa arrives in Krokodilopolis searching for the killer of Shadya, and fights in the arena with Kensa as the Guardians of Siwa.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Kensa",
+        "Shadya",
+        "Krokodilopolis Arena"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek identifies Berenike as the Crocodile and kills her at her villa in the Kerkesoucha Granary.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Kerkesoucha Granary",
+      "refs": [
+        "Bayek",
+        "Berenike"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Faiyum Oasis",
+      "kind": "located-in",
+      "label": "oasis region",
+      "note": "The city lay west of the Nile."
+    },
+    {
+      "to": "Egypt",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Sobek",
+      "kind": "owned-by",
+      "label": "patron god",
+      "note": "The city was a centre of his worship and held his temple.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "owned-by",
+      "label": "Order of the Ancients",
+      "note": "Berenike, a member, was nomarch of the region and city.",
+      "certainty": "inferred",
+      "spoiler": "minor"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Bayek joins the arena as a gladiator while hunting the Crocodile."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Krokodilopolis",
+      "url": "https://assassinscreed.fandom.com/wiki/Krokodilopolis",
+      "site": "acwiki"
+    }
+  ]
+}

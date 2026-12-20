@@ -1,0 +1,136 @@
+{
+  "id": "arsuf",
+  "type": "location",
+  "wiki_title": "Arsuf",
+  "name": "Arsuf",
+  "aliases": [
+    "Arsur",
+    "Apollonia"
+  ],
+  "tagline": "Coastal city in the Holy Land and site of the 1191 battle between Richard I and Saladin",
+  "summary": "Arsuf, also called Arsur or Apollonia, was a city on a cliff above the Mediterranean Sea. It changed hands between Persians, Seleucids, Romans, Muslims and Crusaders over many centuries. In 1191 Richard I of England and Saladin fought a battle on the plains around it, and Altaïr visited the area in *Assassin's Creed*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -550,
+    "end": 1265,
+    "label": "Phoenician foundation to 1265"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Jerusalem",
+    "real_world": true,
+    "coordinates": {
+      "lat": 32.1953,
+      "lon": 34.8067
+    },
+    "status": "destroyed by the Mamluks in 1265"
+  },
+  "sections": [
+    {
+      "heading": "From Phoenician port to Crusader lordship",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "Phoenicians founded the city in the 6th or 5th century BCE, and it began under [[Achaemenid Empire|Persian]] rule. In the Hellenistic period the Seleucids held it as an anchorage town and renamed it Apollonia. Under [[Roman Empire|Roman rule]] it grew into a settlement on the coastal road, the Via Maris. An earthquake partly destroyed it in 113 CE, but it recovered and traded with [[Italy]] and North Africa. Muslims took it in 640 CE, restored the name Arsuf and walled it against [[Byzantine Empire|Byzantine]] raids from the sea.\n\nIn 1101 a [[Crusaders|Crusader]] army under Baldwin I of Jerusalem took it. The Crusaders called it Arsur, rebuilt the walls and made it a lordship of the Kingdom of [[Jerusalem]]. [[Saracens]] retook it in 1187."
+    },
+    {
+      "heading": "The Third Crusade",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "In 1191 the [[Battle of Arsuf]] was fought on the plains near the city between the Crusader army of [[Richard I of England]] and the Saracen forces of [[Saladin]]. The Levantine Assassin [[Altaïr Ibn-La'Ahad]] came to the area looking for [[Robert de Sablé]], who was joining Richard for a briefing before the fight. Scouting parties from both sides were scattered over the plains, and the main army moved along the coast road. Altaïr fought through, killing many Crusader and Saracen soldiers.\n\nAt the camp, Templars surrounded him, but Richard allowed him to speak. Altaïr accused de Sablé of plotting against the king, and de Sablé dismissed it as nonsense. Richard ordered a duel to decide which man God favored. ||@Assassin's Creed: Altaïr won, and the dying de Sablé told him that the Assassin Mentor [[Al Mualim]] had secretly been a Templar ally. With Richard's consent Altaïr left for [[Masyaf]] to confront his master.|| The Crusaders won the battle and took the city.\n\nThe [[Knights Hospitalier]] held Arsuf by 1261. Sultan Baybars took it in 1265 after a siege of 40 days, and the [[Mamluks]] razed it so completely that nobody rebuilt it until a small village appeared in the late 1590s, under the [[Ottoman Empire]]. In 1924 the remains were absorbed into the settlement of Herzliya."
+    }
+  ],
+  "moments": [
+    {
+      "year": -550,
+      "circa": true,
+      "label": "6th or 5th century BCE",
+      "text": "Phoenicians found the city, which begins under Persian rule.",
+      "certainty": "canon"
+    },
+    {
+      "year": 113,
+      "label": "113 CE",
+      "text": "An earthquake partly destroys the city.",
+      "certainty": "canon"
+    },
+    {
+      "year": 640,
+      "label": "640 CE",
+      "text": "Muslims capture the city and restore the name Arsuf.",
+      "certainty": "canon"
+    },
+    {
+      "year": 1101,
+      "label": "1101",
+      "text": "An army of Crusaders under Baldwin I of Jerusalem takes the city and makes it the Lordship of Arsur.",
+      "certainty": "canon"
+    },
+    {
+      "year": 1187,
+      "label": "1187",
+      "text": "Saracens recapture the city.",
+      "certainty": "canon"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "The Battle of Arsuf is fought on the plains near the city. Altaïr arrives there in search of Robert de Sablé.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Battle of Arsuf",
+        "Altaïr Ibn-La'Ahad",
+        "Robert de Sablé"
+      ]
+    },
+    {
+      "year": 1265,
+      "label": "1265",
+      "text": "Sultan Baybars captures Arsuf from the Hospitallers after a siege of 40 days, and the Mamluks destroy the town.",
+      "certainty": "canon"
+    },
+    {
+      "year": 1924,
+      "label": "1924",
+      "text": "The ruins are absorbed into the settlement of Herzliya.",
+      "certainty": "canon"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Jerusalem",
+      "kind": "located-in",
+      "label": "Kingdom of Jerusalem",
+      "note": "The Crusaders made it a lordship of the kingdom in 1101."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "setting",
+      "note": "Altaïr crosses the battlefield in search of Robert de Sablé and duels him in the Crusader camp."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "setting"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Arsuf",
+      "url": "https://assassinscreed.fandom.com/wiki/Arsuf",
+      "site": "acwiki"
+    },
+    {
+      "title": "Apollonia–Arsuf",
+      "url": "https://en.wikipedia.org/wiki/Apollonia%E2%80%93Arsuf",
+      "site": "wikipedia"
+    }
+  ]
+}

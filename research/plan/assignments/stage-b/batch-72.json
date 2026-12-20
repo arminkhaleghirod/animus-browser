@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 72,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "continental-army",
+      "title": "Continental Army",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/co/continental-army.wiki",
+      "source_chars": 4138,
+      "wikipedia": null,
+      "output": "data/entities/faction/continental-army.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Washington's army, which Connor fights alongside and against"
+        }
+      ]
+    },
+    {
+      "id": "iga-ikki",
+      "title": "Iga ikki",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ig/iga-ikki.wiki",
+      "source_chars": 3783,
+      "wikipedia": null,
+      "output": "data/entities/faction/iga-ikki.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Autonomous shinobi league of Iga that Naoe's family serves."
+        }
+      ]
+    },
+    {
+      "id": "roman-republic",
+      "title": "Roman Republic",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ro/roman-republic.wiki",
+      "source_chars": 3733,
+      "wikipedia": null,
+      "output": "data/entities/faction/roman-republic.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Invading power under Caesar that the Order manipulates."
+        }
+      ]
+    },
+    {
+      "id": "wessex",
+      "title": "Wessex",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/we/wessex.wiki",
+      "source_chars": 2369,
+      "wikipedia": null,
+      "output": "data/entities/faction/wessex.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Alfred's kingdom and the main English opposition to the Norse."
+        }
+      ]
+    }
+  ]
+}

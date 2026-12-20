@@ -1,0 +1,161 @@
+{
+  "id": "mount-taygetos",
+  "type": "location",
+  "wiki_title": "Mount Taygetos",
+  "name": "Mount Taygetos",
+  "aliases": [
+    "Profitis Ilias",
+    "Prophet Elias",
+    "Pentadaktylos"
+  ],
+  "tagline": "Highest peak of the Taygetos range in the Peloponnese, Greece",
+  "summary": "Mount Taygetos is the highest peak of the mountain range of the same name in the Peloponnese, Greece. In *Assassin's Creed: Odyssey* it is the cliff where the Cult of Kosmos had the infant Alexios condemned in 451 BCE, and where his sister Kassandra and her mother Myrrine return years later.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -451,
+    "end": -422,
+    "label": "Classical Lakonia"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Peloponnese",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The mountain",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Taygetos is the highest peak of the [[Chasms of Taygetos|range]] that runs through the [[Peloponnese]]. Its name is among the oldest recorded, since it appears in [[Homer]]'s [[Odyssey (epic poem)|*Odyssey*]]. From Byzantine times until the 19th century it was also called Pentadaktylos, \"five-fingered\". Its other name is Profitis Ilias, or Prophet Elias.\n\nTradition holds that the twins [[Kastor and Polydeukes]] were born on the mountain, a claim the game records at its Altar of the Dioskouroi in Lakonia. Visiting around 429 BCE, [[Kassandra]] said, \"The gods can keep Olympus.\""
+    },
+    {
+      "heading": "The sentence of 451 BCE",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In 451 BCE the infant [[Alexios]] was condemned to death. The acting [[Pythia]] of the [[Sanctuary of Delphi]], [[Praxithea]], had foretold that the younger grandchild of [[Leonidas I of Sparta|Leonidas]] would ruin [[Sparta]], and the [[Cult of Kosmos]] ordered the child killed. Kassandra tried to save her brother. ||She pushed both him and the priest holding him off the cliff and they appeared to die||. The girl was sentenced to death for it, and her stepfather [[Nikolaos]] carried out the sentence by dropping her from the mountain. ||Both children lived and grew up as fierce warriors||."
+    },
+    {
+      "heading": "The return in 422 BCE",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (The Official Novelization)"
+      ],
+      "body": "In 422 BCE Kassandra and her mother [[Myrrine]] went back to the mountain ||@Assassin's Creed: Odyssey: to face Alexios, now the Cult's enforcer, known as Deimos||. In the novelization, ||@Assassin's Creed: Odyssey (The Official Novelization): when Deimos threatened Myrrine's life, Kassandra decided her brother was beyond saving and fought him. She killed him and pushed his body off the cliff||."
+    }
+  ],
+  "moments": [
+    {
+      "year": -451,
+      "label": "451 BCE",
+      "text": "The infant Alexios is condemned on the mountain on the order of the Cult of Kosmos, after Praxithea's prophecy about Leonidas's younger grandchild.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Alexios",
+        "Praxithea",
+        "Cult of Kosmos"
+      ]
+    },
+    {
+      "year": -451,
+      "label": "451 BCE",
+      "text": "Kassandra pushes Alexios and the priest holding him off the cliff, and her stepfather Nikolaos then drops her from the mountain. Both children survive.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Kassandra",
+        "Alexios",
+        "Nikolaos"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -429,
+      "circa": true,
+      "label": "c. 429 BCE",
+      "text": "Kassandra visits the mountain and praises its view.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Kassandra"
+      ]
+    },
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "Kassandra and Myrrine return to confront Alexios, now the Cult's enforcer Deimos.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (The Official Novelization)"
+      ],
+      "refs": [
+        "Kassandra",
+        "Myrrine",
+        "Alexios"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "In the novelization Kassandra kills Deimos on the mountain and pushes his body off the cliff.",
+      "media": [
+        "Assassin's Creed: Odyssey (The Official Novelization)"
+      ],
+      "refs": [
+        "Kassandra",
+        "Alexios"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey (The Official Novelization)"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Peloponnese",
+      "kind": "located-in",
+      "label": "peninsula"
+    },
+    {
+      "to": "Chasms of Taygetos",
+      "kind": "part-of",
+      "label": "mountain range",
+      "note": "It is the highest peak of the range."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "Where Alexios is condemned and Kassandra is dropped in 451 BCE, and where the family meets again in 422 BCE."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (The Official Novelization)",
+      "role": "setting",
+      "note": "The final confrontation between Kassandra and Deimos takes place on the mountain."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Mount Taygetos",
+      "url": "https://assassinscreed.fandom.com/wiki/Mount_Taygetos",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-a",
+  "batch": 24,
+  "of": 46,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "noob",
+      "title": "Noob",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/no/noob.wiki",
+      "source_chars": 5702,
+      "wikipedia": null,
+      "output": "data/entities/character/noob.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "protagonist",
+          "note": "Playable Abstergo research analyst reliving Edward's memories"
+        }
+      ]
+    }
+  ]
+}

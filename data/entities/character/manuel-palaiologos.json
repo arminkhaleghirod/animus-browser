@@ -1,0 +1,291 @@
+{
+  "id": "manuel-palaiologos",
+  "type": "character",
+  "wiki_title": "Manuel Palaiologos",
+  "name": "Manuel Palaiologos",
+  "aliases": [
+    "Emperor Manuel"
+  ],
+  "tagline": "Byzantine heir and Templar who plotted to win back Constantinople from the Ottomans",
+  "summary": "Manuel Palaiologos was born in 1455 into the Byzantine imperial family. He joined the Templar Order in his youth, then lived in Constantinople as a model Ottoman subject while building a hidden army of Byzantine Templars in Cappadocia. He is the antagonist of *Assassin's Creed: Revelations*, where Ezio Auditore pursues him for a Masyaf Key.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1455,
+    "end": 1512,
+    "label": "Byzantine and Ottoman Constantinople"
+  },
+  "facts": {
+    "born": {
+      "year": 1455,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1455"
+    },
+    "died": {
+      "year": 1512,
+      "month": 3,
+      "label": "March 1512",
+      "place": "Derinkuyu",
+      "cause": "sword wound in a duel",
+      "killer": "Ezio Auditore da Firenze"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Byzantine",
+    "occupations": [
+      "nobleman",
+      "Templar",
+      "leader of the Byzantine Templars"
+    ],
+    "affiliations": [
+      {
+        "group": "Byzantines"
+      },
+      {
+        "group": "Templars"
+      },
+      {
+        "group": "Byzantine Rite of the Templar Order",
+        "role": "leader"
+      }
+    ],
+    "historical": true,
+    "voice": "Vlasta Vrána",
+    "first_appearance": "Assassin's Creed: Revelations"
+  },
+  "sections": [
+    {
+      "heading": "An heir in exile",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Manuel was born in 1455 at Glarentza in the Despotate of the Morea, two years after the [[Fall of Constantinople]], an heir to the Byzantine throne and son of Thomas Palaiologos, one of the two Despots of the Morea. In 1460 the Ottomans invaded and the family fled to [[Korfu|Corfu]], and later to [[Rome]], where Thomas converted to Catholicism and was recognized as Byzantine Emperor.\n\nIn Rome, Manuel and his brother [[Andreas Palaiologos|Andreas]] dreamed of reviving the empire. Through Andreas, Manuel met Cardinal [[Rodrigo Borgia]], [[Grand Master of the Templar Order|Grand Master]] of the [[Roman Rite of the Templar Order|Italian Templars]], and [[Cem]], the exiled brother of the Ottoman Sultan [[Bayezid II]]. Both brothers joined the Templar Order, and with Rodrigo's support they planned to take Constantinople and restore the empire. Andreas wanted to take back the throne by force, while Manuel preferred subtler means."
+    },
+    {
+      "heading": "A Byzantine among the Ottomans",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "body": "At some point after 1485 Manuel moved to [[Constantinople]] and offered his rights to the Byzantine throne to Sultan Bayezid II in return for a large pension. Andreas, who stayed in Rome, took this as a betrayal. Posing as a wealthy Ottoman citizen, Manuel converted to [[Islam]] and became a model subject. In the 1490s Rodrigo became Pope Alexander VI and lost interest in the Palaiologoi's plans, so the brothers carried on alone. Andreas, who had lived on the Pope's generosity, died in poverty in Rome in 1502 and left Manuel the only male claimant.\n\nAn [[Little Judgment Day|earthquake]] struck Constantinople in 1509 and Bayezid moved his court to [[Adrianople|Edirne]]. Manuel took the chance to raise an army of Byzantine Templars in the city. With the Sultan away they worked more openly and began attacking the [[Assassins]] of Constantinople, who had known decades of relative peace. A secret war between Byzantines and Ottomans spread across the empire.\n\nManuel ran the operation from the underground city of Derinkuyu in Cappadocia. The Sultan, busy with his son [[Selim I|Selim]] over the succession, did not know the Byzantines existed. ||@Assassin's Creed: Revelations: Prince [[Ahmet]], Bayezid's eldest son and favored heir, was drawn to the Templars' ideas, joined them, and rose through the ranks. Younger and more charismatic than Manuel, he quietly took leadership of the Byzantine Templars from him.||"
+    },
+    {
+      "heading": "The Masyaf Key and the arsenal",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Manuel was given a place in the Templar expedition to [[Masyaf]], which was after the [[Masyaf Key]]s that opened the [[Library of Altaïr Ibn-La'Ahad|library]] of the Levantine Mentor [[Altaïr Ibn-La'Ahad]]. Guided by the journal *The Secret Crusade* by [[Niccolò Polo]], the Templars found a Masyaf Key in the tunnels under [[Topkapı Palace]], and it passed into Manuel's hands.\n\nIn late 1511 he made a deal with [[Tarik Barleti]], captain of the Ottoman [[Janissary|Janissaries]], to buy guns for his hidden army. With his fellow Templar [[Shahkulu]], a Turkmen renegade, he met Tarik in Constantinople and inspected the weapons in the [[Harbor of Theodosius|arsenal]]. They then sailed for Cappadocia. [[Ezio Auditore da Firenze|Ezio Auditore]], Mentor of the [[Italian Brotherhood of Assassins|Italian Assassins]], followed."
+    },
+    {
+      "heading": "Ezio in Derinkuyu",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "spoiler": "major",
+      "body": "Once Ezio reached Derinkuyu the Byzantine Templars in the city were steadily cut down, and Ezio killed Shahkulu. After Ezio blew up the Templar munitions stores, Manuel appeared in public to calm and rally the alarmed townspeople. When he saw Ezio he panicked and ran deeper into the caverns, with the Assassin in pursuit.\n\nAt an underground river Manuel could go no further and had to face him. He drew his sword and dueled Ezio, but was quickly outmatched and took a fatal blow. As he died he handed Ezio his Masyaf Key and challenged him to see whether he could reach Altaïr's library alive."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1455,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1455",
+      "text": "Manuel is born at Glarentza in the Despotate of the Morea.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 1460,
+      "label": "1460",
+      "text": "The Ottomans invade the Morea and the Palaiologoi flee to Corfu, then on to Rome.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Korfu"
+    },
+    {
+      "year": 1485,
+      "label": "After 1485",
+      "text": "Manuel moves to Constantinople and sells his throne claim to Bayezid II for a pension.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Bayezid II",
+        "Andreas Palaiologos"
+      ]
+    },
+    {
+      "year": 1502,
+      "label": "1502",
+      "text": "Andreas dies in poverty in Rome, leaving Manuel the only male claimant to the Byzantine throne.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Andreas Palaiologos"
+      ]
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "An earthquake strikes Constantinople and Bayezid moves his court to Edirne. Manuel begins raising an army of Byzantine Templars.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Little Judgment Day",
+        "Bayezid II"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "Late 1511",
+      "circa": true,
+      "text": "Manuel and Shahkulu meet Tarik Barleti in Constantinople and inspect the guns in the arsenal.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Harbor of Theodosius",
+      "refs": [
+        "Tarik Barleti",
+        "Shahkulu"
+      ]
+    },
+    {
+      "year": 1512,
+      "month": 3,
+      "label": "March 1512",
+      "text": "Ezio kills Manuel at Derinkuyu, and Manuel gives him his Masyaf Key.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Derinkuyu",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Masyaf Key"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Andreas Palaiologos",
+      "kind": "sibling-of",
+      "label": "brother",
+      "note": "They joined the Templars together, but Andreas saw Manuel's deal with Bayezid as a betrayal."
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "ally-of",
+      "label": "Templar patron",
+      "note": "His support backed the brothers' plan to retake Constantinople until Rodrigo became Pope."
+    },
+    {
+      "to": "Bayezid II",
+      "kind": "enemy-of",
+      "label": "sultan he served in public",
+      "note": "Manuel sold him his throne claim for a pension while plotting to retake the city."
+    },
+    {
+      "to": "Shahkulu",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "Tarik Barleti",
+      "kind": "ally-of",
+      "label": "gun supplier",
+      "note": "Sold him guns for the army in Cappadocia."
+    },
+    {
+      "to": "Ahmet",
+      "kind": "predecessor-of",
+      "label": "successor as leader",
+      "note": "Ahmet took command of the Byzantine Templars from him.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of",
+      "label": "Assassin Mentor who hunted him"
+    },
+    {
+      "to": "Templars",
+      "kind": "member-of"
+    },
+    {
+      "to": "Byzantine Rite of the Templar Order",
+      "kind": "leader-of",
+      "label": "leader of the Byzantine Templars"
+    },
+    {
+      "to": "Masyaf Key",
+      "kind": "owner-of"
+    },
+    {
+      "to": "Constantinople",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Derinkuyu",
+      "kind": "based-in"
+    },
+    {
+      "to": "Derinkuyu",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "||The real Manuel Palaiologos died in Constantinople in the last years of Sultan Bayezid II's reign.||"
+    },
+    {
+      "kind": "continuity",
+      "text": "Some heralds in the multiplayer mode of *Assassin's Creed: Revelations* call him Emperor Manuel. If he had taken the imperial title, he would be Manuel III Palaiologos."
+    },
+    {
+      "kind": "continuity",
+      "text": "||Manuel led the Byzantine Templars until Ahmet displaced him, but no source says whether he held the title of Grand Master.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Manuel Palaiologos",
+      "url": "https://assassinscreed.fandom.com/wiki/Manuel_Palaiologos",
+      "site": "acwiki"
+    }
+  ]
+}

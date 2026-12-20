@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 84,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "lisbon",
+      "title": "Lisbon",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/li/lisbon.wiki",
+      "source_chars": 6827,
+      "wikipedia": null,
+      "output": "data/entities/location/lisbon.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Site of the Piece of Eden and the 1755 earthquake."
+        }
+      ]
+    },
+    {
+      "id": "atlantis",
+      "title": "Atlantis",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/at/atlantis.wiki",
+      "source_chars": 6558,
+      "wikipedia": null,
+      "output": "data/entities/location/atlantis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Lost city sealed by Pythagoras and the Staff quest"
+        }
+      ]
+    },
+    {
+      "id": "haiti",
+      "title": "Haiti",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ha/haiti.wiki",
+      "source_chars": 6550,
+      "wikipedia": null,
+      "output": "data/entities/location/haiti.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Origin of the Precursor box and the 1751 earthquake."
+        }
+      ]
+    },
+    {
+      "id": "new-york",
+      "title": "New York",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ne/new-york.wiki",
+      "source_chars": 6534,
+      "wikipedia": null,
+      "output": "data/entities/location/new-york.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Northern frontier where Aveline meets Connor and tracks George"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "alexandrine-war",
+  "type": "event",
+  "wiki_title": "Alexandrine war",
+  "name": "Alexandrine war",
+  "aliases": [],
+  "tagline": "Dynastic war between Cleopatra and her brother Ptolemy XIII for the throne of Egypt",
+  "summary": "The Alexandrine war was a dynastic conflict between Cleopatra and her brother and co-ruler Ptolemy XIII for the Egyptian throne, fought from 49 to 47 BCE. Julius Caesar's army fought on Cleopatra's side. It is the political frame of the story of *Assassin's Creed: Origins*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -49,
+    "end": -47,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "start": {
+      "year": -49,
+      "label": "49 BCE"
+    },
+    "end": {
+      "year": -47,
+      "label": "47 BCE"
+    },
+    "place": "Ptolemaic Kingdom",
+    "outcome": "Cleopatra and Rome won, and Cleopatra became sole pharaoh of Egypt",
+    "part_of": "Caesar's civil war"
+  },
+  "sections": [
+    {
+      "heading": "Exile and return",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed Origins: Official Game Guide"
+      ],
+      "body": "In 49 BCE the [[Order of the Ancients]] manipulated [[Ptolemy XIII]] into exiling his sister [[Cleopatra]] from Egypt, because the Order wanted power for itself. Cleopatra escaped [[Alexandria]] through its canals with the help of her follower [[Apollodorus]], and so avoided capture.\n\nThe next year she began gathering her followers to challenge her brother. ||@Assassin's Creed: Origins: With her agent [[Amunet|Aya]] and the [[Medjay]] [[Bayek]] of [[Siwa]], she removed members of the Order of the Ancients one by one to weaken its hold on the country.|| She also won an alliance with the Roman general [[Pompeius Magnus|Pompey]], who had fled Rome in [[Caesar's civil war]]."
+    },
+    {
+      "heading": "The fighting in Alexandria",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "body": "Ptolemy XIII, still set on removing Cleopatra, allied with her sister [[Arsinoë IV of Egypt|Arsinoë IV]]. With [[Achillas]] and [[Ganymedes]] they marshalled the army factions loyal to them against those loyal to Cleopatra and against the small part of [[Julius Caesar]]'s army that had come to Egypt with him. The [[Siege of Alexandria]] was fought inside the city and did serious damage to it. The Discovery Tour dates it to mid-December 47 BCE, which contradicts the February 47 BCE of the Battle of the Nile, the engagement that ended the war.\n\nIn the [[Battle of the Nile]] in February 47 BCE, Cleopatra and Caesar defeated Ptolemy's army. ||@Assassin's Creed: Origins: Ptolemy and Pothinus died in it, and Cleopatra was declared sole and unchallenged ruler of Egypt.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "The Order of the Ancients manipulates Ptolemy XIII into exiling Cleopatra; she escapes Alexandria through the canals with Apollodorus.",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed Origins: Official Game Guide"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Order of the Ancients",
+        "Ptolemy XIII",
+        "Cleopatra",
+        "Apollodorus"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Cleopatra begins to rebuild her power, and secures an alliance with the Roman general Pompey.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Ptolemaic Kingdom",
+      "refs": [
+        "Cleopatra",
+        "Pompeius Magnus"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "February 47 BCE",
+      "text": "Cleopatra and Caesar win the Battle of the Nile; Ptolemy XIII dies and Cleopatra becomes sole ruler of Egypt.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "Battle of the Nile",
+        "Cleopatra",
+        "Julius Caesar"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins",
+      "month": 2
+    },
+    {
+      "year": -47,
+      "month": 12,
+      "label": "Mid-December 47 BCE",
+      "text": "Fighting between the factions breaks out inside Alexandria, in the Siege of Alexandria. This date contradicts the February 47 BCE of the Battle of the Nile, which ended the war.",
+      "media": [
+        "Discovery Tour: Ancient Egypt"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Siege of Alexandria"
+      ],
+      "certainty": "disputed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Caesar's civil war",
+      "kind": "part-of",
+      "label": "Roman civil war",
+      "note": "Cleopatra's ally Pompey had fled Rome in that war."
+    },
+    {
+      "to": "Ptolemaic Kingdom",
+      "kind": "occurred-at",
+      "label": "Ptolemaic Egypt"
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "commanded-by",
+      "label": "Cleopatra's side"
+    },
+    {
+      "to": "Julius Caesar",
+      "kind": "commanded-by",
+      "label": "Roman commander",
+      "note": "His army fought for Cleopatra."
+    },
+    {
+      "to": "Bayek",
+      "kind": "commanded-by",
+      "label": "Medjay on Cleopatra's side"
+    },
+    {
+      "to": "Ptolemy XIII",
+      "kind": "commanded-by",
+      "label": "Ptolemaic leader"
+    },
+    {
+      "to": "Achillas",
+      "kind": "commanded-by",
+      "label": "Ptolemaic commander"
+    },
+    {
+      "to": "Ganymedes",
+      "kind": "commanded-by",
+      "label": "Ptolemaic commander"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of",
+      "label": "Backer of Ptolemy XIII",
+      "note": "It manipulated him into exiling Cleopatra."
+    },
+    {
+      "to": "Medjay",
+      "kind": "ally-of",
+      "label": "Cleopatra's forces"
+    },
+    {
+      "to": "Arsinoë IV of Egypt",
+      "kind": "ally-of",
+      "label": "Sister of Cleopatra",
+      "note": "She allied with Ptolemy XIII against Cleopatra."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "major",
+      "note": "Ptolemy's siege of Alexandria and the Caesar alliance."
+    },
+    {
+      "media": "Discovery Tour: Ancient Egypt",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Alexandrine war",
+      "url": "https://assassinscreed.fandom.com/wiki/Alexandrine_war",
+      "site": "acwiki"
+    },
+    {
+      "title": "Siege of Alexandria",
+      "url": "https://assassinscreed.fandom.com/wiki/Siege_of_Alexandria",
+      "site": "acwiki"
+    },
+    {
+      "title": "Battle of the Nile",
+      "url": "https://assassinscreed.fandom.com/wiki/Battle_of_the_Nile",
+      "site": "acwiki"
+    }
+  ]
+}

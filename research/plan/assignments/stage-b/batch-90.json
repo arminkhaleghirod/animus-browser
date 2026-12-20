@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 90,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "anbar",
+      "title": "Anbar",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/an/anbar.wiki",
+      "source_chars": 3467,
+      "wikipedia": null,
+      "output": "data/entities/location/anbar.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Opening city of the thief life and the Winter Palace theft."
+        }
+      ]
+    },
+    {
+      "id": "fort-george",
+      "title": "Fort George",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fo/fort-george.wiki",
+      "source_chars": 3121,
+      "wikipedia": null,
+      "output": "data/entities/location/fort-george.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Charles Lee's refuge; Connor and Haytham duel there"
+        }
+      ]
+    },
+    {
+      "id": "mount-taygetos",
+      "title": "Mount Taygetos",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/mo/mount-taygetos.wiki",
+      "source_chars": 3102,
+      "wikipedia": null,
+      "output": "data/entities/location/mount-taygetos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Mountain where Kassandra was dropped and Alexios was lost"
+        }
+      ]
+    },
+    {
+      "id": "great-inagua",
+      "title": "Great Inagua",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gr/great-inagua.wiki",
+      "source_chars": 3029,
+      "wikipedia": null,
+      "output": "data/entities/location/great-inagua.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Edward's manor, later given to the Assassins as their base"
+        }
+      ]
+    }
+  ]
+}

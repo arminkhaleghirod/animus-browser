@@ -1,0 +1,109 @@
+{
+  "id": "port-royal",
+  "type": "location",
+  "wiki_title": "Port Royal",
+  "name": "Port Royal",
+  "aliases": [],
+  "tagline": "Jamaican harbor town across from Kingston, once a refuge for pirates and later their place of execution",
+  "summary": "Port Royal is a small town on the far side of Kingston's harbor in Jamaica. It held several British forts and was a refuge for privateers and pirates in the early eighteenth century. It appears in *Assassin's Creed IV: Black Flag* and is mentioned in *Assassin's Creed: Pirates*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1692,
+    "end": 1721,
+    "label": "Colonial Jamaica"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Jamaica",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A town of forts and pirates",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Pirates"
+      ],
+      "body": "Port Royal is a small town across [[Kingston]]'s harbor from the city. It had several [[United Kingdom|British]] [[fort]]s until the 1692 earthquake, which only [[Fort Charles]] survived. The pirate [[Henry Morgan]] lived and operated there until the quake destroyed his house. Before that, his home was ransacked and his astrolabe stolen.\n\nIn the early 18th century the town was a refuge for [[privateer]]s and [[Piracy|pirates]], before the [[Republic of Pirates|Pirate Republic]] was founded in [[Nassau]]. The town later turned against piracy, and many pirates died there, in the fort or on the gallows behind the church."
+    },
+    {
+      "heading": "Fort Charles, 1720 and 1721",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In 1720 the pirate [[Jack Rackham]] was tried and imprisoned in Fort Charles. The following year [[Edward Kenway]], [[Mary Read]], [[Anne Bonny]] and [[Charles Vane]] were jailed with him. ||Rackham was placed in a gibbet and later died. Vane, who had lost his mind, was executed some years afterwards.||\n\nWith help from the Assassin [[Mentor]] [[Ah Tabai]], Edward escaped his imprisonment, infiltrated the fort and freed Anne and Mary. ||Mary died during the attempt, of an illness that followed childbirth. Edward carried her body out of the prison to Ah Tabai's boat, which took it to [[Tulum]] for burial.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1692,
+      "label": "1692",
+      "text": "An earthquake destroys Henry Morgan's house in Port Royal. Fort Charles is the only British fort in the town to survive.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Pirates"
+      ],
+      "place": "Port Royal",
+      "refs": [
+        "Henry Morgan",
+        "Fort Charles"
+      ]
+    },
+    {
+      "year": 1720,
+      "label": "1720",
+      "text": "Jack Rackham is tried and imprisoned in Fort Charles.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Fort Charles",
+      "refs": [
+        "Jack Rackham"
+      ]
+    },
+    {
+      "year": 1721,
+      "label": "1721",
+      "text": "Edward Kenway, Mary Read, Anne Bonny and Charles Vane join Rackham in the prison at Fort Charles.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Fort Charles",
+      "refs": [
+        "Edward Kenway",
+        "Mary Read",
+        "Anne Bonny",
+        "Charles Vane",
+        "Jack Rackham"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Jamaica",
+      "kind": "located-in",
+      "label": "island colony"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting",
+      "note": "Prison and gibbets at Fort Charles, where Edward is jailed and later escapes with Ah Tabai's help."
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "mentioned",
+      "note": "Henry Morgan's home in the town is ransacked and his astrolabe stolen."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Port Royal",
+      "url": "https://assassinscreed.fandom.com/wiki/Port_Royal",
+      "site": "acwiki"
+    }
+  ]
+}

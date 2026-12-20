@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 50,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-mirage-daughter-of-no-one",
+      "title": "Assassin's Creed: Mirage – Daughter of No One",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-mirage-daughter-of-no-one.wiki",
+      "source_chars": 67778,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-mirage-daughter-of-no-one.json",
+      "appears_in": []
+    }
+  ]
+}

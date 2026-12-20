@@ -1,0 +1,139 @@
+{
+  "id": "unification-of-norway",
+  "type": "event",
+  "wiki_title": "Unification of Norway",
+  "name": "Unification of Norway",
+  "aliases": [],
+  "tagline": "Harald Fairhair's merging of Norway's petty kingdoms under one crown, c. 872",
+  "summary": "The Unification of Norway was the process by which the small kingdoms of Norway merged under King Harald Fairhair, around 872. Harald called the Viking clans to an assembly at Alrekstad and asked them to follow him. Some clans pledged themselves to him, and others took their people overseas or left Norway.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 872,
+    "end": 872,
+    "label": "Viking Age Norway"
+  },
+  "facts": {
+    "start": {
+      "year": 872,
+      "circa": true,
+      "label": "c. 872",
+      "place": "Norway"
+    },
+    "place": "Norway",
+    "outcome": "Norway's petty kingdoms came under the rule of Harald Fairhair.",
+    "part_of": "Viking expansion"
+  },
+  "sections": [
+    {
+      "heading": "The althing at Alrekstad",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "In late 872 King [[Harald Fairhair]] assaulted [[Kjotve's Fortress]]. ||The assault ended in the death of the *jarl* [[Kjotve the Cruel]] and scattered the [[Wolf Clan]].|| Harald then invited the [[Vikings|Viking]] clans of Norway to [[Alrekstad]] for an *althing* he had organized himself.\n\nThere he asked the clans to unite under his banner. His case was that one Norway would spare the clans pointless bloodshed and stand a better chance of [[Viking expansion|conquering new lands]]. He told the assembly he dreamed of a kingdom of warriors \"United under one king. One rule!\"\n\n[[Hjorr Halfsson]] and [[Ljufvina Bjarmarsdottir]] would not pledge fealty to him. Both declined, handing over their territory and sailing off with their people. [[Gorm Kjotvesson]], son of Kjotve, broke in on the assembly to offer his oath, and Harald turned him down. ||Gorm then accused the [[Raven Clan]] shieldmaiden [[Eivor Varinsdottir]] of poisoning his father and denying him an honorable death. Harald himself disproved the claim, and Gorm was exiled on pain of death.||"
+    },
+    {
+      "heading": "The Raven Clan departs",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Eivor's adoptive father, the *jarl* [[Styrbjorn Sigvaldisson]], knelt to Harald, which enraged his son [[Sigurd Styrbjornsson|Sigurd]], who walked out. Eivor followed, but Harald first warned her that she and Sigurd would have to serve under him if they stayed in Norway.\n\nEivor, Sigurd and the other Raven Clan members who opposed Harald's rule left Norway. They later founded a settlement of their own, [[Ravensthorpe]], in [[England]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 872,
+      "circa": true,
+      "label": "Late 872",
+      "text": "Harald Fairhair assaults Kjotve's Fortress. ||The jarl Kjotve is killed and the Wolf Clan scattered.||",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Kjotve's Fortress",
+      "refs": [
+        "Harald Fairhair",
+        "Kjotve the Cruel",
+        "Wolf Clan"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 872,
+      "circa": true,
+      "label": "Late 872",
+      "text": "Harald holds an althing at Alrekstad and proposes that the Viking clans of Norway unite under his rule.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Alrekstad",
+      "refs": [
+        "Harald Fairhair",
+        "Alrekstad"
+      ]
+    },
+    {
+      "year": 872,
+      "circa": true,
+      "label": "c. 872",
+      "text": "Eivor, Sigurd and the Raven Clan members who oppose Harald leave Norway and later found Ravensthorpe in England.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Eivor Varinsdottir",
+        "Sigurd Styrbjornsson",
+        "Raven Clan",
+        "Ravensthorpe"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Viking expansion",
+      "kind": "part-of",
+      "label": "wider movement",
+      "note": "Harald argued a united Norway could conquer new lands."
+    },
+    {
+      "to": "Assault on Kjotve's Fortress",
+      "kind": "successor-of",
+      "label": "preceding event",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla",
+      "note": "The althing followed the assault that killed Kjotve."
+    },
+    {
+      "to": "Norway",
+      "kind": "occurred-at",
+      "label": "kingdom unified"
+    },
+    {
+      "to": "Alrekstad",
+      "kind": "occurred-at",
+      "label": "site of the althing"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Song of Glory",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Unification of Norway",
+      "url": "https://assassinscreed.fandom.com/wiki/Unification_of_Norway",
+      "site": "acwiki"
+    }
+  ]
+}

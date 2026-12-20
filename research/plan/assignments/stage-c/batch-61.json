@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 61,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "houngan-san-danje",
+      "title": "Houngan (San Danje)",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ho/houngan-san-danje.wiki",
+      "source_chars": 3091,
+      "wikipedia": null,
+      "output": "data/entities/character/houngan-san-danje.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "supporting",
+          "note": "Bayou healer who supplies Aveline with antidotes and poisons"
+        }
+      ]
+    },
+    {
+      "id": "barry-finnegan",
+      "title": "Barry Finnegan",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ba/barry-finnegan.wiki",
+      "source_chars": 2912,
+      "wikipedia": null,
+      "output": "data/entities/character/barry-finnegan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Cassidy's husband, a New York figure in Shay's early city arc."
+        }
+      ]
+    },
+    {
+      "id": "ubba-ragnarsson",
+      "title": "Ubba Ragnarsson",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ub/ubba-ragnarsson.wiki",
+      "source_chars": 2881,
+      "wikipedia": null,
+      "output": "data/entities/character/ubba-ragnarsson.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "supporting",
+          "note": "Ragnar's son and Great Heathen Army commander in the Midlands."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 16,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "octavian-de-valois",
+      "title": "Octavian de Valois",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/oc/octavian-de-valois.wiki",
+      "source_chars": 12114,
+      "wikipedia": null,
+      "output": "data/entities/character/octavian-de-valois.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "antagonist",
+          "note": "French general and Cesare's ally; assassinated by Ezio in Rome."
+        }
+      ]
+    },
+    {
+      "id": "gilbert-du-motier-marquis-de-lafayette",
+      "title": "Gilbert du Motier, Marquis de Lafayette",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gi/gilbert-du-motier-marquis-de-lafayette.wiki",
+      "source_chars": 12076,
+      "wikipedia": null,
+      "output": "data/entities/character/gilbert-du-motier-marquis-de-lafayette.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Helps Connor shell New York harbor at Fort George"
+        }
+      ]
+    },
+    {
+      "id": "abu-l-nuqoud",
+      "title": "Abu'l Nuqoud",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ab/abu-l-nuqoud.wiki",
+      "source_chars": 11986,
+      "wikipedia": null,
+      "output": "data/entities/character/abu-l-nuqoud.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Damascus merchant king and secret Templar, Hunt target"
+        }
+      ]
+    }
+  ]
+}

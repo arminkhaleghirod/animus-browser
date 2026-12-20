@@ -1,0 +1,119 @@
+{
+  "id": "bent-pyramid",
+  "type": "location",
+  "wiki_title": "Bent Pyramid",
+  "name": "Bent Pyramid",
+  "aliases": [
+    "Sneferu Shining in the South"
+  ],
+  "tagline": "Pyramid of Pharaoh Sneferu, built around 2600 BCE and named for its change of slope",
+  "summary": "The Bent Pyramid, formally Sneferu Shining in the South, is an Egyptian pyramid built during the reign of Sneferu of the Fourth Dynasty. In *Assassin's Creed: Origins* it sits in Giza and holds a shrine of Anubis.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -2600,
+    "end": -47,
+    "label": "Old Kingdom to Ptolemaic Egypt"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Giza",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The pyramid",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The Bent Pyramid was built around 2600 BCE for [[Sneferu]], pharaoh of the Fourth Dynasty. It belongs to the early attempts at perfecting pyramid construction, and its name comes from a sudden change of slope partway up, from 54 degrees to 43.\n\nThe complex around it has a ruined satellite pyramid at the south-west corner, the remains of a mortuary temple along the east face and a decayed stone causeway running down to the bank of the Nile. The game places it in [[Giza]]."
+    },
+    {
+      "heading": "Rudjek and the shrine of Anubis",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins",
+      "body": "In 48 BCE the [[Medjay]] [[Bayek]] of [[Siwa]] hunted [[Rudjek]], an [[Order of the Ancients]] member known as the [[Heron]], to the pyramid. Bayek killed him there and knocked his bodyguard [[Hypatos]] unconscious.\n\nRudjek's mistress [[Suphia]] later found the body and buried it in the sarcophagus. She also took over the shrine of [[Anubis]] inside the pyramid and made it a memorial to him.\n\nSome months afterwards [[Nefertari]], chief healer of [[Nitria]], sent Bayek to restore the shrines of Anubis around the natron mine. The main entrance was blocked, so Bayek went in through another opening and cleared the blockage. In the chamber he found the shrine rededicated to Rudjek and set out to learn who was responsible."
+    }
+  ],
+  "moments": [
+    {
+      "year": -2600,
+      "circa": true,
+      "label": "c. 2600 BCE",
+      "text": "The pyramid is built during the reign of Sneferu.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Sneferu"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek hunts Rudjek to the pyramid, kills him and knocks out his bodyguard Hypatos.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Rudjek",
+        "Hypatos"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -47,
+      "circa": true,
+      "label": "Some months later",
+      "text": "Bayek returns on Nefertari's errand and finds the shrine of Anubis rededicated to Rudjek.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Nefertari"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Giza",
+      "kind": "located-in",
+      "label": "area in the game"
+    },
+    {
+      "to": "Sneferu",
+      "kind": "created-by",
+      "label": "pharaoh who built it"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Bayek hunts Rudjek here, and later returns to restore the shrines of Anubis."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In reality the Bent Pyramid and the [[Red Pyramid]] stand at Dahshur.",
+      "kind": "history"
+    },
+    {
+      "text": "In the 21st century it is the only pyramid in Egypt that keeps most of its polished outer casing of fine white limestone.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bent Pyramid",
+      "url": "https://assassinscreed.fandom.com/wiki/Bent_Pyramid",
+      "site": "acwiki"
+    }
+  ]
+}

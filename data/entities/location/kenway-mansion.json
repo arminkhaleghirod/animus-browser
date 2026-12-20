@@ -1,0 +1,246 @@
+{
+  "id": "kenway-mansion",
+  "type": "location",
+  "wiki_title": "Kenway Mansion",
+  "name": "Kenway Mansion",
+  "aliases": [],
+  "tagline": "London home of the Kenway family on Queen Anne's Square",
+  "summary": "The Kenway Mansion was the London house of the Kenway family, on Queen Anne's Square. Edward Kenway bought it after leaving piracy and filled it with keepsakes of his years at sea, and a hidden vault below held Assassin history. It appears in *Assassin's Creed: Forsaken*, the *Unity* novel and *Assassin's Creed: Syndicate*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1725,
+    "end": 1888,
+    "label": "Georgian and Victorian London"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "London",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "Edward's house",
+      "media": [
+        "Assassin's Creed: Black Flag",
+        "Assassin's Creed: Forsaken",
+        "Assassin's Creed: Forgotten Temple",
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "After [[Robert Walpole]] pardoned him, [[Edward Kenway]] moved to London with his daughter [[Jennifer Scott|Jennifer]]. He bought the house on [[Queen Anne's Square]] with help from Tessa Stephenson-Oakley, later his wife [[Tessa Kenway|Tessa]]. A secret basement vault held Assassin records and sea mementos, among them the helm of his old ship, the [[Jackdaw]].\n\nIn January 1725 Edward was away in [[Southeast Asia]] hunting [[Piece of Eden|Pieces of Eden]] when three [[British Brotherhood of Assassins|British Assassins]] came to warn Tessa of a plot on his life: [[Adéwalé]] had learned that the Templars lured Edward east to kill him. Tessa sailed to find him, and Jennifer, who had overheard, stowed away on her ship.\n\nTessa and Edward's son [[Haytham Kenway|Haytham]] was born on 4 December 1725 and raised in the house by his parents and tutors. Haytham grew up lonely, since neighbours shunned a former pirate's family, and Edward trained him as an Assassin without saying so."
+    },
+    {
+      "heading": "The journal in the games room",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "spoiler": "major",
+      "body": "On 3 December 1735 mercenaries hired by [[Reginald Birch]], Grand Master of the British Templars, stormed the house for Edward's [[Edward Kenway's journal|journal]], hidden in a compartment in the games room. Edward was killed, Jennifer was kidnapped and the house was set alight. Tessa, unaware of Birch's part, let him become Haytham's guardian. She repaired the damage and died after a fall in 1747."
+    },
+    {
+      "heading": "Jennifer and the Templar visitors of 1788",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "body": "||After Haytham, by then a Templar, killed Birch,|| Jennifer came back to Queen Anne's Square and lived in the house with a skeleton staff. In April 1788 the French Templar [[Élise de la Serre]] and maid [[Hélène]] arrived as \"Yvonne Albertine\" and her aide. [[Peter Carroll]] and his wife had sent them for [[Haytham Kenway's letters]], written to Jennifer from the British Colonies.\n\nWhile Jennifer told Élise the family's history in Hyde Park, the servants caught Hélène searching the house. Jennifer then said no Yvonne Albertine existed. ||The Carrolls, she added, had murdered [[Lucio Albertine]] and his mother, [[Monica Albertine]], weeks before.|| Jennifer blamed Assassins and Templars alike for the violence of their [[Assassin-Templar War|war]], but thought Élise could learn from Haytham's words. She gave her the letters if the Templars left her alone for life and Élise tried to unite the two orders."
+    },
+    {
+      "heading": "Templar ownership and the vault",
+      "media": [
+        "Assassin's Creed: Unity (novel)",
+        "Assassin's Creed: Syndicate",
+        "Jack the Ripper (DLC)"
+      ],
+      "body": "The Templars kept away out of respect for Haytham until ||@Assassin's Creed: Syndicate: Jennifer died in 1805||, then bought the house quietly. In 1868 the Assassins [[Evie Frye]] and [[Jayadeep Mir|Henry Green]] broke in, searching for a [[Shroud of Eden 2|Shroud of Eden]] that Edward had hidden. They uncovered his vault, took the clue it held and escaped from the Templar [[Lucy Thorne]].\n\nIn 1888 Lady [[Olwyn Owers]] held a meeting at the mansion about her work among women in [[Whitechapel]]. Evie, tracking [[Jack the Ripper]], slipped in. ||@Jack the Ripper (DLC): There [[Nellie]] told her that Owers was feeding the killer information through her network of brothels.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1725,
+      "month": 1,
+      "label": "January 1725",
+      "text": "Three British Assassins come to the mansion to warn Tessa of a plot against Edward, who is in Southeast Asia.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Kenway Mansion"
+    },
+    {
+      "year": 1725,
+      "month": 12,
+      "day": 4,
+      "label": "4 December 1725",
+      "text": "Haytham Kenway, son of Edward and Tessa, is born.",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "refs": [
+        "Haytham Kenway"
+      ]
+    },
+    {
+      "year": 1735,
+      "month": 12,
+      "day": 3,
+      "label": "3 December 1735",
+      "text": "Mercenaries sent by Reginald Birch attack the mansion, looking for Edward's journal. Edward is killed, Jennifer is kidnapped and the house is burned.",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "refs": [
+        "Reginald Birch",
+        "Edward Kenway"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1747,
+      "label": "1747",
+      "text": "Tessa Kenway dies after a fall, having supervised the repairs to the house.",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "refs": [
+        "Tessa Kenway"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1788,
+      "month": 4,
+      "label": "April 1788",
+      "text": "Élise de la Serre and Hélène infiltrate the mansion under false names to obtain Haytham's letters. Jennifer gives Élise the letters on conditions.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "refs": [
+        "Élise de la Serre",
+        "Jennifer Scott"
+      ]
+    },
+    {
+      "year": 1805,
+      "label": "1805",
+      "text": "Jennifer Scott dies. The British Templars then buy the estate.",
+      "media": [
+        "Assassin's Creed: Unity (novel)",
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Jennifer Scott"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Evie Frye and Henry Green find Edward Kenway's hidden vault and a clue to a Shroud of Eden, and escape Lucy Thorne.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Evie Frye",
+        "Jayadeep Mir",
+        "Lucy Thorne"
+      ]
+    },
+    {
+      "year": 1888,
+      "label": "1888",
+      "text": "Olwyn Owers hosts a meeting at the mansion, which Evie Frye infiltrates while investigating Jack the Ripper.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "refs": [
+        "Olwyn Owers",
+        "Evie Frye"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Queen Anne's Square",
+      "kind": "located-in",
+      "label": "square"
+    },
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "owned-by",
+      "label": "first owner",
+      "note": "Edward bought the house after his pardon."
+    },
+    {
+      "to": "Tessa Kenway",
+      "kind": "owned-by",
+      "label": "inheritor"
+    },
+    {
+      "to": "Jennifer Scott",
+      "kind": "owned-by",
+      "label": "inheritor"
+    },
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "owned-by",
+      "label": "19th-century owner",
+      "note": "The Templars bought the estate after Jennifer's death in 1805.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Kenway family",
+      "kind": "owned-by",
+      "label": "family seat"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "main-setting",
+      "note": "Home of Edward, Tessa and Haytham, and site of the 1735 attack."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "mentioned",
+      "note": "Edward and Jennifer move to London after the pardon."
+    },
+    {
+      "media": "Assassin's Creed: Unity (novel)",
+      "role": "setting",
+      "note": "Élise de la Serre visits the house in 1788 to win Haytham's letters from Jennifer."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Evie Frye and Henry Green find Edward Kenway's vault and a clue to a Shroud of Eden."
+    },
+    {
+      "media": "Jack the Ripper (DLC)",
+      "role": "setting",
+      "note": "Evie infiltrates Olwyn Owers's meeting."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "setting",
+      "note": "Assassins warn Tessa of the plot against Edward."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Kenway Mansion",
+      "url": "https://assassinscreed.fandom.com/wiki/Kenway_Mansion",
+      "site": "acwiki"
+    }
+  ]
+}

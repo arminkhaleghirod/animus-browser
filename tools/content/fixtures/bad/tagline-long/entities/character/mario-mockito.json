@@ -1,0 +1,55 @@
+{
+  "id": "mario-mockito",
+  "type": "character",
+  "wiki_title": "Mario Mockito",
+  "name": "Mario Mockito",
+  "tagline": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "summary": "Mario Mockito is an invented grain merchant. He raises [[Testa Fixturo]] in Fixtureville.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "died": {
+      "year": -30,
+      "label": "30 BCE",
+      "killer": "Émile Fixtûro"
+    },
+    "species": "human",
+    "first_appearance": "Fixture's Creed"
+  },
+  "sections": [
+    {
+      "heading": "Trade",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "body": "Mario sold grain along the river. His daughter inherited the warehouse."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Testa Fixturo",
+      "kind": "child-of",
+      "label": "father"
+    },
+    {
+      "to": "Émile Fixtûro",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Fixture's Creed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Fixture's Creed",
+      "role": "supporting"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

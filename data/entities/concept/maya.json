@@ -1,0 +1,192 @@
+{
+  "id": "maya",
+  "type": "concept",
+  "wiki_title": "Maya",
+  "name": "Maya",
+  "tagline": "Indigenous people of Central America and southern Mexico, whose ruins hold First Civilization relics",
+  "summary": "The Maya are an indigenous people of Central America and southern Mexico whose civilization spread across the Yucatán Peninsula and beyond. In the games their stelae lead to a set of armor made from First Civilization metal, their city Tulum housed the Caribbean Assassins, and their ruins drew pirates and Templars.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1660,
+    "end": 1774,
+    "label": "Caribbean and Central America, 17th and 18th centuries"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The Maya and their ruins",
+      "body": "The Maya are an indigenous people of Central America and southern [[Mexico]], especially [[Guatemala]], [[Belize]], Honduras, El Salvador, Nicaragua and the [[Yucatán Peninsula]]. Their civilization covered most of that region and several small islands of the [[Caribbean|West Indies]]. After it declined, many of their temples fell into ruin.\n\nThey raised stone columns called [[Mayan stele|stelae]], which revealed where a number of keys lay hidden across the region. The keys open a door under a temple in the Maya city of [[Tulum]], behind which is a [[Mayan Armor|set of armor]] made from collected pieces of [[Isu|First Civilization]] [[Shards of Eden|metal]]. Another Maya city, [[Chichen Itza]], was built on top of First Civilization [[Chichen Itza Temples|temples]].",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "Contact with Europeans and Assassins",
+      "body": "In the [[Age of Discovery]], [[Hernán Cortés]] met two Spaniards living among the Maya, [[Gonzalo Guerrero]] and [[Gerónimo de Aguilar]]. Both spoke a Mayan language, so together with a native speaker of Nahuatl they could translate what Cortés wanted to say.\n\nBy 1715 the Aztecs and the Maya had met the [[Assassins]]. Both peoples wanted freedom from oppression, and they formed an alliance of sorts. Natives joined the Order, among them [[Ah Tabai]], a Maya who later reached the [[Assassin rank|rank]] of [[Mentor]]. At some point before the 1660s the [[Caribbean Assassins|local Assassin branch]] had made its headquarters in the old Maya settlement of Tulum.",
+      "media": [
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "heading": "Treasure hunters in the Caribbean",
+      "body": "In the early 18th century the [[pirate]] [[Edward Kenway]] used [[Eagle Vision]] to find keystones buried near Maya stelae around the Caribbean. With all of them he opened a vault at Tulum and took the Mayan Armor. Around the same time the pirate [[Alonzo Batilla]] gathered keystones from Maya temples in the Caribbean. The temples were in poor condition, so he had to cross them by [[freerunning]].\n\nBy the late 18th century the [[Templars]] were shipping [[Slavery|slaves]] from [[Cuba]] and [[Louisiana]] to excavate the site. The [[Prophecy Disks|Prophecy Disk]] they were after was claimed in 1772 by the Assassin [[Aveline de Grandpré]]. In the ruins of [[Cerros]], in modern Belize, lay the sword of the [[privateer]] [[William Kidd]]; [[Ratonhnhaké:ton]] recovered it in 1774.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Pirates",
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed III"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1660,
+      "circa": true,
+      "label": "Before the 1660s",
+      "text": "The local Assassin branch makes its headquarters in the old Maya settlement of Tulum.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Tulum",
+      "refs": [
+        "Caribbean Assassins"
+      ]
+    },
+    {
+      "year": 1715,
+      "label": "By 1715",
+      "text": "The Aztecs and Maya, wanting freedom from oppression, have formed an alliance of sorts with the Assassins, and Maya such as Ah Tabai have joined the Order.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Assassins",
+        "Ah Tabai"
+      ]
+    },
+    {
+      "year": 1700,
+      "circa": true,
+      "label": "Early 18th century",
+      "text": "Edward Kenway collects the keystones near Maya stelae and opens the vault at Tulum holding the Mayan Armor.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Tulum",
+      "refs": [
+        "Edward Kenway",
+        "Mayan Armor"
+      ]
+    },
+    {
+      "year": 1700,
+      "circa": true,
+      "label": "Early 18th century",
+      "text": "Alonzo Batilla collects keystones from Maya temples in the Caribbean, freerunning across the damaged ruins.",
+      "media": [
+        "Assassin's Creed: Pirates"
+      ],
+      "refs": [
+        "Alonzo Batilla"
+      ]
+    },
+    {
+      "year": 1772,
+      "label": "1772",
+      "text": "Aveline de Grandpré claims the Prophecy Disk that the Templars' slave labor had been sent to dig for at the Maya site.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Aveline de Grandpré",
+        "Prophecy Disks"
+      ]
+    },
+    {
+      "year": 1774,
+      "label": "1774",
+      "text": "Ratonhnhaké:ton recovers William Kidd's sword from the ruins of Cerros.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Cerros",
+      "refs": [
+        "Ratonhnhaké:ton",
+        "William Kidd",
+        "Captain Kidd's Sawtooth Cutlass"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassins",
+      "kind": "ally-of",
+      "label": "allied order",
+      "note": "By 1715 the Maya and Aztecs had formed an alliance of sorts with the Assassins."
+    },
+    {
+      "to": "Yucatán Peninsula",
+      "kind": "lived-in",
+      "label": "homeland"
+    },
+    {
+      "to": "Tulum",
+      "kind": "lived-in",
+      "label": "city",
+      "note": "A Maya city that later housed the Caribbean Assassins."
+    },
+    {
+      "to": "Mayan stele",
+      "kind": "created",
+      "label": "stelae",
+      "note": "The stone columns reveal the locations of the hidden keys."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor",
+      "note": "Cortés and the Spaniards who lived among the Maya."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "minor",
+      "note": "William Kidd's sword hidden in the ruins at Cerros."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "minor",
+      "note": "Chichen Itza and the Templars' excavation."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major",
+      "note": "Mayan ruins and Tulum's ancient Assassin roots."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "supporting",
+      "note": "Alonzo Batilla collects keystones from Maya temples."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Mesoamerican Long Count calendar inspired the date of 21 December 2012 for the catastrophe that Desmond Miles works to prevent in the games.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maya",
+      "url": "https://assassinscreed.fandom.com/wiki/Maya",
+      "site": "acwiki"
+    }
+  ]
+}

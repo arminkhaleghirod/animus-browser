@@ -1,0 +1,148 @@
+{
+  "id": "great-inagua",
+  "type": "location",
+  "wiki_title": "Great Inagua",
+  "name": "Great Inagua",
+  "tagline": "Bahamian island with a plantation manor that Edward Kenway turned into a pirate refuge",
+  "summary": "Great Inagua is an island of the Bahamas. In the early 18th century it held a large plantation run by the Templar Julien du Casse. In *Assassin's Creed IV: Black Flag* it becomes the home base of the pirate Edward Kenway.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1715,
+    "end": 1722,
+    "label": "Caribbean pirate base"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "the Bahamas",
+    "real_world": true,
+    "status": "given to the Caribbean Assassins in 1722"
+  },
+  "sections": [
+    {
+      "heading": "Verano House and Julien du Casse",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Early in the 18th century the island held a sizable [[plantation]] owned and run by [[Julien du Casse]], a [[West Indies Rite of the Templar Order|Caribbean Templar]]. Its manor, Verano House, first belonged to a wealthy widow, Lady Summers, who had bought it from earlier owners. Du Casse arrived and took it over, and Bernard Woodhouse looked after it following the widow's death."
+    },
+    {
+      "heading": "Edward Kenway's island",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In September 1715 the [[Piracy|pirate]] [[Edward Kenway]] wanted [[El Arca del Maestro]] for the defense of [[Nassau]]. ||He assassinated du Casse to claim it and took control of the island, including the manor above the cove||. The next year he told [[Mary Read]] that the place could be made \"a decent place to call home\" and could hold a fleet.\n\nOver the following seven years Edward put money into a settlement, improving the docks, the beachfront and the manor. After the [[United Kingdom|British]] retook Nassau in 1718, Great Inagua became a stronghold for the pirates who remained in the West Indies."
+    },
+    {
+      "heading": "October 1722",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "spoiler": "major",
+      "body": "In October 1722, before sailing for [[England]] with his daughter [[Jennifer Scott]], Edward gave the island and everything on it to the [[West Indies Brotherhood of Assassins|Caribbean Assassins]]. They had chosen to leave their headquarters at [[Tulum]] after repeated [[Attacks on Tulum|attacks]] by British and [[Spanish Navy|Spanish]] forces."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1715,
+      "month": 9,
+      "label": "September 1715",
+      "text": "Edward Kenway assassinates Julien du Casse to claim El Arca del Maestro for Nassau's defenses and takes control of the island and its manor.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "Julien du Casse",
+        "El Arca del Maestro"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1716,
+      "label": "1716",
+      "text": "Edward tells Mary Read the island could house a fleet and, with some repair, be a home.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "Mary Read"
+      ]
+    },
+    {
+      "year": 1718,
+      "label": "1718",
+      "text": "The British repossess Nassau, and Great Inagua becomes a bastion for the remaining pirates of the West Indies.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Nassau"
+      ]
+    },
+    {
+      "year": 1722,
+      "month": 10,
+      "label": "October 1722",
+      "text": "Edward gives the island and its facilities to the Caribbean Assassins before returning to England with his daughter Jennifer Scott.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "Jennifer Scott",
+        "West Indies Brotherhood of Assassins"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "the Bahamas",
+      "kind": "located-in",
+      "label": "island group"
+    },
+    {
+      "to": "Julien du Casse",
+      "kind": "owned-by",
+      "label": "plantation owner",
+      "until": 1715
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "owned-by",
+      "label": "pirate owner",
+      "from": 1715,
+      "until": 1722
+    },
+    {
+      "to": "West Indies Brotherhood of Assassins",
+      "kind": "owned-by",
+      "label": "Caribbean Assassins",
+      "note": "Edward gave them the island after they left Tulum.",
+      "from": 1722,
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting",
+      "note": "Edward's manor and home base, later given to the Assassins."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "setting"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Great Inagua",
+      "url": "https://assassinscreed.fandom.com/wiki/Great_Inagua",
+      "site": "acwiki"
+    }
+  ]
+}

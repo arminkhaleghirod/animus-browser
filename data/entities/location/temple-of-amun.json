@@ -1,0 +1,97 @@
+{
+  "id": "temple-of-amun",
+  "type": "location",
+  "wiki_title": "Temple of Amun",
+  "name": "Temple of Amun",
+  "aliases": [],
+  "tagline": "Siwa temple, home of the Oracle of Amun, built over an Isu vault",
+  "summary": "The Temple of Amun stood in the village of Siwa in Egypt. It was the Oracle of Amun's main home and a major religious site, and it sat directly over an Isu vault that had been built into it as an underground chamber.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -49,
+    "end": -48,
+    "label": "Siwa, 49 to 48 BCE"
+  },
+  "facts": {
+    "kind": "temple",
+    "parent": "Siwa"
+  },
+  "sections": [
+    {
+      "heading": "Home of the Oracle",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The Temple of Amun in [[Siwa]] was where the [[Oracle of Amun|Oracle]] of [[Amun (deity)|Amun]] lived and where the Oracle guided the affairs of the village. It was also a significant religious site. Beneath it lay an [[Isu]] vault, the [[Siwa Vault]], which the temple had absorbed as an underground chamber.\n\nIn 49 BCE Pharaoh [[Ptolemy XIII]] appointed [[Medunamun]] Oracle of Amun, hoping to tighten his hold on the remote and restless town. Medunamun was ||a member of the [[Order of the Ancients]]||.\n\nA year later the [[Medjay]] [[Bayek]] freed a group of farmers from cages in the temple grounds. One of them, [[Teremun]], ||had died of his wounds||, and Bayek carried the body out of the temple to his farm. Bayek later infiltrated the complex and freed several priests who were being abused under Medunamun, and ||@Assassin's Creed: Origins: assassinated Medunamun||."
+    }
+  ],
+  "moments": [
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Ptolemy XIII appoints Medunamun as Oracle of Amun in Siwa, hoping to tighten his hold on the town.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Ptolemy XIII",
+        "Medunamun"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek frees farmers held in cages in the temple grounds. ||Teremun, one of them, has died of his wounds||, and Bayek carries his body to his farm.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek",
+        "Teremun"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Siwa",
+      "kind": "located-in",
+      "label": "village"
+    },
+    {
+      "to": "Medunamun",
+      "kind": "owned-by",
+      "label": "Oracle of Amun",
+      "note": "He held the temple as Oracle from 49 BCE."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Bayek frees prisoners held in the temple grounds and the priests inside."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The statues at the entrance of the temple in *Assassin's Creed: Origins* are modelled on ones in the British Museum depicting the Egyptian Amun as a ram-headed sphinx guarding King Taharqa. Developers also weighed the Greek Zeus-Ammon sphinx with a human head, the form most common in Siwa at the time.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Temple of Amun",
+      "url": "https://assassinscreed.fandom.com/wiki/Temple_of_Amun",
+      "site": "acwiki"
+    },
+    {
+      "title": "Discovery Tour: Ancient Egypt",
+      "url": "https://assassinscreed.fandom.com/wiki/Discovery_Tour:_Ancient_Egypt",
+      "site": "acwiki"
+    }
+  ]
+}

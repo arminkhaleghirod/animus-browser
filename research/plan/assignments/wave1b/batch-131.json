@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 131,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "boston",
+      "title": "Boston",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/bo/boston.wiki",
+      "source_chars": 14459,
+      "wikipedia": null,
+      "output": "data/entities/location/boston.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Main city: Haytham's base and the Boston Massacre"
+        }
+      ]
+    },
+    {
+      "id": "levant",
+      "title": "Levant",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/le/levant.wiki",
+      "source_chars": 14295,
+      "wikipedia": null,
+      "output": "data/entities/location/levant.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "The Holy Land region the whole story is set in"
+        }
+      ]
+    },
+    {
+      "id": "ravensthorpe",
+      "title": "Ravensthorpe",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ra/ravensthorpe.wiki",
+      "source_chars": 13688,
+      "wikipedia": null,
+      "output": "data/entities/location/ravensthorpe.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Eivor's settlement, built up across the game as the clan's home."
+        }
+      ]
+    },
+    {
+      "id": "damascus",
+      "title": "Damascus",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/da/damascus.wiki",
+      "source_chars": 13530,
+      "wikipedia": null,
+      "output": "data/entities/location/damascus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Syrian city and one of the three Hunt cities"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-syndicate",
+  "title": "Assassin's Creed: Syndicate",
+  "batch": 5,
+  "of": 15,
+  "group": "chain 2 of 10",
+  "output": "research/digests/assassin-s-creed-syndicate/05.md",
+  "pages": [
+    {
+      "title": "A Spanner in the Works",
+      "slug": "a-spanner-in-the-works",
+      "path": "research/cache/acwiki/text/a-/a-spanner-in-the-works.wiki",
+      "date": "10 February 1868",
+      "location": "Croydon, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 11453
+    },
+    {
+      "title": "A Simple Plan",
+      "slug": "a-simple-plan",
+      "path": "research/cache/acwiki/text/a-/a-simple-plan.wiki",
+      "date": "10 February 1868",
+      "location": "Near Croydon, United Kingdom",
+      "source": "Evie Frye",
+      "length": 17001
+    },
+    {
+      "title": "Somewhere That's Green",
+      "slug": "somewhere-that-s-green",
+      "path": "research/cache/acwiki/text/so/somewhere-that-s-green.wiki",
+      "date": "February 1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 14979
+    },
+    {
+      "title": "Abberline, We Presume",
+      "slug": "abberline-we-presume",
+      "path": "research/cache/acwiki/text/ab/abberline-we-presume.wiki",
+      "date": "February 1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye/Evie Frye",
+      "length": 4262
+    },
+    {
+      "title": "To Catch an Urchin",
+      "slug": "to-catch-an-urchin",
+      "path": "research/cache/acwiki/text/to/to-catch-an-urchin.wiki",
+      "date": "February 1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye/Evie Frye",
+      "length": 3846
+    },
+    {
+      "title": "Gang War (Whitechapel)",
+      "slug": "gang-war-whitechapel",
+      "path": "research/cache/acwiki/text/ga/gang-war-whitechapel.wiki",
+      "date": "February 1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye/Evie Frye",
+      "length": 6454
+    }
+  ]
+}

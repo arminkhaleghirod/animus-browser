@@ -1,0 +1,309 @@
+{
+  "id": "leonidas-i-of-sparta",
+  "type": "character",
+  "wiki_title": "Leonidas I of Sparta",
+  "name": "Leonidas I of Sparta",
+  "aliases": [
+    "Leonidas"
+  ],
+  "tagline": "King of Sparta at Thermopylae, grandfather of Kassandra and holder of a Spear of Eden",
+  "summary": "Leonidas I was a king of Sparta, best known for the Battle of Thermopylae against the Achaemenid Empire in 480 BCE. A descendant of the Isu, he carried a Spear of Eden and defied the Cult of Kosmos. His daughter Myrrine and granddaughter Kassandra inherited his spear and his bloodline, and the Cult hunted them for it. He is the playable character of the prologue of *Assassin's Creed: Odyssey*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -540,
+    "end": -480,
+    "label": "Classical Greece"
+  },
+  "facts": {
+    "born": {
+      "year": -540,
+      "circa": true,
+      "label": "c. 540 BCE",
+      "place": "Sparta"
+    },
+    "died": {
+      "year": -480,
+      "month": 8,
+      "day": 11,
+      "label": "11 August 480 BCE",
+      "place": "Malis"
+    },
+    "gender": "male",
+    "species": "hybrid",
+    "nationality": "Spartan",
+    "occupations": [
+      "King of Sparta",
+      "warrior"
+    ],
+    "affiliations": [
+      {
+        "group": "Sparta",
+        "role": "king"
+      },
+      {
+        "group": "Spartan army"
+      }
+    ],
+    "historical": true,
+    "voice": "Elias Toufexis",
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "A king who defied the Cult",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Legacy of the First Blade"
+      ],
+      "body": "Leonidas I was a king of [[Sparta]] and a descendant of the [[Isu]]. He carried a higher share of Isu genes than most people, and his descendants inherited it. He also wielded a [[Spears of Eden|Spear of Eden]].\n\nIn 480 BCE the [[Achaemenid Empire]] under [[Xerxes I of Persia|Xerxes I]] invaded Greece, secretly backed by both the [[Order of the Ancients]] and the [[Cult of Kosmos]]. Leonidas went to the [[Pythia (480 BCE)|Pythia]] at [[Sanctuary of Delphi|Delphi]] to ask about going to war. The Cult had manipulated the Pythia for generations, and its members were in the room and threatened him if he went against their plans. He answered, \"The Pythia says what you tell her to say!\", and ordered his officer [[Dienekes]] to gather the army. The Cult came to target his descendants, hoping to wipe out a bloodline that had opposed it."
+    },
+    {
+      "heading": "The pass at Thermopylae",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Leonidas brought his army to a narrow pass in [[Malis]], the [[Hot Gates of Thermopylai|Hot Gates]], which the Persians had to cross to reach the rest of Greece. Before the fighting he told Dienekes he would have liked to go fishing with his son Pleistarchus. When the Persian fleet came into view he briefed his men. He told them the Persians had come to enslave Greece and proposed to soak the gods in Persian blood. In the first wave he defeated a Persian officer, [[Kurush]].\n\nHe had a temper that was hard to control. When a Persian soldier gloated that defeat was coming, Leonidas drove his spear through the man's mouth. [[Archidamos of Sparta|Archidamos]] still remembered that temper when he met [[Kassandra]] around 429 BCE.\n\n||A Greek soldier, [[Ephialtes of Trachis]], betrayed the Spartans by showing the Persians [[Cave of Kratos|a path]] behind the pass.|| Leonidas refused to retreat and ordered his men to hold. The Spartans defended the pass for seven days before they were overwhelmed. ||Dienekes died, and soon after Leonidas himself fell, having first killed the Persian officer who gave him his fatal wound.||"
+    },
+    {
+      "heading": "The spear and the monuments",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "body": "Xerxes, otherwise known for civility and honor toward fallen enemies, was so enraged by Leonidas' defiance that he had his head cut off and set on a pike. The remains and the spear were later recovered and taken back to Sparta, where Leonidas was buried in a [[Tomb of Leonidas|tomb]] southwest of the city. His broken spear passed to his daughter [[Myrrine]] and then to her daughter, [[Kassandra]].\n\nAt Malis a lion statue, the [[Lion of Leonidas]], was raised as a monument to him and to the Spartans who died with him. His story kept spreading by word of mouth. During the [[Peloponnesian War]] a mercenary imitated him so closely that he was called [[The False Leonidas|the False Leonidas]]."
+    },
+    {
+      "heading": "Bloodline and the Spear of Eden",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Myrrine gave Kassandra the spear around 451 BCE and told her that the family could sense certain things happening around them, a gift that came with Leonidas' blood. In 429 BCE she described her father to Kassandra as Sparta's last true hero and said Greece would be under Persian rule without his courage. Through Kassandra, ||@Assassin's Creed: Odyssey: Leonidas was an ancestor of [[Amunet|Aya]] of [[Alexandria]]||, one of the co-founders of the [[Assassins|Hidden Ones]].\n\nIn 2018 [[Layla Hassan]] recovered the spear and took a DNA sample from it, then relived his memories of Thermopylae in the [[Animus|Animus HR-8.5]]."
+    },
+    {
+      "heading": "The simulation in Elysium",
+      "media": [
+        "The Fate of Atlantis: Fields of Elysium"
+      ],
+      "body": "The Isu [[Aletheia]] built a [[Aletheia's simulations|simulation]] of [[Elysium]] so that Kassandra could learn to use the [[Staff of Hermes Trismegistus]], and she placed a simulated Leonidas in it. Kassandra met him and persuaded him to join [[Adonis]]' human rebellion against the rule of [[Persephone]].\n\n||When Persephone found out that Leonidas was in the rebellion, she offered Kassandra a deal: one dead loved one brought back in exchange for killing him. Fishing with Kassandra, he worked out at once that Persephone had sent her.|| During the same fishing trip he recalled that his mother had told him his spear carried a certain burden."
+    }
+  ],
+  "moments": [
+    {
+      "year": -540,
+      "circa": true,
+      "label": "c. 540 BCE",
+      "text": "Born in Sparta.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sparta"
+    },
+    {
+      "year": -480,
+      "label": "480 BCE",
+      "text": "Consults the Pythia at Delphi about war with Persia, is threatened by the Cult of Kosmos, and defies it by ordering Dienekes to raise the army.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sanctuary of Delphi",
+      "refs": [
+        "Pythia (480 BCE)",
+        "Cult of Kosmos",
+        "Dienekes"
+      ]
+    },
+    {
+      "year": -480,
+      "month": 8,
+      "day": 11,
+      "label": "11 August 480 BCE",
+      "text": "Dies at Thermopylae after seven days of holding the pass against the Persians.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Hot Gates of Thermopylai",
+      "refs": [
+        "Battle of Thermopylae",
+        "Ephialtes of Trachis",
+        "Dienekes"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -451,
+      "circa": true,
+      "label": "c. 451 BCE",
+      "text": "Myrrine gives Kassandra Leonidas' broken spear.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Myrrine",
+        "Kassandra"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -429,
+      "circa": true,
+      "label": "c. 429 BCE",
+      "text": "Archidamos recalls Leonidas' temper to Kassandra in Sparta.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sparta",
+      "refs": [
+        "Archidamos of Sparta",
+        "Kassandra"
+      ]
+    },
+    {
+      "year": 2018,
+      "label": "2018",
+      "text": "Layla Hassan recovers the spear, extracts Leonidas' DNA from it and relives his memories of Thermopylae in the Animus HR-8.5.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Layla Hassan",
+        "Animus"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Myrrine",
+      "kind": "parent-of",
+      "label": "daughter"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "ancestor-of",
+      "label": "granddaughter"
+    },
+    {
+      "to": "Amunet",
+      "kind": "ancestor-of",
+      "label": "descendant through Kassandra",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Dienekes",
+      "kind": "commanded",
+      "label": "officer"
+    },
+    {
+      "to": "Sparta",
+      "kind": "ruled",
+      "label": "king"
+    },
+    {
+      "to": "Spartan army",
+      "kind": "member-of"
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "enemy-of",
+      "label": "manipulators of the Pythia"
+    },
+    {
+      "to": "Xerxes I of Persia",
+      "kind": "enemy-of",
+      "label": "Persian king"
+    },
+    {
+      "to": "Ephialtes of Trachis",
+      "kind": "betrayed-by",
+      "label": "Greek soldier who revealed the path",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Spears of Eden",
+      "kind": "wielded"
+    },
+    {
+      "to": "Battle of Thermopylae",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Adonis",
+      "kind": "ally-of",
+      "label": "rebel leader",
+      "note": "The simulated Leonidas joined Adonis' rebellion against Persephone.",
+      "spoiler": "minor",
+      "spoiler_media": "The Fate of Atlantis: Fields of Elysium"
+    },
+    {
+      "to": "Persephone",
+      "kind": "enemy-of",
+      "label": "ruler of Elysium",
+      "spoiler": "minor",
+      "spoiler_media": "The Fate of Atlantis: Fields of Elysium"
+    },
+    {
+      "to": "Sparta",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Malis",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting",
+      "note": "First appearance; playable in the prologue."
+    },
+    {
+      "media": "The Fate of Atlantis: Fields of Elysium",
+      "role": "supporting",
+      "note": "Appears as a simulation only."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Crossover Stories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Leonidas is voiced by Elias Toufexis and is the playable character of the *Assassin's Creed: Odyssey* prologue, the Battle of Thermopylae memory."
+    },
+    {
+      "kind": "development",
+      "text": "The name Leonidas is Greek and means \"lion-like\"."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leonidas I of Sparta",
+      "url": "https://assassinscreed.fandom.com/wiki/Leonidas_I_of_Sparta",
+      "site": "acwiki"
+    }
+  ]
+}

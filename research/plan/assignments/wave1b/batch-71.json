@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 71,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "gerald-blanc",
+      "title": "Gérald Blanc",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ge/gerald-blanc.wiki",
+      "source_chars": 17384,
+      "wikipedia": null,
+      "output": "data/entities/character/gerald-blanc.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "major",
+          "note": "Fellow Assassin and trusted ally in New Orleans"
+        }
+      ]
+    },
+    {
+      "id": "pythagoras",
+      "title": "Pythagoras",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/py/pythagoras.wiki",
+      "source_chars": 17324,
+      "wikipedia": null,
+      "output": "data/entities/character/pythagoras.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "major",
+          "note": "Kassandra's biological father, Atlantis gatekeeper and Staff giver"
+        }
+      ]
+    },
+    {
+      "id": "fujibayashi-nagato",
+      "title": "Fujibayashi Nagato",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fu/fujibayashi-nagato.wiki",
+      "source_chars": 17306,
+      "wikipedia": null,
+      "output": "data/entities/character/fujibayashi-nagato.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "major",
+          "note": "Naoe's father, murdered at the start, setting off her revenge."
+        }
+      ]
+    }
+  ]
+}

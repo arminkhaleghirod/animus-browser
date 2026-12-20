@@ -1,0 +1,179 @@
+{
+  "id": "storming-of-the-bastille",
+  "type": "event",
+  "wiki_title": "Storming of the Bastille",
+  "name": "Storming of the Bastille",
+  "aliases": [
+    "Fall of the Bastille"
+  ],
+  "tagline": "Parisian crowds capture the Bastille prison on 14 July 1789",
+  "summary": "On 14 July 1789 an angry Parisian crowd stormed and captured the Bastille, the royal prison that stood for monarchist oppression. In *Assassin's Creed: Unity* the assault frees two prisoners, the young Arno Dorian and the Assassin Pierre Bellec.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1789,
+    "end": 1789,
+    "label": "French Revolution"
+  },
+  "facts": {
+    "start": {
+      "year": 1789,
+      "month": 7,
+      "day": 14,
+      "label": "14 July 1789",
+      "place": "Paris"
+    },
+    "end": {
+      "year": 1789,
+      "month": 7,
+      "day": 14,
+      "label": "14 July 1789",
+      "place": "Paris"
+    },
+    "place": "Paris",
+    "outcome": "The Bastille was captured by the Parisian militia and the Gardes Françaises.",
+    "part_of": "French Revolution"
+  },
+  "sections": [
+    {
+      "heading": "The prison and its prisoners",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed Unity: Abstergo Entertainment - Employee Handbook"
+      ],
+      "body": "The [[Bastille]] in [[Paris]] was thought to be full of political prisoners. On 14 July 1789 it held only seven. Two of them were [[Pierre Bellec]], a member of the [[French Assassins|French Brotherhood]] of [[Assassins]], and [[Arno Dorian]], son of the late Assassin [[Charles Dorian]]. They met inside the prison, and Bellec began to train the younger man in combat. The novelist [[Donatien Alphonse François, Marquis de Sade]] had been held there too, but was transferred out shortly before the building fell."
+    },
+    {
+      "heading": "The assault",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "body": "Two months after the two prisoners met, a delegation of the [[National Assembly]] was invited to the fortress to talk terms with the governor, [[Bernard-René de Launay]]. The crowd outside had grown restless and cut the chains that held the drawbridge raised. Citizens attacked the fortress, joined by the Templar [[Élise de la Serre]], who was searching for Arno. According to the *Unity* novel, ||@Assassin's Creed: Unity (novel): the mob captured and killed de Launay and put his head on a pike||, which began the [[French Revolution]].\n\nIn the confusion Arno and Bellec broke out of their cell and fought through the guards to the roof. Bellec showed Arno a [[Leap of Faith]]. Cornered by the guards coming up behind them, Arno reluctantly followed him, and both escaped."
+    },
+    {
+      "heading": "Afterwards",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "In the months after the attack, the Bastille became a powerful symbol of the people's will during the revolution. Once the question of what to do with the emptied prison had been argued over, the [[Honoré Gabriel Riqueti, comte de Mirabeau|comte de Mirabeau]] settled it by knocking out the first brick, and by November nearly all of the structure was gone. On 14 July 1790 the storming was commemorated as *Le quatorze juillet*, the French National Day known elsewhere as Bastille Day."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1789,
+      "month": 7,
+      "day": 14,
+      "label": "14 July 1789",
+      "text": "Parisian citizens cut the drawbridge chains and storm the Bastille. Arno Dorian and Pierre Bellec escape across the roof.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Arno Dorian",
+        "Pierre Bellec",
+        "Élise de la Serre"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 7,
+      "day": 14,
+      "label": "14 July 1789",
+      "text": "Governor Bernard-René de Launay is captured and killed by the crowd, according to the novel.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Bernard-René de Launay"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity (novel)"
+    },
+    {
+      "year": 1789,
+      "month": 11,
+      "label": "November 1789",
+      "text": "Almost the whole Bastille has been demolished.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Honoré Gabriel Riqueti, comte de Mirabeau"
+      ]
+    },
+    {
+      "year": 1790,
+      "label": "14 July 1790",
+      "month": 7,
+      "day": 14,
+      "text": "The first anniversary is commemorated as Le quatorze juillet, later Bastille Day.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "France"
+    }
+  ],
+  "relations": [
+    {
+      "to": "French Revolution",
+      "kind": "part-of",
+      "label": "conflict"
+    },
+    {
+      "to": "Estates-General of 1789",
+      "kind": "successor-of",
+      "label": "preceding event"
+    },
+    {
+      "to": "Women's March on Versailles",
+      "kind": "predecessor-of",
+      "label": "following event"
+    },
+    {
+      "to": "Paris",
+      "kind": "occurred-at",
+      "label": "city"
+    },
+    {
+      "to": "Bastille",
+      "kind": "occurred-at",
+      "label": "fortress stormed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "major",
+      "note": "Revolutionaries free Arno and Bellec from the Bastille."
+    },
+    {
+      "media": "Assassin's Creed: Unity (novel)",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed Unity: Abstergo Entertainment - Employee Handbook",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The real Bastille was demolished by 1790, yet it remains standing, heavily damaged, throughout the story of *Assassin's Creed: Unity*.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Storming of the Bastille",
+      "url": "https://assassinscreed.fandom.com/wiki/Storming_of_the_Bastille",
+      "site": "acwiki"
+    }
+  ]
+}

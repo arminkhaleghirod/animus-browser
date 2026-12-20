@@ -1,0 +1,64 @@
+{
+  "assignment": "wave1b",
+  "batch": 87,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "elpenor",
+      "title": "Elpenor",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/el/elpenor.wiki",
+      "source_chars": 9709,
+      "wikipedia": null,
+      "output": "data/entities/character/elpenor.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Early hirer who reveals the Cult of Kosmos"
+        }
+      ]
+    },
+    {
+      "id": "bishop",
+      "title": "Bishop",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/bi/bishop.wiki",
+      "source_chars": 9690,
+      "wikipedia": null,
+      "output": "data/entities/character/bishop.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Assassin handler who briefs the present-day Initiate and sends them into memories."
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "major",
+          "note": "Present-day Assassin directing the Initiate's work"
+        }
+      ]
+    },
+    {
+      "id": "manuel-palaiologos",
+      "title": "Manuel Palaiologos",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/manuel-palaiologos.wiki",
+      "source_chars": 9536,
+      "wikipedia": null,
+      "output": "data/entities/character/manuel-palaiologos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "antagonist",
+          "note": "Byzantine heir plotting with the Templars; killed by Ezio"
+        }
+      ]
+    }
+  ]
+}

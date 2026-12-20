@@ -1,0 +1,206 @@
+{
+  "id": "ceolwulf-ii-of-mercia",
+  "type": "character",
+  "wiki_title": "Ceolwulf II of Mercia",
+  "name": "Ceolwulf II",
+  "aliases": [
+    "Ceolwulf II of Mercia"
+  ],
+  "tagline": "Anglo-Saxon nobleman of Burgred's court in Mercia and father of Ceolbert",
+  "summary": "Ceolwulf II was an Anglo-Saxon nobleman of the Mercian court during the Viking invasions of England in the 870s, and the father of Ceolbert. He is a historical figure and appears in *Assassin's Creed: Valhalla*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 870,
+    "end": 879,
+    "label": "Viking-age England"
+  },
+  "facts": {
+    "died": {
+      "year": 879,
+      "circa": true,
+      "label": "c. 879"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Anglo-Saxon",
+    "occupations": [
+      "nobleman"
+    ],
+    "affiliations": [
+      {
+        "group": "Mercia",
+        "role": "nobleman"
+      },
+      {
+        "group": "Sons of Ragnar",
+        "role": "ally"
+      },
+      {
+        "group": "Raven Clan",
+        "role": "ally"
+      }
+    ],
+    "historical": true,
+    "voice": "Mark Bonnar",
+    "first_appearance": "Assassin's Creed: Valhalla"
+  },
+  "sections": [
+    {
+      "heading": "A nobleman in Burgred's court",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Ceolwulf was an [[Anglo-Saxons|Anglo-Saxon]] nobleman who served at the court of King [[Burgred of Mercia]] while the [[Vikings]] pushed into [[England]]. He is said to have belonged to a branch of the Iclingas, the dynasty that ruled [[Mercia]]. As the Anglo-Saxons lost battle after battle, he did what many nobles did and looked for the best terms the war would allow.\n\n||He chose to ally with the [[Sons of Ragnar]], [[Ivarr the Boneless|Ivarr]] and [[Ubba Ragnarsson]], and proposed a bargain that would make him king, in the hope of sparing his kingdom further ruin.|| His son [[Ceolbert]] later came under Ivarr's tutelage."
+    },
+    {
+      "heading": "The plan against Tamworth",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "After Burgred paid the Vikings to hold off war, the Sons of Ragnar came back to take Mercia for themselves. In 873 Ceolwulf met the brothers and [[Sigurd Styrbjornsson]] at [[Repton]] to plan an attack on Burgred's stronghold at [[Tamworth Fortress|Tamworth]]. Sigurd's sister [[Eivor Varinsdottir]] was there too. Ceolwulf insisted that Burgred be taken alive. ||Eivor questioned his loyalty, given that he was turning on his former king,|| and he answered that he wanted only what was best for his son and for the kingdom.\n\nCeolbert afterwards travelled with the Vikings to the war camp before the [[Assault on Tamworth Fortress|siege]]. ||Burgred was deposed by the Vikings in 873 and Ceolwulf succeeded him as the last king of Mercia.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 873,
+      "label": "873",
+      "text": "Ceolwulf meets Ivarr, Ubba, Sigurd and Eivor at Repton to plan the assault on Burgred's stronghold at Tamworth.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Repton",
+      "refs": [
+        "Ivarr the Boneless",
+        "Ubba Ragnarsson",
+        "Sigurd Styrbjornsson",
+        "Eivor Varinsdottir",
+        "Tamworth Fortress"
+      ]
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "||Burgred is deposed by the Vikings and Ceolwulf succeeds him as king of Mercia.||",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Mercia",
+      "refs": [
+        "Burgred of Mercia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 879,
+      "circa": true,
+      "label": "c. 879",
+      "text": "Ceolwulf dies.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ceolbert",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Burgred of Mercia",
+      "kind": "served",
+      "label": "king",
+      "note": "Ceolwulf served at Burgred's court."
+    },
+    {
+      "to": "Burgred of Mercia",
+      "kind": "betrayed",
+      "label": "former king",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla",
+      "note": "He allied with the Vikings against Burgred."
+    },
+    {
+      "to": "Burgred of Mercia",
+      "kind": "successor-of",
+      "label": "predecessor",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Sons of Ragnar",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Ivarr the Boneless",
+      "kind": "ally-of",
+      "note": "Ivarr took in Ceolbert as his pupil."
+    },
+    {
+      "to": "Ubba Ragnarsson",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Sigurd Styrbjornsson",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Raven Clan",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Mercia",
+      "kind": "ruled",
+      "label": "kingdom",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Repton",
+      "kind": "participated-in",
+      "label": "war council",
+      "note": "He met the Viking leaders there in 873."
+    },
+    {
+      "to": "Assault on Tamworth Fortress",
+      "kind": "participated-in",
+      "label": "planned the assault"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "supporting",
+      "note": "Mercian noble who bargains with the Sons of Ragnar."
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Mark Bonnar voices Ceolwulf II, as narrative director Darby McDevitt announced on Twitter in 2020."
+    },
+    {
+      "kind": "history",
+      "text": "Ceolwulf II is a historical figure, ||@Assassin's Creed: Valhalla: the last king of Mercia||."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ceolwulf II of Mercia",
+      "url": "https://assassinscreed.fandom.com/wiki/Ceolwulf_II_of_Mercia",
+      "site": "acwiki"
+    }
+  ]
+}

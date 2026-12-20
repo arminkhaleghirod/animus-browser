@@ -1,0 +1,175 @@
+{
+  "id": "testikles",
+  "type": "character",
+  "wiki_title": "Testikles",
+  "name": "Testikles",
+  "aliases": [],
+  "tagline": "Spartan pankration champion whom Kassandra escorts to the Olympic Games",
+  "summary": "Testikles was a Spartan pankratiast and Olympic champion of the 5th century BCE, famous for his strength, his temper and his love of wine. Around 428 BCE the exiled mercenary Kassandra was ordered to bring him to the games at Elis.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -432,
+    "end": -428,
+    "label": "Classical Greece"
+  },
+  "facts": {
+    "died": {
+      "year": -428,
+      "label": "428 BCE",
+      "place": "Kyllene",
+      "cause": "drowning, followed by a shark attack"
+    },
+    "species": "human",
+    "nationality": "Spartan",
+    "occupations": [
+      "pankratiast",
+      "Olympic champion"
+    ],
+    "affiliations": [
+      {
+        "group": "Sparta",
+        "role": "Olympic champion"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "A champion of Sparta",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Testikles was a [[Sparta]]n [[Pankration|pankratiast]] who won at the [[Olympic Games]] and represented his city there in the 5th century BCE. His half-brother was the mercenary [[Testiklos the Nut]], and as boys the two were very close until they were separated.\n\nAt the Olympics of 432 BCE he went drinking with [[Paios]], the organizer of the pankration, and afterwards made advances on both Paios's wife and his brother. Paios still remembered it four years later.\n\nHe was loud and crude, quick to violence, a heavy drinker who bellowed everything he said. Whenever anyone mentioned Sparta he whooped and shouted its name back. His wins came from raw strength and instinct. In his own words, \"Strategy is for people that don't hit hard enough.\" He put his wins down to a special body oil, though he also admitted he just liked being oiled. His trainer [[Alkon]] had packed him off to a small island in [[Messenia]] to keep his temper out of trouble, after a trip to buy fruit at the market ended with six men and a bull assaulted."
+    },
+    {
+      "heading": "Escort to Elis",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Around 428 BCE [[Pausanias of Sparta|Pausanias]], one of the [[Two Kings of Sparta]], ordered the exiled misthios [[Kassandra]] to escort Testikles to the games in [[Elis]], as the price of regaining Spartan citizenship for her family. [[Brasidas]] told her to start with Alkon at the [[Dromos, Sparta|dromos]] of Sparta.\n\nKassandra found Testikles at home, senseless after several amphorae of wine that he called training. It took some persuading to get him aboard her ship, the [[Adrestia]]. On the voyage the crew members [[Barnabas]] and [[Herodotos]] were delighted to have an Olympic champion aboard and pressed him for tales of his victories.\n\n||At Elis he got into a row with the Athenian [[Alkibiades]], then tried to embrace Kassandra. She stepped aside, he tripped on a bowl of fruit and fell off the dock into the sea. He could not swim, or was too drunk to, and drowned before sharks reached him. Alkibiades remarked that Kassandra would have to take his place in the games.||"
+    },
+    {
+      "heading": "A second meeting",
+      "media": [
+        "The Fate of Atlantis: Torment of Hades"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "The Fate of Atlantis: Torment of Hades",
+      "body": "[[Aletheia]]'s [[Aletheia's simulations|simulation]] of the [[Underworld]] recreated him among [[the Fallen]]. He was overjoyed to see Kassandra again, saying that nothing there would eat him, and he still loved pretty things and being oiled. He crossed [[The Scorched Lands]] looking for an apparently magic [[Asphodel|flower]] to make oil from, but Kassandra had already found it. Soon afterwards he was eaten again, this time by the [[Hound of Hades|hounds]] of [[Hades]]. The other denizens of the simulation saw him as a failure in life and in death."
+    }
+  ],
+  "moments": [
+    {
+      "year": -432,
+      "label": "432 BCE",
+      "text": "At the Olympic Games he drinks with Paios, the pankration organizer, and makes advances on Paios's wife and brother.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Paios"
+      ]
+    },
+    {
+      "year": -428,
+      "circa": true,
+      "label": "c. 428 BCE",
+      "text": "Pausanias orders Kassandra to escort him to the Olympic Games; she finds him drunk at his home and brings him aboard the Adrestia.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sparta",
+      "refs": [
+        "Kassandra",
+        "Pausanias of Sparta",
+        "Adrestia"
+      ]
+    },
+    {
+      "year": -428,
+      "label": "428 BCE",
+      "text": "Drowns off the dock at Elis after tripping, and is then attacked by sharks.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Kyllene",
+      "refs": [
+        "Kassandra",
+        "Alkibiades"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Testiklos the Nut",
+      "kind": "sibling-of",
+      "label": "half-brother"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "ally-of",
+      "label": "escort",
+      "note": "She was ordered to bring him to Elis."
+    },
+    {
+      "to": "Alkon",
+      "kind": "student-of",
+      "label": "trainer"
+    },
+    {
+      "to": "Alkibiades",
+      "kind": "rival-of",
+      "label": "quarrelsome acquaintance",
+      "note": "They fell into a small row on the dock at Elis."
+    },
+    {
+      "to": "Sparta",
+      "kind": "served",
+      "label": "home polis",
+      "note": "He represented it at the Olympic Games."
+    },
+    {
+      "to": "Kyllene",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Aletheia's simulations",
+      "kind": "participated-in",
+      "label": "Underworld simulation",
+      "spoiler": "major",
+      "spoiler_media": "The Fate of Atlantis: Torment of Hades"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting",
+      "note": "Spartan champion whom Kassandra must escort to Olympia."
+    },
+    {
+      "media": "The Fate of Atlantis: Torment of Hades",
+      "role": "minor",
+      "note": "Appears only as a simulated one of the Fallen."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "The name is possibly derived from the Latin testis, \"witness\", and the Greek kleos, \"glory\", together giving \"witness my glory\".",
+      "certainty": "inferred"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Testikles",
+      "url": "https://assassinscreed.fandom.com/wiki/Testikles",
+      "site": "acwiki"
+    }
+  ]
+}

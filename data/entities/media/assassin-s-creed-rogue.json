@@ -1,0 +1,543 @@
+{
+  "id": "assassin-s-creed-rogue",
+  "type": "media",
+  "wiki_title": "Assassin's Creed: Rogue",
+  "name": "Assassin's Creed: Rogue",
+  "aliases": [
+    "Rogue",
+    "Assassin's Creed Rogue",
+    "Comet"
+  ],
+  "tagline": "Colonial-era action-adventure about an Assassin who joins the Templars",
+  "summary": "Assassin's Creed: Rogue is the seventh main game in the series, made by Ubisoft Sofia and released in November 2014. The player follows Shay Cormac, an Irish-American Assassin in the North Atlantic and New York during the Seven Years' War. A present-day frame at Abstergo Entertainment surrounds the story.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": 1752,
+    "end": 2014,
+    "label": "Colonial America, with a 2014 frame"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2014,
+      "month": 11,
+      "day": 11,
+      "label": "11 November 2014 (PlayStation 3 and Xbox 360, North America)"
+    },
+    "developer": "Ubisoft Sofia, with Ubisoft Singapore, Montreal, Quebec, Kyiv, Chengdu, Milan and Bucharest",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360",
+      "Microsoft Windows",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch",
+      "Stadia"
+    ],
+    "setting": {
+      "start": 1752,
+      "end": 2014,
+      "places": [
+        "New York City",
+        "River Valley",
+        "Lisbon",
+        "Versailles"
+      ]
+    },
+    "protagonists": [
+      "Shay Cormac"
+    ],
+    "antagonists": [
+      "Achilles Davenport",
+      "Liam O'Brien"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "framing",
+      "playable": false,
+      "lead": "Numbskull",
+      "note": "The unnamed Abstergo Entertainment employee, called Numbskull, clears corrupted servers by reliving Shay's memories. The present-day story comes through Juhani Otso Berg's narration and the employee's personal files."
+    },
+    "play": {
+      "style": "action-adventure",
+      "structure": "open world with naval travel",
+      "standalone": "Shay's 1752 to 1760 story has its own cast and the frame needs no earlier game. Black Flag and Assassin's Creed III supply the returning characters, and Unity ties in through Charles Dorian.",
+      "known_for": [
+        "playing a Templar",
+        "Assassin Interception missions",
+        "Arctic naval combat with an icebreaker ram",
+        "the Puckle guns and air rifle",
+        "a smaller ship that can sail the River Valley"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 3",
+          "score": "72/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Xbox 360",
+          "score": "72/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PC",
+          "score": "74/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 4 (Remastered)",
+          "score": "71/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Xbox One (Remastered)",
+          "score": "71/100"
+        },
+        {
+          "source": "Electronic Gaming Monthly",
+          "score": "8.5/10"
+        },
+        {
+          "source": "Eurogamer",
+          "score": "8/10"
+        },
+        {
+          "source": "Game Informer",
+          "score": "8.25/10"
+        },
+        {
+          "source": "GameTrailers",
+          "score": "7.2/10"
+        },
+        {
+          "source": "VideoGamer",
+          "score": "7/10"
+        },
+        {
+          "source": "IGN",
+          "score": "6.8/10"
+        },
+        {
+          "source": "GameSpot",
+          "score": "6/10"
+        },
+        {
+          "source": "Destructoid",
+          "score": "5.5/10"
+        },
+        {
+          "source": "Joystiq",
+          "score": "3/5"
+        },
+        {
+          "source": "GamesRadar",
+          "score": "2.5/5"
+        }
+      ],
+      "sales": "Ubisoft had shipped 10 million copies of Unity and Rogue combined as of 31 December 2014.",
+      "critics": "Metacritic rated the game mixed or average. Reviewers praised the Templar twist, the story, Shay and the naval combat, and criticized its short length, its lack of new ideas and its closeness to Black Flag. GameSpot called it a glorified Black Flag DLC pack and Joystiq called it a clone, while EGM and Game Informer scored it above 8.",
+      "players": "Shay's humanity and the chance to play the side usually cast as villains drew the most comment. Irish publications criticized Steven Piovesan's Irish accent for the character.",
+      "standing": "Retrospectives such as GamingBolt's in 2020 argue it is underrated and call Shay's change from young Assassin to Master Templar fascinating. Pieces from Eurogamer, GamesRadar and Game Rant describe it as overlooked, forgotten or overshadowed by Unity."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "||Precursor temples can cause earthquakes: the Port-au-Prince quake of 1751 and the Lisbon quake of 1755 follow from tampering with Pieces of Eden, and Achilles admits his mistake in 1760.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "||The Colonial Brotherhood is all but destroyed after the Arctic Temple, and Haytham Kenway is shown as Grand Master recruiting Shay Cormac.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "Juhani Otso Berg is shown as a Master Templar who directs the player and reads as a historian of the Order, a characterization that continues in the Assassin's Creed: Reflections comic miniseries."
+      },
+      {
+        "kind": "departure",
+        "text": "The player's side is the Templar Order, and the game asks players to see the Assassins from the opposing side, with Assassin Interception missions replacing assassination contracts."
+      },
+      {
+        "kind": "departure",
+        "text": "The game sets out to give the Templars a believing, layered lead instead of the monolithic villains of earlier games, with Shay shown as a sympathetic figure."
+      },
+      {
+        "kind": "canon-status",
+        "text": "It links Assassin's Creed III and Black Flag, and it ties into Assassin's Creed: Unity through Charles Dorian and the Versailles mission."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Place in the series",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed III",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "*Assassin's Creed: Rogue* is the seventh main game in the series, led by [[Ubisoft|Ubisoft Sofia]]. Its main story runs from 1752 to 1760, during the [[Seven Years' War]], after *Assassin's Creed IV: Black Flag* and in the same years as *Assassin's Creed III*. Game director Martin Capel called it the end of the series' North American saga, and the [[Kenway family]] story closes here.\n\nIt was the last main game for the PlayStation 3 and Xbox 360 and reached stores alongside *Assassin's Creed: Unity*. The *Unity* team let the *Rogue* team build a cut-down model of Paris and the [[Palace of Versailles]] for one mission, and brand content manager Jean Guesdon still expected newcomers to follow *Rogue* alone."
+    },
+    {
+      "heading": "The present-day frame",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "In 2014 the player is an [[Abstergo Entertainment]] employee, known as [[Numbskull]], reading the genetic memories of [[Shay Cormac]], a 21-year-old Irish-American Assassin. A hidden memory file corrupts the servers of [[Abstergo Industries]], the building locks down, and [[Melanie Lemay]] asks the player to keep working through Shay's memories to clear the system. These scenes come as narration by Master Templar [[Juhani Otso Berg]] and as personal files."
+    },
+    {
+      "heading": "A recruit in the North Atlantic",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "In 1752 Shay is a new recruit of the Colonial Brotherhood under [[Achilles Davenport]], praised for his potential and held back by insubordination. [[Adéwalé]] brings news that [[1751 Port-au-Prince earthquake|an earthquake]] has devastated Port-au-Prince during a search for a Precursor temple. Achilles sends Shay and his ship, the [[Morrigan]], after a Templar cell deciphering a Precursor box taken from the Caribbean Assassins. The Assassins' refusal to talk with the Templars unsettles Shay. [[Benjamin Franklin]] experiments on the box and it yields a map of Precursor temples, one of them in [[Lisbon]]."
+    },
+    {
+      "heading": "From Lisbon to New York",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "spoiler": "major",
+      "body": "Shay's attempt to remove the Piece of Eden from the [[Seismic Temple]] sets off the [[1755 Lisbon earthquake]], which destroys the city. He concludes Port-au-Prince fell the same way and Achilles knew. At the [[Davenport Homestead]] he confronts Achilles, steals the [[Voynich manuscript]] and runs. Cornered on a cliff edge, he jumps to keep it from them. [[Louis-Joseph Gaultier, Chevalier de la Vérendrye|Gaultier]] shoots him in the back, and Shay, who survives, wrongly blames his best friend [[Liam O'Brien]].\n\nA passing ship takes him to New York, where he drives out the gangs. Colonel [[George Monro]], the governor, enlists him to rebuild the city and help the British Army, then reveals himself as a Templar. After the [[Siege of Fort William Henry]], where Shay kills his former tutor [[Kesegowaase]] and Liam kills Monro, Shay joins the Colonial Rite and [[Haytham Kenway]], the Grand Master, inducts him. Believing the Pieces of Eden hold the world together, Shay spends three years hunting Assassins: Adéwalé, whom he regrets, [[Hope Jensen]], who headed the New York network, and Gaultier."
+    },
+    {
+      "heading": "The Arctic and Versailles",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "spoiler": "major",
+      "body": "In 1760 Shay and Haytham follow the Assassins to the [[Arctic Temple]]. Achilles and Liam now see the artifacts as a means of stabilizing the world. In a standoff Achilles pushes Liam away from Shay and toward the Piece of Eden, which breaks and brings on another earthquake. Shay and Liam fight until an ice ledge gives way, mortally wounding Liam. Shay persuades Haytham to spare Achilles, whose testimony can end the search for other temples. Haytham agrees but shoots him in the knee.\n\nWith the Colonial Brotherhood all but destroyed, Shay is sent to recover the box, which Achilles had passed to other Assassins. It leads him to Versailles and [[Charles Dorian]], whom he kills in 1776, telling the dying man that a revolution in France may yet favor the Templars.\n\nIn the present, on Berg's orders, the memories are uploaded to the Assassin network to show how close Achilles came to destroying the world. The Assassins cut communication in disarray. Berg then offers Numbskull a choice between joining the Templars and dying, and the game fades to black."
+    },
+    {
+      "heading": "Playing the other side",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "The game plays like *Black Flag* with a smaller ship. The *Morrigan*, a modified sloop-of-war, draws less water than Edward Kenway's *Jackdaw*, so it can sail the River Valley as well as the icebergs of the North Atlantic and Arctic.\n\nWell-financed, the Templars arm Shay with two [[Puckle gun]]s, oil barrels, an icebreaker ram and an [[air rifle]] that fires sleep darts, poison darts and firecrackers. Assassin Interception missions have him intercept a contract carried by pigeon and defend the target from the Assassins' gang, which holds ten hideouts. Earlier characters return, among them Franklin, [[George Washington]], Haytham and Adéwalé, and Charles Dorian, his son [[Arno Dorian]] and [[Élise de la Serre]] appear briefly."
+    },
+    {
+      "heading": "Making of the game",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "News of a game code-named *Comet* leaked in March 2014, with a Templar named Shay as its lead. Ubisoft confirmed it on 5 August 2014. Guesdon wanted a Templar who believed in a cause. Producer Ivan Balabanov said killing old comrades would carry an emotional cost. Richard Farrese was narrative designer. Art director Eddie Bennun kept the palette away from *Assassin's Creed III*."
+    },
+    {
+      "heading": "Editions, add-ons and ports",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The console versions came out on 11 November 2014 in North America, Windows on 10 March 2015. The *Templar Legacy Pack* bundled the four add-on packs on 13 January 2015, and the Collector's and Digital Deluxe editions carried the missions *The Siege of Fort de Sable* and *The Armor of Sir Gunn's Quest*. [[Assassin's Creed: Rogue Remastered]] reached the PlayStation 4 and Xbox One on 20 March 2018. The Switch version is part of [[Assassin's Creed: The Rebel Collection]], with *Black Flag*, and the game reached Google Stadia in October 2021."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1751,
+      "label": "1751",
+      "text": "An earthquake devastates Port-au-Prince while a Precursor temple is being sought; the Caribbean Assassins lose the Precursor box.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Port-au-Prince"
+    },
+    {
+      "year": 1752,
+      "label": "1752",
+      "text": "Shay Cormac, a new recruit of the Colonial Brotherhood, is sent after the Templar cell holding the Precursor box.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ]
+    },
+    {
+      "year": 1754,
+      "label": "1754",
+      "text": "Shay delivers the box and manuscript to Benjamin Franklin, whose experiments produce a map of Precursor temples.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Benjamin Franklin"
+      ]
+    },
+    {
+      "year": 1755,
+      "label": "1755",
+      "text": "Shay's attempt to remove the Piece of Eden from the Seismic Temple triggers the Lisbon earthquake.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Lisbon",
+      "spoiler": "major",
+      "refs": [
+        "1755 Lisbon earthquake"
+      ]
+    },
+    {
+      "year": 1756,
+      "label": "1756",
+      "text": "Shay recovers in New York and takes on the Assassin-allied gangs, drawing the attention of George Monro.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "New York City",
+      "spoiler": "major"
+    },
+    {
+      "year": 1760,
+      "label": "1760",
+      "text": "Shay and Haytham Kenway confront Achilles Davenport and Liam O'Brien in the Arctic Temple; the Piece of Eden is destroyed and Liam dies.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Arctic Temple",
+      "spoiler": "major"
+    },
+    {
+      "year": 1776,
+      "label": "27 December 1776",
+      "text": "Shay kills Charles Dorian at Versailles and takes the Precursor box. The Rogue page of the wiki speaks of a twenty-year search from 1760 while Wikipedia gives sixteen years, which fits 1776.",
+      "month": 12,
+      "day": 27,
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Palace of Versailles",
+      "spoiler": "major",
+      "refs": [
+        "Charles Dorian"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 2014,
+      "label": "2014",
+      "text": "An Abstergo Entertainment employee, Numbskull, trips a hidden memory file while reading Shay's memories and the servers are corrupted.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Abstergo Entertainment"
+    },
+    {
+      "year": 2014,
+      "label": "19 March 2014",
+      "text": "Kotaku reports a PlayStation 3 and Xbox 360 game code-named Comet; a second report on 27 March names a Templar lead called Shay.",
+      "month": 3,
+      "day": 19,
+      "media": [
+        "Assassin's Creed: Rogue"
+      ]
+    },
+    {
+      "year": 2014,
+      "label": "5 August 2014",
+      "text": "Ubisoft announces Assassin's Creed: Rogue after the cinematic trailer leaks.",
+      "month": 8,
+      "day": 5,
+      "media": [
+        "Assassin's Creed: Rogue"
+      ]
+    },
+    {
+      "year": 2014,
+      "label": "11 November 2014",
+      "text": "Release for PlayStation 3 and Xbox 360 in North America; Europe follows on 13 November and the United Kingdom on 14 November.",
+      "month": 11,
+      "day": 11,
+      "media": [
+        "Assassin's Creed: Rogue"
+      ]
+    },
+    {
+      "year": 2014,
+      "label": "31 December 2014",
+      "text": "Ubisoft has shipped 10 million copies of Unity and Rogue combined, a figure reported in February 2015.",
+      "month": 12,
+      "day": 31,
+      "media": [
+        "Assassin's Creed: Rogue"
+      ]
+    },
+    {
+      "year": 2015,
+      "label": "13 January 2015",
+      "text": "The Templar Legacy Pack collects the game's add-on packs.",
+      "month": 1,
+      "day": 13,
+      "media": [
+        "Assassin's Creed: Rogue"
+      ]
+    },
+    {
+      "year": 2015,
+      "label": "10 March 2015",
+      "text": "Windows release.",
+      "month": 3,
+      "day": 10,
+      "media": [
+        "Assassin's Creed: Rogue"
+      ]
+    },
+    {
+      "year": 2018,
+      "label": "11 January 2018",
+      "text": "Ubisoft announces a remastered version.",
+      "month": 1,
+      "day": 11,
+      "media": [
+        "Assassin's Creed: Rogue"
+      ]
+    },
+    {
+      "year": 2018,
+      "label": "20 March 2018",
+      "text": "Assassin's Creed: Rogue Remastered is released for PlayStation 4 and Xbox One.",
+      "month": 3,
+      "day": 20,
+      "media": [
+        "Assassin's Creed: Rogue"
+      ]
+    },
+    {
+      "year": 2019,
+      "label": "4 September 2019",
+      "text": "Ubisoft announces The Rebel Collection, pairing Rogue with Black Flag on Nintendo Switch.",
+      "month": 9,
+      "day": 4,
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2019,
+      "label": "6 December 2019",
+      "text": "The Rebel Collection is released on Nintendo Switch.",
+      "month": 12,
+      "day": 6,
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 2021,
+      "label": "5 October 2021",
+      "text": "Release on Google Stadia.",
+      "month": 10,
+      "day": 5,
+      "media": [
+        "Assassin's Creed: Rogue"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed IV: Black Flag",
+      "kind": "successor-of",
+      "label": "earlier game",
+      "note": "Set after Black Flag and built on its naval play."
+    },
+    {
+      "to": "Assassin's Creed III",
+      "kind": "related-to",
+      "label": "game set alongside",
+      "note": "Takes place in the same years and ends the Kenway saga that III opened."
+    },
+    {
+      "to": "Assassin's Creed: Unity",
+      "kind": "related-to",
+      "label": "same-day release",
+      "note": "Released the same day, with a shared mission at Versailles and Charles Dorian."
+    },
+    {
+      "to": "Assassin's Creed: Rogue Remastered",
+      "kind": "predecessor-of",
+      "label": "remaster",
+      "note": "Released for PlayStation 4 and Xbox One on 20 March 2018."
+    },
+    {
+      "to": "Assassin's Creed: The Rebel Collection",
+      "kind": "part-of",
+      "label": "Switch compilation",
+      "note": "Paired with Black Flag on Nintendo Switch on 6 December 2019."
+    },
+    {
+      "to": "Assassin's Creed: Reflections",
+      "kind": "related-to",
+      "label": "comic miniseries",
+      "note": "Continues the characterization of Juhani Otso Berg."
+    },
+    {
+      "to": "Ubisoft",
+      "kind": "created-by",
+      "label": "publisher",
+      "note": "Developed by Ubisoft Sofia and published by Ubisoft."
+    },
+    {
+      "to": "Seven Years' War",
+      "kind": "occurred-at",
+      "label": "historical setting",
+      "note": "The main story runs from 1752 to 1760 around this war."
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "Susan Patrick pointed out that Cormac is a Gaelic name meaning raven and that the Morrigan, the Irish goddess of war and fate, is often shown as a raven; Shay's ship takes her name.",
+      "kind": "development"
+    },
+    {
+      "text": "Producer Karl van der Luhe said the explicitly pirate-themed sea shanties were replaced with Irish and New York themed ones, given Shay's heritage.",
+      "kind": "development"
+    },
+    {
+      "text": "Ubisoft Sofia said the bluntness of the icebreaker ram and the burning oil barrels was planned from the start as part of the Templar mindset, and the silent air rifle was chosen to echo the Templars' quiet manipulation.",
+      "kind": "development"
+    },
+    {
+      "text": "New York is larger here than in Assassin's Creed III because the Great Fire of 1776 has not yet happened.",
+      "kind": "continuity"
+    },
+    {
+      "text": "James Nadiger said the war letters and other easter eggs were meant to ease the passage from Black Flag to Rogue and to set up later events in III, Liberation and Unity; the student-teacher bond between Achilles Davenport and Ah Tabai came from talks with the III team.",
+      "kind": "continuity"
+    },
+    {
+      "text": "In the New York Times, Stephen Totilo noted that players of Rogue can feel righteous while playing the Templar side. Frank G. Bosman cites the Lisbon earthquake as an example of the theodicy theme in games.",
+      "kind": "reception"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed: Rogue (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Rogue",
+      "site": "acwiki"
+    },
+    {
+      "title": "Charles Dorian (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Charles_Dorian",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Rogue (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Rogue",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Assassin's Creed Rogue Retrospective, 6 Years Later (GamingBolt)",
+      "url": "https://gamingbolt.com/assassins-creed-rogue-retrospective-6-years-later",
+      "site": "press"
+    },
+    {
+      "title": "8 Ways Assassin's Creed Rogue Is The Best In The Series (WhatCulture)",
+      "url": "https://whatculture.com/gaming/8-ways-assassin-s-creed-rogue-is-the-best-in-the-series",
+      "site": "press"
+    }
+  ]
+}

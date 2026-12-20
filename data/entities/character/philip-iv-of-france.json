@@ -1,0 +1,275 @@
+{
+  "id": "philip-iv-of-france",
+  "type": "character",
+  "wiki_title": "Philip IV of France",
+  "name": "Philip IV of France",
+  "aliases": [
+    "Philip the Fair",
+    "Philip le Bel"
+  ],
+  "tagline": "King of France from 1285 who ordered the arrest of the Templars in 1307",
+  "summary": "Philip IV of the House of Capet was King of France from 1285 and, through his marriage, King of Navarre and Count of Champagne. Short of money and in debt to the Templar bankers, he broke the order in France and pressed other monarchs to do the same. He is the king behind the Templar arrests of 1307 in *Assassin's Creed: Unity*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1268,
+    "end": 1314,
+    "label": "Capetian France"
+  },
+  "facts": {
+    "born": {
+      "year": 1268,
+      "circa": true,
+      "label": "April or June 1268",
+      "place": "Fontainebleau"
+    },
+    "died": {
+      "year": 1314,
+      "month": 11,
+      "day": 29,
+      "label": "29 November 1314",
+      "place": "Fontainebleau",
+      "cause": "stroke"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "King of France",
+      "King of Navarre",
+      "Count of Champagne"
+    ],
+    "affiliations": [
+      {
+        "group": "House of Capet",
+        "role": "king",
+        "from": 1285,
+        "to": 1314
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Unity"
+  },
+  "sections": [
+    {
+      "heading": "Kingship and debt",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Philip took the French throne on 5 October 1285 intending to restructure the kingdom's economy. The crown owed money to the [[Templars]], who had grown rich through [[bank]]ing. Through his marriage to Joan I of Navarre he was also King of [[Kingdom of Navarre|Navarre]] and Count of Champagne from 1284 to 1305. Despite his money troubles he had the [[Palais de Justice]] built in 1296 so that he could secure the dispensation of justice there, though its judges soon had a name for corruption."
+    },
+    {
+      "heading": "The Templars broken",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "To carry out his reforms Philip hired civil servants such as [[Guillaume de Nogaret]]. ||Nogaret was secretly the Mentor of the [[Parisian Brotherhood of Assassins|French Assassins]] and used his influence to steer Philip toward disbanding the Templars.|| The [[Papacy]] backed the plan: [[Clement V]], a French-aligned pope, followed [[Benedict XI]]. With that support Philip dissolved the [[Knights Templar]] to seize its fortunes and crush its political influence, and he urged other [[Europe]]an monarchs to do likewise.\n\nPhilip ordered the arrest of every Templar in France, and raids were carried out on 13 October 1307. One struck the [[Temple (Paris)|Temple]] in [[Paris]], the order's headquarters. ||Assassins led by [[Esquieu de Floyrac]] and the Master Assassin [[Thomas de Carneillon]] took part, disguised as Flemish mercenaries, and arrested the Grand Master, [[Jacques de Molay]].||\n\nThe imprisoned Templars were charged with heresy and with worshipping the idol [[Father of Understanding|Baphomet]]. Under torture by Nogaret, [[Philippe de Marigny]] and [[William of Paris]], several confessed. ||On 18 March 1314 de Molay and [[Geoffroi de Charney]] were burned at the stake, with Philip and Clement watching. From the fire de Molay cursed both men and said God would punish them before the year was out. Philip died of a stroke later in 1314.||"
+    },
+    {
+      "heading": "The Templars underground",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Once Philip's actions made public operation impossible, the Templars went underground and re-formed as a secret order that worked to shape history and keep itself alive. In 2012 a 16th-century painting of Philip was among the files documented by [[Abstergo Industries]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1268,
+      "circa": true,
+      "label": "April or June 1268",
+      "text": "Born in Fontainebleau in April or June.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Fontainebleau"
+    },
+    {
+      "year": 1284,
+      "label": "1284 to 1305",
+      "text": "Rules as King of Navarre and Count of Champagne through his marriage to Joan I of Navarre.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Kingdom of Navarre"
+    },
+    {
+      "year": 1285,
+      "month": 10,
+      "day": 5,
+      "label": "5 October 1285",
+      "text": "Takes the throne of France, set on restructuring the kingdom's economy.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "France"
+    },
+    {
+      "year": 1296,
+      "label": "1296",
+      "text": "Has the Palais de Justice built in Paris.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Palais de Justice"
+    },
+    {
+      "year": 1307,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1307",
+      "text": "Raids on the Templars across France, including the Temple in Paris. ||Assassins disguised as Flemish mercenaries arrest Jacques de Molay.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Temple (Paris)",
+      "refs": [
+        "Jacques de Molay",
+        "Thomas de Carneillon",
+        "Esquieu de Floyrac"
+      ]
+    },
+    {
+      "year": 1314,
+      "month": 3,
+      "day": 18,
+      "label": "18 March 1314",
+      "text": "Jacques de Molay and Geoffroi de Charney are burned at the stake with Philip and Clement V watching; de Molay curses the king.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Jacques de Molay",
+        "Geoffroi de Charney",
+        "Clement V"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1314,
+      "month": 11,
+      "day": 29,
+      "label": "29 November 1314",
+      "text": "Dies of a stroke in Fontainebleau.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Fontainebleau",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "A painting of Philip is among the files documented by Abstergo Industries.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Abstergo Industries"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Joan I of Navarre",
+      "kind": "spouse-of",
+      "label": "wife"
+    },
+    {
+      "to": "Guillaume de Nogaret",
+      "kind": "served-by",
+      "label": "royal civil servant",
+      "note": "||He was secretly the French Assassins' Mentor and steered Philip toward dissolving the Templars.||",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Clement V",
+      "kind": "ally-of",
+      "label": "French-aligned pope",
+      "note": "Clement succeeded Benedict XI and backed Philip's move against the Templars."
+    },
+    {
+      "to": "Jacques de Molay",
+      "kind": "enemy-of",
+      "label": "Templar Grand Master",
+      "note": "Philip had him arrested and charged with heresy."
+    },
+    {
+      "to": "Templars",
+      "kind": "enemy-of",
+      "label": "indebted to the order",
+      "note": "The crown owed the Templars money; Philip dissolved the order."
+    },
+    {
+      "to": "Persecution of the Templars",
+      "kind": "participated-in",
+      "label": "persecution of the Templars"
+    },
+    {
+      "to": "House of Capet",
+      "kind": "member-of",
+      "label": "Capetian dynasty"
+    },
+    {
+      "to": "France",
+      "kind": "ruled",
+      "label": "King of France",
+      "from": 1285,
+      "until": 1314
+    },
+    {
+      "to": "Kingdom of Navarre",
+      "kind": "ruled",
+      "label": "King by marriage",
+      "from": 1284,
+      "until": 1305
+    },
+    {
+      "to": "Palais de Justice",
+      "kind": "created",
+      "label": "built in 1296"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "mentioned",
+      "note": "First mention."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned",
+      "note": "Named in the timeline entry for 1314."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "cameo",
+      "note": "A 16th-century painting of him is among the Abstergo files."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "antagonist",
+      "note": "King whose forces storm the Temple in 1307."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Philip IV of France",
+      "url": "https://assassinscreed.fandom.com/wiki/Philip_IV_of_France",
+      "site": "acwiki"
+    }
+  ]
+}

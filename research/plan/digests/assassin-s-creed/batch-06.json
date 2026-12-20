@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed",
+  "title": "Assassin's Creed",
+  "batch": 6,
+  "of": 10,
+  "group": "chain 6 of 10",
+  "output": "research/digests/assassin-s-creed/06.md",
+  "pages": [
+    {
+      "title": "Knowledge (Majd Addin)",
+      "slug": "knowledge-majd-addin",
+      "path": "research/cache/acwiki/text/kn/knowledge-majd-addin.wiki",
+      "date": "August 1191",
+      "location": "Jerusalem, Ayyubid Sultanate",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 4302
+    },
+    {
+      "title": "Assassination (Majd Addin)",
+      "slug": "assassination-majd-addin",
+      "path": "research/cache/acwiki/text/as/assassination-majd-addin.wiki",
+      "date": "August 1191",
+      "location": "Jerusalem, Ayyubid Sultante",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 11642
+    }
+  ]
+}

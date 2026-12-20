@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-a",
+  "batch": 33,
+  "of": 46,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-odyssey",
+      "title": "Assassin's Creed: Odyssey",
+      "type": "media",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-odyssey.wiki",
+      "source_chars": 50867,
+      "wikipedia": "research/cache/wikipedia/text/as/assassin-s-creed-odyssey.wiki",
+      "output": "data/entities/media/assassin-s-creed-odyssey.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "the release itself"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 68,
+  "of": 93,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-valhalla/68.md",
+  "pages": [
+    {
+      "title": "Blood from a Stone",
+      "slug": "blood-from-a-stone",
+      "path": "research/cache/acwiki/text/bl/blood-from-a-stone.wiki",
+      "date": "c. 874",
+      "location": "Oxenefordscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 12805
+    },
+    {
+      "title": "Bloody Path to Peace",
+      "slug": "bloody-path-to-peace",
+      "path": "research/cache/acwiki/text/bl/bloody-path-to-peace.wiki",
+      "date": "c. 873 CE",
+      "location": "Wesberie, Sciropescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 30777
+    },
+    {
+      "title": "Bound to Fate",
+      "slug": "bound-to-fate",
+      "path": "research/cache/acwiki/text/bo/bound-to-fate.wiki",
+      "date": "877 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 3654
+    }
+  ]
+}

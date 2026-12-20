@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-c",
+  "batch": 93,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "spain",
+      "title": "Spain",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sp/spain.wiki",
+      "source_chars": 37024,
+      "wikipedia": null,
+      "output": "data/entities/location/spain.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Where Cesare is imprisoned and the Viana siege takes place."
+        }
+      ]
+    },
+    {
+      "id": "assassin-bureau",
+      "title": "Assassin bureau",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-bureau.wiki",
+      "source_chars": 28130,
+      "wikipedia": null,
+      "output": "data/entities/location/assassin-bureau.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "City office where Altaïr must win the rafiq's consent"
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Hidden Ones bureaus where tools are upgraded and contracts taken."
+        }
+      ]
+    },
+    {
+      "id": "greece",
+      "title": "Greece",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gr/greece.wiki",
+      "source_chars": 19273,
+      "wikipedia": null,
+      "output": "data/entities/location/greece.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Setting country of the Peloponnesian War"
+        }
+      ]
+    },
+    {
+      "id": "temple-isu",
+      "title": "Temple (Isu)",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/te/temple-isu.wiki",
+      "source_chars": 17108,
+      "wikipedia": null,
+      "output": "data/entities/location/temple-isu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Isu temples Minerva says sealed themselves away"
+        }
+      ]
+    }
+  ]
+}

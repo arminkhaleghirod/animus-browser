@@ -1,0 +1,150 @@
+{
+  "id": "dead-kings",
+  "type": "media",
+  "wiki_title": "Dead Kings",
+  "name": "Dead Kings",
+  "aliases": [],
+  "tagline": "Single-player Unity expansion set among the royal tombs of Saint-Denis",
+  "summary": "*Dead Kings* is a single-player expansion for *Assassin's Creed: Unity*, released in January 2015 by Ubisoft Montpellier. It follows Arno Dorian to Saint-Denis, then called Franciade, where raiders are plundering the tombs of French kings. It was given away free to all players.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1794,
+    "end": 1794,
+    "label": "Franciade, French Republic"
+  },
+  "facts": {
+    "kind": "dlc",
+    "released": {
+      "year": 2015,
+      "month": 1,
+      "day": 13,
+      "label": "13 January 2015 (United States)"
+    },
+    "developer": "Ubisoft Montpellier",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "Microsoft Windows",
+      "PlayStation 4",
+      "Xbox One"
+    ],
+    "setting": {
+      "start": 1794,
+      "end": 1794,
+      "places": [
+        "Saint-Denis",
+        "Basilica of Saint-Denis"
+      ]
+    },
+    "protagonists": [
+      "Arno Dorian"
+    ],
+    "antagonists": [
+      "Philippe Rose"
+    ],
+    "series_role": "expansion",
+    "expands": "Assassin's Creed: Unity",
+    "play": {
+      "style": "action-adventure",
+      "structure": "story memories with cooperative and heist missions",
+      "standalone": "It is set after the events of Unity and continues Arno's story, so Unity is the one to play first.",
+      "known_for": [
+        "free for all players",
+        "cooperative and heist missions",
+        "murder mysteries",
+        "tombs of French kings"
+      ]
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "*Dead Kings* adds a Precursor temple beneath the church of Saint-Denis, closed by a key, and the Head of Saint Denis, a head-shaped lantern that holds a spherical Piece of Eden."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Franciade, 1794",
+      "media": [
+        "Dead Kings",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "*Dead Kings* continues the story of [[Arno Dorian]] after the main game. He takes refuge in [[Saint-Denis]], then known as Franciade, where raiders are sacking the tombs of French kings in the [[Basilica of Saint-Denis]]. ||@Assassin's Creed: Unity: He is still mourning [[Élise de la Serre]].||\n\nAt a [[Taverns|tavern]] the [[Donatien Alphonse François, Marquis de Sade|Marquis de Sade]] asks Arno to find a manuscript by [[Nicolas de Condorcet]], hidden in the tomb of [[Louis IX of France]] beneath the city. In return he offers a [[Ships|ship]] to [[Egypt]].\n\nBelow ground Arno meets the raiders. Their leader, Captain [[Philippe Rose]], is a subordinate of [[Napoleon Bonaparte]] and wants to retrieve the [[Apple of Eden 1|artifact]] held in a [[Isu|Precursor]] [[Saint-Denis Temple|temple]] under the city's church. The manuscript has already been stolen by a child thief, [[Léon]], whom the raiders have captured. Arno frees Léon and recovers the manuscript, but at first refuses to help him against the raiders. ||@Assassin's Creed: Unity: A vision of Élise||, together with Léon's pleas, softens his resolve.\n\nArno takes the [[Saint-Denis Temple key]] from one of Napoleon's officers and opens the temple door. Rose ambushes him there, hoping to seize the artifact for himself. Arno survives and reaches it first. ||@Dead Kings: Arno kills Rose|| and takes the artifact, a head-shaped lantern called the [[Head of Saint Denis]] that holds a spherical [[Pieces of Eden|Piece of Eden]]. He uses it to drive the raiders back and leave the temple. Back at the tavern he gives de Sade the manuscript, as promised. ||@Dead Kings: Arno decides to stay in France and contacts the [[Assassins|Brotherhood]] to have the Piece of Eden taken to Egypt, out of Bonaparte's reach.||"
+    },
+    {
+      "heading": "Memories and side content",
+      "media": [
+        "Dead Kings"
+      ],
+      "body": "The story runs through six main memories, from [[Buried Words]] to [[A Crown of Thorns]]. Around it are two cooperative and heist missions, [[Last Rites (Unity)|Last Rites]] and [[Holy High Rollers]], and four Stories of Franciade: [[Last Will]], [[A Royal Hide]], [[The Unopened Rose]] and [[The Eyes of the King]]. Two murder mysteries, [[Blind Justice (Unity)|Blind Justice]] and [[Equal Justice]], and seven memories grouped as Suger's legacy complete the list."
+    },
+    {
+      "heading": "Release",
+      "media": [
+        "Dead Kings"
+      ],
+      "body": "The expansion came out in the United States on 13 January 2015 for Xbox One, PlayStation 4 and Windows. PlayStation 4 players in Europe, Asia and the Middle East received it a day later. [[Ubisoft]] gave it away free to every owner of *Assassin's Creed: Unity*, and compensated Season Pass holders with a free Ubisoft game."
+    }
+  ],
+  "moments": [
+    {
+      "year": 2015,
+      "month": 1,
+      "day": 13,
+      "label": "13 January 2015",
+      "text": "*Dead Kings* is released in the United States on Xbox One, PlayStation 4 and Windows.",
+      "media": [
+        "Dead Kings"
+      ]
+    },
+    {
+      "year": 2015,
+      "month": 1,
+      "day": 14,
+      "label": "14 January 2015",
+      "text": "The PlayStation 4 version is released in Europe, Asia and the Middle East.",
+      "media": [
+        "Dead Kings"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 8,
+      "day": 7,
+      "label": "7 August 1794",
+      "text": "Date of the last main memory, A Crown of Thorns, in Franciade: Arno kills Philippe Rose and takes the Head of Saint Denis.",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Saint-Denis",
+      "refs": [
+        "Philippe Rose",
+        "Head of Saint Denis"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Dead Kings"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Unity",
+      "kind": "successor-of",
+      "label": "main game",
+      "note": "Set after the events of Unity and expands it."
+    }
+  ],
+  "appearances": [],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Dead Kings (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Dead_Kings",
+      "site": "acwiki"
+    },
+    {
+      "title": "A Crown of Thorns (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/A_Crown_of_Thorns",
+      "site": "acwiki"
+    }
+  ]
+}

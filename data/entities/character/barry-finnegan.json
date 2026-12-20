@@ -1,0 +1,110 @@
+{
+  "id": "barry-finnegan",
+  "type": "character",
+  "wiki_title": "Barry Finnegan",
+  "name": "Barry Finnegan",
+  "aliases": [],
+  "tagline": "Irish resident of Greenwich, New York, who took in the wounded Shay Cormac",
+  "summary": "Barry Finnegan was an Irishman living in the Greenwich borough of New York in the 18th century. He and his wife Cassidy nursed Shay Cormac back to health in 1756 at the request of Lieutenant-Colonel George Monro.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1756,
+    "end": 1756,
+    "label": "Colonial New York"
+  },
+  "facts": {
+    "gender": "male",
+    "species": "human",
+    "nationality": "Irish",
+    "first_appearance": "Assassin's Creed: Rogue"
+  },
+  "sections": [
+    {
+      "heading": "The Finnegan household",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "Barry was an [[Ireland|Irishman]] who lived in the [[Greenwich]] borough of [[New York City|New York]]. He and his wife [[Cassidy Finnegan|Cassidy]] had a son who became a [[Templars|Templar]] agent. The son never told his parents about the Order, and ||@Assassin's Creed: Rogue: he had died, in circumstances nobody explains, before 1756||.\n\nIn early 1756 Lieutenant-Colonel [[George Monro]] asked the Finnegans to look after [[Shay Cormac]], who was gravely wounded. Shay recovered in their house and came to feel indebted to the couple. Barry's own welcome was gruff: he asked, in effect, whether they had taken in the village idiot."
+    },
+    {
+      "heading": "Gang trouble",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "While Shay was still in the house, members of a local [[gang]] broke in to extort money from the Finnegans, and Shay defended them. After the criminals fled, Cassidy gave Shay ||@Assassin's Creed: Rogue: their dead son's|| robes. Barry brought him the weapons that Monro's men had found with Shay after Shay washed ashore wounded.\n\nDressed and armed, Shay went out to destroy the gang's headquarters, then came back to the Finnegan home. Barry and Cassidy left him there with Monro to talk over how to fight the city's criminals."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1756,
+      "month": 1,
+      "label": "Early 1756",
+      "text": "Monro asked the Finnegans to care for the wounded Shay Cormac, who stayed in their house while he recovered.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Greenwich",
+      "refs": [
+        "George Monro",
+        "Shay Cormac"
+      ]
+    },
+    {
+      "year": 1756,
+      "label": "1756",
+      "text": "Gang members broke in to extort the couple, and Shay drove them off; Cassidy then gave him ||@Assassin's Creed: Rogue: their dead son's|| robes and Barry returned his weapons.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Greenwich",
+      "refs": [
+        "Cassidy Finnegan",
+        "Shay Cormac"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Cassidy Finnegan",
+      "kind": "spouse-of",
+      "label": "wife"
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "ally-of",
+      "label": "lodger he nursed",
+      "note": "Shay recovered in the Finnegan house and defended the couple from a gang."
+    },
+    {
+      "to": "George Monro",
+      "kind": "ally-of",
+      "label": "officer who asked him to shelter Shay"
+    },
+    {
+      "to": "Greenwich",
+      "kind": "lived-in",
+      "label": "home borough"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting",
+      "note": "Shelters Shay Cormac while he recovers."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Writer Susan Patrick said on Twitter that the team imagined the Finnegans' son kept the Templars secret from them, on a need-to-know basis.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Barry Finnegan",
+      "url": "https://assassinscreed.fandom.com/wiki/Barry_Finnegan",
+      "site": "acwiki"
+    }
+  ]
+}

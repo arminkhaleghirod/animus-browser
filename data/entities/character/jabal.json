@@ -1,0 +1,149 @@
+{
+  "id": "jabal",
+  "type": "character",
+  "wiki_title": "Jabal",
+  "name": "Jabal",
+  "aliases": [],
+  "tagline": "Rafiq of the Assassin bureau in Acre during the Third Crusade",
+  "summary": "Jabal was an elderly member of the Levantine Brotherhood of Assassins who led the Assassin bureau in Acre in 1191. Altaïr had to win his consent before each of his first three killings in the city, and Jabal sent him out to investigate before granting it.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1150,
+    "end": 1191,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "born": {
+      "year": 1150,
+      "circa": true,
+      "label": "c. 1150s"
+    },
+    "gender": "male",
+    "species": "human",
+    "occupations": [
+      "Rafiq",
+      "Assassin bureau leader"
+    ],
+    "affiliations": [
+      {
+        "group": "Levantine Brotherhood of Assassins",
+        "role": "Rafiq of the Acre bureau"
+      }
+    ],
+    "voice": "Alain Benatar",
+    "first_appearance": "Assassin's Creed"
+  },
+  "sections": [
+    {
+      "heading": "Rafiq of the Acre bureau",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "Jabal was the [[Rafiq]] who ran the [[Assassin bureau]] in [[Acre]] during the [[Third Crusade]], a member of the [[Levantine Brotherhood of Assassins]] born, by the official game guide, in the 1150s. He had a graying beard, watched events closely and liked a joke. When [[Altaïr Ibn-La'Ahad|Altaïr]] arrived, Jabal had already heard of the failure at [[Solomon's Temple]]. He greeted him with the remark that a little bird had told him to expect a visit, a reference to the pigeon [[Al Mualim]] had sent.\n\nAfter that failure Altaïr was demoted to novice and ordered to obtain the consent of the local Rafiq before every killing. Jabal was one of the bureau leaders charged with enforcing the rule. He gave Altaïr a few leads each time and sent him out to investigate.\n\nOn the first visit, for [[Garnier de Naplouse]], Altaïr came back with a plan to strike during Garnier's rounds at the hospital. Jabal judged that he had thought it through, handed him a feather and told him to remove the stain from Acre, since it might cleanse his own. On the second, for [[William of Montferrat]], Jabal explained that King Richard was keeping William in Acre as a guest, in effect a hostage, to secure the cooperation of William's son [[Conrad of Montferrat]]. He pointed Altaïr to the market, the Cathedral of the Holy Cross and the border districts. Altaïr reported that the strain between William and Richard would give him an opening once the king left, and Jabal let him go.\n\nBy the third visit, for [[Sibrand]], Jabal apologized for having doubted Altaïr's devotion to the Order. Altaïr answered that the fault was his own. He returned to say that Sibrand had grown paranoid and was hiding in the docks. Jabal wondered how the target had learned of the mission, gave him the feather and warned him to be on his guard."
+    },
+    {
+      "heading": "The retaking of Masyaf",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "spoiler": "major",
+      "body": "Jabal was among the few Assassins at [[Masyaf]] who escaped the influence of an [[Apple of Eden 2|Apple of Eden]] during the [[retaking of Masyaf]]. He fought beside Altaïr against the entranced Assassins, then he and [[Malik Al-Sayf]] held off the rest while Altaïr went to face [[Al Mualim]].\n\nAfter Al Mualim died, riots broke out in the fortress and town. Jabal sided with Altaïr and worked to calm the Assassins and townspeople who would not believe Al Mualim had betrayed the Order."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1150,
+      "circa": true,
+      "label": "c. 1150s",
+      "text": "Born, according to the official game guide.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Briefs Altaïr in Acre before the William of Montferrat contract, explaining that King Richard keeps William in the city as a guest to secure his son Conrad's cooperation.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Acre",
+      "refs": [
+        "William of Montferrat",
+        "Conrad of Montferrat"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "Brotherhood"
+    },
+    {
+      "to": "Acre",
+      "kind": "based-in",
+      "label": "bureau city",
+      "note": "He led the Assassin bureau there."
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "ally-of",
+      "label": "Assassin he briefed",
+      "note": "Altaïr needed his consent before each killing in Acre."
+    },
+    {
+      "to": "Al Mualim",
+      "kind": "served",
+      "label": "Mentor",
+      "note": "Al Mualim set the rule that Rafiqs must approve each of Altaïr's contracts."
+    },
+    {
+      "to": "Malik Al-Sayf",
+      "kind": "ally-of",
+      "label": "fellow Assassin",
+      "note": "They flanked the opposition together at Masyaf.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "Acre bureau leader who briefs Altaïr on his targets; called only \"Rafiq\" in the game."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "supporting",
+      "note": "Named here; present at the retaking of Masyaf."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor",
+      "note": "Art of him exists, but the Acre bureau role goes to Malik Al-Sayf."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "His name was introduced in *Assassin's Creed: The Secret Crusade*. In *Assassin's Creed* he is called only \"Rafiq\"."
+    },
+    {
+      "kind": "continuity",
+      "text": "In *The Secret Crusade* Altaïr speaks to Jabal after the capture of Maria Thorpe in Acre. In *Assassin's Creed: Bloodlines* he speaks to an unnamed novice instead, and in *Assassin's Creed: Memories* Malik Al-Sayf takes over the Acre bureau."
+    },
+    {
+      "kind": "development",
+      "text": "Jabal is Arabic for \"mountain\", \"hill\" or \"slope\"."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jabal",
+      "url": "https://assassinscreed.fandom.com/wiki/Jabal",
+      "site": "acwiki"
+    }
+  ]
+}

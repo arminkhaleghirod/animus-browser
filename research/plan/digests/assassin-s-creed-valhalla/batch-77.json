@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 77,
+  "of": 93,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-valhalla/77.md",
+  "pages": [
+    {
+      "title": "Into the Fog",
+      "slug": "into-the-fog",
+      "path": "research/cache/acwiki/text/in/into-the-fog.wiki",
+      "date": "c. 879",
+      "location": "Tuam, Kingdom of Connacht",
+      "source": "Eivor Varinsdottir",
+      "length": 15411
+    },
+    {
+      "title": "King Killer",
+      "slug": "king-killer",
+      "path": "research/cache/acwiki/text/ki/king-killer.wiki",
+      "date": "c. 873 CE",
+      "location": "Sciropescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 24620
+    }
+  ]
+}

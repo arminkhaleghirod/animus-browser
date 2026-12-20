@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 18,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "jack-rackham",
+      "title": "Jack Rackham",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/jack-rackham.wiki",
+      "source_chars": 11628,
+      "wikipedia": null,
+      "output": "data/entities/character/jack-rackham.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Mutinies with Edward's crew; found dead in a Port Royal gibbet"
+        }
+      ]
+    },
+    {
+      "id": "randvi",
+      "title": "Randvi",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ra/randvi.wiki",
+      "source_chars": 11114,
+      "wikipedia": null,
+      "output": "data/entities/character/randvi.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "supporting",
+          "note": "Raven Clan member and Eivor's trusted ally in England."
+        }
+      ]
+    },
+    {
+      "id": "marco-barbarigo",
+      "title": "Marco Barbarigo",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ma/marco-barbarigo.wiki",
+      "source_chars": 10829,
+      "wikipedia": null,
+      "output": "data/entities/character/marco-barbarigo.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "antagonist",
+          "note": "Venetian noble and assassination target"
+        }
+      ]
+    }
+  ]
+}

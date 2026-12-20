@@ -1,0 +1,85 @@
+{
+  "id": "kyllene",
+  "type": "location",
+  "wiki_title": "Kyllene",
+  "name": "Kyllene",
+  "tagline": "Seaport town of Elis on the Peloponnese",
+  "summary": "Kyllene was a seaport town in the Araxos Point region of [[Elis]], in the [[Peloponnese]]. It had cults of three gods and the Elian fleet was based there.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -428,
+    "end": -428,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Elis",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Port of Elis",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Kyllene was home to cults of [[Aphrodite]], [[Asklepios]] and [[Hermes Trismegistus|Hermes]], and the Elian fleet was based there.\n\nDuring the [[Peloponnesian War]] the Spartan [[Mercenary|misthios]] [[Kassandra]] brought the [[Pankration]] champion [[Testikles]] to the town for the [[Olympic Games]] of 428 BCE. ||Testikles tried to embrace her, she stepped aside, and he fell into the sea and was eaten by sharks.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -428,
+      "label": "428 BCE",
+      "text": "Kassandra escorts the pankration champion Testikles to Kyllene for the Olympic Games.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Kyllene",
+      "refs": [
+        "Kassandra",
+        "Testikles"
+      ]
+    },
+    {
+      "year": -428,
+      "label": "428 BCE",
+      "text": "Testikles falls into the sea after trying to embrace Kassandra and is eaten by sharks.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Kyllene",
+      "refs": [
+        "Testikles",
+        "Kassandra"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Elis",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Peloponnese",
+      "kind": "located-in",
+      "label": "peninsula"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "Kassandra brings Testikles here for the Olympic Games in the Training Days quest."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Kyllene",
+      "url": "https://assassinscreed.fandom.com/wiki/Kyllene",
+      "site": "acwiki"
+    }
+  ]
+}

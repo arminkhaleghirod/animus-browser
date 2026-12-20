@@ -1,0 +1,448 @@
+{
+  "id": "woodes-rogers",
+  "type": "character",
+  "wiki_title": "Woodes Rogers",
+  "name": "Woodes Rogers",
+  "aliases": [],
+  "tagline": "English privateer, Templar and first Royal Governor of the Bahamas",
+  "summary": "Woodes Rogers was an English privateer who hunted pirates in Madagascar and the West Indies and joined the West Indies Rite of the Templar Order in 1715. In 1718 he arrived in Nassau as Governor of the Bahamas with the King's pardon for its pirates. He is a historical figure, and appears in *Assassin's Creed IV: Black Flag* opposite Edward Kenway.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1679,
+    "end": 1732,
+    "label": "Golden Age of Piracy"
+  },
+  "facts": {
+    "born": {
+      "year": 1679,
+      "circa": true,
+      "label": "c. 1679",
+      "place": "Poole"
+    },
+    "died": {
+      "year": 1732,
+      "month": 7,
+      "day": 15,
+      "label": "15 July 1732",
+      "place": "Nassau"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "English",
+    "occupations": [
+      "privateer",
+      "Royal Navy captain",
+      "shipping company owner",
+      "Governor of the Bahamas",
+      "slave trader"
+    ],
+    "affiliations": [
+      {
+        "group": "Royal Navy"
+      },
+      {
+        "group": "British Empire"
+      },
+      {
+        "group": "West Indies Rite of the Templar Order",
+        "from": 1715,
+        "to": 1723
+      }
+    ],
+    "historical": true,
+    "voice": "Shaun Dingwall",
+    "first_appearance": "Assassin's Creed IV: Black Flag"
+  },
+  "sections": [
+    {
+      "heading": "Privateer and pirate hunter",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Rogers was born around 1679 into a wealthy seafaring family with roots in Poole and [[Bristol]]. He became a [[Royal Navy]] captain and inherited the family shipping company in 1706. French raids cost it heavily, and his friend [[William Dampier]] suggested he turn privateer. On a voyage that began in 1708 and lasted over three years he rescued the marooned sailor Alexander Selkirk. Soldiers in [[Kingston]] told of a multi-day fight with the [[Spanish Navy]] that left him a scar on his left cheek. His memoirs, published after he returned in late 1711, brought him fame. In 1713 he sailed for [[Madagascar]] and spent about fourteen months clearing the pirates there, offering them the King's pardon or hanging."
+    },
+    {
+      "heading": "Joining the Templars",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Pirates"
+      ],
+      "body": "In July 1715 Rogers met [[Laureano de Torres y Ayala]], the Cuban governor and Grand Master of the [[West Indies Rite of the Templar Order|West Indies Rite]], in [[Havana]]. Torres inducted him with the French arms dealer [[Julien du Casse]] and ||@Assassin's Creed IV: Black Flag: the pirate [[Edward Kenway]], who had taken the identity of the Assassin turncoat [[Duncan Walpole]] and whom Rogers did not see through||. Torres meant to find the [[Observatory (Isu)|Observatory]] with the help of the Sage [[Bartholomew Roberts]]. Rogers sailed for England promising to return as governor. By 1717 he was back in the Caribbean, where the Templars had him search for the Observatory and for a Fragment of Eden stolen by [[Samuel Bellamy]]'s crew."
+    },
+    {
+      "heading": "Governor of the Bahamas",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Pirates"
+      ],
+      "body": "Rogers reached [[Nassau]] as Governor of the Bahamas on 22 July 1718. He offered the King's pardon to [[Edward Thatch]], [[Benjamin Hornigold]] and [[Charles Vane]] and had the Royal Navy blockade the port. ||@Assassin's Creed IV: Black Flag: Vane and Edward escaped after killing his associate Commodore [[Peter Chamberlaine]].|| In the Caicos Islands his fleet fought [[Alonzo Batilla]] while [[Olivier Levasseur]] fled. He hanged holdouts in Nassau and lost much of his crew to sickness. In May 1719 he and Hornigold went to Kingston after Roberts, and late that year Torres sent him to England to collect blood samples from members of Parliament for use at the Observatory. In November 1720 he and Torres questioned Edward at Port Royal."
+    },
+    {
+      "heading": "Recall",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "By early 1721 [[George I of Great Britain|George I]], unhappy with Nassau's lack of progress, had recalled him. He fell ill and was wounded in a duel, which delayed his departure by six weeks, and he recovered in [[Charleston|Charles-Towne]]. At a farewell party in Kingston he cursed the King. ||Edward, posing as the Italian diplomat [[Ruggiero Ferraro]], stabbed him in the abdomen with a Hidden Blade. Rogers told him Roberts had been seen near [[Príncipe]], and survived.||"
+    },
+    {
+      "heading": "Disgrace and a second term",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Black Flag"
+      ],
+      "body": "Rogers returned to England bankrupt. By 1723 he was in a debtor's prison, ||@Assassin's Creed: Black Flag: and the Templars expelled him for slave trading and his temper||. After his debts were cleared he rebuilt his name, helped by [[Charles Johnson]]'s *A General History of the Pyrates*, which cast him as a hero. The King gave him a pension and a second term as Governor of the Bahamas from 1728. ||@Assassin's Creed IV: Black Flag: He held it until he died in 1732.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1679,
+      "circa": true,
+      "label": "c. 1679",
+      "text": "Woodes Rogers is born in Poole, England.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Poole"
+    },
+    {
+      "year": 1706,
+      "label": "1706",
+      "text": "His father dies and he inherits the family shipping company.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 1708,
+      "label": "1708",
+      "text": "He begins a privateering voyage to the Americas that lasts over three years.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "William Dampier"
+      ]
+    },
+    {
+      "year": 1709,
+      "label": "1709",
+      "text": "He rescues the marooned sailor Alexander Selkirk off the western coast of South America.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 1711,
+      "label": "Late 1711",
+      "text": "He returns to England and publishes his memoirs.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 1713,
+      "label": "1713 to 1714",
+      "text": "He spends about fourteen months clearing pirates from Madagascar.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Madagascar"
+    },
+    {
+      "year": 1715,
+      "month": 7,
+      "label": "July 1715",
+      "text": "Laureano de Torres y Ayala inducts him into the West Indies Rite in Havana.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Havana",
+      "refs": [
+        "Laureano de Torres y Ayala",
+        "Julien du Casse",
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 1717,
+      "label": "1717",
+      "text": "He is back in the Caribbean to restore trade and root out the remaining Assassins.",
+      "media": [
+        "Assassin's Creed: Pirates"
+      ],
+      "refs": [
+        "Samuel Bellamy"
+      ]
+    },
+    {
+      "year": 1718,
+      "month": 7,
+      "day": 22,
+      "label": "22 July 1718",
+      "text": "He arrives in Nassau as Governor of the Bahamas and offers the King's pardon to the pirate leaders.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "refs": [
+        "Edward Thatch",
+        "Benjamin Hornigold",
+        "Charles Vane"
+      ]
+    },
+    {
+      "year": 1718,
+      "label": "1718",
+      "text": "He fights Alonzo Batilla in the Caicos Islands after the Nassau pardon.",
+      "media": [
+        "Assassin's Creed: Pirates"
+      ],
+      "place": "Caicos Islands",
+      "refs": [
+        "Alonzo Batilla",
+        "Olivier Levasseur"
+      ]
+    },
+    {
+      "year": 1719,
+      "month": 3,
+      "label": "March 1719",
+      "text": "A Spanish fleet bound for Nassau turns away and attacks a French settlement to the north.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau"
+    },
+    {
+      "year": 1719,
+      "month": 5,
+      "label": "May 1719",
+      "text": "He and Hornigold travel to Kingston to look for Bartholomew Roberts.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Kingston",
+      "refs": [
+        "Bartholomew Roberts"
+      ]
+    },
+    {
+      "year": 1719,
+      "label": "Late 1719",
+      "text": "Torres sends him to England to collect blood samples from members of Parliament.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "year": 1720,
+      "month": 11,
+      "label": "November 1720",
+      "text": "He and Torres interrogate Edward Kenway in Port Royal.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Port Royal",
+      "refs": [
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 1721,
+      "label": "1721",
+      "text": "George I recalls him as governor, and Edward Kenway stabs him at a party in Kingston.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Kingston",
+      "refs": [
+        "Edward Kenway"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "year": 1723,
+      "label": "By 1723",
+      "text": "He is in a debtor's prison and is expelled from the Templar Order.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Black Flag"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Black Flag"
+    },
+    {
+      "year": 1728,
+      "label": "1728",
+      "text": "He begins a second term as Governor of the Bahamas.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau"
+    },
+    {
+      "year": 1732,
+      "month": 7,
+      "day": 15,
+      "label": "15 July 1732",
+      "text": "He dies in office in Nassau.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Nassau",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Laureano de Torres y Ayala",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "note": "Torres inducted him and later sent him to England on a secret errand."
+    },
+    {
+      "to": "Julien du Casse",
+      "kind": "ally-of",
+      "label": "fellow inductee",
+      "note": "They were inducted together and held a shooting competition beforehand."
+    },
+    {
+      "to": "William Dampier",
+      "kind": "friend-of",
+      "label": "old friend",
+      "note": "Dampier proposed the privateering voyage."
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "enemy-of",
+      "label": "Assassin",
+      "note": "They met in Havana in 1715, and Rogers later questioned him in Port Royal."
+    },
+    {
+      "to": "Peter Chamberlaine",
+      "kind": "ally-of",
+      "label": "Commodore",
+      "note": "He wanted to sink every pirate ship in Nassau against Rogers' orders."
+    },
+    {
+      "to": "Benjamin Hornigold",
+      "kind": "ally-of",
+      "label": "pardoned pirate",
+      "note": "The only one of Nassau's three pirate leaders to accept the pardon."
+    },
+    {
+      "to": "Charles Vane",
+      "kind": "enemy-of",
+      "label": "pirate leader"
+    },
+    {
+      "to": "Edward Thatch",
+      "kind": "enemy-of",
+      "label": "pirate leader"
+    },
+    {
+      "to": "Bartholomew Roberts",
+      "kind": "enemy-of",
+      "label": "the Sage"
+    },
+    {
+      "to": "Alonzo Batilla",
+      "kind": "enemy-of",
+      "label": "pirate"
+    },
+    {
+      "to": "Olivier Levasseur",
+      "kind": "enemy-of",
+      "label": "pirate"
+    },
+    {
+      "to": "George I of Great Britain",
+      "kind": "served",
+      "label": "King",
+      "note": "He appointed Rogers governor and later recalled him."
+    },
+    {
+      "to": "West Indies Rite of the Templar Order",
+      "kind": "member-of",
+      "from": 1715,
+      "until": 1723
+    },
+    {
+      "to": "Nassau",
+      "kind": "ruled",
+      "from": 1718,
+      "until": 1721,
+      "note": "First term as governor; a second ran from 1728."
+    },
+    {
+      "to": "Nassau",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "supporting",
+      "note": "Royal governor offering the pardon; Edward's assassination target"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Listed among the people Adéwalé is said to have rubbed elbows with"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag Resynced",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Shaun Dingwall voiced Rogers in *Assassin's Creed IV: Black Flag*. Concept art gave him a peg leg, a reference to the wooden shard that lodged in his foot.",
+      "kind": "development"
+    },
+    {
+      "text": "His flagship *Delicia* appears in a trailer for *Black Flag* but never in the game.",
+      "kind": "development"
+    },
+    {
+      "text": "Rogers reached the West Indies only in 1718. After his Madagascar expedition of 1713 to 1714 he went straight back to England. He also sailed from the Bahamas to London in March 1721, where the game has May.",
+      "kind": "history"
+    },
+    {
+      "text": "His database entry gives ||@Assassin's Creed IV: Black Flag: 1731 as his year of death, against 1732 elsewhere||.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Rogers is one of the few assassination targets in the series who speak their last words in the Memory Corridor and ||@Assassin's Creed IV: Black Flag: survive||. After his recall, British Regulars in Nassau still say he will sort the pirates out.",
+      "kind": "continuity"
+    },
+    {
+      "text": "*Rogue* has Louis-Joseph Gaultier, Chevalier de la Vérendrye list Rogers among those Adéwalé met in the West Indies, although the two never meet in *Black Flag*.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Woodes Rogers",
+      "url": "https://assassinscreed.fandom.com/wiki/Woodes_Rogers",
+      "site": "acwiki"
+    }
+  ]
+}

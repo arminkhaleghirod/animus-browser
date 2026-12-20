@@ -1,0 +1,72 @@
+{
+  "id": "mock-apple",
+  "type": "artifact",
+  "wiki_title": "Apple of Mocking",
+  "name": "Apple of Mocking",
+  "tagline": "Invented relic that copies any voice",
+  "summary": "The Apple of Mocking is an invented relic. It repeats whatever voice speaks near it.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "piece-of-eden",
+    "powers": [
+      "voice copying"
+    ],
+    "status": "kept in Fixtureville"
+  },
+  "sections": [
+    {
+      "heading": "Properties",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "body": "The Apple glows when it hears a lie. Holders report headaches after a day."
+    }
+  ],
+  "moments": [
+    {
+      "year": -47,
+      "month": 6,
+      "label": "Summer 47 BCE",
+      "text": "[[Mario Mockito]] finds the Apple in a grain cellar.",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "refs": [
+        "Mario Mockito"
+      ]
+    },
+    {
+      "year": 14,
+      "label": "14 CE",
+      "text": "The Apple passes to the Order of Stubs.",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "refs": [
+        "Order of Stubs"
+      ],
+      "place": "Fixtureville"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Testa Fixturo",
+      "kind": "owned-by",
+      "label": "holder"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Fixture's Creed",
+      "role": "major"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

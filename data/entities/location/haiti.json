@@ -1,0 +1,285 @@
+{
+  "id": "haiti",
+  "type": "location",
+  "wiki_title": "Haiti",
+  "name": "Haiti",
+  "aliases": [
+    "Saint-Domingue"
+  ],
+  "tagline": "Caribbean country, once the French colony of Saint-Domingue, home to an Assassin Brotherhood",
+  "summary": "Haiti, formerly Saint-Domingue, is a Caribbean country on the western part of the island of Hispaniola. A French colony from 1625, it had a permanent Assassin presence by the mid-18th century, led by the Mentor François Mackandal. It is the setting of *Freedom Cry* and of the Haitian Revolution that freed its slaves.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1625,
+    "end": 1971,
+    "label": "French colony to the Duvalier years"
+  },
+  "facts": {
+    "kind": "country",
+    "parent": "Caribbean",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A French colony and its Assassins",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "Haiti is a [[Caribbean]] country in the Greater Antilles. It occupies the smaller, western part of the island of Hispaniola and shares the island with the Dominican Republic. Until independence it was the French colony of Saint-Domingue, held by [[France]] since 1625, while the [[Spain|Spanish]] colony of Santo Domingo covered the rest of the island. The two colonial names both mean [[Saint Dominic]], the Spanish friar of the Dominican Order. [[Port-au-Prince]] is the capital.\n\nBy the middle of the 18th century the [[Assassins]] had a permanent presence in the colony, the [[Saint-Domingue Brotherhood of Assassins|Saint-Domingue Brotherhood]]. Its [[Mentor]] was [[François Mackandal]], a revolutionary houngan. Most of its members were [[Africa]]n [[Slavery|slaves]] who opposed the white colonists."
+    },
+    {
+      "heading": "The Maroon rebellion and Adéwalé",
+      "media": [
+        "Freedom Cry"
+      ],
+      "body": "Some time before 1735 a [[Maroons|Maroon]] [[Maroon rebellion|movement]] formed in Saint-Domingue. [[Augustin Dieufort]] led it and [[Bastienne Josèphe]] supported it. Over the following years it gained strength through the work of [[Adéwalé]], a member of the [[West Indies Brotherhood of Assassins|West Indies Assassins]]. Slaves he freed from [[Slave ship|ships]] and sugar [[plantation]]s joined the rebellion.\n\nThe alliance ended after a confrontation with the Governor of Port-au-Prince, [[Pierre, Marquis de Fayet|Pierre de Fayet]]. ||Adéwalé left Port-au-Prince after assassinating de Fayet in 1737.||"
+    },
+    {
+      "heading": "The 1751 vault and the Saint-Domingue Brotherhood",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "In 1751 Mackandal used a [[Precursor box]] and the [[Voynich manuscript]], both in his possession, to find an [[Isu]] [[Temple (Isu)|vault]] near Port-au-Prince, the [[Port-au-Prince Temple]]. The Assassin [[Vendredi]] was sent to investigate it. ||@Assassin's Creed: Rogue: Vendredi accidentally set off the site's defense mechanism, and the [[1751 Port-au-Prince earthquake|earthquake]] destroyed the vault and leveled the city. The Templar [[Lawrence Washington]], who was visiting Saint-Domingue, used the chaos to steal Mackandal's [[Piece of Eden|Pieces of Eden]] for the Order.||\n\n||@Assassin's Creed III: Liberation: In 1758 an attempt to free the slaves by poisoning the island's white colonists failed and Mackandal was executed. The Saint-Domingue Brotherhood effectively collapsed, and his students [[Agaté]] and [[Baptiste]] each fled the island separately and ended up in the French colony of [[Louisiana]].||"
+    },
+    {
+      "heading": "The Haitian Revolution",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "The slave uprising of the [[Haitian Revolution]] was the only one that produced a free state, after a century of effort and more than one earlier attempt. It began in 1791 with a Vodou ceremony at [[Bois Caïman]] led by [[Dutty Boukman]], recorded on 14 August 1791. By early 1801 the Maroon and Assassin [[Toussaint Louverture]] had declared himself absolute ruler of the island and freed all of its slaves. ||[[Napoleon Bonaparte]], working through his brother-in-law [[Charles Leclerc]], deposed him in 1802.|| Louverture's lieutenant [[Jean-Jacques Dessalines]] then drove the French from the island and ended the revolution in success. ||Dessalines's rule soon became tyrannical, and by March 1804 the Assassin [[Eseosa]] was planning to remove him.||"
+    },
+    {
+      "heading": "Duvalier",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "In 1957 the Templar affiliate [[François Duvalier]] was elected President of Haiti and led the country corruptly and murderously for more than ten years. ||He was killed by the Assassins on 21 April 1971.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1625,
+      "label": "1625",
+      "text": "France begins to hold Saint-Domingue as a colony, sharing the island of Hispaniola with Spanish Santo Domingo.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "France"
+      ]
+    },
+    {
+      "year": 1735,
+      "circa": true,
+      "label": "Before 1735",
+      "text": "A Maroon movement forms in Saint-Domingue under Augustin Dieufort, supported by Bastienne Josèphe.",
+      "media": [
+        "Freedom Cry"
+      ],
+      "refs": [
+        "Augustin Dieufort",
+        "Bastienne Josèphe",
+        "Maroons"
+      ]
+    },
+    {
+      "year": 1737,
+      "label": "1737",
+      "text": "||Adéwalé assassinates Governor Pierre de Fayet and leaves Port-au-Prince.||",
+      "media": [
+        "Freedom Cry"
+      ],
+      "place": "Port-au-Prince",
+      "refs": [
+        "Adéwalé",
+        "Pierre, Marquis de Fayet"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1751,
+      "label": "1751",
+      "text": "Mackandal locates an Isu vault near Port-au-Prince with the Precursor box and the Voynich manuscript. ||The earthquake that follows destroys the vault and Port-au-Prince, and Lawrence Washington steals Mackandal's Pieces of Eden.||",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Port-au-Prince",
+      "refs": [
+        "François Mackandal",
+        "Vendredi",
+        "Lawrence Washington",
+        "1751 Port-au-Prince earthquake"
+      ]
+    },
+    {
+      "year": 1758,
+      "label": "1758",
+      "text": "||A failed plan to poison the colonists leads to Mackandal's execution, and Agaté and Baptiste flee to Louisiana.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "François Mackandal",
+        "Agaté",
+        "Baptiste"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1791,
+      "month": 8,
+      "day": 14,
+      "label": "14 August 1791",
+      "text": "Dutty Boukman leads the Vodou ceremony at Bois Caïman that starts the Haitian Revolution.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Bois Caïman",
+      "refs": [
+        "Dutty Boukman",
+        "Haitian Revolution"
+      ]
+    },
+    {
+      "year": 1801,
+      "month": 7,
+      "day": 8,
+      "label": "8 July 1801",
+      "text": "Toussaint Louverture makes himself absolute ruler of Saint-Domingue from Cap Français and frees all its slaves.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Cap Français",
+      "refs": [
+        "Toussaint Louverture"
+      ]
+    },
+    {
+      "year": 1802,
+      "label": "1802",
+      "text": "||Charles Leclerc's expedition, sent by Napoleon, removes Louverture from power.||",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "place": "Cap Français",
+      "refs": [
+        "Charles Leclerc",
+        "Napoleon Bonaparte"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1804,
+      "month": 3,
+      "day": 1,
+      "label": "1 March 1804",
+      "text": "||With Dessalines turning tyrannical, Eseosa plans to remove him.||",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Eseosa",
+        "Jean-Jacques Dessalines"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1957,
+      "label": "1957",
+      "text": "François Duvalier is elected President of Haiti.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "François Duvalier"
+      ]
+    },
+    {
+      "year": 1971,
+      "month": 4,
+      "day": 21,
+      "label": "21 April 1971",
+      "text": "||The Assassins kill François Duvalier.||",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "François Duvalier"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Caribbean",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "France",
+      "kind": "owned-by",
+      "label": "colonial ruler",
+      "note": "France held Saint-Domingue as a colony from 1625.",
+      "from": 1625
+    },
+    {
+      "to": "Saint-Domingue Brotherhood of Assassins",
+      "kind": "based-in",
+      "label": "local Brotherhood",
+      "note": "It was led by François Mackandal."
+    },
+    {
+      "to": "Haitian Revolution",
+      "kind": "participated-in",
+      "label": "slave uprising of 1791"
+    },
+    {
+      "to": "1751 Port-au-Prince earthquake",
+      "kind": "participated-in",
+      "label": "earthquake that leveled the capital",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "A glyph records ||the Assassins' killing of François Duvalier in 1971||."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "mentioned",
+      "note": "The Saint-Domingue Brotherhood under Mackandal and ||its end in 1758||."
+    },
+    {
+      "media": "Freedom Cry",
+      "role": "main-setting",
+      "note": "Adéwalé helps the Maroon rebellion in and around Port-au-Prince."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "setting",
+      "note": "Codex entries set at Bois Caïman in 1791 and Cap Français in 1801 and 1802."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "||The 1751 earthquake and the theft of Mackandal's Pieces of Eden.||"
+    },
+    {
+      "media": "Assassin's Creed FCBD 2016 Edition",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Haiti",
+      "url": "https://assassinscreed.fandom.com/wiki/Haiti",
+      "site": "acwiki"
+    }
+  ]
+}

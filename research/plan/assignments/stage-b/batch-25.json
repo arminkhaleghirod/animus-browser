@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 25,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "qabiha",
+      "title": "Qabiha",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/qa/qabiha.wiki",
+      "source_chars": 16164,
+      "wikipedia": null,
+      "output": "data/entities/character/qabiha.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Order leader in Baghdad who tells Basim about the Isu temple."
+        }
+      ]
+    },
+    {
+      "id": "francois-de-la-serre",
+      "title": "François de la Serre",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fr/francois-de-la-serre.wiki",
+      "source_chars": 16104,
+      "wikipedia": null,
+      "output": "data/entities/character/francois-de-la-serre.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Templar Grand Master and Élise's father, killed with a Templar pin."
+        }
+      ]
+    },
+    {
+      "id": "gaius-julius-caesar",
+      "title": "Gaius Julius Caesar",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ga/gaius-julius-caesar.wiki",
+      "source_chars": 16035,
+      "wikipedia": null,
+      "output": "data/entities/character/gaius-julius-caesar.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "major",
+          "note": "Roman general who backs Cleopatra and brings Rome into Egypt."
+        }
+      ]
+    }
+  ]
+}

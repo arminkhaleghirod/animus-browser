@@ -1,0 +1,141 @@
+{
+  "id": "rome-hideout",
+  "type": "location",
+  "wiki_title": "Rome hideout",
+  "name": "Rome hideout",
+  "aliases": [],
+  "tagline": "Assassin safehouse in a Tor Tre Teste warehouse, base of Desmond's cell in 2012",
+  "summary": "The Rome hideout was an Assassin safehouse in the Tor Tre Teste industrial area of Rome. In 2012 it was the base of a cell made up of Lucy Stillman, Shaun Hastings, Rebecca Crane and Desmond Miles. It is the present-day hub of *Assassin's Creed II*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 2012,
+    "end": 2012,
+    "label": "Modern day, September 2012"
+  },
+  "facts": {
+    "kind": "hideout",
+    "parent": "Rome",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "The warehouse and the loft",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "The hideout stood in [[Rome]], in the Tor Tre Teste industrial area, and was one of many Assassin safehouses around the world. The building had two parts, a warehouse and a loft. Three rooms opened off the loft's main room, and one of them was shut behind a reinforced metal door.\n\nThe main room held the team's equipment, including the [[Animus]] 2.0 and a desk for each Assassin. [[Lucy Stillman]] worked at hers and followed the Assassin teams fighting the [[Templars]] elsewhere. [[Shaun Hastings]] was the researcher, at a desk by a bookshelf and cork boards of pictures and maps; he wrote Animus database entries and advised the teams in the field. [[Rebecca Crane]] worked next to the Animus, logging its performance and maintaining its mechanisms. She also left notes in the database, such as a reminder that a hidden [[Glyphs|glyph]] lay near a certain place. A couch and a double bed stood in a corner.\n\nThe ground floor was a large warehouse with stacked crates, shelves and a small garage, and it held the building's security systems. [[Desmond Miles]] practised [[freerunning]] across its boxes and rafters."
+    },
+    {
+      "heading": "September 2012",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Rebecca and Shaun had already set the place up when Desmond and Lucy arrived on 9 September. Lucy explained that Desmond would be trained as an Assassin by reliving the life of [[Ezio Auditore da Firenze|Ezio Auditore]] in the Animus, compressing years of experience into days.\n\nOn 15 September, while reliving Ezio's meeting with [[Rodrigo Borgia]] before the [[Vatican Vault]], Desmond saw the [[Isu]] scientist [[Minerva]]. ||@Assassin's Creed II: She spoke to him through Ezio and warned that the [[Great Catastrophe]] would recur, and told him what to do to prevent it||.\n\nSoon after, an [[Abstergo Industries]] strike team led by [[Warren Vidic]] tracked the group down and raided the hideout. Lucy gave Desmond a [[Hidden Blade]] while Shaun and Rebecca prepared their escape. Vidic told Lucy she had blood on her hands like his, and she and Desmond attacked. Once the guards were beaten, Vidic swore the conflict was far from over and slipped away, and the Assassins fled in their getaway vehicle.\n\n||@Assassin's Creed: Revelations: Lucy had secretly left a recorded copy of Desmond's Animus sessions at the abandoned hideout, and Vidic later retrieved it||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 9,
+      "label": "9 September 2012",
+      "text": "Desmond Miles and Lucy Stillman arrive at the hideout, where Rebecca Crane and Shaun Hastings are waiting.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Desmond Miles",
+        "Lucy Stillman"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 15,
+      "label": "15 September 2012",
+      "text": "Desmond sees Minerva while reliving Ezio's meeting with Rodrigo Borgia before the Vatican Vault.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Minerva",
+        "Rodrigo Borgia"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "September 2012, after the 15th",
+      "text": "Warren Vidic leads an Abstergo strike team in a raid on the hideout. Desmond and Lucy fight off the guards and the cell escapes.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Warren Vidic"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Assassins",
+      "kind": "owned-by",
+      "label": "Assassins",
+      "note": "It was one of the Assassin safehouses around the world."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "main-setting",
+      "note": "Base of Desmond, Lucy, Shaun and Rebecca, where the Animus is housed and the Abstergo raid takes place."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned",
+      "note": "Named as an Assassin safehouse in The Desmond Files."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "With Eagle Vision on, the road blockers on either side of the garage door are marked blue, as if they were allies.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The buildings seen through the hideout's windows appear to be the same as those in Ezio's memories.",
+      "kind": "continuity"
+    },
+    {
+      "text": "The keyboards the Assassins use seem to mirror standard keyboards, with the number pad and Enter key on the left.",
+      "kind": "development"
+    },
+    {
+      "text": "The interior of the main area resembles the Ubisoft Montreal office.",
+      "kind": "development"
+    },
+    {
+      "text": "If *Assassin's Creed II* was turned off after DNA Sequence 11, Desmond could come out of the Animus alone in the warehouse, unable to re-enter it, with a gap in one wall that dropped to a pool of water. A later update fixed this.",
+      "kind": "development"
+    },
+    {
+      "text": "On PlayStation Home, players could roam the main room freely once all the glyphs in the Abstergo laboratory were found.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rome hideout",
+      "url": "https://assassinscreed.fandom.com/wiki/Rome_hideout",
+      "site": "acwiki"
+    }
+  ]
+}

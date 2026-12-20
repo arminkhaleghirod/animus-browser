@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d2",
+  "batch": 3,
+  "of": 6,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "dawn-of-ragnarok",
+      "title": "Dawn of Ragnarök",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/da/dawn-of-ragnarok.wiki",
+      "source_chars": 8300,
+      "wikipedia": null,
+      "output": "data/entities/media/dawn-of-ragnarok.json",
+      "appears_in": []
+    }
+  ]
+}

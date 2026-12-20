@@ -1,0 +1,151 @@
+{
+  "id": "khaliset",
+  "type": "character",
+  "wiki_title": "Khaliset",
+  "name": "Khaliset",
+  "aliases": [
+    "The Hyena"
+  ],
+  "tagline": "Member of the Order of the Ancients who gathered silica from the tombs of Giza, known as the Hyena",
+  "summary": "Khaliset, called the Hyena, belonged to the Order of the Ancients during the reign of Ptolemy XIII. She collected silica for the Order in the tombs of Giza, trained hyenas to follow her and was a skilled thief, tomb-raider and archer.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -80,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -80,
+      "circa": true,
+      "label": "c. 80s BCE",
+      "place": "Thebes"
+    },
+    "died": {
+      "year": -48,
+      "label": "48 BCE",
+      "place": "Giza",
+      "cause": "killed in combat",
+      "killer": "Bayek"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "thief",
+      "tomb-raider",
+      "silica gatherer"
+    ],
+    "affiliations": [
+      {
+        "group": "Order of the Ancients"
+      }
+    ],
+    "voice": "Mouna Traoré",
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "The Order's silica gatherer",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In the middle of the first century BCE Khaliset worked for the [[Order of the Ancients]], collecting [[Silica|silica]] in the ancient tombs of [[Giza]]. The substance had properties that let it power the [[Isu]] technology the Order was after.\n\n||She turned rogue and hoarded the silica. [[Taharqa]], the Scarab and a fellow member, sent her a letter asking why she had stopped contacting the Order. She had been studying the Isu symbols in the vault under the pyramid of [[Khufu]] and learning to use its technology, in the belief that it would restore her daughter [[Eshe]], who had died by unknown means.||\n\nShe was a thief and tomb-raider, dressed for the desert in clothes whose coloring helped her blend in. Hyenas were tame to her, and several went wherever she did. In a fight she used a [[Bow|bow]], [[Smoke screen bomb|smoke bombs]] and stealth, and a sandstorm gave her cover."
+    },
+    {
+      "heading": "The hunt at the Great Pyramid",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "||In 48 BCE the [[Medjay]] [[Bayek]] of [[Siwa]] tracked her to the [[Great Pyramid of Giza]]. Inside were the Isu temple, Eshe's sarcophagus and traces of her resurrection experiments. Khaliset then appeared, enraged that he had disturbed her daughter's tomb. To bring Eshe back she had committed atrocities and killed innocents in rituals, and Bayek's plea that such power was not meant for mortals did not move her.||\n\n||He pursued her through the tunnels and killed her in a sandstorm outside the pyramid. As she died she said her one regret was failing to bring her daughter back, and she mourned that she had protected her child neither in life nor in death. Her body was later eaten by the hyenas she had trained.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -80,
+      "circa": true,
+      "label": "c. 80s BCE",
+      "text": "Born in Thebes in the Ptolemaic Kingdom.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Thebes, Egypt"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "||Bayek tracks her to the Great Pyramid of Giza and kills her outside it.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Giza",
+      "refs": [
+        "Bayek",
+        "Great Pyramid of Giza"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "member",
+      "note": "She gathered silica for the Order."
+    },
+    {
+      "to": "Eshe",
+      "kind": "parent-of",
+      "label": "daughter",
+      "note": "Khaliset tried to resurrect Eshe with Isu technology."
+    },
+    {
+      "to": "Bayek",
+      "kind": "enemy-of",
+      "label": "hunter"
+    },
+    {
+      "to": "Bayek",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major"
+    },
+    {
+      "to": "Giza",
+      "kind": "based-in",
+      "label": "tombs of Giza"
+    },
+    {
+      "to": "Thebes, Egypt",
+      "kind": "born-in",
+      "label": "birthplace"
+    },
+    {
+      "to": "Giza",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "antagonist",
+      "note": "Hunted by Bayek in the quest The Hyena; voiced by Mouna Traoré."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Her name is Kushite in origin, which suggests she may have been of Nubian descent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Khaliset",
+      "url": "https://assassinscreed.fandom.com/wiki/Khaliset",
+      "site": "acwiki"
+    }
+  ]
+}

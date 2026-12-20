@@ -1,0 +1,224 @@
+{
+  "id": "sparta",
+  "type": "location",
+  "wiki_title": "Sparta",
+  "name": "Sparta",
+  "aliases": [
+    "Lakedaimon"
+  ],
+  "tagline": "Militaristic Greek city-state in Lakonia, birthplace of Kassandra and Alexios",
+  "summary": "Sparta was a polis in Lakonia, Greece, whose males were trained from childhood for military service. It is the home city of Kassandra and Alexios in *Assassin's Creed: Odyssey*, set during the Peloponnesian War, and the *Discovery Tour: Ancient Greece* describes how its society worked.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -900,
+    "end": -192,
+    "label": "Classical Sparta"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Lakonia",
+    "real_world": true,
+    "coordinates": {
+      "lat": 37.0825,
+      "lon": 22.4236
+    },
+    "status": "Annexed by Achaia in 192 BCE"
+  },
+  "sections": [
+    {
+      "heading": "Spartan society",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "Most traditions say Sparta was formed from the nearby villages of [[Pitana]], [[Mesoa]], [[Limnai]] and Kynosoura, settled by Dorian Greeks who migrated to [[Lakonia]] during the Greek Dark Ages. In the classical period it was a ''[[polis]]'' where every male was trained from childhood to be a soldier for life.\n\nThere were three classes. Citizenship went to the Spartiates, who could trace their ancestry to the city's first inhabitants, and normally only their sons were eligible for the [[agoge]]. A boy who failed his training lost his citizenship. The ''perioikoi'' were free inhabitants without citizenship, and the [[Helot]]s were serfs owned by the state. Descendants of non-Spartan citizens were barred from the agoge.\n\nThe agoge began at seven. A boy left his family and belonged to the state until he was thirty. Lessons included literacy and music, but combat training dominated. Boys were grouped into ''agelai'' (herds) and supervised by older adolescents. Girls of the same age followed a milder programme of music and dance alongside running and wrestling, and went without jewellery or perfume. Men could grow their hair at twenty and a beard and moustache at thirty.\n\nBetween twelve and twenty a Spartan could fight as a hoplite in the [[Spartan army]]. At twenty he joined a ''syssitia'', a dining mess whose meals were compulsory, and until thirty he lived in communal quarters called ''syskenia''. Service lasted until sixty, when a man became one of the ''gerontes'' (elders), though many kept serving. Marriage was allowed from twenty-two, and thirty was thought the better age. ||@Discovery Tour: Ancient Greece: Spartans held King Leonidas's death in high esteem and taught his bravery to every later generation.||"
+    },
+    {
+      "heading": "Thermopylae and the Peloponnesian War",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In 480 BCE King [[Leonidas]] led Sparta at the [[Battle of Thermopylae]] during the second Persian invasion of Greece, ||and fell there||. The Greeks won the war, and afterwards [[Athens]] became the leading power as head of the [[Delian League]]. Sparta and Athens became enemies, and Sparta formed the [[Peloponnesian League]] against the Athenian alliance. Open war, the [[Peloponnesian War]], broke out in 431 BCE. Sparta was then ruled jointly by [[Archidamos of Sparta|Archidamos]] of the Eurypontid dynasty and [[Pausanias of Sparta|Pausanias]] of the [[Agiad dynasty]]."
+    },
+    {
+      "heading": "Kassandra and Alexios",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (The Official Novelization)"
+      ],
+      "body": "In 448 BCE the acting [[Pythia]], [[Praxithea]] of the [[Sanctuary of Delphi]], foretold that the younger grandchild of [[Leonidas I of Sparta|Leonidas]] would bring ruin to Sparta. The [[Cult of Kosmos]] ordered the baby [[Alexios]] put to death. His sister [[Kassandra]] tried to save him, and in the struggle both the priest and Alexios went over a cliff. Kassandra was sentenced to death for murder, and [[Nikolaos]] ended up causing her to fall from the top of Mount Taygetos. ||@Assassin's Creed: Odyssey: Both children survived and grew into fierce warriors.||\n\nAround 428 BCE Kassandra, now an accomplished ''misthios'', returned to Sparta with the mother she had found, [[Myrrine]]. Their ally [[Brasidas]] told them the city had claimed their house after Nikolaos disappeared, and advised Kassandra to put down a [[Helot]] revolt so that the kings would listen to her. The two kings, Archidamos and Pausanias, received them. Archidamos was furious with both women over what had happened on Mount Taygetos, and Pausanias asked Kassandra to prove her loyalty. Archidamos sent her to conquer [[Boeotia]]. Pausanias told her to escort the champion [[Testikles]] to [[Elis]] and make sure Sparta won at the [[Olympic Games]]. Brasidas had a lead on a Cultist in [[Arkadia]], and Myrrine went with him while Kassandra carried out the kings' tasks. In Sparta she also met the general [[Lysander]], who asked her to find Polemarch seals in Athens.\n\nAfter 427 BCE, having done what she set out to do, Kassandra went back to Sparta. ||@Assassin's Creed: Odyssey: With the evidence she had gathered against Pausanias, she confronted Pausanias as the Sage before Archidamos, the [[Ephor|ephors]], the Gerousia and the Hippeis, who charged him with his crimes. Kassandra killed him before he could flee Lakonia.|| Archidamos, grateful for her service, gave Kassandra and Myrrine their house back. Brasidas then asked her to help prepare an attack on the Athenians at [[Pylos]], since ||@Assassin's Creed: Odyssey: rumours said Deimos was on their side||. She agreed and left for [[Messenia]].\n\nIn 422 BCE Kassandra returned to Sparta and told her mother what had happened at [[Battle of Amphipolis|Amphipolis]]. ||@Assassin's Creed: Odyssey: Alexios's fate was still unknown to them. At Mount Taygetos they saw him near the cliff and tried to persuade him to leave the Cult and rejoin his family, but he had lost the will to live. He threatened his mother with a blade, and Kassandra was forced to kill him.|| Afterwards Kassandra tried to reform her family and held a dinner in her old house with her mother, Nikolaos and [[Stentor]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -900,
+      "circa": true,
+      "label": "900s BCE",
+      "text": "Sparta is founded, in most traditions from the villages of Pitana, Mesoa, Limnai and Kynosoura, settled by Dorian Greeks.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Pitana",
+        "Mesoa",
+        "Limnai",
+        "Lakonia"
+      ]
+    },
+    {
+      "year": -480,
+      "label": "480 BCE",
+      "text": "King Leonidas leads Sparta at the Battle of Thermopylae, where he falls. The Greeks win the war and Athens becomes the leading power.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Leonidas",
+        "Battle of Thermopylae",
+        "Athens"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -448,
+      "label": "448 BCE",
+      "text": "The acting Pythia Praxithea foretells that Leonidas's younger grandchild will ruin Sparta, and the Cult of Kosmos has the baby Alexios sentenced to death. Kassandra's attempt to save him ends with Alexios and the priest going over a cliff, and she is sentenced to death for murder.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Praxithea",
+        "Alexios",
+        "Kassandra",
+        "Cult of Kosmos"
+      ]
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "The Peloponnesian War begins between Athens and Sparta's Peloponnesian League.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Peloponnesian War",
+        "Peloponnesian League"
+      ]
+    },
+    {
+      "year": -428,
+      "circa": true,
+      "label": "c. 428 BCE",
+      "text": "Kassandra and Myrrine return to Sparta, meet the kings Archidamos and Pausanias, and Kassandra takes on their tasks.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Kassandra",
+        "Myrrine",
+        "Archidamos of Sparta",
+        "Pausanias of Sparta",
+        "Brasidas"
+      ]
+    },
+    {
+      "year": -427,
+      "label": "After 427 BCE",
+      "text": "Kassandra brings evidence against Pausanias before the Spartan authorities and kills him before he can flee. Her family's house is returned to her.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Kassandra",
+        "Pausanias of Sparta",
+        "Archidamos of Sparta"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "At Mount Taygetos, Kassandra and Myrrine meet Alexios for the last time, and Kassandra kills him when he threatens their mother.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (The Official Novelization)"
+      ],
+      "place": "Mount Taygetos",
+      "refs": [
+        "Kassandra",
+        "Myrrine",
+        "Alexios",
+        "Battle of Amphipolis"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -192,
+      "label": "192 BCE",
+      "text": "Sparta is annexed by Achaia.",
+      "refs": [
+        "Achaia"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Lakonia",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Greece",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned",
+      "note": "First mentioned in the game's database."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "main-setting",
+      "note": "Kassandra and Alexios's birthplace, and the seat of Spartan power in the Peloponnesian War."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "setting",
+      "note": "Tours cover Spartan education, military life and marriage."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (The Official Novelization)",
+      "role": "setting",
+      "note": "The novel retells the family's meetings in Sparta and at Mount Taygetos."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Sparta",
+      "url": "https://assassinscreed.fandom.com/wiki/Sparta",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "wiki_title": "North Sea",
+  "name": "North Sea",
+  "tagline": "Sea on the European continental shelf, bordered by England and Norway",
+  "summary": "The North Sea is a large body of water on the European continental shelf, part of the Atlantic Ocean. England and Norway both border it.",
+  "era": {
+    "start": 866,
+    "end": 866,
+    "label": "Viking Age"
+  },
+  "facts": {
+    "kind": "region",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Waters between Norway and England",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The North Sea lies in the [[Atlantic Ocean]] and joins the [[English Channel]] in the southwest to the Norwegian Sea in the northeast. The Danish Straits connect it to the Baltic Sea. [[England]] and [[Norway]] both have shores on it."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Atlantic Ocean",
+      "kind": "located-in",
+      "label": "ocean"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting"
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Valhalla: Geirmund's Saga",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed Valhalla: Blood Brothers",
+      "role": "setting"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "setting"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "North Sea",
+      "url": "https://assassinscreed.fandom.com/wiki/North_Sea",
+      "site": "acwiki"
+    }
+  ],
+  "id": "north-sea",
+  "type": "location",
+  "canon": "canon",
+  "tier": "B",
+  "aliases": []
+}

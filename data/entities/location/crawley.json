@@ -1,0 +1,165 @@
+{
+  "id": "crawley",
+  "type": "location",
+  "wiki_title": "Crawley",
+  "name": "Crawley",
+  "aliases": [
+    "Crawleah"
+  ],
+  "tagline": "Sussex town south of London where the Frye family lived and worked",
+  "summary": "Crawley is a town and borough just south of London in West Sussex, England. It was a small village called Crawleah in the 9th century. In the Victorian era it was the base of the British Assassins Ethan and Cecily Frye and the birthplace of their twins, Jacob and Evie.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 875,
+    "end": 1873,
+    "label": "Anglo-Saxon England to Victorian London"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Sussex",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "From Crawleah to the Frye home",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Underworld",
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "body": "In 875 the Viking [[Eivor Varinsdottir]] tracked one of [[Fulke]]'s scouts to the river north of the village, following a tip from [[Basim Ibn Ishaq]]. Saxon soldiers ambushed her there, and afterwards she and her ally [[Soma]] burned the supplies Fulke kept in the village.\n\nIn the 19th century the British Assassins [[Ethan Frye]] and [[Cecily Frye]] lived in the town. They worked from it because the [[British Brotherhood of Assassins]] could not hold a stable base in [[London]], which the [[Templars]] had controlled since [[Miko]] ||@Assassin's Creed III: died in 1754||. Ethan rescued [[George Westhouse]] from robbers near the riverbank and brought him into the Brotherhood. Their twins [[Jacob Frye|Jacob]] and [[Evie Frye]] were born and raised in Crawley in 1847. Evie trained under her father, while Jacob roamed the town's gambling dens and factories. ||@Assassin's Creed: Underworld: Ethan died in 1868||, and George became the twins' guardian and arranged assassinations in nearby [[Croydon]]. In 1873 George met [[Pierrette Arnaud]] at a Crawley pub and offered her promotion to [[Master Assassin]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 875,
+      "label": "875",
+      "text": "Eivor Varinsdottir tracks one of Fulke's scouts by the river north of Crawleah, then destroys Fulke's supplies in the village with Soma after a Saxon ambush.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Eivor Varinsdottir",
+        "Fulke",
+        "Soma"
+      ]
+    },
+    {
+      "year": 1847,
+      "label": "1847",
+      "text": "Jacob and Evie Frye are born to Ethan and Cecily Frye and raised in Crawley.",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Underworld"
+      ],
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye",
+        "Ethan Frye",
+        "Cecily Frye"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Ethan Frye dies, and George Westhouse becomes the twins' guardian.",
+      "media": [
+        "Assassin's Creed: Underworld",
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Ethan Frye",
+        "George Westhouse"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Underworld"
+    },
+    {
+      "year": 1873,
+      "label": "1873",
+      "text": "In a Crawley pub, George Westhouse and Pierrette Arnaud review her findings from Cairo on London Templar businesses. Most had closed after the Vienna stock market crash, except the steamboat firm Drake Line, which they decide to investigate.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "refs": [
+        "George Westhouse",
+        "Pierrette Arnaud",
+        "Cairo",
+        "Vienna"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sussex",
+      "kind": "located-in",
+      "label": "county",
+      "note": "The town lies in West Sussex, south of London."
+    },
+    {
+      "to": "Ethan Frye",
+      "kind": "lived-in",
+      "label": "Assassin",
+      "note": "He and Cecily ran their Assassin work from the town."
+    },
+    {
+      "to": "Cecily Frye",
+      "kind": "lived-in",
+      "label": "Assassin"
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "lived-in",
+      "label": "son of Ethan and Cecily",
+      "note": "Born and raised there from 1847."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "lived-in",
+      "label": "daughter of Ethan and Cecily",
+      "note": "Born and raised there from 1847."
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "based-in",
+      "label": "British Assassins",
+      "note": "The Brotherhood could not keep a stable base in London."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned",
+      "note": "Database entries place the Frye family's Assassin activity there."
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "setting",
+      "note": "Jacob and Evie Frye are born and raised there."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "Eivor hunts one of Fulke's scouts and destroys his supplies in the village."
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "setting",
+      "note": "George Westhouse meets Pierrette Arnaud in a pub there."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Crawley",
+      "url": "https://assassinscreed.fandom.com/wiki/Crawley",
+      "site": "acwiki"
+    }
+  ]
+}

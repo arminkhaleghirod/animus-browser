@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 36,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "luis-frois",
+      "title": "Luís Fróis",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lu/luis-frois.wiki",
+      "source_chars": 10758,
+      "wikipedia": null,
+      "output": "data/entities/character/luis-frois.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "major",
+          "note": "Jesuit whose dealings with Naoe and Yasuke run through the story."
+        }
+      ]
+    },
+    {
+      "id": "richard-i-of-england",
+      "title": "Richard I of England",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ri/richard-i-of-england.wiki",
+      "source_chars": 10594,
+      "wikipedia": null,
+      "output": "data/entities/character/richard-i-of-england.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "English king Altaïr fails to persuade to end the war"
+        }
+      ]
+    },
+    {
+      "id": "fazil-fahim-al-kemsa",
+      "title": "Fazil Fahim al-Kemsa",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fa/fazil-fahim-al-kemsa.wiki",
+      "source_chars": 10580,
+      "wikipedia": null,
+      "output": "data/entities/character/fazil-fahim-al-kemsa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Order leader in Abbasiyah who tries the Alruh on Basim."
+        }
+      ]
+    }
+  ]
+}

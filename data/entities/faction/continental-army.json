@@ -1,0 +1,194 @@
+{
+  "id": "continental-army",
+  "type": "faction",
+  "wiki_title": "Continental Army",
+  "name": "Continental Army",
+  "aliases": [],
+  "tagline": "Main military force of the newly formed United States in the American Revolutionary War",
+  "summary": "The Continental Army was the main fighting force of the new United States during the American Revolutionary War. The Continental Congress raised it in 1775 to fight the armed forces of the British Empire, and George Washington commanded it. Connor serves alongside it and against it in *Assassin's Creed III*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1775,
+    "end": 1783,
+    "label": "American Revolution"
+  },
+  "facts": {
+    "kind": "military",
+    "founded": {
+      "year": 1775,
+      "label": "1775"
+    },
+    "headquarters": "United States",
+    "leaders": [
+      {
+        "who": "George Washington",
+        "from": 1775,
+        "to": 1783
+      }
+    ],
+    "creed": "Defeat the forces of the British Empire and win independence for the Thirteen Colonies."
+  },
+  "sections": [
+    {
+      "heading": "Washington's army",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The Continental Army was the principal military force of the [[United States]] during the [[American Revolutionary War]]. The [[Continental Congress]] created it in 1775 to fight the [[British Army|armed forces]] of the [[United Kingdom|British Empire]], and elected [[George Washington]] as its Commander-in-Chief. At the [[Battle of Bunker Hill]] that year, General [[Israel Putnam]] addressed its soldiers before the fight, and the player's character, Connor, stood among them.\n\n||After six years of fighting the British were defeated in 1781. The army had help from the [[Kingdom of France]], which sent men and supplies, while the [[Spain|Kingdom of Spain]] and the [[Netherlands|Dutch Republic]] drew the [[Royal Navy]] away from the colonies, so Britain could not bring its full strength to bear. In 1783, after American and [[French Army|French]] successes and French and Spanish threats to the British mainland, Parliament gave up the Thirteen Colonies and the Treaty of Paris ended the war.||\n\nMost of the soldiers then went home to their families. The few units that stayed became the core of the United States Army."
+    },
+    {
+      "heading": "Ranks and squads",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The army was organized much like the British Army. Its ranks included [[regular]] soldiers with [[musket]]s, brutes armed with muskets and axes, [[officer]]s with pistols and swords, [[Jäger]]s with swords and pistols, and drummers who acted as [[snitch]]es.\n\nIt usually operated in squads of seven to nine: one to three officers, a scout, three standard soldiers, two to four [[grenadiers]] and a drummer. In the downloadable chapters the squads are the same, but with one or two drummers and a Jäger."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1775,
+      "label": "1775",
+      "text": "The Continental Congress creates the army to fight the British and elects George Washington its Commander-in-Chief.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Continental Congress",
+        "George Washington"
+      ]
+    },
+    {
+      "year": 1775,
+      "label": "1775",
+      "text": "General Israel Putnam addresses the army's soldiers at the Battle of Bunker Hill.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Israel Putnam",
+        "Battle of Bunker Hill"
+      ]
+    },
+    {
+      "year": 1781,
+      "label": "1781",
+      "text": "||The British forces are defeated after six years of fighting.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1783,
+      "label": "1783",
+      "text": "||The Treaty of Paris ends the war and Britain gives up the Thirteen Colonies, and most of the army's soldiers go home.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "United States",
+      "kind": "part-of",
+      "label": "nation served",
+      "note": "It was the main military force of the new country."
+    },
+    {
+      "to": "George Washington",
+      "kind": "commanded-by",
+      "label": "Commander-in-Chief",
+      "note": "The Continental Congress elected him to the post in 1775."
+    },
+    {
+      "to": "Continental Congress",
+      "kind": "created-by",
+      "label": "founders",
+      "note": "The Congress created the army in 1775."
+    },
+    {
+      "to": "Israel Putnam",
+      "kind": "commanded-by",
+      "label": "general at Bunker Hill",
+      "note": "He addressed its soldiers before the battle."
+    },
+    {
+      "to": "British Army",
+      "kind": "enemy-of",
+      "label": "opponent",
+      "note": "The army was raised to fight Britain's armed forces."
+    },
+    {
+      "to": "Kingdom of France",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "France provided men and supplies."
+    },
+    {
+      "to": "Spain",
+      "kind": "ally-of",
+      "label": "helping power",
+      "note": "Spain helped by distracting the Royal Navy at sea.",
+      "certainty": "canon"
+    },
+    {
+      "to": "Netherlands",
+      "kind": "ally-of",
+      "label": "helping power",
+      "note": "The Dutch Republic helped by distracting the Royal Navy at sea."
+    },
+    {
+      "to": "Connor",
+      "kind": "served-by",
+      "label": "fought alongside and against",
+      "note": "Connor fights beside the army and against it in Assassin's Creed III.",
+      "certainty": "canon"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "major",
+      "note": "Washington's army, with which Connor fights alongside and against."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Aveline (DLC)",
+      "role": "minor"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "French soldiers in the Seven Years' War sections of Assassin's Creed III wear uniforms similar to the Continental Army's, with mostly white and blue accents.",
+      "kind": "continuity"
+    },
+    {
+      "text": "||@The Tyranny of King Washington: In The Tyranny of King Washington the Continental Army is the main enemy force and is called the King's Army, because the United States has become a tyrannical monarchy. The player's allies appear to be the British Army, so the roles of the two sides are reversed from the main game, though the Redcoats are technically rebels and not actual British soldiers.||",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Continental Army",
+      "url": "https://assassinscreed.fandom.com/wiki/Continental_Army",
+      "site": "acwiki"
+    }
+  ]
+}

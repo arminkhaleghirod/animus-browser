@@ -1,0 +1,64 @@
+{
+  "assignment": "wave1b",
+  "batch": 58,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "maximilien-de-robespierre",
+      "title": "Maximilien de Robespierre",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/maximilien-de-robespierre.wiki",
+      "source_chars": 31143,
+      "wikipedia": null,
+      "output": "data/entities/character/maximilien-de-robespierre.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "antagonist",
+          "note": "Reign of Terror leader and Germain's final conspirator."
+        }
+      ]
+    },
+    {
+      "id": "violet-da-costa",
+      "title": "Violet da Costa",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/vi/violet-da-costa.wiki",
+      "source_chars": 30376,
+      "wikipedia": null,
+      "output": "data/entities/character/violet-da-costa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Credited cast member quoted in the game's Assassin-Templar dialogue."
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Abstergo scientist escaping with the Shroud"
+        }
+      ]
+    },
+    {
+      "id": "honore-gabriel-riqueti-comte-de-mirabeau",
+      "title": "Honoré Gabriel Riqueti, comte de Mirabeau",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ho/honore-gabriel-riqueti-comte-de-mirabeau.wiki",
+      "source_chars": 29858,
+      "wikipedia": null,
+      "output": "data/entities/character/honore-gabriel-riqueti-comte-de-mirabeau.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Deputy in contact with the King; murdered by Bellec."
+        }
+      ]
+    }
+  ]
+}

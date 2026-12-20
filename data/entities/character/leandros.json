@@ -1,0 +1,169 @@
+{
+  "id": "leandros",
+  "type": "character",
+  "wiki_title": "Leandros",
+  "name": "Leandros",
+  "aliases": [],
+  "tagline": "Templar captain who held Masyaf in 1511 while searching for Altaïr's library",
+  "summary": "Leandros was a member of the Byzantine Rite of the Templar Order. He commanded the regiment that occupied Masyaf and tried to open the door to the library of Altaïr Ibn-La'Ahad beneath the castle. He met Ezio Auditore there in 1511.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1510,
+    "end": 1511,
+    "label": "Mamluk Levant"
+  },
+  "facts": {
+    "died": {
+      "year": 1511,
+      "month": 3,
+      "label": "March 1511",
+      "place": "Atlas Village",
+      "cause": "stabbed with a Hidden Blade",
+      "killer": "Ezio Auditore da Firenze"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Byzantine",
+    "occupations": [
+      "Templar captain"
+    ],
+    "affiliations": [
+      {
+        "group": "Byzantine Rite of the Templar Order",
+        "role": "captain",
+        "to": 1511
+      }
+    ],
+    "historical": false,
+    "voice": "Steve Blum",
+    "first_appearance": "Assassin's Creed: Revelations"
+  },
+  "sections": [
+    {
+      "heading": "The Templars at Masyaf",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Leandros was a captain of the [[Byzantine Rite of the Templar Order|Byzantine Rite]] of the [[Templars]]. His troops had held the Syrian city of [[Masyaf]], the old seat of the [[Levantine Brotherhood of Assassins]], since at least 1510. They had found [[Niccolò Polo]]'s journal, *The Secret Crusade*, and learned from it of the Mentor [[Altaïr Ibn-La'Ahad]]'s hidden library and the [[Masyaf Key|keys]] needed to open it. A year of searching the fortress turned up the entrance, and three more months of digging failed to open the door.\n\nLeandros was a capable fighter who preferred to let his soldiers do the fighting. He was violent, threatened his workers with death if they left, and thought little of his men's lives: he once threw a soldier from a moving carriage to save himself, and told a group to obey or throw themselves into a canyon. He was strongly built and heavily scarred, and one worker called him \"that ugly captain\"."
+    },
+    {
+      "heading": "Ezio at Masyaf",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "[[Ezio Auditore da Firenze|Ezio Auditore]], Mentor of the [[Italian Brotherhood of Assassins]], came to Masyaf in 1511 for the library and did not know the Templars held the city. A soldier shot him in the right shoulder with an arrow, and Leandros watched from above while his men fought. After heavy losses they broke one of Ezio's [[Hidden Blade]]s, cornered him with halberds and took him.\n\nThey brought him to the watchtower to be hanged, and Leandros tied the noose himself. Ezio lunged back, wound the rope around the captain's neck and jumped from the plank, so that the soldiers had to cut Leandros free. Leandros recovered and ordered a pursuit.\n\nHe then left Masyaf by carriage. Ezio caught up and held on to a rope trailing behind it. Leandros jumped to a soldier's carriage and threw the driver off, but Ezio took the carriage Leandros had left. On a narrow mountain path Leandros slipped past him and had a guard throw a bomb under Ezio's carriage, which blew it over the cliff edge. When Ezio climbed back up wounded, Leandros told his men to bring him Ezio's head or throw themselves into the canyon, and went on into the village."
+    },
+    {
+      "heading": "The tower",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "spoiler": "major",
+      "body": "Ezio beat the men on the path and followed Leandros through the village with his Eagle Sense. Leandros went into a fortress, and Ezio cut the chain holding the portcullis, which kept his reinforcements out. Leandros ran up a tower with Ezio behind him. At the top he asked what it would take to kill Ezio, and Ezio headbutted him and stabbed him with the Hidden Blade. Dying, Leandros said that the other Templars were close to the Masyaf Keys, which would lead them to the [[Grand Temple]]. Ezio took Niccolò Polo's journal from the body."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1510,
+      "label": "By 1510",
+      "text": "Leandros' Templars already rule Masyaf, having learned of Altaïr's library from Niccolò Polo's journal.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Niccolò Polo"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "After three months of failed digging, Leandros' men capture Ezio on his arrival at Masyaf.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1511,
+      "month": 3,
+      "label": "March 1511",
+      "text": "Ezio kills Leandros in a tower at Atlas Village and takes Niccolò Polo's journal.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Atlas Village",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Niccolò Polo"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of",
+      "label": "prisoner and pursuer"
+    },
+    {
+      "to": "Byzantine Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Templar rite"
+    },
+    {
+      "to": "Masyaf",
+      "kind": "based-in",
+      "label": "city he occupied"
+    },
+    {
+      "to": "Atlas Village",
+      "kind": "died-in",
+      "label": "place of his death",
+      "spoiler": "major"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "antagonist",
+      "note": "Voiced by Steve Blum."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "antagonist"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Steve Blum voices Leandros with a Medieval Greek accent, close to the modern Dodecanese accent of Crete and Cyprus."
+    },
+    {
+      "kind": "development",
+      "text": "An early screenshot suggests Leandros' model was first meant for Haras, the Assassin who betrayed the Levantine Brotherhood in the assault on Masyaf."
+    },
+    {
+      "kind": "continuity",
+      "certainty": "disputed",
+      "text": "The novelization of *Assassin's Creed: Revelations* changes his end. ||@Assassin's Creed: Revelations (novel): Ezio shoots Leandros in the knee, and Leandros bleeds to death after handing over Niccolò Polo's journal.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leandros",
+      "url": "https://assassinscreed.fandom.com/wiki/Leandros",
+      "site": "acwiki"
+    }
+  ]
+}

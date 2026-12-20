@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 18,
+  "of": 61,
+  "group": "chain 4 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/18.md",
+  "pages": [
+    {
+      "title": "Command and Control",
+      "slug": "command-and-control",
+      "path": "research/cache/acwiki/text/co/command-and-control.wiki",
+      "date": "420s BCE",
+      "location": "Messenia, Greece",
+      "source": "Kassandra",
+      "length": 18575
+    },
+    {
+      "title": "The Ordering of the Kosmos",
+      "slug": "the-ordering-of-the-kosmos",
+      "path": "research/cache/acwiki/text/th/the-ordering-of-the-kosmos.wiki",
+      "date": "420s BCE",
+      "location": "Messenia, Greece",
+      "source": "Kassandra",
+      "length": 8514
+    },
+    {
+      "title": "The Spartan Dog",
+      "slug": "the-spartan-dog",
+      "path": "research/cache/acwiki/text/th/the-spartan-dog.wiki",
+      "date": "420s BCE",
+      "location": "Messenia, Greece",
+      "source": "Kassandra",
+      "length": 5661
+    },
+    {
+      "title": "The Trap Is Set",
+      "slug": "the-trap-is-set",
+      "path": "research/cache/acwiki/text/th/the-trap-is-set.wiki",
+      "date": "420s BCE",
+      "location": "Messenia, Greece",
+      "source": "Kassandra",
+      "length": 2862
+    },
+    {
+      "title": "The Last Magi",
+      "slug": "the-last-magi",
+      "path": "research/cache/acwiki/text/th/the-last-magi.wiki",
+      "date": "420s BCE",
+      "location": "Messenia, Greece",
+      "source": "Kassandra",
+      "length": 9905
+    },
+    {
+      "title": "Smoke and Fury",
+      "slug": "smoke-and-fury",
+      "path": "research/cache/acwiki/text/sm/smoke-and-fury.wiki",
+      "date": "420s BCE",
+      "location": "Messenia, Greece",
+      "source": "Kassandra",
+      "length": 14281
+    }
+  ]
+}

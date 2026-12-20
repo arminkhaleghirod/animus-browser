@@ -1,0 +1,177 @@
+{
+  "id": "siege-of-monteriggioni",
+  "type": "event",
+  "wiki_title": "Siege of Monteriggioni",
+  "name": "Siege of Monteriggioni",
+  "aliases": [],
+  "tagline": "Borgia assault on the Auditore stronghold in Tuscany, 2 January 1500",
+  "summary": "On 2 January 1500, a few days after the confrontation in the Vatican, the army of Cesare Borgia attacked Monteriggioni, the town where Mario Auditore kept his mercenaries and the Auditore villa. Ezio Auditore, Mario and Caterina Sforza were all in town when the cannon fire began.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1500,
+    "end": 1500,
+    "label": "Renaissance Tuscany"
+  },
+  "facts": {
+    "start": {
+      "year": 1500,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1500",
+      "place": "Monteriggioni"
+    },
+    "end": {
+      "year": 1500,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1500",
+      "place": "Monteriggioni"
+    },
+    "place": "Monteriggioni",
+    "outcome": "||Borgia victory: the town was pillaged and Cesare Borgia took the Apple of Eden.||",
+    "part_of": "Assassin-Templar War"
+  },
+  "sections": [
+    {
+      "heading": "Return from the Vatican",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "body": "[[Ezio Auditore da Firenze|Ezio]] and his uncle [[Mario Auditore]] reached [[Monteriggioni]] after four days on the road from [[Rome]]. They had escaped the Papal forces with the [[Apple of Eden 6|Apple of Eden]], and Ezio carried the message [[Minerva]] had left for him in the [[Vatican Vault]]. Mario told him that most of what she foretold lay far in the future. Mercenaries were test-firing cannon that had been installed in Ezio's absence, and the townspeople came out to greet the pair. Ezio's sister [[Claudia Auditore da Firenze|Claudia]] met them at the villa steps and said that [[Caterina Sforza]] was waiting inside.\n\nBefore going in, Ezio helped a woman carry flowers meant for Claudia's birthday party, caught Mario's runaway horse, and woke the engineer who could repair the cannon. Caterina then asked for the town's mercenaries to defend [[Forlì]] against the Papal army. In Mario's study Ezio told his family and [[Niccolò Machiavelli]] what Minerva had said, including the name Desmond, which she had called out to nobody Ezio could see. ||@Assassin's Creed II: He also admitted that he had let Rodrigo Borgia live.|| Machiavelli answered that enemies had to die before anyone went looking for Temples, and he left for Rome at once. Ezio spent the night with Caterina."
+    },
+    {
+      "heading": "The attack",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "A cannonball came through the window of Ezio's room and scattered the [[Armor of Altaïr]]. Ezio took a common sword and his left [[Hidden Blade]] and went out through the hole it made. Caterina left to flank the attackers with her own men. From the villa roof he saw Monteriggioni burning, and Mario told him on the ground that the [[House of Borgia|Borgia]] had massed to the east during the night. Mario took charge of a frontal assault on the infantry and sent Ezio to the battlements to help the mercenaries while the townspeople fled. Ezio asked whether Mario had the Apple, and Mario said he was keeping it safe.\n\nEzio rode through the collapsing streets until a falling tower killed his horse, then climbed to the walls and joined the mercenaries on the cannon. They destroyed infantry, enemy cannon and approaching siege towers. Once the townspeople had reached the villa, one siege tower got across to the eastern wall and Ezio ran along the ramparts to fight the soldiers coming over it."
+    },
+    {
+      "heading": "Mario and the Apple",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "spoiler": "major",
+      "body": "The gates gave way, and ||Mario staggered through them badly wounded and fell as Ezio watched.|| Behind him came the Captain-General of the Pope's army, [[Cesare Borgia]], with his sister [[Lucrezia Borgia|Lucrezia]], [[Juan Borgia the Elder]], [[Octavian de Valois]], [[Micheletto Corella]] and a column of soldiers. ||Caterina was their prisoner. Cesare held up the Apple of Eden for Ezio to see, took a new wheel-lock pistol, a design by [[Leonardo da Vinci]], from Octavian, and shot Mario in the head, calling it an invitation from his family to Ezio's, to meet in Rome. Arquebusiers on the walls shot Ezio through the left shoulder and the lower abdomen, and he fell from the rooftops unconscious.||"
+    },
+    {
+      "heading": "Escape through the Sanctuary",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Ezio woke to find two mercenaries dragging him across the field. He fought his way back to the villa with them, found Claudia and more mercenaries under attack, and helped drive off the soldiers. The group reached the [[Sanctuary]], where one of the town's thieves, [[Paganino]], had been about to shut the door and told Ezio they had thought him dead. Ezio locked the door and led Claudia, their mother [[Maria Auditore da Firenze|Maria]] and the townspeople down a passage behind his ancestor's statue, which led outside the northern walls.\n\nOutside, Ezio took a horse and told Claudia to bring Maria to [[Florence]]. Maria told him to destroy the [[Templars]] and to remember who the Assassins fought for. Ezio rode for Rome, grew weaker from his wounds, and fell unconscious on the road. He woke in Rome, bandaged and stitched by [[Margherita dei Campi]]. A man had brought him there and left new equipment and Assassin robes, and she told him to meet Machiavelli at the [[Mausoleo di Augusto]]. ||The Assassins had lost the Apple to Cesare.|| The [[Liberation of Rome]] began from there."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1500,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1500",
+      "text": "A Borgia army under Cesare Borgia bombards and storms Monteriggioni while Ezio, Mario Auditore and Caterina Sforza are in the town.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Cesare Borgia",
+        "Mario Auditore",
+        "Ezio Auditore da Firenze",
+        "Caterina Sforza"
+      ]
+    },
+    {
+      "year": 1500,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1500",
+      "text": "Cesare Borgia shoots Mario Auditore at the gates and takes the Apple of Eden. Ezio is shot by arquebusiers and falls from the rooftops.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Cesare Borgia",
+        "Mario Auditore",
+        "Ezio Auditore da Firenze",
+        "Apple of Eden 6"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1500,
+      "month": 1,
+      "day": 2,
+      "label": "2 January 1500",
+      "text": "Ezio leads the townspeople out through the Sanctuary tunnel to the north of the walls, then rides for Rome.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Claudia Auditore da Firenze",
+        "Maria Auditore da Firenze",
+        "Sanctuary"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Monteriggioni",
+      "kind": "occurred-at",
+      "label": "town under siege"
+    },
+    {
+      "to": "Assassin-Templar War",
+      "kind": "part-of",
+      "label": "conflict"
+    },
+    {
+      "to": "Confrontation in the Vatican",
+      "kind": "successor-of",
+      "label": "previous event",
+      "note": "Ezio's meeting with Rodrigo Borgia and Minerva's message came a few days earlier."
+    },
+    {
+      "to": "Liberation of Rome",
+      "kind": "predecessor-of",
+      "label": "next event",
+      "note": "Ezio wakes in Rome and the Brotherhood's insurrection begins."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major",
+      "note": "Told across the memories Homecoming, Reunion, Vilified and Emergency Exit."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned",
+      "note": "Mentioned in a database entry."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Siege of Monteriggioni",
+      "url": "https://assassinscreed.fandom.com/wiki/Siege_of_Monteriggioni",
+      "site": "acwiki"
+    }
+  ]
+}

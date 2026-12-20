@@ -1,0 +1,148 @@
+{
+  "id": "derinkuyu",
+  "type": "location",
+  "wiki_title": "Derinkuyu",
+  "name": "Derinkuyu",
+  "aliases": [
+    "Malakopeia"
+  ],
+  "tagline": "Underground city of Cappadocia that the Byzantine Templars used as their secret headquarters",
+  "summary": "Derinkuyu is an underground city in Cappadocia, in central Anatolia, lit and aired by a few skylights. From 1509 the Byzantine Templars held it as their headquarters, and in 1512 Ezio Auditore da Firenze came there in *Assassin's Creed: Revelations* looking for the last Masyaf Key.",
+  "canon": "mixed",
+  "tier": "A",
+  "era": {
+    "start": 1509,
+    "end": 1512,
+    "label": "Byzantine Templar stronghold"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Cappadocia",
+    "real_world": true,
+    "status": "Underground city; Byzantine Templar headquarters from 1509"
+  },
+  "sections": [
+    {
+      "heading": "A hidden city",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "body": "Derinkuyu, called Malakopeia by its former Greek inhabitants, lies in [[Cappadocia]] in central [[Anatolia]]. Most of it is underground, with a few skylights for air and sunlight. The name means deep well in Turkish. In real history the city sheltered Byzantine Greeks from encroaching Turkish Muslims as the Byzantine Empire weakened, and its remoteness, rough terrain and trapped tunnels let them live in effective independence until the early 20th century."
+    },
+    {
+      "heading": "The Templar headquarters",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Revelations (novel)",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "After the Italian Assassins broke the [[Roman Rite of the Templar Order|Roman Rite]], the [[Byzantine Rite of the Templar Order|Byzantine Templars]] became the leading Templar Rite in [[Europe]]. They returned to the [[Ottoman Empire]] in 1509 and took Derinkuyu as a secret headquarters from which to restore the [[Byzantine Empire]]. They ruled the city, built prisons and filled the streets with guards.\n\n[[Manuel Palaiologos]], who led the expedition to [[Masyaf]], lived there for a time after his family lost the Byzantine throne. His forces were garrisoned in the city, and he and his bodyguard [[Shahkulu]] held power inside. In 1511 [[Tarik Barleti]], Captain of the [[Janissaries]], sold the Templars firearms, and the shipment went into the stronghold. Tarik also had Ottoman spies in Derinkuyu, and meant to strike the Templars where they felt safest."
+    },
+    {
+      "heading": "Ezio's visit in 1512",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In March 1512 [[Ezio Auditore da Firenze]] came looking for the last key to [[Altaïr Ibn-La'Ahad]]'s [[Library of Altaïr Ibn-La'Ahad|library]]. One of Tarik's spies, [[Dilara]], told him the rest of her fellow spies had been captured the week before. Ezio overheard Templars saying that Dilara had been taken outside the prison and that Shahkulu was about to kill her and several others. The key to her cell was with an off-duty Byzantine at the market, so Ezio pickpocketed it and freed her. They went to the chapel, where Shahkulu was beating a spy named [[Janos]]. Shahkulu's armour was too thick for bullets, so Ezio climbed to a platform above him. ||Ezio leapt from the beam and air-assassinated Shahkulu with his Hidden Blade. The wounded man reached up to strangle him, and Ezio stabbed him again in the shoulder to break the grip. Shahkulu fought on beside his guards until Ezio killed him.|| Ezio then questioned the two spies about the firearms Tarik had delivered.\n\nDilara said the rifles Tarik had delivered were sabotaged but the gunpowder was real. Ezio chose to set off the powder in the depot to flush out Manuel, over her warning that it would panic the city. He answered that he was counting on the panic. The fire ran through the wooden stronghold and filled the city with smoke. Manuel appeared above the city to calm the citizens and fled when he saw Ezio. ||Ezio cornered him at the small port on the underground river and killed him in a duel, then took the last Masyaf Key.|| On a boat offshore, Prince [[Ahmet]] ||revealed himself to be a Templar||, ordered his men to kill Ezio and left.\n\nThe city was evacuated while the alarm bell rang and explosions shook it. ||Many civilians died of the smoke or under falling rubble.|| Ezio and some civilians escaped, and he left by boat."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "The Byzantine Templars reassert their presence in the Ottoman Empire and take over Derinkuyu as their secret headquarters.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Byzantine Rite of the Templar Order"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Tarik Barleti sells firearms to the Templars, and the shipment is stored in the Derinkuyu stronghold. Ottoman spies in the city report on the Templars to the Janissaries.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Derinkuyu",
+      "refs": [
+        "Tarik Barleti",
+        "Manuel Palaiologos"
+      ]
+    },
+    {
+      "year": 1512,
+      "month": 3,
+      "label": "March 1512",
+      "text": "Ezio arrives at Derinkuyu in search of the final Masyaf Key and meets the spy Dilara.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Dilara"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "||Ezio kills Shahkulu in the chapel, sets off the gunpowder depot, and kills Manuel Palaiologos by the underground river, taking the last Masyaf Key.|| The fire spreads through the city and forces an evacuation.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Shahkulu",
+        "Manuel Palaiologos",
+        "Ahmet"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Cappadocia",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Anatolia",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Byzantine Rite of the Templar Order",
+      "kind": "owned-by",
+      "label": "Templar headquarters",
+      "note": "The Byzantine Templars took the city over in 1509."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Ezio infiltrates the Byzantine Templars' headquarters in 1512"
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "setting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In an interview with CVG, [[Alexandre Amancio]] said that parts of the city reminded him of [[Petra (city)|Petra]].",
+      "kind": "development"
+    },
+    {
+      "text": "In the game Derinkuyu lies close to the coast, with Piri Reis's ship anchored a short way from its entrance. The real city is more than 200 kilometres from the nearest port.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Derinkuyu",
+      "url": "https://assassinscreed.fandom.com/wiki/Derinkuyu",
+      "site": "acwiki"
+    }
+  ]
+}

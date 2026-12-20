@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-b",
+  "batch": 56,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "hunt-for-the-nine",
+      "title": "Hunt for the Nine",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/hu/hunt-for-the-nine.wiki",
+      "source_chars": 50210,
+      "wikipedia": null,
+      "output": "data/entities/event/hunt-for-the-nine.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Altaïr's nine assassinations across three cities"
+        }
+      ]
+    },
+    {
+      "id": "french-revolution",
+      "title": "French Revolution",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fr/french-revolution.wiki",
+      "source_chars": 46163,
+      "wikipedia": null,
+      "output": "data/entities/event/french-revolution.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "The backdrop of the whole story."
+        }
+      ]
+    },
+    {
+      "id": "sigma-team",
+      "title": "Sigma Team",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/si/sigma-team.wiki",
+      "source_chars": 26200,
+      "wikipedia": null,
+      "output": "data/entities/event/sigma-team.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Templar research team Juhani Otso Berg belongs to."
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Abstergo paramilitary team that attacks Layla and Deanna."
+        }
+      ]
+    },
+    {
+      "id": "liberation-of-rome",
+      "title": "Liberation of Rome",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/li/liberation-of-rome.wiki",
+      "source_chars": 22758,
+      "wikipedia": null,
+      "output": "data/entities/event/liberation-of-rome.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "1500 to 1503 campaign that frees Rome from Borgia control."
+        }
+      ]
+    }
+  ]
+}

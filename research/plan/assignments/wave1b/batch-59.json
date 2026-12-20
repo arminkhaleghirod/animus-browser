@@ -1,0 +1,74 @@
+{
+  "assignment": "wave1b",
+  "batch": 59,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "clay-kaczmarek",
+      "title": "Clay Kaczmarek",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/cl/clay-kaczmarek.wiki",
+      "source_chars": 28889,
+      "wikipedia": null,
+      "output": "data/entities/character/clay-kaczmarek.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Present-day suspect behind the messages in Desmond's room"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "major",
+          "note": "Subject 16, who hid the glyph clues inside the Animus"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Animi Training Program subject tied to the present-day framing."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Virtual Black Room construct guiding Desmond; sacrifices himself"
+        }
+      ]
+    },
+    {
+      "id": "barnabas",
+      "title": "Barnabas",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ba/barnabas.wiki",
+      "source_chars": 28698,
+      "wikipedia": null,
+      "output": "data/entities/character/barnabas.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "major",
+          "note": "Naval captain who gives Kassandra the Adrestia"
+        }
+      ]
+    },
+    {
+      "id": "cleopatra",
+      "title": "Cleopatra",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/cl/cleopatra.wiki",
+      "source_chars": 27549,
+      "wikipedia": null,
+      "output": "data/entities/character/cleopatra.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "major",
+          "note": "Deposed queen who allies with Bayek, then turns to Caesar."
+        }
+      ]
+    }
+  ]
+}

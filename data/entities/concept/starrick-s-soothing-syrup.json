@@ -1,0 +1,157 @@
+{
+  "id": "starrick-s-soothing-syrup",
+  "type": "concept",
+  "wiki_title": "Starrick's Soothing Syrup",
+  "name": "Starrick's Soothing Syrup",
+  "aliases": [
+    "Soothing Syrup"
+  ],
+  "tagline": "Opium-laced patent medicine sold to the poor of Victorian London as a cure-all",
+  "summary": "Starrick's Soothing Syrup was a remedy marketed by the Starrick Brewing Company in London in 1868. It sold for one pound as a cure for dozens of ailments, but it was a toxic mix built on opium and datura that left its users addicted and dull. The British Assassins moved against it in the same year.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1868,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "A cure-all for the poor",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "[[Crawford Starrick]], businessman and Grand Master of the [[British Rite of the Templar Order|British Templars]], devised the syrup, and the [[Starrick Brewing Company]] made it in 1868 on the order of Doctor [[John Elliotson]]. Elliotson's prescription, printed in *The Illustrated Police News* on 16 May 1868, was a teaspoon in water every four hours for three days, then the same amount three times a day until the bottle was empty.\n\nPeddlers and chemists sold it for £1. Advertisements promised relief from neuralgia, sprains, a sore chest, boils, scrofula and scurvy, and a longer print list named insomnia, hallucinations, asthma and toothache among its cures. Its low price and wide promises made it the usual remedy of the city's poor. Users complained of addiction and mental dullness, which the label never declared, and production went on."
+    },
+    {
+      "heading": "What was in the bottle",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The syrup was mostly distilled [[opium]] and *Datura stramonium*, a hallucinogen. The rest was Indian camphor, mint, basil, ginger, leeches, a chemical, garlic, thyme, fatty oil, red pepper and turpentine. Advertisements called all of it special herbs, although more than half were not herbaceous plants. Only thyme had real medicinal value, since its oil contains the antiseptic thymol.\n\nCamphor and turpentine were the most dangerous additions. Folk medicine used camphor as a decongestant and turpentine on wounds, but swallowed they are toxic and can kill. Camphor can cause muscle spasms, vomiting and seizures. Swallowed turpentine can speed the heart, injure the kidneys and end in respiratory failure or chemical pneumonia. No doctor objected to either compound being in the recipe."
+    },
+    {
+      "heading": "The Assassins step in",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 1868 the British Assassin [[Jacob Frye]] decided to find the syrup's source. By tracing its distributors he reached a distillation factory in [[Southwark]], where he and the scientist [[Charles Darwin]] found some of the ingredients. They tampered with the pressure valves of the factory's tank and filled the building with toxic gas, and the explosion that followed badly damaged the syrup's mass production. ||Jacob then assassinated Elliotson at [[Lambeth Asylum]], which ended production for good.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "The Starrick Brewing Company starts making the syrup on the order of Doctor John Elliotson.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Starrick Brewing Company",
+        "John Elliotson",
+        "Crawford Starrick"
+      ]
+    },
+    {
+      "year": 1868,
+      "month": 5,
+      "day": 16,
+      "label": "16 May 1868",
+      "text": "The Illustrated Police News prints Elliotson's dosage: a teaspoon in water every four hours for three days, then three times daily until the bottle is empty.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "John Elliotson"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob Frye and Charles Darwin sabotage a syrup distillery in Southwark with toxic gas, and the explosion cripples mass production.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Southwark",
+      "refs": [
+        "Jacob Frye",
+        "Charles Darwin"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob assassinates Elliotson at Lambeth Asylum and ends the syrup's production.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Lambeth Asylum",
+      "refs": [
+        "Jacob Frye",
+        "John Elliotson"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Crawford Starrick",
+      "kind": "created-by",
+      "label": "Crawford Starrick",
+      "note": "The Grand Master of the British Templars formulated it."
+    },
+    {
+      "to": "Starrick Brewing Company",
+      "kind": "created-by",
+      "label": "Starrick Brewing Company",
+      "note": "The company made and marketed it."
+    },
+    {
+      "to": "John Elliotson",
+      "kind": "created-by",
+      "label": "Doctor John Elliotson",
+      "note": "It was made in 1868 on his order, and he prescribed its dosage."
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "enemy-of",
+      "label": "Jacob Frye",
+      "note": "He investigated its source and wrecked its distillery."
+    },
+    {
+      "to": "Charles Darwin",
+      "kind": "ally-of",
+      "label": "Charles Darwin",
+      "note": "He helped Jacob sabotage the distillery in Southwark."
+    },
+    {
+      "to": "British Brotherhood of Assassins",
+      "kind": "enemy-of",
+      "label": "British Assassins",
+      "note": "Their intervention stopped its spread."
+    },
+    {
+      "to": "London",
+      "kind": "occurred-at",
+      "label": "London",
+      "note": "It was sold to the poor of the city."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "major",
+      "note": "Starrick's syrup drugs London's poor, and Jacob Frye sets out to destroy it."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Starrick's Soothing Syrup",
+      "url": "https://assassinscreed.fandom.com/wiki/Starrick's_Soothing_Syrup",
+      "site": "acwiki"
+    }
+  ]
+}

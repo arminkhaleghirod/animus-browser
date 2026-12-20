@@ -1,0 +1,30 @@
+{
+  "assignment": "wave1b",
+  "batch": 22,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "al-mualim",
+      "title": "Al Mualim",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/al/al-mualim.wiki",
+      "source_chars": 36813,
+      "wikipedia": null,
+      "output": "data/entities/character/al-mualim.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "antagonist",
+          "note": "Assassin Master who betrays both sides to keep the Piece of Eden"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "major",
+          "note": "Altaïr's mentor whose pyre and fall drive the memories"
+        }
+      ]
+    }
+  ]
+}

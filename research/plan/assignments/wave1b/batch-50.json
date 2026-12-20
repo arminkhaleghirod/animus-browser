@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 50,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "shrouds-of-eden",
+      "title": "Shrouds of Eden",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sh/shrouds-of-eden.wiki",
+      "source_chars": 14786,
+      "wikipedia": null,
+      "output": "data/entities/artifact/shrouds-of-eden.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Regenerative relic the whole plot pursues"
+        }
+      ]
+    },
+    {
+      "id": "yggdrasil",
+      "title": "Yggdrasil",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/yg/yggdrasil.wiki",
+      "source_chars": 13409,
+      "wikipedia": null,
+      "output": "data/entities/artifact/yggdrasil.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Isu supercomputer in Norway whose anomalies threaten the Earth."
+        }
+      ]
+    },
+    {
+      "id": "masyaf-key",
+      "title": "Masyaf Key",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/masyaf-key.wiki",
+      "source_chars": 10491,
+      "wikipedia": null,
+      "output": "data/entities/artifact/masyaf-key.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Five keys that unlock the Masyaf library"
+        }
+      ]
+    },
+    {
+      "id": "sword-of-eden-1",
+      "title": "Sword of Eden 1",
+      "type": "artifact",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sw/sword-of-eden-1.wiki",
+      "source_chars": 8336,
+      "wikipedia": null,
+      "output": "data/entities/artifact/sword-of-eden-1.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Piece of Eden hidden in 1307, wielded by Germain, and it kills Élise."
+        }
+      ]
+    }
+  ]
+}

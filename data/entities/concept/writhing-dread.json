@@ -1,0 +1,170 @@
+{
+  "id": "writhing-dread",
+  "type": "concept",
+  "wiki_title": "Writhing Dread",
+  "name": "Writhing Dread",
+  "tagline": "Gorgon-type hybrid beast the Isu made to guard the Prize of the Medusa",
+  "summary": "The Writhing Dread was a gorgon, a hybrid beast created by the Isu Aita and Juno for the Olympos Project. A human who touched the Prize of the Medusa, one of the four Atlantis artifacts, was transmuted into the creature, and its lair was the Petrified Temple on Lesbos. The best-known incarnation is the Medusa of Greek myth.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Made to guard an artifact",
+      "body": "[[Aita]] and [[Juno]], two of the [[Isu]] who saw themselves as humanity's gods, created the Writhing Dread in [[Atlantis]] as part of the [[Olympos Project]]. The project's creatures were meant to frighten humans if they ever rose against their makers in the [[Human-Isu War|revolt]].\n\nAny human who touched the [[Prize of the Medusa]], one of the four [[Atlantis artifact]]s, was transmuted into the beast, and the artifact hid itself in the creature's body. A Sword of Eden, the [[Harpe of Perseus (Odyssey)|Harpe of Perseus]], was given to the beast to defend itself. The creature was then moved to the [[Petrified Temple]], an Isu vault on one of the islands that later became [[Lesbos]], [[Greece]], and over the millennia its successive incarnations lived there. When one was slain, the artifact seized the next human to touch it and made that person the new beast.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "The Fate of Atlantis: Judgment of Atlantis"
+      ]
+    },
+    {
+      "heading": "Medusa and Perseus",
+      "body": "The most famous incarnation was [[Medusa]] of Greek mythology. In the legend [[Perseus]] killed her with [[Perseus' Sword of Eden|a Sword of Eden]]. Her encounter with him survived as a myth into the modern day.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "heading": "The last incarnation",
+      "body": "By the time of the [[Peloponnesian War]] the latest victim of the transformation lived deep in the Petrified Valley on Lesbos. At some point mercenaries hired by the [[Cult of Kosmos]] crossed the valley and were ambushed. The creature petrified every member of the party but one. [[Zetes the Retired|Zetes]] survived by keeping his distance with the reach of his [[Gorgon Slayer|spear]], out of her petrifying gaze. ||[[Ligeia]], a [[Daughters of Artemis|Daughter of Artemis]], arrived and killed the creature, then touched the artifact and became the new Writhing Dread.||\n\nIn 422 BCE, at the height of the war, the Spartan *misthios* [[Kassandra]] and Ligeia's lover [[Bryce]] entered the temple with the [[Gorgon Disk]], obtained from the Daughters of Artemis, while searching for Ligeia. ||They found her transformed. Kassandra had to kill her after she petrified and destroyed Bryce.|| ||Kassandra then took the artifact in order to seal off Atlantis.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "heading": "Body and powers",
+      "body": "The transformed person's hair turns into a mass of snakes, and the artifact hides among them. The body also grows well past human size. Its eyes project a beam that slowly turns targets to stone, and the petrified victims can still be commanded from a distance and fight for the creature. ||@Assassin's Creed: Odyssey: With the sword, the incarnation that had been [[Ligeia]] could shield herself with a barrier and teleport, and she fired energy blasts.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -422,
+      "label": "422 BCE",
+      "text": "Kassandra and Bryce enter the Petrified Temple with the Gorgon Disk. Kassandra kills the Writhing Dread, who is Ligeia, after Bryce is petrified and destroyed, and takes the Prize of the Medusa to seal off Atlantis.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Lesbos",
+      "refs": [
+        "Kassandra",
+        "Bryce",
+        "Ligeia",
+        "Gorgon Disk",
+        "Petrified Temple",
+        "Prize of the Medusa"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Aita",
+      "kind": "created-by",
+      "label": "creator",
+      "note": "He made it with Juno as part of the Olympos Project."
+    },
+    {
+      "to": "Juno",
+      "kind": "created-by",
+      "label": "creator"
+    },
+    {
+      "to": "Olympos Project",
+      "kind": "part-of",
+      "label": "project that made it"
+    },
+    {
+      "to": "Prize of the Medusa",
+      "kind": "owner-of",
+      "label": "guarded artifact",
+      "note": "The artifact hides in the creature's hair and transforms whoever touches it next."
+    },
+    {
+      "to": "Harpe of Perseus (Odyssey)",
+      "kind": "wielded",
+      "label": "Sword of Eden",
+      "note": "It was given to the beast to protect itself."
+    },
+    {
+      "to": "Petrified Temple",
+      "kind": "based-in",
+      "label": "lair",
+      "note": "An Isu vault on an island of what later became Lesbos."
+    },
+    {
+      "to": "Perseus",
+      "kind": "killed-by",
+      "label": "slayer of the Medusa incarnation",
+      "note": "In the legend he killed Medusa with a Sword of Eden."
+    },
+    {
+      "to": "Ligeia",
+      "kind": "killed-by",
+      "label": "slayer of the previous incarnation",
+      "note": "She dealt the final blow and then became the new beast.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "killed-by",
+      "label": "slayer of the last incarnation",
+      "note": "She killed Ligeia as the Writhing Dread in 422 BCE.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Bryce",
+      "kind": "killed",
+      "label": "victim",
+      "note": "He was petrified and destroyed in the temple.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Zetes the Retired",
+      "kind": "enemy-of",
+      "label": "survivor of the ambush",
+      "note": "He survived by keeping out of her gaze with his spear."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Boss in the Petrified Temple on Lesbos."
+    },
+    {
+      "media": "The Fate of Atlantis: Judgment of Atlantis",
+      "role": "minor",
+      "note": "Appears in a simulation only."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "Glyph 5 gives the Medusa legend and Perseus's Sword of Eden."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Asked on Twitter whether Medusa had been a person taken over by the Writhing Dread artifact, Mel MacCoubrey replied that a person who touches the artifact has their image manifest as the guardian that matches the artifact they hold.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Writhing Dread",
+      "url": "https://assassinscreed.fandom.com/wiki/Writhing_Dread",
+      "site": "acwiki"
+    }
+  ]
+}

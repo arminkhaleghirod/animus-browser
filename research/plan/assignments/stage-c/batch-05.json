@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 5,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "aletheia",
+      "title": "Aletheia",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/al/aletheia.wiki",
+      "source_chars": 24396,
+      "wikipedia": null,
+      "output": "data/entities/character/aletheia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "supporting",
+          "note": "Isu consciousness within the Staff of Hermes, tied to Layla's arc."
+        }
+      ]
+    },
+    {
+      "id": "bartolomeo-d-alviano",
+      "title": "Bartolomeo d'Alviano",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ba/bartolomeo-d-alviano.wiki",
+      "source_chars": 22327,
+      "wikipedia": null,
+      "output": "data/entities/character/bartolomeo-d-alviano.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Mercenary guild leader who joins Ezio's campaign in Rome."
+        }
+      ]
+    },
+    {
+      "id": "victoria-bibeau",
+      "title": "Victoria Bibeau",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/vi/victoria-bibeau.wiki",
+      "source_chars": 21001,
+      "wikipedia": null,
+      "output": "data/entities/character/victoria-bibeau.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Present-day Assassin cell member in London"
+        }
+      ]
+    }
+  ]
+}

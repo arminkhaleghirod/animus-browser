@@ -1,0 +1,620 @@
+{
+  "id": "assassin-s-creed",
+  "type": "media",
+  "wiki_title": "Assassin's Creed",
+  "name": "Assassin's Creed",
+  "aliases": [
+    "AC1",
+    "Assassin's Creed: Director's Cut Edition"
+  ],
+  "tagline": "The 2007 open-world stealth game that started the series, set in the Third Crusade and in 2012",
+  "summary": "Assassin's Creed is a 2007 action-adventure game from Ubisoft Montreal and the first game in the series. A kidnapped bartender, Desmond Miles, is made to relive the genetic memories of his ancestor Altaïr Ibn-La'Ahad, an Assassin in the Holy Land of 1191, while the company holding him searches those memories for something it wants.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": 1191,
+    "end": 2012,
+    "label": "Third Crusade, with a 2012 frame"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2007,
+      "month": 11,
+      "day": 13,
+      "label": "13 November 2007 (North America, PlayStation 3 and Xbox 360)"
+    },
+    "developer": "Ubisoft Montreal",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "PlayStation 3",
+      "Xbox 360",
+      "Microsoft Windows"
+    ],
+    "setting": {
+      "start": 1191,
+      "end": 2012,
+      "places": [
+        "Masyaf",
+        "Jerusalem",
+        "Acre",
+        "Damascus",
+        "Solomon's Temple",
+        "Rome"
+      ]
+    },
+    "protagonists": [
+      "Altaïr Ibn-La'Ahad",
+      "Desmond Miles"
+    ],
+    "antagonists": [
+      "Robert de Sablé",
+      "Warren Vidic"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "brief",
+      "playable": true,
+      "lead": "Desmond Miles",
+      "note": "Desmond is held in an Abstergo laboratory and is playable only between memories."
+    },
+    "play": {
+      "style": "stealth-action",
+      "structure": "open world",
+      "standalone": "The first game ends on an open question about Desmond, and Assassin's Creed II picks up a few hours later, so play this one first. The spin-offs Altaïr's Chronicles and Bloodlines add to Altaïr's story but are not needed.",
+      "known_for": [
+        "social stealth in crowded medieval cities",
+        "free-running up buildings",
+        "leaps of faith into hay",
+        "the Animus and its glitches",
+        "assassination investigations in Jerusalem, Acre and Damascus"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 3",
+          "score": "81/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Xbox 360",
+          "score": "81/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PC",
+          "score": "79/100"
+        },
+        {
+          "source": "Famitsu",
+          "platform": "Xbox 360",
+          "score": "36/40"
+        },
+        {
+          "source": "Famitsu",
+          "platform": "PlayStation 3",
+          "score": "37/40"
+        },
+        {
+          "source": "Game Informer",
+          "score": "9.5/10"
+        },
+        {
+          "source": "GameSpot",
+          "score": "9/10"
+        },
+        {
+          "source": "IGN",
+          "score": "7.5/10"
+        },
+        {
+          "source": "Eurogamer",
+          "score": "7/10"
+        },
+        {
+          "source": "1UP",
+          "score": "B-"
+        },
+        {
+          "source": "GamesRadar",
+          "score": "5/5"
+        },
+        {
+          "source": "PlayStation: The Official Magazine",
+          "score": "5/5"
+        }
+      ],
+      "sales": "Ubisoft said sales greatly outstripped its expectations. It entered the UK chart at number one, and Ubisoft reported 8 million copies sold by 16 April 2009.",
+      "awards": [
+        "E3 2006: Game Critics Awards Best Action/Adventure Game (won)",
+        "E3 2006: IGN Best Action Game, PS3 Game of the Show, Best PS3 Action Game and Best PS3 Graphics (won)",
+        "11th Annual Interactive Achievement Awards: Outstanding Achievement in Animation (won), with further nominations including Adventure Game of the Year",
+        "5th British Academy Games Awards: nominated for Best Original Score, Technical Achievement, Artistic Achievement and Best Story and Character",
+        "GameSpot editor's choice; number 143 on Game Informer's list of the top 200 games"
+      ],
+      "critics": "Reviewers praised the story, the presentation, the art and the climbing, and IGN admired how closely Jerusalem, Acre and Damascus follow their real counterparts. Their main complaints were repetitive investigation missions, weak enemy AI and one-button combat. IGN gave 7.5 out of 10 and called the story bad, while Game Informer gave 9.5.",
+      "players": "The PC version was widely pirated before and after its release. Ubisoft said more than 700,000 copies were downloaded illegally against 40,000 sold in the United States in July 2008.",
+      "standing": "Metacritic lists generally favorable reviews, and the game started a series that continued with Assassin's Creed II in 2009."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "The Animus, genetic memory, the Bleeding Effect and the war between Assassins and Templars, with Abstergo Industries as a modern front for the Templars."
+      },
+      {
+        "kind": "introduced",
+        "text": "||The Pieces of Eden, shown here as an Apple that creates illusions, and the map of other Pieces that Altaïr unlocks.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "||The cryptic messages painted in Desmond's room, which name 21 December 2012, the date Abstergo plans to launch a satellite.||"
+      },
+      {
+        "kind": "departure",
+        "text": "The science-fiction frame was not in the 2006 E3 trailer. Ubisoft's marketing doubted that players would accept the Animus in a game they expected to be medieval, so the first trailer showed only medieval scenes."
+      },
+      {
+        "kind": "contradiction",
+        "text": "The game's mobile adaptation names Al Mualim \"Sinan, Master of the Assassins\" and makes Masyaf a Templar base, which this game never does. The character is loosely based on the historical Rashid ad-Din Sinan.",
+        "certainty": "disputed"
+      },
+      {
+        "kind": "canon-status",
+        "text": "The iPhone and iPod Touch port of Altaïr's Chronicles from April 2009 is non-canon.",
+        "certainty": "non-canon"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Altaïr's memories and the Hunt for the Nine",
+      "body": "In 2012 the bartender [[Desmond Miles]] is kidnapped by [[Abstergo Industries]] and put into the [[Animus]], a machine that reads the genetic memories of a person's ancestors. [[Warren Vidic]] and [[Lucy Stillman]] run the sessions. The ancestor they want is [[Altaïr Ibn-La'Ahad]], an Assassin of the [[Third Crusade]], and the last of his memories holds what Abstergo is after.\n\nIn 1191 Altaïr, [[Malik Al-Sayf]] and Malik's brother [[Kadar Al-Sayf]] go to [[Solomon's Temple]] for a [[Piece of Eden]], and [[Robert de Sablé]], Grand Master of the Templars, gets there first. Altaïr's arrogance makes him break all three tenets of the Creed. ||Kadar is killed, Malik's left arm is crippled and later amputated, and Altaïr escapes empty-handed.|| After the Assassins beat off a Templar counterattack in the [[Defense of Masyaf]], their leader [[Al Mualim]] demotes Altaïr to novice and sends him to kill nine men in [[Jerusalem]], [[Acre]] and [[Damascus]], the [[Hunt for the Nine]].\n\n||All nine prove to be Templars, and Robert's last plan is to unite Christian and Muslim armies against the Assassins. His decoy, the Templar [[Maria Thorpe]], is spared. Altaïr kills Robert before King [[Richard I of England]] but cannot persuade Richard that peace would suit both sides. The dying Robert says Al Mualim helped the Templars find the Piece and then betrayed them and the Assassins to keep it.||\n\n||In the [[Retaking of Masyaf]] Altaïr finds the town enthralled by the Apple. Al Mualim says the Piece makes illusions, that miracles such as the parting of the Red Sea were illusions, and that he will use it to remove free will and end all conflict. Altaïr sees through the illusions and kills him. The Apple then shows a hologram of the Earth with the other Pieces of Eden marked.||",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "heading": "Desmond in the Abstergo laboratory",
+      "body": "Desmond is confined to a small laboratory between sessions, and the [[Bleeding Effect]] begins to carry Altaïr's abilities into his own life.\n\n||Lucy tells him that Abstergo is the modern face of the Templars and that the Assassins tried to rescue him and failed. She signals that she is an undercover Assassin by folding her ring finger into her palm. When the last memory gives Abstergo the locations of the Pieces of Eden, [[Alan Rikkin]] orders Desmond killed, and Lucy argues that his memories may still be needed.||\n\n||Through [[Eagle Vision]] he finds messages painted in his room and the laboratory about ends of the world, naming 21 December 2012, the date Abstergo plans to launch a satellite. The game ends on the question of who painted them, and the answer is [[Clay Kaczmarek]].||",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "heading": "Altaïr in other releases",
+      "body": "Altaïr's story continues outside the first game. *Assassin's Creed: Altaïr's Chronicles*, a prequel by [[Gameloft]], reached the Nintendo DS on 5 February 2008, and its iPhone port of April 2009 is non-canon. *Assassin's Creed: Bloodlines* appeared on the PSP in 2009 and begins a month after the first game. Neither has a modern-day frame.\n\nIn *Assassin's Creed: Revelations*, in November 2011, [[Ezio Auditore da Firenze]] finds the five Masyaf Keys to Altaïr's library under Masyaf. The keys show memories of Altaïr from before and after the first game, and the player controls him again. *Assassin's Creed III* has almost nothing about him, but his outfit unlocks through full synchronization.",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles",
+        "Assassin's Creed: Bloodlines",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "heading": "Development",
+      "body": "[[Patrice Désilets]] started work in January 2004 on the next Prince of Persia game after *Prince of Persia: The Sands of Time*. A university book on secret societies turned him to the Order of Assassins, and the working title became *Prince of Persia: Assassin*. [[Jade Raymond]] joined as producer in late 2004. Into 2006 the plan kept the Prince as an AI-controlled character guarded by the player's Assassin, until Ubisoft's marketing team proposed the title *Assassin's Creed* near the Game Developers Conference and the Prince was dropped.\n\nThe Animus came from Désilets's idea that DNA could store memories, which would also explain time jumps and the interface. Philippe Morin suggested the Apple of Eden. A multiplayer mode was cut, and the collectible side quests were added in the last five days before the master disc was due, after Ubisoft's chief executive said his son found the game boring.\n\nThe game cost 15 to 20 million dollars, with a marketing budget of 10 million. [[Jesper Kyd]] composed the score, [[Corey May]] wrote the script, [[Kristen Bell]] voiced Lucy, [[Nolan North]] voiced Desmond and [[Philip Shahbaz]] voiced Altaïr.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "heading": "Release and the PC leak",
+      "body": "The game reached the PlayStation 3 and Xbox 360 on 13 November 2007 in North America, 16 November in Europe and 21 November in Australia and New Zealand. The Windows version, the Director's Cut Edition, followed on 8 April 2008 in North America with four PC-only investigation types.\n\nA pirated copy circulated from late February 2008, and Ubisoft sued the disc manufacturer Optical Experts Manufacturing over the leak in July 2008. The game was bundled in the PAL-only *Assassin's Creed: Anthology* on 29 November 2012 and the *Heritage Collection* on 8 November 2013. *Assassin's Creed II* followed on 17 November 2009.",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Anthology",
+        "Assassin's Creed: Heritage Collection",
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "heading": "Reception",
+      "body": "The console versions scored 81 on Metacritic and the PC version 79. *Famitsu* gave 36 and 37 out of 40, and Game Informer and GamesRadar scored it highest. IGN, 1UP and Eurogamer scored it lower, citing repetition, weak AI and an underused premise.\n\nIt won several awards at E3 2006 and the animation award at the 11th Interactive Achievement Awards. Ubisoft reported 8 million copies sold by April 2009.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Altaïr, Malik and Kadar Al-Sayf try to take a Piece of Eden from Solomon's Temple. Robert de Sablé gets there first, and the mission fails.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Solomon's Temple",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Malik Al-Sayf",
+        "Kadar Al-Sayf",
+        "Robert de Sablé"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Altaïr is demoted and sent to kill nine men in Jerusalem, Acre and Damascus, ending with Robert de Sablé before King Richard I.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Al Mualim",
+        "Hunt for the Nine",
+        "Richard I of England"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Altaïr retakes Masyaf and kills Al Mualim, who had kept the Apple for himself.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Al Mualim",
+        "Retaking of Masyaf"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2003,
+      "label": "Late 2003",
+      "text": "Patrice Désilets finishes Prince of Persia: The Sands of Time and is told to start the next Prince of Persia game.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Patrice Désilets"
+      ]
+    },
+    {
+      "year": 2004,
+      "month": 1,
+      "label": "January 2004",
+      "text": "Development begins as a PlayStation 2 Prince of Persia game.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 2004,
+      "month": 9,
+      "label": "September 2004",
+      "text": "With more information about the next-generation consoles, the team considers an open world.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 2004,
+      "label": "Late 2004",
+      "text": "Jade Raymond joins as producer.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Jade Raymond"
+      ]
+    },
+    {
+      "year": 2005,
+      "month": 9,
+      "label": "Mid-September 2005",
+      "text": "A trailer for \"Project Assassins\" is shown at the Tokyo Game Show.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 2006,
+      "label": "Near the Game Developers Conference 2006",
+      "text": "Ubisoft's marketing team proposes the title Assassin's Creed, and the AI-controlled prince is dropped.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 2006,
+      "label": "E3 2006",
+      "text": "An updated trailer is shown under the name Assassin's Creed, and the game wins several awards at the show.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 2006,
+      "month": 9,
+      "day": 28,
+      "label": "28 September 2006",
+      "text": "Jade Raymond tells IGN that Altaïr is a medieval hitman with a mysterious past and a time traveller he is definitely not.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Jade Raymond"
+      ]
+    },
+    {
+      "year": 2006,
+      "month": 12,
+      "day": 13,
+      "label": "13 December 2006",
+      "text": "Kristen Bell gives IGN the first concrete plot detail: genetic memory and a company looking for the descendants of an assassin.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Kristen Bell"
+      ]
+    },
+    {
+      "year": 2007,
+      "month": 7,
+      "day": 10,
+      "label": "10 July 2007",
+      "text": "A Jerusalem demo is shown at Microsoft's E3 2007 press conference, with Altaïr heard speaking for the first time.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem"
+    },
+    {
+      "year": 2007,
+      "month": 11,
+      "day": 13,
+      "label": "13 November 2007",
+      "text": "The game is released on PlayStation 3 and Xbox 360 in North America, followed by Europe on 16 November and Australia and New Zealand on 21 November.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 2008,
+      "month": 2,
+      "day": 5,
+      "label": "5 February 2008",
+      "text": "Assassin's Creed: Altaïr's Chronicles, a prequel by Gameloft, is released for the Nintendo DS.",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles"
+      ],
+      "refs": [
+        "Gameloft"
+      ]
+    },
+    {
+      "year": 2008,
+      "month": 2,
+      "label": "Late February 2008",
+      "text": "A pirated copy of the PC game appears. Ubisoft had put a bug into the pre-release build to crash it unpredictably, and players bypassed it.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 2008,
+      "month": 4,
+      "day": 8,
+      "label": "8 April 2008",
+      "text": "The Director's Cut Edition is released for Windows in North America, with Australia following on 10 April and Europe on 11 April.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 2008,
+      "month": 7,
+      "label": "July 2008",
+      "text": "Ubisoft sues the disc manufacturer Optical Experts Manufacturing over the leak. Only 40,000 PC copies sell in the United States this month, against more than 700,000 illegal downloads according to Ubisoft.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 4,
+      "day": 16,
+      "label": "16 April 2009",
+      "text": "Ubisoft says the game has sold 8 million copies.",
+      "media": [
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 4,
+      "day": 23,
+      "label": "23 April 2009",
+      "text": "A port of Altaïr's Chronicles is released for the iPhone and iPod Touch, and the iPhone version is non-canon.",
+      "media": [
+        "Assassin's Creed: Altaïr's Chronicles"
+      ],
+      "certainty": "non-canon"
+    },
+    {
+      "year": 2009,
+      "label": "2009",
+      "text": "Assassin's Creed: Bloodlines is released for the PSP and continues Altaïr's story a month after the first game.",
+      "media": [
+        "Assassin's Creed: Bloodlines"
+      ]
+    },
+    {
+      "year": 2009,
+      "month": 11,
+      "day": 17,
+      "label": "17 November 2009",
+      "text": "Assassin's Creed II is released in North America and continues the story.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 2011,
+      "month": 11,
+      "label": "November 2011",
+      "text": "Revelations shows Ezio memories of Altaïr from before and after the first game, and the player controls Altaïr again.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Abstergo kidnaps Desmond Miles and puts him in the Animus in Rome.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Desmond Miles",
+        "Abstergo Industries"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "label": "October 2012",
+      "text": "Assassin's Creed III is released and unlocks Altaïr's outfit for finishing each main mission with full synchronization.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 11,
+      "day": 29,
+      "label": "29 November 2012",
+      "text": "The PAL-only Assassin's Creed: Anthology is released, bundling the first five main games.",
+      "media": [
+        "Assassin's Creed: Anthology"
+      ]
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "day": 8,
+      "label": "8 November 2013",
+      "text": "The PAL-only Heritage Collection is released, with the same games as the Anthology but no downloadable content.",
+      "media": [
+        "Assassin's Creed: Heritage Collection"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed II",
+      "kind": "predecessor-of",
+      "label": "direct sequel",
+      "note": "Released on 17 November 2009, it continues Desmond's story with a new ancestor, Ezio."
+    },
+    {
+      "to": "Assassin's Creed: Altaïr's Chronicles",
+      "kind": "related-to",
+      "label": "prequel for Nintendo DS",
+      "note": "Gameloft's handheld prequel about Altaïr, released on 5 February 2008."
+    },
+    {
+      "to": "Assassin's Creed: Bloodlines",
+      "kind": "related-to",
+      "label": "PSP continuation",
+      "note": "Continues Altaïr's story a month after the first game."
+    },
+    {
+      "to": "Assassin's Creed: Revelations",
+      "kind": "related-to",
+      "label": "returns to Altaïr",
+      "note": "Ezio finds the Masyaf Keys and sees Altaïr's memories from before and after this game."
+    },
+    {
+      "to": "Assassin's Creed III",
+      "kind": "related-to",
+      "label": "unlockable Altaïr outfit",
+      "note": "Has almost nothing about Altaïr, but his outfit unlocks through full synchronization."
+    },
+    {
+      "to": "Assassin's Creed: Anthology",
+      "kind": "part-of",
+      "label": "PAL box set",
+      "note": "Bundled in 2012 with the next four main games."
+    },
+    {
+      "to": "Assassin's Creed: Heritage Collection",
+      "kind": "part-of",
+      "label": "PAL box set",
+      "note": "Bundled in 2013 without downloadable content."
+    },
+    {
+      "to": "Patrice Désilets",
+      "kind": "created-by",
+      "label": "creative director"
+    },
+    {
+      "to": "Jade Raymond",
+      "kind": "created-by",
+      "label": "producer"
+    },
+    {
+      "to": "Jesper Kyd",
+      "kind": "created-by",
+      "label": "composer"
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "The Animus idea came from Patrice Désilets seeing a programme on DNA and human history. He thought DNA could store memories, which would also explain time jumps and the on-screen interface.",
+      "kind": "development"
+    },
+    {
+      "text": "Philippe Morin suggested the Apple of Eden. The team first found it funny that everyone would fight over an apple, then found medieval paintings of rulers holding spheres that stand for power and control.",
+      "kind": "development"
+    },
+    {
+      "text": "Altaïr's design borrowed elements from Storm Shadow of G.I. Joe, and his white robe with a red belt came from Alamut and other historical works.",
+      "kind": "development"
+    },
+    {
+      "text": "The game had no side quests until about five days before it was due for mass production. Ubisoft's chief executive said his son found it boring, and the team added the collectibles in those days.",
+      "kind": "development"
+    },
+    {
+      "text": "A multiplayer mode existed early in development and was cut.",
+      "kind": "development"
+    },
+    {
+      "text": "The art director Raphael Lacoste named the Orientalist paintings of David Roberts, in particular his lithographs of the Holy Land and Syria, as a main inspiration for the original look.",
+      "kind": "development"
+    },
+    {
+      "text": "Each of the nine targets is based on a real figure of the Third Crusade, and Majd Addin is based on Baha ad-Din ibn Shaddad. Al Mualim is loosely based on Rashid ad-Din Sinan, the leader of the Syrian Hashshashin in 1191.",
+      "kind": "history"
+    },
+    {
+      "text": "The Assassin's Creed Wiki infobox gives 14 November 2007 as the North American release date, while its release section and Wikipedia give 13 November.",
+      "kind": "continuity",
+      "certainty": "disputed"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed (video game) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_(video_game)",
+      "site": "wikipedia"
+    }
+  ]
+}

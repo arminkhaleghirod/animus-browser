@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 133,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "notre-dame",
+      "title": "Notre-Dame",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/no/notre-dame.wiki",
+      "source_chars": 11995,
+      "wikipedia": null,
+      "output": "data/entities/location/notre-dame.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Site of Sivert's assassination and the Assassins' church confrontation."
+        }
+      ]
+    },
+    {
+      "id": "derinkuyu",
+      "title": "Derinkuyu",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/de/derinkuyu.wiki",
+      "source_chars": 11737,
+      "wikipedia": null,
+      "output": "data/entities/location/derinkuyu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Underground Cappadocian city where the story's Ottoman plot unfolds"
+        }
+      ]
+    },
+    {
+      "id": "seismic-temple",
+      "title": "Seismic Temple",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/se/seismic-temple.wiki",
+      "source_chars": 11027,
+      "wikipedia": null,
+      "output": "data/entities/location/seismic-temple.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Underground Lisbon temple where the earthquake is triggered."
+        }
+      ]
+    },
+    {
+      "id": "sparta",
+      "title": "Sparta",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sp/sparta.wiki",
+      "source_chars": 10726,
+      "wikipedia": null,
+      "output": "data/entities/location/sparta.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Kassandra's birthplace and the Spartan seat of power"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+/* Sources and settings: a form, then plain statements. */
+
+.settings {
+  max-width: 40rem;
+  border-top: 1px solid var(--rule);
+}
+
+.setting {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--s5);
+  padding: var(--s4) 0;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.setting__what {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  max-width: 22rem;
+}
+
+.setting__name {
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  font-weight: 650;
+}
+
+.setting__control {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--s2);
+  min-width: 9rem;
+  text-align: right;
+}
+
+.setting__value {
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+}
+
+.setting__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  align-items: flex-end;
+}
+
+.setting__list li {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+}
+
+.setting__list .btn--cell {
+  margin-top: 0;
+}
+
+.about-p {
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  max-width: var(--measure);
+}
+
+/* The five grades: a stamp and what it means */
+.grades {
+  margin-top: var(--s4);
+  max-width: var(--measure);
+  border-top: 1px solid var(--rule);
+}
+
+.grades li {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: var(--s4);
+  padding: var(--s3) 0;
+  border-bottom: 1px solid var(--rule-soft);
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.grades .stamp {
+  justify-self: start;
+}
+
+/* The archive's numbers: ruled lines of name and value */
+.numbers {
+  max-width: 28rem;
+  border-top: 1px solid var(--rule);
+}
+
+.numbers > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s4);
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.numbers dt {
+  font-size: var(--text-ui);
+  color: var(--ink-2);
+}
+
+.numbers dd {
+  margin: 0;
+  font-family: var(--font-machine);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+}

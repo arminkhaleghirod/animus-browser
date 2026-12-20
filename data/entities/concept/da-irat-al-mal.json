@@ -1,0 +1,101 @@
+{
+  "id": "da-irat-al-mal",
+  "type": "concept",
+  "wiki_title": "Da'irat Al-mal",
+  "name": "Da'irat Al-mal",
+  "aliases": [
+    "Grand Auction"
+  ],
+  "tagline": "Baghdad's invitation-only annual auction of rare and precious objects",
+  "summary": "The Da'irat Al-mal was a yearly auction held at the Grand Bazaar in Baghdad, where rare objects were sold to invited bidders. Its name is Arabic for \"money circle\". Merchants and businesspeople came to it from across Eurasia.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "860s Baghdad"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The auction",
+      "body": "The Da'irat Al-mal, also called the Grand Auction, took place every year at the [[The Bazaar|Grand Bazaar]] in [[Baghdad]]. Rare and precious objects were put up for sale, and only invited guests could bid. Since its inauguration it had drawn [[merchant]]s and businesspeople from all over Eurasia. The name is Arabic and means \"money circle\".",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "heading": "The auction of the 860s",
+      "body": "In one auction in the 860s the Hidden One [[Basim Ibn Ishaq]] set out to get inside. His target was a member of the [[Order of the Ancients]] known as the Treasurer, who wanted a Chinese hairpin for a collection. His friend [[Kong]], a [[tea]] merchant, obtained an invitation for him. Basim bid at the sale and won the hairpin.\n\n||He then arranged a meeting with the Treasurer, whom he had identified as the Chinese merchant [[Ning]], and assassinated her.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Basim Ibn Ishaq gets an invitation to the Da'irat Al-mal through Kong, and wins the Chinese hairpin at the auction.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Kong",
+        "Order of the Ancients"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "After the auction Basim meets the Treasurer, whom he has identified as the merchant Ning, and kills her.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Ning"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage"
+    }
+  ],
+  "relations": [
+    {
+      "to": "The Bazaar",
+      "kind": "occurred-at",
+      "label": "Grand Bazaar",
+      "note": "The auction was held there every year."
+    },
+    {
+      "to": "Baghdad",
+      "kind": "occurred-at",
+      "label": "city of the auction"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "major",
+      "note": "Basim infiltrates the auction in the 860s."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Da'irat Al-mal (دائرة المال) means \"money circle\" in Arabic.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Da'irat Al-mal",
+      "url": "https://assassinscreed.fandom.com/wiki/Da'irat_Al-mal",
+      "site": "acwiki"
+    }
+  ]
+}

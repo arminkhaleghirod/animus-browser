@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 97,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-brotherhood-of-venice",
+      "title": "Assassin's Creed: Brotherhood of Venice",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-brotherhood-of-venice.wiki",
+      "source_chars": 46079,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-brotherhood-of-venice.json",
+      "appears_in": []
+    }
+  ]
+}

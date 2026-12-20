@@ -1,0 +1,442 @@
+{
+  "id": "assassin-bureau",
+  "type": "location",
+  "wiki_title": "Assassin bureau",
+  "name": "Assassin bureau",
+  "aliases": [
+    "Haven"
+  ],
+  "tagline": "Assassin command post, usually a city shop, where contracts are taken and missions overseen",
+  "summary": "An Assassin bureau was a command center in a city, often built as a working shop, where the Assassins or the Hidden Ones processed missions and sheltered their agents. The system is attested from the 1st century BCE in Egypt through the Crusades, the Renaissance and the Victorian era, and appears in Assassin's Creed and Mirage.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -47,
+    "end": 2000,
+    "label": "Ptolemaic Egypt to the 21st century"
+  },
+  "facts": {
+    "kind": "building",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "What a bureau was",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Altaïr's Chronicles",
+        "Assassin's Creed: The Fall"
+      ],
+      "body": "A bureau, also called a haven, was an Assassin base in a city where missions were processed and overseen. Most doubled as real shops selling silk, carpets or pottery, or offering tailoring, and the trade paid for the Brotherhood. In the Crusader Levant, [[Acre]], [[Damascus]], [[Jerusalem]] and [[Tyre]] each had one per district. A [[Rafiq]] or Dai ran each, directing local intelligence, approving strikes and handing the Assassin a [[feather]] to soak in the target's blood as proof.\n\nOutside, a bureau looked like an ordinary building with no windows or doors. Assassins entered through a grated roof opening that could be shut against guards. Inside were a main chamber with fountains and carpets, and behind it the leader's office."
+    },
+    {
+      "heading": "The Hidden Ones, from Memphis to Lutetia",
+      "media": [
+        "Assassin's Creed: Origins",
+        "The Hidden Ones (DLC)",
+        "Assassin's Creed: Valhalla",
+        "The Siege of Paris"
+      ],
+      "body": "The first known bureau stood in [[Memphis]], founded between 47 and 44 BCE, soon after [[Bayek]] and [[Amunet|Aya]] founded the [[Hidden Ones]]. Aya set up another in [[Rome]] by 43 BCE, and by 38 BCE [[Tahira]] had one in the [[Sinai]], which Roman soldiers burned; its Hidden Ones rebuilt in the [[Arsinoe Nome]]. A bureau in [[Alexandria]] later hosted the last synod of the Hidden Ones under Amunet.\n\nRoman Britain had six bureaus between 100 and 430 CE, and Gaul four around [[Paris|Lutetia]]. After [[Honorius]] died in 423, the *magister* [[Vitus]] ordered the Ratae bureau emptied for [[Cologne]], and the Gallic *magister* C. C. had Lutetia sealed and Gaul abandoned."
+    },
+    {
+      "heading": "Baghdad and the Viking Age",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Assassin's Creed: The Silk Road",
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Valhalla – Sword of the White Horse"
+      ],
+      "body": "In the early 860s the Hidden Ones of [[Alamut]] opened four bureaus in [[Baghdad]], in [[Harbiyah]], [[Abbasiyah]], [[Karkh]] and Sharqiyah. Each had a Rafiq, a board of contracts and a workshop for one of the Banū Mūsā brothers, who built gadgets for missions. In 870 bureaus stood in [[Constantinople]], under [[Basim Ibn Ishaq]], and in Chinon and Antioch, and a new one opened in [[Chang'an]]. In 873 Basim and [[Hytham]] founded one at [[Ravensthorpe]]. A Lunden bureau was disguised as the [[Hawk's Nest]] tavern."
+    },
+    {
+      "heading": "Renaissance to the present",
+      "media": [
+        "Assassin's Creed: Rebellion",
+        "Assassin's Creed: Brotherhood of Venice",
+        "Assassin's Creed: The Last Quest of Leonardo da Vinci",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: The Fall"
+      ],
+      "body": "The Spanish Brotherhood's one known bureau lay near [[Burgos]], led by [[Diego de Alvarado]], ||@Assassin's Creed: Rebellion: who betrayed the Brotherhood for his own gain||. In 1512 Assassins made an old Templar stronghold in [[Venice]] a bureau, and in 1519 [[Ezio Auditore da Firenze]] led others to found more across Europe, following [[Leonardo da Vinci]]'s clues. The West Indies Brotherhood had bureaus in [[Havana]], [[Kingston]], [[Nassau]] and the Cayman Islands, and ||@Assassin's Creed IV: Black Flag: [[Edward Kenway]] sold their locations to the Templars||. The Colonial Brotherhood's bureaus were also gang headquarters, and ||@Assassin's Creed: Rogue: [[Shay Cormac]] cleared them||. In Victorian [[Whitechapel]], [[Jayadeep Mir|Henry Green]] ran his as a curiosity shop. ||@Assassin's Creed: The Fall: In 2000 the Templars raided the Philadelphia bureau, a dry-cleaner's, on information from [[Daniel Cross]] and killed everyone in it, and the Assassins gave up bureaus altogether.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -47,
+      "label": "Between 47 and 44 BCE",
+      "text": "The first known bureau is founded in Memphis, not long after Bayek and Aya found the Hidden Ones.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "circa": true,
+      "place": "Memphis",
+      "refs": [
+        "Bayek",
+        "Amunet"
+      ]
+    },
+    {
+      "year": -43,
+      "label": "43 BCE",
+      "text": "Aya has established a bureau in the Pantheon district of Rome.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Amunet"
+      ]
+    },
+    {
+      "year": -38,
+      "label": "38 BCE",
+      "text": "Tahira has set up a bureau in the Sinai, with a secret exit onto the mountains. Roman soldiers later burn it, and the Hidden Ones rebuild in the Arsinoe Nome.",
+      "media": [
+        "The Hidden Ones (DLC)"
+      ],
+      "place": "Sinai",
+      "refs": [
+        "Tahira",
+        "Arsinoe Nome"
+      ]
+    },
+    {
+      "year": -30,
+      "label": "Before 30 BCE",
+      "text": "A bureau in Alexandria is the site of the last synod of the Hidden Ones, presided over by Amunet.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "circa": true,
+      "place": "Alexandria",
+      "refs": [
+        "Amunet",
+        "The Magas Codex"
+      ]
+    },
+    {
+      "year": 100,
+      "label": "100 to 430 CE",
+      "text": "The Roman Hidden Ones in Britannia keep six bureaus: Ratae, Londinium, Venta Belgarum, Eboracum, Camulodunum and the Temple of Ceres.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Leicester",
+        "London",
+        "Winchester",
+        "York",
+        "Colchester",
+        "Temple of Ceres bureau"
+      ]
+    },
+    {
+      "year": 423,
+      "label": "423 CE",
+      "text": "After Honorius dies, Vitus orders the Ratae bureau abandoned for Cologne. C. C. closes the Gallic bureaus the same year.",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "The Siege of Paris"
+      ],
+      "refs": [
+        "Honorius",
+        "Vitus",
+        "Cologne",
+        "C. C."
+      ]
+    },
+    {
+      "year": 860,
+      "label": "Early 860s",
+      "text": "The Hidden Ones of Alamut open bureaus in Baghdad to fight the Order of the Ancients.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "circa": true,
+      "place": "Baghdad",
+      "refs": [
+        "Hidden Ones of Alamut",
+        "Baghdad"
+      ]
+    },
+    {
+      "year": 870,
+      "label": "870",
+      "text": "The Snake-Eaters attack the Antioch bureau. Basim asks the Chinon, Alexandria and Rome bureaus for help, and only the first two can send members. Antioch is rebuilt, and the Frankish and Egyptian Hidden Ones eliminate the Snake-Eaters in Chang'an, where they open another bureau.",
+      "media": [
+        "Assassin's Creed: The Silk Road"
+      ],
+      "place": "Antioch",
+      "refs": [
+        "Snake-Eaters",
+        "Basim Ibn Ishaq"
+      ]
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "Basim and Hytham establish the Ravensthorpe bureau, which Hytham keeps after his wounding by Kjotve the Cruel.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Ravensthorpe",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Hytham",
+        "Kjotve the Cruel"
+      ]
+    },
+    {
+      "year": 885,
+      "label": "885",
+      "text": "Eivor visits the ruined Gallic bureaus after the Viking siege of Paris and recovers the keys to the Paris office, where she retrieves Charlemagne's sword Joyeuse from a hidden chest.",
+      "media": [
+        "The Siege of Paris"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Joyeuse"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Al Mualim tells Altaïr to visit the Assassin bureau in each city and speak to its Rafiq.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Rafiq"
+      ]
+    },
+    {
+      "year": 1490,
+      "label": "Late 15th century",
+      "text": "The Spanish Brotherhood has one known bureau, outside Burgos, led by Diego de Alvarado.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "circa": true,
+      "place": "Burgos",
+      "refs": [
+        "Diego de Alvarado"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Assassins take over an old Templar stronghold in Venice and make it a bureau.",
+      "media": [
+        "Assassin's Creed: Brotherhood of Venice"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Venice headquarters"
+      ]
+    },
+    {
+      "year": 1519,
+      "label": "1519",
+      "text": "Ezio leads a group of Assassins to found new bureaus across Europe and beyond, following clues left by Leonardo da Vinci.",
+      "media": [
+        "Assassin's Creed: The Last Quest of Leonardo da Vinci"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Leonardo da Vinci"
+      ]
+    },
+    {
+      "year": 1715,
+      "label": "1715",
+      "text": "After killing Duncan Walpole, Edward Kenway obtains a map of the four Caribbean bureaus and sells it to the Templars, then helps the bureau Masters to make amends.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag",
+      "refs": [
+        "Edward Kenway",
+        "Duncan Walpole"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob and Evie Frye reach London and help Henry Green clear the Templars from Whitechapel. They take Rexford Kaylock's train hideout as their base.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Whitechapel",
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye",
+        "Jayadeep Mir",
+        "Rexford Kaylock"
+      ]
+    },
+    {
+      "year": 1918,
+      "label": "1918",
+      "text": "Nikolai Orelov reports to the Moscow bureau after recovering a Precursor box and rescuing Anastasia Nikolaevna, then escapes it to save her from the Brotherhood's experiments.",
+      "media": [
+        "Assassin's Creed Chronicles: Russia"
+      ],
+      "place": "Moscow",
+      "refs": [
+        "Nikolai Orelov",
+        "Anastasia Nikolaevna of Russia"
+      ]
+    },
+    {
+      "year": 2000,
+      "label": "2000",
+      "text": "The Templars, using information from the Assassin turncoat Daniel Cross, raid the Philadelphia bureau and kill everyone inside. Other bureaus worldwide are raided the same way, and the Assassins abandon the system.",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "place": "Philadelphia, United States",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Fall",
+      "refs": [
+        "Daniel Cross",
+        "Great Purge"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassins",
+      "kind": "part-of",
+      "label": "Assassin Order",
+      "note": "Bureaus were the Order's command centers in cities."
+    },
+    {
+      "to": "Hidden Ones",
+      "kind": "part-of",
+      "label": "Hidden Ones",
+      "note": "The Hidden Ones ran bureaus from Ptolemaic Egypt to Viking-age England."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "main-setting",
+      "note": "City office where Altaïr must win the rafiq's consent before taking contracts."
+    },
+    {
+      "media": "Assassin's Creed: Altaïr's Chronicles",
+      "role": "setting",
+      "note": "Bureaus in Tyre front as silk and carpet shops."
+    },
+    {
+      "media": "Assassin's Creed: The Fall",
+      "role": "setting",
+      "note": "A tailor's shop is a bureau, and the Philadelphia bureau is raided in 2000."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting",
+      "note": "Bureaus in Havana, Kingston, Nassau and the Cayman Islands, each led by a Master Assassin."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting",
+      "note": "Colonial bureaus double as gang headquarters, and Shay clears them."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Henry Green's curiosity shop in Whitechapel."
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: Russia",
+      "role": "setting",
+      "note": "The Moscow bureau."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "The Memphis and Rome bureaus founded by the first Hidden Ones."
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "setting",
+      "note": "The Sinai, Arsinoe and Klysma bureaus."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned",
+      "note": "The Burgos bureau."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "setting",
+      "note": "The Venice headquarters, an old Templar stronghold."
+    },
+    {
+      "media": "Roma (expansion pack)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "Bureaus across Roman and Viking-age Britain, including Ravensthorpe."
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "setting",
+      "note": "The Gallic bureaus and the Lutetia office."
+    },
+    {
+      "media": "Assassin's Creed: The Silk Road",
+      "role": "mentioned",
+      "note": "Bureaus at Antioch, Chinon, Chang'an and Constantinople."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Sword of the White Horse",
+      "role": "setting",
+      "note": "The Hawk's Nest in Lunden."
+    },
+    {
+      "media": "Assassin's Creed: The Last Quest of Leonardo da Vinci",
+      "role": "setting",
+      "note": "Havens founded by Ezio's Assassins."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – The Hidden Codex",
+      "role": "setting",
+      "note": "The Londinium bureau."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "main-setting",
+      "note": "Hidden Ones bureaus in Baghdad, each with a contract board and a Banū Mūsā workshop."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Assassin bureau",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin_bureau",
+      "site": "acwiki"
+    }
+  ]
+}

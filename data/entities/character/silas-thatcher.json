@@ -1,0 +1,213 @@
+{
+  "id": "silas-thatcher",
+  "type": "character",
+  "wiki_title": "Silas Thatcher",
+  "name": "Silas Thatcher",
+  "aliases": [],
+  "tagline": "Corrupt British Army officer and slave trader who ran Southgate Fort in colonial Boston",
+  "summary": "Silas Thatcher was a British Army officer born in London in 1720 and posted to Boston in 1750. He extorted local merchants, handled stolen goods and sold enslaved Native people from Southgate Fort. In 1754 his path crossed that of the Templar Haytham Kenway.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1720,
+    "end": 1754,
+    "label": "Colonial Boston"
+  },
+  "facts": {
+    "born": {
+      "year": 1720,
+      "label": "1720",
+      "place": "London"
+    },
+    "died": {
+      "year": 1754,
+      "month": 7,
+      "day": 14,
+      "label": "14 July 1754",
+      "place": "Boston",
+      "cause": "gunshot to the face",
+      "killer": "Benjamin Church"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "English",
+    "occupations": [
+      "British Army officer",
+      "slave trader",
+      "commander of Southgate Fort"
+    ],
+    "affiliations": [
+      {
+        "group": "British Army",
+        "role": "officer",
+        "from": 1750,
+        "to": 1754
+      }
+    ],
+    "first_appearance": "Assassin's Creed III"
+  },
+  "sections": [
+    {
+      "heading": "A commission in the colonies",
+      "body": "Silas Thatcher was born in [[London]] in 1720 to a wealthy [[merchant]], who bought him a commission in the [[British Army]] while he was still young. In 1750 he sailed for the [[United States|Thirteen Colonies]] and was posted to the defenses on the [[Boston Neck]]. He rose to officer rank and became known for cruelty, to the point that few men wanted to serve under him. His personal assistant was a man called [[Cutter]], known for the same brutality.\n\nSilas ran several rackets from his post. He demanded protection money from local merchants, fenced stolen goods and enslaved indigenous people to sell. At some point he took command of [[Southgate Fort]], where captured Native Americans were delivered to him for his trade.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "heading": "Church and the Templars",
+      "body": "In 1754 Silas demanded protection money from the Boston surgeon [[Benjamin Church]] and was refused. His men ransacked Church's [[Church Residence|house]], and Silas took Church prisoner and had him tortured. By 10 July [[Haytham Kenway]] and [[Charles Lee]] had learned from witnesses that Silas's men held Church at the waterfront houses, and they came looking for him there. When Church would not pay even then, Silas told Cutter to continue and walked out, reportedly disgusted by the sight. Haytham and Lee killed Cutter and two guards and freed Church.\n\nHaytham's Templars next seized a convoy carrying [[Kanien'kehá:ka]] captives to Silas, freed them and entered Southgate Fort to kill him. Silas saw through the ruse, ordered the exits sealed and had his men fire on anyone trying to leave or anyone they did not recognize. The Templars overcame the garrison while Haytham faced Silas himself.\n\n||@Assassin's Creed III: Haytham defeated Silas in the fight. Church then arrived, bent on revenge, and executed him with a shot to the face on 14 July 1754.||",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Forsaken"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1720,
+      "label": "1720",
+      "text": "Silas Thatcher is born in London to a wealthy merchant.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1750,
+      "label": "1750",
+      "text": "Silas leaves for the Thirteen Colonies and is posted to the defenses on the Boston Neck.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston Neck"
+    },
+    {
+      "year": 1754,
+      "month": 7,
+      "day": 10,
+      "label": "10 July 1754",
+      "text": "After Silas's men take Benjamin Church, Haytham Kenway and Charles Lee rescue him from Silas's torturer Cutter at the waterfront houses and bring him to the Green Dragon Tavern.",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Haytham Kenway",
+        "Charles Lee",
+        "Benjamin Church",
+        "Cutter"
+      ]
+    },
+    {
+      "year": 1754,
+      "month": 7,
+      "day": 14,
+      "label": "14 July 1754",
+      "text": "||@Assassin's Creed III: Benjamin Church executes Silas Thatcher at Southgate Fort after Haytham Kenway defeats him.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Southgate Fort",
+      "refs": [
+        "Benjamin Church",
+        "Haytham Kenway"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "British Army",
+      "kind": "member-of",
+      "label": "British Army officer"
+    },
+    {
+      "to": "Cutter",
+      "kind": "commanded",
+      "label": "personal assistant",
+      "note": "Cutter tortured prisoners at his order."
+    },
+    {
+      "to": "Benjamin Church",
+      "kind": "enemy-of",
+      "label": "extortion victim",
+      "note": "Silas demanded protection money from Church and had him tortured."
+    },
+    {
+      "to": "Haytham Kenway",
+      "kind": "enemy-of",
+      "label": "Templar adversary"
+    },
+    {
+      "to": "Benjamin Church",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Southgate Fort",
+      "kind": "ruled",
+      "label": "fort he commanded"
+    },
+    {
+      "to": "London",
+      "kind": "born-in",
+      "label": "birthplace"
+    },
+    {
+      "to": "Boston",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "Target of the Templars in The Surgeon and Infiltrating Southgate."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor",
+      "note": "His men take Church; Haytham and Lee rescue Church from Cutter on 10 July 1754."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In Ubisoft's official E3 gameplay demo of the Frontier in *Assassin's Creed III*, Silas appeared as a Templar and as an assassination target of the Assassin Ratonhnhaké:ton.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Silas Thatcher",
+      "url": "https://assassinscreed.fandom.com/wiki/Silas_Thatcher",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Surgeon",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Surgeon",
+      "site": "acwiki"
+    },
+    {
+      "title": "Infiltrating Southgate",
+      "url": "https://assassinscreed.fandom.com/wiki/Infiltrating_Southgate",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Forsaken",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin%27s_Creed:_Forsaken",
+      "site": "acwiki"
+    }
+  ]
+}

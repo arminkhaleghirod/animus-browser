@@ -1,0 +1,289 @@
+{
+  "id": "north-america",
+  "type": "location",
+  "wiki_title": "North America",
+  "name": "North America",
+  "aliases": [],
+  "tagline": "Continent of the Americas, home to the Maya, Aztecs and Iroquois and later the American Brotherhood",
+  "summary": "North America is the continent that forms the northern half of the Americas. Its peoples ranged from the Maya and Aztecs to the Iroquois, Abenaki and Taíno, and European empires settled it over several centuries. In the series it is a setting of *Assassin's Creed III*, *Assassin's Creed IV: Black Flag* and *Assassin's Creed: Rogue*, and it is mentioned in many other releases.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 875,
+    "end": 1700,
+    "label": "Norse landfall to colonial branches"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Americas",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The continent and its peoples",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed III"
+      ],
+      "body": "North America fills the western part of the Northern Hemisphere, with the [[Pacific Ocean]] to the west, the [[Atlantic Ocean]] to the east and the [[Arctic Ocean]] to the north. The [[Caribbean]], a chain of islands in the [[Caribbean Sea]], lies off its southeast. With [[South America]] it forms the [[Americas]], and it is sometimes called a subcontinent of them.\n\nThe land was first home to the [[Maya]], the [[Aztecs]], and less technologically advanced peoples such as the [[Iroquois]], [[Abenaki]], Inuit and [[Taíno]]. European conquest over centuries decimated these populations. In modern times the main power is the [[United States|United States of America]], founded by British colonists who broke from their mother country, between [[Canada]] and [[Mexico]]."
+    },
+    {
+      "heading": "European arrivals",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed II: Discovery",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The [[Norse people]] began settling the east coast, which they called [[Vinland]], as early as the late 9th century. Around 1000 the Norse explorer [[Leif Ericson]] landed in what is now [[Newfoundland]], the first recorded European to set foot in the Americas. [[Christopher Columbus]], an Italian in Spanish service, is credited with making the Americas known to Europe, though he was not the first European there.\n\nIn 1398 a [[Templars|Templar]] expedition under Henry I Sinclair, Earl of Orkney, and [[James Gunn]] explored the east coast."
+    },
+    {
+      "heading": "Assassins and Templars",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed III"
+      ],
+      "body": "Neither Order had a branch on the continent before the end of the 17th century at the earliest, when the [[West Indies Brotherhood of Assassins|West Indies Brotherhood]] and the [[West Indies Rite of the Templar Order|West Indies Rite]] were founded. The two best-known later branches are the [[American Brotherhood of Assassins|American Brotherhood]] and the [[American Rite of the Templar Order|American Rite]]."
+    },
+    {
+      "heading": "The Roanoke Colony",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "certainty": "theory",
+      "body": "The English [[Roanoke Colony]] was founded in 1585 and had vanished by 1590. In the Abstergo Story of *Assassin's Creed III*, theories hold that the Assassins were behind its disappearance."
+    }
+  ],
+  "moments": [
+    {
+      "year": 875,
+      "circa": true,
+      "label": "Late 9th century",
+      "text": "Norse settlers begin settling the east coast of North America, which they call Vinland.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Vinland",
+        "Norse people"
+      ]
+    },
+    {
+      "year": 1000,
+      "circa": true,
+      "label": "c. 1000",
+      "text": "Leif Ericson lands in what is now Newfoundland, the first recorded European in the Americas.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Leif Ericson",
+        "Newfoundland"
+      ]
+    },
+    {
+      "year": 1398,
+      "label": "1398",
+      "text": "A Templar expedition led by Henry I Sinclair, Earl of Orkney, and James Gunn explores the east coast.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "James Gunn",
+        "Templars"
+      ]
+    },
+    {
+      "year": 1585,
+      "label": "1585",
+      "text": "The English Roanoke Colony is founded.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Roanoke Colony"
+      ]
+    },
+    {
+      "year": 1590,
+      "label": "1590",
+      "text": "The Roanoke Colony has vanished.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Roanoke Colony"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Americas",
+      "kind": "part-of",
+      "label": "combined continent"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "mentioned",
+      "note": "Appears as a map projection."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "setting"
+    },
+    {
+      "media": "Benedict Arnold (DLC)",
+      "role": "setting"
+    },
+    {
+      "media": "The Tyranny of King Washington",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting"
+    },
+    {
+      "media": "Freedom Cry",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Fall",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations – Discover Your Legacy",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Chain",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed (Titan Comics)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Templars",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Locus",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Tomb of the Khan",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Official Movie Novelization",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Uprising",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Conspiracies",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Fate of the Gods",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Bloodstone",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Last Chapter",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned",
+      "note": "Appears as a map projection in the Crossover Stories."
+    },
+    {
+      "media": "Assassin's Creed: Visionaries",
+      "role": "mentioned",
+      "note": "Listed as non-canon."
+    },
+    {
+      "media": "Assassin's Creed (film)",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "North America",
+      "url": "https://assassinscreed.fandom.com/wiki/North_America",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 38,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "charles-dickens",
+      "title": "Charles Dickens",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ch/charles-dickens.wiki",
+      "source_chars": 6794,
+      "wikipedia": null,
+      "output": "data/entities/character/charles-dickens.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Writer drawn into the Darwin and Dickens mission"
+        }
+      ]
+    },
+    {
+      "id": "philippe-rose",
+      "title": "Philippe Rose",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ph/philippe-rose.wiki",
+      "source_chars": 6664,
+      "wikipedia": null,
+      "output": "data/entities/character/philippe-rose.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "antagonist",
+          "note": "Tomb raider captain in Dead Kings chasing the Saint-Denis artifact."
+        }
+      ]
+    },
+    {
+      "id": "petruccio-auditore-da-firenze",
+      "title": "Petruccio Auditore da Firenze",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pe/petruccio-auditore-da-firenze.wiki",
+      "source_chars": 6637,
+      "wikipedia": null,
+      "output": "data/entities/character/petruccio-auditore-da-firenze.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Ezio's brother, hanged with their father"
+        }
+      ]
+    }
+  ]
+}

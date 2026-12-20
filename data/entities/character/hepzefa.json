@@ -1,0 +1,191 @@
+{
+  "id": "hepzefa",
+  "type": "character",
+  "wiki_title": "Hepzefa",
+  "name": "Hepzefa",
+  "aliases": [],
+  "tagline": "Bayek's closest friend, who kept watch over Siwa while the Medjay was away",
+  "summary": "Hepzefa was an Egyptian of Siwa in the 1st century BCE and a childhood friend of the Medjay Bayek. When Bayek left the oasis to hunt the Order of the Ancients, Hepzefa took over his duty as protector of the village and shielded its people from the Oracle of Amun, Medunamun.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -49,
+    "end": -47,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "died": {
+      "year": -47,
+      "label": "47 BCE",
+      "place": "Temple of Amun",
+      "killer": "Flavius Metellus"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "protector of Siwa"
+    ],
+    "voice": "Karl Campbell",
+    "first_appearance": "Assassin's Creed Origins: Desert Oath"
+  },
+  "sections": [
+    {
+      "heading": "Childhood friend of the Medjay",
+      "media": [
+        "Assassin's Creed Origins: Desert Oath",
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Hepzefa grew up in [[Siwa]] alongside [[Bayek]], [[Amunet|Aya]] and [[Kensa]]. Bayek became the village's Medjay, and the two stayed close.\n\nIn 49 BCE the [[Order of the Ancients]] killed Bayek's son [[Khemu]], and Bayek left Siwa to take vengeance on the group. Hepzefa stepped into his duties and became the oasis's protector for as long as his friend was gone."
+    },
+    {
+      "heading": "Protector of Siwa under the false Oracle",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "During that year the new [[Oracle of Amun]], [[Medunamun]], wanted to open the [[Siwa Vault|vault]] beneath the [[Temple of Amun]]. He sent soldiers to extort and detain the villagers, and they turned to Hepzefa for protection, which he gave as well as he could. Hepzefa came to identify ||Medunamun as the Ibis||, one of the Order's members and one of the men Bayek was hunting.\n\nIn 48 BCE Hepzefa heard that Bayek was back and went to meet him. At an Old Kingdom ruin he was ambushed by soldiers who served [[Hypatos]], the former bodyguard of [[Rudjek]], another of Bayek's targets. He held them off until Bayek arrived and helped him finish them. After a year apart the two walked back to Siwa, and Hepzefa described how the village, priests included, had suffered under Medunamun.\n\nAt his home Hepzefa urged Bayek to rest before facing the Oracle. Bayek refused until [[Rabiah]] arrived and tended his wounds. Hepzefa later gave him a new bow to replace the broken one. Ptolemaic soldiers then came looking for Hepzefa, because they were investigating ||the killing of Rudjek|| and knew he was sheltering Bayek. The two hid, then fought the guards off, and Bayek kept them from burning Hepzefa's notes. Upstairs Hepzefa showed Bayek the requests for help he had gathered and suggested Bayek could answer some of them. He also told him that better armor would help against Medunamun, and named the blacksmith [[Benipe]] and [[Senu]] as ways to get it.\n\n||After Medunamun was assassinated, Bayek returned and the two drank to the result.|| Hepzefa told him that Aya had gone back to [[Alexandria]] and was staying with her cousin [[Phanos the Younger]] at the [[Library of Alexandria|Great Library]], and passed on her message to say \"Serapis\" if Bayek ever went there. As Bayek left the oasis, Hepzefa joked about his beard."
+    },
+    {
+      "heading": "The vault under the temple",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins",
+      "body": "In 47 BCE the Roman officials [[Flavius Metellus]] and [[Lucius Septimius]], both of the Order, came to Siwa and opened the vault under the Temple of Amun with an [[Apple of Eden 2|Apple of Eden]] and the [[Scepter of Alexander the Great|Staff of Eden]]. Hepzefa tried to stop them. They found him and killed him.\n\nBayek and Aya reached the vault and found his body. Bayek carried him to the [[Mountain of the Dead]], where he was mummified and buried. While the village mourned, Rabiah gave Bayek [[Hepzefa's Sword|Hepzefa's sword]], saying he would have wanted Bayek to have it."
+    }
+  ],
+  "moments": [
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "After Khemu's murder by the Order of the Ancients, Bayek leaves Siwa and Hepzefa takes over as protector of the village.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek",
+        "Khemu"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Hepzefa learns of Bayek's return, is ambushed at an Old Kingdom ruin by soldiers of Hypatos, and is reunited with Bayek.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek",
+        "Hypatos"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Flavius Metellus and Lucius Septimius open the vault beneath the Temple of Amun and kill Hepzefa when he tries to stop them.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Temple of Amun",
+      "refs": [
+        "Flavius Metellus",
+        "Lucius Septimius"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Bayek",
+      "kind": "friend-of",
+      "label": "closest friend",
+      "note": "Childhood friend who took over Bayek's duties as protector of Siwa."
+    },
+    {
+      "to": "Amunet",
+      "kind": "friend-of",
+      "label": "childhood friend",
+      "note": "Grew up with Aya and Bayek."
+    },
+    {
+      "to": "Kensa",
+      "kind": "friend-of",
+      "label": "childhood friend"
+    },
+    {
+      "to": "Siwa",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Medunamun",
+      "kind": "enemy-of",
+      "label": "false Oracle",
+      "note": "Protected the villagers from his soldiers and identified him as a member of the Order."
+    },
+    {
+      "to": "Rabiah",
+      "kind": "ally-of",
+      "note": "Tended Bayek's wounds in Siwa; after Hepzefa's death she gave Bayek his sword.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Flavius Metellus",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Lucius Septimius",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Temple of Amun",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed Origins: Desert Oath",
+      "role": "minor",
+      "note": "First appearance, as a childhood friend of Bayek."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Karl Campbell voices Hepzefa in Origins. Like other non-player characters he has daily tasks: tending his home, cleaning the stables, chopping wood and reading letters."
+    },
+    {
+      "kind": "continuity",
+      "text": "Before the memory The Final Weighing, Bayek can visit him and talk about recent events and the Order members killed so far. Afterwards his house is boarded up and Bayek can visit his tomb.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hepzefa",
+      "url": "https://assassinscreed.fandom.com/wiki/Hepzefa",
+      "site": "acwiki"
+    }
+  ]
+}

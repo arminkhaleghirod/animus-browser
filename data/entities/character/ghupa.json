@@ -1,0 +1,136 @@
+{
+  "id": "ghupa",
+  "type": "character",
+  "wiki_title": "Ghupa",
+  "name": "Ghupa",
+  "aliases": [],
+  "tagline": "Egyptian informant in Sais who investigated the Scarab in 48 BCE",
+  "summary": "Ghupa was an Egyptian man of Sais who worked as an informant for the brewer Harkhuf during the reign of Ptolemy XIII. He investigated the Scarab, who was terrorizing the Nile Delta. He was the father of Maharet and the grandfather of Kawab.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "informant"
+    ],
+    "affiliations": [],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "Informant in Sais",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Ghupa was an [[Egypt]]ian of [[Sais]] and the father of [[Maharet]], who married [[Taharqa]], the steward of [[Letopolis]]. [[Kawab]] was his grandson. Some time before 48 BCE, during the reign of [[Ptolemy XIII]], he became an informant for the town's brewer [[Harkhuf]] and set out to investigate the Scarab, who was terrorizing the [[Nile Delta]]. His inquiries showed him that the Scarab was the force behind the governor [[Sefetu]] and his tyranny. The townsfolk gossiped freely about his activities."
+    },
+    {
+      "heading": "Capture and rescue",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Before Ghupa could report to Harkhuf, soldiers acting on the Scarab's orders took him. They beat him almost to death, cut out his tongue and threw him into the street. Taharqa found him and carried him home. Later Ghupa slipped into a military [[Camp Pyrrhos|camp]] southeast of Sais and learned that the Scarab was moving soldiers to Letopolis, where Taharqa was based. The soldiers caught him, beat him and locked him in a cage.\n\nThe [[Medjay]] [[Bayek]] of [[Siwa]], sent by [[Apollodorus]] and [[Cleopatra]] to look into the Scarab, found where Ghupa was held and brought him back to his home in Sais. Ghupa had Kawab pass a parchment to Bayek, which told Bayek about the Scarab's operations in Letopolis."
+    },
+    {
+      "heading": "The Scarab's identity",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "body": "||Ghupa worked out that Taharqa, his son-in-law, was the Scarab, but with his tongue gone he could not expose him.|| He, Maharet and Kawab joined Taharqa and Bayek for dinner in Letopolis. ||Bayek then learned who Taharqa was and killed him in the [[Temple of Horus]], leaving Ghupa to look after Maharet and Kawab and to explain why Bayek had acted.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "circa": true,
+      "label": "Before 48 BCE",
+      "text": "Ghupa becomes Harkhuf's informant in Sais and investigates the Scarab. Soldiers abduct him, cut out his tongue and leave him in the street, where Taharqa finds him.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Sais",
+      "refs": [
+        "Harkhuf",
+        "Taharqa"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek rescues Ghupa from the Scarab's camp and returns him to his home in Sais.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Sais",
+      "refs": [
+        "Bayek"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Maharet",
+      "kind": "parent-of",
+      "label": "daughter"
+    },
+    {
+      "to": "Kawab",
+      "kind": "ancestor-of",
+      "label": "grandson"
+    },
+    {
+      "to": "Taharqa",
+      "kind": "relative-of",
+      "label": "son-in-law",
+      "note": "Taharqa married Ghupa's daughter Maharet."
+    },
+    {
+      "to": "Harkhuf",
+      "kind": "served",
+      "label": "employer",
+      "note": "He was Harkhuf's informant in Sais."
+    },
+    {
+      "to": "Bayek",
+      "kind": "rescued-by",
+      "label": "rescuer"
+    },
+    {
+      "to": "Taharqa",
+      "kind": "rescued-by",
+      "label": "the man who carried him home",
+      "note": "Taharqa found him in the street and took him home."
+    },
+    {
+      "to": "Sais",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Investigator kidnapped by the Scarab, rescued by Bayek."
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Ghupa",
+      "url": "https://assassinscreed.fandom.com/wiki/Ghupa",
+      "site": "acwiki"
+    }
+  ]
+}

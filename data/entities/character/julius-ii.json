@@ -1,0 +1,249 @@
+{
+  "id": "julius-ii",
+  "type": "character",
+  "wiki_title": "Julius II",
+  "name": "Julius II",
+  "aliases": [
+    "Giuliano della Rovere",
+    "The Fearsome Pope",
+    "The Warrior Pope"
+  ],
+  "tagline": "Pope from 1503 to 1513, old enemy of the Borgia and later a counsellor-ally of the Assassins",
+  "summary": "Julius II, born Giuliano della Rovere, was Pope from 1503 to 1513 and the successor of Pius III. He was a long-standing rival of the House of Borgia and, once the Borgia fell, an ally of the Italian Assassins and of their Mentor, Ezio Auditore.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1443,
+    "end": 1513,
+    "label": "Renaissance Italy"
+  },
+  "facts": {
+    "born": {
+      "year": 1443,
+      "month": 12,
+      "day": 5,
+      "label": "5 December 1443",
+      "place": "Albisola"
+    },
+    "died": {
+      "year": 1513,
+      "month": 2,
+      "day": 21,
+      "label": "21 February 1513",
+      "place": "Rome"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Italian",
+    "occupations": [
+      "Pope",
+      "cardinal",
+      "archbishop"
+    ],
+    "affiliations": [
+      {
+        "group": "Papacy",
+        "role": "Pope",
+        "from": 1503,
+        "to": 1513
+      },
+      {
+        "group": "Italian Brotherhood of Assassins",
+        "role": "ally"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Project Legacy"
+  },
+  "sections": [
+    {
+      "heading": "Enemy of the Borgia",
+      "media": [
+        "Assassin's Creed: Brotherhood (novel)",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Giuliano della Rovere, nephew of [[Sixtus IV]], had been an enemy of the [[House of Borgia]] for years before the family took power in [[Rome]], and he stayed their rival under their rule. When the [[Assassins]] launched their [[Liberation of Rome|campaign]] against the Borgia, he quickly allied himself with the Order and backed its efforts.\n\nHe was elected Pope in 1503, after the brief reign of [[Pius III]], and took the name Julius from the Roman dictator [[Gaius Julius Caesar|Julius Caesar]]. He then issued a warrant for the arrest of [[Cesare Borgia]], accused of murder, of betrayal and of incest. ||@Assassin's Creed: Brotherhood: [[Fabio Orsini]] carried out the arrest after the Italian Assassins had beaten Cesare.||"
+    },
+    {
+      "heading": "Pope and patron",
+      "media": [
+        "Assassin's Creed: Reflections",
+        "Assassin's Creed: Brotherhood (novel)",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "In 1505 Julius learned that [[Leonardo da Vinci]] had built war machines for Cesare's army, and he quietly ordered Leonardo killed so that the Borgia could not use his talent again. ||@Assassin's Creed: Reflections: Leonardo's friend [[Ezio Auditore da Firenze|Ezio Auditore]], Mentor of the Italian Assassins, killed the hired men before they reached him.|| Julius later changed his mind and took Leonardo on as a military engineer for his own army.\n\nWith the Borgia gone he set about rebuilding Rome. He took counsel from Ezio, though ||@Assassin's Creed: Brotherhood (novel): he rejected Ezio's wish to kill the imprisoned Cesare and arranged with [[Ferdinand II of Aragon|Ferdinand II]] and [[Isabella I of Castile|Isabella I]] to move him to a more secure prison in [[Spain]], whose location he withheld from Ezio.|| When Leonardo's apprentice [[Salaì]] told him that the Assassins held a [[Pieces of Eden|Piece of Eden]], Julius met Ezio about it and concluded that it should stay with the Order, hidden for later generations.\n\nTo check [[Republic of Venice|Venetian]] power in northern [[Italy]] he formed the [[War of the League of Cambrai|League of Cambrai]] with [[Louis XII of France]], the Holy Roman Emperor [[Maximilian I, Holy Roman Emperor|Maximilian I]] and Ferdinand II. Quarrels between Julius and Louis broke the alliance apart by 1510."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1443,
+      "month": 12,
+      "day": 5,
+      "label": "5 December 1443",
+      "text": "Giuliano della Rovere is born in Albisola, in the Republic of Genoa.",
+      "place": "Albisola"
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Elected Pope after Pius III, taking the name Julius after Julius Caesar, and orders the arrest of Cesare Borgia.",
+      "media": [
+        "Assassin's Creed: Brotherhood (novel)",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Pius III",
+        "Cesare Borgia"
+      ]
+    },
+    {
+      "year": 1505,
+      "label": "1505",
+      "text": "Orders a secret killing of Leonardo da Vinci to keep his engineering from the Borgia. ||Ezio Auditore kills the mercenaries sent after Leonardo.||",
+      "media": [
+        "Assassin's Creed: Reflections"
+      ],
+      "refs": [
+        "Leonardo da Vinci",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1510,
+      "label": "By 1510",
+      "text": "The League of Cambrai he founded against Venice collapses because of his friction with Louis XII.",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "refs": [
+        "War of the League of Cambrai",
+        "Louis XII of France"
+      ]
+    },
+    {
+      "year": 1513,
+      "month": 2,
+      "day": 21,
+      "label": "21 February 1513",
+      "text": "||Dies in Rome, aged 69.||",
+      "place": "Rome",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood (novel)"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sixtus IV",
+      "kind": "relative-of",
+      "label": "uncle",
+      "note": "Julius was Sixtus IV's nephew."
+    },
+    {
+      "to": "Pius III",
+      "kind": "successor-of",
+      "label": "predecessor as Pope",
+      "note": "Julius was elected after Pius III's short reign."
+    },
+    {
+      "to": "Papacy",
+      "kind": "leader-of",
+      "label": "Pope",
+      "from": 1503,
+      "until": 1513
+    },
+    {
+      "to": "House of Borgia",
+      "kind": "enemy-of",
+      "label": "long-time nemesis"
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "enemy-of",
+      "label": "arrest ordered",
+      "note": "Julius had a warrant issued for Cesare's arrest for murder, for betrayal and for incest."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "Mentor of the Italian Assassins",
+      "note": "Julius took counsel from Ezio after the fall of the Borgia."
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "ally of the Order"
+    },
+    {
+      "to": "Leonardo da Vinci",
+      "kind": "served-by",
+      "label": "military engineer",
+      "note": "Julius first ordered Leonardo killed, then hired him as an engineer."
+    },
+    {
+      "to": "Ferdinand II of Aragon",
+      "kind": "ally-of",
+      "label": "League of Cambrai partner",
+      "note": "Ferdinand II was also a member of the League."
+    },
+    {
+      "to": "Isabella I of Castile",
+      "kind": "ally-of",
+      "label": "Spanish queen",
+      "note": "She and Ferdinand agreed with Julius to hold Cesare in a Spanish prison."
+    },
+    {
+      "to": "Louis XII of France",
+      "kind": "rival-of",
+      "label": "League partner turned rival",
+      "note": "Friction between Julius and Louis broke up the League by 1510."
+    },
+    {
+      "to": "Maximilian I, Holy Roman Emperor",
+      "kind": "ally-of",
+      "label": "League of Cambrai partner"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned",
+      "note": "Elected after Pius III's short reign and orders Cesare's arrest."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "supporting",
+      "note": "First full appearance."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned",
+      "note": "Appears in a database entry on the War of the League of Cambrai."
+    },
+    {
+      "media": "Assassin's Creed: Reflections",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "Bribery played a part in his election, as it had for Alexander VI, but as Pope he declared bribed elections invalid."
+    },
+    {
+      "kind": "continuity",
+      "text": "In the Prophecy of the Popes, as shown in *Assassin's Creed: Project Legacy*, he is named \"Fructus Iovis Iuvabit\", meaning \"The fruit of Jupiter will help\"."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Julius II",
+      "url": "https://assassinscreed.fandom.com/wiki/Julius_II",
+      "site": "acwiki"
+    }
+  ]
+}

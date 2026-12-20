@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 83,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "markos",
+      "title": "Markos",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/markos.wiki",
+      "source_chars": 11216,
+      "wikipedia": null,
+      "output": "data/entities/character/markos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Kephallonian friend who raised Kassandra after her fall"
+        }
+      ]
+    },
+    {
+      "id": "brasidas",
+      "title": "Brasidas",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/br/brasidas.wiki",
+      "source_chars": 10923,
+      "wikipedia": null,
+      "output": "data/entities/character/brasidas.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Spartan general and ally, slain at Amphipolis"
+        }
+      ]
+    },
+    {
+      "id": "fujibayashi-tsuyu",
+      "title": "Fujibayashi Tsuyu",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fu/fujibayashi-tsuyu.wiki",
+      "source_chars": 10837,
+      "wikipedia": null,
+      "output": "data/entities/character/fujibayashi-tsuyu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "major",
+          "note": "Naoe's mother and first recruit of the Kakushiba ikki."
+        }
+      ]
+    }
+  ]
+}

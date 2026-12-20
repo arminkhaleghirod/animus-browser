@@ -1,0 +1,192 @@
+{
+  "id": "turkic-army",
+  "type": "faction",
+  "wiki_title": "Turkic Army",
+  "name": "Turkic Army",
+  "aliases": [
+    "Ghilman"
+  ],
+  "tagline": "Slave-soldier army of the Abbasid caliphs that came to dominate the court and Baghdad",
+  "summary": "The Turkic Army was the military force of the Abbasid Caliphate, made up of ghilman, slave-soldiers raised from childhood to serve a master. Over the ninth century its commanders gained great influence over the caliphs. In *Assassin's Creed: Mirage* its cyan-clad soldiers hold the Sharqiyah district of Baghdad.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 811,
+    "end": 861,
+    "label": "Abbasid Iraq"
+  },
+  "facts": {
+    "kind": "military",
+    "parent": "Abbasid Caliphate",
+    "headquarters": "The Great Garrison",
+    "leaders": [
+      {
+        "who": "Wasif al-Turki"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Slave-soldiers of the Abbasids",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "The Turkic Army was the military force of the [[Abbasid Caliphate]] made up of *ghilman*, slave-soldiers raised from childhood to serve their master with complete loyalty. Most descended from Turkic-speaking peoples, and Slavs and Caucasians were among them as well.\n\nThe Abbasid military was always multi-ethnic. In the first century of Abbasid rule its professional backbone was the Khurasani, Persian troops from the eastern region of Khorasan who had played a large part in the [[Abbasid Revolution]]. After the [[Fourth Fitna]] of 811 to 813, a civil war for the throne between the brothers [[al-Amin]] and [[al-Ma'mun]], the Khurasani came under suspicion. Al-Ma'mun and his son [[al-Mu'tasim]] set about phasing them out and formed a counterweight, a unit made up mostly of Turkic slaves trained from childhood to serve them as elite soldiers."
+    },
+    {
+      "heading": "Power over the caliphs",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "By the reign of Caliph [[al-Mutawakkil]], from 847 to 861, the Turkic troops had grown strong enough to threaten the regime. Their commanders gained wealth and status, and with them tremendous political and financial influence over the government. ||@Assassin's Creed: Mirage: The [[Order of the Ancients]] had co-opted their ranks, which made the development worse.||\n\n||@Assassin's Creed: Mirage: A young thief, [[Basim Ibn Ishaq]], murdered al-Mutawakkil at his Winter Palace in [[Anbar]], though later history blamed disaffected Turkic guards.|| As central authority declined, factions of the Turkic military competed for control and deposed and installed caliphs at will. The period of turmoil became known as the [[Anarchy at Samarra]]."
+    },
+    {
+      "heading": "The Turks in Baghdad",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In [[Baghdad]] the Turkic Army was based in the [[The Great Garrison|Great Garrison]] in the [[Sharqiyah]] district, with another major base at [[Qasr Salih]]. Its soldiers wear cyan, while other Abbasid soldiers wear red. ||@Assassin's Creed: Mirage: During the Anarchy at Samarra the Order of the Ancients controlled the army through the commander [[Wasif al-Turki]]. He controlled half of Baghdad from the Great Garrison and held sway over the governor, [[Muhammad ibn Tahir]], who was otherwise not aligned with the Order. Turkic military power had by then eroded legal authority in the city.||\n\n||@Assassin's Creed: Mirage: Two other Order members from the army were [[Jasoor ibn Basil]] and [[Nadir ibn Havid]], who commanded the Baghdadi navy. Basim killed all three during the reign of [[al-Musta'in]], after he joined the [[Assassins|Hidden Ones]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 811,
+      "label": "811 to 813",
+      "text": "The Fourth Fitna, a civil war between al-Amin and his brother al-Ma'mun, leaves the Khurasani troops under suspicion.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Fourth Fitna",
+        "al-Amin",
+        "al-Ma'mun"
+      ]
+    },
+    {
+      "year": 847,
+      "label": "847",
+      "text": "Al-Mutawakkil's reign begins. By his time the Turkic troops threaten the regime.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "al-Mutawakkil"
+      ]
+    },
+    {
+      "year": 861,
+      "label": "861",
+      "text": "Al-Mutawakkil's reign ends. Turkic factions then depose and install caliphs during the Anarchy at Samarra.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "al-Mutawakkil",
+        "Anarchy at Samarra"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "part-of",
+      "label": "Abbasid military"
+    },
+    {
+      "to": "al-Ma'mun",
+      "kind": "created-by",
+      "label": "caliph who formed the unit",
+      "note": "He and his son al-Mu'tasim formed a unit of Turkic slave-soldiers."
+    },
+    {
+      "to": "al-Mu'tasim",
+      "kind": "created-by",
+      "label": "co-founder"
+    },
+    {
+      "to": "Wasif al-Turki",
+      "kind": "commanded-by",
+      "label": "commander in Baghdad",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage",
+      "note": "The Order of the Ancients controlled the army through him."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "served",
+      "label": "secret master",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage",
+      "note": "The Order co-opted the army's ranks."
+    },
+    {
+      "to": "Jasoor ibn Basil",
+      "kind": "served-by",
+      "label": "Order member in the army",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage",
+      "note": "Assassinated by Basim."
+    },
+    {
+      "to": "Nadir ibn Havid",
+      "kind": "served-by",
+      "label": "commander of the Baghdadi navy",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage",
+      "note": "Assassinated by Basim."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "enemy-of",
+      "label": "Hidden One",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Mirage",
+      "note": "He murdered al-Mutawakkil and killed Wasif, Jasoor and Nadir."
+    },
+    {
+      "to": "Assassins",
+      "kind": "enemy-of",
+      "label": "Hidden Ones"
+    },
+    {
+      "to": "The Great Garrison",
+      "kind": "based-in",
+      "label": "headquarters"
+    },
+    {
+      "to": "Qasr Salih",
+      "kind": "based-in",
+      "label": "second major base"
+    },
+    {
+      "to": "Sharqiyah",
+      "kind": "based-in",
+      "label": "district of Baghdad"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "based-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "antagonist",
+      "note": "Enemy faction that holds the Sharqiyah district of Baghdad."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In *Mirage* Turkic Army soldiers wear cyan, as opposed to the red of other Abbasid soldiers.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Turkic Army",
+      "url": "https://assassinscreed.fandom.com/wiki/Turkic_Army",
+      "site": "acwiki"
+    }
+  ]
+}

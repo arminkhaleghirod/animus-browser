@@ -1,0 +1,113 @@
+{
+  "id": "saint-louis-cathedral",
+  "type": "location",
+  "wiki_title": "Saint Louis Cathedral",
+  "name": "Saint Louis Cathedral",
+  "aliases": [
+    "Cathedral-Basilica of Saint Louis, King of France"
+  ],
+  "tagline": "Catholic cathedral beside Jackson Square in the heart of colonial New Orleans",
+  "summary": "The Cathedral-Basilica of Saint Louis, King of France, is the seat of the Roman Catholic Archdiocese of New Orleans. It stands next to Jackson Square and looks out over the Mississippi River. In *Assassin's Creed III: Liberation* it is the setting of a Templar induction ceremony in 1777.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1718,
+    "end": 1850,
+    "label": "Colonial New Orleans"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "New Orleans",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A church above the Mississippi",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "The cathedral is the seat of the Roman Catholic Archdiocese of [[New Orleans]], in the middle of the city beside [[Place d'Armes|Jackson Square]]. It began in 1718 as a small wooden church and was expanded and reworked many times until 1850. In the game it is the tallest building in the city, and a viewpoint stands on it.\n\nIt is also a Templar site. In 1777 [[Aveline de Grandpré]] came here to be formally inducted into the [[Templars|Templar Order]] by her stepmother, [[Madeleine de L'Isle]]. The ceremony was a ruse: Aveline, an [[Assassins|Assassin]], meant to find the Templar branch in New Orleans and remove its most powerful members. ||Aveline killed Madeleine in the cathedral, and Madeleine was later buried in its cemetery.||\n\nInside, Aveline can watch a recording left by the [[Isu|First Civilization]].",
+      "certainty": "canon"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1718,
+      "label": "1718",
+      "text": "The cathedral begins as a small wooden church, later expanded and reworked many times.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans"
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Aveline de Grandpré enters the cathedral for her induction into the Templar Order, a ruse to expose the New Orleans Templars.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré",
+        "Madeleine de L'Isle"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "||Aveline kills Madeleine de L'Isle in the cathedral. Madeleine is later buried in its cemetery.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré",
+        "Madeleine de L'Isle"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Place d'Armes",
+      "kind": "located-in",
+      "label": "Jackson Square",
+      "note": "The cathedral stands beside the square."
+    },
+    {
+      "to": "New Orleans",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "setting",
+      "note": "Site of Aveline's induction ceremony and the confrontation with Madeleine de L'Isle."
+    },
+    {
+      "media": "Forging History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In the original PlayStation Vita version the interior had an upper level where Madeleine was fought. In the HD re-release the fight takes place on the ground floor, and the staircase to the upper level cannot be used.",
+      "kind": "development"
+    },
+    {
+      "text": "The cathedral's recognizable bell tower was not built until 1819, so it did not exist in 1777.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Saint Louis Cathedral",
+      "url": "https://assassinscreed.fandom.com/wiki/Saint_Louis_Cathedral",
+      "site": "acwiki"
+    }
+  ]
+}

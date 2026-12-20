@@ -1,0 +1,73 @@
+{
+  "game": "assassin-s-creed-origins",
+  "title": "Assassin's Creed: Origins",
+  "batch": 11,
+  "of": 13,
+  "group": "chain 3 of 3",
+  "output": "research/digests/assassin-s-creed-origins/11.md",
+  "pages": [
+    {
+      "title": "The Hidden Ones (memory)",
+      "slug": "the-hidden-ones-memory",
+      "path": "research/cache/acwiki/text/th/the-hidden-ones-memory.wiki",
+      "date": "38 BCE",
+      "location": "Memphis, Ptolemaic KingdomKlysma Nome, Sinai, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 3400
+    },
+    {
+      "title": "The Land of Turquoise",
+      "slug": "the-land-of-turquoise",
+      "path": "research/cache/acwiki/text/th/the-land-of-turquoise.wiki",
+      "date": "38 BCE",
+      "location": "Klysma Nome, Sinai, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 4709
+    },
+    {
+      "title": "Where the Slaves Die",
+      "slug": "where-the-slaves-die",
+      "path": "research/cache/acwiki/text/wh/where-the-slaves-die.wiki",
+      "date": "38 BCE",
+      "location": "Klysma Nome, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 8732
+    },
+    {
+      "title": "The Walls of the Ruler",
+      "slug": "the-walls-of-the-ruler",
+      "path": "research/cache/acwiki/text/th/the-walls-of-the-ruler.wiki",
+      "date": "38 BCE",
+      "location": "Arsinoe Nome, Sinai, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 4367
+    },
+    {
+      "title": "The Setting Sun",
+      "slug": "the-setting-sun",
+      "path": "research/cache/acwiki/text/th/the-setting-sun.wiki",
+      "date": "38 BCE",
+      "location": "Arsinoe Nome, Egypt",
+      "source": "Bayek",
+      "length": 12359
+    },
+    {
+      "title": "No Chains Too Thick",
+      "slug": "no-chains-too-thick",
+      "path": "research/cache/acwiki/text/no/no-chains-too-thick.wiki",
+      "date": "38 BCE",
+      "location": "Arsinoe Nome, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 9083
+    },
+    {
+      "title": "Sic Semper Tyrannis",
+      "slug": "sic-semper-tyrannis",
+      "path": "research/cache/acwiki/text/si/sic-semper-tyrannis.wiki",
+      "date": "38 BCE",
+      "location": "Arsinoe Nome, Ptolemaic Kingdom",
+      "source": "Bayek",
+      "length": 8784
+    }
+  ]
+}

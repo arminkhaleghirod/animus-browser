@@ -1,0 +1,90 @@
+{
+  "assignment": "lexicon",
+  "batch": 1,
+  "of": 16,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "assassins",
+      "title": "Assassins",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassins.wiki",
+      "source_chars": 48310,
+      "wikipedia": null,
+      "output": "data/entities/faction/assassins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Brotherhood whose Creed is the story's moral axis"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Ezio's Order, which he is inducted into"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "The Order; Ezio's side and the Brotherhood he rebuilds."
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Core order whose creed and mentors drive the memories"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Connor's order; Achilles and allies train and free him"
+        },
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Aveline's order; Agaté's trust in her decides the plot"
+        },
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Tulum Brotherhood that Edward eventually joins"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Core order Shay betrays and is hunted by."
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Arno's order, split between its Paris branch and the Council."
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "The twins' order, split by their rivalry over methods"
+        },
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "The Hidden Ones founded here become the Assassin Brotherhood."
+        },
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Present-day Assassins hunting Atlantis artifacts with Layla"
+        },
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The present-day Brotherhood framing Layla's and Shaun's work."
+        },
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "The Hidden Ones, the order Basim joins and eventually rejoins."
+        }
+      ]
+    }
+  ]
+}

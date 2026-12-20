@@ -1,0 +1,139 @@
+{
+  "id": "queen-s-guard",
+  "type": "faction",
+  "wiki_title": "Queen's Guard",
+  "name": "Queen's Guard",
+  "aliases": [
+    "Royal Guard",
+    "Royal Guards"
+  ],
+  "tagline": "British soldiers who defend the royal residences, seen in Victorian London",
+  "summary": "The Queen's Guard is the contingent of soldiers that defends the royal residences of the United Kingdom, among them Buckingham Palace. In *Assassin's Creed: Syndicate* its men stand watch at the Palace and the Tower of London in 1868.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1868,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "military"
+  },
+  "sections": [
+    {
+      "heading": "Guardians of the royal residences",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The Queen's Guard defends the royal residences of the [[United Kingdom]], [[Buckingham Palace]] foremost among them. The Royal Guards also protect the [[Tower of London]], where a constable oversees them. In 1868 the Tower's garrison was commanded by [[Miller]].\n\nOn the Tower's grounds the guards keep a fixed patrol routine, which the Assassin [[Evie Frye]] watched while she searched for the Templar [[Lucy Thorne]]. Miller had been held prisoner there, and Evie freed him. In gratitude he ordered the real guards not to attack her. ||@Assassin's Creed: Syndicate: The men who had taken the Tower were [[Templars]] dressed as Royal Guards. After Evie killed Thorne, Miller and his men cleared the remaining Templars and retook the building.||\n\nAt Buckingham Palace, the Royal Guards were the only people allowed to carry weapons on the grounds. When [[Jacob Frye]] and Evie planned to attend the Queen's Ball and kill [[Crawford Starrick]], Jacob got a Royal Guard's uniform for Sergeant [[Frederick Abberline]], who could then smuggle their weapons in. The uniform was still warm when Jacob handed it over, which suggests he had taken it off a guard minutes earlier. ||@Assassin's Creed: Syndicate: At the ball Starrick had planted impostor guards and held several groups of the real Royal Guards captive. Jacob killed the impostors and freed the captives.||\n\nA murdered Palace guard is the subject of one of the Dreadful Crimes cases, which Abberline brought to the Frye twins outside the Palace. Queen [[Victoria]] herself was in the building when they investigated."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Evie Frye frees Miller, commander of the Royal Guards at the Tower of London, and he orders his men not to attack her.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Tower of London",
+      "refs": [
+        "Evie Frye",
+        "Miller"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob Frye gets a Royal Guard uniform for Frederick Abberline, who smuggles weapons into the Queen's Ball.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Buckingham Palace",
+      "refs": [
+        "Jacob Frye",
+        "Frederick Abberline"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Miller",
+      "kind": "commanded-by",
+      "label": "commander at the Tower of London",
+      "note": "Miller commanded the Royal Guards stationed at the Tower in 1868."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "ally-of",
+      "label": "Assassin who freed their commander",
+      "note": "Miller ordered the guards not to attack her at the Tower."
+    },
+    {
+      "to": "Templars",
+      "kind": "enemy-of",
+      "label": "Templars posing as guards",
+      "note": "Templars dressed as Royal Guards at the Tower, and impostor guards appeared at the Palace.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Buckingham Palace",
+      "kind": "based-in",
+      "label": "royal residence",
+      "note": "The guards defend the Palace."
+    },
+    {
+      "to": "Tower of London",
+      "kind": "based-in",
+      "label": "fortress",
+      "note": "The Royal Guard protects the Tower."
+    },
+    {
+      "to": "Frederick Abberline",
+      "kind": "ally-of",
+      "label": "sergeant who wore the uniform",
+      "note": "He smuggled the Assassins' weapons into the Palace in a guard's uniform."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "supporting",
+      "note": "Guards the Tower and Buckingham Palace; a guard's uniform is used to smuggle weapons into the Queen's Ball."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Queen's Guard",
+      "url": "https://assassinscreed.fandom.com/wiki/Queen's_Guard",
+      "site": "acwiki"
+    },
+    {
+      "title": "Miller",
+      "url": "https://assassinscreed.fandom.com/wiki/Miller",
+      "site": "acwiki"
+    },
+    {
+      "title": "Tower of London",
+      "url": "https://assassinscreed.fandom.com/wiki/Tower_of_London",
+      "site": "acwiki"
+    },
+    {
+      "title": "Frederick Abberline",
+      "url": "https://assassinscreed.fandom.com/wiki/Frederick_Abberline",
+      "site": "acwiki"
+    },
+    {
+      "title": "A Night to Remember",
+      "url": "https://assassinscreed.fandom.com/wiki/A_Night_to_Remember",
+      "site": "acwiki"
+    },
+    {
+      "title": "Murder at the Palace!",
+      "url": "https://assassinscreed.fandom.com/wiki/Murder_at_the_Palace!",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 77,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "ragnarok",
+      "title": "Ragnarök",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ra/ragnarok.wiki",
+      "source_chars": 6195,
+      "wikipedia": null,
+      "output": "data/entities/event/ragnarok.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The mythic end of the world, carried into the Norse plot."
+        }
+      ]
+    },
+    {
+      "id": "thermidorian-reaction",
+      "title": "Thermidorian Reaction",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/thermidorian-reaction.wiki",
+      "source_chars": 5273,
+      "wikipedia": null,
+      "output": "data/entities/event/thermidorian-reaction.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Robespierre's fall after his arrest and the Terror's end."
+        }
+      ]
+    },
+    {
+      "id": "greco-persian-wars",
+      "title": "Greco-Persian Wars",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gr/greco-persian-wars.wiki",
+      "source_chars": 4646,
+      "wikipedia": null,
+      "output": "data/entities/event/greco-persian-wars.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Wider conflict that frames the Thermopylae opening"
+        }
+      ]
+    },
+    {
+      "id": "crimean-war",
+      "title": "Crimean War",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/cr/crimean-war.wiki",
+      "source_chars": 4563,
+      "wikipedia": null,
+      "output": "data/entities/event/crimean-war.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Earl of Cardigan's wartime past tied to his death"
+        }
+      ]
+    }
+  ]
+}

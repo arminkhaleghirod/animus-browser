@@ -1,0 +1,786 @@
+{
+  "id": "assassin-s-creed-valhalla",
+  "type": "media",
+  "wiki_title": "Assassin's Creed: Valhalla",
+  "name": "Assassin's Creed: Valhalla",
+  "aliases": [
+    "Valhalla",
+    "AC Valhalla"
+  ],
+  "tagline": "Viking-age action RPG that follows Eivor Varinsdottir's clan from Norway to England",
+  "summary": "Assassin's Creed: Valhalla is a 2020 action role-playing game from Ubisoft Montreal and the twelfth main entry in the series. Eivor Varinsdottir leads a Viking clan to settle in Anglo-Saxon England in the 870s and is drawn into the war between the Hidden Ones and the Order of the Ancients. In 2020, Layla Hassan relives Eivor's memories while a magnetic anomaly threatens the Earth.",
+  "canon": "canon",
+  "tier": "S",
+  "era": {
+    "start": 855,
+    "end": 2020,
+    "label": "Viking-age England and Norway, with a 2020 frame"
+  },
+  "facts": {
+    "kind": "game",
+    "released": {
+      "year": 2020,
+      "month": 11,
+      "day": 10,
+      "label": "10 November 2020 (PlayStation 5: 12 November in North America, 19 November in Europe)"
+    },
+    "developer": "Ubisoft Montreal, with fourteen other Ubisoft studios and Sperasoft",
+    "publisher": "Ubisoft",
+    "platforms": [
+      "Windows",
+      "PlayStation 4",
+      "PlayStation 5",
+      "Xbox One",
+      "Xbox Series X/S",
+      "Google Stadia"
+    ],
+    "setting": {
+      "start": 855,
+      "end": 887,
+      "places": [
+        "Norway",
+        "England",
+        "Vinland",
+        "Ireland",
+        "Paris",
+        "Isle of Skye",
+        "Asgard",
+        "Jötunheimr"
+      ]
+    },
+    "protagonists": [
+      "Eivor Varinsdottir",
+      "Layla Hassan"
+    ],
+    "antagonists": [
+      "Order of the Ancients",
+      "Kjotve the Cruel",
+      "Alfred the Great"
+    ],
+    "series_role": "mainline",
+    "modern_day": {
+      "extent": "brief",
+      "playable": true,
+      "lead": "Layla Hassan",
+      "note": "Layla relives Eivor's memories in the Animus while a magnetic anomaly threatens Earth. ||Her story ends in a simulation inside the Norway temple.||"
+    },
+    "play": {
+      "style": "action-rpg",
+      "structure": "main story arcs with optional World Events, a settlement hub and raids",
+      "standalone": "It recaps and links the earlier games, but Rock Paper Shotgun judged it a poor entry point for newcomers. Odyssey is the previous game and Mirage follows it.",
+      "known_for": [
+        "dual-wielding",
+        "the Ravensthorpe settlement",
+        "raids and assaults",
+        "Norse mythology",
+        "flyting and the Orlog dice game"
+      ]
+    },
+    "reception": {
+      "scores": [
+        {
+          "source": "Metacritic",
+          "platform": "PC",
+          "score": "82/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 4",
+          "score": "80/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "PlayStation 5",
+          "score": "84/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Xbox One",
+          "score": "82/100"
+        },
+        {
+          "source": "Metacritic",
+          "platform": "Xbox Series X",
+          "score": "84/100"
+        },
+        {
+          "source": "OpenCritic",
+          "score": "91% recommend"
+        },
+        {
+          "source": "Game Informer",
+          "score": "9.25/10"
+        },
+        {
+          "source": "IGN",
+          "score": "8/10"
+        },
+        {
+          "source": "GameSpot",
+          "score": "8/10"
+        },
+        {
+          "source": "GamesRadar+",
+          "score": "4.5/5"
+        },
+        {
+          "source": "The Escapist",
+          "score": "9/10"
+        },
+        {
+          "source": "PC Gamer (US)",
+          "score": "92/100"
+        },
+        {
+          "source": "Hardcore Gamer",
+          "score": "4/5"
+        },
+        {
+          "source": "The Guardian",
+          "score": "4/5"
+        },
+        {
+          "source": "GameRevolution",
+          "score": "2.5/4"
+        },
+        {
+          "source": "GamePro",
+          "score": "65/100"
+        }
+      ],
+      "sales": "Most first-week copies of any Assassin's Creed game; the most successful PC launch of any Ubisoft-published game; over 1.8 million players by 17 November 2020; second most profitable Ubisoft title; over $1 billion revenue by February 2022; fifth best-selling game of 2020 in the US.",
+      "awards": [
+        "The Game Awards 2020: nominated for Innovation in Accessibility and Best Action/Adventure",
+        "GLAAD Media Awards 2021: nominated for Outstanding Video Game",
+        "NAVGTR Awards: seven nominations including game of the year",
+        "24th D.I.C.E. Awards: nominated for Adventure Game of the Year and Outstanding Achievement in Character",
+        "Dawn of Ragnarök soundtrack: won the first Grammy for Best Score Soundtrack for Video Games and Other Interactive Media (65th Grammy Awards)"
+      ],
+      "critics": "Review aggregators called it generally favorable. Reviewers praised the narrative, characters, voice acting, visuals, soundtrack, world design and the way activities connect, and criticized the length, technical problems and repetitive structure. Rock Paper Shotgun and GameRevolution were the cooler voices, citing a messy progression system, limited stealth and padded hours.",
+      "players": "Fans objected in February 2021 that the in-game store held as many post-launch armor sets as the base game, nine, which they read as microtransactions taking priority over fixes. Hardcore Gamer wrote that players tired after 200 hours of Origins and Odyssey might be burnt out on the format.",
+      "standing": "Fan opinion is split. Threads through 2023 and 2024 often call it the weakest of the three RPG-era games, while others call it underrated, and a December 2026 community poll of over 4,000 votes reported by ixbt ranked it second-worst in the series behind Odyssey. Voters were mostly long-time fans."
+    },
+    "lore_notes": [
+      {
+        "kind": "introduced",
+        "text": "Sets the Hidden Ones against the Order of the Ancients in 9th-century England and Norway, the precursors of the Assassins and the Templars. Mirage (2023) is a prequel built on Basim Ibn Ishaq."
+      },
+      {
+        "kind": "introduced",
+        "text": "||Eivor, Sigurd and Basim are reincarnations of the Isu Odin, Tyr and Loki.|| The game treats Norse myth as Isu history, with Ragnarök and Yggdrasil recast as events and technology."
+      },
+      {
+        "kind": "introduced",
+        "text": "Names Desmond Miles's 2012 activation of the Isu towers as the cause of the magnetic anomaly in 2020. ||Layla Hassan's story ends here, and the Staff of Hermes Trismegistus holds Aletheia.||"
+      },
+      {
+        "kind": "introduced",
+        "text": "The Vinland object that Eivor hands to the Kanien'kehá:ka is the crystal ball Ratonhnhaké:ton uses to speak with Juno in Assassin's Creed III."
+      },
+      {
+        "kind": "departure",
+        "text": "Dawn of Ragnarök (2022) and The Forgotten Saga (2022) play out in Svartalfheim and Niflheim with Odin as the hero. Both step outside the historical setting of the base game."
+      },
+      {
+        "kind": "departure",
+        "text": "The team set out to restore the Assassin-Templar conflict and social stealth that it felt Odyssey had neglected. Naval combat is reduced and a settlement hub returns."
+      },
+      {
+        "kind": "canon-status",
+        "text": "A Fated Encounter (2021) brings Eivor and Kassandra together, protagonists of two different games. Odyssey received a matching update, Those Who Are Treasured, in which Kassandra explores the consequences of obtaining the Staff of Hermes Trismegistus."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Eivor's clan and the road to England",
+      "body": "Eivor Varinsdottir is a Viking raider the player can set as a woman or a man, or let the game alternate between the two. As a child Eivor sees the warlord [[Kjotve the Cruel]] sack her Norwegian home, and ||he kills her parents||. [[Sigurd Styrbjornsson|Sigurd]], son of King [[Styrbjorn Sigvaldisson|Styrbjorn]] of the [[Raven Clan]], rescues her. Seventeen years later Styrbjorn has adopted her and she is still hunting Kjotve, a member of the [[Order of the Ancients]]. The Hidden Ones [[Basim Ibn Ishaq]] and [[Hytham]] want him dead as well, and ||Eivor and Sigurd kill him with the help of King [[Harald Fairhair]]||. When Harald sets out to unite Norway and Styrbjorn swears loyalty to him, Sigurd, who expected the crown, leads loyal clansmen to England. He and Eivor found [[Ravensthorpe]] there in 873.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "heading": "Alliances, the Order and the Isu",
+      "body": "In England Eivor helps [[Soma]] retake [[Cambridge|Grantebridge]] from the Order, befriends the sons of Ragnar, helps put [[Ceolwulf II of Mercia]] and [[Oswald of East Anglia]] on their thrones, and ends a quarrel with [[Rhodri the Great]], ||killing the increasingly bloodthirsty [[Ivarr the Boneless]] in the process||. Tips from a correspondent signing as a Poor Fellow-Soldier of Christ send her after Order members in [[London]], [[York]] and [[Winchester]], and one hunt ends in [[Vinland]], where she gives a strange object to the Kanien'kehá:ka. It is the crystal ball that [[Ratonhnhaké:ton]] later uses to speak with [[Juno]] in *Assassin's Creed III*.\n\nA drink from the seeress [[Valka]] gives Eivor dreams as [[Odin]], who jails [[Fenrir]] to avoid the death foretold for him at Ragnarök. [[Layla Hassan]] recognizes Isu in the days before the [[Great Catastrophe]], and ||that [[Loki]], barred from reincarnating after betraying Odin, found another way to survive||. ||[[Fulke]], an Order agent who serves [[Alfred the Great]], captures Sigurd, who has come to think himself a god, and takes his right arm||. ||Eivor kills Fulke and frees him.|| In Norway the siblings link to the tree-shaped computer of an Isu temple and seem to arrive in Valhalla. ||Eivor sees it is a simulation and talks Sigurd out of it. Basim then reveals that he, Eivor and Sigurd are reincarnations of Loki, Odin and [[Týr]], attacks Eivor to avenge Fenrir, and is beaten and trapped in the simulation||. ||At the [[Battle of Chippenham]] Eivor and [[Guthrum]] defeat Alfred's forces, and Alfred admits to leading the Order. Eivor spares him||.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "heading": "The 2020 frame",
+      "body": "In 2020 Earth's magnetic field strengthens unexplained. [[Layla Hassan]], [[Shaun Hastings]] and [[Rebecca Crane]] follow a signal to New England, exhume a Viking raider and enter the [[Animus]]. The Assassins trace the field to [[Desmond Miles]] activating the Isu towers in 2012. ||Layla enters the Norway simulation, learns from Basim how to stabilize the field, and does it, which frees him and traps her. She agrees to work with a being called the Reader and allows her body to die. Basim leaves with the [[Staff of Hermes Trismegistus]], which holds the consciousness of [[Aletheia]], and sets out to find Loki's children||.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "heading": "Expansions and free updates",
+      "body": "*Wrath of the Druids* (13 May 2021) sends Eivor to Ireland against the druidic [[Children of Danu]], and *The Siege of Paris* (12 August 2021) to West Francia in 885. *A Fated Encounter*, a free story released on 14 December 2021, has her meet [[Kassandra]] of *Assassin's Creed Odyssey* on the Isle of Skye. *Dawn of Ragnarök* (10 March 2022) casts the player as Odin, who goes to Svartalfheim to rescue his son [[Baldr]] from [[Surtr]]. ||@Dawn of Ragnarök: Odin finds Baldr already dead and kills Surtr, whose death starts Ragnarök||. The free roguelite *The Forgotten Saga* (2 August 2022) sends Odin to Niflheim to confront [[Hel]]. ||@The Forgotten Saga: Baldr staged his own death to survive Ragnarök, and Odin is sent back with no memory of it||. The free *The Last Chapter* came out on 29 November 2022, a week early. ||@The Last Chapter: Eivor spends her last years in Vinland, where Odin tells her about the Great Catastrophe. In the present, Basim watches these memories, and [[William Miles]] asks for his DNA, which opens the way to *Assassin's Creed Mirage*||.",
+      "media": [
+        "Wrath of the Druids",
+        "The Siege of Paris",
+        "Assassin's Creed Crossover Stories",
+        "Dawn of Ragnarök",
+        "The Forgotten Saga",
+        "The Last Chapter",
+        "Assassin's Creed: Mirage"
+      ]
+    },
+    {
+      "heading": "Development",
+      "body": "Work began around 2017 under the *Origins* team at Ubisoft Montreal, with fourteen other studios. [[Ashraf Ismail]], creative director of *Black Flag* and *Origins*, stepped down in June 2020 amid allegations of infidelity, and Ubisoft fired him in August. [[Darby McDevitt]], the narrative director, described the story as a recap that connects the earlier games without being meant as the last. The team aimed to fix complaints about *Odyssey*: over-ambition, little focus on the Assassin-Templar conflict and no social stealth. The working title was *Assassin's Creed: Kingdoms*.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "heading": "Release",
+      "body": "Announced for 17 November 2020, the game was moved to 10 November to coincide with the Xbox Series X/S launch. It reached PlayStation 4, Xbox One, Xbox Series X/S, Windows and Stadia that day, and PlayStation 5 on 12 or 19 November by region. On PC it was sold through Ubisoft's store and the Epic Games Store until Steam in December 2022.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "heading": "Reception and sales",
+      "body": "Critics were favorable. Metacritic scores run from 80 on PlayStation 4 to 84 on PlayStation 5 and Xbox Series X/S, and 91 percent of OpenCritic's critics recommend it. Reviews praised the narrative, characters, voice acting, visuals, soundtrack and world design, and criticized length, bugs and repetitive structure. It sold more copies in its first week than any earlier entry and became Ubisoft's second most profitable title. In February 2021 fans objected to what they saw as a focus on microtransactions over fixes.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 855,
+      "label": "855",
+      "text": "Kjotve the Cruel sacks Eivor's hometown in Norway and kills her parents. Sigurd, son of King Styrbjorn, rescues the child.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Norway",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Kjotve the Cruel",
+        "Sigurd Styrbjornsson"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 872,
+      "label": "872",
+      "text": "Seventeen years on, Eivor is Styrbjorn's adopted daughter and still hunting Kjotve. Her father's axe gives her a vision of Odin.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Norway",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Odin"
+      ]
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "Eivor and Sigurd lead loyal clansmen to England after Styrbjorn pledges himself to Harald Fairhair, and found Ravensthorpe.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Ravensthorpe",
+      "refs": [
+        "Sigurd Styrbjornsson",
+        "Ravensthorpe",
+        "Harald Fairhair"
+      ]
+    },
+    {
+      "year": 879,
+      "label": "879",
+      "text": "Eivor receives a letter from her cousin Bárid mac Ímair, King of Dublin, and goes to Ireland.",
+      "media": [
+        "Wrath of the Druids"
+      ],
+      "place": "Dublin",
+      "refs": [
+        "Bárid mac Ímair",
+        "Flann Sinna"
+      ]
+    },
+    {
+      "year": 881,
+      "label": "881",
+      "text": "Eivor unmasks Eogan mac Cartaigh, Abbot of Armagh, as leader of the Children of Danu.",
+      "media": [
+        "Wrath of the Druids"
+      ],
+      "place": "Armagh",
+      "refs": [
+        "Eogan mac Cartaigh",
+        "Children of Danu"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 881,
+      "label": "881",
+      "text": "Bárid is killed in the siege of Clogher and Eivor kills Eogan. Ciara ingen Medba then tries to turn the Lia Fáil on Flann and his men, Eivor defeats her and the stone is destroyed.",
+      "media": [
+        "Wrath of the Druids"
+      ],
+      "place": "Clogher",
+      "refs": [
+        "Bárid mac Ímair",
+        "Ciara ingen Medba",
+        "Lia Fáil"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Wrath of the Druids"
+    },
+    {
+      "year": 885,
+      "label": "885",
+      "text": "Toka Sinricsdottir recruits Eivor for a raid on Paris, and Eivor meets Toka's uncle Sigfred at Melun.",
+      "media": [
+        "The Siege of Paris"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Toka Sinricsdottir",
+        "Sigfred",
+        "Charles the Fat"
+      ]
+    },
+    {
+      "year": 885,
+      "label": "885",
+      "text": "Eivor assassinates the bishop Engelwin, finds he belongs to the Bellatores Dei, and later kills the nun known as Little Mother to free Richardis. Sigfred ends the siege for silver, is made protector of Normandy and hands the clan to Toka.",
+      "media": [
+        "The Siege of Paris"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Richardis",
+        "Bellatores Dei",
+        "Sigfred",
+        "Toka Sinricsdottir"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "The Siege of Paris"
+    },
+    {
+      "year": 887,
+      "label": "887",
+      "text": "Eivor travels to the Isle of Skye, where she meets Kassandra and the two find and de-power an Apple of Eden that has driven the islanders mad. Eivor learns Kassandra's arrival activated it.",
+      "media": [
+        "Assassin's Creed Crossover Stories"
+      ],
+      "place": "Isle of Skye",
+      "refs": [
+        "Kassandra",
+        "Apples of Eden"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Desmond Miles activates the Isu towers, which the Assassins later identify as the cause of the 2020 magnetic anomaly.",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Desmond Miles"
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "label": "April 2019",
+      "text": "A leak names the next game as Assassin's Creed: Kingdom, after a poster in The Division 2 seems to tease it. The name is later corrected to Kingdoms, and Ubisoft's developers call the poster a coincidence.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 2020,
+      "label": "2020",
+      "text": "Layla Hassan, Shaun Hastings and Rebecca Crane receive coordinates in New England, exhume a Viking raider's remains and start the Animus session.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Layla Hassan",
+        "Shaun Hastings",
+        "Rebecca Crane"
+      ]
+    },
+    {
+      "year": 2020,
+      "label": "2020",
+      "text": "Layla enters the Norway simulation, stabilizes the magnetic field and is trapped. Basim escapes with the Staff of Hermes Trismegistus.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Layla Hassan",
+        "Basim Ibn Ishaq",
+        "Staff of Hermes Trismegistus"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "day": 29,
+      "label": "29 April 2020",
+      "text": "Ubisoft announces the game with an eight-hour art livestream by BossLogic. The cinematic trailer follows on 30 April.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 6,
+      "day": 24,
+      "label": "24 June 2020",
+      "text": "Creative director Ashraf Ismail steps down amid allegations of infidelity and sexual misconduct. Ubisoft fires him in August.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Ashraf Ismail"
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 7,
+      "day": 12,
+      "label": "12 July 2020",
+      "text": "Ubisoft shows further gameplay at the UbiForward event and gives the November release date.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "day": 10,
+      "label": "10 November 2020",
+      "text": "Release on PlayStation 4, Windows, Xbox One, Xbox Series X/S and Stadia.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "day": 12,
+      "label": "12 and 19 November 2020",
+      "text": "The PlayStation 5 version releases on 12 November in North America and 19 November in Europe.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "day": 17,
+      "label": "17 November 2020",
+      "text": "Ubisoft confirms more than 1.8 million players.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 5,
+      "day": 13,
+      "label": "13 May 2021",
+      "text": "Wrath of the Druids releases.",
+      "media": [
+        "Wrath of the Druids"
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 8,
+      "day": 12,
+      "label": "12 August 2021",
+      "text": "The Siege of Paris releases.",
+      "media": [
+        "The Siege of Paris"
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 10,
+      "label": "October 2021",
+      "text": "The free Discovery Tour: Viking Age releases.",
+      "media": [
+        "Discovery Tour: Viking Age"
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 12,
+      "day": 14,
+      "label": "14 December 2021",
+      "text": "The free crossover story A Fated Encounter releases.",
+      "media": [
+        "Assassin's Creed Crossover Stories"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "day": 9,
+      "label": "9 January 2022",
+      "text": "Valhalla, Origins and Odyssey are bundled as the Xbox-only Mythology Pack.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 2,
+      "label": "February 2022",
+      "text": "The game passes $1 billion in revenue.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 3,
+      "day": 10,
+      "label": "10 March 2022",
+      "text": "Dawn of Ragnarök releases.",
+      "media": [
+        "Dawn of Ragnarök"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 8,
+      "day": 2,
+      "label": "2 August 2022",
+      "text": "The free roguelite The Forgotten Saga releases.",
+      "media": [
+        "The Forgotten Saga"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 11,
+      "day": 29,
+      "label": "29 November 2022",
+      "text": "The Last Chapter releases a week before its planned 6 December date, with a Roshan mission, an always-on hood option and a final outfit inspired by Ezio.",
+      "media": [
+        "The Last Chapter"
+      ],
+      "refs": [
+        "Roshan"
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 12,
+      "label": "December 2022",
+      "text": "The PC version arrives on Steam. Sources give 6 December and 9 December.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "certainty": "disputed"
+    },
+    {
+      "year": 2023,
+      "month": 2,
+      "day": 5,
+      "label": "5 February 2023",
+      "text": "The Dawn of Ragnarök soundtrack by Stephanie Economou wins the first Grammy for Best Score Soundtrack for Video Games and Other Interactive Media.",
+      "media": [
+        "Dawn of Ragnarök"
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 10,
+      "label": "October 2023",
+      "text": "Assassin's Creed Mirage, a prequel about Basim Ibn Ishaq in 9th-century Baghdad, releases.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Basim Ibn Ishaq"
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "day": 9,
+      "label": "9 January 2024",
+      "text": "The game arrives on Xbox Game Pass.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed: Odyssey",
+      "kind": "successor-of",
+      "label": "previous game",
+      "note": "Kept dialogue choices and added a crossover story with Kassandra in 2021."
+    },
+    {
+      "to": "Assassin's Creed: Mirage",
+      "kind": "predecessor-of",
+      "label": "next game",
+      "note": "Mirage is a prequel about Basim Ibn Ishaq and was released in October 2023."
+    },
+    {
+      "to": "Wrath of the Druids",
+      "kind": "predecessor-of",
+      "label": "first expansion",
+      "note": "Released 13 May 2021."
+    },
+    {
+      "to": "The Siege of Paris",
+      "kind": "predecessor-of",
+      "label": "second expansion",
+      "note": "Released 12 August 2021."
+    },
+    {
+      "to": "Assassin's Creed Crossover Stories",
+      "kind": "predecessor-of",
+      "label": "crossover with Odyssey",
+      "note": "Released 14 December 2021."
+    },
+    {
+      "to": "Dawn of Ragnarök",
+      "kind": "predecessor-of",
+      "label": "third expansion",
+      "note": "Released 10 March 2022."
+    },
+    {
+      "to": "The Forgotten Saga",
+      "kind": "predecessor-of",
+      "label": "free roguelite update",
+      "note": "Released 2 August 2022."
+    },
+    {
+      "to": "The Last Chapter",
+      "kind": "predecessor-of",
+      "label": "free epilogue update",
+      "note": "Released 29 November 2022."
+    },
+    {
+      "to": "The Legend of Beowulf",
+      "kind": "predecessor-of",
+      "label": "pre-order mission"
+    }
+  ],
+  "appearances": [],
+  "trivia": [
+    {
+      "text": "A runic cipher in the website background, also seen in the trailers, decodes to stanza 77 of the Hávamál.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The Division 2 poster that seemed to tease the game was a coincidence: Massive Entertainment wanted Swedish iconography, according to narrative director Darby McDevitt.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "The raven companion's name, Sýnin, was chosen as the closest Old Norse term for insight, and the Eagle Vision of earlier games is called Odin Sight.",
+      "kind": "development"
+    },
+    {
+      "text": "Developers found that most records of the Viking expansion into Britain were written decades or centuries later by Anglo-Saxons who painted the Vikings as bloodthirsty invaders. The team wanted to show the Vikings' settlement and their effect on farming and the English language instead.",
+      "kind": "history"
+    },
+    {
+      "text": "Michael Crichton's Eaters of the Dead, a retelling of Beowulf, influenced the setting, according to Ashraf Ismail.",
+      "kind": "development"
+    },
+    {
+      "text": "Some developers later said they had wanted an exclusively female protagonist and chose Eivor as an exclusively female name, but executives refused. McDevitt said the gender choice was built into the narrative from the start.",
+      "kind": "development"
+    },
+    {
+      "text": "||Eivor's female avatar shows her own life, and the male avatar shows the appearance of the Isu Odin.||",
+      "kind": "continuity"
+    },
+    {
+      "text": "The Last Chapter adds a legacy outfit inspired by Ezio Auditore's look in Assassin's Creed II and a bonus mission with Roshan, a character from Mirage.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "Tourism Ireland promoted Wrath of the Druids to raise interest in visiting Ireland.",
+      "kind": "development"
+    },
+    {
+      "text": "The game added accessibility options such as audio menu narration, adjustable quick-time events and a Guaranteed Assassinate setting that skips the timing window.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed: Valhalla (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed:_Valhalla",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Valhalla (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Valhalla",
+      "site": "wikipedia"
+    },
+    {
+      "title": "Wrath of the Druids (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Wrath_of_the_Druids",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Siege of Paris (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Siege_of_Paris",
+      "site": "acwiki"
+    },
+    {
+      "title": "Dawn of Ragnarök (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Dawn_of_Ragnarök",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Forgotten Saga (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Forgotten_Saga",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Last Chapter (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Last_Chapter",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed Crossover Stories (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin's_Creed_Crossover_Stories",
+      "site": "acwiki"
+    },
+    {
+      "title": "Layla Hassan (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Layla_Hassan",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed fans name the worst entries in the franchise (ixbt)",
+      "url": "https://ixbt.games/en/news/2026/12/10/assassins-creed-fans-name-the-worst-entries-in-the-franchise-ac-odyssey-and-valhalla-among-anti-rating-leaders.amp.html",
+      "site": "press"
+    },
+    {
+      "title": "Assassin's Creed Valhalla is the weakest of the RPG trilogy, says fan (GAMINGbible)",
+      "url": "https://www.gamingbible.com/news/platform/assassins-creed-valhalla-is-the-weakest-of-the-rpg-trilogy-says-fan-589934-20231016",
+      "site": "press"
+    },
+    {
+      "title": "Assassin's Creed Valhalla is underrated, fans agree (GAMINGbible)",
+      "url": "https://www.gamingbible.com/news/assassins-creed-valhalla-is-underrated-fans-agree-609021-20240207",
+      "site": "press"
+    }
+  ]
+}

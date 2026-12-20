@@ -1,0 +1,698 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "count": 76,
+  "chains": [
+    [
+      {
+        "title": "Refresher Course",
+        "slug": "refresher-course",
+        "path": "research/cache/acwiki/text/re/refresher-course.wiki",
+        "date": "30 October 2012",
+        "location": "Grand Temple, New York, United States",
+        "source": "",
+        "length": 2752
+      },
+      {
+        "title": "A Deadly Performance",
+        "slug": "a-deadly-performance",
+        "path": "research/cache/acwiki/text/a-/a-deadly-performance.wiki",
+        "date": "18 April 1754",
+        "location": "London, Great Britain",
+        "source": "Haytham Kenway",
+        "length": 10326
+      },
+      {
+        "title": "Journey to the New World",
+        "slug": "journey-to-the-new-world",
+        "path": "research/cache/acwiki/text/jo/journey-to-the-new-world.wiki",
+        "date": "20 April - 8 July 1754",
+        "location": "Atlantic Ocean",
+        "source": "Haytham Kenway",
+        "length": 19776
+      },
+      {
+        "title": "Welcome to Boston",
+        "slug": "welcome-to-boston",
+        "path": "research/cache/acwiki/text/we/welcome-to-boston.wiki",
+        "date": "8 July 1754",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Haytham Kenway",
+        "length": 6309
+      },
+      {
+        "title": "Johnson's Errand",
+        "slug": "johnson-s-errand",
+        "path": "research/cache/acwiki/text/jo/johnson-s-errand.wiki",
+        "date": "8 July 1754",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Haytham Kenway",
+        "length": 9384
+      },
+      {
+        "title": "The Surgeon",
+        "slug": "the-surgeon",
+        "path": "research/cache/acwiki/text/th/the-surgeon.wiki",
+        "date": "10 July 1754",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Haytham Kenway",
+        "length": 11986
+      },
+      {
+        "title": "The Soldier",
+        "slug": "the-soldier",
+        "path": "research/cache/acwiki/text/th/the-soldier.wiki",
+        "date": "13 July 1754",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Haytham Kenway",
+        "length": 7567
+      },
+      {
+        "title": "Infiltrating Southgate",
+        "slug": "infiltrating-southgate",
+        "path": "research/cache/acwiki/text/in/infiltrating-southgate.wiki",
+        "date": "14 July 1754",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Haytham Kenway",
+        "length": 14414
+      },
+      {
+        "title": "Unconvinced",
+        "slug": "unconvinced",
+        "path": "research/cache/acwiki/text/un/unconvinced.wiki",
+        "date": "15 November 1754",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Haytham Kenway",
+        "length": 9416
+      },
+      {
+        "title": "Execution is Everything",
+        "slug": "execution-is-everything",
+        "path": "research/cache/acwiki/text/ex/execution-is-everything.wiki",
+        "date": "15 November 1754",
+        "location": "Frontier, British America",
+        "source": "Haytham Kenway",
+        "length": 5158
+      },
+      {
+        "title": "The Braddock Expedition (memory)",
+        "slug": "the-braddock-expedition-memory",
+        "path": "research/cache/acwiki/text/th/the-braddock-expedition-memory.wiki",
+        "date": "9 - 13 July 1755",
+        "location": "Near Fort Duquesne, Pennsylvania, British America",
+        "source": "Haytham Kenway",
+        "length": 23885
+      },
+      {
+        "title": "Hide and Seek (III)",
+        "slug": "hide-and-seek-iii",
+        "path": "research/cache/acwiki/text/hi/hide-and-seek-iii.wiki",
+        "date": "2 November 1760",
+        "location": "Kanatahséton, Kanièn:keh Nation Territory",
+        "source": "Ratonhnhaké:ton",
+        "length": 9806
+      },
+      {
+        "title": "Feathers and Trees",
+        "slug": "feathers-and-trees",
+        "path": "research/cache/acwiki/text/fe/feathers-and-trees.wiki",
+        "date": "4 October 1769",
+        "location": "Kanièn:keh Nation Territory",
+        "source": "Ratonhnhaké:ton",
+        "length": 5564
+      },
+      {
+        "title": "Hunting Lessons",
+        "slug": "hunting-lessons",
+        "path": "research/cache/acwiki/text/hu/hunting-lessons.wiki",
+        "date": "4 October 1769",
+        "location": "Kanièn:keh Nation Territory",
+        "source": "Ratonhnhaké:ton",
+        "length": 5635
+      },
+      {
+        "title": "Something to Remember",
+        "slug": "something-to-remember",
+        "path": "research/cache/acwiki/text/so/something-to-remember.wiki",
+        "date": "4 October 1769",
+        "location": "Kanatahséton, Kanièn:keh Nation Territory",
+        "source": "Ratonhnhaké:ton",
+        "length": 8866
+      },
+      {
+        "title": "A Boorish Man",
+        "slug": "a-boorish-man",
+        "path": "research/cache/acwiki/text/a-/a-boorish-man.wiki",
+        "date": "28 – 29 October 1769",
+        "location": "Davenport Homestead, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 11674
+      },
+      {
+        "title": "A Trip to Boston",
+        "slug": "a-trip-to-boston",
+        "path": "research/cache/acwiki/text/a-/a-trip-to-boston.wiki",
+        "date": "5 March 1770",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 10542
+      },
+      {
+        "title": "Boston's Most Wanted",
+        "slug": "boston-s-most-wanted",
+        "path": "research/cache/acwiki/text/bo/boston-s-most-wanted.wiki",
+        "date": "5 March 1770",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 5849
+      },
+      {
+        "title": "Lying Low",
+        "slug": "lying-low",
+        "path": "research/cache/acwiki/text/ly/lying-low.wiki",
+        "date": "5 March 1770",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 2182
+      },
+      {
+        "title": "Stop the Presses",
+        "slug": "stop-the-presses",
+        "path": "research/cache/acwiki/text/st/stop-the-presses.wiki",
+        "date": "6 March 1770",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 3767
+      },
+      {
+        "title": "The Lost Son's Return",
+        "slug": "the-lost-son-s-return",
+        "path": "research/cache/acwiki/text/th/the-lost-son-s-return.wiki",
+        "date": "18 March 1770",
+        "location": "Davenport Homestead, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 2161
+      },
+      {
+        "title": "River Rescue",
+        "slug": "river-rescue",
+        "path": "research/cache/acwiki/text/ri/river-rescue.wiki",
+        "date": "18 March 1770",
+        "location": "Davenport Homestead, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 2664
+      },
+      {
+        "title": "Training Begins",
+        "slug": "training-begins",
+        "path": "research/cache/acwiki/text/tr/training-begins.wiki",
+        "date": "18 March 1770",
+        "location": "Davenport Homestead, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 4531
+      },
+      {
+        "title": "The Hard Way",
+        "slug": "the-hard-way",
+        "path": "research/cache/acwiki/text/th/the-hard-way.wiki",
+        "date": "13 – 27 September 1773",
+        "location": "Davenport Homestead, Massachusetts Bay, British AmericaMartha's Vineyard, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 10545
+      },
+      {
+        "title": "On Johnson's Trail",
+        "slug": "on-johnson-s-trail",
+        "path": "research/cache/acwiki/text/on/on-johnson-s-trail.wiki",
+        "date": "12 October - 6 November 1773",
+        "location": "Davenport Homestead, Massachusetts Bay, British AmericaBoston, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 11141
+      },
+      {
+        "title": "The Angry Chef",
+        "slug": "the-angry-chef",
+        "path": "research/cache/acwiki/text/th/the-angry-chef.wiki",
+        "date": "3 December 1773",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 5290
+      },
+      {
+        "title": "The Tea Party",
+        "slug": "the-tea-party",
+        "path": "research/cache/acwiki/text/th/the-tea-party.wiki",
+        "date": "16 December 1773",
+        "location": "Boston, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 6257
+      },
+      {
+        "title": "Hostile Negotiations",
+        "slug": "hostile-negotiations",
+        "path": "research/cache/acwiki/text/ho/hostile-negotiations.wiki",
+        "date": "11 July 1774",
+        "location": "John's Town, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 6753
+      },
+      {
+        "title": "The Midnight Ride",
+        "slug": "the-midnight-ride",
+        "path": "research/cache/acwiki/text/th/the-midnight-ride.wiki",
+        "date": "18 April 1775",
+        "location": "Davenport Homestead, Massachusetts Bay, British America Boston, Massachusetts Bay, British America Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 10893
+      },
+      {
+        "title": "Lexington and Concord",
+        "slug": "lexington-and-concord",
+        "path": "research/cache/acwiki/text/le/lexington-and-concord.wiki",
+        "date": "19 April 1775",
+        "location": "Frontier, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 6786
+      },
+      {
+        "title": "Conflict Looms",
+        "slug": "conflict-looms",
+        "path": "research/cache/acwiki/text/co/conflict-looms.wiki",
+        "date": "15 – 17 June 1775",
+        "location": "Philadelphia, Pennsylvania, British America Charlestown, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 7827
+      },
+      {
+        "title": "Battle of Bunker Hill (memory)",
+        "slug": "battle-of-bunker-hill-memory",
+        "path": "research/cache/acwiki/text/ba/battle-of-bunker-hill-memory.wiki",
+        "date": "17 June 1775",
+        "location": "Charlestown, Massachusetts Bay, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 6083
+      },
+      {
+        "title": "Something on the Side",
+        "slug": "something-on-the-side",
+        "path": "research/cache/acwiki/text/so/something-on-the-side.wiki",
+        "date": "22 August 1775June 1776",
+        "location": "Davenport Homestead, Massachusetts Bay, British America New York City, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 11081
+      },
+      {
+        "title": "Bridewell Prison (memory)",
+        "slug": "bridewell-prison-memory",
+        "path": "research/cache/acwiki/text/br/bridewell-prison-memory.wiki",
+        "date": "June 1776",
+        "location": "New York City, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 15290
+      },
+      {
+        "title": "Public Execution",
+        "slug": "public-execution",
+        "path": "research/cache/acwiki/text/pu/public-execution.wiki",
+        "date": "28 June – 4 July 1776",
+        "location": "New York City, New York, British America Philadelphia, Pennsylvania, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 10409
+      },
+      {
+        "title": "Missing Supplies",
+        "slug": "missing-supplies",
+        "path": "research/cache/acwiki/text/mi/missing-supplies.wiki",
+        "date": "December 1777 – 7 January 1778",
+        "location": "Valley Forge, Pennsylvania, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 11487
+      },
+      {
+        "title": "Father and Son",
+        "slug": "father-and-son",
+        "path": "research/cache/acwiki/text/fa/father-and-son.wiki",
+        "date": "26 January 1778",
+        "location": "New York City, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 5232
+      },
+      {
+        "title": "The Foam and the Flames",
+        "slug": "the-foam-and-the-flames",
+        "path": "research/cache/acwiki/text/th/the-foam-and-the-flames.wiki",
+        "date": "26 January 1778",
+        "location": "New York City, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 5898
+      },
+      {
+        "title": "A Bitter End",
+        "slug": "a-bitter-end",
+        "path": "research/cache/acwiki/text/a-/a-bitter-end.wiki",
+        "date": "February 1778",
+        "location": "Coast of Martinique, Caribbean Sea",
+        "source": "Ratonhnhaké:ton",
+        "length": 7174
+      },
+      {
+        "title": "Alternate Methods",
+        "slug": "alternate-methods",
+        "path": "research/cache/acwiki/text/al/alternate-methods.wiki",
+        "date": "16 June 1778",
+        "location": "New York City, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 7984
+      },
+      {
+        "title": "Broken Trust",
+        "slug": "broken-trust",
+        "path": "research/cache/acwiki/text/br/broken-trust.wiki",
+        "date": "17 June 1778",
+        "location": "Frontier, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 7058
+      },
+      {
+        "title": "Battle of Monmouth (memory)",
+        "slug": "battle-of-monmouth-memory",
+        "path": "research/cache/acwiki/text/ba/battle-of-monmouth-memory.wiki",
+        "date": "28 June 1778",
+        "location": "Monmouth, New Jersey, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 5060
+      },
+      {
+        "title": "Battle of the Chesapeake (memory)",
+        "slug": "battle-of-the-chesapeake-memory",
+        "path": "research/cache/acwiki/text/ba/battle-of-the-chesapeake-memory.wiki",
+        "date": "5 September 1781",
+        "location": "Chesapeake Bay, Virginia, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 9044
+      },
+      {
+        "title": "Lee's Last Stand",
+        "slug": "lee-s-last-stand",
+        "path": "research/cache/acwiki/text/le/lee-s-last-stand.wiki",
+        "date": "16 September 1781",
+        "location": "New York City, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 9393
+      },
+      {
+        "title": "Laid to Rest",
+        "slug": "laid-to-rest",
+        "path": "research/cache/acwiki/text/la/laid-to-rest.wiki",
+        "date": "1782",
+        "location": "New York City, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 5866
+      },
+      {
+        "title": "Chasing Lee",
+        "slug": "chasing-lee",
+        "path": "research/cache/acwiki/text/ch/chasing-lee.wiki",
+        "date": "2 October 1782 – April 1783",
+        "location": "Boston, Massachusetts, United StatesFrontier, United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 6494
+      },
+      {
+        "title": "Davenport Homestead (memory)",
+        "slug": "davenport-homestead-memory",
+        "path": "research/cache/acwiki/text/da/davenport-homestead-memory.wiki",
+        "date": "1783",
+        "location": "Davenport Homestead, Massachusetts, United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 1336
+      },
+      {
+        "title": "Kanatahséton (memory)",
+        "slug": "kanatahseton-memory",
+        "path": "research/cache/acwiki/text/ka/kanatahseton-memory.wiki",
+        "date": "15 November 1783",
+        "location": "Kanatahséton, Mohawk Valley, United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 2484
+      },
+      {
+        "title": "Evacuation Day",
+        "slug": "evacuation-day",
+        "path": "research/cache/acwiki/text/ev/evacuation-day.wiki",
+        "date": "25 November 1783",
+        "location": "New York City, New York, United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 1299
+      }
+    ],
+    [
+      {
+        "title": "Awaken",
+        "slug": "awaken",
+        "path": "research/cache/acwiki/text/aw/awaken.wiki",
+        "date": "",
+        "location": "Frontier, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 9880
+      },
+      {
+        "title": "Warn the Village",
+        "slug": "warn-the-village",
+        "path": "research/cache/acwiki/text/wa/warn-the-village.wiki",
+        "date": "",
+        "location": "Frontier, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 9721
+      },
+      {
+        "title": "Sky World Journey (Infamy)",
+        "slug": "sky-world-journey-infamy",
+        "path": "research/cache/acwiki/text/sk/sky-world-journey-infamy.wiki",
+        "date": "",
+        "location": "Frontier, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 6090
+      },
+      {
+        "title": "One-Man Wolf Pack",
+        "slug": "one-man-wolf-pack",
+        "path": "research/cache/acwiki/text/on/one-man-wolf-pack.wiki",
+        "date": "",
+        "location": "Frontier, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 6693
+      },
+      {
+        "title": "Path of Revenge",
+        "slug": "path-of-revenge",
+        "path": "research/cache/acwiki/text/pa/path-of-revenge.wiki",
+        "date": "",
+        "location": "Frontier, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 4644
+      },
+      {
+        "title": "Justice Served",
+        "slug": "justice-served",
+        "path": "research/cache/acwiki/text/ju/justice-served.wiki",
+        "date": "",
+        "location": "Frontier, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 7303
+      },
+      {
+        "title": "Prison Break",
+        "slug": "prison-break",
+        "path": "research/cache/acwiki/text/pr/prison-break.wiki",
+        "date": "",
+        "location": "Boston, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 8815
+      },
+      {
+        "title": "Sky World Journey (Betrayal)",
+        "slug": "sky-world-journey-betrayal",
+        "path": "research/cache/acwiki/text/sk/sky-world-journey-betrayal.wiki",
+        "date": "",
+        "location": "Boston, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 3510
+      },
+      {
+        "title": "Dive Bomb",
+        "slug": "dive-bomb",
+        "path": "research/cache/acwiki/text/di/dive-bomb.wiki",
+        "date": "",
+        "location": "Boston, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 3426
+      },
+      {
+        "title": "Consequences (III)",
+        "slug": "consequences-iii",
+        "path": "research/cache/acwiki/text/co/consequences-iii.wiki",
+        "date": "",
+        "location": "Boston, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 6566
+      },
+      {
+        "title": "Return to Sender",
+        "slug": "return-to-sender",
+        "path": "research/cache/acwiki/text/re/return-to-sender.wiki",
+        "date": "",
+        "location": "Boston, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 9522
+      },
+      {
+        "title": "Man of Mettle",
+        "slug": "man-of-mettle",
+        "path": "research/cache/acwiki/text/ma/man-of-mettle.wiki",
+        "date": "",
+        "location": "Boston, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 7273
+      },
+      {
+        "title": "Pieces in Motion",
+        "slug": "pieces-in-motion",
+        "path": "research/cache/acwiki/text/pi/pieces-in-motion.wiki",
+        "date": "",
+        "location": "Boston, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 7515
+      },
+      {
+        "title": "Aquila Unchained",
+        "slug": "aquila-unchained",
+        "path": "research/cache/acwiki/text/aq/aquila-unchained.wiki",
+        "date": "",
+        "location": "Boston, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 7320
+      },
+      {
+        "title": "Escape to New York",
+        "slug": "escape-to-new-york",
+        "path": "research/cache/acwiki/text/es/escape-to-new-york.wiki",
+        "date": "",
+        "location": "Boston, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 6475
+      },
+      {
+        "title": "Dark Waters",
+        "slug": "dark-waters",
+        "path": "research/cache/acwiki/text/da/dark-waters.wiki",
+        "date": "",
+        "location": "East Coast, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 6572
+      },
+      {
+        "title": "Sky World Journey (Redemption)",
+        "slug": "sky-world-journey-redemption",
+        "path": "research/cache/acwiki/text/sk/sky-world-journey-redemption.wiki",
+        "date": "",
+        "location": "New York City, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 5571
+      },
+      {
+        "title": "The Parting of the Blue Sea",
+        "slug": "the-parting-of-the-blue-sea",
+        "path": "research/cache/acwiki/text/th/the-parting-of-the-blue-sea.wiki",
+        "date": "",
+        "location": "New York City, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 4754
+      },
+      {
+        "title": "Feeding the Masses",
+        "slug": "feeding-the-masses",
+        "path": "research/cache/acwiki/text/fe/feeding-the-masses.wiki",
+        "date": "",
+        "location": "New York City, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 6204
+      },
+      {
+        "title": "One Step at a Time",
+        "slug": "one-step-at-a-time",
+        "path": "research/cache/acwiki/text/on/one-step-at-a-time.wiki",
+        "date": "",
+        "location": "New York City, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 4522
+      },
+      {
+        "title": "The Signal",
+        "slug": "the-signal",
+        "path": "research/cache/acwiki/text/th/the-signal.wiki",
+        "date": "",
+        "location": "New York City, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 3849
+      },
+      {
+        "title": "Halls of Injustice",
+        "slug": "halls-of-injustice",
+        "path": "research/cache/acwiki/text/ha/halls-of-injustice.wiki",
+        "date": "",
+        "location": "New York City, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 4379
+      },
+      {
+        "title": "Inevitable Confrontation",
+        "slug": "inevitable-confrontation",
+        "path": "research/cache/acwiki/text/in/inevitable-confrontation.wiki",
+        "date": "1784 – 1789",
+        "location": "New York City, Kingdom of the United States",
+        "source": "Ratonhnhaké:ton",
+        "length": 7709
+      }
+    ],
+    [
+      {
+        "title": "Traitor in Our Midst",
+        "slug": "traitor-in-our-midst",
+        "path": "research/cache/acwiki/text/tr/traitor-in-our-midst.wiki",
+        "date": "September 1780",
+        "location": "West Point, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 3566
+      },
+      {
+        "title": "Showing Traitors the Way",
+        "slug": "showing-traitors-the-way",
+        "path": "research/cache/acwiki/text/sh/showing-traitors-the-way.wiki",
+        "date": "September 1780",
+        "location": "West Point, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 3423
+      },
+      {
+        "title": "A Spy Among Us",
+        "slug": "a-spy-among-us",
+        "path": "research/cache/acwiki/text/a-/a-spy-among-us.wiki",
+        "date": "23 September 1780",
+        "location": "West Point, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 5011
+      },
+      {
+        "title": "Battle of West Point (memory)",
+        "slug": "battle-of-west-point-memory",
+        "path": "research/cache/acwiki/text/ba/battle-of-west-point-memory.wiki",
+        "date": "24 September 1780",
+        "location": "West Point, New York, British America",
+        "source": "Ratonhnhaké:ton",
+        "length": 3074
+      }
+    ]
+  ],
+  "loose": []
+}

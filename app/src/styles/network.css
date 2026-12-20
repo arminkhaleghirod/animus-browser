@@ -1,0 +1,961 @@
+/*
+  The network: an investigator's link chart pinned inside the file.
+  Files are small plates whose outline tells their kind; links are ruled lines whose stroke tells their certainty.
+  Ink and steel for the chart, cyan for what the reader is touching, black bars for what is classified.
+*/
+
+/* ---------- Header form: three cells under the title ---------- */
+
+.file__fields > .netform {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.15fr) minmax(0, 1fr);
+}
+
+.netform .cell:last-child {
+  border-right: 0;
+}
+
+.netform .cell {
+  border-bottom: 0;
+}
+
+/* Checkboxes printed on the form */
+.ticks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.95rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.tick {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  line-height: 1.3;
+  color: var(--ink-2);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tick input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tick__box {
+  flex: none;
+  width: 0.75rem;
+  height: 0.75rem;
+  border: 1px solid var(--ink-3);
+  border-radius: 1px;
+  transition:
+    background-color var(--t-state) var(--ease-out),
+    border-color var(--t-state) var(--ease-out);
+}
+
+.tick input:checked + .tick__box {
+  background: var(--ink);
+  border-color: var(--ink);
+  box-shadow: inset 0 0 0 2px var(--sheet);
+}
+
+.tick input:not(:checked) ~ .tick__label {
+  color: var(--ink-3);
+}
+
+.tick input:checked ~ .tick__label {
+  color: var(--ink);
+}
+
+.tick:hover .tick__box {
+  border-color: var(--cyan-ink);
+}
+
+.tick:hover .tick__label {
+  color: var(--cyan-ink);
+}
+
+.tick input:focus-visible + .tick__box {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.ticks:disabled .tick {
+  cursor: default;
+}
+
+.tick--mentions,
+.tick--between {
+  margin-top: 0.45rem;
+}
+
+.tick--between {
+  display: flex;
+  width: max-content;
+  padding-top: 0.45rem;
+  border-top: 1px dotted var(--rule);
+}
+
+.linesample,
+.platesample {
+  flex: none;
+  overflow: visible;
+}
+
+.platesample .pmark {
+  fill: var(--sheet);
+  stroke: var(--ink-2);
+}
+
+/* A static key of the line styles, for a traced chain */
+.wirekey {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.95rem;
+}
+
+.wirekey li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+/* ---------- A name field backed by suggest ---------- */
+
+.finder {
+  position: relative;
+  min-width: 0;
+}
+
+.finder + .finder {
+  margin-top: 0.45rem;
+}
+
+.finder__input {
+  display: block;
+  width: 100%;
+  height: 2rem;
+  padding: 0 0.55rem;
+  font-family: var(--font-text);
+  font-size: var(--text-small);
+  color: var(--ink);
+  background: var(--sheet-sunk);
+  border: 0;
+  border-bottom: 1px solid var(--ink-3);
+  border-radius: var(--radius-paper) var(--radius-paper) 0 0;
+  transition:
+    border-color var(--t-state) var(--ease-out),
+    background-color var(--t-state) var(--ease-out);
+}
+
+.finder__input::placeholder {
+  color: var(--ink-3);
+  opacity: 1;
+}
+
+.finder__input:hover {
+  border-bottom-color: var(--ink);
+}
+
+.finder__input:focus {
+  background: var(--sheet);
+  border-bottom-color: var(--cyan-ink);
+}
+
+.finder--large .finder__input {
+  max-width: 34rem;
+  height: 2.75rem;
+  padding: 0 0.8rem;
+  font-size: var(--text-lead);
+}
+
+.finder--large {
+  margin-top: var(--s4);
+}
+
+.finder__list {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 3px);
+  left: 0;
+  width: max-content;
+  min-width: max(100%, 15rem);
+  max-width: 26rem;
+  padding: 0.25rem 0;
+  background: var(--sheet);
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-paper);
+  box-shadow: var(--shadow-card);
+}
+
+.finder__option {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: var(--s4);
+  align-items: baseline;
+  padding: 0.42rem 0.75rem;
+  cursor: pointer;
+}
+
+.finder__option.is-active {
+  background: var(--cyan-wash);
+}
+
+.finder__name {
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  font-weight: 600;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.finder__kind {
+  font-family: var(--font-form);
+  font-size: var(--text-label);
+  font-weight: 600;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.finder__tagline {
+  grid-column: 1 / -1;
+  overflow: hidden;
+  font-size: var(--text-small);
+  color: var(--ink-3);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.finder__none {
+  padding: 0.5rem 0.75rem;
+  font-family: var(--font-text);
+  font-size: var(--text-small);
+  color: var(--ink-2);
+}
+
+/* ---------- The chart itself ---------- */
+
+.file__body:has(> .chart:first-child) {
+  padding-top: var(--s5);
+}
+
+.chart {
+  position: relative;
+  height: max(30rem, 70vh);
+  margin: 0 var(--s5) var(--s7);
+  overflow: hidden;
+  background-color: var(--sheet);
+  background-image: radial-gradient(circle at 1px 1px, var(--rule) 1px, transparent 1.4px);
+  background-size: 24px 24px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-paper);
+}
+
+.chart:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.chart--blank {
+  display: grid;
+  place-items: center;
+}
+
+.chart__wait {
+  animation: blank-pulse 1.4s ease-in-out infinite;
+  padding: 0.3rem 0.6rem;
+  background: var(--sheet);
+}
+
+.chart__svg {
+  display: block;
+  max-width: none;
+  cursor: grab;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.chart__svg:active {
+  cursor: grabbing;
+}
+
+.chart__world.is-gliding {
+  transition: transform var(--t-reveal) var(--ease-out);
+}
+
+/* Lines: the stroke is the certainty */
+.wire__line,
+.wire__outer,
+.wire__inner {
+  fill: none;
+}
+
+.wire__line {
+  stroke: var(--ink-2);
+  stroke-width: 1.1;
+}
+
+.wire--inferred .wire__line {
+  stroke-dasharray: 6 4;
+}
+
+.wire--theory .wire__line {
+  stroke-width: 1.9;
+  stroke-dasharray: 0.1 4.2;
+  stroke-linecap: round;
+}
+
+.wire--non-canon .wire__line {
+  stroke: var(--ink-3);
+  stroke-dasharray: 9 3 2 3;
+}
+
+.wire__outer {
+  stroke: var(--ink-2);
+  stroke-width: 4.2;
+}
+
+.wire__inner {
+  stroke: var(--sheet);
+  stroke-width: 1.8;
+}
+
+.wire--mention .wire__line {
+  stroke: var(--steel);
+  stroke-width: 1;
+}
+
+.wire__arrow {
+  fill: var(--ink-2);
+}
+
+.wire {
+  transition: opacity var(--t-state) var(--ease-out);
+}
+
+.wire.is-dim {
+  opacity: 0.16;
+}
+
+.wire.is-lit .wire__line {
+  stroke: var(--ink);
+  stroke-width: 1.6;
+}
+
+.wire.is-lit.wire--theory .wire__line {
+  stroke-width: 2.3;
+}
+
+.wire.is-lit .wire__outer {
+  stroke: var(--ink);
+}
+
+.wire.is-lit .wire__arrow {
+  fill: var(--ink);
+}
+
+/* What a line says, written on it */
+.linklabel {
+  pointer-events: none;
+  transition: opacity var(--t-state) var(--ease-out);
+}
+
+.linklabel rect {
+  fill: var(--sheet);
+}
+
+.linklabel text {
+  font-family: var(--font-form);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-anchor: middle;
+  fill: var(--ink-2);
+}
+
+.linklabel--mention text {
+  fill: var(--ink-3);
+  font-style: italic;
+}
+
+.linklabel.is-dim {
+  opacity: 0.25;
+}
+
+/* A classified link: a black bar where its label would be */
+.linkbar {
+  fill: var(--bar);
+  stroke: var(--bar-edge);
+  stroke-width: 1;
+  cursor: pointer;
+  transition: fill var(--t-state) var(--ease-out);
+}
+
+.linkbar:hover {
+  fill: var(--red);
+}
+
+/* Plates */
+.cnode {
+  cursor: pointer;
+  outline: none;
+  transition: opacity var(--t-state) var(--ease-out);
+}
+
+.cnode__hit {
+  fill: transparent;
+}
+
+.pmark {
+  fill: var(--sheet);
+  stroke: var(--ink);
+  transition:
+    stroke var(--t-state) var(--ease-out),
+    fill var(--t-state) var(--ease-out);
+}
+
+.pmark__dot {
+  fill: var(--ink);
+}
+
+.pmark--theory {
+  stroke-dasharray: 0.1 3.2;
+  stroke-linecap: round;
+}
+
+.cnode--record .pmark {
+  fill: var(--sheet-sunk);
+  stroke: var(--ink-3);
+}
+
+.cnode--focus .pmark {
+  fill: var(--ink);
+  stroke: var(--ink);
+}
+
+.cnode--focus .pmark__dot {
+  fill: var(--sheet);
+}
+
+.cnode--focus .pmark--theory {
+  stroke-dasharray: none;
+}
+
+.cnode__reticle {
+  fill: none;
+  stroke: var(--ink-3);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+.cnode__ring {
+  fill: none;
+  stroke: var(--cyan);
+  stroke-width: 2;
+}
+
+.cnode__bar {
+  fill: var(--bar);
+  stroke: var(--bar-edge);
+  stroke-width: 1;
+  transition: fill var(--t-state) var(--ease-out);
+}
+
+.cnode--hidden:hover .cnode__bar {
+  fill: var(--red);
+}
+
+.cname {
+  font-family: var(--font-form);
+  font-size: 12.5px;
+  font-weight: 500;
+  text-anchor: middle;
+  fill: var(--ink-2);
+  paint-order: stroke;
+  stroke: var(--sheet);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+  transition: fill var(--t-state) var(--ease-out);
+}
+
+.cnode--major .cname {
+  font-weight: 600;
+  fill: var(--ink);
+}
+
+.cname--focus {
+  font-family: var(--font-text);
+  font-size: 17px;
+  font-weight: 650;
+  fill: var(--ink);
+  stroke-width: 5px;
+}
+
+.cnode:hover .pmark,
+.cnode.is-selected .pmark {
+  stroke: var(--cyan-ink);
+}
+
+.cnode--focus:hover .pmark,
+.cnode--focus.is-selected .pmark {
+  fill: var(--cyan-ink);
+  stroke: var(--cyan-ink);
+}
+
+.cnode:hover .cname,
+.cnode.is-selected .cname {
+  fill: var(--cyan-ink);
+}
+
+.cnode.is-dim {
+  opacity: 0.32;
+}
+
+/* View controls, top left */
+.chart__tools {
+  position: absolute;
+  top: var(--s3);
+  left: var(--s3);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-paper);
+  background: var(--sheet);
+}
+
+.chart__tool {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  color: var(--ink-2);
+  transition:
+    background-color var(--t-state) var(--ease-out),
+    color var(--t-state) var(--ease-out);
+}
+
+.chart__tool + .chart__tool {
+  border-top: 1px solid var(--rule);
+}
+
+.chart__tool svg {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+.chart__tool:hover {
+  background: var(--cyan-wash);
+  color: var(--ink);
+}
+
+.chart__tool:active {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.chart__tool:focus-visible {
+  outline-offset: -3px;
+}
+
+/* Key to the plates, bottom left */
+.chart__key {
+  position: absolute;
+  left: var(--s3);
+  bottom: var(--s3);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.85rem;
+  max-width: calc(100% - var(--s6));
+  padding: 0.3rem 0.6rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  color: var(--ink-2);
+  background: color-mix(in srgb, var(--sheet) 88%, transparent);
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--radius-paper);
+  pointer-events: none;
+}
+
+.chart__key li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.chart__key .pmark {
+  fill: var(--sheet);
+  stroke: var(--ink-2);
+}
+
+/* The selected file's tab, pinned to the chart's top right */
+.filetab {
+  position: absolute;
+  top: var(--s3);
+  right: var(--s3);
+  width: 19rem;
+  max-width: calc(100% - 5rem);
+}
+
+.filetab__tab {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s3);
+  padding: 0.35rem 0.35rem 0.3rem 0.7rem;
+  background: var(--ink);
+  color: var(--on-ink);
+  border-radius: var(--radius-tab) var(--radius-tab) 0 0;
+}
+
+.filetab__tab .form-label {
+  color: var(--on-ink);
+}
+
+.filetab__span {
+  font-size: var(--text-small);
+  letter-spacing: 0.04em;
+  opacity: 0.8;
+}
+
+.filetab__close {
+  display: grid;
+  place-items: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-left: var(--s1);
+  border-radius: var(--radius-paper);
+  color: var(--on-ink);
+}
+
+.filetab__close svg {
+  width: 0.85rem;
+  height: 0.85rem;
+}
+
+.filetab__close:hover {
+  background: color-mix(in srgb, var(--on-ink) 18%, transparent);
+}
+
+.filetab__body {
+  padding: var(--s4);
+  background: var(--sheet);
+  border: 1px solid var(--ink);
+  border-radius: 0 var(--radius-paper) var(--radius-paper) var(--radius-paper);
+  box-shadow: var(--shadow-card);
+}
+
+.filetab__name {
+  font-family: var(--font-text);
+  font-size: 1.125rem;
+  font-weight: 650;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.filetab__tagline {
+  margin-top: 0.25rem;
+  font-size: var(--text-ui);
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+
+.filetab__stamp {
+  margin-top: var(--s2);
+}
+
+.filetab__note {
+  margin-top: var(--s2);
+  font-size: var(--text-small);
+  color: var(--ink-3);
+}
+
+.filetab__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin-top: var(--s4);
+}
+
+.filetab__actions .btn--cell {
+  margin-top: 0;
+}
+
+/* ---------- Under the chart ---------- */
+
+.netnote {
+  max-width: var(--measure);
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.netnote + .netnote {
+  margin-top: var(--s3);
+}
+
+.netnote .btn--cell {
+  margin-left: var(--s2);
+  vertical-align: baseline;
+}
+
+.netactions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s3);
+}
+
+/* The links as plain ruled lines */
+.netlist {
+  display: flex;
+  flex-direction: column;
+}
+
+.netlist__line {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr) auto;
+  column-gap: var(--s4);
+  align-items: baseline;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.netlist__line:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.netlist__line--sentence {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.netlist__line--step {
+  grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+}
+
+.netlist__phrase {
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  color: var(--ink-3);
+}
+
+.netlist__name,
+.netlist__sentence {
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.netlist__note {
+  font-style: italic;
+  color: var(--ink-3);
+}
+
+.netlist__verb {
+  padding: 0 0.15rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  color: var(--ink-3);
+}
+
+.netlist__step {
+  font-family: var(--font-machine);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+}
+
+.netlist__stamp {
+  justify-self: end;
+}
+
+.netlist__grade {
+  font-family: var(--font-form);
+  font-size: var(--text-label);
+  font-weight: 600;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.netlist__line > .netlist__bar {
+  grid-column: 1 / -2;
+  justify-self: start;
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  text-align: left;
+}
+
+.netlist__line--step > .netlist__bar {
+  grid-column: 2 / -2;
+}
+
+.netlist__more summary {
+  width: max-content;
+  font-family: var(--font-form);
+  font-size: var(--text-ui);
+  font-weight: 500;
+  color: var(--cyan-ink);
+  cursor: pointer;
+}
+
+.netlist__more summary::marker {
+  color: var(--steel);
+}
+
+.netlist__more summary:hover {
+  background: var(--cyan-wash);
+}
+
+.netlist__more[open] summary {
+  margin-bottom: var(--s4);
+}
+
+/* ---------- Header pieces ---------- */
+
+.nettitle__to {
+  padding: 0 0.15em;
+  font-family: var(--font-form);
+  font-size: 0.45em;
+  font-weight: 600;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  vertical-align: 0.35em;
+  color: var(--ink-3);
+}
+
+.netsteps {
+  font-family: var(--font-machine);
+  font-size: 1.5rem;
+  letter-spacing: 0.04em;
+}
+
+/* ---------- Choosing a subject ---------- */
+
+.tracer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto;
+  gap: var(--s3);
+  align-items: center;
+  max-width: 48rem;
+  margin-top: var(--s4);
+}
+
+.tracer .finder__input {
+  height: 2.5rem;
+  font-size: var(--text-ui);
+}
+
+.tracer__hint {
+  margin-top: var(--s3);
+}
+
+.netstarts {
+  columns: 2;
+  column-gap: var(--s6);
+  max-width: 48rem;
+}
+
+.netstarts li {
+  break-inside: avoid;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.netstarts__link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0;
+}
+
+.netstarts__link svg {
+  flex: none;
+}
+
+.netstarts__link .pmark {
+  fill: var(--sheet);
+  stroke: var(--ink);
+}
+
+.netstarts__name {
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  font-weight: 600;
+  color: var(--ink);
+  transition: color var(--t-state) var(--ease-out);
+}
+
+.netstarts__kind {
+  margin-left: auto;
+  font-family: var(--font-form);
+  font-size: var(--text-label);
+  font-weight: 600;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.netstarts__link:hover .netstarts__name {
+  color: var(--cyan-ink);
+}
+
+.netstarts__link:hover .pmark {
+  stroke: var(--cyan-ink);
+}
+
+@media (max-width: 1280px) {
+  .file__fields > .netform {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .netform .cell:nth-child(2) {
+    border-right: 0;
+  }
+
+  .netform .cell:nth-child(3) {
+    grid-column: 1 / -1;
+    border-top: 1px solid var(--rule);
+  }
+
+  .netform:not(.netform--path) .cell:nth-child(3) .cell__value {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--s4);
+  }
+
+  .netform:not(.netform--path) .cell:nth-child(3) .finder + .finder {
+    margin-top: 0;
+  }
+
+  .chart {
+    margin-inline: var(--s3);
+  }
+}
+
+/* The filter form, folded away in a short window: one line and the control that opens it. */
+.net-folded {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2) var(--s4);
+}
+
+.net-folded .btn--cell {
+  margin-top: 0;
+}

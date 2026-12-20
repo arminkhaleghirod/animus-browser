@@ -1,0 +1,81 @@
+{
+  "assignment": "stage-c",
+  "batch": 80,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "byzantine-rite-of-the-templar-order",
+      "title": "Byzantine Rite of the Templar Order",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/by/byzantine-rite-of-the-templar-order.wiki",
+      "source_chars": 26266,
+      "wikipedia": null,
+      "output": "data/entities/faction/byzantine-rite-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Templar branch backing Ahmet and Manuel"
+        }
+      ]
+    },
+    {
+      "id": "louisiana-brotherhood-of-assassins",
+      "title": "Louisiana Brotherhood of Assassins",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/lo/louisiana-brotherhood-of-assassins.wiki",
+      "source_chars": 24696,
+      "wikipedia": null,
+      "output": "data/entities/faction/louisiana-brotherhood-of-assassins.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Assassin cell in Louisiana, Aveline's local order"
+        }
+      ]
+    },
+    {
+      "id": "courtesan",
+      "title": "Courtesan",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/co/courtesan.wiki",
+      "source_chars": 23718,
+      "wikipedia": null,
+      "output": "data/entities/faction/courtesan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Courtesan guild Ezio re-establishes through Solari and Claudia."
+        }
+      ]
+    },
+    {
+      "id": "mercenary",
+      "title": "Mercenary",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/me/mercenary.wiki",
+      "source_chars": 22563,
+      "wikipedia": null,
+      "output": "data/entities/faction/mercenary.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Guild Ezio wins over to fight the Borgia towers."
+        },
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Kassandra's profession; bounty system drives the mercenary mechanics"
+        }
+      ]
+    }
+  ]
+}

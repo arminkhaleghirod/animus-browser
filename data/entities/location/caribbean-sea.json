@@ -1,0 +1,130 @@
+{
+  "id": "caribbean-sea",
+  "type": "location",
+  "wiki_title": "Caribbean Sea",
+  "name": "Caribbean Sea",
+  "aliases": [],
+  "tagline": "Sea of the Atlantic bordered by the Caribbean islands and Central America",
+  "summary": "The Caribbean Sea is part of the Atlantic Ocean, bordered by the Caribbean islands, Central America and South America. It is the sea of the Golden Age of Piracy in the 1710s and was sailed again in the 1770s.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1710,
+    "end": 1779,
+    "label": "Golden Age of Piracy and American Revolution"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Atlantic Ocean",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Trade, piracy and war",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed III"
+      ],
+      "body": "The name comes from the Carib people, who lived on the islands before the [[Age of Discovery]]. The sea is bordered by the [[Caribbean]] islands, Central America and [[South America]], and it is part of the [[Atlantic Ocean]].\n\n[[Europe]]an empires relied on the islands for sugar and coffee beans, both in high demand. In the 1710s, during the [[Golden Age of Piracy]], merchant ships on the sea became targets for pirates, among them [[Edward Kenway]], [[Benjamin Hornigold]], [[Edward Thatch]] and [[Charles Vane]].\n\nEdward's grandson, the Assassin [[Ratonhnhaké:ton]], sailed these waters several times in the 1770s as captain of the [[Aquila]]. During the [[American Revolutionary War]] the [[Continental Congress]] reasoned that raiding shipping here would cut trade and make the war look too costly to the British, who might then surrender."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1710,
+      "circa": true,
+      "label": "1710s",
+      "text": "Pirates including Edward Kenway, Benjamin Hornigold, Edward Thatch and Charles Vane prey on trade ships during the Golden Age of Piracy.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "Golden Age of Piracy"
+      ]
+    },
+    {
+      "year": 1770,
+      "circa": true,
+      "label": "1770s",
+      "text": "Ratonhnhaké:ton sails the sea several times as captain of the Aquila.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Ratonhnhaké:ton",
+        "Aquila"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Atlantic Ocean",
+      "kind": "part-of",
+      "label": "ocean"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "occurred-at",
+      "label": "pirate active here"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "occurred-at",
+      "label": "sailed here as captain"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "main-setting"
+    },
+    {
+      "media": "Freedom Cry",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Reflections",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "setting"
+    },
+    {
+      "media": "Dead Men's Gold",
+      "role": "setting"
+    },
+    {
+      "media": "Caribbean Sea, 1713 CE",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Caribbean Sea",
+      "url": "https://assassinscreed.fandom.com/wiki/Caribbean_Sea",
+      "site": "acwiki"
+    }
+  ]
+}

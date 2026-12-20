@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 29,
+  "of": 61,
+  "group": "chain 13 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/29.md",
+  "pages": [
+    {
+      "title": "Seeking Answers",
+      "slug": "seeking-answers",
+      "path": "research/cache/acwiki/text/se/seeking-answers.wiki",
+      "date": "c. 422 BCE",
+      "location": "Knossos Palace, Messara, Greece",
+      "source": "Kassandra",
+      "length": 4826
+    },
+    {
+      "title": "He Waits",
+      "slug": "he-waits",
+      "path": "research/cache/acwiki/text/he/he-waits.wiki",
+      "date": "c. 422 BCE",
+      "location": "Labyrinth of Lost Souls, Messara, Greece",
+      "source": "Kassandra",
+      "length": 18114
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "madrasah-al-kallasah",
+  "type": "location",
+  "wiki_title": "Madrasah Al-Kallāsah",
+  "name": "Madrasah Al-Kallāsah",
+  "aliases": [],
+  "tagline": "Damascus school and power base of the scholar Jubair al Hakim",
+  "summary": "The Madrasah Al-Kallāsah stood in the Middle District of Damascus. It was the school of Jubair al Hakim, chief scholar to Saladin, and the place from which he ran a campaign to burn the city's books in 1191.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1191,
+    "end": 1191,
+    "label": "Damascus, 1191"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Damascus"
+  },
+  "sections": [
+    {
+      "heading": "The school of Jubair al Hakim",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "The Madrasah Al-Kallāsah stood in the Middle District of [[Damascus]]. Madrasah is Arabic for school, and this one belonged to [[Jubair al Hakim]], chief scholar to Sultan [[Saladin|Salāḥ ad-Dīn]]. He ran his affairs from it.\n\nIn 1191 Jubair directed a campaign from the building to burn the city's books and erase knowledge of the past. His students gathered inside to hear him preach, and he then sent them through Damascus to take books and parchments from the people and put them to the fire. Jubair seldom left the company of his most devoted followers, so the madrasah was the surest place to find him.\n\nThat same year the [[Assassin]] [[Altaïr Ibn-La'Ahad]] was sent to kill Jubair. Altaïr heard that the scholar would hold another gathering at the madrasah, went in, and saw Jubair ||throw a dissenting scholar into a bonfire||. Jubair then moved to a nearby garden to oversee a burning of his own, and ||there, as he addressed the crowd, Altaïr killed him||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Jubair al Hakim directs his campaign against books from the madrasah, sending his students out each day to collect them for burning.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Damascus",
+      "refs": [
+        "Jubair al Hakim"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Altaïr Ibn-La'Ahad enters the madrasah during a gathering and ||sees Jubair throw a dissenting scholar into a bonfire||. ||Altaïr then kills Jubair in a nearby garden||.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Damascus",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Jubair al Hakim"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Damascus",
+      "kind": "located-in",
+      "label": "city",
+      "note": "It stood in the Middle District of the city."
+    },
+    {
+      "to": "Jubair al Hakim",
+      "kind": "owned-by",
+      "label": "chief scholar",
+      "note": "The madrasah was his school and his centre of power."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "setting",
+      "note": "Altaïr goes there to find Jubair al Hakim during his book burning."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Madrasah Al-Kallāsah",
+      "url": "https://assassinscreed.fandom.com/wiki/Madrasah_Al-Kall%C4%81sah",
+      "site": "acwiki"
+    }
+  ]
+}

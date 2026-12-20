@@ -1,0 +1,134 @@
+{
+  "id": "silica",
+  "type": "artifact",
+  "wiki_title": "Silica",
+  "name": "Silica",
+  "aliases": [],
+  "tagline": "Energy-storing crystal that powers Isu vaults and weapons",
+  "summary": "Silica is silicon dioxide, a mineral the Isu mined and charged with energy. Charged crystals turn golden yellow and run Isu pedestals, reflectors and weapons. They appear in Ptolemaic Egypt and in the Norse lands.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -51,
+    "end": -47,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "kind": "isu-technology",
+    "powers": [
+      "Stores energy when enriched",
+      "Powers Isu vault pedestals and the Hugr-Rip",
+      "Bends light beams as a lens",
+      "Grows when exposed to reflected light"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "The Isu material",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Valhalla",
+        "Dawn of Ragnarök"
+      ],
+      "body": "Silica is the ordinary mineral silicon dioxide, found across [[Earth]]. In the [[Isu Era]] it was mined mostly from [[Mylna]]s. Naturally it is a greenish blue crystal. A silica-enriching device let the Isu store energy in it, which turned the crystals golden yellow, and the charged crystals powered devices such as the [[Messenger pedestal|pedestals]] in [[Temple (Isu)|vaults]] and personal weapons such as the [[Hugr-Rip]]. Upgrading the Hugr-Rip with silica unlocked more powers for Odin and lengthened the ones he already had.\n\nPure crystals also worked as lenses inside reflectors, bending a light beam like a magnifying glass to power doors and other devices across the Isu lands. Examples are the [[Mímisbrunnr]] and the [[Cave of Gold]]."
+    },
+    {
+      "heading": "Svartálfaheimr and the dwarven inventor",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Dawn of Ragnarök"
+      ],
+      "body": "During the invasion of [[Svartálfaheimr]], the Muspel warlord [[Surtr]] seized several Mylnas to collect enough silica for the unfinished [[Towers|tower]] in the city of [[Eitri]]. He enslaved the [[Dwarf|dwarves]] there and made them triple their output, with his children [[Eysa]] and [[Glöð]] enforcing it.\n\nDwarven research found that silica-powered devices and light beams could amplify the charging of silica, and rumor held that light could also make the crystals grow. The inventor [[Muuri]] saw evidence of this in the ruins of [[Fidsthorp]]. He then showed that reflectors could make silica grow and that the size depended on the distance between reflectors, since more reflectors meant larger crystals. After six weeks of study he infused a silica pebble with enough energy to double its size. He then tried a large crystal, which grew exponentially and broke through his roof."
+    },
+    {
+      "heading": "Egypt and the Viking Age",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed Crossover Stories",
+        "The Forgotten Saga"
+      ],
+      "body": "In [[Egypt]] under the [[Pharaoh]] [[Ptolemy XIII]], silica was used as a decorative ornament. The glassy shards still held a charge and felt uncanny to handle. The [[Medjay]] [[Bayek]] of [[Siwa]] collected it to activate pedestals in Isu vaults at certain tombs across the country. He gathered 50 pieces to recover a set of [[Isu Armor]] in the vault [[Eesfet Oon-m'Aa Poo]] beneath the [[Great Sphinx of Giza]]. [[Khaliset]] of the [[Order of the Ancients]] gathered it too, wrongly believing it could help resurrect her dead daughter [[Eshe]].\n\nCenturies later, during the [[Viking expansion]] into [[England]], [[Eivor Varinsdottir]] relived the life of [[Odin]] through drug-induced dreams. In them Odin found silica reflectors in [[Ásgarðr]], [[Jötunheimr]], Svartálfaheimr and the [[Døkkerland]] region of [[Niflheimr]]. Eivor met a form of the reflectors herself twice: in the [[Tombs of the Fallen]] and the [[Eden Ring Station]], and in the Cave of Gold, where she helped [[Kassandra]] save the people of the [[Isle of Skye]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -51,
+      "circa": true,
+      "label": "Reign of Ptolemy XIII",
+      "text": "Bayek collects 50 pieces of silica to open the vault Eesfet Oon-m'Aa Poo beneath the Great Sphinx of Giza. Khaliset also gathers it to try to resurrect her daughter.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "Bayek of Siwa",
+        "Khaliset",
+        "Ptolemy XIII"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Bayek of Siwa",
+      "kind": "owned-by",
+      "label": "collector",
+      "note": "He gathered it to activate Isu vault pedestals."
+    },
+    {
+      "to": "Khaliset",
+      "kind": "owned-by",
+      "label": "collector",
+      "note": "She gathered it hoping to resurrect her daughter."
+    },
+    {
+      "to": "Surtr",
+      "kind": "owned-by",
+      "label": "warlord who seized the Mylnas",
+      "note": "He took Mylnas across Svartálfaheimr to collect silica."
+    },
+    {
+      "to": "Muuri",
+      "kind": "owned-by",
+      "label": "inventor",
+      "note": "He made silica grow with reflectors."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "major",
+      "note": "First appearance."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed Crossover Stories",
+      "role": "minor",
+      "note": "The Cave of Gold."
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "major"
+    },
+    {
+      "media": "The Forgotten Saga",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Silica",
+      "url": "https://assassinscreed.fandom.com/wiki/Silica",
+      "site": "acwiki"
+    },
+    {
+      "title": "Ptolemy XIII",
+      "url": "https://assassinscreed.fandom.com/wiki/Ptolemy_XIII",
+      "site": "acwiki"
+    }
+  ]
+}

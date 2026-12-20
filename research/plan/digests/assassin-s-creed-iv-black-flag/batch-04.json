@@ -1,0 +1,82 @@
+{
+  "game": "assassin-s-creed-iv-black-flag",
+  "title": "Assassin's Creed IV: Black Flag",
+  "batch": 4,
+  "of": 7,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-iv-black-flag/04.md",
+  "pages": [
+    {
+      "title": "We Demand a Parlay",
+      "slug": "we-demand-a-parlay",
+      "path": "research/cache/acwiki/text/we/we-demand-a-parlay.wiki",
+      "date": "22 July 1718",
+      "location": "Nassau, the Bahamas",
+      "source": "Edward Kenway",
+      "length": 10507
+    },
+    {
+      "title": "The Gunpowder Plot",
+      "slug": "the-gunpowder-plot",
+      "path": "research/cache/acwiki/text/th/the-gunpowder-plot.wiki",
+      "date": "22 July 1718",
+      "location": "Nassau, the Bahamas",
+      "source": "Edward Kenway",
+      "length": 3106
+    },
+    {
+      "title": "Commodore Eighty-Sixed",
+      "slug": "commodore-eighty-sixed",
+      "path": "research/cache/acwiki/text/co/commodore-eighty-sixed.wiki",
+      "date": "22 July 1718",
+      "location": "Nassau, the Bahamas",
+      "source": "Edward Kenway",
+      "length": 6051
+    },
+    {
+      "title": "The Fireship",
+      "slug": "the-fireship",
+      "path": "research/cache/acwiki/text/th/the-fireship.wiki",
+      "date": "22 July 1718",
+      "location": "Nassau, the Bahamas",
+      "source": "Edward Kenway",
+      "length": 3034
+    },
+    {
+      "title": "Do Not Go Gently...",
+      "slug": "do-not-go-gently",
+      "path": "research/cache/acwiki/text/do/do-not-go-gently.wiki",
+      "date": "22 November 1718",
+      "location": "Ocracoke, North Carolina, British America",
+      "source": "Edward Kenway",
+      "length": 14345
+    },
+    {
+      "title": "Vainglorious Bastards",
+      "slug": "vainglorious-bastards",
+      "path": "research/cache/acwiki/text/va/vainglorious-bastards.wiki",
+      "date": "23 November 1718",
+      "location": "West Indies",
+      "source": "Edward Kenway",
+      "length": 6860
+    },
+    {
+      "title": "Marooned",
+      "slug": "marooned",
+      "path": "research/cache/acwiki/text/ma/marooned.wiki",
+      "date": "February 1719",
+      "location": "Isla Providencia",
+      "source": "Edward Kenway",
+      "length": 5025
+    },
+    {
+      "title": "Imagine My Surprise",
+      "slug": "imagine-my-surprise",
+      "path": "research/cache/acwiki/text/im/imagine-my-surprise.wiki",
+      "date": "May 1719",
+      "location": "Kingston, Jamaica",
+      "source": "Edward Kenway",
+      "length": 8121
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "kurush",
+  "type": "character",
+  "wiki_title": "Kurush",
+  "name": "Kurush",
+  "aliases": [],
+  "tagline": "Persian officer of the Achaemenid Empire at Thermopylae",
+  "summary": "Kurush was a Persian officer of the Achaemenid Empire who fought in the Battle of Thermopylae in 480 BCE. He wore the outfit of the Immortals.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -480,
+    "end": -480,
+    "label": "Greco-Persian Wars"
+  },
+  "facts": {
+    "died": {
+      "year": -480,
+      "month": 8,
+      "day": 11,
+      "label": "11 August 480 BCE",
+      "place": "Hot Gates of Thermopylai",
+      "cause": "fell from a cliff after a duel",
+      "killer": "Leonidas I of Sparta"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Persian",
+    "occupations": [
+      "officer"
+    ],
+    "affiliations": [
+      {
+        "group": "Achaemenid Empire",
+        "role": "officer",
+        "to": -480
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "At the Hot Gates",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Kurush served the [[Achaemenid Empire]] as a Persian officer. He took part in the [[Battle of Thermopylae]] in 480 BCE, fought at the [[Hot Gates of Thermopylai]] in [[Malis]], and beat several [[Sparta]]n soldiers there. His armor was the standard [[Immortal Set|outfit]] of the [[Immortals]].\n\nHe met the Spartan king [[Leonidas I of Sparta|Leonidas]] in a duel among the ruins of an altar high over the bay. Kurush promised to bring Xerxes the king's head. ||Leonidas won the duel and knocked Kurush off a cliff, killing him on 11 August 480 BCE.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -480,
+      "month": 8,
+      "day": 11,
+      "label": "11 August 480 BCE",
+      "text": "Kurush fights at Thermopylae and duels Leonidas among the ruins of an altar high over the bay.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Hot Gates of Thermopylai",
+      "refs": [
+        "Leonidas I of Sparta",
+        "Battle of Thermopylae"
+      ]
+    },
+    {
+      "year": -480,
+      "month": 8,
+      "day": 11,
+      "label": "11 August 480 BCE",
+      "text": "Leonidas defeats Kurush and knocks him off the cliff.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Hot Gates of Thermopylai",
+      "refs": [
+        "Leonidas I of Sparta"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Achaemenid Empire",
+      "kind": "member-of",
+      "label": "officer"
+    },
+    {
+      "to": "Immortals",
+      "kind": "member-of",
+      "label": "outfit worn",
+      "note": "He wears the standard Immortals outfit.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Leonidas I of Sparta",
+      "kind": "enemy-of",
+      "label": "duel opponent"
+    },
+    {
+      "to": "Leonidas I of Sparta",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Battle of Thermopylae",
+      "kind": "participated-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "antagonist",
+      "note": "Fights and duels Leonidas in the Battle of Thermopylae memory."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The name Kurush is the Old Persian form of Cyrus, as in Cyrus the Great, founder of the Achaemenid Empire.",
+      "kind": "history"
+    },
+    {
+      "text": "His outfit is the standard Immortals set; Kassandra can later acquire a similar set in other colours.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kurush",
+      "url": "https://assassinscreed.fandom.com/wiki/Kurush",
+      "site": "acwiki"
+    }
+  ]
+}

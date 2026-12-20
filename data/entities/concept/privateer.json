@@ -1,0 +1,177 @@
+{
+  "id": "privateer",
+  "type": "concept",
+  "wiki_title": "Privateer",
+  "name": "Privateer",
+  "tagline": "Sailors licensed by a government to attack its enemies' ships, a trade that often turned into piracy",
+  "summary": "A privateer is a private individual who makes war at sea for a government that has issued a permit called a letter of marque. The series shows them in the Caribbean of the Golden Age of Piracy, in Batavia in 1725, and in the Seven Years' War and the American Revolutionary War.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1712,
+    "end": 1783,
+    "label": "Early to late 18th century"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Letters of marque and the line with piracy",
+      "body": "A privateer wages war at sea for a government that has granted a permit called a letter of marque. Like [[Mercenary|mercenaries]] afloat, privateers were allowed to raid and plunder the naval vessels of the client's enemies. Most often the targets were warships of states at war with the client, or pirates, though a commission could extend to merchant ships of the belligerent nation. To the enemy, a privateer's raid looked like [[Piracy|piracy]] and carried no legal protection.\n\nThe line between the two was thin. A privateer who kept sailing after the letter expired, or who attacked ships of the government that had hired him, became a pirate in everyone's eyes.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "heading": "From privateers to the Pirate Republic",
+      "body": "Hundreds of [[West Indies|Caribbean]] pirates of the [[Golden Age of Piracy]] began as privateers. The [[Wales|Welsh]] farmer [[Edward Kenway]] dreamed of the life while still at home with his wife, [[Caroline Scott-Kenway|Caroline Scott]]. He pictured himself against [[Spain|Spanish]] ships in the [[War of Spanish Succession]] and promised to be gone two years at most and come back rich. When she asked why he did not join the [[Royal Navy]], he answered that enlisted sailors were paid too little. She left him in 1712, and he sailed for the West Indies to make the dream real.\n\nThere he joined privateers such as [[Benjamin Hornigold]] and [[Edward Thatch]], later the pirate captain Blackbeard. The 1713 Peace of Utrecht ended the war and with it their commissions, and the three were out of work. So were hundreds of others, among them [[Charles Vane]], and most went back to the only trade they knew. At [[Nassau]] they founded the community they called the [[Republic of Pirates|Pirate Republic]].\n\nGovernments answered by hiring [[Bounty hunter|pirate hunters]]. These privateers patrolled the [[Caribbean Sea]] in black-and-red ships with crimson sails and went after any pirate whose [[Social stealth|notoriety]] had grown large enough.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "heading": "Batavia, 1725",
+      "body": "Privateers also worked far from the Caribbean. In 1725 [[Jan van Aert]], chief navigator of the [[Dutch East India Company]], and [[Zhang (Macanese)|Zhang]] recruited a group of them in [[Jakarta|Batavia]] to save the [[Zhawang Corporation|Zhang Wei Union]] from an [[Battle of the Strait of Malacca|ambush]] laid by the [[East India Company]] and the fleet of Admiral [[Zheng]]. Edward Kenway later recruited more pirates and privateers from Batavia, who joined the Union's fleet and sailed with it to Indochina. ||The combined fleet defeated both the East India Company and Zheng, whose ships had blockaded the peninsula to keep the Union from the mainland and the [[Forgotten Temple (Isu)|Forgotten Temple]].||",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ]
+    },
+    {
+      "heading": "Privateers in the later wars",
+      "body": "In the [[Seven Years' War]] many [[Assassins]] and [[Templars]] worked as privateers, the Assassins for the [[French Navy|French]] navy and the Templars for the Royal Navy. ||@Assassin's Creed: Rogue: The Templar [[Shay Cormac]] fought beside the Royal Navy in a number of battles, among them the [[Siege of Louisbourg]] and the [[Battle of Quiberon Bay]], and his ship, the [[Morrigan]], helped win British victories.||\n\nDuring the [[American Revolutionary War]] the Assassin [[Ratonhnhaké:ton]] took on many privateer contracts for the [[Continental Navy]] and made significant contributions to the American war effort.",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1712,
+      "label": "1712",
+      "text": "Caroline Scott leaves Edward Kenway, who has been talking of a privateer's life, and he travels to the West Indies to pursue it.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "West Indies",
+      "refs": [
+        "Edward Kenway",
+        "Caroline Scott-Kenway"
+      ]
+    },
+    {
+      "year": 1713,
+      "label": "1713",
+      "text": "The Peace of Utrecht ends the war and the commissions of privateers such as Benjamin Hornigold, Edward Thatch and Edward Kenway, who find themselves unemployed.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Benjamin Hornigold",
+        "Edward Thatch",
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Jan van Aert and Zhang recruit privateers in Batavia to rescue the Zhang Wei Union from an East India Company and Zheng ambush.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Jakarta",
+      "refs": [
+        "Jan van Aert",
+        "Zhang (Macanese)",
+        "Zhawang Corporation",
+        "Battle of the Strait of Malacca"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Continental Navy",
+      "kind": "served",
+      "label": "client of Ratonhnhaké:ton's contracts"
+    },
+    {
+      "to": "Royal Navy",
+      "kind": "served",
+      "label": "client in the Seven Years' War"
+    },
+    {
+      "to": "French Navy",
+      "kind": "served",
+      "label": "client of Assassin privateers in the Seven Years' War"
+    },
+    {
+      "to": "Seven Years' War",
+      "kind": "participated-in"
+    },
+    {
+      "to": "American Revolutionary War",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Battle of the Strait of Malacca",
+      "kind": "participated-in",
+      "note": "Batavia privateers were recruited to rescue the Zhang Wei Union from the ambush."
+    },
+    {
+      "to": "Piracy",
+      "kind": "predecessor-of",
+      "label": "origin of Caribbean piracy",
+      "note": "Hundreds of Caribbean pirates of the Golden Age began as privateers."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "minor",
+      "note": "Ratonhnhaké:ton takes privateer contracts for the Continental Navy."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "supporting",
+      "note": "Edward Kenway, Hornigold and Thatch begin as privateers; pirate hunters patrol the Caribbean."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed IV Black Flag: Blackbeard – The Lost Journal",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "minor",
+      "note": "Shay Cormac's ship fights beside the Royal Navy."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "supporting",
+      "note": "Batavia privateers join the Zhang Wei Union's fleet."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Privateer",
+      "url": "https://assassinscreed.fandom.com/wiki/Privateer",
+      "site": "acwiki"
+    },
+    {
+      "title": "American Revolutionary War",
+      "url": "https://assassinscreed.fandom.com/wiki/American_Revolutionary_War",
+      "site": "acwiki"
+    }
+  ]
+}

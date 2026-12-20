@@ -1,0 +1,148 @@
+{
+  "id": "megaris",
+  "type": "location",
+  "wiki_title": "Megaris",
+  "name": "Megaris",
+  "aliases": [
+    "Megarid"
+  ],
+  "tagline": "Small Greek state on the Isthmus of Poseidon, fought over by Athens and Sparta",
+  "summary": "Megaris, also called the Megarid, was a small state in ancient Greece with Megara as its capital. It sat on the narrow land route between the Peloponnese and Attika, which made it a strategic prize in the Peloponnesian War. In *Assassin's Creed: Odyssey* it is where the misthios Kassandra first fights alongside the Spartans.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -700,
+    "end": -431,
+    "label": "Athenian occupation to the Peloponnesian War"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Greece",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A strategic corridor",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Megaris lay on the [[Isthmus of Poseidon]], the only land route between the [[Peloponnese]] and [[Attika]]. Its capital was [[Megara]]. [[Athens]] had occupied the state since the 7th century BCE, and when the [[Peloponnesian War]] began the [[Sparta|Spartans]] wanted it as a closer base against the city. Its economy rested on pottery and [[pig]] farming, and its emblem was a crowned boar's head on a shield.\n\nThe state had four regions: the [[Kithairon Foothills]], [[Mount Geraneia]], the [[Occupied Forest of Tripodiskos]] and the [[Valley of King Lelex]]."
+    },
+    {
+      "heading": "The Spartan landing of 431 BCE",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In 431 BCE a Spartan army under [[Nikolaos]] and his stepson [[Stentor]] invaded and landed near the port of [[Pagai]]. The Athenians tried to [[Blockade of Megaris|blockade]] the port and trap the Spartans between two forces. The *misthios* [[Kassandra]] destroyed the blockade and helped Nikolaos's men beat the Athenians on land.\n\nStentor then set her to sabotaging the Athenian war effort. She helped a Spartan hoplite recover a stolen map of mission plans; the thief had been hired by the mercenary [[Hyrkanos|Hyrkanos the Cunning]]. [[Dolios]] reported stolen rations, and Kassandra found the thieves were hungry Megarians who had been told to steal by Hyrkanos. ||@Assassin's Creed: Odyssey: She hunted Hyrkanos down and killed him, then killed the Athenian leader stationed in Megara.||"
+    },
+    {
+      "heading": "Odessa's farm and the blind prince",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Kassandra found the home of [[Odessa]] on the [[Odessa's Estate|estate]] and renewed their acquaintance. Odessa had turned away suitors who wanted her farm, and the two uncovered a plan by Megaris's leader to have her killed. After Kassandra dealt with him, Odessa joined her crew.\n\nDuring her time in the state she met a blind Persian beggar who asked her to see the sights of Greece for him and to find the writings of the ostracized Athenian general [[Themistokles]], a friend of many years before. ||@Assassin's Creed: Odyssey: The beggar was [[Artaxerxes I of Persia|Artaxerxes I]], the rightful ruler of Persia.|| She returned after her travels, protected him from an assassination attempt and took her reward."
+    },
+    {
+      "heading": "A mission for the Athenian misthoi",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "In the same year, according to *Assassin's Creed: Rebellion*, Athens sent a group of *misthoi* to poison the water well of a Spartan camp. They then entered Megara to rescue an Athenian general and his men, who had been captured by the Spartans."
+    }
+  ],
+  "moments": [
+    {
+      "year": -700,
+      "circa": true,
+      "label": "7th century BCE",
+      "text": "Athens begins its occupation of Megaris.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ]
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "A Spartan army under Nikolaos and Stentor lands near Pagai. Kassandra breaks the Athenian blockade and helps the Spartans win on land.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Pagai",
+      "refs": [
+        "Nikolaos",
+        "Stentor",
+        "Kassandra",
+        "Blockade of Megaris"
+      ]
+    },
+    {
+      "year": -431,
+      "circa": true,
+      "label": "431 BCE",
+      "text": "A group of Athenian misthoi poison a Spartan camp's well and then rescue a captured Athenian general in Megara.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Megara",
+      "refs": [
+        "Megara"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Greece",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Isthmus of Poseidon",
+      "kind": "located-in",
+      "label": "isthmus",
+      "note": "The state occupied the narrow land route between the Peloponnese and Attika."
+    },
+    {
+      "to": "Megara",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Athens",
+      "kind": "owned-by",
+      "label": "occupying power",
+      "note": "Athens held the state from the 7th century BCE.",
+      "from": -700
+    },
+    {
+      "to": "Sparta",
+      "kind": "enemy-of",
+      "label": "invader",
+      "note": "Sparta invaded in 431 BCE to gain a position near Athens."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "main-setting",
+      "note": "Kassandra breaks the Athenian blockade at Pagai, sabotages Athens for the Spartans and helps Odessa."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "setting",
+      "note": "Athenian misthoi poison a Spartan well and rescue a captured general in Megara."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Megaris's emblem, a crowned boar's head on a shield, refers to the state's dependence on the pig industry.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Megaris",
+      "url": "https://assassinscreed.fandom.com/wiki/Megaris",
+      "site": "acwiki"
+    }
+  ]
+}

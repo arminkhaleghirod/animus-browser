@@ -1,0 +1,187 @@
+{
+  "id": "diego-vazquez",
+  "type": "character",
+  "wiki_title": "Diego Vázquez",
+  "name": "Diego Vázquez",
+  "aliases": [],
+  "tagline": "Templar of the Louisiana Rite buying Spanish soldiers to seize the bayou around New Orleans",
+  "summary": "Diego Vázquez was a member of the Louisiana Rite of the Templar Order in 18th-century New Orleans. He served the Templar leader known as the Company Man, who sent him to take the Louisiana bayou, and he recruited a large force by bribery. The Assassin Aveline de Grandpré spent the 1770s thwarting his plans.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1752,
+    "end": 1776,
+    "label": "Colonial Louisiana"
+  },
+  "facts": {
+    "died": {
+      "year": 1776,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1776",
+      "place": "New Orleans",
+      "killer": "Aveline de Grandpré",
+      "cause": "stabbed with a Hidden Blade"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Spanish",
+    "occupations": [
+      "Templar"
+    ],
+    "affiliations": [
+      {
+        "group": "Louisiana Rite of the Templar Order",
+        "from": 1752,
+        "to": 1776
+      }
+    ],
+    "voice": "Conrad Pla",
+    "first_appearance": "Assassin's Creed III: Liberation"
+  },
+  "sections": [
+    {
+      "heading": "A Templar in the colonies",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "Little is known of Vázquez's early life. By the 1750s he belonged to the [[Templars|Templar Order]], and the Colonial Assassins knew of him: in 1756 his name and picture were pinned, with those of other senior Templars, to a board of assassination targets in the manor of the [[Davenport Homestead]].\n\nIn the 1770s he came to [[New Orleans]] to take control of the nearby [[Louisiana Bayou|bayou]], a valuable trade route, on the orders of a Templar leader known as the Company Man (||@Assassin's Creed III: Liberation: the Company Man was [[Madeleine de L'Isle]]||). He sent men to bribe [[Spain|Spanish]] soldiers into the Templar cause, and the Louisiana Assassins noticed. They sent [[Aveline de Grandpré]] to look into it."
+    },
+    {
+      "heading": "Schemes against Aveline",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "Aveline killed one of his recruiters, learned of his plans, and warned her Mentor [[Agaté]] in the bayou. On Agaté's instruction she made a patrol believe a voodoo curse had struck it, which set Vázquez back for a time.\n\nHe next planned to retake the work site at [[Chichen Itza]], free of Templar control since ||@Assassin's Creed III: Liberation: the death of [[Rafael Joaquín de Ferrer]]||. His men diverted a supply ship to carry them to [[Mexico]], but Aveline disabled the lighthouse on Lake Pontchartrain and the vessel ran aground. With the smugglers [[Élise Lafleur]] and [[Roussillon]] she looted the cargo and found documents describing the Chichen Itza plan.\n\nWhile Aveline traveled to Chichen Itza, his troops recovered and grew again. In 1776 the Spanish governor of Louisiana chose to supply the American [[Patriots]] through the smugglers. Vázquez opposed the arrangement and told his men to steal the goods. Aveline obstructed that too."
+    },
+    {
+      "heading": "The governor's ball",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation",
+      "body": "Vázquez had stayed out of the Assassins' reach for about five years when he attended a ball at a plantation in New Orleans in 1776. Aveline was there to kill him. She found him among the guests, he danced with her, and he let her lead him to a quiet balcony, where she stabbed him with her [[Hidden Blade]].\n\nWith his last breath he told her that he was not the Company Man and that the Company Man was a woman. He died before he could name her."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1752,
+      "circa": true,
+      "label": "c. 1752",
+      "text": "Vázquez joins the Louisiana Rite of the Templar Order.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "year": 1756,
+      "label": "1756",
+      "text": "His name and picture appear on a board of Templar targets in the Davenport Homestead.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Davenport Homestead"
+    },
+    {
+      "year": 1771,
+      "circa": true,
+      "label": "c. 1771",
+      "text": "Vázquez begins evading the Assassins, which he manages for about five years.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans"
+    },
+    {
+      "year": 1776,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1776",
+      "text": "Aveline stabs Vázquez on a balcony at a ball in New Orleans.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "enemy-of",
+      "label": "Assassin opponent"
+    },
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Madeleine de L'Isle",
+      "kind": "served",
+      "label": "Company Man",
+      "note": "Sent to New Orleans to take the bayou.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "to": "Louisiana Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "Templars",
+      "kind": "member-of"
+    },
+    {
+      "to": "Louisiana Brotherhood of Assassins",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Agaté",
+      "kind": "enemy-of",
+      "note": "The Assassin Mentor who directed Aveline against Vázquez's men."
+    },
+    {
+      "to": "Élise Lafleur",
+      "kind": "enemy-of",
+      "note": "Smuggler who helped Aveline loot his ship."
+    },
+    {
+      "to": "New Orleans",
+      "kind": "based-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "antagonist",
+      "note": "Assassination target."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Picture only, on a board of targets."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Conrad Pla voices Vázquez. Unlike the other targets in Liberation he has no database entry in the game or in the Assassin's Creed Encyclopedia."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Diego Vázquez",
+      "url": "https://assassinscreed.fandom.com/wiki/Diego_Vázquez",
+      "site": "acwiki"
+    }
+  ]
+}

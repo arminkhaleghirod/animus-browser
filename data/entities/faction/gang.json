@@ -1,0 +1,280 @@
+{
+  "id": "gang",
+  "type": "faction",
+  "wiki_title": "Gang",
+  "name": "Gang",
+  "aliases": [],
+  "tagline": "Criminal bands the Templars and Assassins hired in their war for the underworld",
+  "summary": "In the series a gang is an organized group of bandits, thieves and other criminals that holds territory in a community. Templars and Assassins used them as occasional allies or henchmen, from the street gangs of Renaissance Rome to the colonial gangs of the Seven Years' War and the Rooks and Blighters of Victorian London.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1500,
+    "end": 1888,
+    "label": "Renaissance to the Victorian era"
+  },
+  "facts": {
+    "kind": "gang",
+    "creed": "Hold a district's crime and trade, selling muscle to whichever Templar or Assassin pays."
+  },
+  "sections": [
+    {
+      "heading": "Gangs in the Assassin-Templar war",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Rebellion",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In the series a gang is an organized band of [[bandit]]s, [[Thief|thieves]] and other criminals who usually claim a stretch of a community as their own. The [[Templars]] and the [[Assassins]] both hired them now and then as allies or muscle in the [[Assassin-Templar War]], above all when the war reached the criminal underworld."
+    },
+    {
+      "heading": "Renaissance Italy and Spain",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "Gangs already existed in the early 16th century. In [[Rome]], [[Italy]], the [[Cento Occhi]] preyed on the streets and the [[Followers of Romulus]] lurked in the countryside. In [[Madrid]] the [[Cien Ojos]] held the streets for a short time before the [[Spanish Rite of the Templar Order|Spanish Templars]] became their enemy. ||@Assassin's Creed: Rebellion: The Templars destroyed them, and [[Luis Chico]] was the only survivor.||"
+    },
+    {
+      "heading": "Colonial America",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "During the [[Seven Years' War]] several gangs in the American colonies worked with the [[American Brotherhood of Assassins|Colonial Brotherhood of Assassins]]. The leading Assassin among them was [[Hope Jensen]]. They passed the Assassins intelligence and fighters, watched Templar movements, blocked key positions against the [[United Kingdom|British]] and fought alongside the [[France|French]] on land and sea. Assassins commanded many of them directly, as [[ship]] captains or from [[gang headquarters]]. Gas was a favored weapon, kept in barrels or lobbed as grenades much like those of the 16th-century [[Ottoman Brotherhood of Assassins|Ottoman Assassins]].\n\nTheir hideouts were scattered across [[New York]], the northern [[Atlantic Ocean]] and the [[River Valley]]. Wherever a gang ruled, large orange banners hung from buildings and washing lines, some bearing the [[Assassin insignia]], and graffiti covered the walls. The gangs harassed residents and kept homes and businesses from being renovated. When an area was liberated the markings came down, except on a few buildings whose owners could not afford the work. At sea the gangs patrolled the northern Atlantic and acted much like [[Bounty hunter|pirate hunters]].\n\n||@Assassin's Creed: Rogue: After [[Shay Cormac]] helped [[Colonial Assassin purge|purge]] the Colonial Assassins, the Templars crushed their gangs, though small enclaves survived in the colonies.||"
+    },
+    {
+      "heading": "Victorian London",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Jack the Ripper (DLC)"
+      ],
+      "body": "In Victorian [[London]] gangs such as the [[Blighters]] were paid off by the [[British Rite of the Templar Order|British Templars]], one of whom controlled each of the major gangs. In 1868 the Assassins [[Jacob Frye|Jacob]] and [[Evie Frye]] formed the [[Rooks]] from the remnants of the [[Clinkers]] of [[Whitechapel]], the last gang still opposing the Templars, so as to [[Liberation of London|liberate London]] through organized crime. The Rooks won the gang wars one district at a time, and Blighters who defected swelled their ranks.\n\n||@Assassin's Creed: Syndicate: Within a year the twins had toppled the criminal empire of the Grand Master [[Crawford Starrick]].|| ||@Jack the Ripper (DLC): Twenty years later the rogue Assassin [[Jack the Ripper]] corrupted the Rooks and turned them into his own gang of murderers.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1500,
+      "circa": true,
+      "label": "Early 16th century",
+      "text": "The Cento Occhi plague the streets of Rome while the Followers of Romulus haunt the countryside.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Cento Occhi",
+        "Followers of Romulus",
+        "Rome"
+      ]
+    },
+    {
+      "year": 1500,
+      "circa": true,
+      "label": "Early 16th century",
+      "text": "The short-lived Cien Ojos patrol Madrid until the Spanish Templars destroy them, leaving Luis Chico the only survivor.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "place": "Madrid",
+      "refs": [
+        "Cien Ojos",
+        "Spanish Rite of the Templar Order",
+        "Luis Chico"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rebellion"
+    },
+    {
+      "year": 1756,
+      "label": "1756 to 1763",
+      "text": "Gangs in the American colonies work with the Colonial Brotherhood of Assassins during the Seven Years' War.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Seven Years' War",
+        "Hope Jensen",
+        "American Brotherhood of Assassins"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob and Evie Frye form the Rooks from the remnants of the Clinkers to take London from the Templar-backed gangs.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Jacob Frye",
+        "Evie Frye",
+        "Rooks",
+        "Clinkers",
+        "Blighters"
+      ]
+    },
+    {
+      "year": 1888,
+      "circa": true,
+      "label": "c. 1888",
+      "text": "Jack the Ripper corrupts the Rooks and turns them into his own gang of murderers.",
+      "media": [
+        "Jack the Ripper (DLC)"
+      ],
+      "place": "London",
+      "refs": [
+        "Jack the Ripper",
+        "Rooks"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Templars",
+      "kind": "served",
+      "label": "employers",
+      "note": "Hired as occasional allies or henchmen."
+    },
+    {
+      "to": "Assassins",
+      "kind": "served",
+      "label": "employers",
+      "note": "Hired as occasional allies or henchmen."
+    },
+    {
+      "to": "American Brotherhood of Assassins",
+      "kind": "served",
+      "label": "Colonial Brotherhood",
+      "note": "Gangs gave it intelligence, support and manpower in the Seven Years' War."
+    },
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "served",
+      "label": "paymasters in London",
+      "note": "One British Templar controlled each major gang."
+    },
+    {
+      "to": "Hope Jensen",
+      "kind": "commanded-by",
+      "label": "leading Assassin figure among the colonial gangs"
+    },
+    {
+      "to": "Cento Occhi",
+      "kind": "parent-of",
+      "label": "Roman street gang"
+    },
+    {
+      "to": "Followers of Romulus",
+      "kind": "parent-of",
+      "label": "gang of the countryside"
+    },
+    {
+      "to": "Cien Ojos",
+      "kind": "parent-of",
+      "label": "short-lived Madrid gang"
+    },
+    {
+      "to": "Blighters",
+      "kind": "parent-of",
+      "label": "Templar gang of London"
+    },
+    {
+      "to": "Rooks",
+      "kind": "parent-of",
+      "label": "Assassin gang of London"
+    },
+    {
+      "to": "Clinkers",
+      "kind": "parent-of",
+      "label": "Whitechapel gang"
+    },
+    {
+      "to": "Jack the Ripper",
+      "kind": "commanded-by",
+      "label": "later master of the Rooks",
+      "spoiler": "major",
+      "spoiler_media": "Jack the Ripper (DLC)"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "minor",
+      "note": "The Cento Occhi and the Followers of Romulus in Rome."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "major",
+      "note": "Gangs allied with the Colonial Assassins in New York, the Atlantic and the River Valley."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed (Titan Comics)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "major",
+      "note": "The Rooks and the Blighters in London."
+    },
+    {
+      "media": "Assassin's Creed: Templars",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Locus",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Conspiracies",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor",
+      "note": "The Cien Ojos of Madrid."
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The gangs in Rogue behave more like mercenaries than the later ones: they have ships and act as an organized force like the British and French armies. At sea they resemble the pirate hunters of Black Flag and Freedom Cry.",
+      "kind": "development"
+    },
+    {
+      "text": "Syndicate's London has only two gangs, the red Blighters and the green Rooks, and both have an unusually large number of women in their ranks. Women did take part in real organized crime, but few of them were brawlers. The all-female Forty Elephants of the 1870s stole from shops, robbed houses where they worked as maids, and blackmailed men they had seduced.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gang",
+      "url": "https://assassinscreed.fandom.com/wiki/Gang",
+      "site": "acwiki"
+    },
+    {
+      "title": "Seven Years' War",
+      "url": "https://assassinscreed.fandom.com/wiki/Seven_Years'_War",
+      "site": "acwiki"
+    }
+  ]
+}

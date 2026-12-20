@@ -1,0 +1,155 @@
+{
+  "assignment": "theories",
+  "batch": 1,
+  "of": 5,
+  "theories": [
+    {
+      "id": "theory-altair-and-ezio-are-related",
+      "output": "data/entities/theory/theory-altair-and-ezio-are-related.json",
+      "candidates": [
+        {
+          "title": "Altaïr and Ezio are blood relatives",
+          "claim": "Altaïr and Ezio share a family line because both are ancestors of Desmond Miles.",
+          "status": "officially-denied",
+          "status_reason": "Darby McDevitt, the writer of Revelations, told Kotaku in 2011 that the two come from separate family trees that merge only at Desmond, as reported by Game Informer.",
+          "popularity": "widespread",
+          "summary": "Many fans assumed Altaïr and Ezio were relatives, since both are in Desmond's ancestry. The idea rested on the shared descent point alone. The Revelations writer later said they do not share ancestors, which ended the argument as a family tie, though the two lines still meet in Desmond.",
+          "evidence_for": [
+            "Assassin's Creed IV: Black Flag (per the cached wiki's Altaïr entry): Altaïr is an ancestor of Desmond through his son Sef",
+            "Assassin's Creed Revelations: Ezio's Auditore line is also in Desmond's ancestry, which is what made many fans assume a shared family tree (per Game Informer)"
+          ],
+          "evidence_against": [
+            "Revelations writer Darby McDevitt, quoted by Kotaku: the two come from separate family trees that join only at Desmond (per Game Informer, 2011)"
+          ],
+          "entities": [
+            "Altaïr Ibn-La'Ahad",
+            "Ezio Auditore da Firenze",
+            "Desmond Miles",
+            "Sef Ibn-La'Ahad",
+            "Domenico Auditore"
+          ],
+          "sources": [
+            {
+              "title": "Game Informer: Altaïr and Ezio aren't related (2011)",
+              "url": "https://www.gameinformer.com/b/news/archive/2011/07/21/alta-239-r-and-ezio-aren-39-t-related.aspx",
+              "site": "press"
+            }
+          ],
+          "angle": "altair-ezio"
+        },
+        {
+          "title": "Altaïr and Ezio are blood relatives",
+          "claim": "Altaïr Ibn-La'Ahad and Ezio Auditore share a family line somewhere before Desmond, so they are kin rather than just two ancestors of Desmond.",
+          "status": "officially-denied",
+          "status_reason": "Revelations lead writer Darby McDevitt told Kotaku in 2011 that the two share no family link; Game Informer's July 2011 report repeats this.",
+          "popularity": "widespread",
+          "summary": "Fans long assumed Desmond's two most famous ancestors were related, since both sit high in his lineage and their memories show up in the same modern-day story. The idea was built on the assumption that a single bloodline runs through both men. The later answer is that their lines run separately and only meet in Desmond, which raises its own question about how he can reach both men's memories.",
+          "evidence_for": [
+            "Both are presented as Desmond's ancestors in the Assassin's Creed II and Revelations framing, so fans read them as one family tree (Assassin's Creed II, Revelations).",
+            "Desmond relives both men's memories through the same Animus, which fans took to mean a shared bloodline (Assassin's Creed II, Revelations)."
+          ],
+          "evidence_against": [
+            "McDevitt said in a 2011 Kotaku interview that Altaïr and Ezio do not share a family link (Revelations, via Game Informer 2011).",
+            "The separate lines are described as converging in Desmond rather than meeting in an earlier ancestor (Game Informer 2011)."
+          ],
+          "entities": [
+            "Altaïr Ibn-La'Ahad",
+            "Ezio Auditore da Firenze",
+            "Desmond Miles"
+          ],
+          "first_seen": "Circulated among fans after Assassin's Creed II (2009) and was addressed in the 2011 Kotaku interview around Revelations.",
+          "sources": [
+            {
+              "title": "Altaïr and Ezio aren't related (Game Informer)",
+              "url": "https://www.gameinformer.com/b/news/archive/2011/07/21/alta-239-r-and-ezio-aren-39-t-related.aspx",
+              "site": "press"
+            },
+            {
+              "title": "Reader Bytes: Assassin's Creed II Theories (Game Informer)",
+              "url": "https://www.gameinformer.com/blogs/editors/b/gireiner_blog/archive/2010/01/04/reader-bytes-assassin-s-creed-ii-theories",
+              "site": "press"
+            }
+          ],
+          "angle": "bloodlines"
+        }
+      ]
+    },
+    {
+      "id": "theory-desmond-is-the-reader",
+      "output": "data/entities/theory/theory-desmond-is-the-reader.json",
+      "candidates": [
+        {
+          "title": "Desmond survives as the Reader after the AC3 ending",
+          "claim": "Desmond did not fully die at the end of Assassin's Creed III; he persists in the Grey as a guiding figure, the Reader, who may later return.",
+          "status": "open",
+          "status_reason": "Valhalla's ending shows a figure that fans identify as Desmond, but nothing confirmed in the sources I could open makes that identification official.",
+          "popularity": "widespread",
+          "summary": "Desmond sacrifices himself at the end of Assassin's Creed III, but fans found a way for him to survive through the Grey and later Valhalla. The argument is that the Reader figure, who speaks to Layla, carries Desmond's role and may come back to finish the Isu story. Critics say the idea depends on a single ending scene and that Ubisoft has left Desmond's fate unresolved rather than confirmed.",
+          "evidence_for": [
+            "Assassin's Creed III: Desmond's sacrifice ends his arc in the main story, which left room for a return.",
+            "Assassin's Creed Valhalla: a transcendent figure called the Reader appears in the ending, which fans link to Desmond."
+          ],
+          "evidence_against": [
+            "Assassin's Creed III: Desmond's sacrifice is shown as final in the story.",
+            "No official Valhalla statement, from the sources I opened, names the Reader as Desmond."
+          ],
+          "entities": [
+            "Desmond Miles",
+            "The Reader",
+            "The Grey",
+            "Layla Hassan",
+            "Assassin's Creed III ending"
+          ],
+          "first_seen": "Fan discussion after the Valhalla ending, around 2020",
+          "sources": [
+            {
+              "title": "Assassin's Creed fan theories that might be true (WatchMojo)",
+              "url": "https://watchmojo.com/articles/assassins-creed-theories-that-might-be-true",
+              "site": "press"
+            }
+          ],
+          "angle": "desmond-saga"
+        }
+      ]
+    },
+    {
+      "id": "theory-lucy-was-a-double-agent-from-the-start",
+      "output": "data/entities/theory/theory-lucy-was-a-double-agent-from-the-start.json",
+      "candidates": [
+        {
+          "title": "Lucy Stillman was a double agent from the start",
+          "claim": "Lucy was an Abstergo plant or Templar-aligned from the beginning, and her escape with Desmond was staged to get the Apple of Eden.",
+          "status": "partly-confirmed",
+          "status_reason": "The Lost Archive (Revelations) confirms Lucy was recruited and turned by Vidic, so she was not a simple loyal Assassin, but it does not confirm the staged-escape part.",
+          "popularity": "widespread",
+          "summary": "Fans long argued that Lucy's help was too convenient and that her access to Abstergo was never accidental. Once Assassin's Creed II showed her betrayal, the theory widened to say she had been working for Warren Vidic all along. The Lost Archive supported part of this by showing her recruited out of the Brotherhood and later defecting, while the exact plan around Desmond stayed open.",
+          "evidence_for": [
+            "Assassin's Creed II: Juno exposes Lucy's real allegiance during the Colosseum vault sequence.",
+            "Assassin's Creed: Revelations (The Lost Archive): Lucy is shown leaving the Brotherhood to work for Abstergo under Vidic."
+          ],
+          "evidence_against": [
+            "Assassin's Creed II: Lucy also fights Abstergo guards and argues for Desmond's safety, which fits a sincere Assassin.",
+            "Assassin's Creed III: the Juno-driven stabbing is presented as Juno's doing, not a plan Lucy set in motion."
+          ],
+          "entities": [
+            "Lucy Stillman",
+            "Warren Vidic",
+            "Juno",
+            "Desmond Miles",
+            "Abstergo Industries",
+            "Apple of Eden"
+          ],
+          "first_seen": "Fan discussion after the Assassin's Creed II Colosseum sequence, 2010",
+          "sources": [
+            {
+              "title": "Reader Bytes: Assassin's Creed II Theories (Game Informer, 4 January 2010)",
+              "url": "https://gameinformer.com/blogs/editors/b/gireiner_blog/archive/2010/01/04/reader-bytes-assassin-s-creed-ii-theories",
+              "site": "press"
+            }
+          ],
+          "angle": "desmond-saga"
+        }
+      ]
+    }
+  ]
+}

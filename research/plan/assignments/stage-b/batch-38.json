@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 38,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "ivarr-the-boneless",
+      "title": "Ivarr the Boneless",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/iv/ivarr-the-boneless.wiki",
+      "source_chars": 9827,
+      "wikipedia": null,
+      "output": "data/entities/character/ivarr-the-boneless.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "antagonist",
+          "note": "Great Heathen Army leader and the Norse rival in England."
+        }
+      ]
+    },
+    {
+      "id": "marie-levesque",
+      "title": "Marie Lévesque",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ma/marie-levesque.wiki",
+      "source_chars": 9760,
+      "wikipedia": null,
+      "output": "data/entities/character/marie-levesque.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "antagonist",
+          "note": "Templar plotter behind the grain-starvation scheme; killed at Luxembourg Palace."
+        }
+      ]
+    },
+    {
+      "id": "pearl-attaway",
+      "title": "Pearl Attaway",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pe/pearl-attaway.wiki",
+      "source_chars": 9759,
+      "wikipedia": null,
+      "output": "data/entities/character/pearl-attaway.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Starrick's cousin, secret Templar manipulating Jacob"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 2,
+  "of": 61,
+  "group": "chain 1 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/02.md",
+  "pages": [
+    {
+      "title": "The Big Break",
+      "slug": "the-big-break",
+      "path": "research/cache/acwiki/text/th/the-big-break.wiki",
+      "date": "431 BCE",
+      "location": "Kephallonia, Greece",
+      "source": "Kassandra",
+      "length": 17697
+    },
+    {
+      "title": "Learning the Ropes",
+      "slug": "learning-the-ropes",
+      "path": "research/cache/acwiki/text/le/learning-the-ropes.wiki",
+      "date": "431 BCE",
+      "location": "Aegean Sea",
+      "source": "Kassandra",
+      "length": 2131
+    },
+    {
+      "title": "Equal Employment Opportunity Program",
+      "slug": "equal-employment-opportunity-program",
+      "path": "research/cache/acwiki/text/eq/equal-employment-opportunity-program.wiki",
+      "date": "431 BCE",
+      "location": "Korinthian Gulf, Greece",
+      "source": "Kassandra",
+      "length": 3880
+    },
+    {
+      "title": "A Journey into War",
+      "slug": "a-journey-into-war",
+      "path": "research/cache/acwiki/text/a-/a-journey-into-war.wiki",
+      "date": "431 BCE",
+      "location": "Aegean SeaMegaris, Greece",
+      "source": "Kassandra",
+      "length": 11476
+    },
+    {
+      "title": "The Athenian Leader",
+      "slug": "the-athenian-leader",
+      "path": "research/cache/acwiki/text/th/the-athenian-leader.wiki",
+      "date": "431 BCE",
+      "location": "Megara, Megaris, Greece",
+      "source": "Kassandra",
+      "length": 2978
+    },
+    {
+      "title": "The Final Push",
+      "slug": "the-final-push",
+      "path": "research/cache/acwiki/text/th/the-final-push.wiki",
+      "date": "431 BCE",
+      "location": "Megaris, Greece",
+      "source": "Kassandra",
+      "length": 4516
+    },
+    {
+      "title": "The Wolf of Sparta",
+      "slug": "the-wolf-of-sparta",
+      "path": "research/cache/acwiki/text/th/the-wolf-of-sparta.wiki",
+      "date": "431 BCE",
+      "location": "Megaris, Greece",
+      "source": "Kassandra",
+      "length": 6681
+    },
+    {
+      "title": "Onwards to Phokis",
+      "slug": "onwards-to-phokis",
+      "path": "research/cache/acwiki/text/on/onwards-to-phokis.wiki",
+      "date": "431 BCE",
+      "location": "Megaris, Greece",
+      "source": "Kassandra",
+      "length": 3816
+    }
+  ]
+}

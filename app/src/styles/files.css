@@ -1,0 +1,333 @@
+/* The file index: a drawer of ruled lines, filtered by a form in the file's header. */
+
+/* ---------- Filter form (inside .file__fields) ---------- */
+
+.ff {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ff > .cell {
+  border-right: 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.ff > .cell:last-child {
+  border-bottom: 0;
+}
+
+.ff__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1.25fr) auto minmax(0, 0.9fr);
+  border-bottom: 1px solid var(--rule);
+}
+
+.ff__row .cell {
+  border-bottom: 0;
+}
+
+.ff__row .cell:last-child {
+  border-right: 0;
+}
+
+/* Kind of file: the main choice, set as a run of labelled lines */
+.ff__kinds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.25rem;
+  margin-top: 0.1rem;
+}
+
+.ff__kindbtn {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  padding: 0.2rem 0 0.15rem;
+  font-family: var(--font-form);
+  font-size: var(--text-lead);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--ink-2);
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  transition:
+    color var(--t-state) var(--ease-out),
+    border-color var(--t-state) var(--ease-out);
+}
+
+.ff__kindbtn:hover:not(:disabled) {
+  color: var(--ink);
+  border-bottom-color: var(--steel);
+}
+
+.ff__kindbtn.is-on {
+  color: var(--ink);
+  font-weight: 700;
+  border-bottom-color: var(--ink);
+}
+
+.ff__kindbtn:disabled {
+  color: var(--steel);
+  cursor: not-allowed;
+}
+
+.ff__n {
+  font-family: var(--font-machine);
+  font-size: 0.625rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+}
+
+.ff__kindbtn.is-on .ff__n {
+  color: var(--ink);
+}
+
+/* Text and choice fields: a ruled line to write on */
+.ff__input,
+.ff__select {
+  width: 100%;
+  min-height: 2rem;
+  padding: 0.2rem 0.1rem 0.15rem;
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  transition:
+    background-color var(--t-state) var(--ease-out),
+    border-color var(--t-state) var(--ease-out);
+}
+
+.ff__input::placeholder {
+  color: var(--ink-3);
+  font-style: italic;
+}
+
+.ff__input:hover,
+.ff__select:hover:not(:disabled) {
+  background: var(--cyan-wash);
+}
+
+.ff__input:focus-visible,
+.ff__select:focus-visible {
+  outline: 0;
+  border-bottom-color: var(--cyan-ink);
+  box-shadow: 0 1px 0 0 var(--cyan-ink);
+  background: var(--cyan-wash);
+  border-radius: 0;
+}
+
+.ff__select:disabled {
+  color: var(--steel);
+  border-bottom-color: var(--rule);
+  cursor: not-allowed;
+}
+
+.ff__select option {
+  background: var(--sheet);
+  color: var(--ink);
+}
+
+.ff__fixed {
+  font-weight: 650;
+}
+
+/* The alphabet */
+.ff__alpha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin-top: 0.1rem;
+}
+
+.ff__letter {
+  min-width: 1.75rem;
+  height: 1.75rem;
+  padding: 0 0.3rem;
+  font-family: var(--font-machine);
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-paper);
+  transition:
+    background-color var(--t-state) var(--ease-out),
+    color var(--t-state) var(--ease-out),
+    border-color var(--t-state) var(--ease-out);
+}
+
+.ff__letter:first-child {
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0 0.6rem;
+}
+
+.ff__letter:hover:not(:disabled) {
+  background: var(--cyan-wash);
+  color: var(--ink);
+}
+
+.ff__letter.is-on {
+  background: var(--ink);
+  color: var(--on-ink);
+  border-color: var(--ink);
+}
+
+.ff__letter:disabled {
+  color: var(--steel);
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.ff__letter:focus-visible {
+  outline-offset: -2px;
+}
+
+/* ---------- The drawer: ruled lines in a window ---------- */
+
+.fl__list {
+  position: relative;
+  min-width: 0;
+  transition: opacity var(--t-state) var(--ease-out);
+}
+
+.fl__list.is-stale {
+  opacity: 0.55;
+}
+
+.fl__window {
+  position: relative;
+  width: 100%;
+}
+
+.fl__slot {
+  position: absolute;
+  inset: 0 0 auto 0;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.fl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto auto;
+  column-gap: var(--s5);
+  row-gap: 0.15rem;
+  align-items: baseline;
+  height: 100%;
+  padding: 0.55rem 0 0.35rem;
+}
+
+.fl__name {
+  min-width: 0;
+  font-family: var(--font-text);
+  font-size: var(--text-lead);
+  font-weight: 500;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: transparent;
+  transition:
+    color var(--t-state) var(--ease-out),
+    text-decoration-color var(--t-state) var(--ease-out);
+}
+
+.fl--t1 .fl__name {
+  font-weight: 700;
+}
+
+.fl--t2 .fl__name {
+  font-weight: 620;
+}
+
+.fl--t4 .fl__name {
+  font-weight: 450;
+}
+
+.fl__name:hover {
+  color: var(--cyan-ink);
+  text-decoration-color: var(--cyan);
+}
+
+.fl__name:focus-visible {
+  outline-offset: 1px;
+}
+
+.fl__period {
+  font-size: var(--text-small);
+  white-space: nowrap;
+  color: var(--ink-3);
+}
+
+.fl__tag {
+  min-width: 0;
+  font-family: var(--font-text);
+  font-size: var(--text-small);
+  line-height: 1.35;
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fl__mark {
+  font-size: var(--text-label);
+  font-weight: 600;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ink-3);
+}
+
+.fl--blank {
+  grid-template-columns: 1fr;
+  row-gap: 0.55rem;
+  padding-top: 0.75rem;
+}
+
+.fl--blank > span:nth-child(2) {
+  display: none;
+}
+
+/* Empty drawer */
+.fl__empty {
+  padding-top: 0.2rem;
+  max-width: var(--measure);
+}
+
+.fl__empty h2 {
+  font-family: var(--font-text);
+  font-size: var(--text-h3);
+  margin-bottom: var(--s3);
+}
+
+.fl__empty p {
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: 1.55;
+  color: var(--ink-2);
+  margin-bottom: var(--s4);
+}
+
+@media (max-width: 1280px) {
+  .ff__row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .ff__row .cell:nth-child(2) {
+    border-right: 0;
+  }
+
+  .ff__row .cell:nth-child(n + 3) {
+    border-top: 1px solid var(--rule);
+  }
+}

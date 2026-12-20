@@ -1,0 +1,268 @@
+{
+  "id": "spanish-empire",
+  "type": "faction",
+  "wiki_title": "Spanish Empire",
+  "name": "Spanish Empire",
+  "aliases": [],
+  "tagline": "Global overseas empire of the Spanish Crown, from the Caribbean to the Philippines",
+  "summary": "The Spanish Empire was the overseas dominion of the Spanish Crown, founded in 1492 and lasting until 1976. In the games it appears as the colonial power over Cuba and the Philippines, with Havana as the centre of its Caribbean trade during the Golden Age of Piracy.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1492,
+    "end": 1976,
+    "label": "Spanish colonial era"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 1492,
+      "label": "1492"
+    },
+    "dissolved": {
+      "year": 1976,
+      "label": "1976"
+    },
+    "headquarters": "Madrid",
+    "parent": "Spain",
+    "leaders": [
+      {
+        "who": "Isabella I of Castile",
+        "from": 1492
+      },
+      {
+        "who": "Ferdinand II of Aragon",
+        "from": 1492
+      }
+    ],
+    "creed": "Hold and trade from colonies across the Americas, Africa, Asia and Oceania under the Spanish Crown."
+  },
+  "sections": [
+    {
+      "heading": "An empire of the Crown",
+      "media": [
+        "Assassin's Creed II: Discovery",
+        "Assassin's Creed IV: Black Flag",
+        "Freedom Cry",
+        "Assassin's Creed: Revelations – Discover Your Legacy",
+        "Assassin's Creed II",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "body": "The Spanish Empire was the overseas dominion of the [[Spain|Spanish Crown]], founded in 1492 by the Catholic Monarchs [[Isabella I of Castile]] and [[Ferdinand II of Aragon]] and dissolved in 1976. Its territories spread across [[Europe]], the [[Americas]], [[Africa]], [[Asia]] and Oceania, and it reached its greatest extent in the late 1700s and early 1800s. It grew out of the Crown of Castile, the most successful colonizer of the Americas during the [[Age of Discovery]]. [[Portugal]] and then [[England]] began colonizing there too.\n\nThe colonies included [[Florida]], [[Cuba]], [[Trinidad]], [[Puerto Rico]], [[Peru]] and [[Mexico]], and in Southeast Asia the Spanish East Indies, which took in the modern [[Philippines]]. The capital was [[Madrid]] and the government a [[Monarchy|monarchy]]. Both the [[Spanish Rite of the Templar Order|Spanish Rite]] and the [[West Indies Rite of the Templar Order|West Indies Rite]] of the [[Templars|Templar Order]] are listed with the empire."
+    },
+    {
+      "heading": "The Caribbean in the Golden Age of Piracy",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Freedom Cry"
+      ],
+      "body": "By the 1500s the Kingdom of Spain had formed and held Cuba, where [[Havana]] was the largest city and port in the [[Caribbean]] and the centre of Spanish trade there. Pirates such as [[Edward Kenway]] often anchored in it.\n\nIn 1707 [[Laureano de Torres y Ayala]] became governor of Cuba. ||@Assassin's Creed IV: Black Flag: He was also the [[Grand Master of the Templar Order|Grand Master]] of the [[West Indies Rite of the Templar Order|Caribbean Templars]], and he directed their operations from [[Governor's Mansion (Havana)|his mansion]] in Havana.|| The [[Golden Age of Piracy]] was under way, and pirate attacks on profitable [[sugar]] [[plantation]]s such as [[Wellington]] hurt the Spanish economy. Spain was also heading into war with the [[British Empire|British]], because the Spanish throne was due to pass into [[France|French]] hands, to the dismay of the rest of Europe."
+    },
+    {
+      "heading": "Unrest in Manila",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "body": "Spain's Asian colonies had their own troubles. In 1719 a violent riot broke out in [[Manila]]. ||@Assassin's Creed: Forgotten Temple: It ended with the death of Governor-General [[Fernando Manuel de Bustillo Bustamante y Rueda]].|| Six years later the [[1725 Manila riot]] followed, led by a [[Mad monk|monk]] who wielded a [[Piece of Eden]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1492,
+      "label": "1492",
+      "text": "The Catholic Monarchs, Isabella I of Castile and Ferdinand II of Aragon, found the Spanish Empire.",
+      "refs": [
+        "Isabella I of Castile",
+        "Ferdinand II of Aragon"
+      ]
+    },
+    {
+      "year": 1707,
+      "label": "1707",
+      "text": "Laureano de Torres y Ayala becomes governor of Cuba.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Havana",
+      "refs": [
+        "Laureano de Torres y Ayala",
+        "Cuba"
+      ]
+    },
+    {
+      "year": 1719,
+      "label": "1719",
+      "text": "A violent riot in Manila ends with the death of Governor-General Fernando Manuel de Bustillo Bustamante y Rueda.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Manila",
+      "refs": [
+        "Fernando Manuel de Bustillo Bustamante y Rueda",
+        "Manila"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Forgotten Temple"
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Another riot breaks out in Manila, led by a monk who wields a Piece of Eden.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Manila",
+      "refs": [
+        "1725 Manila riot",
+        "Mad monk",
+        "Piece of Eden"
+      ]
+    },
+    {
+      "year": 1976,
+      "label": "1976",
+      "text": "The Spanish Empire is dissolved."
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isabella I of Castile",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "One of the Catholic Monarchs."
+    },
+    {
+      "to": "Ferdinand II of Aragon",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "One of the Catholic Monarchs."
+    },
+    {
+      "to": "Spain",
+      "kind": "based-in",
+      "label": "home nation"
+    },
+    {
+      "to": "Madrid",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Cuba",
+      "kind": "ruled",
+      "label": "colony"
+    },
+    {
+      "to": "Havana",
+      "kind": "ruled",
+      "label": "Caribbean trade centre",
+      "note": "The largest city and port in the Caribbean."
+    },
+    {
+      "to": "Philippines",
+      "kind": "ruled",
+      "label": "colony",
+      "note": "Part of the Spanish East Indies."
+    },
+    {
+      "to": "Manila",
+      "kind": "ruled",
+      "label": "Asian colonial city"
+    },
+    {
+      "to": "Templars",
+      "kind": "ally-of",
+      "label": "affiliated order",
+      "note": "Listed as affiliated through the Spanish Rite and the West Indies Rite."
+    },
+    {
+      "to": "Spanish Rite of the Templar Order",
+      "kind": "ally-of",
+      "label": "affiliated Templar rite"
+    },
+    {
+      "to": "West Indies Rite of the Templar Order",
+      "kind": "ally-of",
+      "label": "affiliated Templar rite"
+    },
+    {
+      "to": "Laureano de Torres y Ayala",
+      "kind": "served-by",
+      "label": "governor of Cuba",
+      "note": "Governor from 1707."
+    },
+    {
+      "to": "Fernando Manuel de Bustillo Bustamante y Rueda",
+      "kind": "served-by",
+      "label": "Governor-General of the Philippines"
+    },
+    {
+      "to": "British Empire",
+      "kind": "enemy-of",
+      "label": "wartime rival",
+      "note": "War loomed over the succession to the Spanish throne."
+    },
+    {
+      "to": "Golden Age of Piracy",
+      "kind": "participated-in",
+      "label": "pirate raids on its colonies",
+      "note": "Raids on sugar plantations hurt its economy."
+    },
+    {
+      "to": "1725 Manila riot",
+      "kind": "participated-in",
+      "label": "colonial unrest",
+      "note": "A monk wielding a Piece of Eden led it."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor",
+      "note": "Mexico is named among the colonies in the Rome chapter on Giovanni Borgia."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "Peru appears in the glyph puzzles."
+    },
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "mentioned",
+      "note": "Its colonization of the Americas in the Age of Discovery is described."
+    },
+    {
+      "media": "Assassin's Creed: Revelations – Discover Your Legacy",
+      "role": "mentioned",
+      "note": "Puerto Rico is named among its colonies."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major",
+      "note": "Cuba and Havana under Spanish rule in the Golden Age of Piracy."
+    },
+    {
+      "media": "Freedom Cry",
+      "role": "supporting",
+      "note": "Trinidad and the sugar plantations raided by pirates."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "supporting",
+      "note": "The Philippines and the Manila riots of 1719 and 1725."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Spanish Empire",
+      "url": "https://assassinscreed.fandom.com/wiki/Spanish_Empire",
+      "site": "acwiki"
+    }
+  ]
+}

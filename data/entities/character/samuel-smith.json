@@ -1,0 +1,248 @@
+{
+  "id": "samuel-smith",
+  "type": "character",
+  "wiki_title": "Samuel Smith",
+  "name": "Samuel Smith",
+  "aliases": [],
+  "tagline": "Treasurer of the Templars in the Thirteen Colonies, keeper of a Precursor box",
+  "summary": "Samuel Smith was a member of the British Rite of the Templar Order in the Thirteen Colonies of the mid-18th century. As the Templars' colonial treasurer he was given the task of making a Precursor box work. He appears in *Assassin's Creed: Rogue* and is named in *Assassin's Creed: Syndicate*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1751,
+    "end": 1754,
+    "label": "Colonial North America"
+  },
+  "facts": {
+    "died": {
+      "year": 1754,
+      "month": 5,
+      "label": "May 1754",
+      "place": "Terra Nova",
+      "cause": "assassinated with a Hidden Blade",
+      "killer": "Shay Cormac"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "British American",
+    "occupations": [
+      "Templar treasurer",
+      "sailor"
+    ],
+    "affiliations": [
+      {
+        "group": "British Rite of the Templar Order",
+        "role": "colonial treasurer"
+      }
+    ],
+    "voice": "Alain Goulem",
+    "first_appearance": "Assassin's Creed: Rogue"
+  },
+  "sections": [
+    {
+      "heading": "Treasurer of the colonial Templars",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "Little is known of Smith's early life. Abstergo Entertainment suspects he was born in Virginia and learned some seamanship there. He became treasurer of one of the Master Templar [[Lawrence Washington]]'s businesses and, through it, of the Order. The Chevalier de la Vérendrye later remarked that Smith controlled most of the Templars' wealth. Fellow Templar [[Christopher Gist]] got along with him and liked drinking in his company."
+    },
+    {
+      "heading": "The Precursor box",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "In 1751 Washington took the [[Precursor boxes|Precursor box]] and the [[Voynich manuscript]] from [[François Mackandal]], Mentor of the [[Haitian Assassins]], during an [[1751 Port-au-Prince earthquake|earthquake]]. Smith was charged with activating the box and [[James Wardrop]] with translating the manuscript. Scholars in [[New York City]] and native tribes could not help them get either to work.\n\nIn July 1752 Smith, Wardrop and [[Jack Weeks]] met Washington at his mansion at [[Mount Vernon]] during a garden party. Washington, already dying of tuberculosis, sent his brother [[George Washington|George]] away and told his subordinates to keep him out of Templar affairs. Smith replied that he was ready to sail for [[Europe]] and try to activate the box with the continent's scientists. Soon afterwards ||Washington was killed by the Assassin [[Shay Cormac]]||, though Smith, Wardrop and Weeks got away. Smith then answered to Wardrop, now in charge of the colonial Templars, and for all the help of Europe's scientists he never made the box work."
+    },
+    {
+      "heading": "The chase to Terra Nova",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "Smith came back to the colonies in 1754. He meant to meet Wardrop at an encampment on [[Terra Nova]] and refitted his schooner, the [[Equitas]], for the trip. Shay, [[Liam O'Brien]] and [[Louis-Joseph Gaultier, Chevalier de la Vérendrye]], tipped off by the spy [[Le Chasseur]], went after him in the [[Morrigan]]. They took care not to sink the Equitas with the box aboard.\n\nSmith led the Morrigan into an ambush, and when its guns sank the ambushers he tried to stop it with burning oil, then docked at Terra Nova. The Morrigan avoided the oil. ||In his camp he told Shay the Assassins were only using him, but Shay got past the guards and killed him with a Hidden Blade from above. As Shay took the box, Smith said the victory was hollow, since Europe's greatest scientists had failed to make it work.||"
+    },
+    {
+      "heading": "Afterwards",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 2015 the Templar [[Isabelle Ardant]] put Smith's name on a list of known British Templars. [[Rebecca Crane]] and [[Shaun Hastings]] unveiled the list when they infiltrated Ardant's office to plant a bug."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1751,
+      "label": "1751",
+      "text": "Lawrence Washington steals the Precursor box and the Voynich manuscript from François Mackandal during an earthquake. Smith is later tasked with activating the box.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Port-au-Prince",
+      "refs": [
+        "Lawrence Washington",
+        "François Mackandal",
+        "1751 Port-au-Prince earthquake"
+      ]
+    },
+    {
+      "year": 1752,
+      "month": 7,
+      "label": "July 1752",
+      "text": "Smith, James Wardrop and Jack Weeks meet Lawrence Washington at Mount Vernon. Smith says he will go to Europe to activate the box.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Mount Vernon",
+      "refs": [
+        "Lawrence Washington",
+        "James Wardrop",
+        "Jack Weeks"
+      ]
+    },
+    {
+      "year": 1752,
+      "label": "Soon after July 1752",
+      "text": "||Washington is killed by Shay Cormac; Smith, Wardrop and Weeks escape.||",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Shay Cormac"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue",
+      "circa": true
+    },
+    {
+      "year": 1754,
+      "label": "1754",
+      "text": "Smith returns to the colonies and refits the Equitas to meet Wardrop on Terra Nova. Shay Cormac and the Assassins pursue him.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Terra Nova",
+      "refs": [
+        "Equitas",
+        "Shay Cormac"
+      ]
+    },
+    {
+      "year": 1754,
+      "month": 5,
+      "label": "May 1754",
+      "text": "||Killed by Shay Cormac at his camp on Terra Nova.||",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Terra Nova",
+      "refs": [
+        "Shay Cormac"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "year": 2015,
+      "label": "2015",
+      "text": "Isabelle Ardant lists Smith among known British Templars; the list is found by Rebecca Crane and Shaun Hastings.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Isabelle Ardant",
+        "Rebecca Crane",
+        "Shaun Hastings"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Colonial treasurer"
+    },
+    {
+      "to": "Lawrence Washington",
+      "kind": "served",
+      "label": "Master Templar",
+      "note": "Washington tasked him with activating the Precursor box."
+    },
+    {
+      "to": "James Wardrop",
+      "kind": "served",
+      "label": "Templar leader after Washington",
+      "from": 1752,
+      "note": "Wardrop took charge of the colonial Templars when Washington died."
+    },
+    {
+      "to": "Jack Weeks",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "Weeks met Washington at Mount Vernon with Smith and Wardrop."
+    },
+    {
+      "to": "Christopher Gist",
+      "kind": "friend-of",
+      "label": "fellow Templar",
+      "note": "Gist enjoyed drinking with him."
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "killed-by",
+      "label": "Assassin",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue",
+      "note": "Shay stabbed him with a Hidden Blade at his camp on Terra Nova."
+    },
+    {
+      "to": "Liam O'Brien",
+      "kind": "enemy-of",
+      "label": "pursuing Assassin"
+    },
+    {
+      "to": "Louis-Joseph Gaultier, Chevalier de la Vérendrye",
+      "kind": "enemy-of",
+      "label": "pursuing Assassin"
+    },
+    {
+      "to": "Precursor boxes",
+      "kind": "owner-of",
+      "label": "Precursor box",
+      "note": "He held the box while trying to activate it."
+    },
+    {
+      "to": "Equitas",
+      "kind": "owner-of",
+      "label": "schooner"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting",
+      "note": "Templar treasurer hunted by Shay Cormac."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned",
+      "note": "His name appears on Isabelle Ardant's list of British Templars."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Samuel Smith was voiced by the Canadian actor Alain Goulem in *Assassin's Creed: Rogue* (2014).",
+      "kind": "development"
+    },
+    {
+      "text": "||After Shay kills him, his database entry still gives his date of death as unknown.||",
+      "kind": "continuity",
+      "spoiler": "major"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Samuel Smith",
+      "url": "https://assassinscreed.fandom.com/wiki/Samuel_Smith",
+      "site": "acwiki"
+    }
+  ]
+}

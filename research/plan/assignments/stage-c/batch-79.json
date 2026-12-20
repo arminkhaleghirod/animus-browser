@@ -1,0 +1,42 @@
+{
+  "assignment": "stage-c",
+  "batch": 79,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "battle-of-boeotia",
+      "title": "Battle of Boeotia",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ba/battle-of-boeotia.wiki",
+      "source_chars": 2442,
+      "wikipedia": null,
+      "output": "data/entities/event/battle-of-boeotia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Kassandra's Spartan campaign in Boeotia with Stentor"
+        }
+      ]
+    },
+    {
+      "id": "ishiyama-hongan-ji-war",
+      "title": "Ishiyama Hongan-ji War",
+      "type": "event",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/is/ishiyama-hongan-ji-war.wiki",
+      "source_chars": 1637,
+      "wikipedia": null,
+      "output": "data/entities/event/ishiyama-hongan-ji-war.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Ikki resistance war that Kyonyo continues against Nobunaga."
+        }
+      ]
+    }
+  ]
+}

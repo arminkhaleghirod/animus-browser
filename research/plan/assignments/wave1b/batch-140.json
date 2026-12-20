@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 140,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "louisiana",
+      "title": "Louisiana",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/lo/louisiana.wiki",
+      "source_chars": 5197,
+      "wikipedia": null,
+      "output": "data/entities/location/louisiana.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Colony whose handover from France to Spain drives the plot"
+        }
+      ]
+    },
+    {
+      "id": "megaris",
+      "title": "Megaris",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/me/megaris.wiki",
+      "source_chars": 5191,
+      "wikipedia": null,
+      "output": "data/entities/location/megaris.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Border region where Kassandra first meets the Spartans"
+        }
+      ]
+    },
+    {
+      "id": "kephallonia",
+      "title": "Kephallonia",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ke/kephallonia.wiki",
+      "source_chars": 4810,
+      "wikipedia": null,
+      "output": "data/entities/location/kephallonia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Island where Kassandra's journey begins with Markos"
+        }
+      ]
+    },
+    {
+      "id": "temple-paris",
+      "title": "Temple, Paris",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/te/temple-paris.wiki",
+      "source_chars": 4800,
+      "wikipedia": null,
+      "output": "data/entities/location/temple-paris.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Templar base; Germain's lair and the Sword's explosion."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 93,
+  "of": 93,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-valhalla/93.md",
+  "pages": [
+    {
+      "title": "Well-Traveled",
+      "slug": "well-traveled",
+      "path": "research/cache/acwiki/text/we/well-traveled.wiki",
+      "date": "",
+      "location": "Asgard",
+      "source": "Eivor Varinsdottir",
+      "length": 15665
+    },
+    {
+      "title": "Where Legends Are Born",
+      "slug": "where-legends-are-born",
+      "path": "research/cache/acwiki/text/wh/where-legends-are-born.wiki",
+      "date": "877",
+      "location": "Alrekstad, Hordafylke, Norway",
+      "source": "Eivor Varinsdottir",
+      "length": 20184
+    },
+    {
+      "title": "World's End",
+      "slug": "world-s-end",
+      "path": "research/cache/acwiki/text/wo/world-s-end.wiki",
+      "date": "",
+      "location": "Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 7183
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "archidamos-of-sparta",
+  "type": "character",
+  "wiki_title": "Archidamos of Sparta",
+  "name": "Archidamos of Sparta",
+  "aliases": [
+    "Archidamus II",
+    "Archidamos II",
+    "Archidamos"
+  ],
+  "tagline": "Eurypontid king of Sparta during the Peloponnesian War",
+  "summary": "Archidamos was a king of Sparta in the 5th century BCE who ruled beside Pausanias. A historical figure, he gave his name to the first phase of the Peloponnesian War. In *Assassin's Creed: Odyssey* he is the king who decides the fate of Kassandra and her mother.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -476,
+    "end": -422,
+    "label": "Classical Sparta"
+  },
+  "facts": {
+    "gender": "male",
+    "species": "human",
+    "nationality": "Spartan",
+    "historical": true,
+    "occupations": [
+      "King of Sparta"
+    ],
+    "affiliations": [
+      {
+        "group": "Sparta",
+        "role": "king"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "King of Sparta",
+      "media": [
+        "Discovery Tour: Ancient Greece",
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Archidamos of the Eurypontid line reigned over [[Sparta]] in the 5th century BCE and shared the throne with [[Pausanias of Sparta|Pausanias]]. Early in his reign a massive earthquake wrecked much of the city, and the [[Helot|helots]] took the chance to revolt. He put the rising down and rebuilt Sparta.\n\nLater, during the First Peloponnesian War, he signed a peace treaty with [[Athens]]. When the [[Peloponnesian War]] broke out in 431 BCE, its first phase was called the Archidamian War after him."
+    },
+    {
+      "heading": "The child on the mountain",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "According to Pausanias, Archidamos was a traditionalist who sided with the elders when they judged that the infant [[Alexios]], son of [[Myrrine]] and [[Nikolaos]], had to die for Sparta to survive. ||Both of Myrrine's children then fell from [[Mount Taygetos]] and were believed dead||, though Myrrine went to the [[Priests of Asklepios]] at the [[Sanctuary of Asklepios]] in [[Argolis]] seeking help.\n\nOn her return she exiled herself from Sparta by breaking Archidamos' nose. He and others remembered it, and in 429 BCE, when Myrrine came back with her daughter, the [[Mercenary|misthios]] [[Kassandra]], he had not forgiven her."
+    },
+    {
+      "heading": "Kassandra and the Cult of Kosmos",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed Odyssey (The Official Novelization)"
+      ],
+      "body": "When Kassandra later accused Pausanias of belonging to the [[Cult of Kosmos]], ||@Assassin's Creed Odyssey (The Official Novelization): Archidamos and the [[Ephor|ephors]] exiled Pausanias||, to the shock of everyone present. In return for what Kassandra had done for Sparta, Archidamos gave her and Myrrine back their citizenship and their house in the city."
+    }
+  ],
+  "moments": [
+    {
+      "year": -476,
+      "circa": true,
+      "label": "c. 476 BCE",
+      "text": "Start of Archidamos' reign over Sparta, to about 422 BCE.",
+      "place": "Sparta"
+    },
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "The Peloponnesian War breaks out. Its first phase is named the Archidamian War after the king.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "refs": [
+        "Peloponnesian War"
+      ]
+    },
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "Myrrine returns to Sparta with Kassandra, and Archidamos still holds her breaking of his nose against her.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Sparta",
+      "refs": [
+        "Myrrine",
+        "Kassandra"
+      ]
+    },
+    {
+      "year": -424,
+      "label": "424 BCE",
+      "text": "The game and the novel show Archidamos still alive and reigning.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed Odyssey (The Official Novelization)"
+      ],
+      "place": "Sparta"
+    },
+    {
+      "year": -429,
+      "label": "After 429 BCE",
+      "text": "Some time after 429 BCE, after Kassandra accuses Pausanias, Archidamos and the ephors exile him. Archidamos restores the citizenship and home of Kassandra and Myrrine.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed Odyssey (The Official Novelization)"
+      ],
+      "place": "Sparta",
+      "refs": [
+        "Pausanias of Sparta",
+        "Kassandra"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed Odyssey (The Official Novelization)",
+      "circa": true
+    }
+  ],
+  "relations": [
+    {
+      "to": "Pausanias of Sparta",
+      "kind": "ally-of",
+      "label": "co-king",
+      "note": "The two kings ruled Sparta together."
+    },
+    {
+      "to": "Pausanias of Sparta",
+      "kind": "enemy-of",
+      "label": "exiled him",
+      "note": "He and the ephors exiled Pausanias after Kassandra's accusation.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed Odyssey (The Official Novelization)"
+    },
+    {
+      "to": "Myrrine",
+      "kind": "enemy-of",
+      "label": "held a grudge",
+      "note": "He never forgave her for breaking his nose."
+    },
+    {
+      "to": "Kassandra",
+      "kind": "ally-of",
+      "label": "restored her citizenship",
+      "note": "He gave Kassandra and Myrrine back their citizenship and home."
+    },
+    {
+      "to": "Alexios",
+      "kind": "enemy-of",
+      "label": "sided with the elders",
+      "note": "He backed the elders' judgment that the infant had to die."
+    },
+    {
+      "to": "Sparta",
+      "kind": "ruled"
+    },
+    {
+      "to": "Agis II of Sparta",
+      "kind": "parent-of",
+      "label": "son and successor",
+      "note": "Historically his son Agis II succeeded him."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting",
+      "note": "Spartan king who restores Kassandra's citizenship."
+    },
+    {
+      "media": "Assassin's Creed Odyssey (The Official Novelization)",
+      "role": "supporting"
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "mentioned",
+      "note": "Discussed in the Lakonia tour on the kings of the Peloponnesian War."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "Sparta had five kings named Archidamus. The Greek name comes from archos, 'master', and damos, 'the people'."
+    },
+    {
+      "kind": "history",
+      "text": "The game and the novel show Archidamos reigning as late as 424 BCE. Historically he had died by 427 BCE and been succeeded by his son Agis II."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Archidamos of Sparta",
+      "url": "https://assassinscreed.fandom.com/wiki/Archidamos_of_Sparta",
+      "site": "acwiki"
+    }
+  ]
+}

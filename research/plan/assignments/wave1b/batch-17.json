@@ -1,0 +1,30 @@
+{
+  "assignment": "wave1b",
+  "batch": 17,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "cesare-borgia",
+      "title": "Cesare Borgia",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ce/cesare-borgia.wiki",
+      "source_chars": 41022,
+      "wikipedia": null,
+      "output": "data/entities/character/cesare-borgia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "antagonist",
+          "note": "Rodrigo's son and Ezio's rival in Romagna"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "antagonist",
+          "note": "Borgia son and main antagonist; besieges Monteriggioni, dies at Viana."
+        }
+      ]
+    }
+  ]
+}

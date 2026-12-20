@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 50,
+  "of": 93,
+  "group": "chain 16 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/50.md",
+  "pages": [
+    {
+      "title": "Yule Festival",
+      "slug": "yule-festival",
+      "path": "research/cache/acwiki/text/yu/yule-festival.wiki",
+      "date": "873",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2490
+    },
+    {
+      "title": "Cow Catcher",
+      "slug": "cow-catcher",
+      "path": "research/cache/acwiki/text/co/cow-catcher.wiki",
+      "date": "873",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6301
+    },
+    {
+      "title": "The Case of the Missing Ale",
+      "slug": "the-case-of-the-missing-ale",
+      "path": "research/cache/acwiki/text/th/the-case-of-the-missing-ale.wiki",
+      "date": "873",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 5198
+    }
+  ]
+}

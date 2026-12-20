@@ -1,0 +1,291 @@
+{
+  "id": "philippe-rose",
+  "type": "character",
+  "wiki_title": "Philippe Rose",
+  "name": "Philippe Rose",
+  "aliases": [
+    "Capitaine Rose"
+  ],
+  "tagline": "French Army captain and arms procurer sent to find the Head of Saint Denis",
+  "summary": "Philippe Rose was a captain in the French Army during the Revolution, a procurer of rare goods who found weapons for the Jacobins and worked beside Napoleon Bonaparte at the Siege of Toulon. In 1794 Napoleon sent him and a band of men into the catacombs of Saint-Denis to find the Head of Saint Denis. He appears in the *Dead Kings* expansion of *Assassin's Creed: Unity*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1789,
+    "end": 1794,
+    "label": "French Revolution"
+  },
+  "facts": {
+    "died": {
+      "year": 1794,
+      "month": 8,
+      "day": 7,
+      "label": "7 August 1794",
+      "place": "Saint-Denis",
+      "cause": "killed in a fight in the catacombs",
+      "killer": "Arno Dorian"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "army captain",
+      "procurer of weapons and rare goods"
+    ],
+    "affiliations": [
+      {
+        "group": "French Army",
+        "role": "captain"
+      },
+      {
+        "group": "Jacobins",
+        "role": "supplier of weapons",
+        "from": 1789
+      },
+      {
+        "group": "Raider"
+      }
+    ],
+    "historical": false,
+    "voice": "Taylor Price",
+    "first_appearance": "Dead Kings"
+  },
+  "sections": [
+    {
+      "heading": "A boy from Versailles",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Rose was the son of a royal chambermaid at [[Versailles]] and grew up among the strange and costly demands of the court. While still a child he ran errands for the royal family and their guests, buying the rarest goods at the lowest prices. ||King [[Louis XV of France|Louis XV]] assaulted his mother and she became pregnant. She died in childbirth, and Louis had her body thrown into a pit with commoners. Rose left Versailles at once and wandered France.||"
+    },
+    {
+      "heading": "Revolution and the army",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Dead Kings"
+      ],
+      "body": "When the [[French Revolution]] began in 1789, Rose supplied the [[Jacobins]] with exotic weapons. Rumor credited him with delivering the weapon [[Charlotte Corday]] used on [[Jean-Paul Marat]]. He was invited into the [[French Army]] after buying arms from [[Paul François Jean Nicolas, vicomte de Barras|Paul Barras]], and during the [[Siege of Toulon]], between August and December 1793, he worked with [[Napoleon Bonaparte]]. There he found the nearby artillery and frightened the garrisons into giving it up, keeping a profit for himself.\n\nNapoleon, pleased with him, gave him a paid mission at [[Saint-Denis]], then called Franciade: finding the [[Head of Saint Denis]] in the [[Saint-Denis Temple]] beneath the village. Rose gathered a large body of men and began searching the catacombs. ||@Dead Kings: Soon after, an officer speaking for a woman called Lady Eve offered him a far larger reward if he delivered the artifact to her and not to Napoleon.||"
+    },
+    {
+      "heading": "The catacombs of Franciade",
+      "media": [
+        "Dead Kings"
+      ],
+      "body": "On 3 August 1794 [[Arno Dorian]] watched Rose lock one of his men underground for failing at his task. The next day Rose's men caught a boy, [[Léon]], in the tunnels. Napoleon ordered Rose to see the boy safely to the surface, but once Napoleon had gone Rose told his men to kill him; Léon escaped with Arno's help.\n\nOn 5 August the raiders reached the temple door before Arno and Léon did. The men who tried the keyholes were all struck dead by the door's defenses, and when another urged waiting for Napoleon's orders, Rose shot him in the head. After Arno set the Isu mechanisms working, Rose and his men fled the apparitions in the chamber.\n\n||@Dead Kings: On 7 August, after Arno opened the door, Rose fired at him and missed, but the shot sent Arno into a pit. Rose told his men he would not hand the spoils to Napoleon. He found the Head of Saint Denis but could not open the gate guarding it, and Arno confronted him again and killed Rose and his men in the fight.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1789,
+      "label": "1789",
+      "text": "The French Revolution begins, and Rose starts finding exotic weapons for the Jacobins.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "French Revolution",
+        "Jacobins"
+      ]
+    },
+    {
+      "year": 1793,
+      "month": 8,
+      "day": 29,
+      "label": "29 August to 19 December 1793",
+      "text": "Works with Napoleon Bonaparte at the Siege of Toulon, locating and seizing artillery from the garrisons.",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Dead Kings"
+      ],
+      "place": "Toulon",
+      "refs": [
+        "Siege of Toulon",
+        "Napoleon Bonaparte"
+      ]
+    },
+    {
+      "year": 1794,
+      "label": "Summer 1794",
+      "text": "Napoleon assigns him to find the Head of Saint Denis at Saint-Denis; ||@Dead Kings: an officer then offers him a larger reward from Lady Eve for the artifact.||",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Saint-Denis",
+      "refs": [
+        "Head of Saint Denis",
+        "Napoleon Bonaparte"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 8,
+      "day": 3,
+      "label": "3 August 1794",
+      "text": "Arno Dorian sees Rose lock one of his men underground.",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Saint-Denis",
+      "refs": [
+        "Arno Dorian"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 8,
+      "day": 4,
+      "label": "4 August 1794",
+      "text": "Rose's men capture Léon in the tunnels, and Rose orders his death after Napoleon leaves.",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Saint-Denis",
+      "refs": [
+        "Léon"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 8,
+      "day": 5,
+      "label": "5 August 1794",
+      "text": "Rose's men reach the temple door first and several die at its keyholes; he shoots one who urges waiting for Napoleon.",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Saint-Denis",
+      "refs": [
+        "Saint-Denis Temple"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 8,
+      "day": 7,
+      "label": "7 August 1794",
+      "text": "||Rose shoots at Arno, announces he will keep the spoils from Napoleon, and is killed by Arno at the gate before the Head of Saint Denis.||",
+      "media": [
+        "Dead Kings"
+      ],
+      "place": "Saint-Denis",
+      "refs": [
+        "Arno Dorian",
+        "Head of Saint Denis"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Dead Kings"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Napoleon Bonaparte",
+      "kind": "served",
+      "label": "employer",
+      "note": "Worked with him at Toulon and took his commission to find the Head of Saint Denis."
+    },
+    {
+      "to": "Napoleon Bonaparte",
+      "kind": "betrayed",
+      "label": "employer",
+      "note": "Planned to keep the Saint-Denis spoils from him.",
+      "spoiler": "major",
+      "spoiler_media": "Dead Kings"
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Dead Kings"
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "enemy-of",
+      "label": "Assassin"
+    },
+    {
+      "to": "Léon",
+      "kind": "enemy-of",
+      "label": "boy he ordered killed"
+    },
+    {
+      "to": "French Army",
+      "kind": "member-of",
+      "label": "army"
+    },
+    {
+      "to": "Jacobins",
+      "kind": "ally-of",
+      "label": "Revolutionary faction",
+      "note": "Supplied them with exotic weapons from 1789."
+    },
+    {
+      "to": "Raider",
+      "kind": "commanded",
+      "label": "his men",
+      "note": "Led them through the catacombs of Saint-Denis."
+    },
+    {
+      "to": "Siege of Toulon",
+      "kind": "participated-in",
+      "label": "siege"
+    },
+    {
+      "to": "Versailles",
+      "kind": "lived-in",
+      "label": "childhood home"
+    },
+    {
+      "to": "Saint-Denis",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Dead Kings"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Dead Kings",
+      "role": "antagonist",
+      "note": "Voiced by Taylor Price."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Rose is a fictional character, introduced in the 2014 expansion Dead Kings and voiced by Taylor Price.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Philippe Rose",
+      "url": "https://assassinscreed.fandom.com/wiki/Philippe_Rose",
+      "site": "acwiki"
+    },
+    {
+      "title": "Siege of Toulon",
+      "url": "https://assassinscreed.fandom.com/wiki/Siege_of_Toulon",
+      "site": "acwiki"
+    },
+    {
+      "title": "A Crown of Thorns",
+      "url": "https://assassinscreed.fandom.com/wiki/A_Crown_of_Thorns",
+      "site": "acwiki"
+    },
+    {
+      "title": "Buried Words",
+      "url": "https://assassinscreed.fandom.com/wiki/Buried_Words",
+      "site": "acwiki"
+    },
+    {
+      "title": "The Book Thief",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Book_Thief",
+      "site": "acwiki"
+    },
+    {
+      "title": "Raising the Dead",
+      "url": "https://assassinscreed.fandom.com/wiki/Raising_the_Dead",
+      "site": "acwiki"
+    }
+  ]
+}

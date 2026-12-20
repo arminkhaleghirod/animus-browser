@@ -1,0 +1,105 @@
+{
+  "id": "shinto",
+  "type": "concept",
+  "wiki_title": "Shinto",
+  "name": "Shinto",
+  "aliases": [
+    "Shintoism"
+  ],
+  "tagline": "Japan's indigenous religion, centered on the kami and worship at shrines",
+  "summary": "Shinto is a religion that originated in Japan, usually described as the country's native faith. It is older than the Buddhism and Confucianism that arrived from China, and it is the traditional religion of the Imperial family. Its shrines and shrine maidens appear in *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "end": 1945,
+    "label": "Japan, from before written records to State Shinto"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Beliefs and the meaning of the name",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "The word *Shinto* (神道) means \"the Way of the kami,\" the kami being deities. It joins *shin*, \"spirit\" or \"god,\" to *tō*, \"way,\" a word borrowed from the Chinese *tao*. Over Japanese history the term's sense shifted, and *kami no michi* was used as a synonym.\n\nWorshippers held that kami descended to striking places in the landscape, such as large trees, waterfalls and certain rocks, which then became sacred. Kami are spirits or phenomena believed to dwell in all things, natural elements and ancestors included.\n\n[[Buddhism]] did not reject local and family belief in protective deities. It absorbed them and treated them as avatars of the Buddha, a blend known as Shinto-Buddhist syncretism. The mixing went so far that Shinto has been argued to be a distinct Japanese adaptation of Taoism."
+    },
+    {
+      "heading": "Shrines, rites and festivals",
+      "media": [
+        "Assassin's Creed: Shadows",
+        "Echoes of History"
+      ],
+      "body": "Rites took place at sacred sites, in shrines (*jinja*) built to house the kami and to receive worship. A *torii* gate stood before a shrine's entrance and marked the boundary between the ordinary and the sacred.\n\nThe *miko*, or shrine maiden, had a part in the practice: she helped with rituals, performed sacred dances and kept the shrine in order. Miko were once regarded as shamans or mediums able to speak with the kami, though their role is now more ceremonial.\n\nVillage communities and city neighborhoods held festivals (*matsuri*) to honor their local deities. Rituals at sanctuaries often took in elements from Chinese Taoism, among them the *norito*, prayers recited to the kami."
+    },
+    {
+      "heading": "Shinto in Japanese history",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Little is known of the religions that existed in [[Japan]] before writing arrived. At the start of the 8th century, when the State of Codes was being established, a Department of Divinities (*Jingikan*) oversaw the native beliefs and ranked highest among the government ministries, although Buddhism had by then been recognized as the state religion.\n\nFrom the 14th century, as Buddhist syncretic influence grew, the leaders of major sanctuaries such as Ise and Yoshida began to develop a separate Shinto theology, and the word \"Shinto\" came into common use.\n\nAfter the Meiji Restoration the government set up State Shinto, placed it above all other religions and bound it closely to Japanese nationalism. It remained the official ideology until 1945, when the post-war constitution dissolved it."
+    }
+  ],
+  "moments": [
+    {
+      "year": 700,
+      "circa": true,
+      "label": "Early 8th century",
+      "text": "While the State of Codes is being established, the Department of Divinities manages the indigenous beliefs and holds the highest rank among government ministries.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 1300,
+      "circa": true,
+      "label": "From the 14th century",
+      "text": "Leaders of major sanctuaries such as Ise and Yoshida develop a distinct Shinto theology, and the term \"Shinto\" comes into common use.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ]
+    },
+    {
+      "year": 1945,
+      "label": "1945",
+      "text": "State Shinto, official ideology since the Meiji Restoration, is dissolved under the post-war constitution.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "World War II"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Buddhism",
+      "kind": "ally-of",
+      "label": "Merged with Shinto",
+      "note": "Buddhism absorbed local deities as avatars of the Buddha, producing Shinto-Buddhist syncretism."
+    },
+    {
+      "to": "Japan",
+      "kind": "based-in",
+      "label": "Country of origin",
+      "note": "The religion originated in Japan."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "major"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Shinto",
+      "url": "https://assassinscreed.fandom.com/wiki/Shinto",
+      "site": "acwiki"
+    }
+  ]
+}

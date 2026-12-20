@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 87,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-conspiracies",
+      "title": "Assassin's Creed: Conspiracies",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-conspiracies.wiki",
+      "source_chars": 5523,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-conspiracies.json",
+      "appears_in": []
+    }
+  ]
+}

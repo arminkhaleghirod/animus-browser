@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-iii-liberation",
+  "title": "Assassin's Creed III: Liberation",
+  "batch": 5,
+  "of": 5,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-iii-liberation/05.md",
+  "pages": [
+    {
+      "title": "Connor's Way",
+      "slug": "connor-s-way",
+      "path": "research/cache/acwiki/text/co/connor-s-way.wiki",
+      "date": "1777",
+      "location": "New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 5227
+    },
+    {
+      "title": "The Escape (Liberation)",
+      "slug": "the-escape-liberation",
+      "path": "research/cache/acwiki/text/th/the-escape-liberation.wiki",
+      "date": "1765",
+      "location": "New Orleans, Spanish Louisiana,",
+      "source": "Aveline de Grandpré",
+      "length": 1594
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "iga",
+  "type": "location",
+  "wiki_title": "Iga",
+  "name": "Iga",
+  "aliases": [
+    "Iga Province",
+    "Iga no kuni"
+  ],
+  "tagline": "Isolated mountain province and one of the two great centres of shinobi activity in Sengoku Japan",
+  "summary": "Iga was a province of Japan, now the western districts of Mie Prefecture. It was a mountainous region without a daimyo, led by a council of three jonin, and it was the homeland of Fujibayashi Naoe in *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1579,
+    "end": 1581,
+    "label": "Sengoku-period Iga"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Japan",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A province without a lord",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "Iga lay in rugged, isolated country, and with Kōka it was one of the two most prominent centres of [[Ninja|shinobi]] activity in the [[Sengoku period]]. Its people treated ninjutsu as an ordinary part of daily life, since civil war made it vital to their communities' safety.\n\nUnlike other regions, Iga had no [[daimyō]], which led many rival warlords to court its allegiance. It ran as an egalitarian confederacy under three jōnin, the \"upper ninja\". At the height of the Sengoku era these were [[Hattori Hanzō]], [[Fujibayashi Nagato]] and Momochi Sandayu."
+    },
+    {
+      "heading": "Oda's invasions",
+      "media": [
+        "Assassin's Creed: Shadows",
+        "Assassin's Creed: Shadows – Tales of Iga"
+      ],
+      "body": "[[Oda Nobunaga]]'s campaign to unify Japan reached Iga in the [[Tenshō Iga War]]. The first invasion began on 6 October 1579 under his second son [[Oda Nobukatsu|Nobukatsu]], and shinobi of the autonomous [[Iga ikki]] ambushed and routed the army. Nobunaga then took command himself. On 30 September 1581 he returned with his new retainer [[Yasuke]] and razed settlements across the province, all but destroying it. Nagato's daughter [[Fujibayashi Naoe]] survived, and by chance she later joined forces with Yasuke as an [[Assassins|Assassin]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1579,
+      "label": "6 October 1579",
+      "text": "Oda Nobukatsu leads the first Oda invasion of Iga, opening the Tenshō Iga War. Iga ikki shinobi ambush and rout his army.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Iga",
+      "refs": [
+        "Oda Nobukatsu",
+        "Iga ikki",
+        "Tenshō Iga War"
+      ],
+      "month": 10,
+      "day": 6
+    },
+    {
+      "year": 1581,
+      "label": "30 September 1581",
+      "text": "Nobunaga returns in person with Yasuke and razes settlements across Iga, all but destroying the province. Fujibayashi Naoe survives the attack.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Iga",
+      "refs": [
+        "Oda Nobunaga",
+        "Yasuke",
+        "Fujibayashi Naoe"
+      ],
+      "month": 9,
+      "day": 30
+    }
+  ],
+  "relations": [
+    {
+      "to": "Japan",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Hattori Hanzō",
+      "kind": "commanded-by",
+      "label": "jōnin",
+      "note": "One of the three jōnin who led the confederacy at the height of the Sengoku era."
+    },
+    {
+      "to": "Fujibayashi Nagato",
+      "kind": "commanded-by",
+      "label": "jōnin",
+      "note": "One of the three jōnin who led the confederacy at the height of the Sengoku era."
+    },
+    {
+      "to": "Oda Nobunaga",
+      "kind": "enemy-of",
+      "label": "invader",
+      "note": "His forces invaded in 1579 under his son Nobukatsu, and he returned to ravage the province in 1581.",
+      "from": 1579,
+      "until": 1581
+    },
+    {
+      "to": "Tenshō Iga War",
+      "kind": "participated-in",
+      "label": "war of 1579"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "main-setting",
+      "note": "Homeland of Fujibayashi Naoe and the stronghold of the Iga ikki."
+    },
+    {
+      "media": "Assassin's Creed: Shadows – Tales of Iga",
+      "role": "setting"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Iga",
+      "url": "https://assassinscreed.fandom.com/wiki/Iga",
+      "site": "acwiki"
+    },
+    {
+      "title": "Tenshō Iga War",
+      "url": "https://assassinscreed.fandom.com/wiki/Tenshō_Iga_War",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "id": "lorenzo-de-medici",
+  "type": "character",
+  "wiki_title": "Lorenzo de' Medici",
+  "name": "Lorenzo de' Medici",
+  "aliases": [
+    "Lorenzo the Magnificent",
+    "il Magnifico"
+  ],
+  "tagline": "De facto ruler of Florence, secret ally of the Assassins and patron of the Auditore family",
+  "summary": "Lorenzo de' Medici was the head of the Medici family and the real power in the Florentine Republic from 1469. He was a diplomat and a patron of artists, scholars and poets, and he worked to keep the peace between the Italian states. In private he was a friend of the Auditore family and an ally of the Italian Assassins.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1449,
+    "end": 1492,
+    "label": "Renaissance Florence"
+  },
+  "facts": {
+    "born": {
+      "year": 1449,
+      "month": 1,
+      "day": 1,
+      "label": "1 January 1449",
+      "place": "Florence"
+    },
+    "died": {
+      "year": 1492,
+      "month": 4,
+      "day": 9,
+      "label": "9 April 1492"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Florentine",
+    "occupations": [
+      "statesman",
+      "diplomat",
+      "patron of the arts"
+    ],
+    "affiliations": [
+      {
+        "group": "House of Medici",
+        "role": "head",
+        "from": 1469
+      },
+      {
+        "group": "Assassins",
+        "role": "secret ally"
+      }
+    ],
+    "historical": true,
+    "voice": "Alex Ivanovici",
+    "first_appearance": "Assassin's Creed: Lineage"
+  },
+  "sections": [
+    {
+      "heading": "A Medici at the head of Florence",
+      "body": "Lorenzo was born in [[Florence]] on 1 January 1449, a grandson of [[Cosimo de' Medici]]. His father, [[Piero di Cosimo de' Medici|Piero the Gouty]], was in poor health and rarely present in his son's life. His mother, [[Lucrezia Tornabuoni]], was a poet who introduced him to the city's artists,.\n\nAt six he fell into the [[Arno]] and was saved by [[Giovanni Auditore da Firenze]], then nineteen. From that day the two families were close.\n\nLorenzo became head of the family in 1469, aged twenty, and soon ran the government by placing friends on the council, paying people off, arranging marriages and making threats. Ordinary citizens had little say, yet the city did well, and Lorenzo spent his rule trying to keep the Italian states from open war.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Lineage"
+      ]
+    },
+    {
+      "heading": "The Borgia letter and the Auditore arrests",
+      "body": "Lorenzo set Giovanni, an [[Assassins|Assassin]], to investigate plots against the Medici. In late 1476 Giovanni delivered one of [[Rodrigo Borgia]]'s men to him for questioning. The man revealed a plot against [[Galeazzo Maria Sforza]], Duke of [[Milan]], and Lorenzo sent Giovanni there. Giovanni arrived too late, but coins stamped with the winged lion of [[Venice]] led him to a courier with an encrypted letter.\n\nLorenzo gave the letter to the Gonfaloniere, [[Uberto Alberti]], to decode. ||@Assassin's Creed: Lineage: Uberto was working for Borgia and the [[Templars]], and Lorenzo did not know.|| Uberto reported that Father [[Antonio Maffei]] could not read it and suggested that Giovanni carry it to [[Rome]]. Lorenzo had left for Careggi before Giovanni returned with news of a larger plot.\n\nOn 28 December 1476 Giovanni and his sons [[Federico Auditore da Firenze|Federico]] and [[Petruccio Auditore da Firenze|Petruccio]] were arrested. ||@Assassin's Creed II: They were hanged the next day for treason.|| On 31 December Lorenzo went with Uberto to the [[Basilica of Santa Croce]], told him he had overstepped and was insulted. ||@Assassin's Creed II: [[Ezio Auditore da Firenze]] killed Uberto soon after.||",
+      "media": [
+        "Assassin's Creed: Lineage",
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "heading": "The Pazzi conspiracy and its aftermath",
+      "body": "On 26 April 1478, at High Mass in the [[Cattedrale di Santa Maria del Fiore]], conspirators attacked Lorenzo and his brother [[Giuliano de' Medici]]. [[Francesco de' Pazzi]] stabbed Giuliano nineteen times, ||@Assassin's Creed II: killing him||, while [[Stefano da Bagnone]] and Maffei wounded Lorenzo, who drew his sword. Ezio joined him, they drove off Francesco and his guards, and [[Poliziano]] opened the gate of the [[Palazzo Medici]]. Ezio then killed Francesco at Lorenzo's request.\n\nOn the [[Ponte Vecchio]] Lorenzo told Ezio about the rescue from the Arno, apologized for failing to stop the executions, and gave him the names of the conspirators who fled and a page of the [[Altaïr Ibn-La'Ahad's Codex|Codex]] from Francesco's archives. In 1479 Pazzi hitmen overran the palazzo, and Lorenzo let Ezio take what he liked from the treasure room. In 1480 Lorenzo gave him the Medici cape after he killed [[Jacopo de' Pazzi]]. Ezio went on taking contracts from him, in [[Forlì]] and [[Venice]].\n\n||@Assassin's Creed II: Lorenzo died in 1492, nearly bankrupt, after criticism of his lavish life and without having stopped [[Girolamo Savonarola]]'s rise.||",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "heading": "Captured in 1486 (mobile adaptation)",
+      "body": "The mobile version of *Assassin's Creed II* is outside the main continuity. In it, Francesco de' Pazzi's henchmen capture Lorenzo at a ball in 1486 and Ezio rescues him.",
+      "media": [
+        "Assassin's Creed II (mobile game)"
+      ],
+      "certainty": "non-canon"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1449,
+      "month": 1,
+      "day": 1,
+      "label": "1 January 1449",
+      "text": "Lorenzo de' Medici is born in Florence, a grandson of Cosimo de' Medici.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Cosimo de' Medici"
+      ]
+    },
+    {
+      "year": 1455,
+      "circa": true,
+      "label": "c. 1455",
+      "text": "At six years old Lorenzo falls into the Arno and is saved from drowning by the nineteen-year-old Giovanni Auditore, which starts a long friendship between the two families.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Giovanni Auditore da Firenze",
+        "Arno"
+      ]
+    },
+    {
+      "year": 1469,
+      "label": "1469",
+      "text": "Aged twenty, Lorenzo becomes head of the Medici family and soon takes control of the Florentine government.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "House of Medici"
+      ]
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "circa": true,
+      "label": "Late 1476",
+      "text": "Giovanni hands a captured man of Rodrigo Borgia to Lorenzo for interrogation, which exposes a plot against Galeazzo Maria Sforza. Lorenzo sends Giovanni to Milan.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Rodrigo Borgia",
+        "Galeazzo Maria Sforza",
+        "Milan"
+      ]
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "circa": true,
+      "label": "Late 1476",
+      "text": "Lorenzo gives the encrypted letter Giovanni took from a courier in Venice to Uberto Alberti to decode. Uberto suggests that Giovanni carry a copy to Rome, and Giovanni agrees.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Uberto Alberti",
+        "Venice",
+        "Rome"
+      ]
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1476",
+      "text": "With Lorenzo away at Careggi, Uberto Alberti has Giovanni Auditore and his sons Federico and Petruccio arrested.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Federico Auditore da Firenze",
+        "Petruccio Auditore da Firenze"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "day": 29,
+      "label": "29 December 1476",
+      "text": "Giovanni, Federico and Petruccio are executed on a false charge of treason.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Piazza della Signoria",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "day": 31,
+      "label": "31 December 1476",
+      "text": "Lorenzo accompanies Uberto to Santa Croce, tells him he has overstepped, and is insulted. Ezio kills Uberto soon after Lorenzo leaves.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Basilica di Santa Croce",
+      "refs": [
+        "Uberto Alberti",
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1478,
+      "month": 4,
+      "day": 26,
+      "label": "26 April 1478",
+      "text": "Conspirators attack Lorenzo and Giuliano at High Mass in Santa Maria del Fiore. Giuliano is stabbed to death, Lorenzo is wounded, and Ezio helps him fight his way to the Palazzo Medici.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Cattedrale di Santa Maria del Fiore",
+      "refs": [
+        "Pazzi conspiracy",
+        "Giuliano de' Medici",
+        "Francesco de' Pazzi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1478,
+      "circa": true,
+      "label": "After April 1478",
+      "text": "On the Ponte Vecchio Lorenzo tells Ezio about the rescue from the Arno, gives him the names of the fled Pazzi conspirators and a Codex page from Francesco's archives.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Ponte Vecchio",
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1479,
+      "label": "1479",
+      "text": "Pazzi hitmen overrun the Palazzo Medici. Ezio fights through to Lorenzo, who tells him to take what he likes from the treasure room.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Palazzo Medici"
+    },
+    {
+      "year": 1480,
+      "label": "1480",
+      "text": "After Ezio kills Jacopo de' Pazzi, Lorenzo thanks him in the courtyard of the Palazzo Medici and gives him the Medici cape.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Palazzo Medici",
+      "refs": [
+        "Jacopo de' Pazzi"
+      ]
+    },
+    {
+      "year": 1486,
+      "label": "1486",
+      "text": "In the mobile adaptation, Francesco de' Pazzi's henchmen capture Lorenzo at a ball in Florence, and Ezio rescues him.",
+      "media": [
+        "Assassin's Creed II (mobile game)"
+      ],
+      "place": "Florence",
+      "certainty": "non-canon"
+    },
+    {
+      "year": 1492,
+      "month": 4,
+      "day": 9,
+      "label": "9 April 1492",
+      "text": "Lorenzo dies at the Medici villa in Careggi at the age of 43, nearly bankrupt.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Piero di Cosimo de' Medici",
+      "kind": "child-of",
+      "label": "father",
+      "note": "Piero the Gouty was sickly and mostly absent from his son's life."
+    },
+    {
+      "to": "Lucrezia Tornabuoni",
+      "kind": "child-of",
+      "label": "mother",
+      "note": "A poet who introduced Lorenzo to the leading artists of Florence."
+    },
+    {
+      "to": "Cosimo de' Medici",
+      "kind": "descendant-of",
+      "label": "grandfather"
+    },
+    {
+      "to": "Giuliano de' Medici",
+      "kind": "sibling-of",
+      "label": "brother",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II",
+      "note": "Giuliano was killed during the Pazzi conspiracy."
+    },
+    {
+      "to": "House of Medici",
+      "kind": "leader-of",
+      "label": "head of the family",
+      "from": 1469
+    },
+    {
+      "to": "Florence",
+      "kind": "ruled",
+      "label": "de facto ruler",
+      "from": 1469
+    },
+    {
+      "to": "Florence",
+      "kind": "born-in"
+    },
+    {
+      "to": "Giovanni Auditore da Firenze",
+      "kind": "friend-of",
+      "label": "close friend and ally",
+      "note": "Giovanni saved him from drowning as a child and later investigated plots against him."
+    },
+    {
+      "to": "Giovanni Auditore da Firenze",
+      "kind": "rescued-by",
+      "label": "rescuer",
+      "note": "Pulled Lorenzo out of the Arno when Lorenzo was six."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "rescued-by",
+      "label": "rescuer",
+      "note": "Ezio fought beside him at Santa Maria del Fiore and reached him in the Palazzo Medici in 1479."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "personal Assassin",
+      "note": "Ezio carried out contracts for him, mostly against surviving Pazzi conspirators."
+    },
+    {
+      "to": "Assassins",
+      "kind": "ally-of",
+      "label": "secret ally"
+    },
+    {
+      "to": "House of Auditore",
+      "kind": "ally-of",
+      "label": "family ally"
+    },
+    {
+      "to": "Uberto Alberti",
+      "kind": "betrayed-by",
+      "label": "Gonfaloniere",
+      "note": "Uberto won his trust while working for Rodrigo Borgia.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Lineage"
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "enemy-of",
+      "label": "Borgia rival"
+    },
+    {
+      "to": "Francesco de' Pazzi",
+      "kind": "enemy-of",
+      "label": "attacker",
+      "note": "Francesco stabbed Giuliano and fought Lorenzo at the cathedral."
+    },
+    {
+      "to": "Stefano da Bagnone",
+      "kind": "enemy-of",
+      "label": "attacker",
+      "note": "Wounded Lorenzo during the attack at the cathedral."
+    },
+    {
+      "to": "Antonio Maffei",
+      "kind": "enemy-of",
+      "label": "attacker",
+      "note": "Wounded Lorenzo during the attack at the cathedral."
+    },
+    {
+      "to": "Poliziano",
+      "kind": "served-by",
+      "label": "servant",
+      "note": "Opened the palazzo gate to Lorenzo and Ezio."
+    },
+    {
+      "to": "Pazzi conspiracy",
+      "kind": "participated-in",
+      "label": "target of the attack"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Lineage",
+      "role": "supporting",
+      "note": "First appearance. Directs Giovanni's investigation of the Borgia plot."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "Ally and patron of Ezio from the Pazzi conspiracy onward."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed II (mobile game)",
+      "role": "supporting",
+      "note": "Non-canon version in which he is captured in 1486."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Alex Ivanovici played Lorenzo in the film Assassin's Creed: Lineage and returned to the role in Assassin's Creed II.",
+      "kind": "development"
+    },
+    {
+      "text": "After giving Ezio the Medici cape, Lorenzo can be seen walking the streets of Florence and can be killed. It has no effect on the story.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Rodrigo Borgia and Lorenzo sent their sons to the same university at about the same time, and Cesare Borgia and Giovanni de' Medici, the future Leo X, were friends as students. It is unlikely that the two houses were real enemies.",
+      "kind": "history"
+    },
+    {
+      "text": "The real Lorenzo never fought in a battle, though he did fend off Francesco de' Pazzi with a sword after Giuliano was murdered.",
+      "kind": "history"
+    },
+    {
+      "text": "Lorenzo was historically a patron of Savonarola. Savonarola is said to have been at Lorenzo's deathbed and, by some accounts, to have condemned him as he died.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lorenzo de' Medici (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Lorenzo_de'_Medici",
+      "site": "acwiki"
+    }
+  ]
+}

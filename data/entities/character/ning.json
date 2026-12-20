@@ -1,0 +1,228 @@
+{
+  "id": "ning",
+  "type": "character",
+  "wiki_title": "Ning",
+  "name": "Ning",
+  "aliases": [
+    "Al-Pairika",
+    "The Enchantress",
+    "The Treasurer"
+  ],
+  "tagline": "Chinese merchant and collector who held the title of Treasurer in 9th-century Baghdad",
+  "summary": "Ning was a Chinese-born merchant and collector in Abbasid Baghdad. She rose through the Ivory Coin to the post of Treasurer of the caliphate, which gave her control of trade in and out of the city from her seat at the Bazaar. She appears in *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "died": {
+      "year": 861,
+      "circa": true,
+      "label": "860s",
+      "place": "The Bazaar",
+      "cause": "assassinated",
+      "killer": "Basim Ibn Ishaq"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "Chinese",
+    "occupations": [
+      "merchant",
+      "collector",
+      "Treasurer of the Abbasid Caliphate"
+    ],
+    "affiliations": [
+      {
+        "group": "The Ivory Coin",
+        "role": "merchant, later its Treasurer"
+      },
+      {
+        "group": "Order of the Ancients",
+        "role": "one of the five leaders in Baghdad"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "A Chinese merchant in Baghdad",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Ning was born in [[China]] under the [[Tang dynasty]]. Her parents sold her to pay off a family debt, and growing up alone taught her to trust nobody and rely on her own skills. In her own words, the word family had no meaning for her.\n\nShe came to [[Baghdad]] as one of many people seeking a fortune and joined [[The Ivory Coin]] as a merchant. Her calculating, cunning methods took her to the top of the organization, where she was known as the Treasurer. The title was official: she was Treasurer of the [[Abbasid Caliphate]], and from [[The Bazaar]] she controlled all trade in and out of the city. Her Order name, Al-Pairika, means The Enchantress."
+    },
+    {
+      "heading": "Leader in Karkh",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "||By the 860s she belonged to the [[Order of the Ancients]]. She was one of its five leading members in Baghdad, answered directly to the [[Ra's Al-Af'a]] [[Qabiha]], and oversaw the Order's work in the [[Karkh]] district, where her control of commerce served its aims.|| Even among her allies she stayed guarded.\n\n||On 11 December 861 she met the caliph [[Al-Mutawakkil]] at the [[Winter Palace, Anbar|Winter Palace]] in [[Anbar]], together with Qabiha, [[Mas'ood Al-Ya'qoob]], [[Fazil Fahim al-Kemsa]] and [[Wasif al-Turki]]. The caliph held a chest with a [[Memory Seals|Memory Seal]]. The masked leaders confirmed it was genuine and ordered him to guard it until they returned. Soon afterwards the thief [[Basim Ibn Ishaq]], sent by the Hidden Ones to take the Seal, killed the caliph, and the Order lost a powerful puppet. Ning and the others carried on with their plans.||\n\nAfter that she ordered her subordinates [[Javed]] and [[Suhail]] to seize all foreign goods in Karkh and to raise taxes on foreign merchants at the Bazaar. Their failures infuriated her and she threatened their lives. She was also angry that she could not obtain a Chinese hairpin offered at the [[Da'irat Al-mal]] auction."
+    },
+    {
+      "heading": "The hairpin auction",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "||After the Hidden Ones killed Mas'ood, Qabiha wrote to warn Ning to show less wealth in public. She ignored the advice and went to the auction herself, unaware that the Hidden Ones had already assassinated Javed and Suhail.||\n\nShe bid for the hairpin but lost it to another buyer and withdrew to her office. There she received merchants of the Ivory Coin with gifts. She accepted a collector's vase and refused his plate as inferior, telling him to give it to the dogs in the souq.\n\nA last merchant arrived with the hairpin. ||He was Basim in disguise. Ning sent her guards out, spoke with him alone, and mused on the lessons of her life, that one can rely only on oneself. She worked out who he was and attacked him with the hairpin, and he assassinated her, ending the Order's influence in Karkh.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 861,
+      "month": 12,
+      "day": 11,
+      "label": "11 December 861",
+      "text": "Meets the caliph Al-Mutawakkil with the other Order leaders at the Winter Palace in Anbar and examines a Memory Seal.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Winter Palace, Anbar",
+      "refs": [
+        "Al-Mutawakkil",
+        "Qabiha",
+        "Mas'ood Al-Ya'qoob",
+        "Fazil Fahim al-Kemsa",
+        "Wasif al-Turki"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 861,
+      "month": 12,
+      "day": 11,
+      "label": "After 11 December 861",
+      "text": "Orders Javed to seize foreign goods in Karkh and Suhail to raise taxes on foreign merchants at the Bazaar.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Karkh",
+      "refs": [
+        "Javed",
+        "Suhail"
+      ]
+    },
+    {
+      "year": 861,
+      "circa": true,
+      "label": "860s",
+      "text": "Assassinated by Basim Ibn Ishaq in her office at the Bazaar after the Da'irat Al-mal auction.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "The Bazaar",
+      "refs": [
+        "Basim Ibn Ishaq"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "The Ivory Coin",
+      "kind": "member-of",
+      "label": "merchant organization",
+      "note": "She rose to the top of it as the Treasurer."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "secret order",
+      "note": "She was one of its five leaders in Baghdad.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Qabiha",
+      "kind": "commanded-by",
+      "label": "Ra's Al-Af'a",
+      "note": "She answered directly to Qabiha.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Mas'ood Al-Ya'qoob",
+      "kind": "ally-of",
+      "label": "fellow Order leader",
+      "spoiler": "major"
+    },
+    {
+      "to": "Fazil Fahim al-Kemsa",
+      "kind": "ally-of",
+      "label": "fellow Order leader",
+      "spoiler": "major"
+    },
+    {
+      "to": "Wasif al-Turki",
+      "kind": "ally-of",
+      "label": "fellow Order leader",
+      "spoiler": "major"
+    },
+    {
+      "to": "Javed",
+      "kind": "commanded",
+      "label": "subordinate",
+      "note": "She ordered him to seize foreign goods in Karkh.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Suhail",
+      "kind": "commanded",
+      "label": "subordinate",
+      "note": "She ordered him to raise taxes on foreign merchants at the Bazaar.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Al-Mutawakkil",
+      "kind": "commanded",
+      "label": "puppet caliph",
+      "note": "She and the other leaders ordered him to guard the Memory Seal.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "killed-by",
+      "label": "assassin",
+      "spoiler": "major"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "lived-in"
+    },
+    {
+      "to": "The Bazaar",
+      "kind": "based-in",
+      "label": "seat of power"
+    },
+    {
+      "to": "Karkh",
+      "kind": "based-in",
+      "label": "district she oversaw for the Order",
+      "spoiler": "major"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "antagonist",
+      "note": "Treasurer of the caliphate and Order leader in Karkh."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Ning is a fictional character created for *Assassin's Creed: Mirage* (2023)."
+    },
+    {
+      "kind": "development",
+      "text": "Ning (寧) is a Chinese name meaning peaceful. Her Order name Al-Pairika refers to the parī, winged and beautiful beings of Persian mythology."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ning",
+      "url": "https://assassinscreed.fandom.com/wiki/Ning",
+      "site": "acwiki"
+    }
+  ]
+}

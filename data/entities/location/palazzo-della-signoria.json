@@ -1,0 +1,191 @@
+{
+  "id": "palazzo-della-signoria",
+  "type": "location",
+  "wiki_title": "Palazzo della Signoria",
+  "name": "Palazzo della Signoria",
+  "aliases": [
+    "Palazzo Vecchio"
+  ],
+  "tagline": "Seat of Florentine government, with an off-center clocktower that doubled as a cell",
+  "summary": "The Palazzo della Signoria, also called the Palazzo Vecchio, stood in the San Giovanni District of Florence and was the center of government in Renaissance Florence. It held the city's rulers and a prison, and the square in front of it was a market and a place of execution. It appears in *Assassin's Creed II*, *Assassin's Creed: Identity* and *Assassin's Creed: Embers*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1299,
+    "end": 1524,
+    "label": "Renaissance Florence"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Florence",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The government palace",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "The palazzo was designed in 1299 by the Tuscan architect [[Arnolfo di Cambio]] for the Lords of Florence, and building ran from 1299 to 1314. It housed the government and a prison. A clocktower, noticeably off-center, rose above it and doubled as a holding cell. The [[Piazza della Signoria|square]] in front was a marketplace and a site for executions.\n\nGovernment rested on nine Priori named by the guilds, two per district, plus a Gonfalonier of Justice. Lots were meant to decide who sat, yet under the [[House of Medici|Medici]] the seats went to their allies."
+    },
+    {
+      "heading": "Executions and a rooftop chase",
+      "media": [
+        "Assassin's Creed II",
+        "Bonfire of the Vanities (DLC)",
+        "Assassin's Creed: Identity",
+        "Assassin's Creed: Embers"
+      ],
+      "body": "In 1476 the [[Italian Brotherhood of Assassins|Italian Assassin]] [[Giovanni Auditore da Firenze|Giovanni Auditore]] and his sons [[Federico Auditore da Firenze|Federico]] and [[Petruccio Auditore da Firenze|Petruccio]] were held in the tower overnight. ||@Assassin's Creed II: They were hanged at the palazzo the next day.|| Giovanni's third son [[Ezio Auditore da Firenze|Ezio]] went for ||@Assassin's Creed II: [[Uberto Alberti]], the *Gonfaloniere* who had betrayed his family and ordered the execution||, but a brute disarmed him and he had to flee.\n\nTwo years later Ezio chased [[Francesco de' Pazzi]] across the palazzo roofs. ||@Assassin's Creed II: He killed Francesco for his part in the [[Pazzi conspiracy]] against [[Lorenzo de' Medici]], and Medici loyalists hanged the corpse from the battlements.|| [[Jacopo de' Pazzi]] tried to rally the citizens in the square below, then left Florence after he saw the body.\n\nIn 1498 a Florentine mob executed the priest [[Girolamo Savonarola]] at the palazzo. ||@Bonfire of the Vanities (DLC): Ezio intervened and killed Savonarola with his [[Hidden Blade]], so that he would not be burned at the stake.||\n\nAround 1506, [[Demetrio il Silente|Demetrio]], a weaponsmith who had served [[Cesare Borgia]], tried and failed to murder his former master. He was sentenced to hang before the palazzo, and [[Niccolò Machiavelli]] sent [[Lo Sparviero]] to save him. ||@Assassin's Creed: Identity: The Assassin bribed corrupt Medici guards to leave, killed the soldier holding Demetrio and took him to safety.||\n\nIn 1524 Ezio brought the [[Chinese Brotherhood of Assassins|Chinese Assassin]] [[Shao Jun]] to see the palazzo. The gallows were gone, and the square was a place of celebration and dancing."
+    },
+    {
+      "heading": "Abstergo's simulation",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "body": "In 2016 [[Abstergo Entertainment]] used the palazzo as a simulated location in its [[Identity Project]]. Like most locations in the project it had two looks, one for day and one for night."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1299,
+      "label": "1299",
+      "text": "Arnolfo di Cambio designs the palazzo for the Lords of Florence. Construction runs from 1299 to 1314.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Identity"
+      ],
+      "refs": [
+        "Arnolfo di Cambio"
+      ]
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Giovanni Auditore and his sons Federico and Petruccio are held in the tower overnight, then executed at the palazzo. Ezio is disarmed and flees.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Giovanni Auditore da Firenze",
+        "Ezio Auditore da Firenze",
+        "Uberto Alberti"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "Ezio chases Francesco de' Pazzi over the roofs and kills him. Medici loyalists hang the body from the battlements, and Jacopo de' Pazzi leaves the city.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Francesco de' Pazzi",
+        "Jacopo de' Pazzi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1498,
+      "label": "1498",
+      "text": "Girolamo Savonarola is executed at the palazzo by a mob. Ezio kills him with the Hidden Blade first.",
+      "media": [
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "refs": [
+        "Girolamo Savonarola"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Bonfire of the Vanities (DLC)"
+    },
+    {
+      "year": 1506,
+      "circa": true,
+      "label": "c. 1506",
+      "text": "Demetrio is sentenced to hang before the palazzo and is rescued by Lo Sparviero on Machiavelli's orders.",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "refs": [
+        "Demetrio il Silente",
+        "Lo Sparviero",
+        "Niccolò Machiavelli"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Identity"
+    },
+    {
+      "year": 1524,
+      "label": "1524",
+      "text": "Ezio shows the palazzo to Shao Jun during a trip into the city.",
+      "media": [
+        "Assassin's Creed: Embers"
+      ],
+      "refs": [
+        "Shao Jun"
+      ]
+    },
+    {
+      "year": 2016,
+      "label": "2016",
+      "text": "Abstergo Entertainment uses the palazzo as a simulated location in the Identity Project.",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "refs": [
+        "Abstergo Entertainment"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Florence",
+      "kind": "located-in",
+      "label": "city",
+      "note": "It stands in the San Giovanni District."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "setting",
+      "note": "The Auditore execution and the chase after Francesco de' Pazzi take place here."
+    },
+    {
+      "media": "Bonfire of the Vanities (DLC)",
+      "role": "setting",
+      "note": "Savonarola is executed here."
+    },
+    {
+      "media": "Assassin's Creed: Embers",
+      "role": "setting",
+      "note": "Ezio shows the palazzo to Shao Jun."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "setting",
+      "note": "Lo Sparviero rescues Demetrio here; it is also a simulated location in the Identity Project."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Many of the people involved in the Pazzi conspiracy were hanged from the palazzo. The game shows only Francesco de' Pazzi.",
+      "kind": "history"
+    },
+    {
+      "text": "Benvenuto Cellini's *Perseus with the Head of Medusa* is on display in front of the palazzo, though it was unveiled in 1554.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Palazzo della Signoria",
+      "url": "https://assassinscreed.fandom.com/wiki/Palazzo_della_Signoria",
+      "site": "acwiki"
+    }
+  ]
+}

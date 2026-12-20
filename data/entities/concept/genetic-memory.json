@@ -1,0 +1,140 @@
+{
+  "id": "genetic-memory",
+  "type": "concept",
+  "wiki_title": "Genetic memory",
+  "name": "Genetic memory",
+  "aliases": [],
+  "tagline": "Ancestral memories stored in DNA that the Animus can decode and replay",
+  "summary": "Genetic memory is the record of a person's ancestors' experiences, carried in their DNA. The Animus is the machine built to read it. Abstergo used it to find hidden history, its enemies and the Pieces of Eden.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 2012,
+    "end": 2012,
+    "label": "Animus era"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "What it is and why Abstergo wanted it",
+      "body": "Genetic memory is what descendants inherit of their ancestors' experiences, stored in DNA. It gives animals their instinctive skills, and in [[Human|humans]] it is an archive of history. [[Warren Vidic]] told [[Desmond Miles]] in 2012 that DNA holds memories as well as genetic instructions.\n\n[[Abstergo Industries]], a front organization of the [[Templars]], built the [[Animus]], a virtual machine that decodes these memories into a three-dimensional feed, letting a person relive past events and dig out hidden information. The company wanted details of history nobody had recorded, along with intelligence on its enemies and the [[Piece of Eden|Pieces of Eden]]. The [[Animus Project]], headed by Vidic, grew out of that aim. It recruited subjects with historically relevant ancestors, particularly notable [[Assassins]] or Templars. Subjects 1 through 17 were placed in the Animus and large parts of their memories analysed.",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ]
+    },
+    {
+      "heading": "What limits a memory",
+      "body": "Subjects can be willing or unwilling. If one refuses to cooperate, Abstergo can put the subject in a coma and pull the memories from the sleeping mind. [[William Miles]] said a subject who resists and will not move makes the review so difficult that forcing information out takes weeks. Even volunteers struggle, because most of them reject the foreign memories without meaning to. [[Lucy Stillman]] told Desmond early on that his mind withdrew because he lacked the confidence to step into his ancestor's body. Traumatic memories stay out of reach until the subject's [[synchronization]] with the ancestor has risen a long way.\n\nA line of memories ends at the conception or birth of the next ancestor. A male ancestor's memory ends when he conceives the descendant. For a female ancestor it ends at the birth, because the subject follows the fetus and so follows the mother. ||@Assassin's Creed II: Desmond followed [[Altaïr Ibn-La'Ahad]] until Altaïr conceived [[Sef Ibn-La'Ahad]] with [[Maria Thorpe]], then followed Maria until the birth.|| ||@Assassin's Creed III: He did the same with [[Haytham Kenway]], who conceived [[Ratonhnhaké:ton]] with [[Kaniehtí:io]].||\n\nMemory patterns can also collide. [[Subject 15]] relived genetic memories while pregnant, and the Animus tried to read the fetus's parents at once, so the memories competed for priority. Something similar happened when Desmond tried to relive the [[Siege of Viana]] in the later memories of [[Ezio Auditore da Firenze|Ezio Auditore]]: Ezio was then recalling the [[Siege of Monteriggioni]], which pulled Desmond back into that memory.\n\nWith translation software the Animus turns other languages, dead ones included, into the subject's own. Speech it judges important comes out in modern English, though anachronisms creep in and the subject sometimes hears phrases in the ancestor's own tongue. Memories from the 20th century posed a different problem for [[Abstergo Entertainment]]: researchers reliving long stretches of someone driving slipped into the semi-catatonic state of real drivers, which slowed their progress.",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed III",
+        "Assassin's Creed IV: Black Flag"
+      ]
+    },
+    {
+      "heading": "Extraction and sharing",
+      "body": "By the early 21st century Abstergo could extract chosen moments from a person's genetic memories and let other subjects relive them through the Animus, using the [[Data Dump Scanner]] software. Some extractions took place without the knowledge or consent of Animus subjects who refused to cooperate. Abstergo analysts and agents relived the extracted memories for information on the Assassins and the Pieces of Eden, notably in [[Project Legacy]], which was shut down in 2012 over security concerns. Agents also trained on extracted memories in the [[Animi Training Program]] at the company's facility in [[Rome]], to prepare them against the Assassin [[Assassin cell|cells]] that survived the [[Great Purge]] of 2000.\n\nIn late 2012 Abstergo Entertainment released a home console version of the Animus packaged with extracted memories. Players could compete against each other in simulated matches, and the public could relive the life of [[Aveline de Grandpré]]. ||@Assassin's Creed III: Liberation: Abstergo released a heavily edited version of her memories, meant to advance its own aims.||",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed III",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed III: Liberation"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Warren Vidic explains genetic memory to Desmond Miles: DNA stores the memories of ancestors alongside genetic instructions.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Warren Vidic",
+        "Desmond Miles"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Abstergo shuts down Project Legacy, in which agents relived extracted memories, because of security concerns.",
+      "media": [
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Project Legacy"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "Late 2012",
+      "text": "Abstergo Entertainment releases a home console Animus packed with extracted memories, including Aveline de Grandpré's life.",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Abstergo Entertainment",
+        "Aveline de Grandpré"
+      ]
+    }
+  ],
+  "relations": [],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "major",
+      "note": "Vidic explains the concept to Desmond and Lucy describes why his mind withdraws."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "major",
+      "note": "Desmond relives his ancestors' memories and the Animus translates their speech."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "supporting",
+      "note": "Traumatic memories are hard to access, and Desmond is pulled between Ezio's memories of Viana and Monteriggioni."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "minor",
+      "note": "Context for the shutdown of Project Legacy and the training of agents against Assassin cells."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "William Miles describes forced extraction and Abstergo sells a console Animus."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "supporting",
+      "note": "Abstergo publishes an edited version of Aveline's memories."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "supporting",
+      "note": "Agents relive extracted memories until the project closes in 2012."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "minor",
+      "note": "Researchers at Abstergo Entertainment struggle with 20th-century memories."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Genetic memory",
+      "url": "https://assassinscreed.fandom.com/wiki/Genetic_memory",
+      "site": "acwiki"
+    }
+  ]
+}

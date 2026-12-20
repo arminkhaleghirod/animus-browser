@@ -1,0 +1,82 @@
+{
+  "game": "assassin-s-creed-unity",
+  "title": "Assassin's Creed: Unity",
+  "batch": 2,
+  "of": 6,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-unity/02.md",
+  "pages": [
+    {
+      "title": "Rebirth",
+      "slug": "rebirth",
+      "path": "research/cache/acwiki/text/re/rebirth.wiki",
+      "date": "25 July 1789",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 8150
+    },
+    {
+      "title": "Graduation (Unity)",
+      "slug": "graduation-unity",
+      "path": "research/cache/acwiki/text/gr/graduation-unity.wiki",
+      "date": "4 January 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 8130
+    },
+    {
+      "title": "Confession",
+      "slug": "confession",
+      "path": "research/cache/acwiki/text/co/confession.wiki",
+      "date": "5 January 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 7778
+    },
+    {
+      "title": "Fin de Siecle",
+      "slug": "fin-de-siecle",
+      "path": "research/cache/acwiki/text/fi/fin-de-siecle.wiki",
+      "date": "1898",
+      "location": "Paris, French Republic",
+      "source": "",
+      "length": 5380
+    },
+    {
+      "title": "The Kingdom of Beggars",
+      "slug": "the-kingdom-of-beggars",
+      "path": "research/cache/acwiki/text/th/the-kingdom-of-beggars.wiki",
+      "date": "19 January 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 8579
+    },
+    {
+      "title": "Le Roi Est Mort",
+      "slug": "le-roi-est-mort",
+      "path": "research/cache/acwiki/text/le/le-roi-est-mort.wiki",
+      "date": "19 January 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 9981
+    },
+    {
+      "title": "The Silversmith",
+      "slug": "the-silversmith",
+      "path": "research/cache/acwiki/text/th/the-silversmith.wiki",
+      "date": "31 March 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 7328
+    },
+    {
+      "title": "La Halle aux Blés",
+      "slug": "la-halle-aux-bles",
+      "path": "research/cache/acwiki/text/la/la-halle-aux-bles.wiki",
+      "date": "31 March 1791",
+      "location": "Paris, Kingdom of France",
+      "source": "Arno Dorian",
+      "length": 3773
+    }
+  ]
+}

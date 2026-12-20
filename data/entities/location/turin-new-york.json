@@ -1,0 +1,120 @@
+{
+  "id": "turin-new-york",
+  "type": "location",
+  "wiki_title": "Turin, New York",
+  "name": "Turin, New York",
+  "aliases": [],
+  "tagline": "Town in Lewis County, New York, built over the ruins of a large Isu city",
+  "summary": "Turin is a town in Lewis County, in the state of New York. It stands on the site of a large Isu city that was built over the Grand Temple, an underground complex of the Vault program.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -75000,
+    "end": 1750,
+    "label": "Isu city of 75,000 BCE to the mid-18th century"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "New York",
+    "real_world": true,
+    "status": "Isu city destroyed in 75,000 BCE; its Grand Temple lies buried beneath the modern town"
+  },
+  "sections": [
+    {
+      "heading": "The Isu city above the Grand Temple",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed III"
+      ],
+      "body": "Before 75,000 BCE the [[Isu]] built a sizable city on the site of today's town. At its center lay the [[Grand Temple]], an underground complex that was the focal point of the [[Temple (Isu)|Vault program]], and above it stood a colossal statue of the [[Capitoline Triad]]: [[Jupiter]], [[Juno]] and [[Minerva]].\n\nWhen the [[Human-Isu War|human rebellion]] began, the three used the Grand Temple to look for a countermeasure against an approaching [[Toba catastrophe|solar flare]]. ||@Assassin's Creed III: Near the end of that research Minerva learned how far Juno had fallen after the death of [[Aita]], and had her imprisoned in the Grand Temple so that she could not conquer humanity.|| The trio never found a working solution. The flare struck in 75,000 BCE and destroyed the city completely, but the underground temple stayed largely intact and functional. Over the millennia the ground covered most of it, leaving at least one entrance open."
+    },
+    {
+      "heading": "Kanatahséton and the temple's guardians",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "In the mid-18th century the [[Kanien'kehá:ka]] nation at [[Kanatahséton]], close to Turin, took it on themselves to protect their sacred land from invaders. After Juno spoke to the tribe through its [[Crystal Balls|Crystal Ball]], the Kanien'kehá:ka [[Ratonhnhaké:ton]] was charged with joining the [[Assassins|Assassin Order]] to keep the [[Templars]] out of the Grand Temple. ||@Assassin's Creed III: Juno's real aim was for him to take the [[Grand Temple Key]] from the Templars and bury it where his descendant [[Desmond Miles]] could find it centuries later.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -75000,
+      "label": "75,000 BCE",
+      "text": "A solar flare destroys the Isu city of Turin. The Grand Temple below it survives largely intact.",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed III"
+      ],
+      "place": "Turin, New York",
+      "refs": [
+        "Grand Temple",
+        "Toba catastrophe"
+      ]
+    },
+    {
+      "year": 1750,
+      "circa": true,
+      "label": "Mid-18th century",
+      "text": "The Kanien'kehá:ka of Kanatahséton, near Turin, guard the area as sacred land, and Ratonhnhaké:ton is sent to join the Assassins after Juno speaks through the tribe's Crystal Ball.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Kanatahséton",
+      "refs": [
+        "Ratonhnhaké:ton",
+        "Juno"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "New York",
+      "kind": "located-in",
+      "label": "state"
+    },
+    {
+      "to": "Grand Temple",
+      "kind": "based-in",
+      "label": "temple beneath the city",
+      "note": "The Isu city was built above this underground complex."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "The Da Vinci Disappearance",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "The Toba memory shows the Isu city and its destruction by the solar flare in 75,000 BCE."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned",
+      "note": "The Grand Temple beneath Turin is where Juno directs Ratonhnhaké:ton's mission."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "The Aesir are shown watching the destruction of Turin."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "setting",
+      "note": "The comic shows the destruction of Turin."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Turin, New York",
+      "url": "https://assassinscreed.fandom.com/wiki/Turin,_New_York",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 6,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/06.md",
+  "pages": [
+    {
+      "title": "An Island of Eels",
+      "slug": "an-island-of-eels",
+      "path": "research/cache/acwiki/text/an/an-island-of-eels.wiki",
+      "date": "873 CE",
+      "location": "Isle of Ely Monastery, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 25529
+    },
+    {
+      "title": "Reporting on Grantebridgescire",
+      "slug": "reporting-on-grantebridgescire",
+      "path": "research/cache/acwiki/text/re/reporting-on-grantebridgescire.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2784
+    }
+  ]
+}

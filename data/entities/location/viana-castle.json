@@ -1,0 +1,123 @@
+{
+  "id": "viana-castle",
+  "type": "location",
+  "wiki_title": "Viana Castle",
+  "name": "Viana Castle",
+  "aliases": [],
+  "tagline": "Fortress in Viana, Navarre, besieged in 1507 by Cesare Borgia and King John III",
+  "summary": "Viana Castle was a large fortified stronghold in Viana, in the Kingdom of Navarre. In 1507 it was held by Louis de Beaumont when Cesare Borgia and the 10,000-man army of King John III of Navarre besieged it.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1507,
+    "end": 1512,
+    "label": "Siege of 1507"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Viana"
+  },
+  "sections": [
+    {
+      "heading": "The siege of 1507",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Brotherhood of Venice"
+      ],
+      "body": "Viana Castle stood in [[Viana]], in the [[Kingdom of Navarre]], which [[Spain]] conquered in 1512. In 1507 [[Louis de Beaumont]] held it. After escaping from [[Valencia]], [[Cesare Borgia]] had allied himself with his cousin-in-law, King [[John III of Navarre]], and John gave him the task of besieging Viana because of his military expertise. The [[Siege of Viana]] was carried out by John's army of 10,000 men.\n\nThe Mentor of the [[Italian Brotherhood of Assassins|Italian Assassins]], [[Ezio Auditore da Firenze|Ezio Auditore]], had been tracking Cesare and found him in Viana. Four Italian Assassins followed Ezio there: [[Alessandra d'Avanzago]], [[Bastiano da Mezzo]], [[Dariâ]] and [[Claudio (Assassin)|Claudio]]. They were to create a diversion so that Ezio could enter the fortress, but a patrol captured them and locked them in the castle's jail. No senior Assassins were nearby, so [[Assassin apprentice|apprentices]] went in to free them. Under cover of night they entered a building used by Cesare's guards and killed the guards in their sleep. They also sabotaged [[Cesare Borgia's pistol|Cesare's pistol]], which removed a danger to their Mentor.\n\nEzio fought through the castle's outer fortifications and met Cesare there, but Cesare escaped. Ezio then climbed a siege tower to the walls and found Cesare on a battlement, and the two fought a duel. While this went on, the other Assassins used the confusion to rob the treasure room and the armory, depriving the Templars of resources. ||@Assassin's Creed: Brotherhood: Ezio defeated and killed Cesare, and John III's troops gave up their attempt to take the castle||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1507,
+      "label": "1507",
+      "text": "King John III of Navarre has Cesare Borgia, newly escaped from Valencia and allied to him, besiege Viana Castle, then held by Louis de Beaumont.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "John III of Navarre",
+        "Cesare Borgia",
+        "Louis de Beaumont",
+        "Siege of Viana"
+      ]
+    },
+    {
+      "year": 1507,
+      "label": "1507",
+      "text": "Ezio fights through the outer fortifications and duels Cesare on a battlement. Cesare dies, and John III's troops abandon the siege.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Cesare Borgia"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Spain conquers the Kingdom of Navarre.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Spain",
+        "Kingdom of Navarre"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Viana",
+      "kind": "located-in",
+      "label": "town"
+    },
+    {
+      "to": "Kingdom of Navarre",
+      "kind": "located-in",
+      "label": "kingdom"
+    },
+    {
+      "to": "Louis de Beaumont",
+      "kind": "owned-by",
+      "label": "castle holder",
+      "note": "He held the castle during the siege of 1507.",
+      "from": 1507
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "setting",
+      "note": "Ezio fights through the outer fortifications, climbs a siege tower and duels Cesare Borgia on a battlement."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "setting",
+      "note": "Apprentice Assassins free the captured team, kill sleeping guards, sabotage Cesare's pistol and rob the treasure room and armory."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Viana Castle",
+      "url": "https://assassinscreed.fandom.com/wiki/Viana_Castle",
+      "site": "acwiki"
+    }
+  ]
+}

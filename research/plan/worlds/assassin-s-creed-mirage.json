@@ -1,0 +1,103 @@
+{
+  "game": "assassin-s-creed-mirage",
+  "title": "Assassin's Creed: Mirage",
+  "setting": { "start": 861, "end": 864, "places": "Abbasid Caliphate: Baghdad, Anbar, Samarra-era Iraq, Alamut in Persia, Sharqiyah and Karkh districts" },
+  "characters": [
+    { "title": "Basim ibn Ishaq", "tier": "S", "role": "protagonist", "why": "Young thief turned Hidden One; playable lead and Loki's incarnation." },
+    { "title": "Roshan", "tier": "S", "role": "antagonist", "why": "Hidden One mentor who recruits Basim, then opposes him at Alamut." },
+    { "title": "Nehal", "tier": "S", "role": "major", "why": "Childhood friend revealed as a projection of the Isu consciousness." },
+    { "title": "Ali ibn Muhammad", "tier": "A", "role": "major", "why": "Zanj Rebellion leader and Hidden One ally, freed from prison by Basim." },
+    { "title": "Dervis", "tier": "A", "role": "supporting", "why": "Peddler who runs the thief network and employs Basim early." },
+    { "title": "Nur", "tier": "A", "role": "supporting", "why": "Friend mortally wounded saving Basim during the Alamut attack." },
+    { "title": "Beshi", "tier": "A", "role": "supporting", "why": "Ali's second-in-command, executed by Wasif al-Turki." },
+    { "title": "Qabiha", "tier": "A", "role": "antagonist", "why": "Order leader in Baghdad who tells Basim about the Isu temple." },
+    { "title": "Fuladh Al Haami", "tier": "A", "role": "supporting", "why": "Hidden One who travels with Basim and Roshan to Baghdad." },
+    { "title": "Al-Mutawakkil", "tier": "A", "role": "antagonist", "why": "Caliph threatened by the Order; killed in the Winter Palace theft." },
+    { "title": "Rayhan", "tier": "A", "role": "major", "why": "Hidden One mentor who grants Basim access to the Isu temple." },
+    { "title": "Fazil Fahim al-Kemsa", "tier": "A", "role": "antagonist", "why": "Order leader in Abbasiyah who tries the Alruh on Basim." },
+    { "title": "Loki", "tier": "A", "role": "major", "why": "Basim's past Isu life; his imprisonment and memories drive the reveal." },
+    { "title": "Wasif al-Turki", "tier": "A", "role": "antagonist", "why": "Order leader in Sharqiyah who executes Beshi." },
+    { "title": "Muhammad ibn Tahir", "tier": "A", "role": "antagonist", "why": "Baghdad governor who makes a deal with the Order over Alamut." },
+    { "title": "Mas'ood Al-Ya'qoob", "tier": "A", "role": "antagonist", "why": "Soap mill owner and first Order member Basim assassinates." },
+    { "title": "William Miles", "tier": "A", "role": "major", "why": "Present-day framing voice who has Basim's memories relived in the Animus." },
+    { "title": "Hassan", "tier": "B", "role": "supporting", "why": "Ancient who oversaw construction of the Alruh machine." },
+    { "title": "Zahra", "tier": "B", "role": "antagonist", "why": "Ancient who abducted Hunayn to force translation of the manuscript." },
+    { "title": "Hunayn ibn Ishaq", "tier": "B", "role": "supporting", "why": "Scholar forced to translate the Voynich manuscript." },
+    { "title": "Ning", "tier": "B", "role": "antagonist", "why": "Chinese merchant identified as Order leader in Karkh." },
+    { "title": "Javed", "tier": "B", "role": "antagonist", "why": "Ancient who oversaw the Karkh harbor blockade." },
+    { "title": "Suhail", "tier": "B", "role": "supporting", "why": "Ancient who raised merchant taxes to fund the blockade." },
+    { "title": "Nadir ibn Havid", "tier": "B", "role": "antagonist", "why": "Ancient answering to the Sharqiyah captain; killed by Basim." },
+    { "title": "Jasoor ibn Basil", "tier": "B", "role": "antagonist", "why": "Ancient killed by Basim in Jarjaraya." },
+    { "title": "Dogan bin Arslan", "tier": "B", "role": "antagonist", "why": "Turkic captain who carried out the rebel executions." },
+    { "title": "Arib Al-Ma'muniyya", "tier": "B", "role": "supporting", "why": "Poet investigated as a suspect for the Order's hidden leader." },
+    { "title": "Kong", "tier": "B", "role": "supporting", "why": "Basim's friend who helps him in Karkh." },
+    { "title": "Abu Jafar Muhammad ibn Musa", "tier": "B", "role": "supporting", "why": "Banu Musa inventor who upgrades Basim's tools at bureaus." },
+    { "title": "Al-Hasan ibn Musa", "tier": "B", "role": "supporting", "why": "Banu Musa inventor brother who upgrades Basim's tools." },
+    { "title": "Ahmad ibn Musa", "tier": "B", "role": "supporting", "why": "Banu Musa inventor brother who upgrades Basim's tools." }
+  ],
+  "locations": [
+    { "title": "Baghdad", "tier": "A", "why": "Caliphate capital and the game's entire main setting." },
+    { "title": "Alamut", "tier": "A", "why": "Hidden Ones fortress where Basim trains and confronts Roshan." },
+    { "title": "Anbar", "tier": "A", "why": "Opening city of the thief life and the Winter Palace theft." },
+    { "title": "House of Wisdom", "tier": "A", "why": "Order infiltration site where the Alruh is built." },
+    { "title": "Karkh", "tier": "A", "why": "Harbor district where the Order's blockade is run." },
+    { "title": "Abbasiyah", "tier": "A", "why": "District where Fazil leads the Order and holds the symposium." },
+    { "title": "Sharqiyah", "tier": "A", "why": "Zanj rebel territory with the Great Garrison executions." },
+    { "title": "Alamut Temple", "tier": "A", "why": "Isu temple under Alamut that reveals Basim's true nature." },
+    { "title": "Winter Palace, Anbar", "tier": "B", "why": "Caliph's palace where Basim steals the Memory Seal." },
+    { "title": "Palace of the Green Dome", "tier": "B", "why": "Caliphal Palace where Qabiha is confronted and killed." },
+    { "title": "The Bazaar", "tier": "B", "why": "Karkh market where Suhail's merchant taxes are raised." },
+    { "title": "The Great Garrison", "tier": "B", "why": "Sharqiyah fortress where Wasif and the Zanj captives are held." },
+    { "title": "Damascus Gate Prison", "tier": "B", "why": "Prison where Basim rescues Ali ibn Muhammad." },
+    { "title": "Jarjaraya", "tier": "B", "why": "Sharqiyah town where Dogan's executions and two Ancients are dealt with." },
+    { "title": "Soap Boiler's District", "tier": "B", "why": "Where Mas'ood's soap mill and the Order's first target sit." },
+    { "title": "Excavation Site, Baghdad", "tier": "B", "why": "Desert dig site where Order slaves are sent." },
+    { "title": "Caravanserai, Baghdad", "tier": "B", "why": "Where Basim assassinates Mas'ood during a slave purchase." },
+    { "title": "Assassin bureau", "tier": "B", "why": "Hidden Ones bureaus where tools are upgraded and contracts taken." },
+    { "title": "Al-Ula", "tier": "B", "why": "UNESCO site and setting of the free Valley of Memory chapter." }
+  ],
+  "factions": [
+    { "title": "Assassins", "tier": "A", "why": "The Hidden Ones, the order Basim joins and eventually rejoins." },
+    { "title": "Order of the Ancients", "tier": "A", "why": "Isu-seeking antagonists manipulating the caliphate's politics." },
+    { "title": "Abbasid Caliphate", "tier": "A", "why": "The state whose capital, politics and succession the story turns on." },
+    { "title": "Turkic Army", "tier": "A", "why": "Mercenary force that executes rebels in Sharqiyah." },
+    { "title": "Thief", "tier": "B", "why": "Basim's street network in Anbar, which the caliph's guards destroy." },
+    { "title": "Caliph", "tier": "B", "why": "Office held by al-Mutawakkil and later figures in the story." },
+    { "title": "Tahirids", "tier": "B", "why": "Governing dynasty whose protection of Alamut the Order bargains away." }
+  ],
+  "artifacts": [
+    { "title": "Memory Seals", "tier": "A", "why": "Isu relics that activate for Basim and hold Loki's memories." },
+    { "title": "Piece of Eden", "tier": "B", "why": "Relic Nehal researches and the Hidden Ones and Order both seek." }
+  ],
+  "events": [
+    { "title": "Zanj Rebellion", "tier": "A", "why": "The uprising Basim joins in Sharqiyah and Baghdad." },
+    { "title": "Anarchy at Samarra", "tier": "A", "why": "Succession chaos after al-Mutawakkil's death that the Order exploits." },
+    { "title": "Islamic Golden Age", "tier": "A", "why": "The scholarly era that frames Baghdad's House of Wisdom and science." }
+  ],
+  "concepts": [
+    { "title": "Initiation into the Assassin Order", "tier": "A", "why": "Basim's induction into the Hidden Ones at Alamut." },
+    { "title": "Voynich manuscript", "tier": "A", "why": "Ancient manuscript the Order wants translated for the Alruh." },
+    { "title": "Djinn", "tier": "A", "why": "Basim's recurring visions, revealed as Loki's repressed memories." },
+    { "title": "Ra's Al-Af'a", "tier": "B", "why": "The Order's hidden leader that Basim tries to unmask." },
+    { "title": "Slavery", "tier": "B", "why": "Core issue behind the Zanj uprising and Order dig-site labour." },
+    { "title": "Da'irat Al-mal", "tier": "B", "why": "Baghdad's grand annual auction where Ning is unmasked." }
+  ],
+  "modern_day": {
+    "extent": "framing",
+    "playable": false,
+    "characters": ["William Miles"],
+    "note": "Present-day material is framing only: William Miles, after taking a DNA sample from Basim, tasks an Assassin with reliving Basim's memories in the Animus, and the game opens and closes on that. No playable present-day segments."
+  },
+  "expansions": [
+    { "title": "Valley of Memory", "story": true, "why": "Free 2025 expansion: new AlUla chapter with Dervis, set just before the ending." },
+    { "title": "The Forty Thieves", "story": true, "why": "Pre-order expansion where Basim investigates the Ali Baba legend across memories." }
+  ],
+  "threads": [
+    { "idea": "Basim's Valhalla appearance is his Mirage past, and his Loki identity links the two games.", "titles": ["Basim ibn Ishaq", "Assassin's Creed: Valhalla", "Loki"] },
+    { "idea": "Enkidu's eagle companionship replaces Valhalla's raven Sýnin, returning to the method of Origins and Odyssey.", "titles": ["Enkidu", "Sýnin", "Eivor Varinsdottir", "Assassin's Creed: Origins", "Assassin's Creed: Odyssey"] },
+    { "idea": "Discovery Tour: Medieval Baghdad carries the Abbasid Astrolabe quest, pairing with the Viking Age app.", "titles": ["Discovery Tour: Medieval Baghdad", "Discovery Tour: Viking Age", "Abbasid Astrolabe", "Roshan"] },
+    { "idea": "Present-day Animus framing ties Basim's memories to the Assassin-Templar War.", "titles": ["William Miles", "Animus", "Assassin-Templar War"] },
+    { "idea": "Memory Seals from the Winter Palace and Alamut Temple reveal the Isu memory vault behind Basim's nature.", "titles": ["Memory Seals", "Alamut Temple", "Isu incarnation"] },
+    { "idea": "The Order's Alruh is built from scavenged Isu technology at the House of Wisdom.", "titles": ["Alruh", "Isu", "House of Wisdom"] }
+  ]
+}

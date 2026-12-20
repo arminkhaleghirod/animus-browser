@@ -1,0 +1,96 @@
+{
+  "assignment": "wave1b",
+  "batch": 122,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "british-army",
+      "title": "British Army",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/br/british-army.wiki",
+      "source_chars": 11492,
+      "wikipedia": null,
+      "output": "data/entities/faction/british-army.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Crown forces Connor fights across the colonies"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Army Shay fights for in the early campaigns."
+        }
+      ]
+    },
+    {
+      "id": "followers-of-romulus",
+      "title": "Followers of Romulus",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fo/followers-of-romulus.wiki",
+      "source_chars": 9846,
+      "wikipedia": null,
+      "output": "data/entities/faction/followers-of-romulus.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Templar-allied cult guarding the Lairs and Brutus's keys."
+        }
+      ]
+    },
+    {
+      "id": "abstergo-entertainment",
+      "title": "Abstergo Entertainment",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ab/abstergo-entertainment.wiki",
+      "source_chars": 9572,
+      "wikipedia": null,
+      "output": "data/entities/faction/abstergo-entertainment.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Modern company running the Animus and Sample 17 Project"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Present-day Abstergo front running the memory analysis."
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Present-day company running the Helix and Animus frame."
+        }
+      ]
+    },
+    {
+      "id": "royal-navy",
+      "title": "Royal Navy",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ro/royal-navy.wiki",
+      "source_chars": 8538,
+      "wikipedia": null,
+      "output": "data/entities/faction/royal-navy.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Crown force that blockades Nassau and kills Thatch"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Naval force whose strength frames the Seven Years' War."
+        }
+      ]
+    }
+  ]
+}

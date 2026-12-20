@@ -1,0 +1,218 @@
+{
+  "id": "john-elliotson",
+  "type": "character",
+  "wiki_title": "John Elliotson",
+  "name": "John Elliotson",
+  "aliases": [],
+  "tagline": "London physician at Lambeth Asylum who made Starrick's Soothing Syrup for the Templars",
+  "summary": "John Elliotson was an English physician who taught and wrote, and who worked at the Lambeth Asylum in Victorian London. A once-respected heart specialist, he joined the British Rite of the Templar Order and in 1868 produced Starrick's Soothing Syrup, the tonic that many Londoners came to depend on. He is an antagonist of *Assassin's Creed: Syndicate*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1791,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "born": {
+      "year": 1791,
+      "month": 10,
+      "day": 29,
+      "label": "29 October 1791",
+      "place": "London"
+    },
+    "died": {
+      "year": 1868,
+      "label": "1868",
+      "place": "London",
+      "cause": "assassinated",
+      "killer": "Jacob Frye"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "English",
+    "occupations": [
+      "physician",
+      "author",
+      "teacher"
+    ],
+    "affiliations": [
+      {
+        "group": "British Rite of the Templar Order"
+      }
+    ],
+    "historical": true,
+    "voice": "Ian D. Clark",
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "From heart specialist to Templar",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "body": "John Elliotson was born in [[London]] on 29 October 1791, the son of a prominent chemist and apothecary. He studied at Jesus College in [[Cambridge]] and began as a gifted heart specialist. Mesmerism then took hold of him, and he experimented on the sisters Elizabeth and June Okey, who he believed could see diseases in other people. The work wrecked his standing in medicine. Phrenology failed to rescue it, and his practice shrank until he was close to destitute.\n\nAt that point [[Crawford Starrick]], [[Grand Master of the Templar Order|Grand Master]] of the [[British Rite of the Templar Order|British Rite]], offered him work, and Elliotson gladly took it. At some point he also became personally acquainted with the Assassin [[Ethan Frye]].\n\nThrough his friend [[Charles Augustus Howell]] he learned of an unknown notebook buried with [[Elizabeth Siddal]]. He passed the news to the fellow Templar [[Konstanze von Visler]], who guessed that it was [[Ada Lovelace]]'s lost notebook."
+    },
+    {
+      "heading": "Starrick's Soothing Syrup",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 1868, on Starrick's orders, Elliotson made a mixture of datura stramonium and opium and sold it as [[Starrick's Soothing Syrup]], a cure for every ailment. Distributors carried it across London, and it left many residents mentally weak and compliant, which tightened the Templars' hold on the city. Elliotson worked at the [[Lambeth Asylum]], and he had batches delivered there so that he could use it on the patients.\n\nBoth the Assassin [[Jacob Frye]] and the scientist [[Charles Darwin]] set out to stop him. That same year Jacob destroyed the distillery that produced the syrup. With no steady supply, Elliotson had to restrict its use inside the asylum."
+    },
+    {
+      "heading": "The Lambeth lecture",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "During a trepanation demonstration for his students, Elliotson accidentally killed the subject and sent to the morgue for another cadaver. ||Jacob took the cadaver's place, was carried into the auditorium and assassinated the doctor there. Dying, Elliotson mocked him for thinking his death would stop Starrick's designs for humanity, and asked whether he had weighed the consequences.||\n\n||The syrup ceased for good and one of Starrick's main sources of income was cut off. The asylum closed, medical care across London fell into disarray, people turned to counterfeit tonics, and genuine medicine was stolen and sold to the highest bidders. Conditions improved after [[Florence Nightingale]] began petitioning for regulation.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1791,
+      "month": 10,
+      "day": 29,
+      "label": "29 October 1791",
+      "text": "Born in London, the son of a prominent chemist and apothecary.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Makes Starrick's Soothing Syrup of datura stramonium and opium on the orders of Crawford Starrick, and has batches delivered to Lambeth Asylum.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Lambeth Asylum",
+      "refs": [
+        "Crawford Starrick",
+        "Starrick's Soothing Syrup"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Learns that Jacob Frye has destroyed the distillery making the syrup, and restricts its use in the asylum.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Jacob Frye"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "||Assassinated by Jacob Frye in the Lambeth Asylum auditorium, which ends production of the syrup.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Lambeth Asylum",
+      "refs": [
+        "Jacob Frye"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "Crawford Starrick",
+      "kind": "served",
+      "label": "Grand Master and employer",
+      "note": "Starrick offered him work after his career collapsed and ordered the syrup."
+    },
+    {
+      "to": "Starrick's Soothing Syrup",
+      "kind": "created",
+      "label": "tonic",
+      "note": "A mixture of datura stramonium and opium."
+    },
+    {
+      "to": "Lambeth Asylum",
+      "kind": "based-in",
+      "label": "workplace"
+    },
+    {
+      "to": "Charles Augustus Howell",
+      "kind": "friend-of",
+      "label": "friend",
+      "note": "Told him of the notebook buried with Elizabeth Siddal."
+    },
+    {
+      "to": "Konstanze von Visler",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "Received his report on the notebook and took it to be Ada Lovelace's."
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "enemy-of",
+      "label": "Assassin who destroyed his distillery"
+    },
+    {
+      "to": "Charles Darwin",
+      "kind": "enemy-of",
+      "label": "scientist who targeted him"
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "London",
+      "kind": "born-in"
+    },
+    {
+      "to": "London",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "antagonist",
+      "note": "Maker of the Soothing Syrup, voiced by Ian D. Clark."
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "mentioned",
+      "note": "Reports the notebook buried with Elizabeth Siddal to Konstanze von Visler."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "An era-style folk song, \"Give Me the Cure\", was written for *Assassin's Creed: Syndicate* ||about his death||. Like the ballads for Pearl Attaway, Philip Twopenny and Maxwell Roth, it was made as a murder ballad, but it calls him only \"the doctor\"."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "||After his death, a grieving woman can be found in cemeteries and other places of mourning, such as St. Paul's Covent Garden, with a man consoling her. She keeps saying that she did not think the Blighters would get John killed.||",
+      "certainty": "canon"
+    }
+  ],
+  "sources": [
+    {
+      "title": "John Elliotson",
+      "url": "https://assassinscreed.fandom.com/wiki/John_Elliotson",
+      "site": "acwiki"
+    }
+  ]
+}

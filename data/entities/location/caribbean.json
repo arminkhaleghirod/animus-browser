@@ -1,0 +1,110 @@
+{
+  "id": "caribbean",
+  "type": "location",
+  "wiki_title": "Caribbean",
+  "name": "Caribbean",
+  "aliases": [
+    "West Indies"
+  ],
+  "tagline": "Sea and island region southeast of North America, home to colonial navies and pirates",
+  "summary": "The Caribbean, also called the West Indies, is the region of the Caribbean Sea, its islands and the surrounding coasts. Spain dominated it for most of the colonial period. It is the main setting of *Assassin's Creed IV: Black Flag*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1690,
+    "end": 1735,
+    "label": "Golden Age of Piracy"
+  },
+  "facts": {
+    "kind": "region",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Islands, shipping lanes and empires",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "The Caribbean lies southeast of [[North America]], east of Central America and north of South America. Its largest islands are [[Cuba]], [[Haiti|Hispaniola]] and [[Jamaica]], among countless smaller ones.\n\nSpain dominated the region for most of the colonial period, but the French, Portuguese, British and Dutch colonized parts of it too, and so did the Danish and Swedish. Hundreds of ships used its shipping routes. The Spanish Navy, the British [[Royal Navy]], the [[French Navy]] and the [[Portuguese Navy]] patrolled the waters to protect merchants and sometimes fought each other. The Spanish and British navies built many forts against enemy fleets and [[Piracy|pirates]]."
+    },
+    {
+      "heading": "Pirates, forts and wars",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "At the height of the [[Golden Age of Piracy]], in the late 17th and early 18th century, numerous pirate bands lived in the islands and seas, among them [[Edward Kenway]]. By 1735 many of the forts were abandoned and in ruins. Decades later the Caribbean was one of the waters where the British and French navies and their allies fought the [[Seven Years' War]]."
+    },
+    {
+      "heading": "Assassins and Templars",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "A group of [[Assassins]], the [[West Indies Brotherhood of Assassins]], protected the islands from [[Tulum]] on the [[Yucatán Peninsula]]. Repeated attacks by colonial empires later forced them to move to [[Great Inagua]]. A strong Templar presence, the [[West Indies Rite of the Templar Order]], worked mostly from [[Havana]] in Cuba."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1700,
+      "circa": true,
+      "label": "Late 17th to early 18th century",
+      "text": "The Golden Age of Piracy is at its height in the Caribbean islands and seas.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Golden Age of Piracy",
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 1735,
+      "label": "By 1735",
+      "text": "Many of the forts built by the Spanish and British navies are abandoned and in ruins.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ]
+    }
+  ],
+  "relations": [],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "main-setting"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned",
+      "note": "A map of the Caribbean appears with the Black Flag Update."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "setting",
+      "note": "Appears in the Dead Men's Gold and Caribbean Sea, 1713 CE content."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Caribbean",
+      "url": "https://assassinscreed.fandom.com/wiki/Caribbean",
+      "site": "acwiki"
+    }
+  ]
+}

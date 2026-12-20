@@ -1,0 +1,301 @@
+{
+  "id": "kleon",
+  "type": "character",
+  "wiki_title": "Kleon",
+  "name": "Kleon",
+  "aliases": [
+    "Kleon the Everyman"
+  ],
+  "tagline": "Athenian general and populist politician who opposed Perikles during the Peloponnesian War",
+  "summary": "Kleon was an Athenian general and demagogue of the Peloponnesian War, remembered as the first prominent voice of the commercial class in Athenian politics. He argued for taking the fight to Sparta instead of waiting behind the walls, and he won the crowd at the Pnyx against Perikles in 431 BCE. In *Assassin's Creed: Odyssey* he is an employer and later an obstacle for the mercenary Kassandra.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -431,
+    "end": -422,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "died": {
+      "year": -422,
+      "label": "422 BCE",
+      "place": "Amphipolis",
+      "cause": "drowned",
+      "killer": "Kassandra"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Athenian",
+    "occupations": [
+      "general",
+      "politician"
+    ],
+    "affiliations": [
+      {
+        "group": "Athens",
+        "role": "general and political leader"
+      }
+    ],
+    "historical": true,
+    "voice": "Yorgos Pirpassopoulos",
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Rival of Perikles",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Kleon rose in the Peloponnesian War as the loudest critic of [[Perikles]], whose policy was to hold Athens behind its walls while Spartan armies gathered nearby. Kleon wanted battle. In 431 BCE the two men debated on the [[Pnyx]] before the assembled citizens, and Kleon won the crowd despite Perikles' speeches. ||He owed part of that standing to a second loyalty: he was a [[Sage (Cult of Kosmos)|Sage]] of the [[Cult of Kosmos]], leading the [[Delian League (Cult of Kosmos)|branch]] that had infiltrated the [[Delian League]].||\n\nAfter the debate he met the mercenary [[Kassandra]], who had come to speak with Perikles on the advice of [[Herodotos]]. Kleon gave her errands to strengthen the city: she destroyed several Spartan camps outside the walls, rescued one of his [[Heremos|agents]], and then escorted that agent to safety.\n\nBy 429 BCE most Athenians favored him. That year the [[Plague of Athens|plague]] struck the city and Perikles caught it, and Kleon used the crisis to turn the population further against him. ||Perikles died at the hands of the Cult's enforcer, [[Alexios|Deimos]], and Kleon took control of Athens.||"
+    },
+    {
+      "heading": "Kleon and Kassandra",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In 425 BCE Kassandra was taken at the [[Battle of Pylos]] and locked in a cell in Athens. While she spoke with ||her brother Deimos||, Kleon walked in and ||revealed his ties to the Cult||. He dismissed Deimos, then told Kassandra that ||Perikles' death had been necessary|| and that the Cult's backing would give Athens a better future. She answered that a city where he silenced his critics was no democracy. Kleon gave up the argument, ordered his guards to kill her and left. With help from [[Barnabas]] and [[Sokrates]], she beat the guards and escaped.\n\nIn 424 BCE, ||on the advice of the [[Ghost of Kosmos]],|| he punished [[Mytilene]] for its [[Mytilenean revolt|revolt]] against Athens and the Delian League by ordering thousands of Mytileneans executed. The same year [[Aristophanes]] staged plays that mocked him. Kleon noticed that one of his [[Thespis|actors]] was fond of a [[Aikaterine|girl]], and told his subordinate [[Rhexenor]], ||also a cultist,|| to threaten her so the production would be delayed or stopped. ||Kassandra killed Rhexenor,|| and the play ([[The Knights (play)|The Knights]]) succeeded, which began to erode the Athenians' faith in Kleon. Most Athenians stayed behind him until Sokrates, Aristophanes, Kassandra and others led an uprising against him."
+    },
+    {
+      "heading": "Amphipolis",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "spoiler": "major",
+      "body": "Around 422 BCE Kleon was sent to [[Makedonia]] to retake [[Amphipolis]] from the Spartan forces of [[Brasidas]]. During the [[Battle of Amphipolis]] he saw Kassandra fighting Deimos and shot Deimos in the back with an arrow, then ran. Kassandra caught up with him on a nearby beach and beat him in a short duel. He begged for his life and urged her to join the Cult, but she drowned him."
+    },
+    {
+      "heading": "The simulated Underworld",
+      "media": [
+        "The Fate of Atlantis: Torment of Hades"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey",
+      "body": "In a simulation built by the [[Isu]] [[Aletheia]], a copy of Kleon appears in the [[Underworld]]. The [[Hound of Hades|hounds]] of its ruler, [[Hades]], find him there, and they drag him away in terror as Kassandra arrives."
+    }
+  ],
+  "moments": [
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Kleon and Perikles debate war strategy on the Pnyx, and Kleon wins the crowd's favor.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Perikles",
+        "Pnyx"
+      ]
+    },
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "A plague strikes Athens and Perikles falls ill. Kleon uses the outbreak to win more support.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Plague of Athens",
+        "Perikles"
+      ]
+    },
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "Deimos kills Perikles for the Cult, and Kleon takes power in Athens.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Alexios",
+        "Perikles"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -425,
+      "label": "425 BCE",
+      "text": "Kleon confronts the imprisoned Kassandra in Athens and leaves her to be killed by his guards. She escapes.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Kassandra",
+        "Battle of Pylos"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": -424,
+      "label": "424 BCE",
+      "text": "On the Ghost of Kosmos' suggestion, Kleon orders the execution of thousands of Mytileneans for their revolt.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Mytilene",
+      "refs": [
+        "Mytilenean revolt",
+        "Ghost of Kosmos"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": -424,
+      "label": "424 BCE",
+      "text": "Aristophanes' play mocks Kleon in public. Kleon has Rhexenor try to stop it, and the play goes ahead.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Aristophanes",
+        "Rhexenor",
+        "The Knights (play)"
+      ]
+    },
+    {
+      "year": -422,
+      "circa": true,
+      "label": "c. 422 BCE",
+      "text": "Kleon is killed by Kassandra at the Battle of Amphipolis.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Amphipolis",
+      "refs": [
+        "Battle of Amphipolis",
+        "Kassandra",
+        "Brasidas"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Perikles",
+      "kind": "rival-of",
+      "label": "political opponent",
+      "note": "Kleon argued for attacking the Spartans while Perikles kept Athens on the defensive."
+    },
+    {
+      "to": "Cult of Kosmos",
+      "kind": "member-of",
+      "label": "Sage",
+      "note": "He led the branch that had infiltrated the Delian League.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "enemy-of",
+      "label": "mercenary he first employed",
+      "note": "He gave her errands in 431 BCE and tried to have her killed in 425 BCE.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "killed-by",
+      "label": "killer",
+      "note": "She drowned him on a beach near Amphipolis.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Alexios",
+      "kind": "ally-of",
+      "label": "Cult enforcer (Deimos)",
+      "note": "Deimos killed Perikles and so gave Kleon his chance to take power.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Rhexenor",
+      "kind": "commanded",
+      "label": "subordinate cultist",
+      "note": "Kleon sent him to threaten a girl so that Aristophanes' play would be delayed.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Ghost of Kosmos",
+      "kind": "ally-of",
+      "label": "Cult advisor",
+      "note": "He carried out the punishment of Mytilene at its suggestion.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Aristophanes",
+      "kind": "enemy-of",
+      "label": "playwright who mocked him",
+      "note": "Aristophanes was among the Athenians who led the uprising against him."
+    },
+    {
+      "to": "Sokrates",
+      "kind": "enemy-of",
+      "label": "opponent",
+      "note": "Sokrates was among the Athenians who led the uprising against him."
+    },
+    {
+      "to": "Brasidas",
+      "kind": "enemy-of",
+      "label": "Spartan opponent at Amphipolis"
+    },
+    {
+      "to": "Athens",
+      "kind": "based-in",
+      "label": "city he led"
+    },
+    {
+      "to": "Battle of Amphipolis",
+      "kind": "participated-in",
+      "label": "battle where he died",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Peloponnesian War",
+      "kind": "participated-in",
+      "label": "war"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "antagonist",
+      "note": "Athenian leader who first employs Kassandra, then opposes her."
+    },
+    {
+      "media": "The Fate of Atlantis: Torment of Hades",
+      "role": "minor",
+      "note": "Appears only as a simulated copy in the Underworld."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The historical Kleon was killed by a peltast when his army was routed at Amphipolis. In the game he dies at Kassandra's hands.",
+      "kind": "history",
+      "spoiler": "major"
+    },
+    {
+      "text": "The character's promise to make Athens great again, together with his hawkish stance, populist speeches and ties to the business class, mirrors the rhetoric of Donald Trump, which suggests the writers modeled him partly on the American politician.",
+      "kind": "development",
+      "certainty": "inferred"
+    },
+    {
+      "text": "Kleon is a Greek name derived from kleos, the word for glory.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kleon",
+      "url": "https://assassinscreed.fandom.com/wiki/Kleon",
+      "site": "acwiki"
+    }
+  ]
+}

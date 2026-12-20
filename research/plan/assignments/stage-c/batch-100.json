@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 100,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "hippodrome-of-constantinople",
+      "title": "Hippodrome of Constantinople",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/hi/hippodrome-of-constantinople.wiki",
+      "source_chars": 4859,
+      "wikipedia": null,
+      "output": "data/entities/location/hippodrome-of-constantinople.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Constantinople arena in the Ottoman-Byzantine conflict"
+        }
+      ]
+    },
+    {
+      "id": "topkap-palace",
+      "title": "Topkapı Palace",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/to/topkap-palace.wiki",
+      "source_chars": 4826,
+      "wikipedia": null,
+      "output": "data/entities/location/topkap-palace.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Ottoman palace where the first key was hidden"
+        }
+      ]
+    },
+    {
+      "id": "acre-citadel",
+      "title": "Acre Citadel",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ac/acre-citadel.wiki",
+      "source_chars": 4661,
+      "wikipedia": null,
+      "output": "data/entities/location/acre-citadel.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Fortified Acre stronghold tied to the Crusader command"
+        }
+      ]
+    },
+    {
+      "id": "thera",
+      "title": "Thera",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/thera.wiki",
+      "source_chars": 4645,
+      "wikipedia": null,
+      "output": "data/entities/location/thera.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Island housing Pythagoras and the Atlantis gateway"
+        }
+      ]
+    }
+  ]
+}

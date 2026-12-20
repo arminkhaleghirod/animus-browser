@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 86,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "saracens",
+      "title": "Saracens",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sa/saracens.wiki",
+      "source_chars": 6075,
+      "wikipedia": null,
+      "output": "data/entities/faction/saracens.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Muslim forces of Saladin's realm, also infiltrated by the Templars"
+        }
+      ]
+    },
+    {
+      "id": "sons-of-ragnar",
+      "title": "Sons of Ragnar",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/so/sons-of-ragnar.wiki",
+      "source_chars": 5533,
+      "wikipedia": null,
+      "output": "data/entities/faction/sons-of-ragnar.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Ragnar's sons leading the Great Heathen Army in England."
+        }
+      ]
+    },
+    {
+      "id": "republic-of-venice",
+      "title": "Republic of Venice",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/re/republic-of-venice.wiki",
+      "source_chars": 5305,
+      "wikipedia": null,
+      "output": "data/entities/faction/republic-of-venice.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Venetian state where Ezio hunts Barbarigo"
+        }
+      ]
+    },
+    {
+      "id": "valkyrie",
+      "title": "Valkyrie",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/va/valkyrie.wiki",
+      "source_chars": 5264,
+      "wikipedia": null,
+      "output": "data/entities/faction/valkyrie.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Divine warrior-maidens who escort the dead to Valhalla."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "rhodes",
+  "type": "location",
+  "wiki_title": "Rhodes",
+  "name": "Rhodes",
+  "aliases": [],
+  "tagline": "Greek island city that was the base of the Knights Hospitaller until 1522",
+  "summary": "Rhodes is a city on the island of Rhodes in Greece. For several centuries it was the seat of the Knights Hospitaller, an order close to the Templars, until the Ottomans took it. It is a contested Mediterranean city in the Assassin-Templar War of *Assassin's Creed: Revelations*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -408,
+    "end": 1522,
+    "label": "Hospitaller island"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Greece",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "City of the Hospitallers",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "The city is dated to 408 BCE, when it was founded from the cities of Ialyssos, Kamiros and Lindos. In the fifth century BCE its figs were a delicacy for the wealthy of places such as [[Athens]].\n\nIn the early 16th century Rhodes was the main base of the [[Knights Hospitalier]], a chivalric order closely aligned with the [[Templars|Templar Order]]. The island therefore doubled as a Templar stronghold, and at least one Templar, the deacon [[Cyril of Rhodes|Cyril]], came from it. The city was one of many in the [[Mediterranean Sea]] that the Assassins and Templars fought over in the [[Assassin-Templar War]]."
+    },
+    {
+      "heading": "The rescue of 1511",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1511 the Hospitallers captured a number of Assassins and held them in the [[Palace of the Grand Master of the Knights of Rhodes|Palace of the Grand Master]]. The [[Mentor]] [[Ezio Auditore da Firenze]] sent a team of [[Ottoman Brotherhood of Assassins|Ottoman Assassins]] from [[Constantinople]] to free them, and they succeeded. ||The Hospitallers answered by killing the [[Master Assassin]] [[Castor]].|| A full Assassin assault followed. It destroyed the Hospitaller stronghold and set up an [[Assassin Guild]] on the island."
+    },
+    {
+      "heading": "The Ottoman conquest",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The destruction of the stronghold did not end Hospitaller rule. Rhodes stayed their sovereign territory until 1522, when Sultan [[Suleiman I]] invaded and drove them out. Suleiman was an ally of the Assassins, and the conquest began a feud between the Ottomans and the Hospitallers that lasted centuries."
+    }
+  ],
+  "moments": [
+    {
+      "year": -408,
+      "label": "408 BCE",
+      "text": "The city of Rhodes is founded from the cities of Ialyssos, Kamiros and Lindos.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "The Hospitallers imprison a number of Assassins in the Palace of the Grand Master. Ezio sends Ottoman Assassins from Constantinople, who free them.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Ottoman Brotherhood of Assassins",
+        "Palace of the Grand Master of the Knights of Rhodes"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "The Hospitallers kill the Master Assassin Castor. The Assassins then destroy the Hospitaller stronghold and found an Assassin Guild on the island.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Castor",
+        "Assassin Guild"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "year": 1522,
+      "label": "1522",
+      "text": "Sultan Suleiman I invades and drives the Hospitallers from the island for good, starting a long feud between the Ottomans and the order.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Suleiman I",
+        "Ottoman Empire",
+        "Knights Hospitalier"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Greece",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Knights Hospitalier",
+      "kind": "owned-by",
+      "label": "sovereign order",
+      "note": "The order held the island for several centuries.",
+      "until": 1522
+    },
+    {
+      "to": "Suleiman I",
+      "kind": "owned-by",
+      "label": "conqueror",
+      "note": "His invasion in 1522 ended Hospitaller rule.",
+      "from": 1522
+    },
+    {
+      "to": "Ottoman Empire",
+      "kind": "owned-by",
+      "label": "ruler from 1522",
+      "from": 1522
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "setting",
+      "note": "First appearance of the city."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "A contested city in the Mediterranean Defense mini-game, where Ezio's Assassins free their captured comrades in 1511."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "A war letter tells of the Ottoman conquest of 1522."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "mentioned",
+      "note": "Rhodian figs are a delicacy in fifth-century BCE Athens."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Rhodes appeared first in *Assassin's Creed: Project Legacy*. In *Revelations* it is a Mediterranean Defense city that starts locked and opens once the player has won a match on each Animus training map set there: the Knight's Hospital, the Souk and Ippokratous.",
+      "kind": "development"
+    },
+    {
+      "text": "Because of that unlock method, the achievement \"Armchair General\", for holding every city, leaves Rhodes out. The multiplayer servers closed in September 2022, so on PC the city can now be unlocked only by replacing a data file. It is unavailable in *Assassin's Creed: The Ezio Collection*, which has no multiplayer.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rhodes",
+      "url": "https://assassinscreed.fandom.com/wiki/Rhodes",
+      "site": "acwiki"
+    }
+  ]
+}

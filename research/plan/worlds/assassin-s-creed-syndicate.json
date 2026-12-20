@@ -1,0 +1,134 @@
+{
+  "game": "assassin-s-creed-syndicate",
+  "title": "Assassin's Creed: Syndicate",
+  "setting": {
+    "start": 1868,
+    "end": 1868,
+    "places": "London, England, with side trips to Croydon and Crawley in the south"
+  },
+  "characters": [
+    { "title": "Jacob Frye", "tier": "S", "role": "protagonist", "why": "Brawling twin who leads the Rooks and kills Starrick" },
+    { "title": "Evie Frye", "tier": "S", "role": "protagonist", "why": "Stealthy twin hunting the Shroud of Eden" },
+    { "title": "Crawford Starrick", "tier": "S", "role": "antagonist", "why": "Templar Grand Master controlling 1868 London" },
+
+    { "title": "Edward Kenway", "tier": "A", "role": "major", "why": "Ancestor who found the Shroud and left clues" },
+    { "title": "Jayadeep Mir", "tier": "A", "role": "major", "why": "Henry Green, Assassin leader who brings the twins in" },
+    { "title": "Lucy Thorne", "tier": "A", "role": "antagonist", "why": "Templar agent who takes the Shroud key from Evie" },
+    { "title": "Maxwell Roth", "tier": "A", "role": "antagonist", "why": "Blighter leader who sets the Alhambra fire" },
+    { "title": "Pearl Attaway", "tier": "A", "role": "antagonist", "why": "Starrick's cousin, secret Templar manipulating Jacob" },
+    { "title": "Frederick Abberline", "tier": "A", "role": "supporting", "why": "Scotland Yard sergeant allied with the twins" },
+    { "title": "Helix Initiate", "tier": "A", "role": "protagonist", "why": "Present-day playable Initiate investigating the Shroud" },
+    { "title": "Shaun Hastings", "tier": "A", "role": "major", "why": "Present-day Assassin who recovers the Shroud vault" },
+    { "title": "Rebecca Crane", "tier": "A", "role": "supporting", "why": "Present-day Assassin working alongside Shaun" },
+    { "title": "Bishop", "tier": "A", "role": "major", "why": "Present-day Assassin directing the Initiate's work" },
+    { "title": "Juno", "tier": "A", "role": "antagonist", "why": "Abstergo figure vowing to save the world via Isu cloning" },
+    { "title": "Violet da Costa", "tier": "A", "role": "antagonist", "why": "Abstergo scientist escaping with the Shroud" },
+    { "title": "Isabelle Ardant", "tier": "A", "role": "antagonist", "why": "Present-day Abstergo agent killed in the vault fight" },
+    { "title": "Álvaro Gramática", "tier": "A", "role": "antagonist", "why": "Abstergo doctor planning to recreate an Isu from the Shroud" },
+
+    { "title": "Galina Voronina", "tier": "B", "role": "supporting", "why": "Master Assassin in the present-day vault raid" },
+    { "title": "Juhani Otso Berg", "tier": "B", "role": "supporting", "why": "Abstergo guard escorting Isabelle Ardant" },
+    { "title": "Clara O'Dea", "tier": "B", "role": "supporting", "why": "Twins' ally whose illness Nightingale treats" },
+    { "title": "Benjamin Disraeli", "tier": "B", "role": "supporting", "why": "Prime Minister targeted by a Templar assassination plot" },
+    { "title": "Mary Anne Disraeli", "tier": "B", "role": "supporting", "why": "Prime Minister's wife who exposes Cardigan" },
+    { "title": "James Brudenell, 7th Earl of Cardigan", "tier": "B", "role": "antagonist", "why": "Templar-aligned earl Jacob assassinates at Westminster" },
+    { "title": "Philip Twopenny", "tier": "B", "role": "antagonist", "why": "Bank of England robbery mastermind killed by Jacob" },
+    { "title": "Rupert Ferris", "tier": "B", "role": "antagonist", "why": "Croydon steel foundry Templar killed by Jacob" },
+    { "title": "David Brewster", "tier": "B", "role": "antagonist", "why": "Croydon laboratory Templar killed by Evie" },
+    { "title": "Rexford Kaylock", "tier": "B", "role": "antagonist", "why": "Blighter leader killed to free Whitechapel" },
+    { "title": "John Elliotson", "tier": "B", "role": "antagonist", "why": "Creator of Starrick's Soothing Syrup, killed by Jacob" },
+    { "title": "Malcolm Millner", "tier": "B", "role": "antagonist", "why": "Omnibus rival whose company Jacob destroys" },
+    { "title": "Florence Nightingale", "tier": "B", "role": "supporting", "why": "Lambeth Asylum physician improving local medical care" },
+    { "title": "Edward Bayley", "tier": "B", "role": "supporting", "why": "Omnibus maker who founds the London General Omnibus Company" },
+    { "title": "Alexander Graham Bell", "tier": "B", "role": "supporting", "why": "Inventor who repairs the rope launcher" },
+    { "title": "Charles Darwin", "tier": "B", "role": "supporting", "why": "Scientist helping Jacob destroy the syrup distillery" },
+    { "title": "Charles Dickens", "tier": "B", "role": "supporting", "why": "Writer drawn into the Darwin and Dickens mission" },
+    { "title": "Ned Wynert", "tier": "B", "role": "supporting", "why": "Engineer the twins meet at the Train Hideout" },
+    { "title": "George Westhouse", "tier": "B", "role": "supporting", "why": "Crawley Assassin contact who sends the twins to London" },
+    { "title": "Duleep Singh", "tier": "B", "role": "supporting", "why": "Exiled Maharaja Evie drives for; crypt plans lead" },
+    { "title": "Victoria", "tier": "B", "role": "supporting", "why": "Queen who knights the twins into the Order of the Sacred Garter" }
+  ],
+  "locations": [
+    { "title": "London", "tier": "A", "why": "Industrial-era city the whole story takes place in" },
+    { "title": "Whitechapel", "tier": "A", "why": "Borough the twins seize from the Blighters" },
+    { "title": "Lambeth", "tier": "A", "why": "Borough hit by counterfeit tonics; Lambeth Asylum base" },
+    { "title": "Southwark", "tier": "A", "why": "Borough where Evie frees Edward Bayley" },
+    { "title": "Buckingham Palace", "tier": "A", "why": "Site of the Queen's Ball and Starrick's final stand" },
+    { "title": "Palace of Westminster", "tier": "A", "why": "Where Jacob assassinates the Earl of Cardigan" },
+    { "title": "Bank of England", "tier": "A", "why": "Target of a planned robbery and printing-plate theft" },
+    { "title": "Train Hideout", "tier": "A", "why": "Mobile Assassin headquarters crossing the city" },
+
+    { "title": "River Thames", "tier": "B", "why": "Waterway used for boats and river parkour" },
+    { "title": "Tower of London", "tier": "B", "why": "Where Evie hunts the Shroud and kills Thorne" },
+    { "title": "Kenway Mansion", "tier": "B", "why": "Where the twins find Edward Kenway's Shroud clues" },
+    { "title": "Croydon", "tier": "B", "why": "Where the twins remove Ferris and Brewster" },
+    { "title": "Crawley", "tier": "B", "why": "Assassin Council seat that refuses to aid the twins" },
+    { "title": "Alhambra Music Hall", "tier": "B", "why": "Theatre where Roth sets fire to the audience" },
+    { "title": "Buckingham Palace vault", "tier": "B", "why": "Crypt where Starrick is finally confronted" },
+    { "title": "Lambeth Asylum", "tier": "B", "why": "Clinic Evie supplies so Nightingale can treat Clara" },
+    { "title": "Westminster", "tier": "B", "why": "Borough the twins fight through in the Templar campaign" },
+    { "title": "The Strand", "tier": "B", "why": "Borough of the Strand, one of the seven districts" },
+    { "title": "Scotland Yard", "tier": "B", "why": "Police headquarters where Abberline works" }
+  ],
+  "factions": [
+    { "title": "Assassins", "tier": "A", "why": "The twins' order, split by their rivalry over methods" },
+    { "title": "British Rite of the Templar Order", "tier": "A", "why": "Templar branch that controls London under Starrick" },
+    { "title": "Blighters", "tier": "A", "why": "Templar-run gang the Rooks must overthrow" },
+    { "title": "Rooks", "tier": "A", "why": "Jacob's gang that takes over the boroughs" },
+
+    { "title": "Assassin Council", "tier": "B", "why": "Crawley council that orders the twins to stay put" },
+    { "title": "Order of the Sacred Garter", "tier": "B", "why": "Order that knights the twins after the Queen's Ball" },
+    { "title": "Attaway Transport", "tier": "B", "why": "Omnibus firm owned by Pearl Attaway" },
+    { "title": "Millner Company", "tier": "B", "why": "Omnibus rival destroyed by Jacob's partnership" },
+    { "title": "Queen's Guard", "tier": "B", "why": "Royal Guard uniform Jacob uses to smuggle weapons" }
+  ],
+  "artifacts": [
+    { "title": "Shrouds of Eden", "tier": "A", "why": "Regenerative relic the whole plot pursues" },
+
+    { "title": "Koh-i-Noor", "tier": "B", "why": "Diamond tied to Duleep Singh's birthright" }
+  ],
+  "events": [
+    { "title": "Victorian era", "tier": "A", "why": "Setting period of the entire story" },
+    { "title": "Industrial Revolution", "tier": "A", "why": "Drives London's inequality and Templar industrial control" },
+
+    { "title": "Liberation of London", "tier": "B", "why": "Gang campaign by which the boroughs are freed" },
+    { "title": "Crimean War", "tier": "B", "why": "Earl of Cardigan's wartime past tied to his death" },
+    { "title": "Great Fire of London", "tier": "B", "why": "Monument where Evie searches for the Shroud vault key" }
+  ],
+  "concepts": [
+    { "title": "Starrick's Soothing Syrup", "tier": "A", "why": "Narcotic keeping London's poor passive and controlled" },
+    { "title": "Project Anthropos", "tier": "A", "why": "Abstergo plan to recreate an Isu from the Shroud" },
+
+    { "title": "Helix Credit", "tier": "B", "why": "Currency of the present-day Helix framework" },
+    { "title": "Animus mod", "tier": "B", "why": "Modified Animus through which the twins' memories are downloaded" }
+  ],
+  "modern_day": {
+    "extent": "moderate",
+    "playable": true,
+    "lead": "Helix Initiate",
+    "characters": [
+      "Helix Initiate",
+      "Shaun Hastings",
+      "Rebecca Crane",
+      "Bishop",
+      "Galina Voronina",
+      "Isabelle Ardant",
+      "Juhani Otso Berg",
+      "Violet da Costa",
+      "Álvaro Gramática",
+      "Juno"
+    ],
+    "note": "In 2015 the Initiate uses camera drones and Abstergo footage to follow Shaun and Rebecca's hunt for the Shroud. Playable present-day sections form the frame around the 1868 story."
+  },
+  "expansions": [
+    { "title": "Jack the Ripper (DLC)", "story": true, "why": "1888 Ripper campaign with Abberline; Jacob is held hostage" },
+    { "title": "The Last Maharaja", "story": true, "why": "Jacob and Evie help Duleep Singh reclaim his birthright" },
+    { "title": "The Darwin and Dickens Conspiracy", "story": true, "why": "Standalone single-player mission included in some editions" },
+    { "title": "Streets of London Pack", "story": false, "why": "Gear, cosmetics and previously exclusive missions only" }
+  ],
+  "threads": [
+    { "idea": "Edward Kenway's Shroud of Eden, found and clued in Syndicate's Kenway Mansion, carries the Kenway bloodline into this game.", "titles": ["Shrouds of Eden", "Edward Kenway", "Kenway Mansion"] },
+    { "idea": "Jack the Ripper's 1888 hunt in the Jack the Ripper DLC continues Abberline's Syndicate storyline.", "titles": ["Jack the Ripper (DLC)", "Frederick Abberline"] },
+    { "idea": "The Darwin and Dickens mission links two real Victorian figures to the Assassin campaign in London.", "titles": ["The Darwin and Dickens Conspiracy", "Charles Darwin", "Charles Dickens"] }
+  ]
+}

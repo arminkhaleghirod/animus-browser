@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 47,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "perikles",
+      "title": "Perikles",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pe/perikles.wiki",
+      "source_chars": 5891,
+      "wikipedia": null,
+      "output": "data/entities/character/perikles.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "major",
+          "note": "Athenian leader Kassandra must win over and warn"
+        }
+      ]
+    },
+    {
+      "id": "selim-i",
+      "title": "Selim I",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/se/selim-i.wiki",
+      "source_chars": 5047,
+      "wikipedia": null,
+      "output": "data/entities/character/selim-i.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "antagonist",
+          "note": "Ottoman sultan who murders Ahmet and threatens Ezio"
+        }
+      ]
+    },
+    {
+      "id": "jean-jacques-blaise-d-abbadie",
+      "title": "Jean-Jacques Blaise d'Abbadie",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/je/jean-jacques-blaise-d-abbadie.wiki",
+      "source_chars": 5007,
+      "wikipedia": null,
+      "output": "data/entities/character/jean-jacques-blaise-d-abbadie.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "antagonist",
+          "note": "French governor who makes a deal to keep his post"
+        }
+      ]
+    }
+  ]
+}

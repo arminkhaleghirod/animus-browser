@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-mirage",
+  "title": "Assassin's Creed: Mirage",
+  "batch": 10,
+  "of": 13,
+  "group": "chain 2 of 2",
+  "output": "research/digests/assassin-s-creed-mirage/10.md",
+  "pages": [
+    {
+      "title": "A Dance with Thieves",
+      "slug": "a-dance-with-thieves",
+      "path": "research/cache/acwiki/text/a-/a-dance-with-thieves.wiki",
+      "date": "860s",
+      "location": "Baghdad, Abbasid CaliphateWilderness, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 8973
+    },
+    {
+      "title": "Secrets, Spoken and Unspoken",
+      "slug": "secrets-spoken-and-unspoken",
+      "path": "research/cache/acwiki/text/se/secrets-spoken-and-unspoken.wiki",
+      "date": "860s",
+      "location": "Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 8477
+    },
+    {
+      "title": "Meet the King",
+      "slug": "meet-the-king",
+      "path": "research/cache/acwiki/text/me/meet-the-king.wiki",
+      "date": "860s",
+      "location": "Wilderness, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 6299
+    }
+  ]
+}

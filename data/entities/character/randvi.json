@@ -1,0 +1,244 @@
+{
+  "id": "randvi",
+  "type": "character",
+  "wiki_title": "Randvi",
+  "name": "Randvi",
+  "aliases": [],
+  "tagline": "Norse wife of Sigurd and chief advisor of the Raven Clan settlement at Ravensthorpe",
+  "summary": "Randvi was a Norse woman from Norway, married in 869 to Sigurd Styrbjornsson to keep the peace between two clans. In 873 she crossed to England with the Raven Clan and became chief advisor of Ravensthorpe. She is Eivor's adopted sister-in-law and a romanceable character in *Assassin's Creed: Valhalla*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 869,
+    "end": 874,
+    "label": "Viking Age"
+  },
+  "facts": {
+    "gender": "female",
+    "species": "human",
+    "nationality": "Norse",
+    "occupations": [
+      "chief advisor of Ravensthorpe"
+    ],
+    "affiliations": [
+      {
+        "group": "Raven Clan"
+      },
+      {
+        "group": "Ravensthorpe",
+        "role": "chief advisor and planner",
+        "from": 873
+      }
+    ],
+    "historical": false,
+    "voice": "Kajsa Mohammar",
+    "first_appearance": "Assassin's Creed: Valhalla"
+  },
+  "sections": [
+    {
+      "heading": "Marriage to Sigurd",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Randvi was born in Norway to a prominent Norse clan that had dealings with the [[Raven Clan]] of [[Fornburg]]. In 869 she was married to [[Sigurd Styrbjornsson]], son of the Raven Clan's jarl [[Styrbjorn Sigvaldisson]], to make peace between the clans. She had been a rowdy girl who hunted and sailed and wanted to be an adventurer, but she accepted the role of Sigurd's wife in what was a marriage of convenience.\n\nA year after the wedding Sigurd left Norway on a raiding expedition across Europe, and the two stayed distant. Randvi remained with her father-in-law and kept the peace around Sigurd's adopted sister, [[Eivor Varinsdottir|Eivor]]. Her sister [[Thora (Randvi's sister)|Thora]] doubted the match brought her anything and suggested she find another partner."
+    },
+    {
+      "heading": "Sigurd's return to Fornburg",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "In 872 Randvi met Eivor at the Fornburg docks after Eivor came back from a failed attempt on [[Kjotve the Cruel]]. She warned her that Styrbjorn was angry, and said Sigurd was expected soon, last heard of near [[Stavanger]]. When Eivor showed her father's axe, taken from [[Rikiwulf]] at [[Avaldsnes]], Randvi sent her to [[Gunnar]] to have it reworked and to the seer [[Valka]] about her visions.\n\nSigurd arrived while Eivor was in the longhouse. Randvi told Styrbjorn and Eivor, then ran to the docks to meet him. Sigurd introduced the Hidden Ones [[Basim Ibn Ishaq|Basim]] and [[Hytham]], whom he had met in [[Constantinople]]. At the feast that night she talked with Eivor about Valka and about her own marriage."
+    },
+    {
+      "heading": "The move to England",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "While Sigurd helped Eivor destroy Kjotve and his clan with the help of [[Harald Fairhair|King Harald]] of Vestfold, ||Styrbjorn gave up his kingdom to Harald at an Althing in [[Alrekstad]]. Many in the clan, Randvi among them, condemned the decision||. The next day she joined Sigurd and the others in the longhouse, and they agreed to migrate to England. Randvi told everyone to pack before nightfall.\n\nThree longships made the journey of a few days. At the mouth of the [[River Nene]] Randvi's ship and one other waited while Sigurd's ship, carrying Eivor and [[Dag Nithisson|Dag]], cleared the way. Once a naval blockade and a former [[Sons of Ragnar|Ragnarsson]] camp were cleared, Randvi and the rest rode inland and unpacked, and she took a place at the back of the longhouse."
+    },
+    {
+      "heading": "Chief advisor of Ravensthorpe",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Valhalla – Geirmund's Saga"
+      ],
+      "body": "Randvi found an old map of England and showed Eivor and Sigurd roughly where they were, in [[Ledecestrescire]], and where the Ragnarssons were. The three named the settlement Ravensthorpe. Randvi and Sigurd searched for more map scraps, and she sent [[Norvid]] and [[Sunniva]] to scout the surroundings.\n\nWhen Sigurd left to join the Sons of Ragnar at [[Repton]], he made Randvi chief advisor and planner of the settlement. Eivor became its chieftain in his absence, with Randvi as her aide. Her first proposal for expanding Ravensthorpe's influence was to pledge to the Ragnarssons or to the [[Great Summer Army]] under [[Guthrum]] and [[Soma]]. By 874 she was welcoming [[Geirmund Hel-hide]] and his [[Hel-hides]] into the hall, after they and Eivor defeated [[Krok Uxiblóð]] and his men."
+    }
+  ],
+  "moments": [
+    {
+      "year": 869,
+      "label": "869",
+      "text": "Married to Sigurd Styrbjornsson in Norway to secure peace between two clans.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Norway",
+      "refs": [
+        "Sigurd Styrbjornsson",
+        "Styrbjorn Sigvaldisson"
+      ]
+    },
+    {
+      "year": 870,
+      "label": "870",
+      "circa": true,
+      "text": "A year into the marriage, Sigurd leaves on a raiding expedition across Europe.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Sigurd Styrbjornsson"
+      ]
+    },
+    {
+      "year": 872,
+      "label": "872",
+      "text": "Receives Eivor at the Fornburg docks and, later, welcomes Sigurd home with the Hidden Ones Basim and Hytham.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Fornburg",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Sigurd Styrbjornsson",
+        "Basim Ibn Ishaq",
+        "Hytham"
+      ]
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "||Styrbjorn cedes his kingdom to Harald Fairhair; Randvi joins the clan's decision to migrate to England.||",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Alrekstad",
+      "refs": [
+        "Styrbjorn Sigvaldisson",
+        "Harald Fairhair"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 873,
+      "label": "873",
+      "text": "Settles at Ravensthorpe in Ledecestrescire and is named chief advisor and planner by Sigurd.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Ravensthorpe",
+      "refs": [
+        "Sigurd Styrbjornsson",
+        "Eivor Varinsdottir"
+      ]
+    },
+    {
+      "year": 874,
+      "label": "874",
+      "text": "Welcomes Geirmund Hel-hide and the Hel-hides into the main hall at Ravensthorpe.",
+      "media": [
+        "Assassin's Creed: Valhalla – Geirmund's Saga"
+      ],
+      "place": "Ravensthorpe",
+      "refs": [
+        "Geirmund Hel-hide",
+        "Hel-hides"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Sigurd Styrbjornsson",
+      "kind": "spouse-of",
+      "label": "husband",
+      "note": "Married to him in 869 to make peace between their clans."
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "relative-of",
+      "label": "adopted sister-in-law"
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "ally-of",
+      "label": "chieftain of Ravensthorpe",
+      "note": "Her aide and advisor while Eivor led the settlement."
+    },
+    {
+      "to": "Styrbjorn Sigvaldisson",
+      "kind": "relative-of",
+      "label": "father-in-law"
+    },
+    {
+      "to": "Thora (Randvi's sister)",
+      "kind": "sibling-of",
+      "label": "sister"
+    },
+    {
+      "to": "Raven Clan",
+      "kind": "member-of"
+    },
+    {
+      "to": "Ravensthorpe",
+      "kind": "based-in",
+      "label": "chief advisor"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "supporting",
+      "note": "First appearance; voiced by Kajsa Mohammar and a romance option."
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "cameo"
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "cameo"
+    },
+    {
+      "media": "Assassin's Creed Crossover Stories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Shared History",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Last Chapter",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Kajsa Mohammar, a Swedish actress, voices both Randvi and Soma in Valhalla. In The Siege of Paris and Dawn of Ragnarök another, uncredited actress voices Randvi."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Randvi",
+      "url": "https://assassinscreed.fandom.com/wiki/Randvi",
+      "site": "acwiki"
+    }
+  ]
+}

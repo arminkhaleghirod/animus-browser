@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 87,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "republic-of-pirates",
+      "title": "Republic of Pirates",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/re/republic-of-pirates.wiki",
+      "source_chars": 5248,
+      "wikipedia": null,
+      "output": "data/entities/faction/republic-of-pirates.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Pirate community that Edward's Nassau years belong to"
+        }
+      ]
+    },
+    {
+      "id": "shinbakufu",
+      "title": "Shinbakufu",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sh/shinbakufu.wiki",
+      "source_chars": 4860,
+      "wikipedia": null,
+      "output": "data/entities/faction/shinbakufu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Shogunal faction Yoshiaki uses against Nobunaga."
+        }
+      ]
+    },
+    {
+      "id": "periklean-circle",
+      "title": "Periklean Circle",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pe/periklean-circle.wiki",
+      "source_chars": 4548,
+      "wikipedia": null,
+      "output": "data/entities/faction/periklean-circle.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Kassandra's anti-Kleon Athenian group"
+        }
+      ]
+    },
+    {
+      "id": "animi-training-program",
+      "title": "Animi Training Program",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/an/animi-training-program.wiki",
+      "source_chars": 4170,
+      "wikipedia": null,
+      "output": "data/entities/faction/animi-training-program.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Abstergo program framing the multiplayer arc"
+        }
+      ]
+    }
+  ]
+}

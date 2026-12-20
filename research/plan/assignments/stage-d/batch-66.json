@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 66,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-the-ming-storm",
+      "title": "Assassin's Creed: The Ming Storm",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-the-ming-storm.wiki",
+      "source_chars": 4851,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-the-ming-storm.json",
+      "appears_in": []
+    }
+  ]
+}

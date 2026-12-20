@@ -1,0 +1,143 @@
+{
+  "id": "houngan-san-danje",
+  "type": "character",
+  "wiki_title": "Houngan (San Danje)",
+  "name": "Houngan (San Danje)",
+  "aliases": [
+    "witch doctor of San Danje"
+  ],
+  "tagline": "Bayou healer and folk magician of the escaped-slave village of San Danje",
+  "summary": "The houngan of San Danje lived in the Louisiana Bayou in the 1760s and practised folk magic and herbalism. The Assassin Aveline de Grandpré consulted him for his knowledge of the bayou, and he supplied her with antidotes and poisons.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1766,
+    "end": 1768,
+    "label": "Colonial Louisiana"
+  },
+  "facts": {
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "houngan",
+      "herbalist"
+    ],
+    "affiliations": [
+      {
+        "group": "Assassins",
+        "role": "ally of Aveline de Grandpré"
+      }
+    ],
+    "voice": "Dave Fennoy",
+    "first_appearance": "Assassin's Creed III: Liberation"
+  },
+  "sections": [
+    {
+      "heading": "Healer of San Danje",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "By 1766 the houngan, also called a witch doctor, had settled in [[San Danje]], a village in the [[Louisiana Bayou]] that sheltered escaped [[Slavery|slaves]]. His early life is unknown. He kept on cordial terms with the bayou smugglers [[Élise Lafleur]] and [[Roussillon]], who sometimes brought him supplies.\n\nThat year a [[Baptiste's followers|cult]] grew up in the bayou, and the houngan was troubled by the hold it was taking on the people of his village. On the Eve of Saint John he met the Assassin [[Aveline de Grandpré]], who meant to kill the cult's leader [[Baptiste]], a man calling himself [[François Mackandal]], but did not know where his voodoo ceremony would be held. The houngan divined the place and gave her an antidote against Mackandal's poisons."
+    },
+    {
+      "heading": "Bayou fever and the kidnappings",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "Some time later Aveline found him outside his home with a new problem. An infection he called bayou fever was spreading through the bayou and making its victims irrationally aggressive. He was no longer fit enough to act himself, so he asked Aveline to gather [[mushrooms]], the only cure, and give them to any sufferer she met.\n\nIn 1768 she came to him again while investigating a series of kidnappings. He confirmed that San Danje was missing people, but since the village was a place people passed through, he could not tell whether the disappearances were connected. He sent her to Élise, who often hired men from the village, and gave her a new poison that threw its victims into brief hysteria."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1766,
+      "label": "1766",
+      "text": "Settled in San Danje and on good terms with Élise Lafleur and Roussillon when a cult appeared in the bayou.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "San Danje",
+      "refs": [
+        "Élise Lafleur",
+        "Roussillon"
+      ]
+    },
+    {
+      "year": 1766,
+      "label": "Eve of Saint John 1766",
+      "text": "Met Aveline, divined where Mackandal's ceremony would be held, and gave her an antidote to his poisons.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "San Danje",
+      "refs": [
+        "Aveline de Grandpré",
+        "François Mackandal"
+      ]
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "Told Aveline that San Danje was missing people, sent her to Élise Lafleur, and gave her a poison that induced brief hysteria.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "San Danje",
+      "refs": [
+        "Aveline de Grandpré",
+        "Élise Lafleur"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Aveline de Grandpré",
+      "kind": "ally-of",
+      "label": "Assassin he helped",
+      "note": "He gave her antidotes, poisons and the location of Mackandal's ceremony."
+    },
+    {
+      "to": "Élise Lafleur",
+      "kind": "friend-of",
+      "label": "smuggler",
+      "note": "She sometimes brought him supplies and could answer questions about the missing villagers."
+    },
+    {
+      "to": "Roussillon",
+      "kind": "friend-of",
+      "label": "smuggler",
+      "note": "He too brought supplies to the houngan."
+    },
+    {
+      "to": "François Mackandal",
+      "kind": "enemy-of",
+      "label": "cult leader",
+      "note": "The houngan feared the cult's influence on San Danje and helped Aveline find its leader."
+    },
+    {
+      "to": "San Danje",
+      "kind": "lived-in",
+      "label": "home village"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "supporting",
+      "note": "Supplies Aveline with antidotes and poisons."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "He was voiced by Dave Fennoy.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Houngan (San Danje)",
+      "url": "https://assassinscreed.fandom.com/wiki/Houngan_(San_Danje)",
+      "site": "acwiki"
+    }
+  ]
+}

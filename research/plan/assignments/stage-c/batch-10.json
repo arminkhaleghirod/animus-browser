@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 10,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "aita",
+      "title": "Aita",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ai/aita.wiki",
+      "source_chars": 15921,
+      "wikipedia": null,
+      "output": "data/entities/character/aita.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Sage whose reincarnation John Standish claims to be"
+        }
+      ]
+    },
+    {
+      "id": "edward-braddock",
+      "title": "Edward Braddock",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ed/edward-braddock.wiki",
+      "source_chars": 15901,
+      "wikipedia": null,
+      "output": "data/entities/character/edward-braddock.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "British general Haytham kills at Fort Duquesne"
+        }
+      ]
+    },
+    {
+      "id": "victoria",
+      "title": "Victoria",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/vi/victoria.wiki",
+      "source_chars": 15339,
+      "wikipedia": null,
+      "output": "data/entities/character/victoria.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Queen who knights the twins into the Order of the Sacred Garter"
+        }
+      ]
+    }
+  ]
+}

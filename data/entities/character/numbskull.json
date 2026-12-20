@@ -1,0 +1,128 @@
+{
+  "id": "numbskull",
+  "type": "character",
+  "wiki_title": "Numbskull",
+  "name": "Numbskull",
+  "aliases": [
+    "Helix research analyst"
+  ],
+  "tagline": "Abstergo Entertainment analyst who repaired the company's systems in 2014",
+  "summary": "Numbskull is the nickname Violet da Costa used for an analyst at Abstergo Entertainment in 2014. The analyst worked on the memories of the Colonial Templar Shay Cormac under Juhani Otso Berg, and kept a diary while repairing the company's servers and staff computers. The analyst appears in the present-day framing of *Assassin's Creed: Rogue*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 2014,
+    "end": 2014,
+    "label": "Abstergo Entertainment, 2014"
+  },
+  "facts": {
+    "species": "human",
+    "occupations": [
+      "analyst"
+    ],
+    "affiliations": [
+      {
+        "group": "Abstergo Entertainment",
+        "role": "analyst",
+        "from": 2014,
+        "to": 2014
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Rogue"
+  },
+  "sections": [
+    {
+      "heading": "The analyst's assignment",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "Violet da Costa gave the analyst the pejorative nickname Numbskull. In 2014 the analyst worked at [[Abstergo Entertainment]], where [[Juhani Otso Berg]] assigned them to relive the [[Genetic memory|genetic memories]] of [[Shay Cormac]], a member of the [[American Rite of the Templar Order|Colonial Templars]].\n\nIn November 2014 the analyst's work set off a sudden computer virus outbreak. While it lasted, the analyst kept a diary and repaired servers and the computers and tablets of colleagues. The files from this period are collected under [[Numbskull's personal files]]."
+    },
+    {
+      "heading": "The meeting at the CCO's office",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "When the task was complete, [[Melanie Lemay]], Violet and Berg invited the analyst to the CCO's office. Berg said that the data taken from Shay's memories had served the company well. He added that Shay's story carried a message for the modern [[Assassins]]: pressed hard enough, an Assassin truly wants order, and freedom comes second.\n\n||Melanie, Violet and Berg were revealed to be members of the [[Templars|Templar Order]]. The analyst was offered a choice between joining them and refusing, in which case Berg would kill the analyst so that nobody outside the Order learned it still existed.||\n\nThe analyst was given time to think it over. In the diary entry \"A Time to Choose\", the analyst described Berg's actions as protection against the Assassins and called them parasites. ||Another diary entry records the offer of a place among the Templars, to continue the fight against the Assassins.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 2014,
+      "month": 11,
+      "label": "November 2014",
+      "text": "The analyst's work causes a sudden computer virus outbreak at Abstergo Entertainment. The analyst keeps a diary and repairs servers, computers and tablets during it.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Abstergo Entertainment",
+        "Numbskull's personal files"
+      ]
+    },
+    {
+      "year": 2014,
+      "circa": true,
+      "label": "2014",
+      "text": "After the analyst finishes the Shay Cormac task, Melanie Lemay, Violet da Costa and Juhani Otso Berg call the analyst to the CCO's office and reveal that they are Templars. The analyst is offered a place in the Order, or death.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue",
+      "refs": [
+        "Melanie Lemay",
+        "Violet da Costa",
+        "Juhani Otso Berg"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abstergo Entertainment",
+      "kind": "member-of",
+      "label": "employer",
+      "note": "The analyst was an employee of the company in 2014."
+    },
+    {
+      "to": "Juhani Otso Berg",
+      "kind": "served",
+      "label": "supervisor",
+      "note": "Berg assigned the analyst to relive Shay Cormac's memories."
+    },
+    {
+      "to": "Violet da Costa",
+      "kind": "ally-of",
+      "label": "colleague",
+      "note": "Violet gave the analyst the nickname Numbskull."
+    },
+    {
+      "to": "Melanie Lemay",
+      "kind": "ally-of",
+      "label": "colleague",
+      "note": "Melanie joined Violet and Berg in the meeting at the CCO's office."
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "participated-in",
+      "label": "memory subject",
+      "note": "The analyst relived Shay's genetic memories.",
+      "certainty": "canon"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "major",
+      "note": "Abstergo analyst whose present-day files frame the entire story."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Numbskull",
+      "url": "https://assassinscreed.fandom.com/wiki/Numbskull",
+      "site": "acwiki"
+    }
+  ]
+}

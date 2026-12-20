@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "batch": 6,
+  "of": 23,
+  "group": "chain 3 of 8",
+  "output": "research/digests/assassin-s-creed-shadows/06.md",
+  "pages": [
+    {
+      "title": "Wake Up Call",
+      "slug": "wake-up-call",
+      "path": "research/cache/acwiki/text/wa/wake-up-call.wiki",
+      "date": "6 October 1579",
+      "location": "Iga, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 15018
+    },
+    {
+      "title": "Shinobi Warfare",
+      "slug": "shinobi-warfare",
+      "path": "research/cache/acwiki/text/sh/shinobi-warfare.wiki",
+      "date": "6 October 1579",
+      "location": "Iga, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 13764
+    },
+    {
+      "title": "Mind and Body",
+      "slug": "mind-and-body",
+      "path": "research/cache/acwiki/text/mi/mind-and-body.wiki",
+      "date": "November 1579",
+      "location": "Iga, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 6474
+    },
+    {
+      "title": "A True Igan",
+      "slug": "a-true-igan",
+      "path": "research/cache/acwiki/text/a-/a-true-igan.wiki",
+      "date": "November 1579 – September 1581",
+      "location": "Iga, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 6087
+    },
+    {
+      "title": "Traditions",
+      "slug": "traditions",
+      "path": "research/cache/acwiki/text/tr/traditions.wiki",
+      "date": "30 September 1581",
+      "location": "Iga, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 13890
+    }
+  ]
+}

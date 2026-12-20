@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-b",
+  "batch": 34,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "darim-ibn-la-ahad",
+      "title": "Darim Ibn-La'Ahad",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/da/darim-ibn-la-ahad.wiki",
+      "source_chars": 11524,
+      "wikipedia": null,
+      "output": "data/entities/character/darim-ibn-la-ahad.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Altaïr's son; central to his exile and final farewell"
+        }
+      ]
+    },
+    {
+      "id": "leonidas-i-of-sparta",
+      "title": "Leonidas I of Sparta",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/le/leonidas-i-of-sparta.wiki",
+      "source_chars": 11371,
+      "wikipedia": null,
+      "output": "data/entities/character/leonidas-i-of-sparta.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "supporting",
+          "note": "Opening Thermopylae king whose spear drives the Animus sync"
+        }
+      ]
+    },
+    {
+      "id": "dervis",
+      "title": "Dervis",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/de/dervis.wiki",
+      "source_chars": 11289,
+      "wikipedia": null,
+      "output": "data/entities/character/dervis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Peddler who runs the thief network and employs Basim early."
+        }
+      ]
+    }
+  ]
+}

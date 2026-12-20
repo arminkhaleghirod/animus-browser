@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 76,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-ascendance",
+      "title": "Assassin's Creed: Ascendance",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-ascendance.wiki",
+      "source_chars": 8265,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-ascendance.json",
+      "appears_in": []
+    }
+  ]
+}

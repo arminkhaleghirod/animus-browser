@@ -1,0 +1,82 @@
+{
+  "angle": "kenway-to-victorian",
+  "theories": [
+    {
+      "title": "Shay Cormac brings Norse mythology into the series",
+      "claim": "Shay Patrick Cormac's story was meant to open up Norse or Viking mythology as a new layer of the Assassin's Creed mythos.",
+      "status": "partly-confirmed",
+      "status_reason": "Valhalla (2020) made Norse myth central, and the wiki's Shay Cormac page lists Yggdrasil on his Templar outfit, but nothing ties Shay himself to Norse myth, so the Shay-specific part remains unproven.",
+      "popularity": "fringe",
+      "summary": "A fansite essay written around Rogue's release argues that Shay's outfit and a rune in trailers point to Viking themes. It links them to Yggdrasil, the Norns and Ragnarok, and expects Shay to carry a new mythology. The author also lists strong counterpoints, including that Cormac is a common Irish surname and that some links may be coincidence.",
+      "evidence_for": [
+        "Rogue: Yggdrasil medallion seen on Shay's belt in some promotional images and trailer scenes (fan essay)",
+        "Rogue: Raido rune visible on the minimap in the River Valley gameplay trailer (fan essay)",
+        "Rogue: Celtic knots and triquetra on Shay's Templar outfit (fan essay)",
+        "Valhalla: Yggdrasil appears on the silver medallions of the Order of the Ancients (cached wiki, Shay Cormac page)"
+      ],
+      "evidence_against": [
+        "Cormac is a common Irish surname, so the name is no proof of a link (fan essay's own counterpoint)",
+        "The Yggdrasil medallion does not appear in every image, and the rune may just be a collectible (fan essay)",
+        "The author now considers the Sinclair pre-Columbian voyage reference false (fan essay)"
+      ],
+      "entities": ["Shay Patrick Cormac", "Yggdrasil", "Raido rune", "Order of the Ancients", "Templars", "Henry Sinclair"],
+      "first_seen": "Access the Animus fansite essay, undated page, probably written around Rogue's 2014 pre-release period",
+      "sources": [
+        {
+          "title": "Shay Patrick Cormac: A new Mythology for Assassin's Creed?",
+          "url": "https://www.accesstheanimus.com/Shay_Patrick_Cormac_new_mythology.html",
+          "site": "fansite"
+        }
+      ]
+    },
+    {
+      "title": "Jack the Ripper is tied to the Assassins or the Templars",
+      "claim": "Jack the Ripper is not an ordinary killer but is secretly linked to one of the two orders, as many real historical figures in the series are.",
+      "status": "partly-confirmed",
+      "status_reason": "The Jack the Ripper DLC (2015) made the Ripper a former Assassin initiate of Jacob's and had Evie kill him, which confirms the Assassin side; the plot summary I read shows no Templar link.",
+      "popularity": "known",
+      "summary": "Before the Syndicate DLC arrived, press commentary argued that a figure as famous as the Ripper would almost certainly connect to one of the two orders, following the series' pattern with real people. The argument was general and gave no mechanism. The DLC then tied the killer to the Assassins, so the broad pattern argument held for one side only.",
+      "evidence_for": [
+        "Series pattern: historical figures are routinely tied to the Assassins or Templars (Digital Trends, pre-release coverage)",
+        "Jack the Ripper DLC: the Ripper is a former Assassin initiate trained by Jacob, and Evie kills him at Lambeth Asylum (cached wiki plot summary)"
+      ],
+      "evidence_against": [
+        "The DLC plot summary I read gives no Templar connection for the Ripper, so the 'or Templars' half is unsupported (cached wiki plot summary)",
+        "Digital Trends admitted it could not say which order was involved, so the claim was a guess (Digital Trends)"
+      ],
+      "entities": ["Jack the Ripper", "Jacob Frye", "Evie Frye", "Lambeth Asylum", "Assassins", "Templars", "Whitechapel"],
+      "first_seen": "Pre-release press coverage around the Jack the Ripper DLC announcement, 2015",
+      "sources": [
+        {
+          "title": "Battle Jack the Ripper in new Assassin's Creed Syndicate DLC next week",
+          "url": "https://www.digitaltrends.com/gaming/ac-syndicate-jack-the-ripper-release-date/",
+          "site": "press"
+        }
+      ]
+    },
+    {
+      "title": "Unity's time anomalies are the real spine of the story",
+      "claim": "The time anomalies in Assassin's Creed Unity are central to the plot and replace the modern-day framing of earlier games, not optional extras.",
+      "status": "open",
+      "status_reason": "The source article predates the release, and I found no release statement that settles whether the anomalies drive the plot.",
+      "popularity": "fringe",
+      "summary": "A pre-release fan article argued that the anomalies strand Arno in another era and that they form the true thread of the story. It leaned on a pre-release guide that listed three anomalies dated 1898, 1944 and 1394. It noted that the last date did not match Jacques de Molay's death in 1314 and asked whether this was a misprint or a planned mission.",
+      "evidence_for": [
+        "Pre-release guide index lists three time anomalies on the Paris bridge, dated 1898, 1944 and 1394 (fan article)",
+        "Anomalies were presented as taking the place of modern-day missions (fan article)"
+      ],
+      "evidence_against": [
+        "The 1394 date does not match de Molay's death in 1314, which the article itself flags as a possible error (fan article)"
+      ],
+      "entities": ["Arno Dorian", "Jacques de Molay", "Paris", "time anomalies", "Assassin's Creed Unity"],
+      "first_seen": "Gameranx fan article, 2014, before Unity's release",
+      "sources": [
+        {
+          "title": "Assassin's Creed Unity fan theory: time travel is part of the main story",
+          "url": "https://gameranx.com/updates/id/25093/article/assassin-s-creed-unity-fan-theory-time-travel-is-part-of-the-main-story/",
+          "site": "press"
+        }
+      ]
+    }
+  ]
+}

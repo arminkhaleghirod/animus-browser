@@ -1,0 +1,301 @@
+{
+  "id": "persecution-of-the-templars",
+  "type": "event",
+  "wiki_title": "Persecution of the Templars",
+  "name": "Persecution of the Templars",
+  "aliases": [],
+  "tagline": "Purge of the Knights Templar in France and Europe from 1307 to 1314",
+  "summary": "The Persecution of the Templars began on 13 October 1307 with an assault on the Temple in Paris and lasted until 18 March 1314. The French Assassins and King Philip IV of France took part, and the Templar Order went underground afterwards.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1307,
+    "end": 1314,
+    "label": "Late medieval France"
+  },
+  "facts": {
+    "start": {
+      "year": 1307,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1307",
+      "place": "Paris"
+    },
+    "end": {
+      "year": 1314,
+      "month": 3,
+      "day": 18,
+      "label": "18 March 1314"
+    },
+    "place": "Europe",
+    "outcome": "The Templars were nearly wiped out in Europe and rebuilt themselves in secret."
+  },
+  "sections": [
+    {
+      "heading": "The assault on the Temple",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The French Assassins carried out the purge together with King [[Philip IV of France|Philip IV]]. Through their [[Mentor]] at the royal court, [[Guillaume de Nogaret]], they manipulated the Crown into declaring the Templars heretics. Two things helped: damning testimony from the Benedictine prior [[Esquieu de Floyrac]], who had been jailed alongside a renegade Templar, and the king's heavy debts to the Order.\n\nOn 13 October 1307 Assassins led by [[Thomas de Carneillon]], a future Mentor, disguised themselves as Flemish mercenaries and stormed the [[Temple (Paris)|Temple]] in [[Paris]], the headquarters of the [[Parisian Rite of the Templar Order|Parisian Templars]]. They killed or arrested everyone inside. ||They seized the Grand Master [[Jacques de Molay]], who was also a [[Sage]]||, but not before he had told [[Jacques de Molay's advisor|his advisor]] to hide the *[[Codex Pater Intellectus]]* and a [[Sword of Eden 1|Sword of Eden]]."
+    },
+    {
+      "heading": "Underground",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed II",
+        "Assassin's Creed: Revelations – Discover Your Legacy"
+      ],
+      "body": "||@Assassin's Creed: Unity: On 18 March 1314 Molay and [[Geoffroi de Charney]] were burned at the stake||, charged with heresy and with worshipping the idol [[Father of Understanding|Baphomet]]. The purge ended there.\n\nThe purge ruined the Order's reputation. In response the Templars took up the methods of their rivals the Assassins and began working in secret; over the years they rebuilt and spread across [[Europe]]. Smaller chapters and front groups collapsed or hid as well. One was the [[Brothers of the Cross]], a monastic order in [[Germany]] during the [[Black Death]]. It searched for the [[Ankh]], a [[Piece of Eden]] rumoured to heal beyond any other, and vanished without trace in 1350.\n\nIn April 1478 the Italian Assassin [[Mario Auditore]] told his nephew [[Ezio Auditore da Firenze|Ezio]] how the Templars had officially ended. ||@Assassin's Creed II: Ezio did not yet grasp how that order lay behind the murders of his father [[Giovanni Auditore da Firenze|Giovanni]] and brothers [[Federico Auditore da Firenze|Federico]] and [[Petruccio Auditore da Firenze|Petruccio]]||."
+    },
+    {
+      "heading": "Templars in revolutionary France",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "By 1776 the Parisian Templars had recovered enough to challenge the French Assassins again. ||In 1789 the Parisian Rite, led by [[François-Thomas Germain]], a Sage who shared memories with Molay, set off the [[French Revolution]] to avenge the Order on the Crown.|| ||That revenge was complete in 1793, when [[Louis XVI of France|Louis XVI]] was guillotined in the gardens outside the [[Louvre]].||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1307,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1307",
+      "text": "Assassins disguised as Flemish mercenaries storm the Temple in Paris and capture Jacques de Molay; the Crown declares the Templars heretical.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Thomas de Carneillon",
+        "Guillaume de Nogaret",
+        "Jacques de Molay",
+        "Temple (Paris)"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1314,
+      "month": 3,
+      "day": 18,
+      "label": "18 March 1314",
+      "text": "Jacques de Molay and Geoffroi de Charney are burned at the stake for heresy and worship of Baphomet.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Jacques de Molay",
+        "Geoffroi de Charney"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1350,
+      "label": "1350",
+      "text": "The Brothers of the Cross, a monastic order in Germany that had sought the Ankh, vanishes without trace.",
+      "media": [
+        "Assassin's Creed: Revelations – Discover Your Legacy"
+      ],
+      "place": "Germany",
+      "refs": [
+        "Brothers of the Cross",
+        "Ankh"
+      ]
+    },
+    {
+      "year": 1478,
+      "month": 4,
+      "label": "April 1478",
+      "text": "Mario Auditore tells his nephew Ezio about the Templars and their official disbanding.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Mario Auditore",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1776,
+      "label": "By 1776",
+      "text": "The Parisian Templars have reformed enough to challenge the Assassins in France again.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "France",
+      "refs": [
+        "Parisian Rite of the Templar Order"
+      ]
+    },
+    {
+      "year": 1789,
+      "label": "1789",
+      "text": "The Parisian Rite under François-Thomas Germain sets off the French Revolution.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "France",
+      "refs": [
+        "François-Thomas Germain",
+        "French Revolution"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1793,
+      "label": "1793",
+      "text": "Louis XVI is guillotined in the public gardens outside the Louvre.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Louis XVI of France",
+        "Louvre"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Paris",
+      "kind": "occurred-at",
+      "label": "Temple assault"
+    },
+    {
+      "to": "Temple (Paris)",
+      "kind": "occurred-at",
+      "label": "Templar headquarters stormed"
+    },
+    {
+      "to": "First War of Scottish Independence",
+      "kind": "successor-of",
+      "label": "preceding event"
+    },
+    {
+      "to": "Hundred Years' War",
+      "kind": "predecessor-of",
+      "label": "following event"
+    },
+    {
+      "to": "Parisian Brotherhood of Assassins",
+      "kind": "participated-in",
+      "label": "carried out the assault"
+    },
+    {
+      "to": "Templars",
+      "kind": "enemy-of",
+      "label": "targets of the purge"
+    },
+    {
+      "to": "Philip IV of France",
+      "kind": "participated-in",
+      "label": "king who declared the Order heretical"
+    },
+    {
+      "to": "Guillaume de Nogaret",
+      "kind": "participated-in",
+      "label": "Assassin Mentor at court"
+    },
+    {
+      "to": "Thomas de Carneillon",
+      "kind": "participated-in",
+      "label": "led the assault on the Temple"
+    },
+    {
+      "to": "Esquieu de Floyrac",
+      "kind": "participated-in",
+      "label": "prior whose testimony damned the Order"
+    },
+    {
+      "to": "Clement V",
+      "kind": "participated-in",
+      "label": "participant"
+    },
+    {
+      "to": "Jacques de Molay",
+      "kind": "participated-in",
+      "label": "Templar Grand Master"
+    },
+    {
+      "to": "Geoffroi de Charney",
+      "kind": "participated-in",
+      "label": "Templar executed with Molay",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "major",
+      "note": "The prologue and the Tragedy of Jacques de Molay."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "Mario tells Ezio how the Templars were disbanded."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations – Discover Your Legacy",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Templars",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "After the real persecution the Church allowed the Order to be reconstituted under other names, among them the Military Order of Christ in Portugal and the Supreme Order of Christ in Italy. The Portuguese order still exists as a purely honorific one.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Persecution of the Templars",
+      "url": "https://assassinscreed.fandom.com/wiki/Persecution_of_the_Templars",
+      "site": "acwiki"
+    }
+  ]
+}

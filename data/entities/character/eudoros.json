@@ -1,0 +1,218 @@
+{
+  "id": "eudoros",
+  "type": "character",
+  "wiki_title": "Eudoros",
+  "name": "Eudoros",
+  "aliases": [
+    "The Hippo"
+  ],
+  "tagline": "Greek philosopher and Royal Scribe at the court of Ptolemy XIII in Alexandria",
+  "summary": "Eudoros was a Greek scribe and philosopher who rose to Royal Scribe in the court of the pharaoh Ptolemy XIII at Alexandria. He was also a member of the Order of the Ancients, which sought to steer the young pharaoh for its own ends. He appears in *Assassin's Creed: Origins*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -100,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -150,
+      "circa": true,
+      "label": "c. 100s BCE",
+      "place": "Greece"
+    },
+    "died": {
+      "year": -48,
+      "label": "48 BCE",
+      "place": "Alexandria"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Greek",
+    "occupations": [
+      "Royal Scribe",
+      "philosopher"
+    ],
+    "affiliations": [
+      {
+        "group": "Order of the Ancients",
+        "to": -48
+      },
+      {
+        "group": "Ptolemaic Kingdom",
+        "role": "Royal Scribe at the court of Ptolemy XIII"
+      }
+    ],
+    "historical": true,
+    "voice": "Vlasta Vrána",
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "A scribe in Alexandria",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed Origins: Official Game Guide"
+      ],
+      "body": "Eudoros was Greek by origin and trained in the Peripatetic school, becoming a recognized philosopher. In [[Alexandria]] he built a name among the city's most respected thinkers and ended up Royal Scribe to [[Ptolemy XIII]]. A skin complaint sent him to the city's bathhouse again and again for relief.\n\nHe joined the [[Order of the Ancients]] at some point before 49 BCE. The Order wanted to take hold of [[Egypt]] by steering the young pharaoh. In 49 BCE five other members traveled to [[Siwa]] carrying an [[Apple of Eden 2|Apple of Eden]], hoping to open an [[Isu]] [[Temple (Isu)|vault]] under the [[Temple of Amun]]. They failed, and Eudoros later called the whole affair a disaster."
+    },
+    {
+      "heading": "The Nile treatise",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 48 BCE Eudoros put out a scientific treatise on the [[Nile]] to raise his standing. Most of it was lifted from the intellectual [[Aristo of Alexandria]], who took him to court. The dispute dragged on for months until Eudoros used his influence to win. The [[phylakitai]] then arrested Aristo, whose punishment was public humiliation: he was paraded through the streets in a cage. He escaped and left Egypt."
+    },
+    {
+      "heading": "The letters and the bathhouse",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins",
+      "body": "Later in 48 BCE Eudoros wrote to [[Medunamun]], a fellow Order member known as the Ibis, telling him to stay alert after the deaths of [[Rudjek]], [[Actaeon]] and [[Ktesos]]. He kept the letters in his office in the [[Ptolemaic Royal Palace]]. The [[Medjay]] [[Bayek]] of Siwa found them there. Bayek was hunting the Order in revenge for the killing of his son [[Khemu]] at Siwa, and the letters confirmed Eudoros as a member.\n\nBayek followed him to the bathhouse in Alexandria. Eudoros was caught off guard but recovered, fought back and had the better of the struggle until Bayek drove his [[Hidden Blade]] into his throat, losing his ring finger to do it. Bayek named him as the Snake and as the man behind Khemu's death. Dying, Eudoros denied any role in what happened at Siwa and said the Snake would never die.\n\nBayek later learned from Queen [[Cleopatra]] that \"the Snake\" was a name for the Order itself, and that Eudoros's cryptonym had been the Hippo."
+    }
+  ],
+  "moments": [
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Five Order members travel to Siwa to open an Isu vault beneath the Temple of Amun with an Apple of Eden; the attempt fails.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Order of the Ancients",
+        "Temple of Amun"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Publishes a treatise on the Nile that he plagiarized from Aristo of Alexandria; Aristo sues, Eudoros wins the case by influence, and Aristo is arrested and driven out of Egypt.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Aristo of Alexandria",
+        "Nile"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Writes to Medunamun, urging vigilance after the deaths of Rudjek, Actaeon and Ktesos.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Ptolemaic Royal Palace",
+      "refs": [
+        "Medunamun",
+        "Rudjek",
+        "Actaeon",
+        "Ktesos"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Killed by Bayek with a Hidden Blade in the bathhouse at Alexandria.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "Order of the Ancients"
+    },
+    {
+      "to": "Ptolemy XIII",
+      "kind": "served",
+      "label": "pharaoh",
+      "note": "Royal Scribe at his court, and a member of the Order seeking to manipulate him."
+    },
+    {
+      "to": "Medunamun",
+      "kind": "ally-of",
+      "label": "fellow Order member, the Ibis",
+      "note": "Eudoros wrote to him warning of the Order's recent losses."
+    },
+    {
+      "to": "Aristo of Alexandria",
+      "kind": "enemy-of",
+      "label": "plagiarism victim",
+      "note": "Eudoros passed off Aristo's work as his own and had him arrested when Aristo sued."
+    },
+    {
+      "to": "Bayek",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Alexandria",
+      "kind": "lived-in",
+      "label": "home city"
+    },
+    {
+      "to": "Alexandria",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Greece",
+      "kind": "born-in",
+      "label": "birthplace",
+      "certainty": "disputed",
+      "note": "The official game guide gives Greece; the historical Eudoros was born in Alexandria."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "antagonist",
+      "note": "Royal Scribe and an early target of Bayek's hunt."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "The name Eudoros comes from the Greek words eu, 'well', and doron, 'gift'."
+    },
+    {
+      "kind": "history",
+      "text": "The official game guide places his birth in Greece. The historical Eudoros was born in Alexandria."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "Looting his body yields an opium pipe and hippopotamus meat, an early sign of his cryptonym.",
+      "certainty": "canon",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eudoros",
+      "url": "https://assassinscreed.fandom.com/wiki/Eudoros",
+      "site": "acwiki"
+    }
+  ]
+}

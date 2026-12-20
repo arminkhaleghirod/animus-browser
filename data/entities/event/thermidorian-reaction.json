@@ -1,0 +1,250 @@
+{
+  "id": "thermidorian-reaction",
+  "type": "event",
+  "wiki_title": "Thermidorian Reaction",
+  "name": "Thermidorian Reaction",
+  "aliases": [],
+  "tagline": "Coup d'état in Paris on 27 July 1794 against the Jacobin leaders of the French Revolution",
+  "summary": "The Thermidorian Reaction was a coup against the Jacobin Club leaders who dominated the Committee of Public Safety and ran the Reign of Terror. In *Assassin's Creed: Unity* it is the moment when the Assassin Arno Dorian and the Templar Élise de la Serre reach the man behind the Terror.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1794,
+    "end": 1794,
+    "label": "French Revolution"
+  },
+  "facts": {
+    "start": {
+      "year": 1794,
+      "month": 7,
+      "day": 27,
+      "label": "27 July 1794",
+      "place": "Paris"
+    },
+    "end": {
+      "year": 1794,
+      "month": 7,
+      "day": 27,
+      "label": "27 July 1794",
+      "place": "Paris"
+    },
+    "place": "Paris",
+    "outcome": "||The Jacobin leaders were executed and the Reign of Terror ended.||",
+    "part_of": "French Revolution"
+  },
+  "sections": [
+    {
+      "heading": "The Terror and its second purpose",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The French Republic was at war with its European neighbours after the [[Execution of Louis XVI|execution]] of [[Louis XVI of France]], and a counter-revolutionary plot was feared at home. [[Maximilien de Robespierre]], head of the [[Jacobins]] and of the [[Committee of Public Safety]], answered with the [[Reign of Terror]], aimed at the Revolution's perceived enemies. ||The Terror also served the Great Work of [[François-Thomas Germain]], Sage and Grand Master of the [[Parisian Rite of the Templar Order|French Templars]], whose aim was to remake humanity through a fear of unchecked liberty.||\n\nThe Templar [[Élise de la Serre]] and her lover [[Arno Dorian]], a former [[Parisian Brotherhood of Assassins|French Assassin]], joined forces to stop Germain, ||the man responsible for the murder of Élise's father [[François de la Serre]]||. To reach him they meant to discredit Robespierre and then interrogate him. At the [[Festival of the Supreme Being]] Élise dosed Robespierre with ergot to make him seem insane. Arno obtained a list of [[National Convention]] deputies in Robespierre's hand and forwarded it to several of them, who took it for a list of men he planned to execute."
+    },
+    {
+      "heading": "The arrest at the Hôtel de Ville",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "On 10 June 1794 Robespierre intensified the Terror and called for a purge of government members who had carried out massacres around France. [[Jean-Lambert Tallien]] led a group of deputies against him, and on 27 July the Convention voted to arrest Robespierre and his followers. He was under arrest for treason when troops of the [[Paris Commune (1789–1795)|Paris Commune]] freed him and brought him to the [[Hôtel de Ville]], where he hid. He was then declared an outlaw, and [[National Guard (France)|National Guard]] troops under [[Paul François Jean Nicolas, vicomte de Barras|Paul Barras]] were sent after him.\n\nArno and Élise wanted Germain's whereabouts, so they slipped into the Hôtel de Ville to question Robespierre. When he refused to talk, Élise shot him in the jaw, and he wrote down where his master could be found: the [[Temple (Paris)|Temple]]. As the pair left, Barras's men defeated the Jacobins. ||They recaptured Robespierre together with his closest allies, [[Louis Antoine de Saint-Just]], Georges Couthon, [[François Hanriot]] and Augustin Robespierre, and all of them were executed the next day, which ended the Reign of Terror.||"
+    },
+    {
+      "heading": "The Temple and the last Jacobins",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "On the day of the executions Arno and Élise confronted Germain inside the Temple. He held a [[Sword of Eden 1|Sword of Eden]]. ||The sword was damaged during the fight and released an energy blast that killed Élise and mortally wounded Germain. Arno finished him off. In his last moments Germain explained his actions and claimed that someone else would take control of the society he had made. Arno left the Temple carrying Élise's body and the depowered sword.||\n\nOn the night of 28 to 29 July [[Théroigne de Méricourt]] led an attack on the Jacobin convent, where the last of Germain's faction had taken refuge. The Assassins helped her, and ||the Jacobin leaders were killed before they could escape, which ended their control over France||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1794,
+      "month": 6,
+      "day": 10,
+      "label": "10 June 1794",
+      "text": "Robespierre intensifies the Reign of Terror and calls for a purge of government members who carried out massacres around France.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Maximilien de Robespierre",
+        "Reign of Terror"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 7,
+      "day": 27,
+      "label": "27 July 1794",
+      "text": "The National Convention votes to arrest Robespierre and his followers, after a group of deputies led by Jean-Lambert Tallien moves against him. Troops of the Paris Commune free him and take him to the Hôtel de Ville.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Hôtel de Ville",
+      "refs": [
+        "National Convention",
+        "Jean-Lambert Tallien",
+        "Paris Commune (1789–1795)"
+      ]
+    },
+    {
+      "year": 1794,
+      "month": 7,
+      "day": 27,
+      "label": "27 July 1794",
+      "text": "Arno Dorian and Élise de la Serre interrogate Robespierre at the Hôtel de Ville, and he writes down the location of the Temple. ||Barras's National Guard overpowers the Jacobins and recaptures Robespierre with Saint-Just, Couthon, Hanriot and Augustin Robespierre.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Hôtel de Ville",
+      "refs": [
+        "Arno Dorian",
+        "Élise de la Serre",
+        "Paul François Jean Nicolas, vicomte de Barras"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1794,
+      "month": 7,
+      "day": 28,
+      "label": "28 July 1794",
+      "text": "||Robespierre and his allies are executed, ending the Reign of Terror. The same day Arno and Élise confront Germain in the Temple, where the Sword of Eden's blast kills Élise and mortally wounds Germain, and Arno finishes him.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Temple (Paris)",
+      "refs": [
+        "François-Thomas Germain",
+        "Sword of Eden 1"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1794,
+      "month": 7,
+      "day": 28,
+      "label": "Night of 28 to 29 July 1794",
+      "text": "||Théroigne de Méricourt leads an attack on the Jacobin convent, and with the Assassins' help the Jacobin leaders are killed before they can escape.||",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Théroigne de Méricourt"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Reign of Terror",
+      "kind": "successor-of",
+      "label": "previous event"
+    },
+    {
+      "to": "13 Vendémiaire",
+      "kind": "predecessor-of",
+      "label": "next event"
+    },
+    {
+      "to": "French Revolution",
+      "kind": "part-of",
+      "label": "revolution"
+    },
+    {
+      "to": "Paris",
+      "kind": "occurred-at",
+      "label": "city of the coup"
+    },
+    {
+      "to": "Hôtel de Ville",
+      "kind": "occurred-at",
+      "label": "where Robespierre hid"
+    },
+    {
+      "to": "Temple (Paris)",
+      "kind": "occurred-at",
+      "label": "Germain's seat"
+    },
+    {
+      "to": "Paul François Jean Nicolas, vicomte de Barras",
+      "kind": "commanded-by",
+      "label": "commander of the National Guard sent after Robespierre"
+    },
+    {
+      "to": "Jean-Lambert Tallien",
+      "kind": "commanded-by",
+      "label": "leader of the deputies against Robespierre"
+    },
+    {
+      "to": "Maximilien de Robespierre",
+      "kind": "enemy-of",
+      "label": "Jacobin leader overthrown",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Louis Antoine de Saint-Just",
+      "kind": "enemy-of",
+      "label": "Jacobin ally of Robespierre",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "François Hanriot",
+      "kind": "enemy-of",
+      "label": "Jacobin ally of Robespierre",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "participated-in",
+      "label": "Assassin who interrogated Robespierre"
+    },
+    {
+      "to": "Élise de la Serre",
+      "kind": "participated-in",
+      "label": "Templar who interrogated Robespierre"
+    },
+    {
+      "to": "François-Thomas Germain",
+      "kind": "participated-in",
+      "label": "Grand Master of the French Templars"
+    },
+    {
+      "to": "Théroigne de Méricourt",
+      "kind": "participated-in",
+      "label": "leader of the attack on the Jacobin convent"
+    },
+    {
+      "to": "Jacobins",
+      "kind": "participated-in",
+      "label": "faction overthrown"
+    },
+    {
+      "to": "National Convention",
+      "kind": "participated-in",
+      "label": "body that voted for the arrest"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "major",
+      "note": "Robespierre's arrest, the Temple confrontation and the attack on the Jacobin convent."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Thermidorian Reaction",
+      "url": "https://assassinscreed.fandom.com/wiki/Thermidorian_Reaction",
+      "site": "acwiki"
+    }
+  ]
+}

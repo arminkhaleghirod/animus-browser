@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 54,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-valhalla-sword-of-the-white-horse",
+      "title": "Assassin's Creed: Valhalla – Sword of the White Horse",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-valhalla-sword-of-the-white-horse.wiki",
+      "source_chars": 61975,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-valhalla-sword-of-the-white-horse.json",
+      "appears_in": []
+    }
+  ]
+}

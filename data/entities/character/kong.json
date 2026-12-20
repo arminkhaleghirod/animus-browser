@@ -1,0 +1,149 @@
+{
+  "id": "kong",
+  "type": "character",
+  "wiki_title": "Kong",
+  "name": "Kong",
+  "aliases": [],
+  "tagline": "Chinese tea merchant and smuggler in Baghdad, childhood friend of Basim",
+  "summary": "Kong was a merchant and smuggler from Dali who ran a tea shop in the Karkh district of Baghdad in the 9th century. He befriended the young street thief Basim Ibn Ishaq and helped him again in the 860s. He appears in *Assassin's Creed Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "gender": "male",
+    "species": "human",
+    "nationality": "Chinese",
+    "occupations": [
+      "merchant",
+      "smuggler",
+      "tea shop owner"
+    ],
+    "affiliations": [
+      {
+        "group": "Da'irat Al-mal"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "The tea merchant of Karkh",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Kong was born in Dali and moved to [[Baghdad]] young, settling in the [[Karkh]] district. There he befriended a street thief, [[Basim Ibn Ishaq]], whom he called \"little finch\". Basim liked the tea Kong brewed from leaves imported from Dali. After Basim left for [[Anbar]] as a teenager, Kong opened his own tea shop and grew into an influential, wealthy merchant, enough so to gain entry to the [[Da'irat Al-mal]], the annual grand auction held at the [[The Bazaar|Bazaar]]."
+    },
+    {
+      "heading": "Reunion with Basim",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In the 860s the [[Abbasid Caliphate|Abbasid]] authorities confiscated a shipment of Kong's tea. He blamed a rival, the [[Greece|Greek]] merchant [[Luca]], and confronted him at his stall until Basim, newly back in Baghdad and now one of the [[Assassins|Hidden Ones]], broke up the fight. Kong first pretended not to know him, then caught up with him away from Luca. He asked Basim to fetch his crates from a nearby storehouse, and Basim did.\n\nBasim needed to enter the Da'irat Al-mal without saying why. Kong offered to help in return for another favour: recovering more of his goods from a [[Confiscation Warehouse|warehouse]] belonging to the harbormaster [[Javed]]. ||There Basim found that Javed belonged to the [[Order of the Ancients]], which was seizing foreign merchandise in search of an ancient Chinese hairpin, and he killed him.|| Basim brought back a note that let Kong claim his wares, and Kong gave him an invitation to the auction. He would not say how he got it, only that his first plan had been to smuggle Basim in inside a crate."
+    },
+    {
+      "heading": "The auction",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "At the Da'irat Al-mal Kong met Basim again. ||Basim was there to kill another Order member, the Treasurer, [[Ning]].|| Kong offered what he knew about the target if Basim retrieved a ceramic saucer he said Luca had stolen. Once Basim delivered it, Kong let slip that it had never been his. Basim let him keep it, and Kong added it to his collection. He then passed on what he had overheard from two women who had made a robe with eastern embroidery for the Treasurer, from which Basim concluded that she was a foreigner from the East."
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Luca is blamed for reporting Kong's tea shipment; Basim, newly returned to Baghdad, breaks up their fight.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Luca",
+        "Basim Ibn Ishaq"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Kong gives Basim an invitation to the Da'irat Al-mal after Basim recovers his confiscated wares.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Javed",
+        "Da'irat Al-mal"
+      ]
+    },
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "At the Da'irat Al-mal Kong trades information about the Treasurer for a saucer taken from Luca's stall.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "The Bazaar",
+      "refs": [
+        "Ning"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "friend-of",
+      "label": "childhood friend",
+      "note": "Called him \"little finch\" and later helped him reach the Da'irat Al-mal."
+    },
+    {
+      "to": "Luca",
+      "kind": "rival-of",
+      "label": "rival merchant",
+      "note": "Kong blames Luca for reporting his crates and claims Luca stole a saucer from him."
+    },
+    {
+      "to": "Da'irat Al-mal",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Baghdad",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Karkh",
+      "kind": "lived-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "supporting",
+      "note": "Basim's friend who helps him in Karkh."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Kong says his tea comes from Dali, in China, and speaks modern Mandarin, which marks his Chinese background."
+    },
+    {
+      "kind": "history",
+      "text": "Calling Dali a place in China is anachronistic for the 9th century. The city was then the capital of the Dali State, a country of the Bai and Yi peoples independent of Tang China, who called it Nanzhao, and the city itself was called Yon-zon-mix. A different city called Dali existed in Nanzhao."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kong",
+      "url": "https://assassinscreed.fandom.com/wiki/Kong",
+      "site": "acwiki"
+    }
+  ]
+}

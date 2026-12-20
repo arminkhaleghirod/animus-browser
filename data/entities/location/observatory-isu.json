@@ -1,0 +1,255 @@
+{
+  "id": "observatory-isu",
+  "type": "location",
+  "wiki_title": "Observatory (Isu)",
+  "name": "Observatory",
+  "aliases": [
+    "Captain Kenway's Folly"
+  ],
+  "tagline": "Isu surveillance site in the Jamaican jungle that displays what anyone with a vial of blood sees",
+  "summary": "The Observatory is an Isu facility hidden in the jungle of Long Bay, Jamaica, built so that the Isu could watch any person whose blood they held. It is the site that Edward Kenway, Bartholomew Roberts and the Caribbean Templars all pursue in *Assassin's Creed IV: Black Flag*. Templars were still searching for it in 1578 and again in 2014.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -80000,
+    "end": 2014,
+    "label": "Isu site in Jamaica"
+  },
+  "facts": {
+    "kind": "temple",
+    "parent": "Long Bay",
+    "real_world": false,
+    "status": "Sealed by the Assassins in 1722; its entrance was dug out by Abstergo in 2014"
+  },
+  "sections": [
+    {
+      "heading": "How the Observatory works",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "The Observatory is an [[Isu]] site in the jungle of [[Long Bay]], [[Jamaica]], built more than eighty thousand years ago and overseen by the Isu scientist [[Aita]] to keep watch on humanity. A vial holding a drop of a person's blood goes into a [[Crystal Skulls|Crystal Skull]] set in an armillary sphere, and the room shows what that person sees and hears. A hallway holds vials of blood from many different Isu.\n\nBlood from the dead does not work. The main door opens to a vial of Sage blood, though [[Thomas Kavanagh, Jr.]] opened it by pressing a finger into the facade."
+    },
+    {
+      "heading": "Defences, Sages and Guardians",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Taking the skull out of the sphere starts a lethal security system of energy barriers and shifting platforms. Putting it back is the only apparent cure, and in most cases only a [[Sage]] can end it. Sages inherit Aita's genetic memories, so they can use the site.\n\nAn unnamed Sage of the late fifteenth century made the [[Taíno]] the [[Guardians of the Observatory|Guardians]]. Another Sage, Thom Kavanagh, came in the late seventeenth century and ||spent his last years in Jamaica, buried by the Guardians in an unmarked grave||."
+    },
+    {
+      "heading": "The Black Cross search",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "The [[Templars]] began looking for the Observatory in 1554 and gave the task to the [[Black Cross]] Sir Eamon Hathaway. On 13 November 1578 he and his partner Nirmala infiltrated a Beijing synod called by [[Shao Jun]] and learned of an Isu temple in [[Japan]], which they took for the Observatory. There they met [[Fujibayashi Naoe]] and [[Yasuke]] of the [[Japanese Brotherhood of Assassins]]. Eamon decided the real site lay beneath a treasure vault, then saw it was a [[Seismic Temple]]. ||@Assassin's Creed: Shadows: Naoe and Yasuke killed both Black Cross soon afterward||."
+    },
+    {
+      "heading": "Edward Kenway, Roberts and Torres",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "In 1719 the pirate [[Edward Kenway]] came to the Observatory with [[Bartholomew Roberts]]. ||Roberts, a Sage, betrayed him and sealed him inside. Edward escaped by a secondary exit near a waterfall, but Roberts captured him and sold him to the British for the bounty.|| Roberts took the skull, which locked the complex down.\n\nIn 1722 Edward returned in pursuit of [[Laureano de Torres y Ayala]], Grand Master of the [[West Indies Rite of the Templar Order|Caribbean Templars]]. ||Edward climbed across the chamber and assassinated Torres.|| [[Ah Tabai]], [[Adéwalé]] and [[Anne Bonny]] then arrived, and Ah Tabai returned the skull. The four agreed to seal the site until another Sage appeared. The vials had already been removed, and the Assassins resolved to find them."
+    },
+    {
+      "heading": "Abstergo's interest",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "In 2013 an [[Abstergo Entertainment]] employee noted that the missing vials would give Abstergo Isu genetic material to decode. In 2014 [[Juhani Otso Berg]] told [[Violet da Costa]] he would excavate. He oversaw the dig that May and concluded that the site had been buried deliberately 200 to 230 years earlier, presumably by the Assassins."
+    }
+  ],
+  "moments": [
+    {
+      "year": -80000,
+      "circa": true,
+      "label": "More than 80,000 years ago",
+      "text": "The Isu build the Observatory in the jungle of what will become Jamaica, under the direction of Aita.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Long Bay",
+      "refs": [
+        "Aita"
+      ]
+    },
+    {
+      "year": 1490,
+      "circa": true,
+      "label": "Late 15th century",
+      "text": "An unidentified Sage visits, befriends the Taíno and appoints them guardians of the site.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Taíno"
+      ]
+    },
+    {
+      "year": 1690,
+      "circa": true,
+      "label": "Late 17th century",
+      "text": "The Sage Thom Kavanagh arrives at the Observatory.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Thomas Kavanagh, Jr."
+      ]
+    },
+    {
+      "year": 1554,
+      "label": "1554",
+      "text": "The Templar Order begins searching for the Observatory and assigns the Black Cross Eamon Hathaway to find it.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Black Cross"
+      ]
+    },
+    {
+      "year": 1578,
+      "month": 11,
+      "day": 13,
+      "label": "13 November 1578",
+      "text": "Eamon Hathaway and Nirmala infiltrate the Beijing synod called by Shao Jun and obtain proof of an Isu temple in Japan, which they believe is the Observatory.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Shao Jun"
+      ]
+    },
+    {
+      "year": 1578,
+      "label": "1578",
+      "text": "Eamon and Nirmala clash with Naoe and Yasuke in Japan, and Eamon decides the site is a Seismic Temple. ||@Assassin's Creed: Shadows: Both Black Cross are killed by Naoe and Yasuke.||",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Fujibayashi Naoe",
+        "Yasuke",
+        "Seismic Temple"
+      ]
+    },
+    {
+      "year": 1719,
+      "label": "1719",
+      "text": "Edward Kenway and Bartholomew Roberts reach the Observatory. ||Roberts betrays Edward and seals him inside, and later takes the Crystal Skull, which locks the complex down.||",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Long Bay",
+      "refs": [
+        "Edward Kenway",
+        "Bartholomew Roberts"
+      ]
+    },
+    {
+      "year": 1722,
+      "label": "1722",
+      "text": "Edward returns in pursuit of Laureano de Torres y Ayala. ||Edward kills Torres.|| Ah Tabai restores the skull and the four present agree to seal the site.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "Laureano de Torres y Ayala",
+        "Ah Tabai",
+        "Adéwalé",
+        "Anne Bonny"
+      ]
+    },
+    {
+      "year": 2013,
+      "label": "2013",
+      "text": "An Abstergo Entertainment employee notes that the vials' location would give Abstergo Isu genetic material to decode.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Abstergo Entertainment"
+      ]
+    },
+    {
+      "year": 2014,
+      "month": 5,
+      "day": 25,
+      "label": "25 to 30 May 2014",
+      "text": "Juhani Otso Berg oversees the excavation of the Observatory's entrance and concludes the site was deliberately buried 200 to 230 years earlier.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Juhani Otso Berg"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Long Bay",
+      "kind": "located-in",
+      "label": "bay"
+    },
+    {
+      "to": "Jamaica",
+      "kind": "located-in",
+      "label": "island"
+    },
+    {
+      "to": "Aita",
+      "kind": "created-by",
+      "label": "Isu overseer",
+      "note": "Aita oversaw its construction and operation."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "setting",
+      "note": "Edward visits in 1719 and 1722; the Assassins seal the site afterward"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "Berg tells da Costa he will excavate the site"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned",
+      "note": "Berg's report on the May 2014 excavation"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned",
+      "note": "Story Drops tell of the Black Cross search"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Observatory (Isu)",
+      "url": "https://assassinscreed.fandom.com/wiki/Observatory_(Isu)",
+      "site": "acwiki"
+    }
+  ]
+}

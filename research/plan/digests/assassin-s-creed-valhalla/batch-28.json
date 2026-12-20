@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 28,
+  "of": 93,
+  "group": "chain 2 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/28.md",
+  "pages": [
+    {
+      "title": "The Missing Queen",
+      "slug": "the-missing-queen",
+      "path": "research/cache/acwiki/text/th/the-missing-queen.wiki",
+      "date": "886",
+      "location": "Evresin, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 8311
+    },
+    {
+      "title": "Sister of Sorrow",
+      "slug": "sister-of-sorrow",
+      "path": "research/cache/acwiki/text/si/sister-of-sorrow.wiki",
+      "date": "886",
+      "location": "Evresin, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 22943
+    },
+    {
+      "title": "The Queen's Gambit",
+      "slug": "the-queen-s-gambit",
+      "path": "research/cache/acwiki/text/th/the-queen-s-gambit.wiki",
+      "date": "886",
+      "location": "Evresin, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 12194
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "wiki_title": "Danelaw",
+  "name": "Danelaw",
+  "aliases": [
+    "Daneland"
+  ],
+  "tagline": "The part of England under Viking control",
+  "summary": "The Danelaw, also called Daneland, was the part of England controlled by the Vikings. The name marks the area where the laws of the Danes held.",
+  "era": {
+    "start": 800,
+    "end": 899,
+    "label": "Viking expansion"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "England",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Viking England",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed Valhalla: Geirmund's Saga"
+      ],
+      "body": "The Danelaw was the part of [[England]] ruled by the [[Vikings]], and its name refers to the Danes' laws being the ones in force there. It grew out of the first invasion by the [[Great Heathen Army]] during the 9th-century [[Viking expansion]]. *Geirmund's Saga* calls it Daneland."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "England",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed Valhalla: Geirmund's Saga",
+      "role": "setting"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "setting"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Danelaw",
+      "url": "https://assassinscreed.fandom.com/wiki/Danelaw",
+      "site": "acwiki"
+    },
+    {
+      "title": "Danelaw",
+      "url": "https://en.wikipedia.org/wiki/Danelaw",
+      "site": "wikipedia"
+    }
+  ],
+  "id": "danelaw",
+  "type": "location",
+  "canon": "canon",
+  "tier": "B"
+}

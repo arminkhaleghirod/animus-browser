@@ -1,0 +1,159 @@
+{
+  "id": "giza",
+  "type": "location",
+  "wiki_title": "Giza",
+  "name": "Giza",
+  "aliases": [],
+  "tagline": "Desert plateau on the western bank of the Nile, site of the Great Pyramids",
+  "summary": "Giza is a desert region in central Egypt on the western bank of the Nile, home to the Great Pyramids and the Great Sphinx. In ancient times it was the necropolis of Memphis. In the 1st century BCE an Isu vault under the Great Pyramid drew people with ambitions of their own to the plateau.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -425,
+    "end": -46,
+    "label": "Ptolemaic Egypt and earlier"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Egypt",
+    "real_world": true,
+    "coordinates": {
+      "lat": 29.9766,
+      "lon": 31.1312
+    }
+  },
+  "sections": [
+    {
+      "heading": "The plateau and its tombs",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Giza is a desert region around the modern city of the same name, in central [[Egypt]] on the western bank of the [[Nile]]. It holds the [[Great Pyramid of Giza|Great Pyramids]], the [[Great Sphinx of Giza|Great Sphinx]] and several other monuments. In ancient times it was the necropolis of the nearby city of [[Memphis]], the capital of Egypt in the Old Kingdom.\n\nThe tombs on the plateau include the [[Pyramid of Menkaure]], the [[Pyramid of Khafre]], the Great Pyramid and the [[Adorer of Thoth Tomb]]. Its other sites include a military camp, [[Camp Kataskinono]], and several hideouts, among them the [[Khufu Temple Hideout]] and the [[Per-Wsir Hideout]]."
+    },
+    {
+      "heading": "A refuge in the 420s BCE",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Legacy of the First Blade: Bloodline"
+      ],
+      "body": "In the 420s BCE [[Darius]] and his grandson [[Elpidios]] moved to the region. They were fleeing the dangers that came with being near Elpidios's mother, [[Kassandra]]. This episode is seen only as a vision."
+    },
+    {
+      "heading": "Khaliset and the vault",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In the 1st century BCE [[Khaliset]], a member of the [[Order of the Ancients]], often travelled the region looking for rare [[silica|minerals]] for her Order. She also sought, in secret, a means to revive her dead daughter, [[Eshe]]. After she found an [[Isu]] [[Khesesh Em Sesh Em Eeneb|vault]] beneath the Great Pyramid she went rogue.\n\nIn 48 BCE the [[Medjay]] [[Bayek]] of [[Siwa]] came to Giza to find and eliminate her. A merchant named [[Mered]], the local contact of [[Apollodorus]], helped him, and ||Bayek tracked Khaliset to the Great Pyramid and killed her||."
+    },
+    {
+      "heading": "The Ibis Reborn",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "In 46 BCE [[Menkhtu]], a former follower of [[Medunamun]], put on the mask of his former master and called himself \"The Ibis Reborn\". He founded a [[Sect of the Ibis Reborn|sect]], and its cultists tried to break into the vault under the Great Pyramid. They hoped to unravel the secrets of its [[Vault pedestal|pedestal]] and win the knowledge and power to conquer Egypt.\n\n||@Assassin's Creed: Rebellion: By then the Order of the Ancients had been destroyed in Egypt and the [[Assassins|Hidden Ones]] established. Their [[Mentor]], Bayek, pursued Menkhtu and killed him and his followers, which ended the sect||."
+    }
+  ],
+  "moments": [
+    {
+      "year": -425,
+      "circa": true,
+      "label": "420s BCE",
+      "text": "Darius and his grandson Elpidios move to the Giza region to escape the danger that follows Elpidios's mother Kassandra.",
+      "media": [
+        "Legacy of the First Blade: Bloodline"
+      ],
+      "refs": [
+        "Darius",
+        "Elpidios",
+        "Kassandra"
+      ]
+    },
+    {
+      "year": -50,
+      "circa": true,
+      "label": "1st century BCE",
+      "text": "Khaliset of the Order of the Ancients searches the region for rare minerals and, in secret, for a way to revive her daughter Eshe. She goes rogue after finding an Isu vault under the Great Pyramid.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Khaliset",
+        "Eshe",
+        "Order of the Ancients"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek of Siwa arrives in Giza to find Khaliset. With help from the merchant Mered, he tracks her to the Great Pyramid and kills her.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Mered",
+        "Khaliset"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -46,
+      "label": "46 BCE",
+      "text": "Menkhtu proclaims himself \"The Ibis Reborn\" and founds a sect that tries to enter the vault under the Great Pyramid. The Hidden Ones under Bayek eliminate him and his followers.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "refs": [
+        "Menkhtu",
+        "Bayek",
+        "Sect of the Ibis Reborn"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rebellion"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Egypt",
+      "kind": "located-in",
+      "label": "country"
+    },
+    {
+      "to": "Nile",
+      "kind": "located-in",
+      "label": "river",
+      "note": "The region lies on the western bank."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "main-setting",
+      "note": "Bayek tracks Khaliset to the Great Pyramid, where an Isu vault lies beneath it."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "setting",
+      "note": "Menkhtu's sect, in the Mask of the Ibis content, tries to break into the vault under the Great Pyramid."
+    },
+    {
+      "media": "Legacy of the First Blade: Bloodline",
+      "role": "setting",
+      "note": "Darius and Elpidios settle in the region; seen in a vision only."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The name Giza for this region in *Assassin's Creed: Origins* is anachronistic: the city of Giza was not founded until the 7th century CE.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Giza",
+      "url": "https://assassinscreed.fandom.com/wiki/Giza",
+      "site": "acwiki"
+    }
+  ]
+}

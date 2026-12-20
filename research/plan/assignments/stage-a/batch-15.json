@@ -1,0 +1,25 @@
+{
+  "assignment": "stage-a",
+  "batch": 15,
+  "of": 46,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "shay-cormac",
+      "title": "Shay Cormac",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/sh/shay-cormac.wiki",
+      "source_chars": 74767,
+      "wikipedia": null,
+      "output": "data/entities/character/shay-cormac.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "protagonist",
+          "note": "Assassin-turned-Templar lead whose switch drives the whole story."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 77,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "jerusalem",
+      "title": "Jerusalem",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/je/jerusalem.wiki",
+      "source_chars": 15735,
+      "wikipedia": null,
+      "output": "data/entities/location/jerusalem.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Holy city and one of the three Hunt for the Nine cities"
+        }
+      ]
+    },
+    {
+      "id": "baghdad",
+      "title": "Baghdad",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ba/baghdad.wiki",
+      "source_chars": 14691,
+      "wikipedia": null,
+      "output": "data/entities/location/baghdad.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Caliphate capital and the game's entire main setting."
+        }
+      ]
+    },
+    {
+      "id": "boston",
+      "title": "Boston",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/bo/boston.wiki",
+      "source_chars": 14459,
+      "wikipedia": null,
+      "output": "data/entities/location/boston.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Main city: Haytham's base and the Boston Massacre"
+        }
+      ]
+    },
+    {
+      "id": "levant",
+      "title": "Levant",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/le/levant.wiki",
+      "source_chars": 14295,
+      "wikipedia": null,
+      "output": "data/entities/location/levant.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "The Holy Land region the whole story is set in"
+        }
+      ]
+    }
+  ]
+}

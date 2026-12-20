@@ -1,0 +1,322 @@
+{
+  "id": "american-revolutionary-war",
+  "type": "event",
+  "wiki_title": "American Revolutionary War",
+  "name": "American Revolutionary War",
+  "aliases": [
+    "American War for Independence"
+  ],
+  "tagline": "The war that won independence for Britain's Thirteen Colonies, fought from 1775 to 1783",
+  "summary": "The American Revolutionary War began as a conflict between Britain and its colonies in North America and grew into a global war that drew in several European powers. It ended with the recognition of the United States as an independent nation. It is the setting of most of *Assassin's Creed III*, and both Assassins and Templars worked in its shadow.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1775,
+    "end": 1783,
+    "label": "American War for Independence"
+  },
+  "facts": {
+    "start": {
+      "year": 1775,
+      "month": 4,
+      "day": 19,
+      "label": "19 April 1775",
+      "place": "Lexington and Concord"
+    },
+    "end": {
+      "year": 1783,
+      "month": 9,
+      "day": 3,
+      "label": "3 September 1783"
+    },
+    "place": "North America",
+    "outcome": "Britain and the other powers recognized American independence, and Britain ceded Senegal to France and Menorca and Florida to Spain.",
+    "part_of": "American Revolution"
+  },
+  "sections": [
+    {
+      "heading": "Causes",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "After the [[Seven Years' War]] Parliament needed money to pay the war's debt and taxed the colonies. The colonists, who had no seats in Parliament, held the taxes unconstitutional. Parliament answered that it spoke for every subject of the Crown and gave the colonists \"virtual representation\", which the colonists dismissed as taxation without representation. The [[Loyalists]] backed the Crown and the [[Patriots]] opposed it, and groups such as the [[Sons of Liberty]] took direct action.\n\nThe political [[American Revolution|revolution]] behind the war grew out of the Stamp Act of 1765, and the tax on tea led to the [[Boston Tea Party]] in 1773. Parliament punished Massachusetts with the Intolerable Acts, dissolved its civilian government and placed the colony under General [[Thomas Gage]] in [[Boston]]. In 1774 the Patriots formed their own [[Continental Congress]] in [[Philadelphia, United States|Philadelphia]]."
+    },
+    {
+      "heading": "The hidden war",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "Two secret orders worked on events: the Colonial Rite of the [[Templars]] and the Colonial Brotherhood of the [[Assassins]]. ||@Assassin's Creed III: The Templar Grand Master [[Haytham Kenway]] wanted the colonies independent of the Crown so that his order could control a new country, and his Templars organized the [[Boston Massacre]] to show the Crown's violence to the colonists.||\n\n||@Assassin's Creed III: The Brotherhood had been nearly destroyed in the [[Great Purge (1757-1763)|Great Purge]] during the Seven Years' War. It was reborn through Haytham's son [[Ratonhnhaké:ton]], called Connor, whom the Mentor [[Achilles Davenport]] trained. Connor recruited new apprentices and helped the Patriots spread the Revolution. During the war the Assassins reorganized and destroyed the Templar presence in the region.||"
+    },
+    {
+      "heading": "The fighting, 1775 to 1783",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "In April 1775 Gage learned that the militia of [[Concord]], the minutemen, were gathering arms and ammunition. His troops marched out of Boston to seize them, and the [[Battles of Lexington and Concord|fighting at Lexington and Concord]] drove the British back to the city. New England militia then besieged Boston. On 17 June 1775 the British tried to break out and were turned back at the [[Battle of Bunker Hill]], after heavy losses.\n\nIn the same month the [[Continental Army]] launched a poorly planned invasion of Canada. The British stopped it by May 1776 and had driven it out of Canada by October. On 4 July 1776 the Continental Congress voted for and signed the Declaration of Independence. Fifty-six men signed, declaring the colonies a free and independent nation.\n\nThe British increased their effort. Under General [[Charles Cornwallis]] they won a string of victories through the late 1770s, and by 1780 they held most of the southern East Coast after the heavy defeat of Continental forces at Camden. French aid and the widening of the war across the Pacific and Atlantic turned events. In 1781 the [[French Navy]] beat the British fleet sent to relieve Cornwallis at the [[Battle of the Chesapeake]], which ruined his plan to trap [[George Washington]] at [[Yorktown]]. Cornwallis surrendered there to a large Franco-American force, though sporadic fighting went on."
+    },
+    {
+      "heading": "The Treaty of Paris and its results",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The Treaty of Paris of 1783 recognized the United States as an independent nation. The new country received all land east of the Mississippi River except [[Florida]], which Britain ceded to [[Spain]]. Close ties between the United States and France lasted until the Quasi-War, and Britain, defeated in America, turned its colonial attention to [[India]].\n\nCasualties were estimated at 50,000 dead or wounded Americans and 6,000 Franco-Spanish. The British lost an estimated 20,000 land troops dead or wounded, 19,740 sailors dead, 42,000 sailors who deserted and 7,554 Germans dead."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1765,
+      "label": "1765",
+      "text": "The Stamp Act is passed. The colonists call it unconstitutional because they have no representation in Parliament.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 1773,
+      "label": "1773",
+      "text": "The tax on tea leads to the Boston Tea Party, and the Intolerable Acts follow as punishment.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Boston Tea Party",
+        "Boston"
+      ]
+    },
+    {
+      "year": 1774,
+      "label": "1774",
+      "text": "The Patriots form the Continental Congress in Philadelphia.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Philadelphia, United States",
+      "refs": [
+        "Continental Congress"
+      ]
+    },
+    {
+      "year": 1775,
+      "month": 4,
+      "day": 19,
+      "label": "19 April 1775",
+      "text": "British troops sent from Boston to seize militia arms at Concord fight the minutemen at Lexington and Concord and are forced back to Boston.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Concord",
+      "refs": [
+        "Battles of Lexington and Concord",
+        "Thomas Gage"
+      ]
+    },
+    {
+      "year": 1775,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1775",
+      "text": "The British break out of besieged Boston and are repulsed with heavy losses at the Battle of Bunker Hill.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Battle of Bunker Hill"
+      ]
+    },
+    {
+      "year": 1776,
+      "month": 7,
+      "day": 4,
+      "label": "4 July 1776",
+      "text": "The Continental Congress votes for and signs the Declaration of Independence. Fifty-six men sign it.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Philadelphia, United States",
+      "refs": [
+        "Continental Congress"
+      ]
+    },
+    {
+      "year": 1780,
+      "label": "1780",
+      "text": "The British reach the height of their success after crushing Continental forces at the Battle of Camden.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 1781,
+      "label": "1781",
+      "text": "The French Navy defeats the British relief fleet at the Battle of the Chesapeake, and Cornwallis surrenders to a Franco-American army at Yorktown.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Yorktown",
+      "refs": [
+        "Battle of the Chesapeake",
+        "Siege of Yorktown",
+        "Charles Cornwallis"
+      ]
+    },
+    {
+      "year": 1783,
+      "month": 9,
+      "day": 3,
+      "label": "3 September 1783",
+      "text": "The Treaty of Paris recognizes the United States as independent.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "American Revolution",
+      "kind": "part-of",
+      "label": "political revolution",
+      "note": "The war grew out of the Revolution that followed the Stamp Act."
+    },
+    {
+      "to": "Seven Years' War",
+      "kind": "successor-of",
+      "label": "previous war",
+      "note": "Its debts led Parliament to tax the colonies."
+    },
+    {
+      "to": "French Revolution",
+      "kind": "predecessor-of",
+      "label": "next event",
+      "note": "The wiki timeline places it next."
+    },
+    {
+      "to": "North America",
+      "kind": "occurred-at",
+      "label": "continent"
+    },
+    {
+      "to": "Great Purge (1757-1763)",
+      "kind": "successor-of",
+      "label": "earlier Assassin disaster",
+      "note": "The Colonial Brotherhood recovered from the purge during this war.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "George Washington",
+      "kind": "commanded-by",
+      "label": "American commander"
+    },
+    {
+      "to": "Charles Cornwallis",
+      "kind": "commanded-by",
+      "label": "British commander"
+    },
+    {
+      "to": "Thomas Gage",
+      "kind": "commanded-by",
+      "label": "British commander",
+      "note": "He was military governor of Massachusetts when the fighting began."
+    },
+    {
+      "to": "William Howe",
+      "kind": "commanded-by",
+      "label": "British commander"
+    },
+    {
+      "to": "Achilles Davenport",
+      "kind": "commanded-by",
+      "label": "Assassin Mentor",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "commanded-by",
+      "label": "Assassin leader",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Haytham Kenway",
+      "kind": "commanded-by",
+      "label": "Templar Grand Master",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "American Brotherhood of Assassins",
+      "kind": "part-of",
+      "label": "Assassin side"
+    },
+    {
+      "to": "American Rite of the Templar Order",
+      "kind": "part-of",
+      "label": "Templar side"
+    },
+    {
+      "to": "Boston Massacre",
+      "kind": "successor-of",
+      "label": "Templar-organized incident",
+      "note": "The Templars staged it to show the Crown's violence.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "major",
+      "note": "The war is the setting of Connor's story and its major battles."
+    },
+    {
+      "media": "Benedict Arnold (DLC)",
+      "role": "major"
+    },
+    {
+      "media": "The Tyranny of King Washington",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "minor",
+      "note": "Aveline's smugglers deliver supplies to the American Patriots."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "American Revolutionary War",
+      "url": "https://assassinscreed.fandom.com/wiki/American_Revolutionary_War",
+      "site": "acwiki"
+    }
+  ]
+}

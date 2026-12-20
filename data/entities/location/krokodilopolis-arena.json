@@ -1,0 +1,90 @@
+{
+  "id": "krokodilopolis-arena",
+  "type": "location",
+  "wiki_title": "Krokodilopolis Arena",
+  "name": "Krokodilopolis Arena",
+  "aliases": [],
+  "tagline": "Gladiatorial arena in Krokodilopolis, in the Faiyum Oasis",
+  "summary": "The Krokodilopolis Arena was a gladiator arena in Krokodilopolis, in the Faiyum Oasis, owned in the 1st century BCE by Felix Martialis. In *Assassin's Creed: Origins* the Medjay Bayek and his friend Kensa fight there in 48 BCE.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt, 1st century BCE"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Krokodilopolis",
+    "status": "in use as a gladiator arena in the 1st century BCE"
+  },
+  "sections": [
+    {
+      "heading": "The arena and its owner",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The arena stood in [[Krokodilopolis]], in the [[Faiyum Oasis]], and was a [[Gladiators|gladiatorial]] venue owned by [[Felix Martialis]]. It apparently occupied the ruins of an old temple."
+    },
+    {
+      "heading": "The Guardians of Siwa",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 48 BCE the [[Medjay]] [[Bayek]] came to the arena in search of ||[[Shadya]]'s killer||. There he met his childhood friend [[Kensa]], a fellow native of [[Siwa]]. The two called themselves the \"Guardians of Siwa\", challenged the arena and rose through its ranks until they faced the Gallic brothers [[Diovicos]] and [[Viridovix]].\n\n||Once the brothers were beaten, Bayek learned that their patron [[Berenike]], Nomarch of Faiyum, was a member of the [[Order of the Ancients]] called \"The Crocodile\" and was responsible for Shadya's death. He left the arena to find and assassinate her, and Kensa stayed behind.||\n\nBayek later came back and challenged the Gallic brothers a second time, along with [[The Slaver (Egypt)|The Slaver]]. ||He defeated them.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek arrives at the arena, reunites with Kensa and fights up the ranks with her as the Guardians of Siwa until they face Diovicos and Viridovix. ||After beating them he learns that Berenike, their patron, was behind Shadya's death, and leaves to kill her.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Krokodilopolis",
+      "refs": [
+        "Bayek",
+        "Kensa",
+        "Diovicos",
+        "Viridovix",
+        "Berenike"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Krokodilopolis",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Faiyum Oasis",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Felix Martialis",
+      "kind": "owned-by",
+      "label": "owner",
+      "note": "He was the arena's owner in the 1st century BCE."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "setting",
+      "note": "Bayek and Kensa fight their way up the ranks, and Bayek returns later for a rematch with the Gallic brothers and The Slaver."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Krokodilopolis Arena",
+      "url": "https://assassinscreed.fandom.com/wiki/Krokodilopolis_Arena",
+      "site": "acwiki"
+    }
+  ]
+}

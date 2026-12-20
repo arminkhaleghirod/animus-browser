@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 90,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-shadows-tales-of-iga",
+      "title": "Assassin's Creed: Shadows – Tales of Iga",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-shadows-tales-of-iga.wiki",
+      "source_chars": 5772,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-shadows-tales-of-iga.json",
+      "appears_in": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed-odyssey",
+  "title": "Assassin's Creed: Odyssey",
+  "batch": 30,
+  "of": 61,
+  "group": "chain 14 of 33",
+  "output": "research/digests/assassin-s-creed-odyssey/30.md",
+  "pages": [
+    {
+      "title": "Three Symbols Entombed",
+      "slug": "three-symbols-entombed",
+      "path": "research/cache/acwiki/text/th/three-symbols-entombed.wiki",
+      "date": "c. 421 BCE",
+      "location": "Greece",
+      "source": "Kassandra",
+      "length": 1669
+    },
+    {
+      "title": "Phidias' Murder",
+      "slug": "phidias-murder",
+      "path": "research/cache/acwiki/text/ph/phidias-murder.wiki",
+      "date": "c. 428 BCE",
+      "location": "Phidias' Workshop, Olympia, Elis, Greece",
+      "source": "Deimos",
+      "length": 4013
+    }
+  ]
+}

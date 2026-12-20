@@ -1,0 +1,58 @@
+{
+  "assignment": "lexicon",
+  "batch": 14,
+  "of": 16,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "eagle-vision",
+      "title": "Eagle Vision",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ea/eagle-vision.wiki",
+      "source_chars": 41577,
+      "wikipedia": null,
+      "output": "data/entities/concept/eagle-vision.json",
+      "appears_in": []
+    },
+    {
+      "id": "sage",
+      "title": "Sage",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sa/sage.wiki",
+      "source_chars": 40112,
+      "wikipedia": null,
+      "output": "data/entities/concept/sage.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Genetic-line figures the Templars and Abstergo hunt; Germain is one."
+        }
+      ]
+    },
+    {
+      "id": "father-of-understanding",
+      "title": "Father of Understanding",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fa/father-of-understanding.wiki",
+      "source_chars": 27240,
+      "wikipedia": null,
+      "output": "data/entities/concept/father-of-understanding.json",
+      "appears_in": []
+    },
+    {
+      "id": "leap-of-faith",
+      "title": "Leap of Faith",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/le/leap-of-faith.wiki",
+      "source_chars": 20876,
+      "wikipedia": null,
+      "output": "data/entities/concept/leap-of-faith.json",
+      "appears_in": []
+    }
+  ]
+}

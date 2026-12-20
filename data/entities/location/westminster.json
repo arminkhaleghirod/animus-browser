@@ -1,0 +1,132 @@
+{
+  "id": "westminster",
+  "type": "location",
+  "wiki_title": "Westminster",
+  "name": "Westminster",
+  "aliases": [],
+  "tagline": "London borough of palaces and aristocratic residences, held by Templars in 1868",
+  "summary": "Westminster is a borough of London that served the aristocracy as an abbey and hospital during the Industrial Revolution and almost entirely shut out the city's poor. In *Assassin's Creed: Syndicate* the Frye twins move against its Templar overseer in 1868.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1851,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "district",
+    "parent": "London",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The aristocrats' borough",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "During the [[Industrial Revolution]] Westminster was where the aristocracy had its abbey and hospital, and the city's poor were almost wholly excluded. Its notable residences include [[10 Downing Street]], [[Dover House]], [[Montagu House]], [[Richmond Terrace]], [[Buckingham Palace]] and the [[Palace of Westminster]]."
+    },
+    {
+      "heading": "Events from 1851 to 1862",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+      ],
+      "body": "In 1851 the [[Crystal Palace]] was built in [[Hyde Park]] for the [[Great Exhibition]], and the [[Aurora Equestrian Troupe]] performed beside it. During the troupe's last act, its acrobat [[Pierrette Arnaud]] rescued Countess [[Ada Lovelace]] from a gang of thugs and escorted her home.\n\nNearly ten years later the Assassin [[Simeon Price]] was ambushed by police and held in [[Millbank Prison]] for desertion. In 1862 he was tried at the [[Horse Guards]]. [[Byron King-Noel, Viscount Ockham|Byron Ockham]], son of his late friend Ada Lovelace, helped to get him freed and excused."
+    },
+    {
+      "heading": "The Templar borough in 1868",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "By 1868 the [[Templars]] controlled Westminster through [[Lilla Graves]]. To take the borough, [[Jacob Frye|Jacob]] and [[Evie Frye]] had to take down several threats. The Frye twins faced the Templars [[Wallace Bone]], [[Beatrice Gribble]] and [[Edgar Collicott]], the strongholds at [[Devil's Acre]] and [[Blue Anchor Alley]], the [[Blighters]] [[Harrison Harley]], [[Ivan Bunbury]] and [[Wade Lynton]], and the factories at [[Red Growler Distillery]] and [[Goodfellow's Brewery]]. ||Once the threats were dealt with, a [[Gang War (Westminster)|gang war]] was arranged to end the Templar hold for good.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1851,
+      "label": "1851",
+      "text": "The Great Exhibition is held at the Crystal Palace in Hyde Park. Pierrette Arnaud of the Aurora Equestrian Troupe saves Ada Lovelace from a gang of thugs.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+      ],
+      "place": "Hyde Park",
+      "refs": [
+        "Pierrette Arnaud",
+        "Ada Lovelace",
+        "Great Exhibition"
+      ]
+    },
+    {
+      "year": 1861,
+      "circa": true,
+      "label": "c. 1861",
+      "text": "Simeon Price is ambushed by police and put in Millbank Prison for desertion.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+      ],
+      "place": "Millbank Prison",
+      "refs": [
+        "Simeon Price"
+      ]
+    },
+    {
+      "year": 1862,
+      "label": "1862",
+      "text": "Price is brought to court at the Horse Guards and later freed with the help of Byron Ockham.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Magus Conspiracy"
+      ],
+      "place": "Horse Guards",
+      "refs": [
+        "Simeon Price",
+        "Byron King-Noel, Viscount Ockham"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Lilla Graves oversees Westminster for the Templars. Jacob and Evie Frye remove the threats under her. ||They then stage a gang war to break the Templar hold.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Westminster",
+      "refs": [
+        "Lilla Graves",
+        "Jacob Frye",
+        "Evie Frye",
+        "Gang War (Westminster)"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Borough the twins fight through in the Templar campaign; its overseer is Lilla Graves and its strongholds are Devil's Acre and Blue Anchor Alley."
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Highlands Children",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "setting",
+      "note": "Site of Ada Lovelace's rescue in 1851 and of Simeon Price's imprisonment and trial."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Westminster",
+      "url": "https://assassinscreed.fandom.com/wiki/Westminster",
+      "site": "acwiki"
+    }
+  ]
+}

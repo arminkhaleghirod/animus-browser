@@ -1,0 +1,181 @@
+{
+  "id": "phanos-the-younger",
+  "type": "character",
+  "wiki_title": "Phanos the Younger",
+  "name": "Phanos the Younger",
+  "aliases": [],
+  "tagline": "Alexandrian actor, poet and playwright, cousin of Aya and friend of Bayek",
+  "summary": "Phanos the Younger was an Alexandrian actor who wrote poetry and plays, active during the reign of Ptolemy XIII. A cousin of Aya, he introduced her to a protector in the city, guided her husband Bayek to her, and fought the phylakitai beside him. He appears in *Assassin's Creed: Origins*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -49,
+    "end": -47,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "gender": "male",
+    "species": "human",
+    "nationality": "Alexandrian",
+    "occupations": [
+      "actor",
+      "poet",
+      "playwright"
+    ],
+    "affiliations": [
+      {
+        "group": "Egyptian Brotherhood of Assassins",
+        "role": "early member",
+        "from": -47
+      }
+    ],
+    "historical": false,
+    "voice": "Arthur Holden",
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "Aya's cousin in Alexandria",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Phanos was an actor who also wrote poetry and plays, working in [[Alexandria]] under the [[Pharaoh]] [[Ptolemy XIII]]. He was a cousin of [[Amunet|Aya]], married to the [[Medjay]] [[Bayek]]. ||Together they later co-founded the [[Assassins|Hidden Ones]].||\n\nIn 49 BCE ||Aya's son [[Khemu]] was killed by the [[Order of the Ancients]] beneath the [[Temple of Amun]] in [[Siwa]]||. Aya came back to Alexandria, and Phanos took her to the [[Library of Alexandria]], where she studied languages, philosophy, mathematics and ancient history. He did not know she was also looking for ways to strike at the Order, which was based in the city.\n\nBy 48 BCE [[Gennadios]] of the [[Phylakitai]] was hunting her for ||the killing of two Order members, [[Actaeon]] and [[Ktesos]]||. Phanos sent her to [[Apollodorus]], a follower of Queen [[Cleopatra]], who gave her [[The Den|a place]] to hide. When Bayek, a Medjay of Siwa, reached the city looking for his wife, Phanos met him in the library, explained her situation and led him to a small tower whose well opened into the hideout. He asked Bayek to find him once the couple were reunited."
+    },
+    {
+      "heading": "A play against the Ptolemies",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Phanos wrote a comedy that mocked the Ptolemies. Gennadios' phylakitai confiscated his pay and jailed his actors in the [[Akra Garrison]]. Refusing to be cowed, Phanos tried to rouse the Alexandrians against the dynasty, and Bayek helped him free the actors and recover the script so the play could go on.\n\nFor the play's opening Phanos named Bayek guest of honor and asked him to his home south of the city. On the road the phylakitai attacked them in reprisal for the garrison raid, and the two fought off several waves outside the house. Phanos then planned to destroy Gennadios' force. He learned where the survivors were stationed (one in the canals beneath Alexandria, one on the Canopic Way, one at the armory), and Bayek helped him kill them. The city's poets could then spread their revolution."
+    },
+    {
+      "heading": "After the Nile",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins",
+      "body": "In 47 BCE, after the [[Battle of the Nile]], Cleopatra was crowned sole pharaoh when Ptolemy XIII was defeated and died. She allied with the Roman statesman [[Julius Caesar]] and, apparently, with the Order. Phanos met Aya, Bayek and their associates in a tavern, where they voiced disgust at Cleopatra's betrayal. The group decided to found an [[Assassins|organization]] to fight the Order and protect people's free will.\n\nBayek went after the Order's leader [[Flavius Metellus]] in [[Cyrene]]. Phanos stayed in Alexandria and helped Aya search for [[Lucius Septimius]]. Aya then recruited the Roman senators [[Marcus Junius Brutus]] and [[Gaius Cassius Longinus]], and the three left Egypt to set up a [[Roman Hidden Ones|branch]] in [[Rome]]. Phanos remained in Alexandria and, with [[Phoxidas]], sent letters to trusted allies in Egypt, [[Greece]] and Rome announcing the new [[Egyptian Brotherhood of Assassins|brotherhood]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "After Khemu's death at Siwa, Aya returns to Alexandria and Phanos brings her to the Library of Alexandria.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Amunet",
+        "Khemu"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Phanos introduces Aya to Apollodorus, who gives her a hideout, and later meets Bayek in the library and guides him to her.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Apollodorus",
+        "Bayek"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "After the Battle of the Nile, Phanos meets Aya, Bayek and their associates in a tavern, where they resolve to found a new organization against the Order of the Ancients.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Battle of the Nile",
+        "Amunet",
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "With Phoxidas, Phanos sends letters from Alexandria to allies across Egypt, Greece and Rome to announce the Egyptian Brotherhood.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Phoxidas"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Amunet",
+      "kind": "relative-of",
+      "label": "cousin",
+      "note": "He took her to the Library of Alexandria after her son's death."
+    },
+    {
+      "to": "Bayek",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "He guided Bayek to Aya's hideout and fought the phylakitai beside him."
+    },
+    {
+      "to": "Apollodorus",
+      "kind": "ally-of",
+      "label": "contact",
+      "note": "Phanos introduced Aya to him so she had a refuge.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Phoxidas",
+      "kind": "ally-of",
+      "label": "fellow organizer",
+      "note": "The two sent letters announcing the new brotherhood."
+    },
+    {
+      "to": "Gennadios",
+      "kind": "enemy-of",
+      "label": "persecutor",
+      "note": "Gennadios' phylakitai seized Phanos' pay and jailed his actors."
+    },
+    {
+      "to": "Egyptian Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "early member",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Alexandria",
+      "kind": "lived-in",
+      "label": "home city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Aya's cousin, who helps Bayek find her hideout and ||later joins the first Hidden Ones||."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Phanos the Younger",
+      "url": "https://assassinscreed.fandom.com/wiki/Phanos_the_Younger",
+      "site": "acwiki"
+    }
+  ]
+}

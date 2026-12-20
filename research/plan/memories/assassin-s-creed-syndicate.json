@@ -1,0 +1,523 @@
+{
+  "game": "assassin-s-creed-syndicate",
+  "title": "Assassin's Creed: Syndicate",
+  "count": 55,
+  "chains": [
+    [
+      {
+        "title": "Overdose",
+        "slug": "overdose",
+        "path": "research/cache/acwiki/text/ov/overdose.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob FryeCrawford Starrick",
+        "length": 12181
+      },
+      {
+        "title": "A Room with a View",
+        "slug": "a-room-with-a-view",
+        "path": "research/cache/acwiki/text/a-/a-room-with-a-view.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 7641
+      },
+      {
+        "title": "Friendly Competition",
+        "slug": "friendly-competition",
+        "path": "research/cache/acwiki/text/fr/friendly-competition.wiki",
+        "date": "August 1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 6011
+      },
+      {
+        "title": "Breaking News",
+        "slug": "breaking-news",
+        "path": "research/cache/acwiki/text/br/breaking-news.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye/Evie Frye",
+        "length": 10998
+      },
+      {
+        "title": "The Lady with the Lamp",
+        "slug": "the-lady-with-the-lamp",
+        "path": "research/cache/acwiki/text/th/the-lady-with-the-lamp.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 5113
+      },
+      {
+        "title": "Research and Development",
+        "slug": "research-and-development",
+        "path": "research/cache/acwiki/text/re/research-and-development.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 4782
+      },
+      {
+        "title": "Survival of the Fittest",
+        "slug": "survival-of-the-fittest",
+        "path": "research/cache/acwiki/text/su/survival-of-the-fittest.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 5663
+      },
+      {
+        "title": "End of the Line",
+        "slug": "end-of-the-line",
+        "path": "research/cache/acwiki/text/en/end-of-the-line.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob FryeCrawford Starrick",
+        "length": 9440
+      },
+      {
+        "title": "A Case of Identity",
+        "slug": "a-case-of-identity",
+        "path": "research/cache/acwiki/text/a-/a-case-of-identity.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 5588
+      },
+      {
+        "title": "One Good Deed",
+        "slug": "one-good-deed",
+        "path": "research/cache/acwiki/text/on/one-good-deed.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 3890
+      },
+      {
+        "title": "A Spot of Tea",
+        "slug": "a-spot-of-tea",
+        "path": "research/cache/acwiki/text/a-/a-spot-of-tea.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 4668
+      },
+      {
+        "title": "A Thorne in the Side",
+        "slug": "a-thorne-in-the-side",
+        "path": "research/cache/acwiki/text/a-/a-thorne-in-the-side.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Evie FryeCrawford Starrick",
+        "length": 10219
+      },
+      {
+        "title": "A Bad Penny",
+        "slug": "a-bad-penny",
+        "path": "research/cache/acwiki/text/a-/a-bad-penny.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob FryeCrawford Starrick",
+        "length": 9751
+      },
+      {
+        "title": "Playing Politics",
+        "slug": "playing-politics",
+        "path": "research/cache/acwiki/text/pl/playing-politics.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 6262
+      },
+      {
+        "title": "The Bodyguard",
+        "slug": "the-bodyguard",
+        "path": "research/cache/acwiki/text/th/the-bodyguard.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 4905
+      },
+      {
+        "title": "Driving Mrs. Disraeli",
+        "slug": "driving-mrs-disraeli",
+        "path": "research/cache/acwiki/text/dr/driving-mrs-disraeli.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 10117
+      },
+      {
+        "title": "Change of Plans",
+        "slug": "change-of-plans",
+        "path": "research/cache/acwiki/text/ch/change-of-plans.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 8669
+      },
+      {
+        "title": "Unbreaking the Bank",
+        "slug": "unbreaking-the-bank",
+        "path": "research/cache/acwiki/text/un/unbreaking-the-bank.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 7520
+      },
+      {
+        "title": "Motion to Impeach",
+        "slug": "motion-to-impeach",
+        "path": "research/cache/acwiki/text/mo/motion-to-impeach.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 6690
+      },
+      {
+        "title": "Strange Bedfellows",
+        "slug": "strange-bedfellows",
+        "path": "research/cache/acwiki/text/st/strange-bedfellows.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 7134
+      },
+      {
+        "title": "Triple Theft",
+        "slug": "triple-theft",
+        "path": "research/cache/acwiki/text/tr/triple-theft.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 9106
+      },
+      {
+        "title": "Fun and Games",
+        "slug": "fun-and-games",
+        "path": "research/cache/acwiki/text/fu/fun-and-games.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 4449
+      },
+      {
+        "title": "Final Act",
+        "slug": "final-act",
+        "path": "research/cache/acwiki/text/fi/final-act.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob FryeCrawford Starrick",
+        "length": 9890
+      },
+      {
+        "title": "Double Trouble",
+        "slug": "double-trouble",
+        "path": "research/cache/acwiki/text/do/double-trouble.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 8725
+      },
+      {
+        "title": "Dress to Impress",
+        "slug": "dress-to-impress",
+        "path": "research/cache/acwiki/text/dr/dress-to-impress.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 4516
+      },
+      {
+        "title": "Family Politics",
+        "slug": "family-politics",
+        "path": "research/cache/acwiki/text/fa/family-politics.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 13129
+      },
+      {
+        "title": "A Night to Remember",
+        "slug": "a-night-to-remember",
+        "path": "research/cache/acwiki/text/a-/a-night-to-remember.wiki",
+        "date": "September 1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye/Evie Frye",
+        "length": 18674
+      }
+    ],
+    [
+      {
+        "title": "A Spanner in the Works",
+        "slug": "a-spanner-in-the-works",
+        "path": "research/cache/acwiki/text/a-/a-spanner-in-the-works.wiki",
+        "date": "10 February 1868",
+        "location": "Croydon, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 11453
+      },
+      {
+        "title": "A Simple Plan",
+        "slug": "a-simple-plan",
+        "path": "research/cache/acwiki/text/a-/a-simple-plan.wiki",
+        "date": "10 February 1868",
+        "location": "Near Croydon, United Kingdom",
+        "source": "Evie Frye",
+        "length": 17001
+      },
+      {
+        "title": "Somewhere That's Green",
+        "slug": "somewhere-that-s-green",
+        "path": "research/cache/acwiki/text/so/somewhere-that-s-green.wiki",
+        "date": "February 1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 14979
+      },
+      {
+        "title": "Abberline, We Presume",
+        "slug": "abberline-we-presume",
+        "path": "research/cache/acwiki/text/ab/abberline-we-presume.wiki",
+        "date": "February 1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye/Evie Frye",
+        "length": 4262
+      },
+      {
+        "title": "To Catch an Urchin",
+        "slug": "to-catch-an-urchin",
+        "path": "research/cache/acwiki/text/to/to-catch-an-urchin.wiki",
+        "date": "February 1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye/Evie Frye",
+        "length": 3846
+      },
+      {
+        "title": "Gang War (Whitechapel)",
+        "slug": "gang-war-whitechapel",
+        "path": "research/cache/acwiki/text/ga/gang-war-whitechapel.wiki",
+        "date": "February 1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye/Evie Frye",
+        "length": 6454
+      },
+      {
+        "title": "Freedom of the Press",
+        "slug": "freedom-of-the-press",
+        "path": "research/cache/acwiki/text/fr/freedom-of-the-press.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 10756
+      },
+      {
+        "title": "The Crate Escape",
+        "slug": "the-crate-escape",
+        "path": "research/cache/acwiki/text/th/the-crate-escape.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 6697
+      },
+      {
+        "title": "A Spoonful of Syrup",
+        "slug": "a-spoonful-of-syrup",
+        "path": "research/cache/acwiki/text/a-/a-spoonful-of-syrup.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 5639
+      },
+      {
+        "title": "Unnatural Selection",
+        "slug": "unnatural-selection",
+        "path": "research/cache/acwiki/text/un/unnatural-selection.wiki",
+        "date": "July 1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 5963
+      },
+      {
+        "title": "On the Origin of Syrup",
+        "slug": "on-the-origin-of-syrup",
+        "path": "research/cache/acwiki/text/on/on-the-origin-of-syrup.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 4971
+      }
+    ],
+    [
+      {
+        "title": "Prologue (Syndicate)",
+        "slug": "prologue-syndicate",
+        "path": "research/cache/acwiki/text/pr/prologue-syndicate.wiki",
+        "date": "30 September 1888",
+        "location": "London, United Kingdom",
+        "source": "Jack the Ripper",
+        "length": 5234
+      },
+      {
+        "title": "Autumn of Terror",
+        "slug": "autumn-of-terror",
+        "path": "research/cache/acwiki/text/au/autumn-of-terror.wiki",
+        "date": "October 1888",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 7133
+      },
+      {
+        "title": "The Unfortunates",
+        "slug": "the-unfortunates",
+        "path": "research/cache/acwiki/text/th/the-unfortunates.wiki",
+        "date": "October 1888",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 10190
+      },
+      {
+        "title": "The Lady Talks",
+        "slug": "the-lady-talks",
+        "path": "research/cache/acwiki/text/th/the-lady-talks.wiki",
+        "date": "2 November 1888",
+        "location": "Northwest of London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 9112
+      },
+      {
+        "title": "Letters of Intent",
+        "slug": "letters-of-intent",
+        "path": "research/cache/acwiki/text/le/letters-of-intent.wiki",
+        "date": "3 November 1888",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 7561
+      },
+      {
+        "title": "Prisoners",
+        "slug": "prisoners",
+        "path": "research/cache/acwiki/text/pr/prisoners.wiki",
+        "date": "9 November 1888",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 7517
+      },
+      {
+        "title": "Loose Ends",
+        "slug": "loose-ends",
+        "path": "research/cache/acwiki/text/lo/loose-ends.wiki",
+        "date": "9 November 1888",
+        "location": "London, United Kingdom",
+        "source": "Jack the Ripper",
+        "length": 4560
+      },
+      {
+        "title": "The Mother of All Crimes",
+        "slug": "the-mother-of-all-crimes",
+        "path": "research/cache/acwiki/text/th/the-mother-of-all-crimes.wiki",
+        "date": "9 November 1888",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 17149
+      },
+      {
+        "title": "Family Reunion",
+        "slug": "family-reunion",
+        "path": "research/cache/acwiki/text/fa/family-reunion.wiki",
+        "date": "November 1888",
+        "location": "London, United Kingdom",
+        "source": "Jack the Ripper",
+        "length": 3610
+      },
+      {
+        "title": "Live by the Creed, Die by the Creed",
+        "slug": "live-by-the-creed-die-by-the-creed",
+        "path": "research/cache/acwiki/text/li/live-by-the-creed-die-by-the-creed.wiki",
+        "date": "November 1888",
+        "location": "London, United Kingdom",
+        "source": "Evie Frye",
+        "length": 7156
+      }
+    ],
+    [
+      {
+        "title": "Gang War (City of London)",
+        "slug": "gang-war-city-of-london",
+        "path": "research/cache/acwiki/text/ga/gang-war-city-of-london.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye/Evie Frye",
+        "length": 2352
+      }
+    ],
+    [
+      {
+        "title": "Gang War (Lambeth)",
+        "slug": "gang-war-lambeth",
+        "path": "research/cache/acwiki/text/ga/gang-war-lambeth.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye/Evie Frye",
+        "length": 2060
+      }
+    ],
+    [
+      {
+        "title": "Gang War (Southwark)",
+        "slug": "gang-war-southwark",
+        "path": "research/cache/acwiki/text/ga/gang-war-southwark.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye/Evie Frye",
+        "length": 2215
+      }
+    ],
+    [
+      {
+        "title": "Gang War (The Strand)",
+        "slug": "gang-war-the-strand",
+        "path": "research/cache/acwiki/text/ga/gang-war-the-strand.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye/Evie Frye",
+        "length": 1879
+      }
+    ],
+    [
+      {
+        "title": "Gang War (The Thames)",
+        "slug": "gang-war-the-thames",
+        "path": "research/cache/acwiki/text/ga/gang-war-the-thames.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye/Evie Frye",
+        "length": 2211
+      }
+    ],
+    [
+      {
+        "title": "Gang War (Westminster)",
+        "slug": "gang-war-westminster",
+        "path": "research/cache/acwiki/text/ga/gang-war-westminster.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye/Evie Frye",
+        "length": 2174
+      }
+    ],
+    [
+      {
+        "title": "Much Ado About Drinking",
+        "slug": "much-ado-about-drinking",
+        "path": "research/cache/acwiki/text/mu/much-ado-about-drinking.wiki",
+        "date": "1868",
+        "location": "London, United Kingdom",
+        "source": "Jacob Frye",
+        "length": 11268
+      }
+    ]
+  ],
+  "loose": []
+}

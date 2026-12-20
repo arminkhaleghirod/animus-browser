@@ -1,0 +1,264 @@
+{
+  "id": "medunamun",
+  "type": "character",
+  "wiki_title": "Medunamun",
+  "name": "Medunamun",
+  "aliases": [
+    "The Ibis"
+  ],
+  "tagline": "Egyptian member of the Order of the Ancients installed as Oracle of Amun at Siwa in 49 BCE",
+  "summary": "Medunamun, known by the cryptonym the Ibis, was an Egyptian who belonged to the Order of the Ancients. In 49 BCE the pharaoh Ptolemy XIII made him Oracle of Amun in Siwa, where he ruled the villagers harshly while pursuing the Isu vault beneath the Temple of Amun. His enemies, among them the Medjay Bayek, called him a false oracle.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -103,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -103,
+      "circa": true,
+      "label": "c. 103 BCE",
+      "place": "Thebes"
+    },
+    "died": {
+      "year": -48,
+      "label": "48 BCE",
+      "place": "Siwa",
+      "cause": "assassinated by Bayek",
+      "killer": "Bayek"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "Oracle of Amun"
+    ],
+    "affiliations": [
+      {
+        "group": "Order of the Ancients",
+        "role": "member, cryptonym the Ibis",
+        "to": -48
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "The Ancients come to Siwa",
+      "body": "By 49 BCE Medunamun was in the [[Order of the Ancients]] under the cryptonym the Ibis. That year he and four other members, [[Flavius Metellus]], [[Lucius Septimius]], [[Pothinus]] and [[Rudjek]], travelled to the [[Siwa]] oasis, knowing an [[Isu]] vault lay under the [[Temple of Amun]]. The Ancients hoped the [[Apple of Eden 2|Apple of Eden]] would open it and give them the power of the gods, enough to found a [[New World Order]] under their rule. The priests refused to help and the vault stayed shut, so they turned to the [[Medjay]] [[Bayek]].\n\nTo find him the Order had soldiers seize [[Chenzira]], a friend of Bayek's son [[Khemu]]. The boy and his mother [[Rebecca (Siwa)|Rebecca]] were told the Order only wished to talk, and Chenzira led the soldiers to [[Halma Point]], where Bayek was overpowered. That night Medunamun brought him to the Temple of Amun and down to the vault, where five Order members held Khemu hostage. He showed Bayek the Apple, but Bayek did not know how to open the vault. Medunamun and two others left to delay the pharaoh [[Ptolemy XIII]]. ||When Bayek broke his bindings and lashed out, Flavius turned Bayek's knife into Khemu's heart and killed him.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "heading": "Oracle of Amun",
+      "body": "Believing Bayek dead, the Order used its influence over Ptolemy XIII to have Medunamun named [[Oracle of Amun]]. The pharaoh wanted the defiant village subdued, and Medunamun wanted the temple as a base for studying the vault. He forbade the priests to go down into the temple, declaring that only the gods could enter without offence.\n\nUnder his rule the oasis suffered arrests, torture and beatings, and neighbourhoods that resisted were burned. Ptolemy's heavier taxes drove the farmers under [[Teremun]] to protest. The healer [[Rabiah]] said almost every local had been beaten, and a blockade kept medical supplies out. He rarely left the temple and brutalised the priests for what they knew of the vault.\n\nMedunamun had a gravelly voice and a streak of sadism, and his show of devotion was insincere. He held that the Ancients alone were strong and virtuous enough to rule, and ||@Assassin's Creed: Origins: he dismissed Khemu's death as the cost of one boy||. He was clever but troubled that he could not grasp what the gods were, and the doubt turned to bitterness and a wish to remake the world as the Order saw it.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "heading": "The Ibis Reborn",
+      "body": "||@Assassin's Creed: Origins: Bayek returned to Siwa in 48 BCE and ambushed Medunamun in the temple grounds. Mortally wounded, Medunamun fought on until his legs were crippled, then taunted Bayek about his son and crawled toward him. Bayek struck him down with the Apple and beat his face to pulp with it.||\n\n||@Assassin's Creed: Origins: A follower, [[Menkhtu]], later took the title and called himself the Ibis Reborn, forming the [[Sect of the Ibis Reborn|sect]] from the Order's remnants in Egypt.|| ||@Assassin's Creed: Rebellion: In 46 BCE the Hidden Ones destroyed Menkhtu and his followers before they could use a vault they had found under the [[Great Pyramid of Giza]]. A Hidden One in that story wonders whether the Ibis was ever truly killed.||",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Rebellion"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -103,
+      "circa": true,
+      "label": "c. 103 BCE",
+      "text": "Medunamun is born in Thebes, Ptolemaic Kingdom.",
+      "place": "Thebes"
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Medunamun and four other Order of the Ancients members come to Siwa to open the Isu vault under the Temple of Amun. Their captive Bayek cannot open it.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek",
+        "Flavius Metellus",
+        "Lucius Septimius",
+        "Pothinus",
+        "Rudjek"
+      ]
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Khemu dies during the interrogation of Bayek beneath the Temple of Amun.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa Vault",
+      "refs": [
+        "Khemu",
+        "Flavius Metellus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Ptolemy XIII installs Medunamun as Oracle of Amun in Siwa.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Ptolemy XIII"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek kills Medunamun in the grounds of the Temple of Amun.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -46,
+      "label": "46 BCE",
+      "text": "The Hidden Ones eliminate Menkhtu, who had taken the name the Ibis Reborn, and his sect.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "refs": [
+        "Menkhtu",
+        "Sect of the Ibis Reborn"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rebellion"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "member",
+      "note": "He used the cryptonym the Ibis."
+    },
+    {
+      "to": "Flavius Metellus",
+      "kind": "ally-of",
+      "label": "fellow Ancient"
+    },
+    {
+      "to": "Lucius Septimius",
+      "kind": "ally-of",
+      "label": "fellow Ancient"
+    },
+    {
+      "to": "Pothinus",
+      "kind": "ally-of",
+      "label": "fellow Ancient"
+    },
+    {
+      "to": "Rudjek",
+      "kind": "ally-of",
+      "label": "fellow Ancient"
+    },
+    {
+      "to": "Ptolemy XIII",
+      "kind": "ally-of",
+      "label": "pharaoh who appointed him",
+      "note": "The Order's influence over Ptolemy won Medunamun the post, though his loyalty was to the Order alone."
+    },
+    {
+      "to": "Bayek",
+      "kind": "enemy-of",
+      "label": "Medjay of Siwa",
+      "note": "Medunamun held Bayek captive in the vault beneath the Temple of Amun."
+    },
+    {
+      "to": "Bayek",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Khemu",
+      "kind": "enemy-of",
+      "label": "hostage",
+      "note": "Khemu, Bayek's son, was held hostage by Medunamun and the Order and died during the interrogation.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Menkhtu",
+      "kind": "predecessor-of",
+      "label": "follower who took his title",
+      "note": "Menkhtu called himself the Ibis Reborn.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Siwa",
+      "kind": "ruled",
+      "label": "Oracle of Amun"
+    },
+    {
+      "to": "Temple of Amun",
+      "kind": "based-in",
+      "label": "seat of the Oracle"
+    },
+    {
+      "to": "Siwa",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Thebes",
+      "kind": "born-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "antagonist",
+      "note": "Oracle of Amun at Siwa and ||Bayek's first major assassination target||."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned",
+      "note": "Discussed in The Mask of the Ibis, where his follower Menkhtu takes his name."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "||Medunamun is the first major assassination target of Assassin's Creed: Origins (2017). Rudjek comes before him, but Bayek kills Rudjek in the opening cutscene, outside normal play.||",
+      "kind": "development"
+    },
+    {
+      "text": "The name Medunamun (mdw.n-jmn) translates as 'he who speaks to Amun'. Since he had only just been made Oracle of Amun, the name probably comes from that office and is unlikely to be his birth name.",
+      "kind": "history",
+      "certainty": "inferred"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Medunamun",
+      "url": "https://assassinscreed.fandom.com/wiki/Medunamun",
+      "site": "acwiki"
+    }
+  ]
+}

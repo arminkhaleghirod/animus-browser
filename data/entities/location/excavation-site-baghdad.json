@@ -1,0 +1,89 @@
+{
+  "id": "excavation-site-baghdad",
+  "type": "location",
+  "wiki_title": "Excavation Site, Baghdad",
+  "name": "Excavation Site, Baghdad",
+  "tagline": "Order of the Ancients dig above an Isu vault southwest of Baghdad",
+  "summary": "This excavation site lay southwest of the Abbasid capital Baghdad, atop an Isu vault. The Order of the Ancients ran it in the 9th century, and the scholar Fazil Fahim al-Kemsa oversaw it.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad, 860s"
+  },
+  "facts": {
+    "kind": "vault",
+    "parent": "Baghdad",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "The dig above the vault",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In the 860s the [[Order of the Ancients]] uncovered the ruins of this [[Isu]] [[Temple (Isu)|vault]], along with [[Northern Oasis vault|a second one]] north of Baghdad, and dug at both to recover any Isu technology inside. [[Fazil Fahim al-Kemsa]], a scholar, oversaw this site. He wanted to build a machine, the [[Alruh]], from what the vault yielded, one that could decipher the contents of [[Memory Seals]].\n\n[[Hassan]], a doctor, built the Alruh with the help of the inventor [[Ahmad ibn Musa]], a Hidden One. ||Ahmad did not know that Hassan was an Order member||."
+    },
+    {
+      "heading": "Basim's search for Ahmad",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Ahmad never got in touch with the [[Assassins|Hidden Ones]] while he worked on the Alruh, so [[Basim Ibn Ishaq]] was sent to look for him. The search led to the site, which was well guarded. Basim paid [[Mercenary|mercenaries]] in the area to pull the guards away and searched the place. He found a note in which Hassan asked Ahmad to carry on their work at the [[The Great Bimaristan|Great Bimaristan]], and he headed there next."
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "The Order of the Ancients discovers the Isu vault southwest of Baghdad and sets up an excavation site above it.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Order of the Ancients",
+        "Northern Oasis vault"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Baghdad",
+      "kind": "located-in",
+      "label": "nearby capital",
+      "note": "The site lay southwest of the city."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "owned-by",
+      "label": "excavating faction"
+    },
+    {
+      "to": "Fazil Fahim al-Kemsa",
+      "kind": "owned-by",
+      "label": "overseer"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "Basim infiltrates the guarded site while searching for Ahmad ibn Musa."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Excavation Site, Baghdad",
+      "url": "https://assassinscreed.fandom.com/wiki/Excavation_Site,_Baghdad",
+      "site": "acwiki"
+    },
+    {
+      "title": "Notes from Basim's travels",
+      "url": "https://assassinscreed.fandom.com/wiki/Notes_from_Basim's_travels",
+      "site": "acwiki"
+    }
+  ]
+}

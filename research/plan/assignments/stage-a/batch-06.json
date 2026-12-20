@@ -1,0 +1,30 @@
+{
+  "assignment": "stage-a",
+  "batch": 6,
+  "of": 46,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "edward-kenway",
+      "title": "Edward Kenway",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ed/edward-kenway.wiki",
+      "source_chars": 250058,
+      "wikipedia": "research/cache/wikipedia/text/ed/edward-kenway.wiki",
+      "output": "data/entities/character/edward-kenway.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "protagonist",
+          "note": "Playable pirate-turned-Assassin; the Kenway family line starts here"
+        },
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "major",
+          "note": "Ancestor who found the Shroud and left clues"
+        }
+      ]
+    }
+  ]
+}

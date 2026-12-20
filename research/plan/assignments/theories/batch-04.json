@@ -1,0 +1,186 @@
+{
+  "assignment": "theories",
+  "batch": 4,
+  "of": 5,
+  "theories": [
+    {
+      "id": "theory-reality-is-an-isu-simulation",
+      "output": "data/entities/theory/theory-reality-is-an-isu-simulation.json",
+      "candidates": [
+        {
+          "title": "Yggdrasil as an Isu simulation engine, and reality as a simulation",
+          "claim": "Yggdrasil was an Isu machine for simulating futures and alternate realities, and some fans argue the whole series, including the modern day, is itself a simulation.",
+          "status": "partly-confirmed",
+          "status_reason": "The Valhalla database confirmed that Yggdrasil simulated futures and alternate realities, but no release has said the wider world is simulated.",
+          "popularity": "widespread",
+          "summary": "Fans link Yggdrasil to the Isu prediction tools and the Calculations, then push further: the Isu lines in Origins and Odyssey that call reality a simulation, the tree imagery in Rogue and Assassin's Creed III, and the Animus glitches all get read as hints. Critics treat the wider claim as theorycrafting built on metaphor, since the games only prove the Isu had simulation tech.",
+          "evidence_for": [
+            "Valhalla's Yggdrasil database entry describes it as a machine that could generate and explore possible futures, alternate realities and counterfactual stories.",
+            "Origins and Odyssey contain Isu lines stating that reality is a simulation, which the simulation article counts as in-universe evidence.",
+            "The simulation article cites Rogue's Yggdrasil imagery and Sky Woman story, and Assassin's Creed III's Eagle Vision tree with roots reaching another realm.",
+            "The same article reads the Animus-style distortion during low health in Desmond's gameplay as a sign of a constructed reality."
+          ],
+          "evidence_against": [
+            "The Valhalla entry frames Yggdrasil as one Isu tool among others, not evidence that the present-day world is simulated.",
+            "The 'reality is a simulation' lines are often read as metaphor, and the page that argues the simulation view labels its own argument as theorycrafting."
+          ],
+          "entities": [
+            "Yggdrasil",
+            "Isu",
+            "Calculations",
+            "Animus",
+            "Layla Hassan",
+            "Desmond Miles",
+            "Shaun Hastings",
+            "Sky Woman"
+          ],
+          "first_seen": "Argued on fan sites through the Origins and Valhalla years; the simulation framing appears in a 2010s Access the Animus page.",
+          "sources": [
+            {
+              "title": "Nothing is Real (Access the Animus)",
+              "url": "https://accesstheanimus.com/Nothing_is_Real.html",
+              "site": "fansite"
+            },
+            {
+              "title": "Assassin's Creed timeline and theories that might be true (WatchMojo)",
+              "url": "https://watchmojo.com/articles/assassins-creed-theories-that-might-be-true",
+              "site": "press"
+            }
+          ],
+          "angle": "isu"
+        }
+      ]
+    },
+    {
+      "id": "theory-minerva-was-the-real-villain",
+      "output": "data/entities/theory/theory-minerva-was-the-real-villain.json",
+      "candidates": [
+        {
+          "title": "Minerva was the real villain, not Juno",
+          "claim": "Minerva, not Juno, may be the real manipulator, and Juno's release may have been Minerva's doing for her own revenge.",
+          "status": "open",
+          "status_reason": "No release has settled whether Minerva or Juno was in the right; Valhalla documented Juno's own treachery but did not clear Minerva.",
+          "popularity": "known",
+          "summary": "The theory argues that Minerva's warnings to Desmond not to trust Juno may be self-serving. Fans point out that Minerva and Jupiter sealed Juno away and later sent a message through Revelations, and speculate that Minerva may want revenge for Juno's release. Critics answer that Juno's documented manipulation gives Minerva a clear reason to act.",
+          "evidence_for": [
+            "Minerva warns Desmond not to trust Juno, and fans argue that a warning from a rival can be self-serving.",
+            "Minerva and Jupiter sealed Juno away, and the author of the Juno argument notes they sent a corrective message through Revelations.",
+            "WatchMojo cites Black Flag and Rogue for Juno's disappearance, which fans use to question how much of the Temple story is settled."
+          ],
+          "evidence_against": [
+            "Valhalla's Animus Anomalies show Juno secretly helping Odin steal the seventh method and using the Eye to manipulate humanity, which backs Minerva's response.",
+            "The Minerva wiki records that Minerva and Jupiter stripped Juno of her title only after these treacheries were found."
+          ],
+          "entities": [
+            "Minerva",
+            "Juno",
+            "Jupiter",
+            "Desmond Miles",
+            "Revelations",
+            "Odin",
+            "Eye of Minerva"
+          ],
+          "first_seen": "Raised on fan theory sites and in WatchMojo style lists after Assassin's Creed III.",
+          "sources": [
+            {
+              "title": "Assassin's Creed theories that might be true (WatchMojo)",
+              "url": "https://watchmojo.com/articles/assassins-creed-theories-that-might-be-true",
+              "site": "press"
+            },
+            {
+              "title": "The end of an Era, Part II (Access the Animus)",
+              "url": "https://accesstheanimus.com/The_end_of_an_Era_Part2.html",
+              "site": "fansite"
+            }
+          ],
+          "angle": "isu"
+        }
+      ]
+    },
+    {
+      "id": "theory-the-film-is-canon",
+      "output": "data/entities/theory/theory-the-film-is-canon.json",
+      "candidates": [
+        {
+          "title": "The 2016 film is part of the games' canon",
+          "claim": "The Assassin's Creed film shares a universe with the games and has real consequences for them.",
+          "status": "open",
+          "status_reason": "No release has settled it. Later games such as Origins and Unity were read by fans as tying back to the film, but the official position stays unclear.",
+          "popularity": "widespread",
+          "summary": "Fans argue the film is not a standalone adaptation. The Apple of Eden, Callum Lynch's ancestors and characters like Shao Jun and Sofia Rikkin are cited as links. Critics of the idea point out that the film follows no game characters, so the link rests on shared objects and names.",
+          "evidence_for": [
+            "The Apple of Eden is central in both the film and the games (Looper, summarising the film).",
+            "Callum Lynch sees Arno Dorian in the Animus, a link to Unity (Looper, summarising the film).",
+            "Baptiste, Yusuf Tazim, Duncan Walpole and Shao Jun appear as allies, tying film figures to game characters (Looper).",
+            "Origins reveals that Sofia Rikkin worked with Layla Hassan on Animus technology (Looper, citing Origins)."
+          ],
+          "evidence_against": [
+            "The film follows no established video game characters, so the link is shared objects and names rather than a plot line (Looper).",
+            "The article itself says fans remain confused and that it is unknown whether later adaptations will be canonical (Looper)."
+          ],
+          "entities": [
+            "Callum Lynch",
+            "Aguilar de Nerha",
+            "Sofia Rikkin",
+            "Layla Hassan",
+            "Arno Dorian",
+            "Shao Jun",
+            "Baptiste",
+            "Yusuf Tazim",
+            "Duncan Walpole",
+            "Apple of Eden"
+          ],
+          "first_seen": "Circulating since the film's 2016 release; the film's canon status was debated in fan forums and press",
+          "sources": [
+            {
+              "title": "Is Michael Fassbender's Assassin's Creed Movie Part Of The Games' Canon?",
+              "url": "https://www.looper.com/992133/is-michael-fassbenders-assassins-creed-movie-part-of-the-games-canon/",
+              "site": "press"
+            }
+          ],
+          "angle": "canon-and-retcons"
+        },
+        {
+          "title": "The film erased Assassin's Creed II: Discovery",
+          "claim": "Assassin's Creed II: Discovery was dropped from canon to make room for the 2016 film.",
+          "status": "officially-denied",
+          "status_reason": "Ubisoft's content head reportedly reviewed the wiki editors' case in 2017 and declared Discovery canon again, according to the archived letter and the wiki's own note on the AMA.",
+          "popularity": "known",
+          "summary": "After the film was made, Ubisoft reportedly treated Discovery as non-canon. Wiki editors pushed back, arguing the film and game could be reconciled and that Discovery's characters already appear in other works. Fans saw the reversal as a sign that canon decisions could be made arbitrarily.",
+          "evidence_for": [
+            "The film introduces a Council of Elders above the Guardians and only one Apple of Eden, which fans said clashed with Discovery's setup (cited in the wiki letter).",
+            "Wiki editors reported that Discovery had been treated as non-canon mainly because of the film's development (archive page, summarising a 2017 reply)."
+          ],
+          "evidence_against": [
+            "Ezio's suspicion that Torquemada is a Templar is inference, not proof, so the film and game can coexist (wiki letter).",
+            "Discovery's characters and references appear in Brotherhood, Project Legacy, Identity and Rogue, which the editors said made removal costly (wiki letter)."
+          ],
+          "entities": [
+            "Assassin's Creed II: Discovery",
+            "Ezio Auditore",
+            "Torquemada",
+            "Luis de Santangel",
+            "Raphael Sanchez",
+            "Christopher Columbus",
+            "Council of Elders",
+            "Apple of Eden"
+          ],
+          "first_seen": "Wiki editors' open letter to Ubisoft, 2017, after the film's release debate; the non-canon announcement itself is only known second-hand",
+          "sources": [
+            {
+              "title": "Assassin's Creed Wiki: General Archives / On Discovery's canonicity",
+              "url": "https://assassinscreedwiki.accesstheanimus.com/wiki/Assassin%27s_Creed_Wiki:General_Archives/On_Discovery%27s_canonicity",
+              "site": "fansite"
+            },
+            {
+              "title": "Assassin's Creed Wiki board thread: open letter on Discovery's canon status (2017)",
+              "url": "https://assassinscreedwiki.accesstheanimus.com/wiki/Board_Thread:Series_general_discussion/@comment-18014300-20170331201308",
+              "site": "fansite"
+            }
+          ],
+          "angle": "canon-and-retcons"
+        }
+      ]
+    }
+  ]
+}

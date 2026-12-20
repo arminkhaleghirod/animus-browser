@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 100,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-the-essential-guide",
+      "title": "Assassin's Creed: The Essential Guide",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-the-essential-guide.wiki",
+      "source_chars": 6591,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-the-essential-guide.json",
+      "appears_in": []
+    }
+  ]
+}

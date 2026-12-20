@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 69,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "monteriggioni-artifacts",
+      "title": "Monteriggioni artifacts",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/mo/monteriggioni-artifacts.wiki",
+      "source_chars": 5323,
+      "wikipedia": null,
+      "output": "data/entities/concept/monteriggioni-artifacts.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Five Ezio-era items Desmond collects in present-day Monteriggioni."
+        }
+      ]
+    },
+    {
+      "id": "helix-credit",
+      "title": "Helix Credit",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/he/helix-credit.wiki",
+      "source_chars": 5142,
+      "wikipedia": null,
+      "output": "data/entities/concept/helix-credit.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Currency of the present-day Helix framework"
+        }
+      ]
+    },
+    {
+      "id": "shinto",
+      "title": "Shinto",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sh/shinto.wiki",
+      "source_chars": 4483,
+      "wikipedia": null,
+      "output": "data/entities/concept/shinto.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Shrines central to the story and the Shinto controversy."
+        }
+      ]
+    },
+    {
+      "id": "jotnar",
+      "title": "Jötnar",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/jo/jotnar.wiki",
+      "source_chars": 4054,
+      "wikipedia": null,
+      "output": "data/entities/concept/jotnar.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Giants of Norse myth who appear in the mythology plot."
+        }
+      ]
+    }
+  ]
+}

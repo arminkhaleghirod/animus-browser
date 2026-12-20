@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-unity",
+  "title": "Assassin's Creed: Unity",
+  "batch": 6,
+  "of": 6,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-unity/06.md",
+  "pages": [
+    {
+      "title": "Buried Words",
+      "slug": "buried-words",
+      "path": "research/cache/acwiki/text/bu/buried-words.wiki",
+      "date": "3 August 1794",
+      "location": "Franciade, French Republic",
+      "source": "Arno Dorian",
+      "length": 8235
+    },
+    {
+      "title": "The Book Thief",
+      "slug": "the-book-thief",
+      "path": "research/cache/acwiki/text/th/the-book-thief.wiki",
+      "date": "4 August 1794",
+      "location": "Franciade, French Republic",
+      "source": "Arno Dorian",
+      "length": 10328
+    },
+    {
+      "title": "A Shadow from the Past",
+      "slug": "a-shadow-from-the-past",
+      "path": "research/cache/acwiki/text/a-/a-shadow-from-the-past.wiki",
+      "date": "4 August 1794",
+      "location": "Franciade, French Republic",
+      "source": "Arno Dorian",
+      "length": 3647
+    },
+    {
+      "title": "Raising the Dead",
+      "slug": "raising-the-dead",
+      "path": "research/cache/acwiki/text/ra/raising-the-dead.wiki",
+      "date": "5 August 1794",
+      "location": "Franciade, French Republic",
+      "source": "Arno Dorian",
+      "length": 4699
+    },
+    {
+      "title": "Under Lock and Key",
+      "slug": "under-lock-and-key",
+      "path": "research/cache/acwiki/text/un/under-lock-and-key.wiki",
+      "date": "6 August 1794",
+      "location": "Franciade, French Republic",
+      "source": "Arno Dorian",
+      "length": 3609
+    },
+    {
+      "title": "A Crown of Thorns",
+      "slug": "a-crown-of-thorns",
+      "path": "research/cache/acwiki/text/a-/a-crown-of-thorns.wiki",
+      "date": "7 August 1794",
+      "location": "Franciade, French Republic",
+      "source": "Arno Dorian",
+      "length": 6362
+    }
+  ]
+}

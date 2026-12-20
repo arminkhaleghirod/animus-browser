@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 18,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "the-last-maharaja",
+      "title": "The Last Maharaja",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-last-maharaja.wiki",
+      "source_chars": 1777,
+      "wikipedia": null,
+      "output": "data/entities/media/the-last-maharaja.json",
+      "appears_in": []
+    }
+  ]
+}

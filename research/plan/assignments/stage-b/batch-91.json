@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 91,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "iga",
+      "title": "Iga",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ig/iga.wiki",
+      "source_chars": 3025,
+      "wikipedia": null,
+      "output": "data/entities/location/iga.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Naoe's home province and the Iga ikki stronghold."
+        }
+      ]
+    },
+    {
+      "id": "kyoto",
+      "title": "Kyoto",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ky/kyoto.wiki",
+      "source_chars": 2824,
+      "wikipedia": null,
+      "output": "data/entities/location/kyoto.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Imperial capital where Nobunaga's power and Honnō-ji fall."
+        }
+      ]
+    },
+    {
+      "id": "whitechapel",
+      "title": "Whitechapel",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/wh/whitechapel.wiki",
+      "source_chars": 2819,
+      "wikipedia": null,
+      "output": "data/entities/location/whitechapel.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Borough the twins seize from the Blighters"
+        }
+      ]
+    },
+    {
+      "id": "tiber-island",
+      "title": "Tiber Island",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ti/tiber-island.wiki",
+      "source_chars": 2672,
+      "wikipedia": null,
+      "output": "data/entities/location/tiber-island.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Ezio's base of operations in Rome."
+        }
+      ]
+    }
+  ]
+}

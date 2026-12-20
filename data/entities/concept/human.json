@@ -1,0 +1,689 @@
+{
+  "id": "human",
+  "type": "concept",
+  "wiki_title": "Human",
+  "name": "Human",
+  "aliases": [
+    "Humans",
+    "Homo sapiens"
+  ],
+  "tagline": "The species the series follows, with an origin its games reveal over time",
+  "summary": "Humans are the dominant species on Earth and the one every Assassin, Templar and Animus subject belongs to. The series treats them as more than ordinary people: their origin and their bloodlines drive its main conflict. Some bloodlines have unusual abilities.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -75145,
+    "end": 2012,
+    "label": "From Project Anthropos to the present day"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Made by the Isu",
+      "body": "||@Assassin's Creed II: Humans are an engineered species. The [[Isu]] began Project Anthropos around 2161 [[Isu Era]], about 75,145 BCE, under [[Yaldabaoth]], [[Saklas]] and [[Samael]], and bred a docile workforce from an existing primate stock. Their scientist [[Phanes]] made the first success by altering that species' DNA. Other members of the genus *Homo*, such as Neanderthals, were built for military service, and *Homo sapiens* for labour.||\n\n||@Assassin's Creed II: The Isu fitted their workers with a [[neurotransmitter]] that certain Pieces of Eden could command, so the workers saw their makers as gods. Interbreeding produced [[hybrid]]s without it, immune to the Pieces. About 300 years later they were numerous enough to confront the Isu, and the hybrids [[Adam]] and [[Eve]] stole an [[Apples of Eden|Apple of Eden]] and began the decade-long [[Human-Isu War]]. A solar flare, the [[Great Catastrophe]], then nearly destroyed both races.||",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "heading": "After the Catastrophe",
+      "body": "||@Assassin's Creed II: Human numbers let the species survive. Humans and the surviving Isu together built at least three [[Vatican Vault|vaults]] beneath what became [[Rome]], as a warning to later generations. The Isu died out within about a century, and humans kept worshipping them as gods until monotheistic faiths such as [[Judaism]], [[Christianity]] and [[Islam]] spread. A few groups kept the old worship, while others, among them the [[Assassins]] and [[Templars]], came to see the Isu for what they were.|| ||@Assassin's Creed: By the 12th century their leaders held that miracles such as the parting of the [[Red Sea]] and the war at Troy had been worked with [[Piece of Eden|Pieces of Eden]].||\n\n||@Assassin's Creed II: In 1499 [[Ezio Auditore da Firenze|Ezio Auditore]] opened a [[Vatican Vault|vault]] in Rome and met the projection of [[Minerva]], who warned that humanity faced the disaster her species had suffered. The knowledge faded again, and in 2012 [[Desmond Miles]] saw the same warning through the [[Animus]] while reliving Ezio's [[Genetic memory|genetic memories]].||",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed"
+      ]
+    },
+    {
+      "heading": "Bloodlines and Isu DNA",
+      "body": "||@Assassin's Creed: Unity: An ordinary human of the 21st century has roughly 0.0002% to 0.0005% Isu DNA. Bloodlines close to the original hybrids carry far more, and the [[Sage]]s carry about 5% to 6%.|| ||@Assassin's Creed: Odyssey: Descendants of the hybrids show extra strength and dexterity, a limited [[Eagle Vision]], and an ability to use Pieces of Eden without losing their minds.|| ||@Assassin's Creed II: Ezio could open the vault with a [[Staves of Eden|Staff]] and an Apple of Eden together, while the fully human [[Rodrigo Borgia]] could not.|| ||@Assassin's Creed: Revelations: [[Clay Kaczmarek]], a descendant of hybrids, correctly guessed that interbreeding had removed the neurotransmitter's hold.||\n\n||@Assassin's Creed: Odyssey: In the 5th century BCE such people were taken for descendants of the gods, and [[Kassandra]] and [[Alexios]] were called demigods.|| ||@Legacy of the First Blade: The [[Order of the Ancients]] named them \"Tainted Ones\" and treated them as less than human.||\n\n||@Assassin's Creed II: The [[Templars]] knew the truth about the Isu. By 1997 they had planted fake skeletons in [[Ethiopia]] to cover the gap in the fossil record between early hominids and modern humans.||",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed II",
+        "Legacy of the First Blade"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": -75145,
+      "circa": true,
+      "label": "c. 75,145 BCE",
+      "text": "Project Anthropos begins in 2161 Isu Era under Yaldabaoth, Saklas and Samael.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Isu",
+        "Project Anthropos",
+        "Yaldabaoth",
+        "Saklas",
+        "Samael"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": -500,
+      "circa": true,
+      "label": "5th century BCE",
+      "text": "People descended from hybrids are taken for children of the gods and called demigods, while the Order of the Ancients calls them Tainted Ones.",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Legacy of the First Blade"
+      ],
+      "refs": [
+        "Kassandra",
+        "Alexios",
+        "Order of the Ancients"
+      ]
+    },
+    {
+      "year": 1100,
+      "circa": true,
+      "label": "12th century",
+      "text": "Assassin and Templar leaders regard the gods of religion as an illusion, since Pieces of Eden had worked the miracles credited to them.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Assassins",
+        "Templars"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Ezio Auditore enters a vault beneath Rome and meets Minerva's projection, who warns him of a catastrophe to come.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Minerva",
+        "Vatican Vault"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1997,
+      "label": "1997",
+      "text": "The Templars plant fake skeletons in Ethiopia to cover the gap in the fossil record.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Ethiopia",
+      "refs": [
+        "Templars"
+      ],
+      "spoiler": "minor"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Desmond Miles relives Ezio's memories in the Animus and sees the warning.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Animus"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "their makers",
+      "note": "Engineered as workers and soldiers and later worshipped as gods.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Hybrid",
+      "kind": "ancestor-of",
+      "label": "hybrid descendants",
+      "note": "Interbreeding with the Isu produced the hybrids.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Project Anthropos",
+      "kind": "participated-in",
+      "label": "origin of the species",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Human-Isu War",
+      "kind": "participated-in",
+      "label": "the war against the Isu",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Great Catastrophe",
+      "kind": "participated-in",
+      "label": "survivors of the catastrophe",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Phanes",
+      "kind": "created-by",
+      "label": "Isu scientist",
+      "note": "Made the first successful modification of the pre-existing species.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Adam",
+      "kind": "ancestor-of",
+      "label": "first hybrid",
+      "note": "Adam and Eve are hybrids who stole an Apple of Eden.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Eve",
+      "kind": "ancestor-of",
+      "label": "first hybrid",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Altaïr's Chronicles",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Bloodlines",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Lineage",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed (Les Deux Royaumes comics)",
+      "role": "minor",
+      "note": "Ambiguously canonical appearance."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "major",
+      "note": "Glyph 20 and Minerva's projection in the Vatican Vault explain where humans came from."
+    },
+    {
+      "media": "Battle of Forlì (DLC)",
+      "role": "minor"
+    },
+    {
+      "media": "Bonfire of the Vanities (DLC)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Fall",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "supporting",
+      "note": "Juno speaks of humanity as the Isu's last hope; the Animi Training Program recruits appear."
+    },
+    {
+      "media": "The Da Vinci Disappearance",
+      "role": "minor"
+    },
+    {
+      "media": "Copernicus Conspiracy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Embers",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Ascendance",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "supporting",
+      "note": "Clay Kaczmarek theorizes that hybrid bloodlines lack the neurotransmitter."
+    },
+    {
+      "media": "The Lost Archive",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Chain",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "minor"
+    },
+    {
+      "media": "The Tyranny of King Washington",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed 4: Hawk",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "minor"
+    },
+    {
+      "media": "Freedom Cry",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Awakening",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Brahman",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed 5: El Cakr",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "supporting",
+      "note": "Gives the share of Isu DNA in ordinary humans and in the Sages."
+    },
+    {
+      "media": "Dead Kings",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Unity (novel)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: China",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "minor"
+    },
+    {
+      "media": "The Darwin and Dickens Conspiracy",
+      "role": "minor"
+    },
+    {
+      "media": "The Dreadful Crimes",
+      "role": "minor"
+    },
+    {
+      "media": "The Last Maharaja",
+      "role": "minor"
+    },
+    {
+      "media": "Jack the Ripper (DLC)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: India",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: Russia",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "minor",
+      "note": "Ambiguously canonical appearance."
+    },
+    {
+      "media": "Assassin's Creed (Titan Comics)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Locus",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Templars",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Heresy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed (film)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Official Movie Novelization",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Tomb of the Khan",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Uprising",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Unity: Arno's Chronicles",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Origins – Desert Oath",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "minor"
+    },
+    {
+      "media": "The Hidden Ones (DLC)",
+      "role": "minor"
+    },
+    {
+      "media": "The Curse of the Pharaohs",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Fate of the Gods",
+      "role": "minor"
+    },
+    {
+      "media": "Discovery Tour: Ancient Egypt",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting",
+      "note": "Hybrid descendants are called demigods or Tainted Ones."
+    },
+    {
+      "media": "Legacy of the First Blade",
+      "role": "supporting",
+      "note": "The Order of the Ancients calls such people Tainted Ones."
+    },
+    {
+      "media": "The Fate of Atlantis",
+      "role": "supporting",
+      "note": "Humans are shown fleeing Atlantis."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "minor"
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Ming Storm",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Blade of Shao Jun",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Dynasty",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "supporting",
+      "note": "Layla Hassan's files date Project Anthropos."
+    },
+    {
+      "media": "The Legend of Beowulf",
+      "role": "minor"
+    },
+    {
+      "media": "The Way of the Berserker",
+      "role": "minor"
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "minor"
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "minor"
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "minor"
+    },
+    {
+      "media": "The Forgotten Saga",
+      "role": "minor"
+    },
+    {
+      "media": "Shared History",
+      "role": "minor"
+    },
+    {
+      "media": "The Last Chapter",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Blood Brothers",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Song of Glory",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Fragments",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Highlands Children",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Witches of the Moors",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "minor"
+    },
+    {
+      "media": "Roma (expansion pack)",
+      "role": "minor"
+    },
+    {
+      "media": "Creed vs Crows",
+      "role": "minor"
+    },
+    {
+      "media": "Tokyo XXI",
+      "role": "minor"
+    },
+    {
+      "media": "Apocalypse",
+      "role": "minor"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Sword of the White Horse",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Forgotten Myths",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Escape Room Puzzle Book",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – The Hidden Codex",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Golden City",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "minor"
+    },
+    {
+      "media": "The Forty Thieves",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Mirage – Daughter of No One",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Mirage – A Soar of Eagles",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "minor"
+    },
+    {
+      "media": "Thrown to the Dogs",
+      "role": "minor"
+    },
+    {
+      "media": "Claws of Awaji",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Shadows – Tales of Iga",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Jade",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Human",
+      "url": "https://assassinscreed.fandom.com/wiki/Human",
+      "site": "acwiki"
+    }
+  ]
+}

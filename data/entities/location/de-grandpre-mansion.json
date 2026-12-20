@@ -1,0 +1,120 @@
+{
+  "id": "de-grandpre-mansion",
+  "type": "location",
+  "wiki_title": "De Grandpré Mansion",
+  "name": "De Grandpré Mansion",
+  "aliases": [],
+  "tagline": "Three-storey villa in New Orleans, home of the merchant Philippe de Grandpré and his family",
+  "summary": "The de Grandpré mansion was a three-storey villa in New Orleans, owned by the French merchant Philippe de Grandpré in the eighteenth century. It was the home of his family and servants, including his daughter Aveline, and is a setting of *Assassin's Creed III: Liberation*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1776,
+    "end": 1777,
+    "label": "Colonial New Orleans"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "New Orleans",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "A merchant's house in New Orleans",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "The de Grandpré mansion was a villa in [[New Orleans]], the home of the [[France|French]] [[Merchants|merchant]] [[Philippe de Grandpré]], his family and the [[Slavery|servants]] of the household. ||Philippe died in 1776 and the house passed to his wife, [[Madeleine de L'Isle]].|| In 1777 his daughter [[Aveline de Grandpré]], secretly an [[Assassins|Assassin]], ||confronted Madeleine there after learning that she was a [[Master Templar]]||."
+    },
+    {
+      "heading": "The building and its grounds",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "The house sat on sloping ground atop a raised foundation, and twin staircases climbed to its front door. A passage under the building opened onto a large backyard. A [[Pigeon coops|pigeon coop]] stood there, and Aveline sometimes collected messages in it from [[Gérald Blanc]].\n\nThe ground floor had a large dining room with a harpsichord and a staircase up to the first floor. Besides the front door there were two others: one to the rear balcony, one to the slaves' quarters. The first floor held several rooms, among them Philippe and Madeleine's bedroom. Aveline's bedroom was the only room on the second floor."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "Philippe de Grandpré dies. Ownership of the mansion passes to his wife, Madeleine de L'Isle.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Philippe de Grandpré",
+        "Madeleine de L'Isle"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Aveline de Grandpré confronts Madeleine at the mansion after finding out that Madeleine is a Master Templar.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "De Grandpré Mansion",
+      "refs": [
+        "Aveline de Grandpré",
+        "Madeleine de L'Isle"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Madeleine de L'Isle dies.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Madeleine de L'Isle"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "New Orleans",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Philippe de Grandpré",
+      "kind": "owned-by",
+      "label": "merchant and first owner",
+      "until": 1776
+    },
+    {
+      "to": "Madeleine de L'Isle",
+      "kind": "owned-by",
+      "label": "widow and second owner",
+      "from": 1776,
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "setting",
+      "note": "Family home where Aveline confronts Madeleine."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "On entering the mansion, Aveline's outfit switches automatically to the lady persona. On leaving, her outfit depends on the exit she takes: the front door gives the lady outfit, a side door the slave outfit and her bedroom window the Assassin outfit.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "De Grandpré Mansion",
+      "url": "https://assassinscreed.fandom.com/wiki/De_Grandpr%C3%A9_Mansion",
+      "site": "acwiki"
+    }
+  ]
+}

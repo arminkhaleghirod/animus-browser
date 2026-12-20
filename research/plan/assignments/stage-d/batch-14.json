@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 14,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "freedom-cry",
+      "title": "Freedom Cry",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fr/freedom-cry.wiki",
+      "source_chars": 7855,
+      "wikipedia": null,
+      "output": "data/entities/media/freedom-cry.json",
+      "appears_in": []
+    }
+  ]
+}

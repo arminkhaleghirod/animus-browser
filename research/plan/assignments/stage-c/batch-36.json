@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 36,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "laetitia-england",
+      "title": "Laetitia England",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/la/laetitia-england.wiki",
+      "source_chars": 7263,
+      "wikipedia": null,
+      "output": "data/entities/character/laetitia-england.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Abstergo agent in the multiplayer story arc"
+        }
+      ]
+    },
+    {
+      "id": "shahkulu",
+      "title": "Shahkulu",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sh/shahkulu.wiki",
+      "source_chars": 7089,
+      "wikipedia": null,
+      "output": "data/entities/character/shahkulu.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "antagonist",
+          "note": "Palaiologos partner holding Dilara in Derinkuyu"
+        }
+      ]
+    },
+    {
+      "id": "florence-nightingale",
+      "title": "Florence Nightingale",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fl/florence-nightingale.wiki",
+      "source_chars": 7013,
+      "wikipedia": null,
+      "output": "data/entities/character/florence-nightingale.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Lambeth Asylum physician improving local medical care"
+        }
+      ]
+    }
+  ]
+}

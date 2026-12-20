@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 95,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "kenway-mansion",
+      "title": "Kenway Mansion",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ke/kenway-mansion.wiki",
+      "source_chars": 8961,
+      "wikipedia": null,
+      "output": "data/entities/location/kenway-mansion.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Where the twins find Edward Kenway's Shroud clues"
+        }
+      ]
+    },
+    {
+      "id": "dublin",
+      "title": "Dublin",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/du/dublin.wiki",
+      "source_chars": 8345,
+      "wikipedia": null,
+      "output": "data/entities/location/dublin.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Irish Viking city where Eivor's cousin Bárid rules in 879."
+        }
+      ]
+    },
+    {
+      "id": "assassin-tombs",
+      "title": "Assassin Tombs",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-tombs.wiki",
+      "source_chars": 8314,
+      "wikipedia": null,
+      "output": "data/entities/location/assassin-tombs.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Hidden tombs whose seals Ezio collects"
+        }
+      ]
+    },
+    {
+      "id": "osaka",
+      "title": "Osaka",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/os/osaka.wiki",
+      "source_chars": 7493,
+      "wikipedia": null,
+      "output": "data/entities/location/osaka.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Later Osaka Brotherhood seat, tied to the modern Assassins."
+        }
+      ]
+    }
+  ]
+}

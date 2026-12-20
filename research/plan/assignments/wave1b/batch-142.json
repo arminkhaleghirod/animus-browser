@@ -1,0 +1,81 @@
+{
+  "assignment": "wave1b",
+  "batch": 142,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "palace-of-versailles",
+      "title": "Palace of Versailles",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/pa/palace-of-versailles.wiki",
+      "source_chars": 4084,
+      "wikipedia": null,
+      "output": "data/entities/location/palace-of-versailles.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Where Shay finds and takes the box from Dorian."
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Where Charles Dorian is killed and Arno meets Élise."
+        }
+      ]
+    },
+    {
+      "id": "giza",
+      "title": "Giza",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/gi/giza.wiki",
+      "source_chars": 4028,
+      "wikipedia": null,
+      "output": "data/entities/location/giza.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Bent Pyramid and Great Pyramid; Rudjek's death."
+        }
+      ]
+    },
+    {
+      "id": "river-valley",
+      "title": "River Valley",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ri/river-valley.wiki",
+      "source_chars": 3674,
+      "wikipedia": null,
+      "output": "data/entities/location/river-valley.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Hudson River Valley, main land region of the game."
+        }
+      ]
+    },
+    {
+      "id": "viana-castle",
+      "title": "Viana Castle",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/vi/viana-castle.wiki",
+      "source_chars": 3588,
+      "wikipedia": null,
+      "output": "data/entities/location/viana-castle.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Spanish castle where Ezio finally defeats Cesare in 1507."
+        }
+      ]
+    }
+  ]
+}

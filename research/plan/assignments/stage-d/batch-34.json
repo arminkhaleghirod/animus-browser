@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 34,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-project-legacy",
+      "title": "Assassin's Creed: Project Legacy",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-project-legacy.wiki",
+      "source_chars": 16224,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-project-legacy.json",
+      "appears_in": []
+    }
+  ]
+}

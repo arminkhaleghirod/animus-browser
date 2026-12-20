@@ -1,0 +1,150 @@
+{
+  "id": "jotnar",
+  "type": "concept",
+  "wiki_title": "Jötnar",
+  "name": "Jötnar",
+  "aliases": [
+    "Jötunn",
+    "giants",
+    "trolls"
+  ],
+  "tagline": "Towering shape-changing beings of Jötunheimr who claimed descent from Ymir",
+  "summary": "The jötnar (singular jötunn) were a major faction who lived mostly in Jötunheimr under their king Suttungr. They are the giants of Norse myth, and in *Assassin's Creed: Valhalla* they are shape-changers who worked illusions and fought the Isu factions of the Æsir and the Vanir.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "label": "Norse myth"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Who the jötnar were",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Dawn of Ragnarök"
+      ],
+      "body": "The jötnar were a major faction, based mostly in [[Jötunheimr]] and ruled by their king, [[Jupiter|Suttungr]]. A separate group of them, the [[Muspels]], lived in [[Múspellsheimr]] under [[Surtr]], though Suttungr held absolute dominion over the jötnar as a whole. As in [[Norse mythology]], they came into regular conflict with Isu factions such as the [[Æsir]] and the [[Vanir]].\n\nThey claimed sole descent from [[Ymir]], the first primeval being, created in the chaotic void of [[Ginnungagap]]. They were towering, and people called them giants for their size or trolls for what they took to be misshapen looks. In fact the jötnar were shape-changers able to take any form, and they were known for mastery of weaving and manipulating illusions. Illusions of this kind turned up across the regions of Jötunheimr when [[Eivor]] relived [[Odin]]'s memories."
+    },
+    {
+      "heading": "Descendants and rumors of descent",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Last Descendants – Fate of the Gods"
+      ],
+      "body": "The trickster god [[Loki]] was half jötunn. ||@Assassin's Creed: Valhalla: His affair with the giantess [[Aletheia|Angrboða]] produced [[Fenrir]], [[Jörmungandr]] and [[Hel]], all of whom later fought the gods at [[Ragnarök]].||\n\nIn the 10th century [[Thorvald Hjaltason]] considered that [[Östen Jorundsson]] might be the child of such a union while looking for reliable men for his war band."
+    }
+  ],
+  "moments": [
+    {
+      "year": 900,
+      "circa": true,
+      "label": "10th century",
+      "text": "While recruiting for his war band, Thorvald Hjaltason wonders whether Östen Jorundsson could be the offspring of a human and a jötunn.",
+      "media": [
+        "Assassin's Creed: Last Descendants – Fate of the Gods"
+      ],
+      "refs": [
+        "Thorvald Hjaltason",
+        "Östen Jorundsson"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ymir",
+      "kind": "descendant-of",
+      "label": "Claimed ancestor",
+      "note": "The jötnar claimed sole descent from the first primeval being."
+    },
+    {
+      "to": "Jupiter",
+      "kind": "commanded-by",
+      "label": "King Suttungr",
+      "note": "Suttungr ruled the jötnar and had absolute dominion over them."
+    },
+    {
+      "to": "Muspels",
+      "kind": "relative-of",
+      "label": "Fire-realm group",
+      "note": "The Muspels were a separate group of jötnar in Múspellsheimr under Surtr."
+    },
+    {
+      "to": "Jötunheimr",
+      "kind": "based-in",
+      "label": "Homeland",
+      "note": "They operated mainly in Jötunheimr."
+    },
+    {
+      "to": "Æsir",
+      "kind": "enemy-of",
+      "label": "Regular conflict",
+      "note": "They often clashed with the Æsir."
+    },
+    {
+      "to": "Vanir",
+      "kind": "enemy-of",
+      "label": "Regular conflict",
+      "note": "They often clashed with the Vanir."
+    },
+    {
+      "to": "Loki",
+      "kind": "relative-of",
+      "label": "Half-jötunn",
+      "note": "Loki was half jötunn."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Last Descendants – Fate of the Gods",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major"
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "major"
+    },
+    {
+      "media": "The Forgotten Saga",
+      "role": "minor",
+      "note": "Simulation only."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "mentioned"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "Referred to as \"ice giants\"."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Forgotten Myths",
+      "role": "minor"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Most jötnar are shown with pale blue skin, although Norse myth never describes a jötunn as blue. The ice-like coloring matches the Frost Giants of the 2011 film *Thor* and of *Dungeons & Dragons*. Surtr, who has no tie to ice, lacks it, which suggests the color reflects their environment and does not mark a subspecies.",
+      "kind": "history",
+      "certainty": "inferred"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jötnar",
+      "url": "https://assassinscreed.fandom.com/wiki/J%C3%B6tnar",
+      "site": "acwiki"
+    }
+  ]
+}

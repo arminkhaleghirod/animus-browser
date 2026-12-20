@@ -1,0 +1,163 @@
+{
+  "id": "mjolnir",
+  "type": "artifact",
+  "wiki_title": "Mjölnir",
+  "name": "Mjölnir",
+  "aliases": [],
+  "tagline": "War hammer Piece of Eden that gave the Isu Thor control of lightning",
+  "summary": "Mjölnir is a Piece of Eden shaped as a war hammer, the personal weapon of the Isu Thor of the Æsir. It projects electric blasts and stuns nearby opponents. A Viking of the Raven Clan, Eivor Varinsdottir, claimed it in the late 9th century CE.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -75000,
+    "end": 878,
+    "label": "Isu Era to the Viking Age"
+  },
+  "facts": {
+    "kind": "piece-of-eden",
+    "powers": [
+      "projecting electric energy blasts",
+      "stunning surrounding opponents",
+      "harnessing lightning and thunder"
+    ],
+    "status": "Held by Eivor Varinsdottir from about 878; current whereabouts unknown"
+  },
+  "sections": [
+    {
+      "heading": "Thor's hammer",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The first wielder of Mjölnir was [[Thor]], an [[Isu]] of the [[Æsir]], the Northern European group. He used its electrical powers together with his [[Thor's Set|personal armor]]. ||@Assassin's Creed: Valhalla: Thor wielded it until he died with the rest of the Æsir in the [[Great Catastrophe]], which humans later remembered as the myth of [[Ragnarök]]. The hammer was then lost until it was found embedded in a mountainside in [[Hordaland|Hordafylke]], [[Norway]].||"
+    },
+    {
+      "heading": "Eivor claims it",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "The Forgotten Saga"
+      ],
+      "body": "In the late 9th century CE [[Eivor Varinsdottir]] of the [[Raven Clan]] recovered the hammer and kept it. Her clan were Norsefolk who had moved to [[England]] to escape a Norway unified under [[Harald Fairhair]]. Eivor first took each piece of Thor's armor from powerful enemies across England, then returned to Norway for the hammer. She has held it from about 878.\n\nIn Eivor's dreams of [[Odin]] trying to rescue [[Baldr]] from [[Hel]], Odin can take and wield Mjölnir from guarded chests while crossing [[Niflheimr]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -75000,
+      "circa": true,
+      "label": "c. 75,000 BCE",
+      "text": "Thor's ownership of Mjölnir ends.",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Thor",
+        "Great Catastrophe"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "year": 878,
+      "circa": true,
+      "label": "c. 878",
+      "text": "Eivor Varinsdottir recovers Mjölnir in Hordafylke, Norway, after collecting Thor's armor in England.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Hordaland",
+      "refs": [
+        "Eivor Varinsdottir",
+        "Thor's Set"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Thor",
+      "kind": "wielded-by",
+      "label": "first wielder",
+      "note": "It was his personal weapon."
+    },
+    {
+      "to": "Thor",
+      "kind": "owned-by",
+      "label": "owner until the Great Catastrophe"
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "wielded-by",
+      "label": "finder"
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "owned-by",
+      "label": "owner from about 878"
+    },
+    {
+      "to": "Hordaland",
+      "kind": "located-in",
+      "label": "where it was found",
+      "note": "It lay embedded in a mountainside in Hordafylke."
+    },
+    {
+      "to": "Great Catastrophe",
+      "kind": "participated-in",
+      "label": "Thor's last battle",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major",
+      "note": "Eivor claims it in Norway after collecting Thor's armor."
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "mentioned",
+      "note": "Implied mention."
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Forgotten Saga",
+      "role": "minor",
+      "note": "Odin can wield it in Eivor's dreams of Niflheimr."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Blood Brothers",
+      "role": "mentioned"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "minor"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Sword of the White Horse",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Forgotten Myths",
+      "role": "minor"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Mjölnir",
+      "url": "https://assassinscreed.fandom.com/wiki/Mj%C3%B6lnir",
+      "site": "acwiki"
+    }
+  ]
+}

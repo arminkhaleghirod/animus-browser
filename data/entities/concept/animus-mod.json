@@ -1,0 +1,152 @@
+{
+  "id": "animus-mod",
+  "type": "concept",
+  "wiki_title": "Animus mod",
+  "name": "Animus mod",
+  "aliases": [
+    "Animus modification"
+  ],
+  "tagline": "A deliberate change to an Animus simulation so it departs from the memory it was recorded from",
+  "summary": "An Animus mod is a change to the DDS or Helix code of an Animus environment, so that the simulation differs from the genetic memory behind it. Mods add anachronistic weapons and clothing, swap mounts and companions, and in Abstergo Entertainment's hands rewrite whole lives. Some are accidents of a user's state of mind.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {},
+  "sections": [
+    {
+      "heading": "A change to the recorded memory",
+      "body": "An Animus mod is a deliberate change to the [[DDS]] or [[Helix]] code that builds an [[Animus]] environment. Content can be added, taken out or changed, and the simulation no longer matches the [[Genetic memory|genetic memory]] it was recorded from. The term first appears in *Assassin's Creed III: Liberation*, and the games after it use it for changes of very different size.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "Mods for entertainment",
+      "body": "Many mods exist to add things. The Unity Sword, a weapon based on one that [[Arno Dorian]] owned in the late 18th century, was inserted into the genetic memories of [[Shay Cormac]], who lived in the middle of that century.\n\nIn *Assassin's Creed: Odyssey*, [[Evie Frye]] and [[Bayek]] appear as lieutenants of the [[Adrestia]] inside the memories of [[Kassandra]], who lived well before either of them. The mounts and birds of Kassandra, Bayek, [[Basim Ibn Ishaq]] and [[Eivor Varinsdottir]] can be altered in the same way.",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Mirage",
+        "Assassin's Creed: Valhalla"
+      ]
+    },
+    {
+      "heading": "Abstergo Entertainment's edited memories",
+      "body": "[[Abstergo Entertainment]] pushed modification further with its 2012 video game *Liberation*. Billed as the memories of [[Aveline de Grandpré]], it had her defecting from the [[Assassins]] to the [[Templars]] and painted the Templars in a flattering light. ||@Assassin's Creed III: Liberation: The product was a badly distorted rework of the source memories. The hacking collective [[Erudito]] set out to restore the truth, so that players could see everything in Aveline's genetic memories.||\n\nTwo other in-universe games count as mods too: *Assassin's Creed: Rebellion*, made by Abstergo Entertainment, and *Assassin's Creed: Pirates*, attributed to [[Eustace the Monk]].",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed: Rebellion",
+        "Assassin's Creed: Pirates"
+      ]
+    },
+    {
+      "heading": "Mods nobody intended",
+      "body": "A mod can also be an accident: a user who enters a simulation upset or agitated can distort it. ||@Assassin's Creed: Origins: [[Layla Hassan]] did this while reliving Bayek's genetic memories in mental and emotional distress. Manifestations of the Egyptian deities [[Sekhmet]], [[Anubis]] and [[Sobek]] spawned inside the simulation and destabilized it.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Abstergo Entertainment releases *Liberation*, an Animus mod built on the memories of Aveline de Grandpré.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Abstergo Entertainment",
+        "Aveline de Grandpré"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Animus",
+      "kind": "part-of",
+      "label": "Animus",
+      "note": "A mod alters the output of an Animus environment."
+    },
+    {
+      "to": "Abstergo Entertainment",
+      "kind": "created-by",
+      "label": "maker of Liberation and Rebellion",
+      "note": "Its 2012 game *Liberation* is a mod of Aveline's memories."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "major",
+      "note": "Abstergo Entertainment's edited version of Aveline's memories, and the term's first appearance."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "minor",
+      "note": "An in-universe mod attributed to Eustace the Monk."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting",
+      "note": "The Unity Sword is inserted into Shay Cormac's memories."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Bayek's mount and bird can be altered, and Layla's distress spawns Sekhmet, Anubis and Sobek in the simulation."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "supporting",
+      "note": "Evie Frye and Bayek appear as Adrestia lieutenants, and Kassandra's mounts and birds can be altered."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "minor",
+      "note": "An in-universe mod by Abstergo Entertainment."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "minor",
+      "note": "Eivor's mounts and birds can be altered."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "minor",
+      "note": "Basim's mounts and birds can be altered."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The term also describes real-world content added through the Ubisoft Club or the Helix Store, such as the outfits that Bayek, Kassandra or Alexios, Basim and Eivor can wear. The canonicity of these items is doubtful.",
+      "kind": "continuity",
+      "certainty": "disputed"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Animus mod",
+      "url": "https://assassinscreed.fandom.com/wiki/Animus_mod",
+      "site": "acwiki"
+    }
+  ]
+}

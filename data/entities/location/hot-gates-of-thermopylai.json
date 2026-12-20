@@ -1,0 +1,94 @@
+{
+  "id": "hot-gates-of-thermopylai",
+  "type": "location",
+  "wiki_title": "Hot Gates of Thermopylai",
+  "name": "Hot Gates of Thermopylai",
+  "aliases": [
+    "Thermopylai"
+  ],
+  "tagline": "Narrow pass in Malis, Greece, and the site of the Battle of Thermopylae",
+  "summary": "The Hot Gates of Thermopylai is a narrow passage on a hill in the region of Malis in Greece. In antiquity it was the main route between Thessaly and Lokris. It appears in *Assassin's Creed: Odyssey* and its Discovery Tour.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -431,
+    "label": "Classical Greece, 5th century BCE"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Malis",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "The pass and its battle",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Greece",
+        "Echoes of History"
+      ],
+      "body": "The pass lies in [[Malis]], [[Greece]], and takes its name from nearby hot springs: Thermopylai is Greek for 'hot gates'. In the 5th century BCE it was the main route between [[Thessaly]] and [[Lokris]], and many battles were fought there. The best known is the [[Battle of Thermopylae]], in which King [[Leonidas I of Sparta|Leonidas I]] led 300 [[Sparta]]ns and 1,100 other Greek soldiers against the army of [[Xerxes I of Persia|Xerxes I]].\n\n||@Assassin's Creed: Odyssey: Leonidas was buried at the pass, and a [[Lion of Leonidas|statue of a lion]] was raised in his honour. His remains were later moved to a [[Tomb of Leonidas|tomb]] in Sparta.|| The [[Lion of Leonidas]], [[Persian Remains]], [[Persian Remnants]] and a site called [[Pyrrha Salt Pirates]] are listed as places within the pass."
+    },
+    {
+      "heading": "Kassandra and Herodotos, 431 BCE",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "In 431 BCE the Spartan [[Mercenary|misthios]] [[Kassandra]] came to the pass at the request of the historian [[Herodotos]]. They met at the Lion of Leonidas, where he asked her to draw her [[Spear of Leonidas|spear]]. When he touched its tip, both of them saw a glimpse of ||Leonidas' final moments at Thermopylae||. The vision seemed to confirm Herodotos' suspicion that Kassandra and her spear had a connection to Leonidas."
+    }
+  ],
+  "moments": [
+    {
+      "year": -431,
+      "label": "431 BCE",
+      "text": "Kassandra meets Herodotos at the Lion of Leonidas, and the touch of her spear brings a vision of the battle.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Malis",
+      "refs": [
+        "Kassandra",
+        "Herodotos"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Malis",
+      "kind": "located-in",
+      "label": "region"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "Kassandra meets Herodotos at the Lion of Leonidas and sees a vision of the battle."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed Crossover Stories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Hot Gates of Thermopylai",
+      "url": "https://assassinscreed.fandom.com/wiki/Hot_Gates_of_Thermopylai",
+      "site": "acwiki"
+    }
+  ]
+}

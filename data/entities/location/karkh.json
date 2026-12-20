@@ -1,0 +1,77 @@
+{
+  "id": "karkh",
+  "type": "location",
+  "wiki_title": "Karkh",
+  "name": "Karkh",
+  "tagline": "Merchant district of Abbasid Baghdad, home to its harbor and bazaar",
+  "summary": "Karkh is the historical name of the western half of Baghdad. In the Islamic Golden Age it was a trading district where merchants sold goods from China, Constantinople and Spain. It is a setting of *Assassin's Creed Mirage*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 860,
+    "end": 869,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "kind": "district",
+    "parent": "Baghdad",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A trading district",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Karkh is the historical name of the western half of [[Baghdad]]. In the [[Islamic Golden Age]] the name covered a district southeast of the [[Round City]] that was the city's commercial center, where crowds traded in wares from [[China]], [[Constantinople]] and [[Spain]].\n\nBy the 9th century the district was split into three suburbs: [[Sharqiyah]], the harbor region; [[Tabik]], the market region that held [[The Bazaar]]; and the [[Fief of Rayasanah]], outside the Round City. Sharqiyah has the [[Harbor Camp]], the [[The Great Garrison|Great Garrison]] and [[Qasr Salih]]. Tabik has the [[Cookmen's Quarter]], the [[Tuesday Market]] and the [[Monastery of the Virgins]]. The Fief of Rayasanah has the [[Qadi District Office]] and the [[Officers' Club]]."
+    },
+    {
+      "heading": "An Assassin bureau",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In the 860s the Alamut Hidden Ones [[Fuladh Al Haami]] and [[Roshan]] picked Karkh as one of the places for a new [[Assassin bureau|bureau]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 860,
+      "circa": true,
+      "label": "860s",
+      "text": "Fuladh Al Haami and Roshan choose Karkh as one of the sites for a new Assassin bureau.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Fuladh Al Haami",
+        "Roshan"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Baghdad",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "setting",
+      "note": "Fuladh and Roshan pick Karkh as a site for a new Assassin bureau, and its harbor and market suburbs are playable areas of Baghdad."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Karkh",
+      "url": "https://assassinscreed.fandom.com/wiki/Karkh",
+      "site": "acwiki"
+    }
+  ]
+}

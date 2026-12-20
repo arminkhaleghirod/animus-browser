@@ -1,0 +1,362 @@
+{
+  "id": "benjamin-church",
+  "type": "character",
+  "wiki_title": "Benjamin Church",
+  "name": "Benjamin Church",
+  "aliases": [
+    "Benjamin Church, Jr.",
+    "Dr. Benjamin Church"
+  ],
+  "tagline": "Boston surgeon and Templar, physician to the Continental Army",
+  "summary": "Benjamin Church was a physician from Rhode Island who settled in Boston and joined the Colonial Rite of the Templar Order under Haytham Kenway. He helped the Templars establish themselves in the Thirteen Colonies and was appointed head of the Continental Army's medical service. He appears in *Assassin's Creed III* and its novelization *Forsaken*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1734,
+    "end": 1778,
+    "label": "Colonial America"
+  },
+  "facts": {
+    "born": {
+      "year": 1734,
+      "month": 8,
+      "day": 24,
+      "label": "24 August 1734",
+      "place": "Newport"
+    },
+    "died": {
+      "year": 1778,
+      "month": 2,
+      "label": "February 1778",
+      "place": "Martinique",
+      "cause": "stabbed with a Hidden Blade",
+      "killer": "Ratonhnhaké:ton"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "American",
+    "occupations": [
+      "physician",
+      "surgeon",
+      "Templar",
+      "Chief Physician of the Continental Army"
+    ],
+    "affiliations": [
+      {
+        "group": "American Rite of the Templar Order",
+        "from": 1754,
+        "to": 1777
+      },
+      {
+        "group": "Sons of Liberty"
+      },
+      {
+        "group": "Continental Army",
+        "role": "Chief Physician",
+        "from": 1775
+      },
+      {
+        "group": "British Army",
+        "from": 1778
+      },
+      {
+        "group": "Freemasons"
+      }
+    ],
+    "historical": true,
+    "voice": "Harry Standjofski",
+    "first_appearance": "Assassin's Creed III"
+  },
+  "sections": [
+    {
+      "heading": "A surgeon among the Templars",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Church was born in [[Newport]], [[Rhode Island]], on 24 August 1734 and studied medicine at Harvard, which he chose for the money. He graduated in 1754 and practiced in [[Boston]].\n\n[[Haytham Kenway]] was to recruit him for a search for a [[Grand Temple|Precursor site]]. The slaver [[Silas Thatcher]] kidnapped him for protection money, and Church vowed to kill him. Haytham and [[Charles Lee]] traced him to a pier warehouse, where Thatcher's assistant [[Cutter]] had sliced his left nostril. ||They killed Cutter.|| At the [[Green Dragon Tavern]] Church told them about Thatcher.\n\nChurch then joined Haytham, Lee, [[William Johnson]], [[Thomas Hickey]] and [[John Pitcairn]] in freeing the [[Kanien'kehá:ka]] slaves held in [[Southgate Fort]], to win the tribe's help. The Templars killed a slave cart's escort, put on their uniforms and drove it into the fort. When the alarm sounded, ||Church shot the wounded Thatcher in the head.||\n\nIn July 1755 he joined the attack on General [[Edward Braddock]]'s [[Braddock Expedition|expedition]] to [[Fort Duquesne]]. The site was a dead end, and the Templars turned to building a permanent presence in the colonies."
+    },
+    {
+      "heading": "The Revolution years",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Forsaken"
+      ],
+      "body": "In November 1760 Church, Lee, Johnson and Hickey looked for the Precursor site again. In the forest they met the boy Ratonhnhaké:ton. Church watched Lee demand the way to [[Kanatahséton]] before Johnson knocked the boy out. The elders refused them. ||@Assassin's Creed III: A British regiment burned the village on the orders of [[George Washington]], and the boy grew up blaming the Templars.||\n\nIn 1773 on [[Martha's Vineyard]], Church was recruiting [[Nicholas Biddle]] when the grown Ratonhnhaké:ton, now the Assassin Connor, demanded to know where Lee was. At a Templar meeting in the [[Restless Ghost]] in January 1774, Church raised the encounter, and the group worked out that Connor was also the Assassin seen with the [[Patriots]] at the [[Boston Tea Party]].\n\nChurch became a vocal Patriot in the Boston [[Sons of Liberty]] as the Templars' agent, and by 1775 was Chief Physician of the [[Continental Army]]. ||@Assassin's Creed III: In 1775 he was caught spying for the British, said he had fed them false information, and was jailed. After his release he left both the army and the Templars, stole a convoy of weapons and medicine meant for the Continentals, and planned to defect to the British. Haytham allied with his son Connor to hunt him down. At the [[Smith and Company Brewery]] in New York a decoy told them the real Church had sailed for [[Martinique]] aboard the ''[[Welcome]]''.||\n\n||@Assassin's Creed III: Connor's ship, the ''[[Aquila]]'', found the ''Welcome'' abandoned, destroyed the escorts and broke the mast of Church's man-of-war. Haytham boarded it and beat Church below deck. When Church would not say where the supplies were, Connor killed him with his Hidden Blade. Dying, Church told them the supplies lay on a nearby island and said no cause was right.||"
+    },
+    {
+      "heading": "Character",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Church's motive was personal gain: he turned away patients who could not pay and kept a portrait of himself at home. ||@Assassin's Creed III: He played both sides of the war and chose the British for gain.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1734,
+      "month": 8,
+      "day": 24,
+      "label": "24 August 1734",
+      "text": "Born in Newport, Rhode Island.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Newport"
+    },
+    {
+      "year": 1754,
+      "label": "1754",
+      "text": "Graduates from Harvard and becomes a physician in Boston.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston"
+    },
+    {
+      "year": 1754,
+      "label": "1754",
+      "text": "Kidnapped and tortured by Silas Thatcher, then rescued by Haytham Kenway and Charles Lee. ||He later shoots Thatcher dead during the raid on Southgate Fort.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Boston",
+      "refs": [
+        "Silas Thatcher",
+        "Haytham Kenway",
+        "Charles Lee",
+        "Southgate Fort"
+      ]
+    },
+    {
+      "year": 1755,
+      "month": 7,
+      "label": "July 1755",
+      "text": "Takes part in the attack on General Edward Braddock's expedition to Fort Duquesne.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Fort Duquesne",
+      "refs": [
+        "Edward Braddock",
+        "Braddock Expedition"
+      ]
+    },
+    {
+      "year": 1760,
+      "month": 11,
+      "label": "November 1760",
+      "text": "Joins Lee, Johnson and Hickey in the search for Kanatahséton and meets the boy Ratonhnhaké:ton in the forest.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Kanatahséton",
+        "Ratonhnhaké:ton"
+      ]
+    },
+    {
+      "year": 1773,
+      "label": "1773",
+      "text": "Talks with Nicholas Biddle on Martha's Vineyard and is confronted by Connor.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Martha's Vineyard",
+      "refs": [
+        "Nicholas Biddle"
+      ]
+    },
+    {
+      "year": 1774,
+      "month": 1,
+      "label": "January 1774",
+      "text": "Attends a Templar meeting at the Restless Ghost tavern.",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "place": "Restless Ghost",
+      "refs": [
+        "Restless Ghost"
+      ]
+    },
+    {
+      "year": 1775,
+      "label": "1775",
+      "text": "Commissioned as Chief Physician of the Continental Army.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 1775,
+      "label": "1775",
+      "text": "||Caught spying for the British, imprisoned, and on release abandons the army and the Templars.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "year": 1778,
+      "month": 2,
+      "label": "February 1778",
+      "text": "||Killed by Connor aboard a ship off Martinique.||",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Martinique",
+      "refs": [
+        "Ratonhnhaké:ton"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "American Rite of the Templar Order",
+      "kind": "member-of",
+      "label": "Colonial Rite",
+      "from": 1754,
+      "until": 1777
+    },
+    {
+      "to": "Haytham Kenway",
+      "kind": "served",
+      "label": "Grand Master"
+    },
+    {
+      "to": "Charles Lee",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "William Johnson",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "Thomas Hickey",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "John Pitcairn",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "Haytham Kenway",
+      "kind": "rescued-by",
+      "label": "rescuer",
+      "note": "Haytham and Lee freed him from Silas Thatcher's warehouse."
+    },
+    {
+      "to": "Charles Lee",
+      "kind": "rescued-by",
+      "label": "rescuer"
+    },
+    {
+      "to": "Silas Thatcher",
+      "kind": "killed",
+      "label": "his kidnapper",
+      "note": "Church shot him at Southgate Fort.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Boston",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Newport",
+      "kind": "born-in"
+    },
+    {
+      "to": "Sons of Liberty",
+      "kind": "member-of",
+      "label": "Boston chapter"
+    },
+    {
+      "to": "Continental Army",
+      "kind": "member-of",
+      "label": "Chief Physician"
+    },
+    {
+      "to": "Braddock Expedition",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Continental Army",
+      "kind": "betrayed",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Templars",
+      "kind": "betrayed",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "British Army",
+      "kind": "member-of",
+      "from": 1778,
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Haytham Kenway",
+      "kind": "enemy-of",
+      "label": "hunter",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Martinique",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "First appearance; voiced by Harry Standjofski."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "The historical Dr. Benjamin Church was the first Surgeon General of the Continental Army, with the title Chief Physician and Director General of its medical service, from 27 July to 17 October 1775."
+    },
+    {
+      "kind": "development",
+      "text": "Church was first planned to sing \"Rule, Britannia!\" in his last moments. The audio file survives in the game files and the novelization mentions the song. Haytham answers it by telling him to shut his mouth."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Benjamin Church",
+      "url": "https://assassinscreed.fandom.com/wiki/Benjamin_Church",
+      "site": "acwiki"
+    }
+  ]
+}

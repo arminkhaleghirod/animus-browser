@@ -1,0 +1,163 @@
+{
+  "id": "temple-paris",
+  "type": "location",
+  "wiki_title": "Temple, Paris",
+  "name": "Temple, Paris",
+  "aliases": [
+    "The Temple"
+  ],
+  "tagline": "Medieval Templar fortress in Paris, later a prison of the French Revolution",
+  "summary": "The Temple was a fortress in Le Marais, Paris, used as the public headquarters of the Knights Templar until the arrests of 1307. During the French Revolution it held the royal family as a prison. Napoleon had it demolished between 1808 and 1810.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1250,
+    "end": 1810,
+    "label": "Templar fortress to demolition"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Paris",
+    "real_world": true,
+    "status": "demolished between 1808 and 1810"
+  },
+  "sections": [
+    {
+      "heading": "The Templar fortress",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The Temple was built in the mid-13th century as the Paris headquarters of the [[Templars|Knights Templar]]. On 13 October 1307 troops of King [[Philip IV of France|Philip IV]] under [[Esquieu de Floyrac]] attacked it by surprise to seize the Grand Master, [[Jacques de Molay]]. Facing overwhelming numbers, de Molay ordered his [[Jacques de Molay's advisor|advisor]] to hide a [[Sword of Eden 1|Sword of Eden]] and his own writing, the *[[Codex Pater Intellectus]]*, in a vault beneath the building.\n\nThe [[Master Assassin]] [[Thomas de Carneillon]] used the raid to try to steal both. He cut down the guards and took the sword and the book, and the advisor chased him through the fortress. ||@Assassin's Creed: Unity: In their fight the advisor recovered both and used the sword Carneillon dropped to incapacitate him.|| The advisor then hid the sword and the book in the vault as ordered."
+    },
+    {
+      "heading": "Germain and the Revolution",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "Centuries later [[François-Thomas Germain]], a [[Sage]] who led an extremist faction of the [[Parisian Rite of the Templar Order|French Templars]], had a vision that led him to the vault. He found the sword and the codex, and the book's ideas obsessed him. Grand Master [[François de la Serre]] excommunicated him over his radical plans for remaking the Order. ||@Assassin's Creed: Unity: Germain then gathered his followers, arranged de la Serre's assassination to take control of the Order, and engineered the [[French Revolution]] to turn the citizens against the monarchy.||\n\nAfter the monarchy was abolished, the Temple became a prison for the royal family: King [[Louis XVI of France|Louis XVI]], [[Marie Antoinette]] and [[Louis XVII of France|Louis XVII]]. In July 1794 [[Élise de la Serre]], de la Serre's daughter, and the Assassin [[Arno Dorian]] confronted Germain in the vault. ||@Assassin's Creed: Unity: They came to avenge her father, and Germain fought them with the Sword of Eden until it shattered. The shockwave killed Élise and mortally wounded him, and Arno carried her body out, leaving Germain's corpse.||"
+    },
+    {
+      "heading": "Demolition",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "In 1808 Arno came back to the vault with [[Napoleon Bonaparte]], Emperor of the French. ||@Assassin's Creed: Unity: They recovered Germain's remains and buried them in the [[catacombs of Paris]].|| That year Napoleon ordered the Temple demolished, because royalists were making pilgrimages to it. The work took two years, and none of the structure survives."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1250,
+      "circa": true,
+      "label": "Mid-13th century",
+      "text": "The Templars build the Temple as a fortress in Paris.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    },
+    {
+      "year": 1307,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1307",
+      "text": "Esquieu de Floyrac leads Philip IV's surprise attack on the Temple to capture Jacques de Molay. De Molay has his advisor hide a Sword of Eden and the Codex Pater Intellectus in the vault.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Esquieu de Floyrac",
+        "Jacques de Molay",
+        "Jacques de Molay's advisor",
+        "Codex Pater Intellectus"
+      ]
+    },
+    {
+      "year": 1307,
+      "month": 10,
+      "day": 13,
+      "label": "13 October 1307",
+      "text": "Thomas de Carneillon steals the sword and the codex during the attack, and the advisor takes them back.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Thomas de Carneillon"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1794,
+      "month": 7,
+      "label": "July 1794",
+      "text": "Élise de la Serre and Arno Dorian confront François-Thomas Germain in the vault.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Élise de la Serre",
+        "Arno Dorian",
+        "François-Thomas Germain"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1808,
+      "label": "1808",
+      "text": "Arno returns with Napoleon to the vault, and Napoleon orders the Temple demolished.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "refs": [
+        "Napoleon Bonaparte",
+        "Arno Dorian"
+      ]
+    },
+    {
+      "year": 1810,
+      "label": "1810",
+      "text": "The demolition of the Temple is complete.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Paris",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Le Marais",
+      "kind": "located-in",
+      "label": "district"
+    },
+    {
+      "to": "Templars",
+      "kind": "owned-by",
+      "label": "builders and headquarters",
+      "note": "The Knights Templar used it as their public headquarters until 1307."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "main-setting",
+      "note": "Templar vault of de Molay's relics and the site of Arno and Élise's fight with Germain."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Temple, Paris",
+      "url": "https://assassinscreed.fandom.com/wiki/Temple,_Paris",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 76,
+  "of": 93,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-valhalla/76.md",
+  "pages": [
+    {
+      "title": "Hunter's Repast",
+      "slug": "hunter-s-repast",
+      "path": "research/cache/acwiki/text/hu/hunter-s-repast.wiki",
+      "date": "875",
+      "location": "Vinland",
+      "source": "Eivor Varinsdottir",
+      "length": 12266
+    },
+    {
+      "title": "Impaling the Seax",
+      "slug": "impaling-the-seax",
+      "path": "research/cache/acwiki/text/im/impaling-the-seax.wiki",
+      "date": "c. 877",
+      "location": "Wincestre, Hamtunscire, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 25883
+    },
+    {
+      "title": "In Dreams...",
+      "slug": "in-dreams-250248",
+      "path": "research/cache/acwiki/text/in/in-dreams-250248.wiki",
+      "date": "873 CE",
+      "location": "Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6480
+    },
+    {
+      "title": "In a Strange Land",
+      "slug": "in-a-strange-land",
+      "path": "research/cache/acwiki/text/in/in-a-strange-land.wiki",
+      "date": "875",
+      "location": "Ravensthorpe, Ledecestrescire, Danish MerciaNyhofn, Vinland",
+      "source": "Eivor Varinsdottir",
+      "length": 8361
+    }
+  ]
+}

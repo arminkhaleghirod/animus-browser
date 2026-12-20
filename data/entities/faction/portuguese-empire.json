@@ -1,0 +1,153 @@
+{
+  "id": "portuguese-empire",
+  "type": "faction",
+  "wiki_title": "Portuguese Empire",
+  "name": "Portuguese Empire",
+  "aliases": [],
+  "tagline": "One of the first European overseas colonial empires, ruled from Lisbon",
+  "summary": "The Portuguese Empire was one of the first European overseas colonial empires, founded in 1415 and lasting until 1999. Its colonies included Brazil, Príncipe, Mozambique and Macau. In *Assassin's Creed IV: Black Flag*, it holds the island of Príncipe.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1415,
+    "end": 1999,
+    "label": "Portuguese colonial rule"
+  },
+  "facts": {
+    "kind": "government",
+    "founded": {
+      "year": 1415,
+      "label": "1415"
+    },
+    "dissolved": {
+      "year": 1999,
+      "label": "1999"
+    },
+    "headquarters": "Lisbon"
+  },
+  "sections": [
+    {
+      "heading": "A colonial empire from Lisbon",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "The Portuguese Empire was one of the first overseas colonial empires of [[Europe]]. John I of Portugal founded it in 1415, and it lasted until 1999. Its capital was [[Lisbon]], and it governed through colonies including [[Brazil]], [[Príncipe]], [[Mozambique]] and the city-state of [[Macau]]. Other major cities were [[Rio de Janeiro]], Macau and [[Luanda]].\n\nIn *Assassin's Creed IV: Black Flag*, Portugal holds Príncipe, the West African island where the pirate [[Bartholomew Roberts]] made his headquarters in 1722. The port there is under Portuguese control. The empire is also named in other releases of the series, among them *Brotherhood*, *Revelations*, *Rogue* and *Shadows*."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1415,
+      "label": "1415",
+      "text": "The Portuguese Empire is founded by John I of Portugal.",
+      "place": "Lisbon"
+    },
+    {
+      "year": 1722,
+      "label": "1722",
+      "text": "Bartholomew Roberts has his headquarters on Príncipe, a port under Portuguese control.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Príncipe",
+      "refs": [
+        "Bartholomew Roberts"
+      ]
+    },
+    {
+      "year": 1999,
+      "label": "1999",
+      "text": "The Portuguese Empire is dissolved.",
+      "place": "Lisbon"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Lisbon",
+      "kind": "based-in",
+      "label": "capital"
+    },
+    {
+      "to": "Portugal",
+      "kind": "part-of",
+      "label": "nation"
+    },
+    {
+      "to": "Príncipe",
+      "kind": "ruled",
+      "label": "colony",
+      "note": "Colonized by Portugal, with its port under Portuguese control in Black Flag."
+    },
+    {
+      "to": "Brazil",
+      "kind": "ruled",
+      "label": "colony"
+    },
+    {
+      "to": "Mozambique",
+      "kind": "ruled",
+      "label": "colony"
+    },
+    {
+      "to": "Macau",
+      "kind": "ruled",
+      "label": "colony"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned",
+      "note": "First mention."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "minor",
+      "note": "First appearance; the port of Príncipe is under Portuguese control."
+    },
+    {
+      "media": "Assassin's Creed: Pirates",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: China",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "minor"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "minor"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Portuguese Empire",
+      "url": "https://assassinscreed.fandom.com/wiki/Portuguese_Empire",
+      "site": "acwiki"
+    },
+    {
+      "title": "Príncipe",
+      "url": "https://assassinscreed.fandom.com/wiki/Príncipe",
+      "site": "acwiki"
+    }
+  ]
+}

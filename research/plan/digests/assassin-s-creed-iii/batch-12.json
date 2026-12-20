@@ -1,0 +1,46 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "batch": 12,
+  "of": 12,
+  "group": "chain 3 of 3",
+  "output": "research/digests/assassin-s-creed-iii/12.md",
+  "pages": [
+    {
+      "title": "Traitor in Our Midst",
+      "slug": "traitor-in-our-midst",
+      "path": "research/cache/acwiki/text/tr/traitor-in-our-midst.wiki",
+      "date": "September 1780",
+      "location": "West Point, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 3566
+    },
+    {
+      "title": "Showing Traitors the Way",
+      "slug": "showing-traitors-the-way",
+      "path": "research/cache/acwiki/text/sh/showing-traitors-the-way.wiki",
+      "date": "September 1780",
+      "location": "West Point, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 3423
+    },
+    {
+      "title": "A Spy Among Us",
+      "slug": "a-spy-among-us",
+      "path": "research/cache/acwiki/text/a-/a-spy-among-us.wiki",
+      "date": "23 September 1780",
+      "location": "West Point, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 5011
+    },
+    {
+      "title": "Battle of West Point (memory)",
+      "slug": "battle-of-west-point-memory",
+      "path": "research/cache/acwiki/text/ba/battle-of-west-point-memory.wiki",
+      "date": "24 September 1780",
+      "location": "West Point, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 3074
+    }
+  ]
+}

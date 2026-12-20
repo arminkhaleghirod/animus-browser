@@ -1,0 +1,270 @@
+{
+  "id": "great-heathen-army",
+  "type": "event",
+  "wiki_title": "Great Heathen Army",
+  "name": "Great Heathen Army",
+  "aliases": [
+    "Viking Great Army"
+  ],
+  "tagline": "Viking coalition that invaded the Anglo-Saxon kingdoms of England from 865",
+  "summary": "The Great Heathen Army was a coalition of Vikings, mostly Danes with Norsemen from Norway and Sweden, that invaded England in 865 to conquer the kingdoms of the Heptarchy. Its war with the Anglo-Saxon kingdoms is the background of *Assassin's Creed: Valhalla*, where Eivor's Raven Clan crosses to England while the war is under way.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 865,
+    "end": 878,
+    "label": "Viking Age England"
+  },
+  "facts": {
+    "start": {
+      "year": 865,
+      "label": "865"
+    },
+    "end": {
+      "year": 878,
+      "label": "878"
+    },
+    "place": "Heptarchy",
+    "outcome": "Creation of the Danelaw in eastern England",
+    "part_of": "Viking expansion"
+  },
+  "sections": [
+    {
+      "heading": "Formation and aims",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The Great Heathen Army, also called the Viking Great Army, was a coalition of [[Vikings]], mainly [[Denmark|Danes]] with Norsemen from [[Norway]] and [[Sweden]]. It landed in [[England]] in 865 to conquer the four kingdoms of the [[Heptarchy]] that were still standing.\n\nTwo Viking factions merged to make it. The [[Sons of Ragnar]] had invaded ||@Assassin's Creed: Valhalla: to avenge their father, [[Ragnar Lothbrok]], whom King [[Ælla of Northumbria|Ælla]] of [[Northumbria]] killed||. The [[Great Summer Army]], led by [[Bersi]] and [[Guthrum]], landed in 871 and joined them."
+    },
+    {
+      "heading": "The two sides",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "On the Viking side the army counted the Sons of Ragnar and the Great Summer Army alongside the [[Raven Clan]], [[Clan Hemmingsons]] and the [[Hel-hides]]. Its commanders were [[Halfdan Ragnarsson]], [[Ivarr the Boneless]], [[Ubba Ragnarsson]], Bersi and Guthrum.\n\nAgainst it stood the Anglo-Saxon kingdoms of [[East Anglia]], [[Kent]], [[Mercia]], Northumbria and [[Wessex]], together with the [[Britons]] of [[Wales]], the [[Kingdom of Gwynedd]] and the [[Picts]] of [[Scotland]]. Their commanders were [[Edmund the Martyr]], [[Burgred of Mercia]], Ælla, [[Alfred the Great]], [[Rhodri the Great]] and [[Causantin mac Cináeda]]."
+    },
+    {
+      "heading": "The war",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The war lasted from 865 to 878. Its battles were the [[Viking Capture of York]], [[Battle of Reading|Reading]], [[Battle of Ashdown|Ashdown]], [[Battle of Bedwyn|Bedwyn]], [[Battle of Meretun|Meretun]], [[Battle of Chippenham|Chippenham]] and [[Battle of Edington|Edington]]. ||@Assassin's Creed: Valhalla: It ended at Edington in 878 with the founding of the [[Danelaw]] in eastern England.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 865,
+      "label": "865",
+      "text": "The Great Heathen Army invades England, aiming at the four remaining kingdoms of the Heptarchy.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Heptarchy"
+    },
+    {
+      "year": 871,
+      "label": "871",
+      "text": "The Great Summer Army under Bersi and Guthrum lands in England and merges with the Sons of Ragnar's force.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Heptarchy",
+      "refs": [
+        "Great Summer Army",
+        "Bersi",
+        "Guthrum"
+      ]
+    },
+    {
+      "year": 878,
+      "label": "878",
+      "text": "The war ends at the Battle of Edington and the Danelaw is founded in eastern England.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Heptarchy",
+      "refs": [
+        "Battle of Edington",
+        "Danelaw"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Viking expansion",
+      "kind": "part-of",
+      "label": "Viking expansion"
+    },
+    {
+      "to": "Heptarchy",
+      "kind": "occurred-at",
+      "label": "Anglo-Saxon Heptarchy"
+    },
+    {
+      "to": "Sons of Ragnar",
+      "kind": "served-by",
+      "label": "Viking faction",
+      "note": "One of the two groups that merged to form the army."
+    },
+    {
+      "to": "Great Summer Army",
+      "kind": "served-by",
+      "label": "Viking faction",
+      "note": "The second group, landing in 871."
+    },
+    {
+      "to": "Raven Clan",
+      "kind": "served-by",
+      "label": "Viking faction"
+    },
+    {
+      "to": "Clan Hemmingsons",
+      "kind": "served-by",
+      "label": "Viking faction"
+    },
+    {
+      "to": "Hel-hides",
+      "kind": "served-by",
+      "label": "Viking faction"
+    },
+    {
+      "to": "Halfdan Ragnarsson",
+      "kind": "commanded-by",
+      "label": "Viking commander"
+    },
+    {
+      "to": "Ivarr the Boneless",
+      "kind": "commanded-by",
+      "label": "Viking commander"
+    },
+    {
+      "to": "Ubba Ragnarsson",
+      "kind": "commanded-by",
+      "label": "Viking commander"
+    },
+    {
+      "to": "Bersi",
+      "kind": "commanded-by",
+      "label": "Viking commander",
+      "note": "He led the Great Summer Army with Guthrum."
+    },
+    {
+      "to": "Guthrum",
+      "kind": "commanded-by",
+      "label": "Viking commander"
+    },
+    {
+      "to": "Ragnar Lothbrok",
+      "kind": "relative-of",
+      "label": "Father of the Sons of Ragnar",
+      "note": "His sons invaded to avenge him.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Alfred the Great",
+      "kind": "enemy-of",
+      "label": "Wessex commander"
+    },
+    {
+      "to": "Edmund the Martyr",
+      "kind": "enemy-of",
+      "label": "Anglo-Saxon commander"
+    },
+    {
+      "to": "Burgred of Mercia",
+      "kind": "enemy-of",
+      "label": "Anglo-Saxon commander"
+    },
+    {
+      "to": "Ælla of Northumbria",
+      "kind": "enemy-of",
+      "label": "Anglo-Saxon commander"
+    },
+    {
+      "to": "Rhodri the Great",
+      "kind": "enemy-of",
+      "label": "Welsh commander"
+    },
+    {
+      "to": "Causantin mac Cináeda",
+      "kind": "enemy-of",
+      "label": "Pictish commander"
+    },
+    {
+      "to": "Wessex",
+      "kind": "enemy-of",
+      "label": "Anglo-Saxon kingdom"
+    },
+    {
+      "to": "Mercia",
+      "kind": "enemy-of",
+      "label": "Anglo-Saxon kingdom"
+    },
+    {
+      "to": "Northumbria",
+      "kind": "enemy-of",
+      "label": "Anglo-Saxon kingdom"
+    },
+    {
+      "to": "East Anglia",
+      "kind": "enemy-of",
+      "label": "Anglo-Saxon kingdom"
+    },
+    {
+      "to": "Kent",
+      "kind": "enemy-of",
+      "label": "Anglo-Saxon kingdom"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major",
+      "note": "The historical army whose campaign Eivor joins and challenges."
+    },
+    {
+      "media": "Shared History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Blood Brothers",
+      "role": "minor"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "minor"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In the sagas, the invasion began with ||@Assassin's Creed: Valhalla: the killing of the Viking Ragnar Lothbrok by the Northumbrian king Ælla||, and his sons Ivarr the Boneless, Björn Ironside, Ubba Ragnarsson, Sigurd Snake-in-the-Eye and Halfdan Ragnarsson set out for revenge.",
+      "kind": "history"
+    },
+    {
+      "text": "Alfred the Great granted the Danelaw to the Vikings on condition that their commander Guthrum convert to Christianity.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Great Heathen Army",
+      "url": "https://assassinscreed.fandom.com/wiki/Great_Heathen_Army",
+      "site": "acwiki"
+    }
+  ]
+}

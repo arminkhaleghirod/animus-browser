@@ -1,0 +1,211 @@
+{
+  "id": "ahmad-ibn-musa",
+  "type": "character",
+  "wiki_title": "Ahmad ibn Musa",
+  "name": "Ahmad ibn Musa",
+  "aliases": [
+    "Abū al-Qāsim, Aḥmad ibn Mūsā ibn Shākir"
+  ],
+  "tagline": "Baghdad scholar and inventor, one of the three Banu Musa brothers, who built tools for the Hidden Ones",
+  "summary": "Ahmad ibn Musa was a Persian scholar and engineer of Baghdad during the Islamic Golden Age. With his brothers Abu Jafar and Al-Hasan he served the Abbasid court and then joined the Hidden Ones of Alamut, supplying the brotherhood with his inventions. He appears in *Assassin's Creed: Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 800,
+    "end": 862,
+    "label": "Abbasid Baghdad"
+  },
+  "facts": {
+    "born": {
+      "year": 800,
+      "circa": true,
+      "label": "Early 9th century",
+      "place": "Abbasid Caliphate"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Persian",
+    "occupations": [
+      "scholar",
+      "engineer",
+      "inventor",
+      "Hidden One"
+    ],
+    "affiliations": [
+      {
+        "group": "Abbasid Caliphate",
+        "role": "court scholar and engineer"
+      },
+      {
+        "group": "Hidden Ones of Alamut",
+        "role": "inventor and informant in Baghdad"
+      }
+    ],
+    "historical": true,
+    "first_appearance": "Assassin's Creed: Mirage"
+  },
+  "sections": [
+    {
+      "heading": "A scholar of the Abbasid court",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "Ahmad was born in the early 9th century to the astronomer Mūsā ibn Shākir, who governed Khurasan. The position gave Ahmad and his brothers [[Abu Jafar Muhammad ibn Musa|Abu Jafar]] and [[Al-Hasan ibn Musa|Al-Hasan]] an elite education, and they went on to serve the [[Abbasid Caliphate|Abbasid]] court as mathematicians, inventors and scholars. According to [[Tabid Al-Nubi]], they were quite close to the [[caliph]] [[Al-Mutawakkil]].\n\nAround 830 the brothers took part in [[Muhammad ibn Musa al-Khwarizmi]]'s calculation of the circumference of the [[Earth]]. They paid for manuscript-buying trips to the [[Byzantine Empire]] and published 20 books, the most important being the [[Book of Ingenious Devices]]. Their friendship with the caliph also won them wealthy posts as [[Architect|architects]] and city planners responsible for canal construction.\n\nAt some point the brothers grew disgusted with the Caliphate, for reasons they would not give, and joined the [[Hidden Ones of Alamut]] to fight the corruption and injustice in Baghdad. Ahmad was the most aloof of the three: Abu Jafar was more grounded and Al-Hasan was drawn to spirituality. The three bickered like any siblings, yet their combined work produced marvels. As an inventor Ahmad bored easily and kept several projects going at once."
+    },
+    {
+      "heading": "Leaving for Baghdad",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In 862 Ahmad met [[Basim Ibn Ishaq]], a new recruit, who sometimes took him for one of his brothers because the three looked identical. Basim approached him as he worked on a grab-dredge device after a talk with [[Fuladh Al Haami]], mistook him for Abu Jafar and asked about it, but Ahmad was too absorbed to answer much. That night he told the other Hidden Ones that he was leaving for Baghdad the next day for projects at the [[House of Wisdom]]. He promised to keep up his duties and act as the brotherhood's eyes and ears among the city's scholars."
+    },
+    {
+      "heading": "The machine for Doctor Hassan",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "body": "In Baghdad Ahmad set up a workshop at the House of Wisdom. There [[Doctor]] [[Hassan]] approached him, spoke of advanced technology found in the desert and asked for help building a [[Alruh|machine]] that would let people see visions of an [[Isu Era|ancient world]]. ||Ahmad did not know that Hassan belonged to the [[Order of the Ancients]].|| He accepted and became so absorbed that he failed to report to the Hidden Ones for weeks.\n\nTabid wrote asking for Ahmad's help in setting up an [[Assassin bureau|bureau]] in [[Abbasiyah]]. With no reply, he sent Basim to find out what had happened. ||Basim learned about the work with Hassan and assassinated the doctor at [[The Great Bimaristan]]. Ahmad came into the room moments later and asked what had happened. Basim told him of Hassan's Order ties, which surprised Ahmad, and Ahmad described the machine.|| Basim believed that Ahmad had known nothing and agreed not to tell the Hidden Ones, provided he returned to the Abbasiyah bureau. Ahmad did, remarking sadly that knowledge always ends up in the wrong hands.\n\n||After Basim assassinated the Ancient [[Fazil Fahim al-Kemsa]], Ahmad greeted him at the bureau, thanked him for keeping the secret and went back to work.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 800,
+      "circa": true,
+      "label": "Early 9th century",
+      "text": "Ahmad is born to the astronomer Mūsā ibn Shākir, governor of Khurasan.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Abbasid Caliphate"
+    },
+    {
+      "year": 830,
+      "circa": true,
+      "label": "c. 830",
+      "text": "The Banu Musa brothers take part in Muhammad ibn Musa al-Khwarizmi's calculation of the Earth's circumference.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "refs": [
+        "Muhammad ibn Musa al-Khwarizmi",
+        "Earth"
+      ]
+    },
+    {
+      "year": 862,
+      "label": "862",
+      "text": "Ahmad meets the new Hidden One Basim Ibn Ishaq and announces that he is moving to Baghdad to work at the House of Wisdom.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "Baghdad",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "House of Wisdom"
+      ]
+    },
+    {
+      "year": 862,
+      "circa": true,
+      "label": "After 862",
+      "text": "Ahmad builds a vision machine for Doctor Hassan and neglects his reports to the Hidden Ones for weeks.",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "House of Wisdom",
+      "refs": [
+        "Hassan",
+        "Alruh"
+      ]
+    },
+    {
+      "year": 862,
+      "circa": true,
+      "label": "After 862",
+      "text": "||Basim assassinates Hassan at the Great Bimaristan, and Ahmad learns the doctor served the Order of the Ancients.||",
+      "media": [
+        "Assassin's Creed: Mirage"
+      ],
+      "place": "The Great Bimaristan",
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Hassan",
+        "The Great Bimaristan"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abu Jafar Muhammad ibn Musa",
+      "kind": "sibling-of",
+      "label": "brother",
+      "note": "Basim mistook Ahmad for him."
+    },
+    {
+      "to": "Al-Hasan ibn Musa",
+      "kind": "sibling-of",
+      "label": "brother"
+    },
+    {
+      "to": "Hidden Ones of Alamut",
+      "kind": "member-of",
+      "label": "Hidden One",
+      "note": "He joined with his brothers."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "ally-of",
+      "label": "fellow Hidden One",
+      "note": "Basim kept his work for Hassan secret.",
+      "spoiler": "major"
+    },
+    {
+      "to": "Tabid Al-Nubi",
+      "kind": "ally-of",
+      "label": "Hidden One",
+      "note": "Tabid asked for his help in setting up the Abbasiyah bureau."
+    },
+    {
+      "to": "Al-Mutawakkil",
+      "kind": "friend-of",
+      "label": "caliph",
+      "note": "Tabid said the brothers were quite close to him."
+    },
+    {
+      "to": "Hassan",
+      "kind": "served",
+      "label": "doctor he built a machine for",
+      "note": "Ahmad worked on a vision machine at his request."
+    },
+    {
+      "to": "Alruh",
+      "kind": "created",
+      "label": "machine",
+      "note": "He worked on building it."
+    },
+    {
+      "to": "Book of Ingenious Devices",
+      "kind": "created",
+      "label": "co-author",
+      "note": "The brothers' most important book."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "supporting"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ahmad ibn Musa",
+      "url": "https://assassinscreed.fandom.com/wiki/Ahmad_ibn_Musa",
+      "site": "acwiki"
+    }
+  ]
+}

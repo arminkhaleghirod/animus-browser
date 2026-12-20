@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 88,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-reflections",
+      "title": "Assassin's Creed: Reflections",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-reflections.wiki",
+      "source_chars": 3363,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-reflections.json",
+      "appears_in": []
+    }
+  ]
+}

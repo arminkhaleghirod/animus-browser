@@ -1,0 +1,199 @@
+{
+  "id": "periklean-circle",
+  "type": "faction",
+  "wiki_title": "Periklean Circle",
+  "name": "Periklean Circle",
+  "aliases": [],
+  "tagline": "Athenian intellectuals around Perikles who work to bring down the demagogue Kleon",
+  "summary": "The Periklean Circle was a group of Athenian intellectuals who were friends and colleagues of the statesman Perikles. In *Assassin's Creed Odyssey* the misthios Kassandra joins it, and together they set out to turn the Athenians against Perikles' rival Kleon.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -499,
+    "end": -400,
+    "label": "5th century BCE"
+  },
+  "facts": {
+    "kind": "order",
+    "headquarters": "Athens",
+    "creed": "Restore democracy to Athens by destroying Kleon's standing with the people."
+  },
+  "sections": [
+    {
+      "heading": "Friends of Perikles",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The circle began as the closest friends and colleagues of [[Perikles]], the Athenian statesman. Its members included intellectuals such as [[Sokrates]], [[Aristophanes]], [[Aspasia]], [[Euripides]], [[Sophokles]], [[Thucydides]], [[Herodotos]] and [[Hippokrates]]. [[Kassandra]], a *misthios* whom Herodotos had met at the [[Sanctuary of Delphi]], joined them later.\n\n||@Assassin's Creed: Odyssey: Perikles died at the hands of [[Alexios|Deimos]] during the [[Plague of Athens]] in 429 BCE. His rival [[Kleon]], a demagogue and a member of the [[Cult of Kosmos]], took power, and the circle seemed to break up.||"
+    },
+    {
+      "heading": "Undermining Kleon",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Between 425 and 424 BCE the circle gathered again and worked with Kassandra, whom Kleon had imprisoned, to discredit him. After her release, the members met at [[Perikles' Residence]] and planned to weaken his reputation, on the reasoning that without the people's support his rule would end and democracy would return.\n\nOver several months Kassandra helped Sokrates expose Kleon's lies about the [[Mytilenean revolt|revolt]] of [[Mytilene]], and she assisted Aristophanes in staging *The Knights*, a play that criticized the ruler. ||She also assassinated [[Rhexenor]], a Cultist who served Kleon as a *strategos*.|| Kleon's popularity fell quickly, and he left Athens for [[Amphipolis]] to try to retake the city from the Spartans."
+    },
+    {
+      "heading": "Amphipolis and the peace",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Odyssey (novel)"
+      ],
+      "body": "||@Assassin's Creed: Odyssey: Kleon, killed by Kassandra, and the Spartan general [[Brasidas]] both died at the [[Battle of Amphipolis]].|| ||@Assassin's Creed: Odyssey (novel): With [[Nicias]] as spokesman, the circle then led the proposal that Athens open peace talks with [[Sparta]]. The talks worked and ended the first half of the [[Peloponnesian War]].|| ||@Assassin's Creed: Odyssey: The members met in Athens to celebrate.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "Perikles dies during the Plague of Athens, and Kleon takes power.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Perikles",
+        "Kleon",
+        "Plague of Athens"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "year": -425,
+      "label": "425 to 424 BCE",
+      "text": "The Periklean Circle reconvenes and works with Kassandra to discredit Kleon.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Athens",
+      "refs": [
+        "Kassandra",
+        "Kleon"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Perikles",
+      "kind": "created-by",
+      "label": "founder"
+    },
+    {
+      "to": "Athens",
+      "kind": "based-in",
+      "label": "headquarters"
+    },
+    {
+      "to": "Kleon",
+      "kind": "enemy-of",
+      "label": "opponent",
+      "note": "The group worked to destroy his popularity and bring back democracy."
+    },
+    {
+      "to": "Kassandra",
+      "kind": "served-by",
+      "label": "member",
+      "note": "The misthios Herodotos had met at Delphi, whom Kleon had imprisoned."
+    },
+    {
+      "to": "Sokrates",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Exposed Kleon's lies about the Mytilenean revolt, with Kassandra's help."
+    },
+    {
+      "to": "Aristophanes",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Organized the play The Knights, which criticized Kleon."
+    },
+    {
+      "to": "Herodotos",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Met Kassandra at the Sanctuary of Delphi."
+    },
+    {
+      "to": "Nicias",
+      "kind": "served-by",
+      "label": "member",
+      "note": "Spokesman when the group proposed peace talks with Sparta.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Odyssey (novel)"
+    },
+    {
+      "to": "Alkibiades",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Anaxagoras",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Aspasia",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Barnabas",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Euripides",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Hippokrates",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Phidias",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Protagoras",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Sophokles",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Thucydides",
+      "kind": "served-by",
+      "label": "member"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Kassandra joins the circle to bring down Kleon."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey (novel)",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Periklean Circle",
+      "url": "https://assassinscreed.fandom.com/wiki/Periklean_Circle",
+      "site": "acwiki"
+    }
+  ]
+}

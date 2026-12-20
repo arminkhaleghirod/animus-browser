@@ -1,0 +1,44 @@
+/* ---------- Web build: the archive opening on its sheet ---------- */
+
+.boot {
+  padding: var(--s7) var(--s7) var(--s8);
+  max-width: 44rem;
+}
+
+.boot__status {
+  font-family: var(--font-machine);
+  font-size: var(--text-note);
+  letter-spacing: var(--track-machine);
+}
+
+.boot__label {
+  margin-bottom: var(--s3);
+}
+
+.boot__track {
+  height: 2px;
+  background: var(--rule);
+}
+
+.boot__fill {
+  height: 100%;
+  background: var(--ink);
+}
+
+.boot__figure {
+  margin-top: var(--s2);
+  font-size: var(--text-small);
+  color: var(--ink-2);
+}
+
+.boot__hint {
+  margin-top: var(--s4);
+}
+
+.boot__text {
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: 1.6;
+  color: var(--ink-2);
+  margin-bottom: var(--s4);
+}

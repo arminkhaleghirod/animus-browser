@@ -1,0 +1,47 @@
+{
+  "id": "the-strand",
+  "type": "location",
+  "wiki_title": "The Strand",
+  "name": "The Strand",
+  "tagline": "London shopping borough of the Industrial Revolution, worked by thieves",
+  "summary": "The Strand is a borough of [[London]] that was the city's main shopping area in the Industrial Revolution, with a large public park. Thieves worked its crowds of unwary shoppers.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "district",
+    "parent": "London",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A shopping district under Templar control",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The Strand was London's principal place to shop during the [[Industrial Revolution]], and thieves favored it because so many of its visitors paid no attention to their pockets. The [[Templars]] held it through [[Victor Lynch]], who oversaw the borough. Among the Templars were [[Louis Blake]], [[Argus Bartlett|Argus]] and [[Rose Bartlett]], and [[Peter Needham]]. Its strongholds were [[Clare Market]] and [[St. Giles Rookery]], and the [[Blighters]] there were [[Sylvia Duke]], [[Milton King]] and [[Gilbert Fowler]]. The borough's factory was [[Lynch's Fine Ornamentation]].\n\n[[Jacob Frye|Jacob]] and [[Evie Frye]] had to remove several of these threats before a [[Gang War (The Strand)|Gang War]] could be arranged to break the hold of the [[British Rite of the Templar Order|British Rite]] on the borough."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Borough of London held by the Templars under Victor Lynch."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "The Strand",
+      "url": "https://assassinscreed.fandom.com/wiki/The_Strand",
+      "site": "acwiki"
+    }
+  ]
+}

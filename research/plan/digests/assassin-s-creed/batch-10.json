@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed",
+  "title": "Assassin's Creed",
+  "batch": 10,
+  "of": 10,
+  "group": "chain 10 of 10",
+  "output": "research/digests/assassin-s-creed/10.md",
+  "pages": [
+    {
+      "title": "Knowledge (William of Montferrat)",
+      "slug": "knowledge-william-of-montferrat",
+      "path": "research/cache/acwiki/text/kn/knowledge-william-of-montferrat.wiki",
+      "date": "August 1191",
+      "location": "Acre, Kingdom of Jerusalem",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 4568
+    },
+    {
+      "title": "Assassination (William of Montferrat)",
+      "slug": "assassination-william-of-montferrat",
+      "path": "research/cache/acwiki/text/as/assassination-william-of-montferrat.wiki",
+      "date": "August 1191",
+      "location": "Acre, Kingdom of JerusalemMasyaf, Levant",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 13332
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "assignment": "stage-c",
+  "batch": 4,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "maria-thorpe",
+      "title": "Maria Thorpe",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ma/maria-thorpe.wiki",
+      "source_chars": 32838,
+      "wikipedia": null,
+      "output": "data/entities/character/maria-thorpe.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Templar who impersonates Robert at Majd Addin's funeral"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Ex-Templar whose Acre memory Desmond relives"
+        },
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Altaïr's wife; dies in his rage over the Apple"
+        }
+      ]
+    },
+    {
+      "id": "william-johnson",
+      "title": "William Johnson",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/wi/william-johnson.wiki",
+      "source_chars": 24412,
+      "wikipedia": null,
+      "output": "data/entities/character/william-johnson.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Colonial Templar and Connor's first assassination target"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "supporting",
+          "note": "Credited Kenway-saga figure from the colonial frontier."
+        }
+      ]
+    },
+    {
+      "id": "woodes-rogers",
+      "title": "Woodes Rogers",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/wo/woodes-rogers.wiki",
+      "source_chars": 24404,
+      "wikipedia": null,
+      "output": "data/entities/character/woodes-rogers.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Royal governor offering the pardon; Edward's assassination target"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "hetepi",
+  "type": "character",
+  "wiki_title": "Hetepi",
+  "name": "Hetepi",
+  "aliases": [],
+  "tagline": "Priest of Anubis serving High Priest Pasherenptah at the Great Temple of Ptah in Memphis",
+  "summary": "Hetepi was an Egyptian priest of Anubis who served under the High Priest Pasherenptah at the Temple of Ptah in Memphis in the 1st century BCE. In 48 BCE a run of apparent curses brought fear and grief to the city, and the Medjay Bayek set out to find their source. He is an antagonist of *Assassin's Creed: Origins*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -95,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -95,
+      "circa": true,
+      "label": "c. 90s BCE",
+      "place": "Ptolemaic Kingdom"
+    },
+    "died": {
+      "year": -48,
+      "label": "48 BCE",
+      "place": "Memphis",
+      "cause": "assassinated",
+      "killer": "Bayek"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "priest of Anubis"
+    ],
+    "affiliations": [
+      {
+        "group": "Temple of Ptah",
+        "role": "priest of Anubis"
+      }
+    ],
+    "voice": "David Collins",
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "A priest at the Great Temple",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Hetepi was born around the 90s BCE in the Ptolemaic Kingdom. He became a priest of [[Anubis]] in [[Memphis]] and served under the High Priest [[Pasherenptah]] at the [[Temple of Ptah]]. ||He was also secretly a member of the [[Order of the Ancients]], and Pasherenptah counted him among his closest and most trusted advisors.|| Priests of Anubis all wore the same jackal-headed ceremonial mask, so Hetepi was indistinguishable behind it. His name means \"He who is satisfied\" or \"at peace\"."
+    },
+    {
+      "heading": "The curse of Memphis",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "body": "Hetepi was the hidden author of the \"curses\" that spread through Memphis in 48 BCE, a campaign of bribery, torture and intimidation meant to ruin Pasherenptah's reputation. He hired [[Tjuyu]] and [[Tjanefer]] to dump corpses in the river near the [[Palace of Apries]], which drew crocodiles to attack the living. He forced the head priest of the mummification temple [[Wabet of Memphis]] to mix sand into the [[natron]] used to dry the dead, so that mummies in a tomb beside the palace rotted and filled the city with a stench. To keep the priest obedient he cut off the man's nose and threatened his daughter.\n\nLater his followers kidnapped [[Panchrates]], brother of the priestesses [[Taous]] and [[Tawe]] of the Temple of Ptah. Hetepi cut off one of Panchrates's fingers and sent it to the sisters, and they were made to poison the [[Apis]] bull with peach seeds. As a last stroke he poisoned the cakes delivered to the temple with rotten mummy flesh. Pasherenptah's wife was among those made ill and suffered three miscarriages. Memphis came to believe that a being called \"the Lizard\" had cursed the city, and Pasherenptah himself began to doubt his fitness to be High Priest."
+    },
+    {
+      "heading": "Bayek in Memphis",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "body": "The Medjay [[Bayek]] of [[Siwa]] investigated each curse and put it right. After he rescued Panchrates he worked out who the Lizard was. Among the masked priests Hetepi was all but indistinguishable except for a blue scarf and a persistent cough, and by these marks Bayek identified him and assassinated him. Pasherenptah was shocked by the news. Hetepi had been a fanatic who thought the masses \"cattle of the gods\", and his cruelty and corruption sat beside the sacrilege of desecrating bodies and spoiling the mummification rites he was bound to protect."
+    }
+  ],
+  "moments": [
+    {
+      "year": -95,
+      "circa": true,
+      "label": "c. 90s BCE",
+      "text": "Born in the Ptolemaic Kingdom.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Ptolemaic Kingdom"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "||Stages a series of fake curses in Memphis to destroy Pasherenptah's reputation.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Memphis",
+      "refs": [
+        "Pasherenptah"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "||Assassinated by Bayek in Memphis.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Memphis",
+      "refs": [
+        "Bayek"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Pasherenptah",
+      "kind": "served",
+      "label": "High Priest",
+      "note": "Worked under him at the Temple of Ptah."
+    },
+    {
+      "to": "Temple of Ptah",
+      "kind": "based-in",
+      "label": "workplace"
+    },
+    {
+      "to": "Memphis",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Pasherenptah",
+      "kind": "betrayed",
+      "label": "High Priest",
+      "note": "Posed as a close advisor while staging curses to ruin his reputation.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Tjuyu",
+      "kind": "served-by",
+      "label": "hired hand",
+      "note": "Contracted with Tjanefer to dump corpses near the Palace of Apries.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Tjanefer",
+      "kind": "served-by",
+      "label": "hired hand",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Panchrates",
+      "kind": "enemy-of",
+      "label": "kidnapped brother of the priestesses",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Bayek",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Memphis",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "antagonist",
+      "note": "Voiced by David Collins; his face is never seen."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Hetepi is voiced by the American actor David Collins, and his face is never shown because he always wears the jackal mask of the Priests of Anubis."
+    },
+    {
+      "kind": "development",
+      "text": "His name, transliterated as ḥtp.j, means \"He who is satisfied/at peace\"."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hetepi",
+      "url": "https://assassinscreed.fandom.com/wiki/Hetepi",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "monteriggioni-artifacts",
+  "type": "concept",
+  "wiki_title": "Monteriggioni artifacts",
+  "name": "Monteriggioni artifacts",
+  "aliases": [],
+  "tagline": "Five keepsakes of the Auditore family that Desmond can find in modern Monteriggioni",
+  "summary": "In 2012 Desmond Miles could collect five objects in Monteriggioni that had belonged to members of the Auditore family during Ezio's lifetime. Desmond kept them on shelves in the Sanctuary where he and his fellow Assassins were hiding.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 2012,
+    "end": 2012,
+    "label": "Monteriggioni, 2012"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "The five objects",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "All five items had been in the hands of the [[House of Auditore|Auditore family]] while [[Ezio Auditore da Firenze]] was alive, and each could be found by [[Desmond Miles]] in [[Monteriggioni]]. The first was the chest in which [[Maria Auditore da Firenze]] kept the [[feathers]] people collected for her ||in memory of her youngest son, [[Petruccio Auditore da Firenze|Petruccio]]||. The second was Ezio's own belt, worn while he was a [[Master Assassin]]. Third came the cape that [[Lorenzo de' Medici]] gave Ezio ||after Ezio saved the man's life by killing the [[Pazzi conspiracy|Pazzi conspirators]]||. Fourth was the record book in which [[Claudia Auditore da Firenze]] tallied the town's wealth. The fifth was the sword that [[Mario Auditore]] used as his personal blade.\n\nEvery object was in a different part of the town. Maria's chest sat inside a cannonball crater on the villa roof, beside the lift that reached it. The belt lay on the raised ground at the front of the town, opposite the Sanctuary, where the [[brothel]] had stood. The cape rested on the altar of the church, and the record book was on the wall of [[Villa Auditore|Mario's study]]. Mario's sword was stuck in a stone beside a tree, down an alley, and Desmond pulled it free.\n\nThe objects only appeared once Desmond had rerouted power to the villa and entered the [[Animus]]. He then stored whatever he found on shelves in the [[Sanctuary]], to the left of his laptop. Finding at least one of them earned the achievement \"Dust to Dust\"."
+    }
+  ],
+  "moments": [
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Desmond Miles finds the five Auditore keepsakes in Monteriggioni and stores them in the Sanctuary.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Desmond Miles",
+        "Sanctuary"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Monteriggioni",
+      "kind": "located-in",
+      "label": "Where they are found",
+      "note": "Desmond finds all five around the town and villa."
+    },
+    {
+      "to": "Maria Auditore da Firenze",
+      "kind": "owned-by",
+      "label": "Owner of the feather chest",
+      "note": "She kept the feathers collected for her in the chest."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "owned-by",
+      "label": "Owner of the belt and the Medici cape",
+      "note": "He wore the belt as a Master Assassin and received the cape from Lorenzo de' Medici."
+    },
+    {
+      "to": "Claudia Auditore da Firenze",
+      "kind": "owned-by",
+      "label": "Owner of the record book",
+      "note": "She used the book to record Monteriggioni's wealth."
+    },
+    {
+      "to": "Mario Auditore",
+      "kind": "owned-by",
+      "label": "Owner of the sword",
+      "note": "The sword was his personal blade."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major",
+      "note": "Five Ezio-era items that Desmond collects in present-day Monteriggioni."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Whatever Desmond had found, the shelf holding the artifacts was empty just before he and the others left for the Colosseum.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Ezio received his new robes only after reaching Rome, yet the belt carries the Roman variant of the Assassin insignia. Desmond sees an older Ezio's apparition, so Ezio may have left the belt behind on a later return to Monteriggioni.",
+      "kind": "continuity",
+      "certainty": "inferred"
+    },
+    {
+      "text": "Mario's sword is found stuck in a stone, which resembles the story of Excalibur: both swords are pulled from stones by descendants of earlier rulers.",
+      "kind": "easter-egg",
+      "certainty": "inferred"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Monteriggioni artifacts",
+      "url": "https://assassinscreed.fandom.com/wiki/Monteriggioni_artifacts",
+      "site": "acwiki"
+    }
+  ]
+}

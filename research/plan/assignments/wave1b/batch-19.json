@@ -1,0 +1,25 @@
+{
+  "assignment": "wave1b",
+  "batch": 19,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "aveline-de-grandpre",
+      "title": "Aveline de Grandpré",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/av/aveline-de-grandpre.wiki",
+      "source_chars": 70335,
+      "wikipedia": "research/cache/wikipedia/text/av/aveline-de-grandpre.wiki",
+      "output": "data/entities/character/aveline-de-grandpre.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": "protagonist",
+          "note": "Playable assassin; the story follows her infiltration of Louisiana's Templars"
+        }
+      ]
+    }
+  ]
+}

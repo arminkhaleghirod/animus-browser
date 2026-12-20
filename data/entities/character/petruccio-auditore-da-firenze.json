@@ -1,0 +1,290 @@
+{
+  "id": "petruccio-auditore-da-firenze",
+  "type": "character",
+  "wiki_title": "Petruccio Auditore da Firenze",
+  "name": "Petruccio Auditore da Firenze",
+  "aliases": [
+    "Petruccio Auditore"
+  ],
+  "tagline": "Sickly youngest child of the Florentine banker Giovanni Auditore",
+  "summary": "Petruccio Auditore da Firenze was born in Florence in 1463, the youngest child of Giovanni and Maria Auditore and younger brother of Federico, Ezio and Claudia. A sickly boy kept in bed for most of his life, he was meant to be trained as an Assassin like his family but never learned of its heritage. He appears in *Assassin's Creed II* and related releases.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1463,
+    "end": 1476,
+    "label": "Renaissance Florence"
+  },
+  "facts": {
+    "born": {
+      "year": 1463,
+      "label": "1463",
+      "place": "Florence"
+    },
+    "died": {
+      "year": 1476,
+      "month": 12,
+      "day": 29,
+      "label": "29 December 1476",
+      "place": "Florence",
+      "cause": "hanged"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Florentine",
+    "occupations": [
+      "noble"
+    ],
+    "affiliations": [
+      {
+        "group": "House of Auditore"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Lineage"
+  },
+  "sections": [
+    {
+      "heading": "A sickly child",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Renaissance"
+      ],
+      "body": "Petruccio was born in [[Florence]] in 1463 into the noble [[House of Auditore]]. His father [[Giovanni Auditore da Firenze|Giovanni]] was a banker and a secret Assassin who meant to prepare his sons for the Order. Petruccio was ill from birth. His parents took him out of school and kept him in bed for most of his life.\n\nIn 1476 he asked his brother [[Ezio Auditore da Firenze|Ezio]] to bring him feathers and would not say why. *Assassin's Creed: Renaissance* gives the reason: he wanted to surprise their mother, [[Maria Auditore da Firenze|Maria]], with them. Ezio agreed on the condition that Petruccio went back to bed afterwards."
+    },
+    {
+      "heading": "The charge of treason",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II",
+      "body": "The next day Petruccio was arrested with Giovanni and his brother [[Federico Auditore da Firenze|Federico]] on a false charge of treason against the ruling [[House of Medici]]. All three were hanged in public the day after. That night Ezio buried the dead. Years later [[Rodrigo Borgia]] told Ezio that killing Petruccio and Federico had been needless and was done only to make a point."
+    },
+    {
+      "heading": "The feathers",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Ezio kept collecting feathers for Petruccio throughout his career. Between 1476 and 1499 he gathered one hundred and gave them to Maria, who kept them in a chest like the one Petruccio had used. From 1500 to 1503 he collected ten more around [[Rome]] and stored them in a chest in the [[Tiber Island Headquarters]].\n\nIn 2012 Ezio's descendant [[Desmond Miles]] relived these memories in the [[Animus]]. The historian [[Shaun Hastings]] had written a database entry on Petruccio from the family doctor's records, ||@Assassin's Creed II: which suggest he died of his illness||. ||@Assassin's Creed II: Shaun did not know of Ezio's memory of the hanging, and the entry was never corrected.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1463,
+      "label": "1463",
+      "text": "Born in Florence, the youngest child of Giovanni and Maria Auditore.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Giovanni Auditore da Firenze",
+        "Maria Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "day": 27,
+      "label": "27 December 1476",
+      "text": "Asks Ezio to fetch feathers for him, without saying why.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Renaissance"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1476",
+      "text": "Arrested with Giovanni and Federico on a false charge of treason against the Medici.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Giovanni Auditore da Firenze",
+        "Federico Auditore da Firenze",
+        "House of Medici"
+      ]
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "day": 29,
+      "label": "29 December 1476",
+      "text": "||@Assassin's Creed II: Hanged in public with his father and Federico; Ezio buries them that night.||",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1476,
+      "label": "1476 to 1499",
+      "text": "Ezio collects one hundred feathers for Petruccio and gives them to Maria.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Maria Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1500,
+      "label": "1500 to 1503",
+      "text": "Ezio collects ten more feathers around Rome and keeps them at the Tiber Island Headquarters.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Tiber Island Headquarters"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Desmond Miles relives Ezio's memories of Petruccio in the Animus 2.0.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Desmond Miles",
+        "Animus"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Giovanni Auditore da Firenze",
+      "kind": "child-of",
+      "label": "father"
+    },
+    {
+      "to": "Maria Auditore da Firenze",
+      "kind": "child-of",
+      "label": "mother"
+    },
+    {
+      "to": "Federico Auditore da Firenze",
+      "kind": "sibling-of",
+      "label": "older brother",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II",
+      "note": "Arrested and hanged with him."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "sibling-of",
+      "label": "older brother",
+      "note": "Gathered feathers for him in 1476 and for the rest of his career."
+    },
+    {
+      "to": "Claudia Auditore da Firenze",
+      "kind": "sibling-of",
+      "label": "older sister"
+    },
+    {
+      "to": "House of Auditore",
+      "kind": "member-of",
+      "label": "family"
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "killed-by",
+      "label": "executioner",
+      "note": "Rodrigo told Ezio the executions were carried out only to make a point.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Florence",
+      "kind": "born-in",
+      "label": "birthplace"
+    },
+    {
+      "to": "Florence",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Lineage",
+      "role": "minor",
+      "note": "First appearance; played by Connor Nikides Kokolakis."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "cameo",
+      "note": "Appears as a corpse only."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: China",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned",
+      "note": "Indirect mention in the Naples, 1499 CE story."
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "His speaking role in Assassin's Creed II is small, and the voice actor is uncredited.",
+      "kind": "development"
+    },
+    {
+      "text": "The name Petruccio is an Italian diminutive of the Greek Petros, meaning rock or stone.",
+      "kind": "development"
+    },
+    {
+      "text": "In Uberto Alberti's database video, Petruccio can be seen hanging from the gallows on the left, in different clothes.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Petruccio Auditore da Firenze",
+      "url": "https://assassinscreed.fandom.com/wiki/Petruccio_Auditore_da_Firenze",
+      "site": "acwiki"
+    }
+  ]
+}

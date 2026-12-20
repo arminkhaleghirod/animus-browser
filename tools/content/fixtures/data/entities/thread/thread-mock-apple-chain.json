@@ -1,0 +1,56 @@
+{
+  "id": "thread-mock-apple-chain",
+  "type": "thread",
+  "name": "Chain of holders of the Apple",
+  "tagline": "How the Apple of Mocking changes hands",
+  "summary": "The thread follows the [[Apple of Mocking]] from a grain cellar to the Order. It covers sixty years.",
+  "canon": "canon",
+  "tier": "B",
+  "facts": {
+    "kind": "artifact",
+    "premise": "The Apple moves from a merchant to a senator to a secret order.",
+    "span": {
+      "start": -47,
+      "end": 14
+    }
+  },
+  "sections": [
+    {
+      "heading": "Overview",
+      "body": "Three holders keep the Apple over sixty years."
+    }
+  ],
+  "moments": [
+    {
+      "year": -47,
+      "month": 6,
+      "label": "Summer 47 BCE",
+      "text": "Mario finds it.",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "refs": [
+        "Mario Mockito",
+        "Apple of Mocking"
+      ]
+    },
+    {
+      "year": 14,
+      "label": "14 CE",
+      "text": "The Order takes it.",
+      "media": [
+        "Fixture's Creed"
+      ],
+      "refs": [
+        "Order of Stubs"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

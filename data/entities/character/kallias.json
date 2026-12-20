@@ -1,0 +1,145 @@
+{
+  "id": "kallias",
+  "type": "character",
+  "wiki_title": "Kallias",
+  "name": "Kallias",
+  "aliases": [],
+  "tagline": "Olympic champion turned judge, a member of the Cult of Kosmos in 428 BCE",
+  "summary": "Kallias was a former Olympic champion from Elis who judged the pankration at the Olympic Games of 428 BCE. He belonged to the Peloponnesian League branch of the Cult of Kosmos. The Spartan misthios Kassandra met him at the games.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -428,
+    "end": -428,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "died": {
+      "year": -428,
+      "label": "428 BCE",
+      "place": "Elis",
+      "killer": "Kassandra"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Greek",
+    "occupations": [
+      "Olympic champion",
+      "Olympic judge"
+    ],
+    "affiliations": [
+      {
+        "group": "Cult of Kosmos",
+        "role": "member of the Peloponnesian League branch"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "Judge at the Olympic Games",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Kallias had been an [[Olympic Games|Olympic]] champion. By the time of the [[Peloponnesian War]] he belonged to the [[Peloponnesian League (Cult of Kosmos)|Peloponnesian League]] branch of the [[Cult of Kosmos]].\n\nIn 428 BCE he sat as a judge of the [[Pankration]] games and acted as host for the event in which [[Kassandra]], the [[Sparta]]n [[Mercenary|misthios]], fought for her home city-state. Together with his friend and fellow judge [[Demophanes]], who often joined him in this, he hosted a banquet in the [[Leonidaion]] where [[Alkibiades]] drank with them. Of everyone present, only Kallias knew that the food and wine had been poisoned. Alkibiades took ill after Kassandra's first few matches in the [[Stadium, Olympia|stadium]], and Kassandra managed to reach him with the antidote before it was too late.\n\nDuring the games Kallias spent his nights at [[Fort Koroibos]] in the [[Valley of Olympia]], and he kept the antidote there. ||Kassandra killed him. From his body she took an [[Artifact Fragment]], a pair of [[Spartan War Hero Boots|boots]] and a letter.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -428,
+      "label": "428 BCE",
+      "text": "Judges the pankration at the Olympic Games and hosts a banquet in the Leonidaion at which Alkibiades is poisoned; Kassandra brings the antidote in time.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Leonidaion",
+      "refs": [
+        "Kassandra",
+        "Alkibiades",
+        "Demophanes"
+      ]
+    },
+    {
+      "year": -428,
+      "label": "428 BCE",
+      "text": "Killed by Kassandra at Fort Koroibos, who takes an Artifact Fragment, boots and a letter from his body.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Fort Koroibos",
+      "refs": [
+        "Kassandra"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Cult of Kosmos",
+      "kind": "member-of",
+      "label": "Peloponnesian League branch"
+    },
+    {
+      "to": "Demophanes",
+      "kind": "friend-of",
+      "label": "fellow judge",
+      "note": "They hosted banquets together."
+    },
+    {
+      "to": "Alkibiades",
+      "kind": "enemy-of",
+      "label": "banquet guest",
+      "note": "Kallias alone knew the banquet food and wine he hosted were poisoned, and Alkibiades was drinking with him.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Fort Koroibos",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Leonidaion",
+      "kind": "occurred-at",
+      "label": "banquet venue"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "antagonist",
+      "note": "Olympic judge and Cultist ||assassinated by Kassandra||."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "The name Kallias derives from the Greek kallos, meaning beauty."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "If Kallias is still alive when the pankration memory is played and Kassandra wins, a short cutscene shows him inviting her to dinner; she promises to hunt him down and take him up on it."
+    },
+    {
+      "kind": "history",
+      "text": "The historical Olympic record has an Athenian pankratiast named Kallias who won the pankration in 472 BCE."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kallias",
+      "url": "https://assassinscreed.fandom.com/wiki/Kallias",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "galata-tower",
+  "type": "location",
+  "wiki_title": "Galata Tower",
+  "name": "Galata Tower",
+  "aliases": [
+    "Galata Kulesi"
+  ],
+  "tagline": "Medieval Genoese stone tower above Constantinople's Galata District",
+  "summary": "The Galata Tower is a cone-capped medieval stone tower in the Galata District of Constantinople, north of the Golden Horn. Genoese settlers built it in 1348. It dominates the skyline and gives a panoramic view of the old city.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1348,
+    "end": 1632,
+    "label": "Genoese, Byzantine and Ottoman Constantinople"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Constantinople",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A Genoese tower above the Golden Horn",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "The tower stands in the [[Galata District]] of [[Constantinople]], north of the [[Golden Horn]]. [[Genoa|Genoese]] settlers built it in 1348 as part of a defensive compound of towers, walls and gates that guarded the city's northern border through the [[Middle Ages]]. The compound went out of use, and by Ottoman times most of it had been taken down. The main tower kept a role as a fire lookout for the city.\n\nIn 1632, during the reign of [[Murad IV]], [[Hezârfen Ahmed Çelebi]] launched himself from the tower's cornice in a glider he had built. He crossed Galata and the Bosphorus and came down unharmed on the Asian shore. Murad judged the feat supernatural, gave Hezârfen a bag of gold and exiled him to [[Algeria]]."
+    },
+    {
+      "heading": "Ezio at the tower",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "On arriving in Constantinople in 1511, [[Ezio Auditore da Firenze]] and [[Yusuf Tazim]] raced each other to the top of the tower. Both used a [[Hookblade]], and both climbed it in under a minute. Ezio later learned that [[Niccolò Polo]] had left one of the [[Masyaf Key]]s beneath it. When he entered to search, the floor gave way and he fell into the caverns beneath, where he soon located the key.\n\nIn 1512 Ezio bargained with Prince [[Ahmet]] to have [[Sofia Sartor]] released in exchange for the keys. ||The woman held on top of the tower was the Assassin [[Azize]], dressed identically to deceive him.|| Ezio saw through the trick, spotted the real Sofia nearby and jumped from the tower, gliding down on his parachute to her."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1348,
+      "label": "1348",
+      "text": "Genoese settlers build the Galata Tower as part of a defensive compound on Constantinople's northern border.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Genoa",
+        "Galata District"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Ezio Auditore and Yusuf Tazim race to the top of the tower with their Hookblades. Ezio later enters it in search of a Masyaf Key, falls through the collapsing interior and finds the key in the caverns below.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Yusuf Tazim",
+        "Masyaf Key",
+        "Niccolò Polo"
+      ]
+    },
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "Ezio negotiates with Prince Ahmet to free Sofia Sartor in return for the keys. ||The woman held atop the tower is Azize in disguise,|| and Ezio parachutes from the tower to reach the real Sofia.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Ahmet",
+        "Sofia Sartor",
+        "Azize"
+      ]
+    },
+    {
+      "year": 1632,
+      "label": "1632",
+      "text": "Hezârfen Ahmed Çelebi glides from the tower's cornice across the Bosphorus to the Asian shore. Murad IV pays him in gold and banishes him to Algeria.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Hezârfen Ahmed Çelebi",
+        "Murad IV",
+        "Algeria"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Constantinople",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Galata District",
+      "kind": "located-in",
+      "label": "district"
+    },
+    {
+      "to": "Genoa",
+      "kind": "created-by",
+      "label": "Genoese settlers",
+      "note": "They built it in 1348."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Ezio races Yusuf Tazim up it, finds a Masyaf Key below it and negotiates with Prince Ahmet at its top."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "One of Ishak Pasha's memoir pages is at the top of the tower.",
+      "kind": "continuity"
+    },
+    {
+      "text": "The achievement \"Almost Flying\" is earned by parachuting from the tower toward the Golden Horn.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Galata Tower",
+      "url": "https://assassinscreed.fandom.com/wiki/Galata_Tower",
+      "site": "acwiki"
+    }
+  ]
+}

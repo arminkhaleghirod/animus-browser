@@ -1,0 +1,233 @@
+{
+  "id": "florence-nightingale",
+  "type": "character",
+  "wiki_title": "Florence Nightingale",
+  "name": "Florence Nightingale",
+  "aliases": [
+    "The Lady with the Lamp"
+  ],
+  "tagline": "English social reformer and founder of modern nursing, working at Lambeth Asylum in 1868",
+  "summary": "Florence Nightingale was an English social reformer and statistician, born in Florence in 1820, who became the founder of modern nursing. She earned the name \"The Lady with the Lamp\" tending wounded soldiers in the Crimean War. In *Assassin's Creed Syndicate* she works at Lambeth Asylum and helps the Assassin Evie Frye.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1820,
+    "end": 1910,
+    "label": "Victorian England"
+  },
+  "facts": {
+    "born": {
+      "year": 1820,
+      "month": 5,
+      "day": 12,
+      "label": "12 May 1820",
+      "place": "Florence"
+    },
+    "died": {
+      "year": 1910,
+      "month": 8,
+      "day": 13,
+      "label": "13 August 1910",
+      "place": "London",
+      "cause": "died peacefully in her sleep"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "English",
+    "occupations": [
+      "nurse",
+      "social reformer",
+      "statistician",
+      "writer"
+    ],
+    "affiliations": [
+      {
+        "group": "Lambeth Asylum",
+        "from": 1868,
+        "to": 1868
+      },
+      {
+        "group": "Assassins",
+        "role": "ally"
+      }
+    ],
+    "historical": true,
+    "voice": "Helen Johns",
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "Founder of modern nursing",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Nightingale wanted to be a nurse from girlhood. Believing God had called her to it, she taught herself the work, though her parents objected that it was beneath their upper-class standing.\n\nBritain entered the [[Crimean War]] in 1854, and she was sent to the front lines with 38 volunteer nurses and 15 nuns she had chosen herself. The war convinced her that nurses needed better training at home before going into battle, and after returning to England in 1855 she set up the Nightingale Fund to train them. Her book *Notes on Nursing* appeared in 1859 and became the basis of the curriculum at the Nightingale Training School at [[St Thomas' Hospital]], which she founded the next year. Walking the battlefields by lamplight to tend the wounded had earned her the name \"The Lady with the Lamp\"."
+    },
+    {
+      "heading": "Lambeth Asylum, 1868",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In 1868 she was stationed at [[Lambeth Asylum]]. ||The assassination of Dr. [[John Elliotson]]|| had ended the supply of his *[[Starrick's Soothing Syrup]]*, the patent medicine of the [[Lambeth|borough]], and townsfolk turned to fraudulent tonics. The asylum was due to close, but she kept treating the sick as well as she could.\n\nThat is how she met the Assassin [[Evie Frye]], whose young friend [[Clara O'Dea]] was ill for lack of an effective tonic. Nightingale asked Evie to recover the stolen supplies and medicines she needed to make a cure. Once Evie delivered them she began handing out genuine medicine, and Evie also gave her money for her petitions for better sanitation rules.\n\nLater that year she learned that [[Charles Darwin]] had been arrested by a policeman she suspected of corruption. She had one of the Frye twins bring the officer to her, and found he had been bribed to take Darwin to a secret location. She went to free him and followed her Assassin companion into the building where Darwin's captors held him. While the Frye twin fought off the [[Templars|Templar]] attackers, she treated his injuries, and then they escaped together. Jacob and Evie visited him once he had recovered more, and she insisted he rest on the [[Isle of Wight]]."
+    },
+    {
+      "heading": "Later life",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "She spent the rest of her life campaigning for women's rights and for better sanitation in [[London]] and [[India]]. She argued against women becoming physicians or voting, even while backing their place in the workforce. ||@Assassin's Creed: Syndicate: Nightingale died peacefully in her sleep on 13 August 1910, aged 90.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1820,
+      "month": 5,
+      "day": 12,
+      "label": "12 May 1820",
+      "text": "Born in Florence, the city that gave her her first name.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Florence"
+    },
+    {
+      "year": 1854,
+      "label": "1854",
+      "text": "Goes to the front lines of the Crimean War with 38 volunteer nurses and 15 nuns.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Crimean War"
+      ]
+    },
+    {
+      "year": 1855,
+      "label": "1855",
+      "text": "Returns to England and founds the Nightingale Fund to train nurses.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1859,
+      "label": "1859",
+      "text": "Publishes *Notes on Nursing*.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1860,
+      "label": "1860",
+      "text": "Founds the Nightingale Training School at St Thomas' Hospital.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "St Thomas' Hospital"
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Stationed at Lambeth Asylum, where she meets Evie Frye and begins distributing genuine medicine.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Lambeth Asylum",
+      "refs": [
+        "Evie Frye",
+        "Clara O'Dea"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "Later in 1868",
+      "text": "Helps free Charles Darwin from his captors and sends him to the Isle of Wight to recover.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Charles Darwin",
+        "Evie Frye",
+        "Jacob Frye"
+      ]
+    },
+    {
+      "year": 1910,
+      "month": 8,
+      "day": 13,
+      "label": "13 August 1910",
+      "text": "Dies in London at the age of 90.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Evie Frye",
+      "kind": "ally-of",
+      "label": "Assassin ally",
+      "note": "Evie fetched the medicine supplies and funded her sanitation petitions."
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "ally-of",
+      "note": "He visited Darwin with Evie after the rescue."
+    },
+    {
+      "to": "Charles Darwin",
+      "kind": "rescued",
+      "note": "She treated his injuries and sent him to the Isle of Wight to recover."
+    },
+    {
+      "to": "Clara O'Dea",
+      "kind": "ally-of",
+      "label": "patient",
+      "note": "She treated Clara when tonics ran short."
+    },
+    {
+      "to": "Lambeth Asylum",
+      "kind": "based-in",
+      "note": "She was stationed there in 1868."
+    },
+    {
+      "to": "Florence",
+      "kind": "born-in"
+    },
+    {
+      "to": "London",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "supporting",
+      "note": "Helps Evie Frye at Lambeth Asylum and joins the rescue of Charles Darwin; voiced by Helen Johns."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "She is one of the first people whose voice was recorded and preserved."
+    },
+    {
+      "kind": "development",
+      "text": "Her given name comes from her birthplace, Florence. Her surname is an Anglo-Saxon nickname for someone with a good singing voice."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Florence Nightingale",
+      "url": "https://assassinscreed.fandom.com/wiki/Florence_Nightingale",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,1865 @@
+{
+  "id": "templars",
+  "type": "faction",
+  "wiki_title": "Templars",
+  "name": "Templars",
+  "aliases": [
+    "Templar Order",
+    "Order of the Knights Templar",
+    "Knights Templar",
+    "Poor Fellow-Soldiers of Christ and the Temple of Solomon"
+  ],
+  "tagline": "Secret order that has sought for centuries to bring humanity to peace under its own rule",
+  "summary": "The Templar Order is a secret society that seeks a world at peace under the guidance of a chosen few, a goal it calls the New World Order. It grew out of the Order of the Ancients, appeared in public as a Christian military order in 1129, and went underground after the French crown turned on it in 1307. Its war with the Assassins runs through every era of the series, and since 1937 Abstergo Industries has been its public face.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -1334,
+    "end": 2023,
+    "label": "From the Order of the Ancients to the present day"
+  },
+  "facts": {
+    "kind": "order",
+    "founded": {
+      "year": 878,
+      "circa": true,
+      "label": "c. 878"
+    },
+    "leaders": [
+      {
+        "who": "Hugues de Payens"
+      },
+      {
+        "who": "Robert de Sablé",
+        "from": 1191
+      },
+      {
+        "who": "Armand Bouchart",
+        "from": 1191
+      },
+      {
+        "who": "Jacques de Molay",
+        "to": 1314
+      },
+      {
+        "who": "Generals of the Cross"
+      }
+    ],
+    "creed": "Bring lasting peace by placing a flawed humanity under the rule of an enlightened few, the New World Order."
+  },
+  "sections": [
+    {
+      "heading": "What the Templars believe",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed II",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Templars hold that human beings are selfish and easily corrupted, flaws that authority can hold down but never cure. Peace, as they see it, means security, and it can only come when an enlightened few guide everyone else. The world they want, the [[New World Order]], is a single government under their control, whether it rules openly or from behind existing states. The same aim has made them hunters of the [[Pieces of Eden]] and other [[Isu]] relics that give power over human minds. [[Altaïr Ibn-La'Ahad]] wrote in [[Altaïr Ibn-La'Ahad's Codex|his Codex]] that Templars fear a world without absolute truth and so try to impose a truth of their own on it.\n\nThe early Templars worshipped God as the [[Father of Understanding]]. After the Pieces of Eden were found most turned to deism, but kept a Christian face for the Church's support."
+    },
+    {
+      "heading": "From the Order of the Ancients to the Templar Order",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed II",
+        "Assassin's Creed: Infographics",
+        "Assassin's Creed Encyclopedia",
+        "Assassin's Creed: Dynasty"
+      ],
+      "body": "Templar tradition names [[Cain]] as the first of them: after the Toba catastrophe of 75,000 BCE he killed his brother [[Abel]] for an [[Apples of Eden|Apple of Eden]] and was branded with a red cross. The traceable line starts with the [[Order of the Ancients]], founded in [[Egypt]] by the pharaoh [[Smenkhkare]] in 1334 BCE after he came upon Isu technology. ||@Assassin's Creed: Origins: As Ptolemaic rule in Egypt ended, [[Bayek]] and [[Amunet|Aya]] founded the [[Hidden Ones]] to oppose them, and the [[Assassin-Templar War|shadow war]] began. On 15 March 44 BCE the Hidden Ones killed the Order's figurehead, [[Gaius Julius Caesar|Julius Caesar]].||\n\nBy the 9th century [[Christianity]] and Islam had pushed the Ancients back to Francia, Norway and the Anglo-Saxon kingdoms. ||@Assassin's Creed: Valhalla: In Wessex their title of Grand Maegester passed to [[Alfred the Great|Alfred]], who loathed the Order and secretly helped the Viking [[Eivor Varinsdottir]] destroy it. Around 878 he told her his plan for a new Christian order, which kept the Father of Understanding only as a name for the one God.|| By the end of the century the Templar Order existed."
+    },
+    {
+      "heading": "The Knights Templar in public",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed",
+        "Assassin's Creed: Bloodlines",
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Heresy"
+      ],
+      "body": "In 1118 the abbot [[Bernard de Clairvaux]] sent nine trusted men to the Holy Land to look for [[Solomon's Temple]], then remade the Order with [[Grand Master of the Templar Order|Grand Master]] [[Hugues de Payens]] under the [[Latin Rule]]. The Council of Troyes confirmed the Knights Templar as a Christian military order in 1129, the first time the Order had shown itself in public.\n\nIn 1191 Grand Master [[Robert de Sablé]] and eight men bound to him by blood oath, rulers and commanders on both sides of the [[Third Crusade]], traced an [[Apple of Eden 2|Apple of Eden]] to a vault beneath the Temple's ruins in [[Jerusalem]]. ||@Assassin's Creed: Their secret tenth partner, [[Al Mualim]] of the [[Levantine Brotherhood of Assassins|Levantine Assassins]], wanted it for himself and sent [[Altaïr Ibn-La'Ahad]] to kill the nine. De Sablé died in a trial by combat with Altaïr at [[Arsuf]].|| ||@Assassin's Creed: Bloodlines: His successor [[Armand Bouchart]] took the Order's troops to [[Cyprus]], where Altaïr and [[Maria Thorpe]] killed him.||\n\nIn 1307 [[Guillaume de Nogaret]], Mentor of the French Assassins, turned [[Philip IV of France|Philip IV]] and Pope [[Clement V]] against the Knights, who were arrested as heretics. On 13 October Assassins attacked the [[Temple (Paris)|Temple]] in [[Paris]]. ||@Assassin's Creed: Unity: Grand Master [[Jacques de Molay]] was burned at the stake on 18 March 1314.|| ||@Assassin's Creed: Revelations: Before his death he sent nine trusted men out to carry on the work in secret.|| ||@Assassin's Creed: Heresy: Most of the surviving Templars left mainland Europe for Britain.||"
+    },
+    {
+      "heading": "Rites of the Renaissance",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed Encyclopedia",
+        "Assassin's Creed: Lineage",
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed II: Discovery",
+        "Assassin's Creed Chronicles: China",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "The cardinal [[Rodrigo Borgia]] took over the Italian Rite in 1476, and later Templars called his years the Dark Age of the Order, when power was sought for its own sake. ||@Assassin's Creed II: On 29 December 1476 the Assassin [[Giovanni Auditore da Firenze]] and two of his sons were executed in [[Florence]].|| ||@Assassin's Creed: Brotherhood: Rodrigo's son [[Cesare Borgia]] led the Rite from 1500, killed his father in 1503, and was killed by [[Ezio Auditore da Firenze]] at Viana in 1507.||\n\nSpain's Grand Inquisitor, the [[Master Templar]] [[Tomás de Torquemada]], turned the [[Spanish Inquisition]] on the Assassins. The eunuchs of the [[Eight Tigers]] used China's [[Great Rites Controversy]] of 1524 to destroy most of the [[Chinese Brotherhood of Assassins]]. In [[Constantinople]] the Byzantine Templars returned after the earthquake of 1509 and hunted the keys to [[Library of Altaïr Ibn-La'Ahad|Altaïr's library]]. ||@Assassin's Creed: Revelations: Their Grand Master was the Ottoman prince [[Ahmet]].||"
+    },
+    {
+      "heading": "Empires and revolutions",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Forsaken",
+        "Assassin's Creed III",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "In the West Indies, Grand Master [[Laureano de Torres y Ayala]] spent decades looking for the [[Observatory (Isu)|Observatory]]. ||@Assassin's Creed IV: Black Flag: The pirate [[Edward Kenway]] killed him inside it, ending the Rite's power.||\n\nThe British Grand Master [[Reginald Birch]] hunted Isu artifacts worldwide from the 1730s. ||@Assassin's Creed: Forsaken: He had Edward Kenway murdered for his journal and raised Edward's son [[Haytham Kenway|Haytham]] as a Templar.|| ||@Assassin's Creed III: Haytham founded the [[American Rite of the Templar Order|Colonial Rite]] in [[Boston]].|| ||@Assassin's Creed: Rogue: With the turncoat Assassin [[Shay Cormac]], he broke the Colonial Brotherhood by 1763.|| ||@Assassin's Creed III: In 1781 Haytham's son [[Ratonhnhaké:ton]] killed him at [[Fort George]], and later killed his successor [[Charles Lee]].||\n\n||@Assassin's Creed: Unity: In Paris the Sage [[François-Thomas Germain]] wanted to move the Order's power from crown and Church to the middle class. He had Grand Master [[François de la Serre]] killed on 5 May 1789, took his place, fed the [[French Revolution]] and handed the new Republic to [[Maximilien de Robespierre]]. [[Arno Dorian]] killed Germain in 1794.|| By the 1860s the Order ruled through business: the British Grand Master [[Crawford Starrick]] ran [[London]] through its industry and the [[Blighters]] gang, ||@Assassin's Creed: Syndicate: until the Assassin twins [[Jacob Frye|Jacob]] and [[Evie Frye]] killed him.||"
+    },
+    {
+      "heading": "The Plan and Abstergo",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed II",
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: The Fall",
+        "Assassin's Creed",
+        "Assassin's Creed III"
+      ],
+      "body": "On 22 November 1910 senior Templars met at the [[Jekyll Island Club]] to settle the Plan: rule through capitalism, the [[Federal Reserve System]], a world war in the late 1930s and a company to front for the Order. That company, [[Abstergo Industries]], was founded in 1937 by men including [[Henry Ford]]. In the 1930s Ford shipped an [[Apples of Eden|Apple of Eden]] to [[Adolf Hitler]].\n\nAbstergo's [[Warren Vidic]] built the first [[Animus]] in 1978, and the [[Animus Project]] began in 1980 to mine genetic memory for [[Pieces of Eden]]. ||@Assassin's Creed: The Fall: One subject, [[Daniel Cross]], was conditioned as a sleeper agent. On 6 November 2000 he killed the Assassins' Mentor in [[Dubai]], and the safehouses he gave up set off the [[Great Purge]].|| In 2012 the Templars took [[Desmond Miles]] as a subject while preparing [[Eye-Abstergo]], a satellite meant to carry a Piece of Eden into orbit. ||@Assassin's Creed III: Desmond killed Cross and Vidic in [[Rome]] that year.||"
+    },
+    {
+      "heading": "Rites, ranks and the Inner Sanctum",
+      "media": [
+        "Assassin's Creed: The Essential Guide",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed",
+        "Assassin's Creed (film)",
+        "Assassin's Creed: Templars"
+      ],
+      "body": "In the Middle Ages the [[Grand Master of the Templar Order|Grand Master]] headed the whole Order; later the title meant the head of one Rite. Beneath each Grand Master are nine ranks, from [[Master Templar]] through Seneschal, Advisor, Commander, Preceptor, Knight, Warrior and Cleric down to Disciple.\n\nNine Templars form the [[Inner Sanctum of the Templar Order|Inner Sanctum]], which knows all of the Order's plans and passes orders to the Rites. Since the founding of [[Abstergo Industries]] it has also been the company's board. Three [[Guardians (Templars)|Guardians]] pass the Sanctum's major decisions to the [[Generals of the Cross|General of the Cross]], the Order's true head, who can veto any of them and whose identity only the Guardians know. [[Alan Rikkin]] was a Guardian and Abstergo's chief executive at once.\n\nThe [[Black Cross]] was an inquisitor answerable only to the Inner Sanctum, charged with keeping Grand Masters true to the Templar Code and free to kill corrupt members. ||@Assassin's Creed: Templars: The Master Templar [[Juhani Otso Berg]] revived the title in secret and was acting as Black Cross by February 2017.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -75000,
+      "label": "c. 75,000 BCE",
+      "text": "According to Templar tradition, Cain kills his brother Abel for an Apple of Eden and is branded with the red cross, becoming the first to hold the Templar creed.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Infographics"
+      ],
+      "circa": true,
+      "refs": [
+        "Cain",
+        "Abel"
+      ]
+    },
+    {
+      "year": -1334,
+      "label": "1334 BCE",
+      "text": "The pharaoh Smenkhkare founds the Order of the Ancients, the Templars' predecessor.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Egypt",
+      "refs": [
+        "Order of the Ancients",
+        "Smenkhkare"
+      ]
+    },
+    {
+      "year": -429,
+      "label": "c. 429 BCE",
+      "text": "The Order of Hunters, a branch of the Ancients under Pactyas, comes to Makedonia to kill Kassandra.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "circa": true,
+      "place": "Makedonia",
+      "refs": [
+        "Pactyas",
+        "Kassandra"
+      ]
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "The Ancients kidnap Bayek and his son Khemu to force open the Isu vault at Siwa.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek",
+        "Siwa Vault"
+      ]
+    },
+    {
+      "year": -44,
+      "label": "15 March 44 BCE",
+      "text": "The Hidden Ones kill Julius Caesar, the Order's figurehead, and Aya kills Lucius Septimius.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "month": 3,
+      "day": 15,
+      "place": "Rome",
+      "refs": [
+        "Assassination of Julius Caesar",
+        "Lucius Septimius"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -30,
+      "label": "30 BCE",
+      "text": "Egypt becomes a Roman province under the Order's control.",
+      "media": [
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "place": "Egypt"
+    },
+    {
+      "year": 41,
+      "label": "21 January 41",
+      "text": "The Roman Hidden One Leonius kills the emperor Caligula, over whom the Order held sway.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "month": 1,
+      "day": 21,
+      "refs": [
+        "Leonius",
+        "Caligula"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 755,
+      "label": "755",
+      "text": "The Order in China splits between Yang Guozhong's Golden Turtles and An Lushan's Yeluohe, and An Lushan rebels against Emperor Xuanzong.",
+      "media": [
+        "Assassin's Creed: Dynasty"
+      ],
+      "refs": [
+        "Golden Turtles",
+        "An Lushan Rebellion"
+      ]
+    },
+    {
+      "year": 867,
+      "label": "867",
+      "text": "Ælla of Northumbria dies in the Great Heathen Army's invasion, and Æthelred I of Wessex becomes Grand Maegester of the Ancients.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Ælla of Northumbria",
+        "Æthelred I, King of Wessex"
+      ]
+    },
+    {
+      "year": 872,
+      "label": "872",
+      "text": "Eivor Varinsdottir kills Kjotve the Cruel, the Ancients' agent in Norway.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Norway",
+      "refs": [
+        "Kjotve the Cruel",
+        "Eivor Varinsdottir"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 878,
+      "label": "c. 878",
+      "text": "Alfred of Wessex, Grand Maegester of the Ancients, reveals to Eivor his plan for a new Christian order: the Templar Order.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "circa": true,
+      "refs": [
+        "Alfred the Great"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 985,
+      "label": "985",
+      "text": "Through Harald Bluetooth's alliance with Styrbjörn the Strong, the Templars gain a foothold in Scandinavia, until Styrbjörn's defeat at Fýrisvellir.",
+      "media": [
+        "Assassin's Creed: Last Descendants – Fate of the Gods"
+      ],
+      "place": "Sweden",
+      "refs": [
+        "Harald Bluetooth",
+        "Styrbjörn the Strong",
+        "Battle of Fýrisvellir"
+      ]
+    },
+    {
+      "year": 1118,
+      "label": "1118",
+      "text": "Bernard de Clairvaux sends nine men to the Holy Land to search for Solomon's Temple.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Bernard de Clairvaux",
+        "Solomon's Temple"
+      ]
+    },
+    {
+      "year": 1129,
+      "label": "1129",
+      "text": "The Council of Troyes confirms the Knights Templar as a Christian military order, the Order's first public form.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "refs": [
+        "Hugues de Payens",
+        "Latin Rule"
+      ]
+    },
+    {
+      "year": 1189,
+      "label": "1189",
+      "text": "The Knights besiege Masyaf with the help of the Assassin turncoat Haras, and are repelled.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Haras"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Grand Master Robert de Sablé and his eight sworn brothers take the Apple of Eden from the vault beneath Solomon's Temple.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Jerusalem",
+      "refs": [
+        "Robert de Sablé",
+        "Apple of Eden 2"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Robert de Sablé dies in a trial by combat with Altaïr Ibn-La'Ahad at Arsuf.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Arsuf",
+      "refs": [
+        "Robert de Sablé",
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1215,
+      "label": "1215",
+      "text": "The Assassin Robert Fitzwalter rises against King John, whom Templar advisors control, and starts the First Barons' War.",
+      "media": [
+        "Assassin's Creed: Memories"
+      ],
+      "place": "England",
+      "refs": [
+        "Robert Fitzwalter",
+        "John, King of England",
+        "First Barons' War"
+      ]
+    },
+    {
+      "year": 1241,
+      "label": "1241",
+      "text": "Knights Templar fight the Mongols at Legnica; a captured Templar wins over Möngke Khan, who founds the Mongolian Rite.",
+      "media": [
+        "Assassin's Creed: Memories"
+      ],
+      "refs": [
+        "Möngke Khan",
+        "Mongolian Rite of the Templar Order"
+      ]
+    },
+    {
+      "year": 1307,
+      "label": "13 October 1307",
+      "text": "Assassins under Esquieu de Floyrac attack the Temple in Paris after Philip IV orders the Templars' arrest.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "month": 10,
+      "day": 13,
+      "place": "Temple, Paris",
+      "refs": [
+        "Esquieu de Floyrac",
+        "Jacques de Molay"
+      ]
+    },
+    {
+      "year": 1314,
+      "label": "18 March 1314",
+      "text": "Grand Master Jacques de Molay is burned at the stake with Geoffroi de Charney.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "month": 3,
+      "day": 18,
+      "place": "Paris",
+      "refs": [
+        "Jacques de Molay",
+        "Geoffroi de Charney"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1321,
+      "label": "1321",
+      "text": "Templars kill the Italian Assassin Dante Alighieri while seeking Altaïr's Codex.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Dante Alighieri",
+        "Altaïr Ibn-La'Ahad's Codex"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1324,
+      "label": "1324",
+      "text": "By this year Templars have killed Marco Polo and the father of Domenico Auditore.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Marco Polo",
+        "Domenico Auditore"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1337,
+      "label": "1337",
+      "text": "The Templars, strongest in Britain, help start the Hundred Years' War to win France back under the English banner.",
+      "media": [
+        "Assassin's Creed: Heresy"
+      ],
+      "refs": [
+        "Hundred Years' War"
+      ]
+    },
+    {
+      "year": 1348,
+      "label": "1348",
+      "text": "The Templar Brothers of the Cross tour Europe offering protection from the Black Death while seeking the Ankh.",
+      "media": [
+        "Assassin's Creed: Revelations – Discover Your Legacy"
+      ],
+      "refs": [
+        "Brothers of the Cross"
+      ]
+    },
+    {
+      "year": 1398,
+      "label": "2 June 1398",
+      "text": "A Scottish Templar expedition led by Henry Sinclair and James Gunn lands in North America.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "month": 6,
+      "day": 2,
+      "refs": [
+        "James Gunn"
+      ]
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Cardinal Rodrigo Borgia becomes Grand Master of the Italian Templars.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Rodrigo Borgia"
+      ]
+    },
+    {
+      "year": 1476,
+      "label": "26 December 1476",
+      "text": "Templars under Rodrigo Borgia arrange the murder of Galeazzo Maria Sforza, Duke of Milan.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ],
+      "month": 12,
+      "day": 26,
+      "place": "Milan",
+      "refs": [
+        "Assassination of Galeazzo Maria Sforza"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1476,
+      "label": "29 December 1476",
+      "text": "Giovanni Auditore da Firenze and his sons Federico and Petruccio are executed in Florence.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "month": 12,
+      "day": 29,
+      "place": "Florence",
+      "refs": [
+        "Giovanni Auditore da Firenze"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1478,
+      "label": "26 April 1478",
+      "text": "The Templars' attempt on Lorenzo de' Medici fails.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "month": 4,
+      "day": 26,
+      "place": "Florence",
+      "refs": [
+        "Pazzi conspiracy",
+        "Lorenzo de' Medici"
+      ]
+    },
+    {
+      "year": 1487,
+      "label": "1487",
+      "text": "Templars back a rising to put Lambert Simnel on the English throne, which Henry VII defeats.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "place": "England",
+      "refs": [
+        "Lambert Simnel",
+        "Henry VII of England"
+      ]
+    },
+    {
+      "year": 1492,
+      "label": "1492",
+      "text": "Tomás de Torquemada loses the Apple of Eden to Aguilar de Nerha during an exchange in Granada.",
+      "media": [
+        "Assassin's Creed (film)"
+      ],
+      "place": "Granada",
+      "refs": [
+        "Tomás de Torquemada",
+        "Aguilar de Nerha"
+      ]
+    },
+    {
+      "year": 1492,
+      "label": "11 August 1492",
+      "text": "Rodrigo Borgia becomes Pope Alexander VI.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "month": 8,
+      "day": 11,
+      "place": "Rome",
+      "refs": [
+        "Rodrigo Borgia"
+      ]
+    },
+    {
+      "year": 1498,
+      "label": "16 September 1498",
+      "text": "Spanish Assassins kill Torquemada in the Forge and break the Staff of Eden.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "month": 9,
+      "day": 16,
+      "refs": [
+        "Tomás de Torquemada",
+        "The Forge (Isu)"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1500,
+      "label": "2 December 1500",
+      "text": "Cesare Borgia besieges Monteriggioni, kills Mario Auditore and takes the Apple.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "month": 12,
+      "day": 2,
+      "place": "Monteriggioni",
+      "refs": [
+        "Siege of Monteriggioni",
+        "Cesare Borgia"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1503,
+      "label": "1503",
+      "text": "Rodrigo Borgia tries to poison his son Cesare and is killed by him.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Rodrigo Borgia",
+        "Cesare Borgia"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1507,
+      "label": "March 1507",
+      "text": "Ezio Auditore kills Cesare Borgia at the siege of Viana, leaving the Italian Templars leaderless.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "month": 3,
+      "place": "Viana",
+      "refs": [
+        "Siege of Viana",
+        "Cesare Borgia"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "After an earthquake strikes Constantinople, the Templars return to the city under the Byzantine banner.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Manuel Palaiologos"
+      ]
+    },
+    {
+      "year": 1524,
+      "label": "1524",
+      "text": "The Eight Tigers use the Great Rites Controversy to purge most of the Chinese Assassins.",
+      "media": [
+        "Assassin's Creed Chronicles: China"
+      ],
+      "refs": [
+        "Eight Tigers",
+        "Great Rites Controversy"
+      ]
+    },
+    {
+      "year": 1532,
+      "label": "1532",
+      "text": "Shao Jun kills Zhang Yong, the last of the Eight Tigers, on the Great Wall.",
+      "media": [
+        "Assassin's Creed Chronicles: China"
+      ],
+      "refs": [
+        "Zhang Yong",
+        "Shao Jun"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1558,
+      "label": "1558",
+      "text": "The Assassins kill Mary I of England, through whom the Templars had regained control of the country.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "England",
+      "refs": [
+        "Mary I of England"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1582,
+      "label": "1582",
+      "text": "Nuno Caro pushes Akechi Mitsuhide to attack Oda Nobunaga at Honnō-ji.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "refs": [
+        "Nuno Caro",
+        "Akechi Mitsuhide",
+        "Oda Nobunaga"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1692,
+      "label": "1692",
+      "text": "The Templars William Stoughton and Samuel Parris start the Salem witch trials to find a Piece of Eden.",
+      "media": [
+        "Assassin's Creed (Titan Comics)"
+      ],
+      "place": "Salem",
+      "refs": [
+        "Salem witch trials",
+        "William Stoughton",
+        "Samuel Parris"
+      ]
+    },
+    {
+      "year": 1715,
+      "label": "1715",
+      "text": "Laureano de Torres y Ayala recruits new members for the West Indies Rite in search of a Sage.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Laureano de Torres y Ayala"
+      ]
+    },
+    {
+      "year": 1751,
+      "label": "November 1751",
+      "text": "Lawrence Washington steals the Precursor box and the Voynich manuscript from François Mackandal.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "month": 11,
+      "refs": [
+        "Lawrence Washington"
+      ]
+    },
+    {
+      "year": 1755,
+      "label": "1755",
+      "text": "Haytham Kenway kills his fellow Templar Edward Braddock.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Haytham Kenway",
+        "Edward Braddock"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1757,
+      "label": "October 1757",
+      "text": "Haytham Kenway and his sister Jennifer kill the British Grand Master Reginald Birch for their father's murder.",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "month": 10,
+      "refs": [
+        "Reginald Birch",
+        "Jennifer Scott"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1763,
+      "label": "1763",
+      "text": "By this year the Colonial Assassins have been all but destroyed.",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Shay Cormac"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1770,
+      "label": "5 March 1770",
+      "text": "Charles Lee fires the shot, on Haytham Kenway's orders, that sets off the Boston Massacre.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "month": 3,
+      "day": 5,
+      "place": "Boston",
+      "refs": [
+        "Boston Massacre",
+        "Charles Lee"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Aveline de Grandpré kills her stepmother Madeleine de L'Isle, ending Templar influence in Louisiana.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Madeleine de L'Isle",
+        "Aveline de Grandpré"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1778,
+      "label": "c. 1778",
+      "text": "Grand Master François de la Serre casts François-Thomas Germain out of the Paris Templars.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "circa": true,
+      "place": "Paris",
+      "refs": [
+        "François de la Serre",
+        "François-Thomas Germain"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1781,
+      "label": "1781",
+      "text": "Ratonhnhaké:ton kills his father, Grand Master Haytham Kenway, at Fort George; Charles Lee succeeds him.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Fort George",
+      "refs": [
+        "Haytham Kenway",
+        "Ratonhnhaké:ton"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1782,
+      "label": "c. 1782",
+      "text": "Ratonhnhaké:ton kills Charles Lee in a tavern in Monmouth, after Lee speaks at Haytham's funeral.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "circa": true,
+      "refs": [
+        "Charles Lee"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1789,
+      "label": "5 May 1789",
+      "text": "Germain's allies kill Grand Master François de la Serre at Versailles, and Germain takes over.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "month": 5,
+      "day": 5,
+      "refs": [
+        "François de la Serre"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1793,
+      "label": "21 January 1793",
+      "text": "Louis XVI is guillotined after the Templar Louis-Michel le Peletier casts the final vote to condemn him.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "month": 1,
+      "day": 21,
+      "place": "Paris",
+      "refs": [
+        "Louis XVI of France",
+        "Louis-Michel le Peletier"
+      ]
+    },
+    {
+      "year": 1794,
+      "label": "1794",
+      "text": "Arno Dorian kills Grand Master François-Thomas Germain in Jacques de Molay's vault.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Temple, Paris",
+      "refs": [
+        "François-Thomas Germain",
+        "Arno Dorian"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1808,
+      "label": "1808",
+      "text": "Jan van der Graff escapes Tripoli with the Koh-i-Noor and takes up the title of Black Cross.",
+      "media": [
+        "Assassin's Creed: Templars"
+      ],
+      "place": "Tripoli",
+      "refs": [
+        "Black Cross"
+      ]
+    },
+    {
+      "year": 1839,
+      "label": "27 June 1839",
+      "text": "The Templar Francis Cotton poisons Maharaja Ranjit Singh's tea at his summer palace.",
+      "media": [
+        "Assassin's Creed: Brahman"
+      ],
+      "month": 6,
+      "day": 27,
+      "refs": [
+        "Francis Cotton",
+        "Ranjit Singh"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1849,
+      "label": "1849",
+      "text": "The Sikh Empire falls, and India passes to Templar control under the British flag.",
+      "media": [
+        "Assassin's Creed: Brahman"
+      ],
+      "place": "India",
+      "refs": [
+        "Sikh Empire"
+      ]
+    },
+    {
+      "year": 1863,
+      "label": "1863",
+      "text": "Grand Master William M. Tweed orchestrates the New York City draft riots.",
+      "media": [
+        "Assassin's Creed: Last Descendants"
+      ],
+      "place": "New York City",
+      "refs": [
+        "William M. Tweed",
+        "New York City draft riots"
+      ]
+    },
+    {
+      "year": 1865,
+      "label": "April 1865",
+      "text": "On Templar orders, John Wilkes Booth kills Abraham Lincoln.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "month": 4,
+      "refs": [
+        "John Wilkes Booth",
+        "Abraham Lincoln"
+      ]
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Jacob and Evie Frye arrive to free London from Crawford Starrick's Templars.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London",
+      "refs": [
+        "Crawford Starrick",
+        "Jacob Frye",
+        "Evie Frye"
+      ]
+    },
+    {
+      "year": 1910,
+      "label": "22 November 1910",
+      "text": "Senior Templars meet at the Jekyll Island Club to agree the Plan.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "month": 11,
+      "day": 22,
+      "refs": [
+        "Jekyll Island Club"
+      ]
+    },
+    {
+      "year": 1918,
+      "label": "17 July 1918",
+      "text": "A Templar team under Yakov Yurovsky kills the Russian royal family at the Ipatiev House; Anastasia escapes.",
+      "media": [
+        "Assassin's Creed Chronicles: Russia"
+      ],
+      "month": 7,
+      "day": 17,
+      "place": "Ipatiev House",
+      "refs": [
+        "Yakov Yurovsky"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1937,
+      "label": "1937",
+      "text": "Abstergo Industries is founded as the Order's front.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Abstergo Industries"
+      ]
+    },
+    {
+      "year": 1939,
+      "label": "1939",
+      "text": "Adolf Hitler uses an Apple of Eden supplied by the Templars to start the Second World War.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Adolf Hitler"
+      ]
+    },
+    {
+      "year": 1944,
+      "label": "July 1944",
+      "text": "Templar economic agents meet at the Bretton Woods conference to launch the next phase of the Plan.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "month": 7,
+      "refs": [
+        "Bretton Woods conference"
+      ]
+    },
+    {
+      "year": 1945,
+      "label": "30 April 1945",
+      "text": "The Assassins kill Hitler as he leaves the Führerbunker.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "month": 4,
+      "day": 30,
+      "refs": [
+        "Adolf Hitler"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1963,
+      "label": "1963",
+      "text": "Abstergo sanctions the assassination of John F. Kennedy.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Bloodstone"
+      ],
+      "refs": [
+        "John F. Kennedy"
+      ]
+    },
+    {
+      "year": 1978,
+      "label": "1978",
+      "text": "Warren Vidic builds the first Animus.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "refs": [
+        "Warren Vidic",
+        "Animus"
+      ]
+    },
+    {
+      "year": 1980,
+      "label": "1980",
+      "text": "The Animus Project formally begins.",
+      "media": [
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "Animus Project"
+      ]
+    },
+    {
+      "year": 2000,
+      "label": "6 November 2000",
+      "text": "Daniel Cross, a Templar sleeper agent, kills the Mentor of the Assassins in Dubai.",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "month": 11,
+      "day": 6,
+      "place": "Dubai",
+      "refs": [
+        "Daniel Cross"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2000,
+      "label": "21 November 2000",
+      "text": "Using the safehouse locations Daniel Cross brings back, the Templars begin the Great Purge.",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "month": 11,
+      "day": 21,
+      "refs": [
+        "Great Purge",
+        "Daniel Cross"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Desmond Miles kills Daniel Cross and Warren Vidic at Abstergo's Rome campus, and Eye-Abstergo is shelved.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Desmond Miles",
+        "Eye-Abstergo"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2016,
+      "label": "October 2016",
+      "text": "Simon Hathaway is inducted into the Inner Sanctum.",
+      "media": [
+        "Assassin's Creed: Heresy"
+      ],
+      "month": 10,
+      "refs": [
+        "Simon Hathaway",
+        "Inner Sanctum of the Templar Order"
+      ]
+    },
+    {
+      "year": 2016,
+      "label": "October 2016",
+      "text": "Callum Lynch kills Alan Rikkin at a Templar gathering in London and takes the Apple of Eden.",
+      "media": [
+        "Assassin's Creed (film)"
+      ],
+      "month": 10,
+      "refs": [
+        "Alan Rikkin",
+        "Callum Lynch"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2017,
+      "label": "October 2017",
+      "text": "Simon Hathaway sends Layla Hassan to the Qattara Depression to recover Bayek's sarcophagus.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "month": 10,
+      "refs": [
+        "Layla Hassan"
+      ]
+    },
+    {
+      "year": 2018,
+      "label": "October 2018",
+      "text": "Juhani Otso Berg, having wiped out the Instruments of the First Will, retires as Black Cross.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "month": 10,
+      "refs": [
+        "Juhani Otso Berg",
+        "Instruments of the First Will"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 2023,
+      "label": "2023",
+      "text": "Shimazu Sei defects from Abstergo and the Templars with Noa Kim and a crescent amulet.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "refs": [
+        "Shimazu Sei"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "successor-of",
+      "label": "predecessor",
+      "note": "The order founded by Smenkhkare in 1334 BCE, from which the Templars grew in the 9th century."
+    },
+    {
+      "to": "Alfred the Great",
+      "kind": "created-by",
+      "label": "founder",
+      "note": "As Grand Maegester of the Ancients he replaced them with a Christian order around 878.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Assassins",
+      "kind": "enemy-of",
+      "label": "archenemy",
+      "note": "The two orders have fought a shadow war for more than two thousand years."
+    },
+    {
+      "to": "Hugues de Payens",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "note": "Remade the Order with Bernard de Clairvaux as a military order."
+    },
+    {
+      "to": "Bernard de Clairvaux",
+      "kind": "created-by",
+      "label": "co-founder of the Knights Templar",
+      "note": "Sent nine men to the Holy Land in 1118 and set the Order up under the Latin Rule."
+    },
+    {
+      "to": "Gerard de Ridefort",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "note": "Captured and beheaded by Saladin during the Siege of Acre.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed Encyclopedia"
+    },
+    {
+      "to": "Basilisk",
+      "kind": "commanded-by",
+      "label": "de facto leader",
+      "note": "Led the Order after de Ridefort's death and sought the Chalice."
+    },
+    {
+      "to": "Robert de Sablé",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "note": "Led the nine who found the Apple of Eden in 1191."
+    },
+    {
+      "to": "Armand Bouchart",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "note": "Succeeded de Sablé and moved the Order to Cyprus."
+    },
+    {
+      "to": "Jacques de Molay",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "note": "Last Grand Master of the public Order."
+    },
+    {
+      "to": "Generals of the Cross",
+      "kind": "commanded-by",
+      "label": "true head",
+      "note": "Holds a veto over every major decision of the Inner Sanctum."
+    },
+    {
+      "to": "Inner Sanctum of the Templar Order",
+      "kind": "commanded-by",
+      "label": "ruling council of nine"
+    },
+    {
+      "to": "Guardians (Templars)",
+      "kind": "commanded-by",
+      "label": "three Guardians",
+      "note": "Link the Inner Sanctum and the General of the Cross."
+    },
+    {
+      "to": "Council of Elders",
+      "kind": "commanded-by",
+      "label": "council above the Guardian Alan Rikkin",
+      "note": "Can close Abstergo subsidiaries it judges a waste of resources."
+    },
+    {
+      "to": "Alan Rikkin",
+      "kind": "served-by",
+      "label": "Guardian and chairman of the Inner Sanctum",
+      "note": "Also chief executive of Abstergo Industries."
+    },
+    {
+      "to": "Black Cross",
+      "kind": "served-by",
+      "label": "inquisitor",
+      "note": "Enforced the Templar Code on Grand Masters for the Inner Sanctum."
+    },
+    {
+      "to": "Abstergo Industries",
+      "kind": "owner-of",
+      "label": "public front",
+      "note": "Founded in 1937 under the Plan."
+    },
+    {
+      "to": "Abstergo Entertainment",
+      "kind": "served-by",
+      "label": "Abstergo subsidiary"
+    },
+    {
+      "to": "Starrick Industries",
+      "kind": "served-by",
+      "label": "front of the British Rite in London"
+    },
+    {
+      "to": "Blighters",
+      "kind": "served-by",
+      "label": "London street gang of the British Rite"
+    },
+    {
+      "to": "Brothers of the Cross",
+      "kind": "served-by",
+      "label": "Templar group of the 14th century"
+    },
+    {
+      "to": "Eight Tigers",
+      "kind": "ally-of",
+      "label": "eunuchs of the Ming court",
+      "note": "Ran the Zhengde Emperor's court for the Order."
+    },
+    {
+      "to": "House of Borgia",
+      "kind": "ally-of",
+      "label": "family that led the Italian Rite"
+    },
+    {
+      "to": "Spanish Inquisition",
+      "kind": "ally-of",
+      "label": "Torquemada's Inquisition"
+    },
+    {
+      "to": "Crusaders",
+      "kind": "ally-of",
+      "label": "Crusader armies of the Holy Land"
+    },
+    {
+      "to": "Papacy",
+      "kind": "ally-of",
+      "label": "Catholic Church",
+      "note": "Ruled by a Templar pope in Sylvester II's time and courted for its support."
+    },
+    {
+      "to": "East India Company",
+      "kind": "ally-of",
+      "label": "British trading company used by the Order"
+    },
+    {
+      "to": "Byzantine Rite of the Templar Order",
+      "kind": "served-by",
+      "label": "regional Rite"
+    },
+    {
+      "to": "American Rite of the Templar Order",
+      "kind": "served-by",
+      "label": "regional Rite"
+    },
+    {
+      "to": "Mongolian Rite of the Templar Order",
+      "kind": "served-by",
+      "label": "regional Rite"
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "served-by",
+      "label": "Grand Master of the Italian Rite"
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "served-by",
+      "label": "leader of the Italian Rite after 1500",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Tomás de Torquemada",
+      "kind": "served-by",
+      "label": "Master Templar and Grand Inquisitor"
+    },
+    {
+      "to": "Zhang Yong",
+      "kind": "served-by",
+      "label": "leader of the Eight Tigers"
+    },
+    {
+      "to": "Ahmet",
+      "kind": "served-by",
+      "label": "Grand Master of the Byzantine Templars",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    },
+    {
+      "to": "Nuno Caro",
+      "kind": "served-by",
+      "label": "leader of the Japanese Templars",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Shadows"
+    },
+    {
+      "to": "Laureano de Torres y Ayala",
+      "kind": "served-by",
+      "label": "Grand Master of the West Indies"
+    },
+    {
+      "to": "Woodes Rogers",
+      "kind": "served-by",
+      "label": "member expelled for slave trading"
+    },
+    {
+      "to": "Reginald Birch",
+      "kind": "served-by",
+      "label": "Grand Master of the British Rite"
+    },
+    {
+      "to": "Haytham Kenway",
+      "kind": "served-by",
+      "label": "Grand Master of the Colonial Rite",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Charles Lee",
+      "kind": "served-by",
+      "label": "Haytham's right hand and successor",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "served-by",
+      "label": "Assassin turned Templar",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "to": "Edward Braddock",
+      "kind": "served-by",
+      "label": "Templar killed by Haytham for breaking the Order's tenets",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    },
+    {
+      "to": "François de la Serre",
+      "kind": "served-by",
+      "label": "Grand Master in Paris"
+    },
+    {
+      "to": "François-Thomas Germain",
+      "kind": "served-by",
+      "label": "Sage and later Grand Master in Paris",
+      "note": "Turned the Order from nobility toward commerce.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "to": "Maximilien de Robespierre",
+      "kind": "served-by",
+      "label": "Templar ruler of the French Republic"
+    },
+    {
+      "to": "Crawford Starrick",
+      "kind": "served-by",
+      "label": "Grand Master of the British Rite in the 1860s"
+    },
+    {
+      "to": "Henry Ford",
+      "kind": "served-by",
+      "label": "founder of Abstergo"
+    },
+    {
+      "to": "Warren Vidic",
+      "kind": "served-by",
+      "label": "Abstergo scientist and creator of the Animus"
+    },
+    {
+      "to": "Daniel Cross",
+      "kind": "served-by",
+      "label": "sleeper agent",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Fall"
+    },
+    {
+      "to": "Juhani Otso Berg",
+      "kind": "served-by",
+      "label": "Master Templar"
+    },
+    {
+      "to": "Simon Hathaway",
+      "kind": "served-by",
+      "label": "member of the Inner Sanctum"
+    },
+    {
+      "to": "Al Mualim",
+      "kind": "ally-of",
+      "label": "secret partner in 1191",
+      "note": "The Levantine Mentor joined de Sablé's search for the Apple and then betrayed it.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "enemy-of",
+      "label": "Levantine Assassin",
+      "note": "Killed de Sablé and his eight brothers.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of",
+      "label": "Italian Assassin"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "enemy-of",
+      "label": "pirate and Assassin",
+      "note": "Killed Grand Master Torres and his men in the Observatory.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "enemy-of",
+      "label": "Colonial Assassin"
+    },
+    {
+      "to": "Arno Dorian",
+      "kind": "enemy-of",
+      "label": "French Assassin"
+    },
+    {
+      "to": "Desmond Miles",
+      "kind": "enemy-of",
+      "label": "Assassin and Animus subject"
+    },
+    {
+      "to": "Guillaume de Nogaret",
+      "kind": "enemy-of",
+      "label": "Assassin Mentor who brought down the Knights in 1307"
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "enemy-of",
+      "label": "Viking who destroyed the Ancients in England",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Apple of Eden 2",
+      "kind": "owner-of",
+      "label": "Apple of Eden found in 1191",
+      "note": "Taken from the vault beneath Solomon's Temple, then lost to the Assassins at Masyaf."
+    },
+    {
+      "to": "Templar Archive",
+      "kind": "owner-of",
+      "label": "archive on Cyprus"
+    },
+    {
+      "to": "Codex Pater Intellectus",
+      "kind": "owner-of",
+      "label": "de Molay's codex"
+    },
+    {
+      "to": "Temple, Paris",
+      "kind": "based-in",
+      "label": "medieval house in Paris",
+      "note": "Attacked in 1307, and later Germain's headquarters."
+    },
+    {
+      "to": "Cyprus",
+      "kind": "based-in",
+      "label": "base after the Third Crusade"
+    },
+    {
+      "to": "Third Crusade",
+      "kind": "participated-in",
+      "label": "Holy Land war of 1189 to 1192"
+    },
+    {
+      "to": "Hundred Years' War",
+      "kind": "participated-in",
+      "label": "war the Templars helped start in 1337"
+    },
+    {
+      "to": "French Revolution",
+      "kind": "participated-in",
+      "label": "revolution steered by Germain"
+    },
+    {
+      "to": "Assassin-Templar War",
+      "kind": "participated-in",
+      "label": "shadow war with the Assassins"
+    },
+    {
+      "to": "Great Purge",
+      "kind": "participated-in",
+      "label": "Templar campaign against the Assassins from 2000"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Altaïr's Chronicles",
+      "role": "antagonist",
+      "note": "The Templars seek the Chalice under Lord Basilisk."
+    },
+    {
+      "media": "Assassin's Creed",
+      "role": "antagonist",
+      "note": "Robert de Sablé and his eight brothers hold the Holy Land in 1191; Abstergo holds Desmond Miles in 2012."
+    },
+    {
+      "media": "Assassin's Creed: Bloodlines",
+      "role": "antagonist",
+      "note": "Armand Bouchart's Templars on Cyprus."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "antagonist",
+      "note": "Rodrigo Borgia's Italian Rite."
+    },
+    {
+      "media": "Assassin's Creed: Lineage",
+      "role": "antagonist",
+      "note": "The plot against Galeazzo Maria Sforza."
+    },
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "antagonist",
+      "note": "Torquemada's Inquisition in Spain."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "antagonist",
+      "note": "Cesare Borgia's Rite in Rome; Abstergo's Plan."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "antagonist",
+      "note": "The Byzantine Templars in Constantinople."
+    },
+    {
+      "media": "Assassin's Creed: Revelations – Discover Your Legacy",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "antagonist",
+      "note": "The Colonial Rite in the American Revolution."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "antagonist",
+      "note": "Madeleine de L'Isle's Templars in Louisiana."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "major",
+      "note": "The British Rite under Reginald Birch."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "antagonist",
+      "note": "The West Indies Rite's search for the Observatory."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "major",
+      "note": "The Colonial Rite during the Seven Years' War."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "antagonist",
+      "note": "The Paris Templars in the French Revolution."
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "antagonist",
+      "note": "Crawford Starrick's British Rite in London."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "antagonist",
+      "note": "The Order of the Ancients in Ptolemaic Egypt; Abstergo in 2017."
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "antagonist",
+      "note": "The Order of the Ancients in Greece; Abstergo in Atlantis."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "antagonist",
+      "note": "The last Ancients in England and the founding of the Templar Order."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "antagonist",
+      "note": "The Order of the Ancients in Baghdad."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "antagonist",
+      "note": "Nuno Caro's Templars in Japan."
+    },
+    {
+      "media": "Assassin's Creed Chronicles: China",
+      "role": "antagonist",
+      "note": "The Eight Tigers."
+    },
+    {
+      "media": "Assassin's Creed Chronicles: India",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: Russia",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Dynasty",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: The Fall",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Conspiracies",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Brahman",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Bloodstone",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Heresy",
+      "role": "protagonist",
+      "note": "Simon Hathaway's induction into the Inner Sanctum."
+    },
+    {
+      "media": "Assassin's Creed: Templars",
+      "role": "protagonist",
+      "note": "The Black Cross."
+    },
+    {
+      "media": "Assassin's Creed: Uprising",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Last Descendants – Fate of the Gods",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed (Titan Comics)",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed (film)",
+      "role": "antagonist",
+      "note": "Torquemada in 1492 and Abstergo Madrid in 2016."
+    },
+    {
+      "media": "Assassin's Creed: Reflections",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Gold",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Escape Room Puzzle Book",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Blade of Shao Jun",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "role": "antagonist"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Infographics",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Encyclopedia",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Essential Guide",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "The real order's name was the Poor Fellow-Soldiers of Christ and of the Temple of Solomon, the Temple being its base at the Al-Aqsa Mosque in Jerusalem."
+    },
+    {
+      "kind": "history",
+      "text": "After Acre fell in 1291 the real Templars worked mainly as bankers, and that wealth was why Philip IV pressed Clement V to dissolve the order and take its money."
+    },
+    {
+      "kind": "continuity",
+      "text": "*Assassin's Creed: Syndicate* first raised the question of what the Templars and Assassins were called before the 11th century; *Assassin's Creed: Origins* answered it with the Order of the Ancients and the Hidden Ones of the 1st century BCE."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Templars",
+      "url": "https://assassinscreed.fandom.com/wiki/Templars",
+      "site": "acwiki"
+    },
+    {
+      "title": "History of the Templars",
+      "url": "https://assassinscreed.fandom.com/wiki/History_of_the_Templars",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "eve",
+  "type": "character",
+  "wiki_title": "Eve",
+  "name": "Eve",
+  "tagline": "Hybrid daughter of the Isu scientist Phanes and leader of the human rebellion",
+  "summary": "Eve was a hybrid of Isu and human parentage who led the human rebellion in the Human-Isu War. With Adam she is counted among the first proto-Assassins. Her story survives in the Bible as the first woman.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -75030,
+    "end": -75010,
+    "label": "Isu era"
+  },
+  "facts": {
+    "born": {
+      "year": -75030,
+      "circa": true,
+      "label": "Before 75,030 BCE",
+      "place": "Atlantis"
+    },
+    "gender": "female",
+    "species": "hybrid",
+    "occupations": [
+      "leader of the human rebellion"
+    ],
+    "historical": false,
+    "voice": "Ida Darvish",
+    "first_appearance": "Assassin's Creed II"
+  },
+  "sections": [
+    {
+      "heading": "Daughter of Phanes",
+      "media": [
+        "The Fate of Atlantis: Judgment of Atlantis"
+      ],
+      "body": "Eve was born before 75,030 BCE, the child of the [[Isu]] scientist [[Phanes]], head of [[Project Anthropos]], the work that created humanity, and a human woman. Her parents fled the city of [[Eden]] and took refuge in [[Atlantis]]. Once they knew a child was coming, they feared the Isu would capture her and experiment on her, so they went to great lengths to keep her out of Isu society."
+    },
+    {
+      "heading": "The rebellion",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: The Essential Guide",
+        "The Lost Archive"
+      ],
+      "body": "Some time before the [[Great Catastrophe]], Eve started a rebellion against the Isu by stealing an [[Apples of Eden|Apple of Eden]]. The Isu's [[Piece of Eden|Pieces of Eden]] had no effect on her, because her brain lacked the neurotransmitters they act on. She then woke another hybrid, [[Adam]], and the pair tried to escape Eden.\n\nIn a memory of the [[Human-Isu War]], Eve urges Adam to take hold of the Apple: \"Touch, Adam, and you will know.\" The memory is dated c. 75,010 BCE. She was later elected official leader of the human rebellion, and a holographic recording of the vote was stored in a [[Prophecy Disk]]."
+    },
+    {
+      "heading": "Children and scripture",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed Encyclopedia"
+      ],
+      "body": "Eve and Adam were the parents of [[Cain]] and [[Abel]]. ||@Assassin's Creed II: Cain later killed his younger brother to acquire his Apple of Eden.|| Some future [[Templars]], sworn enemies of the Assassins, came to call themselves the \"[[Children of Cain]]\".\n\nThe Abrahamic religions remember her as the first woman and the ancestor of all humans. In Biblical mythology God made her from one of Adam's ribs, and she and Adam lived in the Garden of Eden until Satan tricked her into eating the forbidden fruit. The story of her taking the Apple with Adam was altered into an act of disobedience against God, the \"fall of man\", and the pair were cast out. ||@Assassin's Creed II: After Abel's death and Cain's banishment|| she bore another son, Seth. In the [[Renaissance]] she was a subject of painters, among them [[Albrecht Dürer]]."
+    },
+    {
+      "heading": "Echoes in later centuries",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: Forgotten Temple",
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed II"
+      ],
+      "body": "In 1191 the Levantine Mentor [[Al Mualim]] cited the expulsion of Adam and Eve from Eden to show his apprentice [[Altaïr Ibn-La'Ahad]] what an Apple of Eden could do. In 1725 the Assassin [[Edward Kenway]], under the influence of a Piece of Eden shaped like a [[crescent amulet]], saw several visions of past and future, among them Adam and Eve in the Garden.\n\nThe Prophecy Disk recording her election was split into two pieces, each kept in one of the Isu [[Chichen Itza Temples|temples]] beneath the Maya city of [[Chichen Itza]]. In the mid-18th century the [[Louisiana Rite of the Templar Order|Louisiana Rite]] found the ruins and began excavating them to find the pieces. The Assassin [[Aveline de Grandpré]] ended up with both, and she also held the [[Heart of the Brotherhood|amulet]] that activates the Disk. In 1777, at [[Saint Louis Cathedral]] in New Orleans, she presented the pieces to her stepmother [[Madeleine de L'Isle]], leader of the Louisiana Templars, in a feigned [[Initiation into the Templar Order|induction]]. ||@Assassin's Creed III: Liberation: Madeleine could not activate the Disk without the amulet, and Aveline killed her, set the amulet in the Disk and watched the recording of Eve's election.||\n\nIn 2012 the Assassin [[Clay Kaczmarek]], a distant descendant of Adam, learned of the relationship and of humanity's true origins after prolonged exposure to the [[Animus]]. ||@Assassin's Creed II: The strain drove him to suicide.|| Before that he uploaded a video of Adam and Eve's escape from Eden, which his successor [[Desmond Miles]] later watched."
+    }
+  ],
+  "moments": [
+    {
+      "year": -75030,
+      "circa": true,
+      "label": "Before 75,030 BCE",
+      "text": "Eve is born in Atlantis to Phanes and a human woman, after her parents flee Eden.",
+      "media": [
+        "The Fate of Atlantis: Judgment of Atlantis"
+      ],
+      "place": "Atlantis",
+      "refs": [
+        "Phanes"
+      ]
+    },
+    {
+      "year": -75010,
+      "circa": true,
+      "label": "c. 75,010 BCE",
+      "text": "Eve urges Adam to touch the Apple of Eden, in a memory from the Human-Isu War.",
+      "media": [
+        "The Lost Archive"
+      ],
+      "refs": [
+        "Adam",
+        "Human-Isu War"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Al Mualim cites Adam and Eve's expulsion from Eden to Altaïr to illustrate an Apple's power.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Al Mualim",
+        "Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Edward Kenway sees Adam and Eve in the Garden in a vision under a Piece of Eden shaped like a crescent amulet.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "crescent amulet"
+      ]
+    },
+    {
+      "year": 1750,
+      "circa": true,
+      "label": "Mid-18th century",
+      "text": "The Louisiana Rite of the Templar Order finds the ruins at Chichen Itza and starts digging for the pieces of the Prophecy Disk.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Chichen Itza",
+      "refs": [
+        "Louisiana Rite of the Templar Order",
+        "Prophecy Disk"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Aveline presents the two Disk pieces to Madeleine de L'Isle at Saint Louis Cathedral, and later sees the recording of Eve's election.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New Orleans",
+      "refs": [
+        "Aveline de Grandpré",
+        "Madeleine de L'Isle",
+        "Saint Louis Cathedral"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Clay Kaczmarek uploads a video of Adam and Eve's escape from Eden into the Animus, which Desmond Miles later views.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Clay Kaczmarek",
+        "Desmond Miles"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Phanes",
+      "kind": "child-of",
+      "label": "father",
+      "note": "Phanes was the Isu scientist who headed Project Anthropos."
+    },
+    {
+      "to": "Adam",
+      "kind": "partner-of",
+      "label": "fellow hybrid and ally",
+      "note": "She woke him and escaped Eden with him."
+    },
+    {
+      "to": "Cain",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Abel",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Desmond Miles",
+      "kind": "ancestor-of",
+      "label": "descendant"
+    },
+    {
+      "to": "Clay Kaczmarek",
+      "kind": "ancestor-of",
+      "label": "descendant"
+    },
+    {
+      "to": "Isu",
+      "kind": "enemy-of",
+      "label": "creators",
+      "note": "She led humanity's rebellion against them."
+    },
+    {
+      "to": "Human-Isu War",
+      "kind": "participated-in",
+      "label": "rebel leader"
+    },
+    {
+      "to": "Apples of Eden",
+      "kind": "wielded",
+      "label": "stolen Apple",
+      "note": "Her theft of an Apple began the rebellion."
+    },
+    {
+      "to": "Atlantis",
+      "kind": "born-in",
+      "label": "birthplace"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "mentioned",
+      "note": "Al Mualim cites Adam and Eve's expulsion to Altaïr."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "Appears in the video of the escape from Eden."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "minor",
+      "note": "Voice only, in The Lost Archive."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "supporting",
+      "note": "Her election as rebel leader is shown in a Prophecy Disk recording."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Fate of Atlantis: Judgment of Atlantis",
+      "role": "mentioned",
+      "note": "Her parentage is described in Phanes's messages."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Ida Darvish voiced Eve in *Assassin's Creed II* and returned for *The Lost Archive*, the *Assassin's Creed: Revelations* expansion.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eve",
+      "url": "https://assassinscreed.fandom.com/wiki/Eve",
+      "site": "acwiki"
+    }
+  ]
+}

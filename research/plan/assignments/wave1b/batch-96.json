@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 96,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "berenike",
+      "title": "Berenike",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/be/berenike.wiki",
+      "source_chars": 4833,
+      "wikipedia": null,
+      "output": "data/entities/character/berenike.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "The Crocodile, behind the arena gladiators and Shadya's death."
+        }
+      ]
+    },
+    {
+      "id": "gennojo",
+      "title": "Gennojo",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ge/gennojo.wiki",
+      "source_chars": 4802,
+      "wikipedia": null,
+      "output": "data/entities/character/gennojo.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "major",
+          "note": "Thief and explosives expert recruited into the Brotherhood."
+        }
+      ]
+    },
+    {
+      "id": "sorin",
+      "title": "Sorin",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/so/sorin.wiki",
+      "source_chars": 4481,
+      "wikipedia": null,
+      "output": "data/entities/character/sorin.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "major",
+          "note": "Monk who abandons his vows to join Naoe's Brotherhood."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "estates-general-of-1789",
+  "type": "event",
+  "wiki_title": "Estates-General of 1789",
+  "name": "Estates-General of 1789",
+  "aliases": [],
+  "tagline": "The assembly of France's three estates held at Versailles in 1789",
+  "summary": "The Estates-General of 1789 was a general assembly of the French clergy, nobility and commoners, called by Louis XVI to deal with a financial crisis. It met at Versailles from May to June 1789 and led to the formation of the National Assembly. It opens the political story of *Assassin's Creed: Unity*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1789,
+    "end": 1789,
+    "label": "French Revolution"
+  },
+  "facts": {
+    "start": {
+      "year": 1789,
+      "month": 5,
+      "day": 5,
+      "label": "5 May 1789",
+      "place": "Versailles"
+    },
+    "end": {
+      "year": 1789,
+      "month": 6,
+      "day": 27,
+      "label": "27 June 1789",
+      "place": "Versailles"
+    },
+    "place": "Versailles",
+    "outcome": "The Third Estate formed the National Assembly, and the Revolution broke out.",
+    "part_of": "French Revolution"
+  },
+  "sections": [
+    {
+      "heading": "The assembly",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "King [[Louis XVI of France|Louis XVI]] summoned delegates of the three [[France|French]] estates: the First Estate was the clergy, the Second the nobility and the Third the commoners. It was the first time the Estates-General had met since 1614. The meeting at [[Versailles]] was meant to address the economic crisis of France, which the country's intervention in the [[American Revolutionary War]] had partly caused. The people were also starving, because the Little Ice Age had destroyed crops. ||@Assassin's Creed: Unity: Behind the famine, the [[Templars|Templar Order]] was working to make it worse.||\n\nThe delegates met repeatedly from May to June without agreeing on anything. Among the participants were [[Honoré Gabriel Riqueti, comte de Mirabeau|Honoré de Mirabeau]], [[François de la Serre]], the [[Gilbert du Motier, Marquis de Lafayette|Marquis de Lafayette]], [[Maximilien de Robespierre]] and the Abbé [[Emmanuel Joseph Sieyès|Sieyès]]. [[Arno Dorian]] attends the gatherings in one of his memories."
+    },
+    {
+      "heading": "The break with the king",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "body": "On 17 June 1789 the Third Estate declared itself a revolutionary [[National Assembly]]. The king tried to restrain it by shutting the Salle des États, its meeting room, and failed: on 20 June the Assembly took its oath in an indoor tennis court. French cities backed the Assembly, and by 27 June the army had reached [[Paris]] and Versailles at the king's command."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1789,
+      "month": 5,
+      "day": 5,
+      "label": "5 May 1789",
+      "text": "The Estates-General opens at Versailles, the first assembly of the three estates since 1614.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Versailles",
+      "refs": [
+        "Louis XVI of France"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 6,
+      "day": 17,
+      "label": "17 June 1789",
+      "text": "The Third Estate forms the National Assembly.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "place": "Versailles",
+      "refs": [
+        "National Assembly"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 6,
+      "day": 20,
+      "label": "20 June 1789",
+      "text": "After the king closes the Salle des États, the National Assembly takes its oath on an indoor tennis court.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "place": "Versailles",
+      "refs": [
+        "National Assembly"
+      ]
+    },
+    {
+      "year": 1789,
+      "month": 6,
+      "day": 27,
+      "label": "27 June 1789",
+      "text": "Troops arrive in Paris and Versailles on Louis XVI's order.",
+      "media": [
+        "Assassin's Creed: Unity (novel)"
+      ],
+      "place": "Paris",
+      "refs": [
+        "Louis XVI of France",
+        "Paris",
+        "Versailles"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "French Revolution",
+      "kind": "part-of",
+      "label": "revolution"
+    },
+    {
+      "to": "Siege of Yorktown",
+      "kind": "successor-of",
+      "label": "preceding event"
+    },
+    {
+      "to": "Storming of the Bastille",
+      "kind": "predecessor-of",
+      "label": "following event"
+    },
+    {
+      "to": "Versailles",
+      "kind": "occurred-at",
+      "label": "meeting place"
+    },
+    {
+      "to": "National Assembly",
+      "kind": "predecessor-of",
+      "label": "body formed from it"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "major",
+      "note": "Arno Dorian attends the gatherings in a memory."
+    },
+    {
+      "media": "Assassin's Creed: Unity (novel)",
+      "role": "supporting",
+      "note": "Gives the events from the Third Estate's assembly to the arrival of the army."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Estates-General of 1789",
+      "url": "https://assassinscreed.fandom.com/wiki/Estates-General_of_1789",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "batch": 6,
+  "of": 12,
+  "group": "chain 1 of 3",
+  "output": "research/digests/assassin-s-creed-iii/06.md",
+  "pages": [
+    {
+      "title": "Battle of Bunker Hill (memory)",
+      "slug": "battle-of-bunker-hill-memory",
+      "path": "research/cache/acwiki/text/ba/battle-of-bunker-hill-memory.wiki",
+      "date": "17 June 1775",
+      "location": "Charlestown, Massachusetts Bay, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 6083
+    },
+    {
+      "title": "Something on the Side",
+      "slug": "something-on-the-side",
+      "path": "research/cache/acwiki/text/so/something-on-the-side.wiki",
+      "date": "22 August 1775June 1776",
+      "location": "Davenport Homestead, Massachusetts Bay, British America New York City, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 11081
+    },
+    {
+      "title": "Bridewell Prison (memory)",
+      "slug": "bridewell-prison-memory",
+      "path": "research/cache/acwiki/text/br/bridewell-prison-memory.wiki",
+      "date": "June 1776",
+      "location": "New York City, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 15290
+    },
+    {
+      "title": "Public Execution",
+      "slug": "public-execution",
+      "path": "research/cache/acwiki/text/pu/public-execution.wiki",
+      "date": "28 June – 4 July 1776",
+      "location": "New York City, New York, British America Philadelphia, Pennsylvania, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 10409
+    },
+    {
+      "title": "Missing Supplies",
+      "slug": "missing-supplies",
+      "path": "research/cache/acwiki/text/mi/missing-supplies.wiki",
+      "date": "December 1777 – 7 January 1778",
+      "location": "Valley Forge, Pennsylvania, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 11487
+    },
+    {
+      "title": "Father and Son",
+      "slug": "father-and-son",
+      "path": "research/cache/acwiki/text/fa/father-and-son.wiki",
+      "date": "26 January 1778",
+      "location": "New York City, New York, British America",
+      "source": "Ratonhnhaké:ton",
+      "length": 5232
+    }
+  ]
+}

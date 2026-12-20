@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 26,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "junjiro",
+      "title": "Junjiro",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ju/junjiro.wiki",
+      "source_chars": 9027,
+      "wikipedia": null,
+      "output": "data/entities/character/junjiro.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "supporting",
+          "note": "Temple boy Naoe rescues, later a Brotherhood ally."
+        }
+      ]
+    },
+    {
+      "id": "fenrir",
+      "title": "Fenrir",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fe/fenrir.wiki",
+      "source_chars": 8986,
+      "wikipedia": null,
+      "output": "data/entities/character/fenrir.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "supporting",
+          "note": "Wolf of Ragnarök, tied to the Norse mythology plot."
+        }
+      ]
+    },
+    {
+      "id": "paola",
+      "title": "Paola",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pa/paola.wiki",
+      "source_chars": 8980,
+      "wikipedia": null,
+      "output": "data/entities/character/paola.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "supporting",
+          "note": "Annetta's sister who teaches Ezio survival skills"
+        }
+      ]
+    }
+  ]
+}

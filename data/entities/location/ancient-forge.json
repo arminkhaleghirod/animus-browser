@@ -1,0 +1,82 @@
+{
+  "id": "ancient-forge",
+  "type": "location",
+  "wiki_title": "Ancient Forge",
+  "name": "Ancient Forge",
+  "aliases": [
+    "Forge of Hephaistos"
+  ],
+  "tagline": "Isu vault on the island of Andros where Precursor relics were made",
+  "summary": "The Ancient Forge, also called the Forge of Hephaistos, was an Isu vault on the Greek island of Andros. A number of Precursor relics and Pieces of Eden were made there, including the Spear of Leonidas.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -431,
+    "end": -431,
+    "label": "Classical Greece, Peloponnesian War"
+  },
+  "facts": {
+    "kind": "vault",
+    "parent": "Andros",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "An Isu forge on Andros",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The forge was an [[Temple (Isu)|Isu vault]] on the Greek island of [[Andros]], and the place where [[Precursor relic]]s and [[Piece of Eden|Pieces of Eden]] were made, among them the [[Spear of Leonidas]]. A triangular door sealed the entrance, and past it a tall corridor ended in a round chamber with at least four molds along its sides. One fitted the Spear of Leonidas. [[Kassandra]] guessed that another was for the [[Sword of Damokles]], and two more looked like they were for the [[Minotaur's Labrys|axe]] of the [[Minotaur]] and the [[Polyphemos Cyclops Bludgeon|bludgeon]] of [[Brontes]], or for weapons shaped like them.\n\nBy the time of the [[Peloponnesian War]] the forge was ruined, yet it still worked well enough to repair and improve a weapon. With each visit Kassandra made, the broken haft of her spear turned further into a polished pommel."
+    },
+    {
+      "heading": "Herodotos, the Silver Vein and Kassandra",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "The historian [[Herodotos]] found the vault on his travels before 431 BCE. It opened only to Isu relics, so he could not enter. [[The Chimera]] of [[The Silver Vein]], a branch of the [[Cult of Kosmos]], also learned where it was and demanded men and resources for an expedition to it.\n\nAfter meeting Kassandra, the Spartan [[Mercenary|misthios]], Herodotos went with her to the island. She found the entrance and the remains of people who had tried to get in, then opened the vault with her heirloom, the Spear of Leonidas. Inside she used one of the molds to upgrade the spear with the [[Artifact Fragment]]s she had taken from Cult members."
+    }
+  ],
+  "moments": [
+    {
+      "year": -431,
+      "circa": true,
+      "label": "Before 431 BCE",
+      "text": "Herodotos finds the vault on his travels but cannot open it, since only Isu relics unlock it.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Andros",
+      "refs": [
+        "Herodotos"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Andros",
+      "kind": "located-in",
+      "label": "island"
+    },
+    {
+      "to": "Spear of Leonidas",
+      "kind": "created",
+      "label": "relic made here",
+      "note": "The forge holds the mold of the spear, which Kassandra later upgrades there."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "Kassandra opens the vault with the Spear of Leonidas and upgrades it at a mold."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Ancient Forge",
+      "url": "https://assassinscreed.fandom.com/wiki/Ancient_Forge",
+      "site": "acwiki"
+    }
+  ]
+}

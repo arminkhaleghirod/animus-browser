@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-unity",
+  "title": "Assassin's Creed: Unity",
+  "batch": 5,
+  "of": 6,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-unity/05.md",
+  "pages": [
+    {
+      "title": "Bottom of the Barrel",
+      "slug": "bottom-of-the-barrel",
+      "path": "research/cache/acwiki/text/bo/bottom-of-the-barrel.wiki",
+      "date": "21 January 17934 June 1793",
+      "location": "Versailles, French Republic",
+      "source": "Arno Dorian",
+      "length": 10260
+    },
+    {
+      "title": "Rise of the Assassin",
+      "slug": "rise-of-the-assassin",
+      "path": "research/cache/acwiki/text/ri/rise-of-the-assassin.wiki",
+      "date": "June 1793",
+      "location": "Versailles, French Republic",
+      "source": "Arno Dorian",
+      "length": 6534
+    },
+    {
+      "title": "The Bastille (server bridge)",
+      "slug": "the-bastille-server-bridge",
+      "path": "research/cache/acwiki/text/th/the-bastille-server-bridge.wiki",
+      "date": "1394",
+      "location": "Paris, Kingdom of France",
+      "source": "",
+      "length": 2705
+    },
+    {
+      "title": "The Supreme Being",
+      "slug": "the-supreme-being",
+      "path": "research/cache/acwiki/text/th/the-supreme-being.wiki",
+      "date": "8 June 1794",
+      "location": "Paris, French Republic",
+      "source": "Arno Dorian",
+      "length": 15318
+    },
+    {
+      "title": "The Fall of Robespierre",
+      "slug": "the-fall-of-robespierre",
+      "path": "research/cache/acwiki/text/th/the-fall-of-robespierre.wiki",
+      "date": "27 July 1794",
+      "location": "Paris, French Republic",
+      "source": "Arno Dorian",
+      "length": 8005
+    },
+    {
+      "title": "The Temple",
+      "slug": "the-temple",
+      "path": "research/cache/acwiki/text/th/the-temple.wiki",
+      "date": "28 July 17941808",
+      "location": "Paris, French Republic Paris, French Empire",
+      "source": "Arno Dorian",
+      "length": 14748
+    }
+  ]
+}

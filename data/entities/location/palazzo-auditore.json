@@ -1,0 +1,163 @@
+{
+  "id": "palazzo-auditore",
+  "type": "location",
+  "wiki_title": "Palazzo Auditore",
+  "name": "Palazzo Auditore",
+  "aliases": [
+    "Auditore Palace"
+  ],
+  "tagline": "Florentine home of the Auditore family, built to hide its owner's Assassin work",
+  "summary": "The Palazzo Auditore was the family home of the House of Auditore in the San Giovanni District of Florence, completed in 1473. Giovanni Auditore da Firenze drew up its plans, with secret passages and rooms for his Assassin duties. It appears in *Assassin's Creed: Lineage* and *Assassin's Creed II*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1473,
+    "end": 1500,
+    "label": "Renaissance Florence"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Florence",
+    "real_world": false,
+    "status": "demolished by January 1500"
+  },
+  "sections": [
+    {
+      "heading": "A house with hidden rooms",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Lineage"
+      ],
+      "body": "[[Leon Battista Alberti]] sketched the first designs for the palazzo, and its commissioner and owner, [[Giovanni Auditore da Firenze]], then drew the final plans. Giovanni built in secret passages and rooms for his work as an [[Assassins|Assassin]]. The building stood in the [[San Giovanni District]] of [[Florence]] and was marked out by flags with the Auditore emblem. It was finished in 1473."
+    },
+    {
+      "heading": "Abandonment, occupation and demolition",
+      "media": [
+        "Assassin's Creed II",
+        "Bonfire of the Vanities (DLC)",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "body": "||@Assassin's Creed II: In 1476 the Auditore family was executed.|| The palazzo was abandoned from then on, except for a group of Florentine city [[guards]] on its roof, apparently watching for [[Ezio Auditore da Firenze|Ezio]]. They were withdrawn when the [[Pazzi conspiracy]] failed, and the building stood empty.\n\nIn 1494 French troops invaded Florence, ousted [[Piero de' Medici]] and billeted themselves in the palazzo until they left to conquer [[Naples]]. The [[Bonfire of the Vanities]] then emptied it of its remaining contents. Ezio came back to the palazzo at that time and saw a ghostly vision of his family.\n\nBetween 1498 and 1500 word that the palazzo had been torn down reached the surviving Auditore in [[Monteriggioni]]. In January 1500, after Ezio reached [[Rome]], [[Niccolò Machiavelli]] confirmed that it was gone."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1473,
+      "label": "1473",
+      "text": "The Palazzo Auditore is completed in Florence.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence"
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "The Auditore family is executed and the palazzo is abandoned, apart from guards posted on its roof.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1494,
+      "label": "1494",
+      "text": "French troops occupy the palazzo as a billet after ousting Piero de' Medici. Ezio visits during the Bonfire of the Vanities and sees a ghostly vision of his family.",
+      "media": [
+        "Bonfire of the Vanities (DLC)"
+      ],
+      "place": "Florence"
+    },
+    {
+      "year": 1500,
+      "month": 1,
+      "label": "January 1500",
+      "text": "In Rome, Niccolò Machiavelli tells Ezio that the palazzo has been demolished.",
+      "media": [
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "place": "Rome"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Florence",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "San Giovanni District",
+      "kind": "located-in",
+      "label": "district"
+    },
+    {
+      "to": "Giovanni Auditore da Firenze",
+      "kind": "owned-by",
+      "label": "commissioner and owner",
+      "note": "He drew up the working plans."
+    },
+    {
+      "to": "Leon Battista Alberti",
+      "kind": "created-by",
+      "label": "designer of the first sketches"
+    },
+    {
+      "to": "House of Auditore",
+      "kind": "owned-by",
+      "label": "family home"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Lineage",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "main-setting",
+      "note": "Home of the Auditore family; ||the family is executed in 1476|| and Ezio later finds it abandoned and guarded."
+    },
+    {
+      "media": "Bonfire of the Vanities (DLC)",
+      "role": "setting",
+      "note": "Ezio revisits the empty palazzo in 1494 and sees a vision of his family."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "setting",
+      "note": "Reached in the Cristina memories \"A Second Chance\" and \"Last Rites\"."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "mentioned",
+      "note": "Machiavelli confirms that the palazzo was demolished."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Assassin's Creed II database entry placed the palazzo in the Santa Maria Novella district instead of San Giovanni.",
+      "kind": "continuity"
+    },
+    {
+      "text": "In the Brotherhood Cristina memories \"A Second Chance\" and \"Last Rites\", the door to Giovanni's office is open and can be entered. In Assassin's Creed II the room could not be entered. The door to Giovanni's hidden room stays shut in the same memories, and its secret entrance cannot be seen, even with Eagle Vision.",
+      "kind": "continuity"
+    },
+    {
+      "text": "The novelization of Assassin's Creed: Brotherhood calls the palazzo the \"Villa Auditore\" and calls the villa in Monteriggioni \"Mario's Citadel\".",
+      "kind": "continuity"
+    },
+    {
+      "text": "The Assassin's Creed II novel describes Giovanni's hidden room behind the fireplace as furnished in a distinctly Syrian style. In the game it looks much like the rest of the palazzo.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Palazzo Auditore",
+      "url": "https://assassinscreed.fandom.com/wiki/Palazzo_Auditore",
+      "site": "acwiki"
+    }
+  ]
+}

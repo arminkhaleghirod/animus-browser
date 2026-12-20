@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 111,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "basilica-di-san-pietro",
+      "title": "Basilica di San Pietro",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ba/basilica-di-san-pietro.wiki",
+      "source_chars": 2436,
+      "wikipedia": null,
+      "output": "data/entities/location/basilica-di-san-pietro.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Where Cesare hunts for the Apple after Rodrigo's death."
+        }
+      ]
+    },
+    {
+      "id": "de-grandpre-mansion",
+      "title": "De Grandpré Mansion",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/de/de-grandpre-mansion.wiki",
+      "source_chars": 2420,
+      "wikipedia": null,
+      "output": "data/entities/location/de-grandpre-mansion.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Family home where Aveline confronts Madeleine"
+        }
+      ]
+    },
+    {
+      "id": "port-royal",
+      "title": "Port Royal",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/po/port-royal.wiki",
+      "source_chars": 2402,
+      "wikipedia": null,
+      "output": "data/entities/location/port-royal.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Prison and gibbets where Edward is betrayed and Mary dies"
+        }
+      ]
+    },
+    {
+      "id": "itatehyozu-shrine",
+      "title": "Itatehyōzu Shrine",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/it/itatehyozu-shrine.wiki",
+      "source_chars": 2369,
+      "wikipedia": null,
+      "output": "data/entities/location/itatehyozu-shrine.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Shrine desecrated in-game, central to the Shinto controversy."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-rogue",
+  "title": "Assassin's Creed: Rogue",
+  "batch": 1,
+  "of": 5,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-rogue/01.md",
+  "pages": [
+    {
+      "title": "The Way the Wind Blows",
+      "slug": "the-way-the-wind-blows",
+      "path": "research/cache/acwiki/text/th/the-way-the-wind-blows.wiki",
+      "date": "January 1752",
+      "location": "Port-Menier, ,",
+      "source": "Shay Cormac",
+      "length": 10402
+    },
+    {
+      "title": "Lessons and Revelations",
+      "slug": "lessons-and-revelations",
+      "path": "research/cache/acwiki/text/le/lessons-and-revelations.wiki",
+      "date": "March 1752",
+      "location": "Davenport Homestead, Massachusetts Bay, British America",
+      "source": "Shay Cormac",
+      "length": 10763
+    },
+    {
+      "title": "Tinker Sailor Soldier Spy",
+      "slug": "tinker-sailor-soldier-spy",
+      "path": "research/cache/acwiki/text/ti/tinker-sailor-soldier-spy.wiki",
+      "date": "April 1752",
+      "location": "Port la Joye, , Percé, Canada, New FranceAnticosti Island, Canada, New France",
+      "source": "Shay Cormac",
+      "length": 16047
+    },
+    {
+      "title": "By Invitation Only",
+      "slug": "by-invitation-only",
+      "path": "research/cache/acwiki/text/by/by-invitation-only.wiki",
+      "date": "July 1752",
+      "location": "Two Bends, Virginia, British AmericaMount Vernon, Virginia, British America",
+      "source": "Shay Cormac",
+      "length": 10692
+    },
+    {
+      "title": "One Little Victory",
+      "slug": "one-little-victory",
+      "path": "research/cache/acwiki/text/on/one-little-victory.wiki",
+      "date": "May 1754",
+      "location": "St. John's, , Terra Nova, Canada, New France",
+      "source": "Shay Cormac",
+      "length": 11790
+    }
+  ]
+}

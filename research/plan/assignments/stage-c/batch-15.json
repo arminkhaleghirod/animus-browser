@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 15,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "jacques-de-molay",
+      "title": "Jacques de Molay",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/jacques-de-molay.wiki",
+      "source_chars": 12503,
+      "wikipedia": null,
+      "output": "data/entities/character/jacques-de-molay.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Last Templar Grand Master; the 1307 prologue opens on his fall."
+        }
+      ]
+    },
+    {
+      "id": "tarik-barleti",
+      "title": "Tarik Barleti",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ta/tarik-barleti.wiki",
+      "source_chars": 12374,
+      "wikipedia": null,
+      "output": "data/entities/character/tarik-barleti.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "antagonist",
+          "note": "Janissary captain and assassination target; sends Ezio onward"
+        }
+      ]
+    },
+    {
+      "id": "julien-du-casse",
+      "title": "Julien du Casse",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ju/julien-du-casse.wiki",
+      "source_chars": 12345,
+      "wikipedia": null,
+      "output": "data/entities/character/julien-du-casse.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Templar galleon captain Edward assassinates for Nassau's defense"
+        }
+      ]
+    }
+  ]
+}

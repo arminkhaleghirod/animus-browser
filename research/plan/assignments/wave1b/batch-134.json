@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 134,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "sanctuary",
+      "title": "Sanctuary",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sa/sanctuary.wiki",
+      "source_chars": 10563,
+      "wikipedia": null,
+      "output": "data/entities/location/sanctuary.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Hidden present-day base beneath the Villa Auditore."
+        }
+      ]
+    },
+    {
+      "id": "kingston",
+      "title": "Kingston",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ki/kingston.wiki",
+      "source_chars": 10407,
+      "wikipedia": null,
+      "output": "data/entities/location/kingston.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Torres, Prins and Rogers hunting ground"
+        }
+      ]
+    },
+    {
+      "id": "tulum",
+      "title": "Tulum",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/tu/tulum.wiki",
+      "source_chars": 10205,
+      "wikipedia": null,
+      "output": "data/entities/location/tulum.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Assassin hideout where Ah Tabai rules and Edward is exiled"
+        }
+      ]
+    },
+    {
+      "id": "alamut",
+      "title": "Alamut",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/alamut.wiki",
+      "source_chars": 9852,
+      "wikipedia": null,
+      "output": "data/entities/location/alamut.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Hidden Ones fortress where Basim trains and confronts Roshan."
+        }
+      ]
+    }
+  ]
+}

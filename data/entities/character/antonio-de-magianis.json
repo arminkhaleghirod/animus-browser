@@ -1,0 +1,315 @@
+{
+  "id": "antonio-de-magianis",
+  "type": "character",
+  "wiki_title": "Antonio de Magianis",
+  "name": "Antonio de Magianis",
+  "aliases": [],
+  "tagline": "Cobbler's son who led the Venetian Thieves Guild and helped Ezio Auditore in Venice",
+  "summary": "Antonio de Magianis was born in Venice in 1443 to a cobbler and a maid, and turned to theft after the schools of Italy refused him. He founded the city's Thieves Guild, which stole only from the nobility. In 1480 he met Ezio Auditore and helped him against the Templars of Venice and Rome for years afterward.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1443,
+    "end": 1509,
+    "label": "Renaissance Italy"
+  },
+  "facts": {
+    "born": {
+      "year": 1443,
+      "label": "1443",
+      "place": "Venice"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Venetian",
+    "occupations": [
+      "thief",
+      "leader of the Venetian Thieves Guild",
+      "Assassin"
+    ],
+    "affiliations": [
+      {
+        "group": "Gilda dei Ladri di Venezia",
+        "role": "leader"
+      },
+      {
+        "group": "Italian Brotherhood of Assassins"
+      }
+    ],
+    "historical": false,
+    "voice": "Carlo Mestroni",
+    "first_appearance": "Assassin's Creed II"
+  },
+  "sections": [
+    {
+      "heading": "A cobbler's son who turned thief",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "Antonio was born in [[Venice]] in 1443, the son of a cobbler and a maid. He taught himself to read and write, but the University of Padua refused him because of his rank, as did every other Italian school he tried. Embittered, he took up stealing, and around 1469 he robbed the estate of the Padua rector.\n\nHe founded the [[Gilda dei Ladri di Venezia]], a guild that took only from the city's nobility and that he regarded as a business more than a gang. In 1475 an orphan named [[Rosa]] tried to pick his pocket, and he made her his pupil instead of calling the guards. He lost his temper easily when plans fell apart.\n\n||He was also an Assassin of the [[Italian Brotherhood of Assassins|Italian Brotherhood]], and had seen that Templars were burrowing into Venice's nobility.||"
+    },
+    {
+      "heading": "Ezio in Venice",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "[[Ezio Auditore da Firenze|Ezio Auditore]] arrived in 1480, just as the thieves failed in an attempt on [[Emilio Barbarigo]] in the [[Palazzo della Seta]], and he brought Rosa out safely. Antonio knew of Ezio through the guilds of [[Florence]] and Tuscany, and thought his methods crude. Ezio killed three guild members who were passing information to Emilio. The plan against Emilio then took four years. ||At its end Ezio cleared the rooftop archers and killed Emilio and the guards inside, and he and Rosa opened the door to Antonio.|| The thieves kept the palazzo as their base, and Antonio gave Ezio the name of the man Emilio had been speaking to, [[Carlo Grimaldi]].\n\nIn 1485 Ezio learned that Carlo meant to poison Doge [[Giovanni Mocenigo]] and put [[Marco Barbarigo]] in his place. Antonio and Ezio could find no way into the Doge's [[St. Mark's Basilica|Basilica]], so Ezio asked [[Leonardo da Vinci]] for his [[Flying Machine|flying machine]]. Antonio's thieves lit fires across Venice so that the hot air would lift it, and ||Ezio glided in under the guards' arrows and killed Carlo.||\n\nAntonio and Leonardo became friends. Antonio introduced Ezio to [[Teodora Contanto]] at the brothel [[La Rosa della Virtù]], and the three planned the death of the new Doge, Marco. He later introduced Ezio to Marco's brother [[Agostino Barbarigo]], and sent him to the mercenary [[Bartolomeo d'Alviano]] to build support against [[Silvio Barbarigo]]."
+    },
+    {
+      "heading": "The Assassins of Italy",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed II: Discovery",
+        "Assassin's Creed: Nexus VR"
+      ],
+      "body": "In 1488 Antonio and Ezio's other associates came to Ezio's aid as he fought [[Rodrigo Borgia]] for the [[Apple of Eden 6|Apple of Eden]]. ||@Assassin's Creed II: [[Niccolò Machiavelli]] then told Ezio that all of them were Assassins, and Antonio took part in his initiation at a tower, ending in a [[Leap of Faith]].||\n\nIn 1491 [[Luis de Santángel]] asked the guild for protection for himself and [[Christopher Columbus]]. Antonio sent him to Ezio, whom he called the deadliest man in Italy.\n\nIn 1499 Antonio joined the meeting at [[Monteriggioni]] that planned how to stop Rodrigo from reaching the [[Vatican Vault]]. By 1509 he was back in Venice, helping Ezio draw [[Francesco Rizzo]] to the city with intelligence and a crossbow. He was about sixty by then, and slower than in his youth."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1443,
+      "label": "1443",
+      "text": "Born in Venice to a cobbler and a maid in the Bellini household.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice"
+    },
+    {
+      "year": 1469,
+      "circa": true,
+      "label": "c. 1469",
+      "text": "Robs the estate of the rector of the University of Padua.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 1475,
+      "label": "1475",
+      "text": "Takes in the orphan Rosa, who had tried to pick his pocket, as his pupil.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Rosa"
+      ]
+    },
+    {
+      "year": 1480,
+      "label": "1480",
+      "text": "Meets Ezio Auditore after a failed thieves' attempt on Emilio Barbarigo in the Palazzo della Seta.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Palazzo della Seta",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Emilio Barbarigo"
+      ]
+    },
+    {
+      "year": 1485,
+      "label": "1485",
+      "text": "Learns from Ezio that Carlo Grimaldi plans to poison Doge Giovanni Mocenigo, and has his thieves light the fires that let Leonardo's flying machine fly.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Carlo Grimaldi",
+        "Giovanni Mocenigo",
+        "Leonardo da Vinci"
+      ]
+    },
+    {
+      "year": 1488,
+      "label": "1488",
+      "text": "Helps Ezio against Rodrigo Borgia in the fight for the Apple of Eden.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Rodrigo Borgia",
+        "Apple of Eden 6"
+      ]
+    },
+    {
+      "year": 1488,
+      "label": "1488",
+      "text": "||@Assassin's Creed II: Takes part in Ezio's initiation into the Assassin Order.||",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II",
+      "refs": [
+        "Initiation into the Assassin Order"
+      ]
+    },
+    {
+      "year": 1491,
+      "label": "1491",
+      "text": "Passes Luis de Santángel and Christopher Columbus on to Ezio, and later connects them with the Thieves Guild in Barcelona.",
+      "media": [
+        "Assassin's Creed II: Discovery"
+      ],
+      "refs": [
+        "Luis de Santángel",
+        "Christopher Columbus"
+      ]
+    },
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Attends the meeting at Monteriggioni about the Vatican Vault.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Vatican Vault"
+      ]
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "Back in Venice, supplies Ezio with intelligence and a crossbow to lure Francesco Rizzo into the city.",
+      "media": [
+        "Assassin's Creed: Nexus VR"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Francesco Rizzo"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Venice",
+      "kind": "born-in"
+    },
+    {
+      "to": "Gilda dei Ladri di Venezia",
+      "kind": "founder-of",
+      "label": "Thieves Guild of Venice",
+      "note": "He founded it and led it."
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "member-of",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "He helped Ezio against the Venetian Templars from 1480."
+    },
+    {
+      "to": "Rosa",
+      "kind": "mentor-of",
+      "label": "pupil",
+      "note": "He took her on after she tried to pick his pocket in 1475."
+    },
+    {
+      "to": "Leonardo da Vinci",
+      "kind": "friend-of",
+      "label": "friend"
+    },
+    {
+      "to": "Teodora Contanto",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "He introduced her to Ezio at La Rosa della Virtù."
+    },
+    {
+      "to": "Ugo",
+      "kind": "ally-of",
+      "label": "guild member"
+    },
+    {
+      "to": "Niccolò Machiavelli",
+      "kind": "ally-of",
+      "label": "fellow Assassin",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Emilio Barbarigo",
+      "kind": "enemy-of",
+      "label": "target of the Palazzo della Seta plot"
+    },
+    {
+      "to": "Carlo Grimaldi",
+      "kind": "enemy-of",
+      "label": "Templar plotting against the Doge"
+    },
+    {
+      "to": "Marco Barbarigo",
+      "kind": "enemy-of",
+      "label": "Templar Doge"
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "enemy-of",
+      "label": "Templar Grand Master"
+    },
+    {
+      "to": "Francesco Rizzo",
+      "kind": "enemy-of",
+      "note": "In 1509 he helped Ezio draw Rizzo to Venice."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "First appearance, voiced by Carlo Mestroni."
+    },
+    {
+      "media": "Assassin's Creed II: Discovery",
+      "role": "supporting",
+      "note": "Brings Luis de Santángel to Ezio."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "supporting",
+      "note": "Helps Ezio lure Francesco Rizzo to Venice in 1509."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Carlo Mestroni voiced Antonio in *Assassin's Creed II*. In *Assassin's Creed II: Discovery* he was voiced by Mestroni and by Tony Azzolino."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "The courier disguise in *Assassin's Creed: Project Legacy* is identical to Antonio's clothing."
+    },
+    {
+      "kind": "development",
+      "text": "In *Assassin's Creed II: Discovery* Antonio can be unlocked as a skin for Ezio, with the mission dialogue unchanged."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Antonio de Magianis",
+      "url": "https://assassinscreed.fandom.com/wiki/Antonio_de_Magianis",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,818 @@
+{
+  "id": "leonardo-da-vinci",
+  "type": "character",
+  "wiki_title": "Leonardo da Vinci",
+  "name": "Leonardo da Vinci",
+  "aliases": [
+    "Leonardo",
+    "Leonardo di ser Piero da Vinci"
+  ],
+  "tagline": "Florentine painter and inventor, friend and armorer to Ezio Auditore",
+  "summary": "Leonardo da Vinci was a Florentine painter and engineer, born in 1452, who befriended the Auditore family as a young master. He decoded the pages of Altaïr's Codex for Ezio Auditore and built the weapons that came out of them. The two stayed friends through Venice, Monteriggioni and Rome for more than forty years.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1452,
+    "end": 1519,
+    "label": "Italian Renaissance"
+  },
+  "facts": {
+    "born": {
+      "year": 1452,
+      "month": 4,
+      "day": 15,
+      "label": "15 April 1452"
+    },
+    "died": {
+      "year": 1519,
+      "month": 5,
+      "day": 2,
+      "label": "2 May 1519"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Italian",
+    "occupations": [
+      "painter",
+      "inventor",
+      "engineer",
+      "anatomist",
+      "sculptor",
+      "cartographer",
+      "architect",
+      "botanist",
+      "mathematician"
+    ],
+    "affiliations": [
+      {
+        "group": "Italian Brotherhood of Assassins",
+        "role": "ally",
+        "from": 1476,
+        "to": 1519
+      },
+      {
+        "group": "Italian Rite of the Templar Order",
+        "role": "forced engineer",
+        "from": 1499,
+        "to": 1503
+      },
+      {
+        "group": "Hermeticists",
+        "role": "kidnapped researcher",
+        "from": 1506,
+        "to": 1506
+      }
+    ],
+    "historical": true,
+    "voice": "Carlos Ferro",
+    "first_appearance": "Assassin's Creed II"
+  },
+  "sections": [
+    {
+      "heading": "Training in Florence and the Auditore commissions",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Renaissance"
+      ],
+      "body": "Leonardo di ser Piero da Vinci was born on 15 April 1452 in Vinci, the unmarried son of the Florentine notary Piero da Vinci and a local woman named Caterina. At fourteen he was apprenticed to [[Andrea del Verrocchio]] in Florence, and at twenty the Guild of Saint Luke named him a master. He opened his own [[Bottega di Leonardo|workshop]] and sold most of his paintings to the [[House of Auditore|Auditore family]].\n\nIn December 1476 he met the young [[Ezio Auditore da Firenze|Ezio]], who had come with his mother, [[Maria Auditore da Firenze|Maria]], to collect some pictures. Ezio doubted that a man who could not keep his shop tidy would go far. Maria told the painter, who admitted his work felt purposeless, to have more faith in himself. By the time they had carried the paintings to the [[Palazzo Auditore]], Ezio had changed his mind."
+    },
+    {
+      "heading": "The Codex pages and Ezio's weapons",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Renaissance"
+      ],
+      "body": "After ||@Assassin's Creed II: [[Giovanni Auditore da Firenze|Giovanni]], [[Federico Auditore da Firenze|Federico]] and [[Petruccio Auditore da Firenze|Petruccio]] were executed|| in 1476, [[Ezio Auditore da Firenze|Ezio]] brought Leonardo the [[Hidden Blade]] he had inherited. The page of [[Altaïr Ibn-La'Ahad's Codex|Altaïr's Codex]] enclosed with it was written in cipher and doubled as a repair manual, and Leonardo needed hours to decode it. A guard hunting Ezio beat Leonardo for information, and Ezio killed him with the repaired blade.\n\nMore pages followed. A page from [[Mario Auditore]] produced a second Hidden Blade in 1478, and after the [[Pazzi conspiracy]] a page from [[Lorenzo de' Medici]] gave Leonardo the design for the [[Poison Blade]]."
+    },
+    {
+      "heading": "Venice, the flying machine and the Apple",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Renaissance"
+      ],
+      "body": "In 1480 a Venetian noble offered Leonardo a commission and a workshop in Venice. [[Ezio Auditore da Firenze|Ezio]] freed his broken wagon on the road through the [[Apennine Mountains]], learned of the [[Flying Machine]], and fought off soldiers of [[Rodrigo Borgia]] so that Leonardo could reach the docks near [[Forlì]]. In 1485 Ezio wanted the machine to reach the [[Palazzo Ducale di Venezia]] and save Doge [[Giovanni Mocenigo]] from the Templar [[Carlo Grimaldi]]. A test jump failed and Leonardo threw the plans on the fire, blaming his own calculations. A scrap of burnt paper rose on the heat, and he saw that a line of fires across the city would keep the machine aloft. In 1486 a new Codex page gave him the [[Hidden Gun]].\n\nIn 1488 Ezio, [[Mario Auditore|Mario]] and [[Niccolò Machiavelli]] brought him the [[Apple of Eden 6|Apple of Eden]], a [[Piece of Eden]]. He could not explain it and guessed it was the forbidden fruit of [[Eve]]. He watched its projections while Mario and Niccolò collapsed, then warned that it would drive weak minds mad. Mario invited him to the [[Villa Auditore]]."
+    },
+    {
+      "heading": "Monteriggioni, the stolen paintings and a hidden map",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "The Da Vinci Disappearance",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "In 1489 Leonardo gave a set of paintings, *[[The Celestial Mysteries]]*, to the Spanish Thieves' Guild, allies of the Assassins. Its leader, [[Lupo Gallego]], passed them to the nobleman [[Jaime del Rada]] to sell for the war chest. Jaime lost them at cards to the Inquisition captain [[Diego de Burgos]], and the [[Spanish Brotherhood of Assassins]] took them back.\n\nLeonardo accepted [[Mario Auditore|Mario]]'s invitation and lived at the villa until 1499. He studied [[Pythagoras]] and the [[Temple of Pythagoras]], worked out where it lay in [[Rome]], and drew the map in invisible ink, in pieces, on seven of the paintings on the villa walls."
+    },
+    {
+      "heading": "Forced service to the Borgia",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Ascendance",
+        "Assassin's Creed: Project Legacy",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Identity"
+      ],
+      "body": "In late 1499 the Borgia pressed Leonardo into their service. He built pistols for [[Cesare Borgia]], and ||@Assassin's Creed: Brotherhood: Cesare shot [[Mario Auditore|Mario]] Auditore with one of them|| during the [[Siege of Monteriggioni]]. Cesare also took the Apple in that battle and gave it to Leonardo to make it work, until [[Rodrigo Borgia|Rodrigo]], by then Pope, reclaimed it. Leonardo drew war machines for Cesare's campaigns and helped the Assassins in secret. He met [[Ezio Auditore da Firenze|Ezio]] at spots marked by a hand drawn on a bench and gave him the positions of the Templars guarding the machines. Because the Templars paid him little, he asked Ezio for materials money and built a smaller Hidden Blade, a reinforced glove, poison darts and a parachute. [[Francesco Vecellio]], an apprentice forbidden the Hidden Gun, received a silent bolt thrower.\n\nIn late 1503, with the Apple recovered, Leonardo regretted locking it away like a hidden masterpiece but did not object. Ezio gave him money, and they parted as friends."
+    },
+    {
+      "heading": "The Mona Lisa, Pope Julius II and the Pythagorean temple",
+      "media": [
+        "Assassin's Creed: Reflections",
+        "Assassin's Creed: Brotherhood",
+        "The Da Vinci Disappearance",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "body": "In 1505 agents of Pope [[Julius II]] set out to kill Leonardo for the weapons he had built for the Borgia, and [[Ezio Auditore da Firenze|Ezio]] stopped them. Ezio then found him painting the *Mona Lisa*, whose sitter, [[Lisa del Giocondo]], smiled at Ezio, and Julius afterward hired Leonardo as his military engineer. His apprentice [[Salaì]] reported Leonardo's talk of the Assassins to the Pope, but Julius became their ally after meeting Ezio.\n\nIn 1506 Leonardo used the library of the [[Hermeticists]]' leader, [[Ercole Massimo]], and learned that Pythagoras had known of the Pieces of Eden and the [[Isu]]. The Hermeticists kidnapped him for the temple's location. Ezio recovered the paintings the Borgia had seized, read the map in them with Eagle Vision, and ||@Assassin's Creed: Brotherhood: killed every Hermeticist in the catacombs, Ercole included||. In the temple's last chamber, an [[Temple (Isu)|Isu temple]], a pedestal answered Ezio's DNA with what looked like coordinates.\n\nLeonardo then traveled with [[Niccolò Machiavelli|Niccolò]] and Ezio to Spain in pursuit of [[Micheletto Corella]], built the bombs they used against [[Cesare Borgia|Cesare]]'s warships, and went home to Rome. ||@Assassin's Creed: Brotherhood: Ezio killed Cesare|| at the [[Siege of Viana]] in 1507. Ezio offered Leonardo a place in the Order at his forty-eighth birthday party, and Leonardo declined, wanting a solitary path."
+    },
+    {
+      "heading": "France and the last visit",
+      "media": [
+        "Assassin's Creed: Revelations (novel)",
+        "Assassin's Creed: Reflections"
+      ],
+      "body": "Leonardo retired to France in 1513 with the *Mona Lisa*. [[Francis I of France]] gave him a house in [[Amboise]] and became a generous employer and close friend. By 1519 he was bedridden and wrote to [[Niccolò Machiavelli|Niccolò]], inviting him and [[Ezio Auditore da Firenze|Ezio]] to visit. Ezio arrived in late April, and he and Niccolò stayed a week while Leonardo talked of selling his submarine design to [[Henry VIII of England]]. ||@Assassin's Creed: Revelations (novel): He died on 2 May 1519 with both of them beside him.|| Ezio dismissed the rumor that he had died in the king's arms as a bid for publicity."
+    },
+    {
+      "heading": "What came after",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "body": "During the American Revolutionary War the woodworker [[Lance O'Donnell]] tried to build a flying machine for [[Ratonhnhaké:ton|Connor]] from copies of Leonardo's plans obtained in France, and it failed. In 2023 [[Shimazu Sei]] of Abstergo listed him among those who helped [[Ezio Auditore da Firenze|Ezio]] rebuild the Italian Assassins."
+    },
+    {
+      "heading": "Temperament",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Leonardo was cheerful and optimistic. He procrastinated chronically, and commissions ran years late or were never finished."
+    },
+    {
+      "heading": "Salaì",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "certainty": "inferred",
+      "body": "No release says outright that Leonardo and [[Salaì]] were a couple, but two scenes point that way. In Rome Leonardo tells [[Ezio Auditore da Firenze|Ezio]], arm around him, that women will be little distraction to his work. In the Pythagorean temple he asks where Salaì is, says he only worries about the money Salaì spends, and goes silent when Ezio replies that Salaì suits him."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1452,
+      "month": 4,
+      "day": 15,
+      "label": "15 April 1452",
+      "text": "Leonardo is born out of wedlock in Vinci to the notary Piero da Vinci and a local woman named Caterina.",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    },
+    {
+      "year": 1466,
+      "circa": true,
+      "label": "c. 1466",
+      "text": "At fourteen he is brought to Florence and apprenticed to Andrea del Verrocchio.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Andrea del Verrocchio"
+      ]
+    },
+    {
+      "year": 1472,
+      "circa": true,
+      "label": "c. 1472",
+      "text": "At twenty he is named a master by the Guild of Saint Luke and opens his first workshop in Florence.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence"
+    },
+    {
+      "year": 1476,
+      "month": 12,
+      "label": "December 1476",
+      "text": "Leonardo meets Ezio when Ezio and Maria collect paintings from his workshop.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Renaissance"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Maria Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1476,
+      "label": "Late 1476",
+      "text": "He repairs Ezio's Hidden Blade by decoding the enclosed Codex page, and Ezio kills a guard who comes looking for him.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Renaissance"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Hidden Blade",
+        "Altaïr Ibn-La'Ahad's Codex"
+      ]
+    },
+    {
+      "year": 1478,
+      "label": "1478",
+      "text": "He deciphers a second Codex page from Mario and builds Ezio a second Hidden Blade.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Florence",
+      "refs": [
+        "Mario Auditore"
+      ]
+    },
+    {
+      "year": 1480,
+      "label": "1480",
+      "text": "A Venetian noble commissions him and offers a workshop in Venice. On the road he tells Ezio about the flying machine.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Flying Machine"
+      ]
+    },
+    {
+      "year": 1485,
+      "label": "1485",
+      "text": "After a failed test flight he devises the line of fires so the flying machine can reach the Palazzo Ducale.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Flying Machine",
+        "Palazzo Ducale di Venezia",
+        "Antonio de Magianis"
+      ]
+    },
+    {
+      "year": 1486,
+      "label": "1486",
+      "text": "He supplies a Carnevale mask and decodes the Codex page with the plans for the Hidden Gun.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Hidden Gun",
+        "Carnevale"
+      ]
+    },
+    {
+      "year": 1488,
+      "label": "1488",
+      "text": "On Ezio's twenty-ninth birthday he reports his reading of the Codex markings. Later that year he studies the Apple of Eden.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Apple of Eden 6",
+        "Basilica di San Marco"
+      ]
+    },
+    {
+      "year": 1488,
+      "circa": true,
+      "label": "Late 1480s",
+      "text": "At Ezio's request he draws a map to a hidden vault in Venice for Giulia.",
+      "media": [
+        "Assassin's Creed: Escape Room Puzzle Book"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Giulia",
+        "Venice vault"
+      ]
+    },
+    {
+      "year": 1489,
+      "label": "1489",
+      "text": "He gives the paintings of The Celestial Mysteries to the Spanish Thieves' Guild, and they are later lost at cards to Diego de Burgos and recovered by the Spanish Brotherhood.",
+      "media": [
+        "Assassin's Creed: Rebellion"
+      ],
+      "refs": [
+        "The Celestial Mysteries",
+        "Lupo Gallego",
+        "Jaime del Rada",
+        "Diego de Burgos"
+      ]
+    },
+    {
+      "year": 1489,
+      "circa": true,
+      "label": "1489 to 1499",
+      "text": "He lives at the Villa Auditore in Monteriggioni and researches Pythagoras, hiding a map to the Temple of Pythagoras on seven paintings.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "The Da Vinci Disappearance"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Villa Auditore",
+        "Temple of Pythagoras"
+      ]
+    },
+    {
+      "year": 1499,
+      "label": "Late 1499",
+      "text": "The Borgia force him into their service. He builds pistols and war machines for Cesare Borgia.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Cesare Borgia"
+      ]
+    },
+    {
+      "year": 1500,
+      "label": "1500",
+      "text": "Cesare uses one of Leonardo's pistols against Mario at the Siege of Monteriggioni and takes the Apple of Eden, which he gives to Leonardo to study.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Siege of Monteriggioni",
+        "Mario Auditore"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1502,
+      "label": "1502",
+      "text": "Sultan Bayezid II invites him to Constantinople to design a bridge over the Golden Horn. The sultan drops the plan as too ambitious.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Bayezid II",
+        "Golden Horn"
+      ]
+    },
+    {
+      "year": 1503,
+      "label": "Late 1503",
+      "text": "Leonardo and Ezio part on Tiber Island after the Apple is recovered and locked away.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Tiber Island"
+      ]
+    },
+    {
+      "year": 1505,
+      "label": "1505",
+      "text": "Ezio stops assassins sent by Julius II, and Leonardo is painting the Mona Lisa, whose sitter Lisa del Giocondo smiles at Ezio. Leonardo asks her to keep the smile for the portrait. Julius then hires him as military engineer.",
+      "media": [
+        "Assassin's Creed: Reflections",
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Julius II",
+        "Lisa del Giocondo"
+      ]
+    },
+    {
+      "year": 1506,
+      "label": "1506",
+      "text": "Leonardo is kidnapped by the Hermeticists, and Ezio rescues him and explores the Temple of Pythagoras with him.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "The Da Vinci Disappearance"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Hermeticists",
+        "Ercole Massimo",
+        "Temple of Pythagoras"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1507,
+      "label": "1507",
+      "text": "At Ezio's forty-eighth birthday party Leonardo declines a place in the Assassin Order and leaves for Milan.",
+      "media": [
+        "Assassin's Creed: Brotherhood (novel)"
+      ],
+      "place": "Milan",
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1513,
+      "label": "1513",
+      "text": "Leonardo retires to France with the Mona Lisa.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "place": "Amboise",
+      "refs": [
+        "Francis I of France"
+      ]
+    },
+    {
+      "year": 1519,
+      "month": 4,
+      "label": "Late April 1519",
+      "text": "Ezio visits the bedridden Leonardo in Amboise and tells him the story of his short affair with Lisa del Giocondo. Niccolò Machiavelli arrives the next day.",
+      "media": [
+        "Assassin's Creed: Reflections",
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "place": "Amboise",
+      "refs": [
+        "Niccolò Machiavelli"
+      ]
+    },
+    {
+      "year": 1519,
+      "month": 5,
+      "day": 2,
+      "label": "2 May 1519",
+      "text": "Leonardo dies at Amboise with Ezio and Niccolò beside him.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "place": "Amboise",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Niccolò Machiavelli"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations (novel)"
+    },
+    {
+      "year": 1770,
+      "circa": true,
+      "label": "1770s",
+      "text": "Lance O'Donnell builds a flying machine for Connor from copies of Leonardo's plans, and it fails.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Lance O'Donnell",
+        "Ratonhnhaké:ton"
+      ]
+    },
+    {
+      "year": 2023,
+      "label": "2023",
+      "text": "Shimazu Sei names Leonardo among the allies who helped Ezio rebuild the Italian Assassins.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "refs": [
+        "Shimazu Sei"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "friend-of",
+      "label": "closest friend",
+      "note": "Their friendship begins in December 1476 and lasts until Leonardo's death."
+    },
+    {
+      "to": "Andrea del Verrocchio",
+      "kind": "student-of",
+      "label": "master",
+      "note": "Leonardo was apprenticed in his workshop at fourteen."
+    },
+    {
+      "to": "House of Auditore",
+      "kind": "friend-of",
+      "label": "patrons",
+      "note": "The family bought most of his paintings."
+    },
+    {
+      "to": "Mario Auditore",
+      "kind": "friend-of",
+      "label": "host",
+      "note": "Mario invited him to live at the Villa Auditore."
+    },
+    {
+      "to": "Niccolò Machiavelli",
+      "kind": "friend-of",
+      "label": "friend",
+      "note": "They travel to Spain together in pursuit of Micheletto and visit Leonardo in Amboise."
+    },
+    {
+      "to": "Italian Brotherhood of Assassins",
+      "kind": "ally-of",
+      "label": "ally",
+      "note": "He supplies gear and intelligence but declines to join in 1507."
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "served",
+      "label": "forced employer",
+      "note": "Built pistols and war machines for Cesare's army under duress.",
+      "from": 1499,
+      "until": 1503
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "enemy-of",
+      "label": "pursuer",
+      "note": "His soldiers attack Leonardo's wagon in 1480, and Rodrigo later takes the Apple from him.",
+      "certainty": "canon"
+    },
+    {
+      "to": "Julius II",
+      "kind": "served",
+      "label": "employer",
+      "note": "Hired him as personal military engineer after an assassination attempt failed.",
+      "from": 1505
+    },
+    {
+      "to": "Francis I of France",
+      "kind": "served",
+      "label": "patron",
+      "note": "Gave him a house in Amboise and became his employer and friend.",
+      "from": 1513,
+      "until": 1519
+    },
+    {
+      "to": "Salaì",
+      "kind": "mentor-of",
+      "label": "apprentice",
+      "note": "Salaì later reported what Leonardo told him about the Assassins to Julius II."
+    },
+    {
+      "to": "Salaì",
+      "kind": "partner-of",
+      "label": "assistant",
+      "note": "Never stated outright; hinted in Brotherhood.",
+      "certainty": "inferred"
+    },
+    {
+      "to": "Lo Sparviero",
+      "kind": "rescued-by",
+      "label": "protector",
+      "note": "The Assassin escorts him to safety in Florence."
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "rescued-by",
+      "label": "rescuer",
+      "note": "Ezio frees him from the Hermeticists in the catacombs of Rome.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "to": "Hermeticists",
+      "kind": "enemy-of",
+      "label": "kidnappers",
+      "note": "They hold him for the location of the Temple of Pythagoras."
+    },
+    {
+      "to": "Ercole Massimo",
+      "kind": "enemy-of",
+      "label": "captor",
+      "note": "Leonardo used his library before the Hermeticists kidnapped him."
+    },
+    {
+      "to": "Giulia",
+      "kind": "ally-of",
+      "label": "Assassin",
+      "note": "He drew her a map to a hidden vault in Venice."
+    },
+    {
+      "to": "Lupo Gallego",
+      "kind": "ally-of",
+      "label": "Spanish guild leader",
+      "note": "He gave the guild The Celestial Mysteries to raise money against the Templars."
+    },
+    {
+      "to": "Flying Machine",
+      "kind": "created",
+      "label": "invention"
+    },
+    {
+      "to": "Hidden Gun",
+      "kind": "created",
+      "label": "invention",
+      "note": "Built from a Codex page decoded in Venice."
+    },
+    {
+      "to": "Poison Blade",
+      "kind": "created",
+      "label": "invention"
+    },
+    {
+      "to": "Monteriggioni",
+      "kind": "lived-in",
+      "label": "residence",
+      "note": "He lived at the Villa Auditore until 1499.",
+      "from": 1489,
+      "until": 1499
+    },
+    {
+      "to": "Venice",
+      "kind": "lived-in",
+      "label": "workshop city"
+    },
+    {
+      "to": "Amboise",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations (novel)"
+    },
+    {
+      "to": "Florence",
+      "kind": "lived-in",
+      "label": "home city",
+      "note": "Apprenticed and first worked there."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "major",
+      "note": "Decodes Altaïr's Codex pages and builds Ezio's new weapons."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed: Ascendance",
+      "role": "supporting",
+      "note": "Meets Ezio in secret in Rome and tells him of Cesare Borgia's rise."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major",
+      "note": "Works for the Borgia under duress and aids Ezio."
+    },
+    {
+      "media": "The Da Vinci Disappearance",
+      "role": "major",
+      "note": "Is kidnapped by the Hermeticists in his search for the Temple of Pythagoras."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood (novel)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "minor",
+      "note": "Builds the Hidden Bolt for Ezio's apprentice Francesco Vecellio."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned",
+      "note": "A bridge design he submitted to Bayezid II in 1502 is recorded in the Golden Horn database entry."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "supporting",
+      "note": "Dies at Amboise in 1519."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "minor",
+      "note": "Is saved in Florence by the Assassin Lo Sparviero."
+    },
+    {
+      "media": "Assassin's Creed: Reflections",
+      "role": "supporting",
+      "note": "Is targeted by Julius II's assassins and receives Ezio's last visit."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "supporting",
+      "note": "Gives the Spanish Thieves' Guild the paintings of The Celestial Mysteries."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "supporting"
+    },
+    {
+      "media": "Roma (expansion pack)",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: The Last Quest of Leonardo da Vinci",
+      "role": "minor",
+      "note": "Writes his last wishes on his deathbed in Amboise in 1519."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Escape Room Puzzle Book",
+      "role": "supporting",
+      "note": "Draws Giulia the map to a hidden vault."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "cameo",
+      "note": "Appears as an Animus projection and is named by Shimazu Sei."
+    },
+    {
+      "media": "Assassin's Creed: Nexus VR",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "minor"
+    },
+    {
+      "media": "Universes Beyond: Assassin's Creed",
+      "role": "cameo"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Historically Leonardo was a friend and military engineer to Cesare Borgia. Brotherhood makes the relationship hostile and turns Leonardo into a forced worker.",
+      "kind": "history"
+    },
+    {
+      "text": "Ezio's wheellock pistol is based on a Codex design, although wheellock firearms were not developed until just after the period of Assassin's Creed II. Historically, Leonardo designed some of the first wheellocks.",
+      "kind": "history"
+    },
+    {
+      "text": "Leonardo and Giovanni Auditore are the only people known to have deciphered Altaïr's Codex pages.",
+      "kind": "continuity"
+    },
+    {
+      "text": "When Ezio activates the Apple in Venice, images resembling Leonardo's later tank designs can be glimpsed. The scene may have given him the idea.",
+      "kind": "easter-egg",
+      "certainty": "inferred"
+    },
+    {
+      "text": "Eight of the thirty collectible paintings in the Villa Auditore are by Leonardo.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "A map of Imola that Leonardo drew for Cesare Borgia appears in several places, including his Florence workshop in Assassin's Creed II, although he would not have finished it until 1502.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "In the short film Embers, Ezio keeps Leonardo's Salvator Mundi in his private room. The painting is historically lost between 1513 and 1649.",
+      "kind": "easter-egg"
+    },
+    {
+      "text": "Assassin's Creed II does not age Leonardo from 1476 to 1499. Brotherhood gives him a longer beard and graying hair, and Nexus VR makes him much older, though it is set in 1509, two years after Brotherhood ends.",
+      "kind": "continuity"
+    },
+    {
+      "text": "In the non-canon mobile version of Assassin's Creed II, Leonardo guides Ezio through early missions and sets him the tasks of killing Uberto Alberti, rescuing Lorenzo de' Medici and killing Francesco de' Pazzi, all in 1486.",
+      "kind": "continuity",
+      "certainty": "non-canon"
+    },
+    {
+      "text": "Carlos Ferro voices Leonardo in Assassin's Creed II and Brotherhood, and also voiced the Damascus Rafiq in the first Assassin's Creed.",
+      "kind": "development"
+    },
+    {
+      "text": "The strategic map of Rome in the Codex edition of Brotherhood contains mirrored writing, as Leonardo himself used.",
+      "kind": "history"
+    },
+    {
+      "text": "In a March 2012 Game Informer interview, writer Corey May said he regretted that Ezio's presence at Leonardo's death had been cut from the game, though it had once been planned.",
+      "kind": "development"
+    },
+    {
+      "text": "In Renaissance Leonardo already has assistants in 1476, and only Agniolo and Innocento are named.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Leonardo da Vinci",
+      "url": "https://assassinscreed.fandom.com/wiki/Leonardo_da_Vinci",
+      "site": "acwiki"
+    }
+  ]
+}

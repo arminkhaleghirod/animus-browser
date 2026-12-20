@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "batch": 5,
+  "of": 23,
+  "group": "chain 2 of 8",
+  "output": "research/digests/assassin-s-creed-shadows/05.md",
+  "pages": [
+    {
+      "title": "Raise a Cup",
+      "slug": "raise-a-cup",
+      "path": "research/cache/acwiki/text/ra/raise-a-cup.wiki",
+      "date": "Late June 1582",
+      "location": "Tomiko's Homestead, Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 4043
+    },
+    {
+      "title": "Eyes on the Future",
+      "slug": "eyes-on-the-future",
+      "path": "research/cache/acwiki/text/ey/eyes-on-the-future.wiki",
+      "date": "Late June 1582",
+      "location": "Makinoodera Temple, Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 3312
+    },
+    {
+      "title": "A Different Kind of Samurai",
+      "slug": "a-different-kind-of-samurai",
+      "path": "research/cache/acwiki/text/a-/a-different-kind-of-samurai.wiki",
+      "date": "Late June 1582",
+      "location": "Izumi Settsu, Japan",
+      "source": "Yasuke",
+      "length": 3620
+    },
+    {
+      "title": "Soup for Sorin",
+      "slug": "soup-for-sorin",
+      "path": "research/cache/acwiki/text/so/soup-for-sorin.wiki",
+      "date": "",
+      "location": "Yuasa, Kii, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 3697
+    },
+    {
+      "title": "The Pilgrimage",
+      "slug": "the-pilgrimage",
+      "path": "research/cache/acwiki/text/th/the-pilgrimage.wiki",
+      "date": "",
+      "location": "Seiganto-ji, Kii, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 4901
+    },
+    {
+      "title": "Leaving a Mark",
+      "slug": "leaving-a-mark",
+      "path": "research/cache/acwiki/text/le/leaving-a-mark.wiki",
+      "date": "",
+      "location": "Tomiko's Homestead, Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 3159
+    }
+  ]
+}

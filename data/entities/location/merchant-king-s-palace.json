@@ -1,0 +1,74 @@
+{
+  "id": "merchant-king-s-palace",
+  "type": "location",
+  "wiki_title": "Merchant King's Palace",
+  "name": "Merchant King's Palace",
+  "aliases": [],
+  "tagline": "Residence of Abu'l Nuqoud in the Rich District of Damascus",
+  "summary": "The Merchant King's Palace was the residence of Abu'l Nuqoud, the merchant king of Damascus, in the city's Rich District. It appears in *Assassin's Creed*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1191,
+    "end": 1191,
+    "label": "Third Crusade, 1191"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Damascus",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "The merchant king's house",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "The palace stood in the Rich District of [[Damascus]]. [[Abu'l Nuqoud]] was ashamed of himself and seldom left his private rooms. Mostly he appeared only to host the weekly feasts he opened to the citizens of the city. Garish artwork filled the building, a fountain sat in its middle, and a viewpoint stood at its southwestern corner.\n\nIn 1191 the [[Assassin]] [[Altaïr Ibn-La'Ahad]] was sent to kill him and slipped into one of the parties. ||Abu'l Nuqoud stood on a balcony above the wine-filled fountain and told his guests he had poisoned it. Archers killed those who tried to run as the poison took hold. Altaïr scaled the walls out of the courtyard, worked his way through the palace and assassinated him.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "At one of the palace parties Abu'l Nuqoud reveals the wine is poisoned, and Altaïr kills him.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Damascus",
+      "refs": [
+        "Abu'l Nuqoud",
+        "Altaïr Ibn-La'Ahad"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Damascus",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Abu'l Nuqoud",
+      "kind": "owned-by",
+      "label": "merchant king",
+      "note": "It was his residence."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "setting",
+      "note": "Altaïr infiltrates a party there and assassinates Abu'l Nuqoud."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Merchant King's Palace",
+      "url": "https://assassinscreed.fandom.com/wiki/Merchant_King's_Palace",
+      "site": "acwiki"
+    }
+  ]
+}

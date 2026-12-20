@@ -1,0 +1,86 @@
+{
+  "assignment": "stage-b",
+  "batch": 75,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "athens",
+      "title": "Athens",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/at/athens.wiki",
+      "source_chars": 42390,
+      "wikipedia": null,
+      "output": "data/entities/location/athens.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Athenian capital, Perikles' seat and the plague-struck city"
+        }
+      ]
+    },
+    {
+      "id": "egypt",
+      "title": "Egypt",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/eg/egypt.wiki",
+      "source_chars": 31443,
+      "wikipedia": null,
+      "output": "data/entities/location/egypt.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Ptolemaic Egypt, the whole main story setting."
+        }
+      ]
+    },
+    {
+      "id": "new-york-city",
+      "title": "New York City",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ne/new-york-city.wiki",
+      "source_chars": 24325,
+      "wikipedia": null,
+      "output": "data/entities/location/new-york-city.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Present-day Desmond storyline and Abstergo base city"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Second major city; subway-style tunnels and fast travel"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Shay's base after the rescue; Monro's city and the rebuild."
+        }
+      ]
+    },
+    {
+      "id": "tomiko-s-homestead",
+      "title": "Tomiko's Homestead",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/to/tomiko-s-homestead.wiki",
+      "source_chars": 21900,
+      "wikipedia": null,
+      "output": "data/entities/location/tomiko-s-homestead.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Hidden valley base that becomes the Brotherhood's hideout."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "david-brewster",
+  "type": "character",
+  "wiki_title": "David Brewster",
+  "name": "David Brewster",
+  "aliases": [
+    "Sir David Brewster"
+  ],
+  "tagline": "Scottish optics scientist and inventor of the kaleidoscope who studied an Apple of Eden for the Templars",
+  "summary": "Sir David Brewster was a Scottish scientist known for his work in optics and as the inventor of the kaleidoscope. A devout Presbyterian and a vocal opponent of Charles Darwin, he joined the British Rite of the Templar Order and ran a secret laboratory in Croydon. He is an antagonist of *Assassin's Creed: Syndicate*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1781,
+    "end": 1868,
+    "label": "Victorian Britain"
+  },
+  "facts": {
+    "born": {
+      "year": 1781,
+      "month": 12,
+      "day": 11,
+      "label": "11 December 1781",
+      "place": "Scotland"
+    },
+    "died": {
+      "year": 1868,
+      "month": 2,
+      "day": 10,
+      "label": "10 February 1868",
+      "place": "Croydon",
+      "cause": "assassinated",
+      "killer": "Evie Frye"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Scottish",
+    "occupations": [
+      "scientist",
+      "inventor",
+      "magazine founder"
+    ],
+    "affiliations": [
+      {
+        "group": "British Rite of the Templar Order",
+        "role": "researcher of the Apple of Eden"
+      }
+    ],
+    "historical": true,
+    "voice": "Peter Messaline",
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "Optics and faith",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "David Brewster was the third of six children, raised by devout Presbyterians in Roxburghshire. At twelve his parents sent him to the University of Edinburgh to prepare for the clergy, but he was drawn to science, and above all to optics. He went on to study the diffraction of light, including its reflection and refraction, and invented the kaleidoscope. With fellow clergymen he later founded a scientific magazine, *The Edinburgh Journal of Science*, and was knighted by Queen [[Victoria]]. He also spoke out against [[Charles Darwin]]'s theory of evolution."
+    },
+    {
+      "heading": "The Croydon laboratory",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "Assassin's Creed: Underworld"
+      ],
+      "body": "Brewster joined the [[British Rite of the Templar Order]] and was given the task of studying an [[Apple of Eden 7|Apple of Eden]] that had been unearthed in 1862 at the construction site of London's first underground railway. With his assistant [[Reynolds]] he built a secret laboratory under a train yard in [[Croydon]]. Local workers were kidnapped so that he could experiment on them.\n\nThe Templars grew impatient with his slow results. In February 1868 [[Lucy Thorne]], second-in-command to [[Crawford Starrick]] and the Order's expert on the [[Piece of Eden|Pieces of Eden]], visited him and told him he had been given more than enough time. She also warned him that the number of missing laborers was drawing attention. Brewster asked for two more weeks. When she left, his guards brought in a [[Robert Topping|trespasser]] they thought was working for [[Jayadeep Mir|Henry Green]], and he ordered the man questioned and then sent to the laboratory. He went back to his experiments and exposed the Apple to high voltages of electricity, hoping to activate it. Reynolds voiced concern, and Brewster brushed it aside, saying results were needed quickly. He mused about showing the Apple in public to ruin Darwin's name, then called it a \"wee joke\" when Reynolds objected."
+    },
+    {
+      "heading": "The Apple and the Assassin",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "||The Assassin [[Evie Frye]] leapt on Brewster in the laboratory and killed him. With his last breath he told her that Thorne had already found another Piece of Eden. Evie answered that she would take that one too, and he replied that humanity chases material things it must lose at death. Evie fled as the overloaded Apple detonated and destroyed the underground laboratory.||\n\nBrewster was an unusually religious Templar. He believed the Apple came from God and not from the [[Isu]], and he was ready to abduct people for his research."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1781,
+      "month": 12,
+      "day": 11,
+      "label": "11 December 1781",
+      "text": "Born in Roxburghshire, third of six children.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Scotland"
+    },
+    {
+      "year": 1862,
+      "label": "1862",
+      "text": "An Apple of Eden is unearthed at the construction site of London's first underground railway.",
+      "media": [
+        "Assassin's Creed: Underworld",
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1868,
+      "month": 2,
+      "label": "February 1868",
+      "text": "Lucy Thorne visits his Croydon laboratory and presses him to produce results.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Croydon",
+      "refs": [
+        "Lucy Thorne"
+      ]
+    },
+    {
+      "year": 1868,
+      "month": 2,
+      "day": 10,
+      "label": "10 February 1868",
+      "text": "||Killed by Evie Frye in the Croydon laboratory as the Apple detonates.||",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Croydon",
+      "refs": [
+        "Evie Frye"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "Reynolds",
+      "kind": "commanded",
+      "label": "assistant",
+      "note": "Worked with him in the secret Croydon laboratory."
+    },
+    {
+      "to": "Lucy Thorne",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "Pressed him in February 1868 to work faster."
+    },
+    {
+      "to": "Charles Darwin",
+      "kind": "rival-of",
+      "label": "opponent",
+      "note": "Opposed Darwin's theory of evolution and wanted to discredit him."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "enemy-of",
+      "label": "Assassin"
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    },
+    {
+      "to": "Croydon",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "antagonist",
+      "note": "Voiced by Peter Messaline."
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "The real Brewster died of bronchopneumonia at Allerly House, Gattonside, Roxburghshire."
+    },
+    {
+      "kind": "development",
+      "text": "||His last words appear to echo 1 Timothy 6:7 in the King James Bible, which says that people brought nothing into the world and can take nothing out of it.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "David Brewster",
+      "url": "https://assassinscreed.fandom.com/wiki/David_Brewster",
+      "site": "acwiki"
+    }
+  ]
+}

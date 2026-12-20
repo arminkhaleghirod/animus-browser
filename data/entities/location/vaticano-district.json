@@ -1,0 +1,155 @@
+{
+  "id": "vaticano-district",
+  "type": "location",
+  "wiki_title": "Vaticano District",
+  "name": "Vaticano District",
+  "aliases": [
+    "Vatican District",
+    "Vatican"
+  ],
+  "tagline": "Smallest of Rome's four Renaissance districts, home of St. Peter's and the Sistine Chapel",
+  "summary": "The Vaticano District was one of the four districts of Rome in the Renaissance, on the west bank of the Tiber. St. Peter's Basilica, the Sistine Chapel and the Castel Sant'Angelo stand in it. Ezio Auditore came back to it several times between 1499 and 1503.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1499,
+    "end": 1503,
+    "label": "Renaissance Rome"
+  },
+  "facts": {
+    "kind": "district",
+    "parent": "Rome",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Across the Tiber",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "The Vaticano District, called the Vatican in English, was the smallest of the four districts of [[Rome]] during the [[Renaissance]]. It lay on the west bank of the [[Tiber]] and held some of the city's greatest landmarks: [[St. Peter's Basilica]], the [[Sistine Chapel]] and the [[Castel Sant'Angelo]].\n\nOn 28 December 1499 [[Rodrigo Borgia|Pope Alexander VI]] gave mass in the Sistine Chapel. ||@Assassin's Creed II: The Assassin [[Ezio Auditore da Firenze]] attacked him there, having crossed the [[Passetto di Borgo]] to avoid the district itself. The Pope survived.|| ||@Assassin's Creed: Brotherhood: After meeting [[Minerva]] of the [[Isu|First Civilization]] in the [[Vatican Vault]], Ezio and his uncle [[Mario Auditore]] fled toward the Tiber.||\n\nIn June 1501 Ezio broke into the Castel Sant'Angelo and freed [[Caterina Sforza]], who was held there after the [[Siege of Monteriggioni]]. In the following years he returned and found an entrance to a [[Lairs of Romulus|Lair of Romulus]] under St. Peter's. On 18 August 1503 he stole the [[Apple of Eden 6|Apple of Eden]] from the courtyard of the basilica and escaped."
+    },
+    {
+      "heading": "The Crows and Lo Sparviero",
+      "media": [
+        "Assassin's Creed: Identity"
+      ],
+      "body": "In the war between the [[Italian Brotherhood of Assassins]] and the [[Crows]], the Crows' Grand Master [[Sirus Favero]] was working with the Brotherhood for a time. Outside the Castel Sant'Angelo he met the Assassin [[Lo Sparviero]] and sent him to take a sealed letter from a [[Borgia messenger]]. ||After the letter was delivered, Sirus lured Lo Sparviero into an ambush. The Assassin killed every Crow who attacked him and escaped.||\n\nAt the climax of the final battle between the Brotherhood and the Crows, ||Lo Sparviero assassinated Sirus near the castle.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1499,
+      "month": 12,
+      "day": 28,
+      "label": "28 December 1499",
+      "text": "Pope Alexander VI gives mass in the Sistine Chapel. Ezio reaches it over the Passetto di Borgo and attacks him.",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Vaticano District",
+      "refs": [
+        "Rodrigo Borgia",
+        "Ezio Auditore da Firenze",
+        "Passetto di Borgo"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "year": 1501,
+      "month": 6,
+      "label": "June 1501",
+      "text": "Ezio breaks into the Castel Sant'Angelo and frees Caterina Sforza.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Vaticano District",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Caterina Sforza",
+        "Castel Sant'Angelo"
+      ]
+    },
+    {
+      "year": 1503,
+      "month": 8,
+      "day": 18,
+      "label": "18 August 1503",
+      "text": "Ezio steals the Apple of Eden from the courtyard of St. Peter's Basilica.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Vaticano District",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Apple of Eden 6",
+        "St. Peter's Basilica"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city",
+      "note": "One of the four districts of Rome."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "setting",
+      "note": "Ezio attacks the Pope in the Sistine Chapel and reaches the Vatican Vault."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "setting",
+      "note": "Ezio frees Caterina Sforza from the Castel Sant'Angelo and steals the Apple of Eden from the basilica courtyard."
+    },
+    {
+      "media": "Assassin's Creed: Identity",
+      "role": "setting",
+      "note": "Lo Sparviero meets Sirus Favero outside the Castel Sant'Angelo."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "setting"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned"
+    },
+    {
+      "media": "Animus Hub",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The district had no merchants and no landmarks that could be renovated. The Borgia Tower map treats it as free of Borgia control for the whole game.",
+      "kind": "development"
+    },
+    {
+      "text": "No tunnel reaches the district, so it can be entered only by crossing the Tiber, by the Ponte Sant'Angelo or by boat.",
+      "kind": "development"
+    },
+    {
+      "text": "It is the only district where cardinals and Papal Guards appear outside memories. Its guards wear better armor and take more damage than those elsewhere in Rome.",
+      "kind": "development"
+    },
+    {
+      "text": "In Assassin's Creed: Identity only the area around the Castel Sant'Angelo can be explored. The game has no swimming, so the player crosses the Tiber by running over the boats under the Ponte Sant'Angelo.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vaticano District",
+      "url": "https://assassinscreed.fandom.com/wiki/Vaticano_District",
+      "site": "acwiki"
+    }
+  ]
+}

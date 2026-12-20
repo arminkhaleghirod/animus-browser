@@ -1,0 +1,149 @@
+{
+  "id": "cryptic-messages",
+  "type": "concept",
+  "wiki_title": "Cryptic Messages",
+  "name": "Cryptic Messages",
+  "aliases": [],
+  "tagline": "Blood-painted symbols and texts in the Rome Animus laboratory and Desmond's quarters",
+  "summary": "The Cryptic Messages are a set of images and texts scrawled across the floor and walls of the Animus Project laboratory in Rome and above Desmond Miles's bed. Desmond sees them through Eagle Vision at the end of *Assassin's Creed*, and they point him to hidden files in the Animus software.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 2012,
+    "end": 2012,
+    "label": "Modern day, 2012"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Discovery in the laboratory",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed II",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "On 8 September 2012 [[Desmond Miles]] finished reliving the last [[Genetic memory|genetic memory]] of [[Altaïr Ibn-La'Ahad]] in the [[Animus]], where Altaïr had seen an [[Isu map]] of the places on [[Earth]] that held other [[Pieces of Eden|Pieces of Eden]]. The [[Templars]] in charge of the session, [[Alan Rikkin]], [[David Kilkerman]] and [[Henry Liman]], had what they wanted and left him alone in the [[Animus Project laboratory|laboratory]] in [[Rome]]. A [[Bleeding Effect]] episode then gave Desmond Altaïr's [[Eagle Vision]], and with it he saw markings across the laboratory and in his bedroom.\n\nHe worked out that they had been painted in blood by his predecessor, \"Subject 16\", [[Clay Kaczmarek]]. ||@Assassin's Creed II: Clay had been kept in the Animus so long that he went mad, and he took his own life after drawing the symbols.|| Desmond's later sessions showed that the messages were pointers: they led him to files that Clay had planted in the Animus software, and once unlocked these gave information on the Templars, the Assassins and the Pieces of Eden through history."
+    },
+    {
+      "heading": "The laboratory markings",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "The markings lie on the floor around the Animus and at several points between the laboratory's doors. Before the machine are an Eye of Providence, Borromean rings, and an upside-down pentagram with one point aimed at the Animus's head end. A pyramid of letters at the foot reads, from bottom to top and right to left, \"They drained my soul and made it theirs\", and goes on to say that the writer drained his own body to show where he saw it. Behind it a barcode and a string of numbers both encode the date 21 December 2012.\n\nA triangle of eyes topped by a radiating apple sits by the door that [[Warren Vidic]] and [[Lucy Stillman]] used. It stands for the Templar plan to send the [[Eye-Abstergo]] satellite, carrying a Piece of Eden, to join the [[Akashic Satellite Plexus]] in orbit and control humanity. A square of letters beside it warns against helping those who would send artefacts to the skies to control all nations. The official guide reads the pentagram as a statement that Greek and Roman gods such as Venus were [[Isu]].\n\nOther symbols name places: Nazca Lines of a hummingbird, a monkey and a spider; [[Yonaguni]] with Mount Fuji, a torii and two pagodas; three triangles that most likely mean [[Giza]]; a step pyramid; and a mountain valley that is most likely [[Machu Picchu]]."
+    },
+    {
+      "heading": "The messages above Desmond's bed",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "Over Desmond's bed are a Mandelbrot set with its formula, a Lorenz attractor, an omega with a dot at its centre, and the date 13.0.0.0.0, which is 21 December 2012 in the Mayan Long Count. Religious references come next: the Hebrew words for Olam Haba, the world to come, the Arabic title of the 99th sura of the Quran (Al-Zalzala, \"The Quake\"), and the number 22.13, a citation of Revelation 22:13 that the guide reads as the Templars' wish for power over the world.\n\nThe English lines include one saying that humans are books whose thousands of pages hold a truth that cannot be repaired, which the guide takes as a comment on ancestral memory. Another points to the sins of the [[Zhu Houcong|Jiajing Emperor]] and the hunger of the Aztec god Quetzalcoatl, misspelled, as the place where the answers lie. A third has the writer say he entered the Abyss and never returned. Six Chinese proverbs, on knowledge and action among other things, complete the wall."
+    },
+    {
+      "heading": "Later sightings",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed III",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "At the start of *Assassin's Creed II*, flashes of the messages appear in the introductory narration, and the laboratory seen through Eagle Vision still carries all of them except the pyramid of letters and the barcode with the date. The triangle with the apple and the square of writing also appear in the Lair of Romulus beneath the [[Catacombs of Rome]] in *Assassin's Creed: Brotherhood*, and the game does not say who left them. When Desmond infiltrated the Abstergo facility in Rome in *Assassin's Creed III*, Eagle Vision showed the messages again, including the two missing ones, now glowing white. Most of the symbols also line a hallway before the river [[Styx]] in the *Revelations* memory \"The End Of The Line\"."
+    }
+  ],
+  "moments": [
+    {
+      "year": 2012,
+      "month": 9,
+      "day": 8,
+      "label": "8 September 2012",
+      "text": "Desmond Miles finishes Altaïr's last memory in the Animus, is left alone, and sees Clay Kaczmarek's markings through Eagle Vision.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Desmond Miles",
+        "Clay Kaczmarek"
+      ]
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "day": 21,
+      "label": "21 December 2012",
+      "text": "The date encoded in the barcode, the numbers and the Long Count entry among the messages.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Second Disaster"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Clay Kaczmarek",
+      "kind": "created-by",
+      "label": "painter, Subject 16",
+      "note": "The markings were painted in his blood.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Animus Project laboratory",
+      "kind": "located-in",
+      "label": "Rome laboratory"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "major",
+      "note": "Desmond finds the messages in the Animus room and his quarters."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "Flashes in the opening narration; visible in the laboratory under Eagle Vision."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "minor",
+      "note": "Two of the symbols appear in the Lair of Romulus."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "minor",
+      "note": "The Lost Archive explains Clay's fate; symbols line a hallway in one memory."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "minor",
+      "note": "Visible again during the infiltration of Abstergo in Rome."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Assassin's Creed II official guide links the barcode to Revelation 13:16 to 18 and the number 666, but decoded, the bars give the date 12/21/2012. The same guide names the Eye of Ra as the Eye of Horus, possibly a mistake by Ubisoft.",
+      "kind": "development"
+    },
+    {
+      "text": "The date 21 December 2012 is the end of a cycle of the Mesoamerican Long Count calendar used by the Maya. Some held that it would end the world and others that it would begin a new era with a shift in human consciousness.",
+      "kind": "history"
+    },
+    {
+      "text": "The mention of Quetzalcoatl's hunger is probably an error: many Aztec gods demanded human sacrifice, but Quetzalcoatl hated the practice.",
+      "kind": "history"
+    },
+    {
+      "text": "In *Assassin's Creed* flashes of the messages appear when Desmond sleeps between Animus sessions.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cryptic Messages",
+      "url": "https://assassinscreed.fandom.com/wiki/Cryptic_Messages",
+      "site": "acwiki"
+    }
+  ]
+}

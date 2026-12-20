@@ -1,0 +1,293 @@
+{
+  "id": "great-purge",
+  "type": "event",
+  "wiki_title": "Great Purge",
+  "name": "Great Purge",
+  "aliases": [],
+  "tagline": "Abstergo's December 2000 operation to wipe out the Assassins' camps worldwide",
+  "summary": "The Great Purge was an Abstergo Industries operation in December 2000 meant to eradicate the Assassin Order worldwide. Strike teams hit camps in several countries, and the survivors went into hiding and reorganized into small cells. Its story is told in *Assassin's Creed: The Fall*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 2000,
+    "end": 2000,
+    "label": "Modern times, Assassin-Templar War"
+  },
+  "facts": {
+    "start": {
+      "year": 2000,
+      "month": 12,
+      "day": 5,
+      "label": "5 December 2000",
+      "place": "Dubai"
+    },
+    "end": {
+      "year": 2000,
+      "month": 12,
+      "day": 6,
+      "label": "6 December 2000"
+    },
+    "place": "Earth",
+    "outcome": "Most Assassin camps were destroyed and the survivors split into small cells.",
+    "part_of": "Assassin-Templar War"
+  },
+  "sections": [
+    {
+      "heading": "A boy taken in 1983",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "body": "In 1983 [[Lineage Discovery and Acquisition]] abducted a young boy for Abstergo, who became Subject 4 and later [[Daniel Cross]]. A prototype able to mimic a [[Piece of Eden]] was used on him ||@Assassin's Creed: The Fall: to plant an impulse to infiltrate the Assassin Order and kill its Mentor when the chance came.|| Abstergo then sent him into the world, and the [[Bleeding Effect]] made him relive the memories of his ancestor [[Nikolai Orelov]].\n\nYears later the Assassin [[Hannah Mueller]] took him for one of her own and brought him to [[Paul Bellamy]], who directed an Assassin camp. When Bellamy told him that Nikolai had survived a 1908 [[Tunguska explosion|Tunguska]] mission, the visions overwhelmed Daniel, and he announced that he had to find the Mentor."
+    },
+    {
+      "heading": "The Mentor and the camps",
+      "media": [
+        "Assassin's Creed: The Fall",
+        "Assassin's Creed: Bloodstone"
+      ],
+      "body": "On the night of 5 November 2000 two men took Daniel from his apartment to Dubai, where the Mentor welcomed him and gave him his own Hidden Blade. ||@Assassin's Creed: The Fall: Putting it on triggered the buried impulse, and Daniel killed the Mentor and fled.||\n\n||@Assassin's Creed: The Fall: He went to Abstergo's facility in [[Philadelphia, United States|Philadelphia]]. Doctor [[Sung]], on the orders of [[Alfred Stearns]], drugged him into naming the camps and safehouses he had visited. [[Warren Vidic]] wrote to [[Alan Rikkin]] that tactical teams could now strike the Assassin compounds worldwide.|| On 5 and 6 December 2000 the attack began in Dubai, with [[Kyushu]] in Japan and Philadelphia hit at the same time and [[The Farm]] in South Dakota late. Nearly all the Assassins in the camps were massacred, children among them, and only a few escaped."
+    },
+    {
+      "heading": "Aftermath",
+      "media": [
+        "Assassin's Creed: The Fall",
+        "Assassin's Creed: Bloodstone",
+        "Assassin's Creed III",
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The surviving Assassins went into hiding and have worked in small [[Assassin cell|cells]] since. Their loss of influence in American politics let the Templars put [[George W. Bush]] in the presidency. The Templars formed paramilitary teams, [[Taurus Team|Taurus]], [[Delta Team|Delta]], [[Team Epsilon|Epsilon]] and [[Sigma Team|Sigma]], to hunt the remnants.\n\nBy late 2012 the Assassins had recovered enough to fight back. ||@Assassin's Creed III: An operation led by [[Desmond Miles]] took an Apple of Eden from the [[Colosseum Vault]], and the Inner Sanctum members Cross and Vidic were killed.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1983,
+      "label": "1983",
+      "text": "Abstergo abducts the boy who becomes Subject 4, and an impulse to kill the Mentor is implanted in him.",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "refs": [
+        "Daniel Cross",
+        "Lineage Discovery and Acquisition"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Fall"
+    },
+    {
+      "year": 1998,
+      "label": "1998",
+      "text": "Hannah Mueller takes Daniel Cross to an Assassin camp, believing him an Assassin.",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "refs": [
+        "Hannah Mueller",
+        "Paul Bellamy"
+      ]
+    },
+    {
+      "year": 2000,
+      "month": 11,
+      "day": 5,
+      "label": "5 November 2000",
+      "text": "Two men take Daniel Cross from his apartment to Dubai to meet the Mentor.",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "place": "Dubai",
+      "refs": [
+        "Daniel Cross",
+        "Mentor (2000)"
+      ]
+    },
+    {
+      "year": 2000,
+      "month": 11,
+      "day": 6,
+      "label": "6 November 2000",
+      "text": "Daniel Cross kills the Mentor in Dubai.",
+      "media": [
+        "Assassin's Creed: The Fall"
+      ],
+      "place": "Dubai",
+      "refs": [
+        "Daniel Cross",
+        "Mentor (2000)"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Fall"
+    },
+    {
+      "year": 2000,
+      "month": 12,
+      "day": 5,
+      "label": "5 to 6 December 2000",
+      "text": "Abstergo strike teams attack Assassin camps worldwide, beginning in Dubai and also in Kyushu and Philadelphia, with The Farm in South Dakota hit later.",
+      "media": [
+        "Assassin's Creed: Bloodstone",
+        "Assassin's Creed: The Fall"
+      ],
+      "place": "Dubai",
+      "refs": [
+        "Kyushu",
+        "Philadelphia, United States",
+        "The Farm",
+        "Team Epsilon"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "Late 2012",
+      "text": "The Assassins take an Apple of Eden from the Colosseum Vault and kill Daniel Cross and Warren Vidic.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Colosseum Vault",
+      "refs": [
+        "Daniel Cross",
+        "Warren Vidic",
+        "Colosseum Vault"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin-Templar War",
+      "kind": "part-of",
+      "label": "conflict"
+    },
+    {
+      "to": "Abstergo Industries",
+      "kind": "part-of",
+      "label": "organizer",
+      "note": "Abstergo ran the operation."
+    },
+    {
+      "to": "Animus Project",
+      "kind": "successor-of",
+      "label": "program that enabled it",
+      "note": "Daniel Cross's Animus sessions gave Abstergo the camp locations.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Fall"
+    },
+    {
+      "to": "Dubai",
+      "kind": "occurred-at",
+      "label": "where it began"
+    },
+    {
+      "to": "Kyushu",
+      "kind": "occurred-at",
+      "label": "simultaneous strike"
+    },
+    {
+      "to": "Philadelphia, United States",
+      "kind": "occurred-at",
+      "label": "simultaneous strike"
+    },
+    {
+      "to": "The Farm",
+      "kind": "occurred-at",
+      "label": "late strike"
+    },
+    {
+      "to": "Alfred Stearns",
+      "kind": "commanded-by",
+      "label": "Templar overseer",
+      "note": "He guided the strike on the camps."
+    },
+    {
+      "to": "Warren Vidic",
+      "kind": "commanded-by",
+      "label": "Abstergo scientist",
+      "note": "He told Alan Rikkin that tactical teams could be sent against the camps."
+    },
+    {
+      "to": "Daniel Cross",
+      "kind": "participated-in",
+      "label": "sleeper agent whose memories exposed the camps",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Fall"
+    },
+    {
+      "to": "Mentor (2000)",
+      "kind": "participated-in",
+      "label": "Assassin Mentor",
+      "note": "Killed by Daniel Cross.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Fall"
+    },
+    {
+      "to": "Hannah Mueller",
+      "kind": "participated-in",
+      "label": "Assassin who brought Cross in"
+    },
+    {
+      "to": "Paul Bellamy",
+      "kind": "participated-in",
+      "label": "Assassin camp director"
+    },
+    {
+      "to": "William Miles",
+      "kind": "participated-in",
+      "label": "Assassin leader"
+    },
+    {
+      "to": "Team Epsilon",
+      "kind": "participated-in",
+      "label": "strike team in Kyushu"
+    },
+    {
+      "to": "Taurus Team",
+      "kind": "participated-in",
+      "label": "strike team"
+    },
+    {
+      "to": "Delta Team",
+      "kind": "predecessor-of",
+      "label": "hunter team formed afterward"
+    },
+    {
+      "to": "Sigma Team",
+      "kind": "predecessor-of",
+      "label": "hunter team formed afterward"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned",
+      "note": "Refers to the Assassins' fall into small cells."
+    },
+    {
+      "media": "Assassin's Creed: The Fall",
+      "role": "major",
+      "note": "The purge is the climax of the story."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Bloodstone",
+      "role": "minor",
+      "note": "Gives the 5 to 6 December dates and the attack on Kyushu."
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "minor",
+      "note": "Flashback only."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Great Purge",
+      "url": "https://assassinscreed.fandom.com/wiki/Great_Purge",
+      "site": "acwiki"
+    }
+  ]
+}

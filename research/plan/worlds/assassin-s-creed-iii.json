@@ -1,0 +1,466 @@
+{
+  "game": "assassin-s-creed-iii",
+  "title": "Assassin's Creed III",
+  "setting": {
+    "start": 1754,
+    "end": 1783,
+    "places": "British American colonies: Boston, New York, the Frontier; Caribbean and London scenes"
+  },
+  "characters": [
+    {
+      "title": "Desmond Miles",
+      "tier": "S",
+      "role": "protagonist",
+      "why": "Present-day lead; Grand Temple chapters end his arc"
+    },
+    {
+      "title": "Ratonhnhaké:ton",
+      "tier": "S",
+      "role": "protagonist",
+      "why": "Playable Assassin lead, Connor, raised by the Kanien'kehá:ka"
+    },
+    {
+      "title": "Haytham Kenway",
+      "tier": "S",
+      "role": "protagonist",
+      "why": "Templar co-lead and Connor's father; opening act"
+    },
+    {
+      "title": "Shaun Hastings",
+      "tier": "A",
+      "role": "supporting",
+      "why": "Present-day ally who guides Desmond through the Temple"
+    },
+    {
+      "title": "Rebecca Crane",
+      "tier": "A",
+      "role": "supporting",
+      "why": "Animus designer who upgrades the Animus for Desmond"
+    },
+    {
+      "title": "William Miles",
+      "tier": "A",
+      "role": "major",
+      "why": "Desmond's father, captured by Abstergo and rescued"
+    },
+    {
+      "title": "Warren Vidic",
+      "tier": "A",
+      "role": "antagonist",
+      "why": "Abstergo head who traps William and seeks the Apple"
+    },
+    {
+      "title": "Daniel Cross",
+      "tier": "A",
+      "role": "antagonist",
+      "why": "Templar mole who kills Mentor and starts the purge"
+    },
+    {
+      "title": "Juno",
+      "tier": "A",
+      "role": "major",
+      "why": "Sealed Isu AI whose plot the ending turns on"
+    },
+    {
+      "title": "Minerva",
+      "tier": "A",
+      "role": "major",
+      "why": "Isu apparition who reveals Juno's trap and the ending"
+    },
+    {
+      "title": "Achilles Davenport",
+      "tier": "A",
+      "role": "major",
+      "why": "Assassin elder who takes Connor in and trains him"
+    },
+    {
+      "title": "Charles Lee",
+      "tier": "A",
+      "role": "antagonist",
+      "why": "Templar Connor hunts across New York and the Frontier"
+    },
+    {
+      "title": "George Washington",
+      "tier": "A",
+      "role": "major",
+      "why": "Continental commander who orders the tribal removals"
+    },
+    {
+      "title": "Kaniehtí:io",
+      "tier": "A",
+      "role": "major",
+      "why": "Connor's mother and Haytham's lover; dies in the village fire"
+    },
+    {
+      "title": "Edward Braddock",
+      "tier": "B",
+      "role": "supporting",
+      "why": "British general Haytham kills at Fort Duquesne"
+    },
+    {
+      "title": "William Johnson",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Colonial Templar and Connor's first assassination target"
+    },
+    {
+      "title": "Thomas Hickey",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Plots against Washington; Connor kills him"
+    },
+    {
+      "title": "Benjamin Church",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Betraying Templar Haytham and Connor pursue to the Caribbean"
+    },
+    {
+      "title": "John Pitcairn",
+      "tier": "B",
+      "role": "supporting",
+      "why": "British commander at Bunker Hill; Connor's target"
+    },
+    {
+      "title": "Silas Thatcher",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Slave trader Haytham kills in Boston"
+    },
+    {
+      "title": "Samuel Adams",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Boston patriot who advises Connor on notoriety"
+    },
+    {
+      "title": "Kanen'tó:kon",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Childhood friend Connor is forced to kill"
+    },
+    {
+      "title": "Gilbert du Motier, Marquis de Lafayette",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Helps Connor shell New York harbor at Fort George"
+    },
+    {
+      "title": "Miko",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Actor Haytham murders in London to take the medallion"
+    },
+    {
+      "title": "Louis Mills",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Crewman who tries to betray Haytham aboard Providence"
+    },
+    {
+      "title": "Oiá:ner",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Village elder who reveals the Grand Temple's purpose"
+    },
+    {
+      "title": "Lucy Stillman",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Desmond's past victim; Project Siren's motive"
+    },
+    {
+      "title": "Altaïr Ibn-La'Ahad",
+      "tier": "B",
+      "role": "supporting",
+      "why": "Genetic memories Desmond relives in the Rome lab"
+    }
+  ],
+  "locations": [
+    {
+      "title": "Boston",
+      "tier": "A",
+      "why": "Main city: Haytham's base and the Boston Massacre"
+    },
+    {
+      "title": "New York City",
+      "tier": "A",
+      "why": "Second major city; subway-style tunnels and fast travel"
+    },
+    {
+      "title": "Frontier",
+      "tier": "A",
+      "why": "Large countryside region holding a third of content"
+    },
+    {
+      "title": "Grand Temple",
+      "tier": "A",
+      "why": "Isu structure where the modern timeline culminates"
+    },
+    {
+      "title": "Davenport Homestead",
+      "tier": "A",
+      "why": "Achilles's manor where Connor trains and returns"
+    },
+    {
+      "title": "Rome",
+      "tier": "A",
+      "why": "Abstergo's Roman facility where Desmond is held"
+    },
+    {
+      "title": "Animus Project laboratory",
+      "tier": "A",
+      "why": "Abstergo lab where Desmond confronts Vidic and Cross"
+    },
+    {
+      "title": "Fort George",
+      "tier": "A",
+      "why": "Charles Lee's refuge; Connor and Haytham duel there"
+    },
+    {
+      "title": "Caribbean",
+      "tier": "B",
+      "why": "Haytham and Connor chase Church's ship here"
+    },
+    {
+      "title": "Turin, New York",
+      "tier": "B",
+      "why": "Where the Grand Temple is found in a cave"
+    },
+    {
+      "title": "Theatre Royal",
+      "tier": "B",
+      "why": "London theatre where Haytham murders Miko"
+    },
+    {
+      "title": "London",
+      "tier": "B",
+      "why": "Opening Templar mission sends Haytham to the colonies"
+    },
+    {
+      "title": "Cairo",
+      "tier": "B",
+      "why": "Site of a power cell Desmond must recover"
+    },
+    {
+      "title": "Fort Duquesne",
+      "tier": "B",
+      "why": "Where Haytham kills Braddock during the retreat"
+    },
+    {
+      "title": "Bunker Hill",
+      "tier": "B",
+      "why": "Battle where Connor targets John Pitcairn"
+    }
+  ],
+  "factions": [
+    {
+      "title": "Assassins",
+      "tier": "A",
+      "why": "Connor's order; Achilles and allies train and free him"
+    },
+    {
+      "title": "Templars",
+      "tier": "A",
+      "why": "Haytham's order, pursuing the medallion and the Temple"
+    },
+    {
+      "title": "Continental Army",
+      "tier": "A",
+      "why": "Washington's army, which Connor fights alongside and against"
+    },
+    {
+      "title": "British Army",
+      "tier": "A",
+      "why": "Crown forces Connor fights across the colonies"
+    },
+    {
+      "title": "Patriots",
+      "tier": "B",
+      "why": "Colonial rebels whose cause Connor tangles with"
+    },
+    {
+      "title": "Abstergo Industries",
+      "tier": "B",
+      "why": "Modern corporation holding Desmond and running the Animus"
+    }
+  ],
+  "artifacts": [
+    {
+      "title": "Apple of Eden 6",
+      "tier": "A",
+      "why": "Ezio's Apple opens the Grand Temple and kills Vidic's guards"
+    },
+    {
+      "title": "Grand Temple Key",
+      "tier": "A",
+      "why": "Medallion Haytham steals; needed to open the Temple"
+    },
+    {
+      "title": "Eye",
+      "tier": "A",
+      "why": "Pedestal Desmond must activate, ending the solar threat"
+    },
+    {
+      "title": "Calculations",
+      "tier": "B",
+      "why": "Minerva's visions show the future of a repopulated world"
+    },
+    {
+      "title": "Piece of Eden",
+      "tier": "B",
+      "why": "Crystal sphere through which Juno contacts Connor"
+    }
+  ],
+  "events": [
+    {
+      "title": "American Revolutionary War",
+      "tier": "A",
+      "why": "Setting war; Connor fights through its major battles"
+    },
+    {
+      "title": "Seven Years' War",
+      "tier": "A",
+      "why": "Opening conflict that sets up Haytham's arrival"
+    },
+    {
+      "title": "Second Disaster",
+      "tier": "A",
+      "why": "Predicted 2012 solar cataclysm the Temple must avert"
+    },
+    {
+      "title": "Boston Massacre",
+      "tier": "A",
+      "why": "Haytham frames Connor, making him notorious in Boston"
+    },
+    {
+      "title": "Great Purge",
+      "tier": "B",
+      "why": "Assassin purge launched by Cross after Mentor's death"
+    },
+    {
+      "title": "Project Siren",
+      "tier": "B",
+      "why": "Abstergo effort to take the Apple that led to Lucy's death"
+    },
+    {
+      "title": "Battle of Bunker Hill",
+      "tier": "B",
+      "why": "Battle where Connor targets Pitcairn"
+    },
+    {
+      "title": "Human-Isu War",
+      "tier": "B",
+      "why": "Ancient war in which Juno was sealed away"
+    },
+    {
+      "title": "Great Catastrophe",
+      "tier": "B",
+      "why": "Ancient cataclysm Juno describes to Desmond"
+    }
+  ],
+  "concepts": [
+    {
+      "title": "Bleeding Effect",
+      "tier": "A",
+      "why": "Desmond and Cross suffer from over-long Animus memories"
+    },
+    {
+      "title": "Kanien'kehá:ka",
+      "tier": "A",
+      "why": "Connor's people, central to the tribal removal conflict"
+    }
+  ],
+  "modern_day": {
+    "extent": "substantial",
+    "playable": true,
+    "lead": "Desmond Miles",
+    "characters": [
+      "Desmond Miles",
+      "William Miles",
+      "Shaun Hastings",
+      "Rebecca Crane",
+      "Warren Vidic",
+      "Daniel Cross"
+    ],
+    "note": "Desmond explores the Grand Temple, recovers power cells, infiltrates Abstergo's Rome lab and rescues his father. The present-day arc ends with his sacrifice at the pedestal."
+  },
+  "expansions": [
+    {
+      "title": "Benedict Arnold (DLC)",
+      "story": true,
+      "why": "Four PS3 and PC missions telling Arnold's defection story"
+    },
+    {
+      "title": "The Tyranny of King Washington",
+      "story": true,
+      "why": "Three-part single-player expansion with Washington as antagonist"
+    },
+    {
+      "title": "The Tyranny of King Washington: The Infamy",
+      "story": true,
+      "why": "First chapter of the Tyranny expansion"
+    },
+    {
+      "title": "The Tyranny of King Washington: The Betrayal",
+      "story": true,
+      "why": "Second chapter of the Tyranny expansion"
+    },
+    {
+      "title": "The Tyranny of King Washington: The Redemption",
+      "story": true,
+      "why": "Final chapter of the Tyranny expansion"
+    },
+    {
+      "title": "The Hidden Secrets Pack",
+      "story": false,
+      "why": "Bundle of extra missions, weapons and outfits"
+    },
+    {
+      "title": "The Battle Hardened Pack",
+      "story": false,
+      "why": "Multiplayer avatars and maps only"
+    }
+  ],
+  "threads": [
+    {
+      "idea": "Ezio's Apple of Eden, carried from Ezio's era, is the key Desmond uses to enter the Grand Temple.",
+      "titles": [
+        "Apple of Eden 6",
+        "Ezio Auditore da Firenze",
+        "Grand Temple"
+      ]
+    },
+    {
+      "idea": "Altaïr's genetic memories are the ones Desmond relives in Abstergo's Rome lab, linking to Desmond's first Animus experience.",
+      "titles": [
+        "Altaïr Ibn-La'Ahad",
+        "Animus Project laboratory",
+        "Rome"
+      ]
+    },
+    {
+      "idea": "Lucy Stillman's death at Desmond's hand is tied to Project Siren and the Apple's pursuit by Abstergo.",
+      "titles": [
+        "Lucy Stillman",
+        "Project Siren"
+      ]
+    },
+    {
+      "idea": "Templar mole Daniel Cross kills the modern-day Mentor and launches the Great Purge of the Assassin Order.",
+      "titles": [
+        "Daniel Cross",
+        "Great Purge"
+      ]
+    },
+    {
+      "idea": "Juno and Minerva's sealed-Isu conflict over the Temple is the ancient cause behind the Second Disaster.",
+      "titles": [
+        "Juno",
+        "Minerva",
+        "Second Disaster",
+        "Human-Isu War"
+      ]
+    }
+  ]
+}

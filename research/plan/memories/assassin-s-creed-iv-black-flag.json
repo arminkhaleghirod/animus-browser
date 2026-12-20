@@ -1,0 +1,498 @@
+{
+  "game": "assassin-s-creed-iv-black-flag",
+  "title": "Assassin's Creed IV: Black Flag",
+  "count": 54,
+  "chains": [
+    [
+      {
+        "title": "Edward Kenway (memory)",
+        "slug": "edward-kenway-memory",
+        "path": "research/cache/acwiki/text/ed/edward-kenway-memory.wiki",
+        "date": "June 1715",
+        "location": "Cape Bonavista, Cuba,",
+        "source": "Edward Kenway",
+        "length": 13534
+      },
+      {
+        "title": "Lively Havana",
+        "slug": "lively-havana",
+        "path": "research/cache/acwiki/text/li/lively-havana.wiki",
+        "date": "July 1715",
+        "location": "Havana, Cuba,",
+        "source": "Edward Kenway",
+        "length": 7174
+      },
+      {
+        "title": "...And My Sugar?",
+        "slug": "and-my-sugar",
+        "path": "research/cache/acwiki/text/an/and-my-sugar.wiki",
+        "date": "July 1715",
+        "location": "Havana, Cuba,",
+        "source": "Edward Kenway",
+        "length": 6729
+      },
+      {
+        "title": "Mister Walpole, I Presume?",
+        "slug": "mister-walpole-i-presume",
+        "path": "research/cache/acwiki/text/mi/mister-walpole-i-presume.wiki",
+        "date": "July 1715",
+        "location": "Havana, Cuba,",
+        "source": "Edward Kenway",
+        "length": 12370
+      },
+      {
+        "title": "A Man They Call the Sage",
+        "slug": "a-man-they-call-the-sage",
+        "path": "research/cache/acwiki/text/a-/a-man-they-call-the-sage.wiki",
+        "date": "July 1715",
+        "location": "Havana, Cuba,",
+        "source": "Edward Kenway",
+        "length": 6751
+      },
+      {
+        "title": "Claiming What's Due",
+        "slug": "claiming-what-s-due",
+        "path": "research/cache/acwiki/text/cl/claiming-what-s-due.wiki",
+        "date": "July 1715",
+        "location": "Havana, Cuba,",
+        "source": "Edward Kenway",
+        "length": 3848
+      },
+      {
+        "title": "The Treasure Fleet",
+        "slug": "the-treasure-fleet",
+        "path": "research/cache/acwiki/text/th/the-treasure-fleet.wiki",
+        "date": "30 July 1715",
+        "location": "Florida Keys",
+        "source": "Edward Kenway",
+        "length": 7563
+      },
+      {
+        "title": "This Tyro Captain",
+        "slug": "this-tyro-captain",
+        "path": "research/cache/acwiki/text/th/this-tyro-captain.wiki",
+        "date": "1715",
+        "location": "West Indies",
+        "source": "Edward Kenway",
+        "length": 5164
+      },
+      {
+        "title": "Now Hiring",
+        "slug": "now-hiring",
+        "path": "research/cache/acwiki/text/no/now-hiring.wiki",
+        "date": "September 1715",
+        "location": "Nassau, Pirate Republic",
+        "source": "Edward Kenway",
+        "length": 5008
+      },
+      {
+        "title": "Prizes and Plunder",
+        "slug": "prizes-and-plunder",
+        "path": "research/cache/acwiki/text/pr/prizes-and-plunder.wiki",
+        "date": "September 1715",
+        "location": "West Indies",
+        "source": "Edward Kenway",
+        "length": 6379
+      },
+      {
+        "title": "Raise the Black Flag",
+        "slug": "raise-the-black-flag",
+        "path": "research/cache/acwiki/text/ra/raise-the-black-flag.wiki",
+        "date": "September 1715",
+        "location": "West Indies",
+        "source": "Edward Kenway",
+        "length": 5748
+      },
+      {
+        "title": "Sugarcane and Its Yields",
+        "slug": "sugarcane-and-its-yields",
+        "path": "research/cache/acwiki/text/su/sugarcane-and-its-yields.wiki",
+        "date": "September 1715",
+        "location": "West Indies",
+        "source": "Edward Kenway",
+        "length": 7677
+      },
+      {
+        "title": "Proper Defenses",
+        "slug": "proper-defenses",
+        "path": "research/cache/acwiki/text/pr/proper-defenses.wiki",
+        "date": "September 1715",
+        "location": "West Indies",
+        "source": "Edward Kenway",
+        "length": 5678
+      },
+      {
+        "title": "A Single Madman",
+        "slug": "a-single-madman",
+        "path": "research/cache/acwiki/text/a-/a-single-madman.wiki",
+        "date": "September 1715",
+        "location": "Great Inagua",
+        "source": "Edward Kenway",
+        "length": 4528
+      },
+      {
+        "title": "This Old Cove",
+        "slug": "this-old-cove",
+        "path": "research/cache/acwiki/text/th/this-old-cove.wiki",
+        "date": "March 1716",
+        "location": "Great Inagua",
+        "source": "Edward Kenway",
+        "length": 9224
+      },
+      {
+        "title": "Nothing Is True...",
+        "slug": "nothing-is-true",
+        "path": "research/cache/acwiki/text/no/nothing-is-true.wiki",
+        "date": "1716",
+        "location": "Tulum, Yucatán Peninsula,",
+        "source": "Edward Kenway",
+        "length": 3962
+      },
+      {
+        "title": "The Sage's Buried Secret",
+        "slug": "the-sage-s-buried-secret",
+        "path": "research/cache/acwiki/text/th/the-sage-s-buried-secret.wiki",
+        "date": "1716",
+        "location": "Tulum, Yucatán Peninsula,",
+        "source": "Edward Kenway",
+        "length": 5964
+      },
+      {
+        "title": "Overrun and Outnumbered",
+        "slug": "overrun-and-outnumbered",
+        "path": "research/cache/acwiki/text/ov/overrun-and-outnumbered.wiki",
+        "date": "1716",
+        "location": "Tulum, Yucatán Peninsula,",
+        "source": "Edward Kenway",
+        "length": 9616
+      },
+      {
+        "title": "The Forts",
+        "slug": "the-forts",
+        "path": "research/cache/acwiki/text/th/the-forts.wiki",
+        "date": "January 1717",
+        "location": "Punta Guarico, Cuba,",
+        "source": "Edward Kenway",
+        "length": 5335
+      },
+      {
+        "title": "Traveling Salesman",
+        "slug": "traveling-salesman",
+        "path": "research/cache/acwiki/text/tr/traveling-salesman.wiki",
+        "date": "26 April 1717",
+        "location": "Kingston, Jamaica",
+        "source": "Edward Kenway",
+        "length": 8623
+      },
+      {
+        "title": "Unmanned",
+        "slug": "unmanned",
+        "path": "research/cache/acwiki/text/un/unmanned.wiki",
+        "date": "27 April 1717",
+        "location": "Kingston, Jamaica",
+        "source": "Edward Kenway",
+        "length": 7099
+      },
+      {
+        "title": "Diving for Medicines",
+        "slug": "diving-for-medicines",
+        "path": "research/cache/acwiki/text/di/diving-for-medicines.wiki",
+        "date": "January 1718",
+        "location": "Nassau, Pirate RepublicFlorida Keys",
+        "source": "Edward Kenway",
+        "length": 7642
+      },
+      {
+        "title": "Devil's Advocate",
+        "slug": "devil-s-advocate",
+        "path": "research/cache/acwiki/text/de/devil-s-advocate.wiki",
+        "date": "April 1718",
+        "location": "West Indies",
+        "source": "Edward Kenway",
+        "length": 7512
+      },
+      {
+        "title": "The Siege of Charles-Towne",
+        "slug": "the-siege-of-charles-towne",
+        "path": "research/cache/acwiki/text/th/the-siege-of-charles-towne.wiki",
+        "date": "28 May 1718",
+        "location": "Charles-Towne, South Carolina, British America",
+        "source": "Edward Kenway",
+        "length": 11362
+      },
+      {
+        "title": "We Demand a Parlay",
+        "slug": "we-demand-a-parlay",
+        "path": "research/cache/acwiki/text/we/we-demand-a-parlay.wiki",
+        "date": "22 July 1718",
+        "location": "Nassau, the Bahamas",
+        "source": "Edward Kenway",
+        "length": 10507
+      },
+      {
+        "title": "The Gunpowder Plot",
+        "slug": "the-gunpowder-plot",
+        "path": "research/cache/acwiki/text/th/the-gunpowder-plot.wiki",
+        "date": "22 July 1718",
+        "location": "Nassau, the Bahamas",
+        "source": "Edward Kenway",
+        "length": 3106
+      },
+      {
+        "title": "Commodore Eighty-Sixed",
+        "slug": "commodore-eighty-sixed",
+        "path": "research/cache/acwiki/text/co/commodore-eighty-sixed.wiki",
+        "date": "22 July 1718",
+        "location": "Nassau, the Bahamas",
+        "source": "Edward Kenway",
+        "length": 6051
+      },
+      {
+        "title": "The Fireship",
+        "slug": "the-fireship",
+        "path": "research/cache/acwiki/text/th/the-fireship.wiki",
+        "date": "22 July 1718",
+        "location": "Nassau, the Bahamas",
+        "source": "Edward Kenway",
+        "length": 3034
+      },
+      {
+        "title": "Do Not Go Gently...",
+        "slug": "do-not-go-gently",
+        "path": "research/cache/acwiki/text/do/do-not-go-gently.wiki",
+        "date": "22 November 1718",
+        "location": "Ocracoke, North Carolina, British America",
+        "source": "Edward Kenway",
+        "length": 14345
+      },
+      {
+        "title": "Vainglorious Bastards",
+        "slug": "vainglorious-bastards",
+        "path": "research/cache/acwiki/text/va/vainglorious-bastards.wiki",
+        "date": "23 November 1718",
+        "location": "West Indies",
+        "source": "Edward Kenway",
+        "length": 6860
+      },
+      {
+        "title": "Marooned",
+        "slug": "marooned",
+        "path": "research/cache/acwiki/text/ma/marooned.wiki",
+        "date": "February 1719",
+        "location": "Isla Providencia",
+        "source": "Edward Kenway",
+        "length": 5025
+      },
+      {
+        "title": "Imagine My Surprise",
+        "slug": "imagine-my-surprise",
+        "path": "research/cache/acwiki/text/im/imagine-my-surprise.wiki",
+        "date": "May 1719",
+        "location": "Kingston, Jamaica",
+        "source": "Edward Kenway",
+        "length": 8121
+      },
+      {
+        "title": "Trust Is Earned",
+        "slug": "trust-is-earned",
+        "path": "research/cache/acwiki/text/tr/trust-is-earned.wiki",
+        "date": "19 June 1719",
+        "location": "Príncipe,",
+        "source": "Edward Kenway",
+        "length": 6081
+      },
+      {
+        "title": "Black Bart's Gambit",
+        "slug": "black-bart-s-gambit",
+        "path": "research/cache/acwiki/text/bl/black-bart-s-gambit.wiki",
+        "date": "September 1719",
+        "location": ",",
+        "source": "Edward Kenway",
+        "length": 14258
+      },
+      {
+        "title": "Murder and Mayhem",
+        "slug": "murder-and-mayhem",
+        "path": "research/cache/acwiki/text/mu/murder-and-mayhem.wiki",
+        "date": "September 1719",
+        "location": "West Indies",
+        "source": "Edward Kenway",
+        "length": 5617
+      },
+      {
+        "title": "The Observatory",
+        "slug": "the-observatory",
+        "path": "research/cache/acwiki/text/th/the-observatory.wiki",
+        "date": "September 1719",
+        "location": "Long Bay, Jamaica",
+        "source": "Edward Kenway",
+        "length": 11272
+      },
+      {
+        "title": "To Suffer Without Dying",
+        "slug": "to-suffer-without-dying",
+        "path": "research/cache/acwiki/text/to/to-suffer-without-dying.wiki",
+        "date": "November 1720 - April 1721",
+        "location": "Port Royal, Kingston, Jamaica",
+        "source": "Edward Kenway",
+        "length": 11717
+      },
+      {
+        "title": "Delirium",
+        "slug": "delirium",
+        "path": "research/cache/acwiki/text/de/delirium.wiki",
+        "date": "April 1721",
+        "location": "Kingston, Jamaica",
+        "source": "Edward Kenway",
+        "length": 7355
+      },
+      {
+        "title": "...Everything Is Permitted",
+        "slug": "everything-is-permitted",
+        "path": "research/cache/acwiki/text/ev/everything-is-permitted.wiki",
+        "date": "May 1721",
+        "location": "Tulum, Yucatán Peninsula,",
+        "source": "Edward Kenway",
+        "length": 6820
+      },
+      {
+        "title": "A Governor No Longer",
+        "slug": "a-governor-no-longer",
+        "path": "research/cache/acwiki/text/a-/a-governor-no-longer.wiki",
+        "date": "May 1721",
+        "location": "Kingston, Jamaica",
+        "source": "Edward Kenway",
+        "length": 11844
+      },
+      {
+        "title": "Royal Misfortune",
+        "slug": "royal-misfortune",
+        "path": "research/cache/acwiki/text/ro/royal-misfortune.wiki",
+        "date": "10 February 1722",
+        "location": "Príncipe,",
+        "source": "Edward Kenway",
+        "length": 5130
+      },
+      {
+        "title": "Tainted Blood",
+        "slug": "tainted-blood",
+        "path": "research/cache/acwiki/text/ta/tainted-blood.wiki",
+        "date": "August 1722",
+        "location": "Havana, Cuba,",
+        "source": "Edward Kenway",
+        "length": 6086
+      },
+      {
+        "title": "Ever a Splinter",
+        "slug": "ever-a-splinter",
+        "path": "research/cache/acwiki/text/ev/ever-a-splinter.wiki",
+        "date": "1 September 1722",
+        "location": "Long Bay, Jamaica",
+        "source": "Edward Kenway",
+        "length": 7992
+      },
+      {
+        "title": "The End",
+        "slug": "the-end",
+        "path": "research/cache/acwiki/text/th/the-end.wiki",
+        "date": "October 1722",
+        "location": "Great Inagua",
+        "source": "Edward Kenway",
+        "length": 3849
+      },
+      {
+        "title": "How Grand, Master Kenway!",
+        "slug": "how-grand-master-kenway",
+        "path": "research/cache/acwiki/text/ho/how-grand-master-kenway.wiki",
+        "date": "October 17221730s",
+        "location": "West IndiesLondon, Great Britain",
+        "source": "Edward KenwayHaytham Kenway",
+        "length": 5985
+      }
+    ],
+    [
+      {
+        "title": "The Calm Before the Storm",
+        "slug": "the-calm-before-the-storm",
+        "path": "research/cache/acwiki/text/th/the-calm-before-the-storm.wiki",
+        "date": "1735",
+        "location": "West Indies",
+        "source": "Adéwalé",
+        "length": 4078
+      },
+      {
+        "title": "A Common Enemy",
+        "slug": "a-common-enemy",
+        "path": "research/cache/acwiki/text/a-/a-common-enemy.wiki",
+        "date": "1735",
+        "location": "Port-au-Prince, Saint Domingue",
+        "source": "Adéwalé",
+        "length": 6621
+      },
+      {
+        "title": "Laying the First Brick",
+        "slug": "laying-the-first-brick",
+        "path": "research/cache/acwiki/text/la/laying-the-first-brick.wiki",
+        "date": "1735",
+        "location": "Port-au-Prince, Saint-Domingue",
+        "source": "Adéwalé",
+        "length": 3842
+      },
+      {
+        "title": "A Ship of His Own",
+        "slug": "a-ship-of-his-own",
+        "path": "research/cache/acwiki/text/a-/a-ship-of-his-own.wiki",
+        "date": "1735",
+        "location": "Port-au-Prince, Saint-Domingue",
+        "source": "Adéwalé",
+        "length": 4407
+      },
+      {
+        "title": "Lifting the Veil",
+        "slug": "lifting-the-veil",
+        "path": "research/cache/acwiki/text/li/lifting-the-veil.wiki",
+        "date": "1735",
+        "location": "Port-au-Prince, Saint-Domingue",
+        "source": "Adéwalé",
+        "length": 8630
+      },
+      {
+        "title": "A Scientific Inquiry",
+        "slug": "a-scientific-inquiry",
+        "path": "research/cache/acwiki/text/a-/a-scientific-inquiry.wiki",
+        "date": "1735",
+        "location": "Port-au-Prince, Saint-Domingue",
+        "source": "Adéwalé",
+        "length": 8817
+      },
+      {
+        "title": "Plant the Seeds",
+        "slug": "plant-the-seeds",
+        "path": "research/cache/acwiki/text/pl/plant-the-seeds.wiki",
+        "date": "1735",
+        "location": "Port-au-Prince, Saint-Domingue",
+        "source": "Adéwalé",
+        "length": 6051
+      },
+      {
+        "title": "Down with the Ship",
+        "slug": "down-with-the-ship",
+        "path": "research/cache/acwiki/text/do/down-with-the-ship.wiki",
+        "date": "1737",
+        "location": "Cumberland Bay, Cuba,",
+        "source": "Adéwalé",
+        "length": 5319
+      },
+      {
+        "title": "De Fayet's Last Stand",
+        "slug": "de-fayet-s-last-stand",
+        "path": "research/cache/acwiki/text/de/de-fayet-s-last-stand.wiki",
+        "date": "8 July 1737",
+        "location": "Port-au-Prince, Saint-Domingue",
+        "source": "Adéwalé",
+        "length": 5240
+      }
+    ]
+  ],
+  "loose": []
+}

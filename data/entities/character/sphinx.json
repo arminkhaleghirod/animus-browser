@@ -1,0 +1,158 @@
+{
+  "id": "sphinx",
+  "type": "character",
+  "wiki_title": "Sphinx",
+  "name": "Sphinx",
+  "aliases": [],
+  "tagline": "Isu-made hybrid beast kept as a statue in ruins in Boeotia",
+  "summary": "The Sphinx was a hybrid creature made by the Isu for their Olympos Project and left as a statue in ruins south of Lake Kopais. Around 422 BCE the Spartan mercenary Kassandra woke it and met it in a contest of riddles. It appears in *Assassin's Creed: Odyssey*, with a statue in *Assassin's Creed: Origins*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -422,
+    "end": -422,
+    "label": "Classical Greece"
+  },
+  "facts": {
+    "died": {
+      "year": -422,
+      "circa": true,
+      "label": "c. 422 BCE",
+      "place": "Lair of the Sphinx"
+    },
+    "species": "hybrid",
+    "affiliations": [
+      {
+        "group": "Olympos Project"
+      }
+    ],
+    "voice": "Angela Christofilou",
+    "first_appearance": "Assassin's Creed: Odyssey"
+  },
+  "sections": [
+    {
+      "heading": "A beast made by the Isu",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Origins"
+      ],
+      "body": "The [[Isu]] made the Sphinx as part of the [[Olympos Project]]. It joined the parts of an [[eagle]], a [[lion]], a [[snake]] and a man. The creature was trapped as a statue in [[Ruined Temple|ruins]] south of [[Lake Kopais]] in [[Boeotia]], [[Greece]]. *Assassin's Creed: Origins* shows only the statue. The creature's symbol marks the [[Gateway to the Lost City]].\n\nIts voice in *Assassin's Creed: Odyssey* belongs to Angela Christofilou."
+    },
+    {
+      "heading": "The riddle contest",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Around 422 BCE the Spartan [[Mercenary|misthios]] [[Kassandra]] woke the Sphinx with a key that had been divided in two. The two then played a game of riddles. The riddles belonging to the encounter have twelve answers: a river, time, the stars, a mountain, a spider, death, the sun, a hummingbird, the moon, a fish, a memory and a tree.\n\n||Kassandra outwitted the creature, which collapsed dead in the [[Lair of the Sphinx]]. She took the [[Prize of the Sphinx|artifact]] that had seemingly given it life.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -422,
+      "circa": true,
+      "label": "c. 422 BCE",
+      "text": "Kassandra uses a key divided in two to wake the Sphinx, which has lain as a statue south of Lake Kopais, and begins a game of riddles with it.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Boeotia",
+      "refs": [
+        "Kassandra",
+        "Lake Kopais"
+      ]
+    },
+    {
+      "year": -422,
+      "circa": true,
+      "label": "c. 422 BCE",
+      "text": "The Sphinx collapses dead after Kassandra answers its riddles, and Kassandra takes the artifact that seemingly gave it life.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Lair of the Sphinx",
+      "refs": [
+        "Kassandra",
+        "Prize of the Sphinx"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "creators"
+    },
+    {
+      "to": "Olympos Project",
+      "kind": "part-of",
+      "label": "project"
+    },
+    {
+      "to": "Boeotia",
+      "kind": "based-in",
+      "label": "home region"
+    },
+    {
+      "to": "Kassandra",
+      "kind": "enemy-of",
+      "label": "challenger",
+      "note": "||@Assassin's Creed: Odyssey: Kassandra outwitted the Sphinx and it died.||",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Lair of the Sphinx",
+      "kind": "died-in",
+      "label": "lair",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Odyssey"
+    },
+    {
+      "to": "Prize of the Sphinx",
+      "kind": "owner-of",
+      "label": "artifact",
+      "note": "The artifact seemingly gave the creature life.",
+      "certainty": "inferred"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "antagonist",
+      "note": "Hybrid monster that Kassandra faces in a riddle contest."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "cameo",
+      "note": "Appears as a statue only."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "In Greek myth the Theban Sphinx was a child of [[Typhon]] and Echidna and guarded the entrance to [[Thebes, Greece|Thebes]]. Travellers who failed her riddle were eaten. [[Oedipous]] answered that the creature which walks on four legs, then two, then three is man: infants crawl, adults stand and the old use canes."
+    },
+    {
+      "kind": "development",
+      "text": "The mural of the Sphinx and Oedipous in *Assassin's Creed: Odyssey* is based on a painting on a stamnos from the 5th century BCE."
+    },
+    {
+      "kind": "development",
+      "text": "According to *The Art of Assassin's Creed: Odyssey*, the game's Sphinx mixes the Sphinx with another mythical creature, the [[Chimera]]."
+    },
+    {
+      "kind": "continuity",
+      "text": "A wrong answer to any riddle kills the player character instantly.",
+      "certainty": "canon"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sphinx",
+      "url": "https://assassinscreed.fandom.com/wiki/Sphinx",
+      "site": "acwiki"
+    }
+  ]
+}

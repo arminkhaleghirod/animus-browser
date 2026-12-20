@@ -1,0 +1,205 @@
+{
+  "id": "adam",
+  "type": "character",
+  "wiki_title": "Adam",
+  "name": "Adam",
+  "aliases": [],
+  "tagline": "Hybrid leader of the human rebellion against the Isu, remembered as the first man",
+  "summary": "Adam was a hybrid who led the human rebellion against the Isu during the Human-Isu War, alongside Eve. He is a distant ancestor of Clay Kaczmarek and Desmond Miles, and his story survives as the Biblical first man.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -75030,
+    "end": -75030,
+    "label": "Isu age"
+  },
+  "facts": {
+    "born": {
+      "year": -75030,
+      "circa": true,
+      "label": "Before 75,030 BCE",
+      "place": "Eden"
+    },
+    "gender": "male",
+    "species": "hybrid",
+    "occupations": [
+      "leader of the human rebellion"
+    ],
+    "historical": false,
+    "voice": "Nolan North",
+    "first_appearance": "Assassin's Creed II"
+  },
+  "sections": [
+    {
+      "heading": "Rebel against the Isu",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Revelations",
+        "The Lost Archive"
+      ],
+      "body": "Adam was a [[hybrid]], conceived to preserve the DNA of the [[Isu]], and he led the [[human]] rebellion in the [[Human-Isu War]]. He and [[Eve]] turned on their makers and chose to fight for humanity's free will, and he is counted among the first proto-Assassins, alongside Eve.\n\nSome time before the Toba Catastrophe, Eve stole an [[Apples of Eden|Apple of Eden]] from the First Civilization. She urged Adam to touch it, and his mind was freed. He sounded curious and a little afraid of what the Isu would do if they were found out. The two rebelled and tried to escape [[Eden]], climbing a tall building with a freerunner's ease, but ||@Assassin's Creed II: an unknown force stopped them||. As a hybrid he lacked the neurotransmitter through which Pieces of Eden compel obedience, so they had no hold on his brain."
+    },
+    {
+      "heading": "Parent of Cain and Abel",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "In *Assassin's Creed II* Adam and Eve are the parents of [[Cain]] and [[Abel]]. ||Cain killed his younger brother to take his Apple of Eden||, and set down teachings that the [[Templars|Knights Templar]] later took up. Some Templars called themselves the [[Children of Cain]].\n\nThe Abrahamic religions came to see Adam as the first man and the ancestor of all people. The story of the Apple was recast as disobedience against God, the fall of man from the Garden of Eden. In the Biblical account Adam was made from earth, Eve from his rib, and the pair ate the forbidden fruit and were driven out. He fathered Cain, Abel and Seth, and died at 930. During the [[Renaissance]] he was a common subject of painters."
+    },
+    {
+      "heading": "Echoes across the centuries",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Revelations",
+        "The Lost Archive",
+        "Assassin's Creed",
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "body": "In 1191 the Levantine Mentor [[Al Mualim]] told his apprentice [[Altaïr Ibn-La'Ahad]] the story of Adam and Eve being cast out of Eden to explain the power of an Apple of Eden. In 1725 [[Edward Kenway]], under the influence of a Piece of Eden shaped like a [[crescent amulet]], saw a vision of Adam and Eve in the Garden.\n\nThe Assassin [[Clay Kaczmarek]], a distant descendant of Adam, learned of the kinship, and of humanity's true origins, in 2012 after long exposure to the [[Animus]]. ||@Assassin's Creed II: He later killed himself.|| Before that he uploaded a video of the escape from Eden, which his successor [[Desmond Miles]], also a descendant, watched. Nolan North voiced Adam in both *Assassin's Creed II* and *The Lost Archive*."
+    }
+  ],
+  "moments": [
+    {
+      "year": -75030,
+      "circa": true,
+      "label": "Before 75,030 BCE",
+      "text": "Adam is born in Eden, a hybrid made to carry Isu DNA.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Eden"
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Al Mualim cites Adam and Eve's expulsion from Eden to teach Altaïr about the Apple of Eden.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Al Mualim",
+        "Altaïr Ibn-La'Ahad"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "A crescent amulet Piece of Eden gives Edward Kenway a vision of Adam and Eve in the Garden of Eden.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "refs": [
+        "Edward Kenway",
+        "crescent amulet"
+      ]
+    },
+    {
+      "year": 2012,
+      "label": "2012",
+      "text": "Clay Kaczmarek learns he descends from Adam and uploads a video of Adam and Eve's escape, which Desmond Miles later sees.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "refs": [
+        "Clay Kaczmarek",
+        "Desmond Miles"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Eve",
+      "kind": "partner-of",
+      "label": "fellow rebel",
+      "note": "She stole the Apple and urged him to touch it."
+    },
+    {
+      "to": "Cain",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Abel",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Clay Kaczmarek",
+      "kind": "ancestor-of",
+      "label": "distant descendant"
+    },
+    {
+      "to": "Desmond Miles",
+      "kind": "ancestor-of",
+      "label": "distant descendant"
+    },
+    {
+      "to": "Isu",
+      "kind": "enemy-of",
+      "label": "creators",
+      "note": "He rebelled against his makers."
+    },
+    {
+      "to": "Human-Isu War",
+      "kind": "participated-in",
+      "label": "leader of the human rebellion"
+    },
+    {
+      "to": "Eden",
+      "kind": "born-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "supporting",
+      "note": "Seen in the video of his escape from Eden."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "minor",
+      "note": "Voice only, in The Lost Archive."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "mentioned",
+      "note": "Mentioned in The Fate of Atlantis: Judgment of Atlantis."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "cameo",
+      "note": "Shown with Eve in a vision."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "Adam is a Biblical figure, first mentioned in *Assassin's Creed* and introduced in *Assassin's Creed II* once every glyph puzzle is solved. Nolan North returned for *The Lost Archive*.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Adam",
+      "url": "https://assassinscreed.fandom.com/wiki/Adam",
+      "site": "acwiki"
+    }
+  ]
+}

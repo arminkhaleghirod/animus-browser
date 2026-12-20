@@ -1,0 +1,140 @@
+{
+  "id": "battle-of-boeotia",
+  "type": "event",
+  "wiki_title": "Battle of Boeotia",
+  "name": "Battle of Boeotia",
+  "aliases": [],
+  "tagline": "Sparta's campaign to conquer Athenian-allied Boeotia during the Peloponnesian War",
+  "summary": "The Battle of Boeotia was fought around 426 BCE in Boeotia during the Peloponnesian War. A Spartan army under the polemarch Stentor marched against Boeotia, an ally of Athens, with the mercenary Kassandra sent to help. It is the setting of her Spartan campaign in *Assassin's Creed: Odyssey*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -427,
+    "end": -426,
+    "label": "Peloponnesian War"
+  },
+  "facts": {
+    "start": {
+      "year": -427,
+      "circa": true,
+      "label": "c. 427 BCE",
+      "place": "Boeotia"
+    },
+    "end": {
+      "year": -426,
+      "circa": true,
+      "label": "c. 426 BCE",
+      "place": "Boeotia"
+    },
+    "place": "Boeotia",
+    "outcome": "||Sparta conquered Boeotia.||",
+    "part_of": "Peloponnesian War"
+  },
+  "sections": [
+    {
+      "heading": "Sparta turns on Boeotia",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "[[Nikolaos]], the Spartan general, vanished after the [[Battle of Megara]], and ||@Assassin's Creed: Odyssey: his step-son [[Stentor]] took command of the army as ''polemarch''||. Stentor's orders were to conquer [[Boeotia]], which stood with [[Athens]] and the [[Delian League]].\n\nKing [[Archidamos of Sparta|Archidamos]] and [[Pausanias of Sparta|Pausanias]] sent [[Kassandra]], a Spartan mercenary, to Boeotia in 429 BCE. She was to aid the Spartan forces there and win back her place in [[Sparta]]. That date falls a few years before the 427 to 426 BCE dates given for the battle."
+    },
+    {
+      "heading": "The Champions of Boeotia",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Boeotia was defended by the Athenian army and the [[Champions of Boeotia]]: [[Aristaios]], [[Deianeira]], [[Drakon]] and [[Nesaia]]. The four were famous and had the Boeotian people's backing. Stentor reasoned that killing them would give Sparta its opening, and he assigned the task to Kassandra. The Boeotian commander is not named.\n\n||Sparta conquered Boeotia.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -429,
+      "label": "429 BCE",
+      "text": "Archidamos and Pausanias send Kassandra to Boeotia to help the Spartan army, so that she can redeem herself and reclaim her home in Sparta.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Boeotia",
+      "refs": [
+        "Kassandra",
+        "Archidamos of Sparta",
+        "Pausanias of Sparta"
+      ]
+    },
+    {
+      "year": -426,
+      "circa": true,
+      "label": "c. 426 BCE",
+      "text": "Spartan forces under Stentor fight Boeotia and its Athenian allies. The conflict is dated 427 to 426 BCE.",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Boeotia",
+      "refs": [
+        "Stentor",
+        "Sparta",
+        "Athens"
+      ]
+    },
+    {
+      "year": -426,
+      "circa": true,
+      "label": "c. 426 BCE",
+      "text": "||Boeotia falls to Sparta.||",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "place": "Boeotia",
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Peloponnesian War",
+      "kind": "part-of",
+      "label": "conflict"
+    },
+    {
+      "to": "Boeotia",
+      "kind": "occurred-at",
+      "label": "site of the battle"
+    },
+    {
+      "to": "Battle for the Silver Islands",
+      "kind": "predecessor-of",
+      "label": "next battle"
+    },
+    {
+      "to": "Stentor",
+      "kind": "commanded-by",
+      "label": "Spartan commander",
+      "note": "Stentor led the Spartan army as polemarch."
+    },
+    {
+      "to": "Champions of Boeotia",
+      "kind": "enemy-of",
+      "label": "Boeotian defenders",
+      "note": "Stentor targeted the four champions to break Boeotia's resistance."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "major",
+      "note": "Kassandra's Spartan campaign in Boeotia with Stentor."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "No historical battle matches this confrontation. Two real engagements of the period nearby are the Siege of Plataea and the Battle of Tanagra of 426 BC. A novel describes the event with an order of battle like that of the Battle of Delium, yet explicitly places Delium at a later date.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Battle of Boeotia",
+      "url": "https://assassinscreed.fandom.com/wiki/Battle_of_Boeotia",
+      "site": "acwiki"
+    }
+  ]
+}

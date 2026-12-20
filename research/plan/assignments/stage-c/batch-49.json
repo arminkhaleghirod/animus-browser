@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 49,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "hassan",
+      "title": "Hassan",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ha/hassan.wiki",
+      "source_chars": 5172,
+      "wikipedia": null,
+      "output": "data/entities/character/hassan.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "supporting",
+          "note": "Ancient who oversaw construction of the Alruh machine."
+        }
+      ]
+    },
+    {
+      "id": "maffeo-polo",
+      "title": "Maffeo Polo",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ma/maffeo-polo.wiki",
+      "source_chars": 5153,
+      "wikipedia": null,
+      "output": "data/entities/character/maffeo-polo.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": "supporting",
+          "note": "Co-recipient of Altaïr's parting gift and Constantinople guild"
+        }
+      ]
+    },
+    {
+      "id": "rupert-ferris",
+      "title": "Rupert Ferris",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ru/rupert-ferris.wiki",
+      "source_chars": 4997,
+      "wikipedia": null,
+      "output": "data/entities/character/rupert-ferris.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "antagonist",
+          "note": "Croydon steel foundry Templar killed by Jacob"
+        }
+      ]
+    }
+  ]
+}

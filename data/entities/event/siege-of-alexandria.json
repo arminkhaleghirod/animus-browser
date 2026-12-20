@@ -1,0 +1,223 @@
+{
+  "id": "siege-of-alexandria",
+  "type": "event",
+  "wiki_title": "Siege of Alexandria",
+  "name": "Siege of Alexandria",
+  "aliases": [],
+  "tagline": "The 47 BCE fighting in which Julius Caesar and Cleopatra held Alexandria against Ptolemy XIII",
+  "summary": "In 47 BCE the armies of Julius Caesar and Cleopatra fought the forces of her brother Ptolemy XIII in and around Alexandria. In the Assassin's Creed story Ptolemy was backed by the Order of the Ancients, and the Medjay Bayek and Aya worked on Cleopatra's side.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -47,
+    "end": -47,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "start": {
+      "year": -47,
+      "label": "47 BCE",
+      "place": "Alexandria"
+    },
+    "place": "Alexandria",
+    "outcome": "Cleopatra allied with Caesar, and Egypt went to war with Rome.",
+    "part_of": "Alexandrine war"
+  },
+  "sections": [
+    {
+      "heading": "The road to Alexandria",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed Origins: Official Game Guide"
+      ],
+      "body": "[[Ptolemy XII Auletes]] died in 51 BCE, and his children [[Cleopatra]] and [[Ptolemy XIII]] ruled together as pharaohs until 49 BCE. The [[Order of the Ancients]], a secret cabal founded by [[Smenkhkare]] in the fourteenth century BCE, had infiltrated the court and manipulated Ptolemy into exiling Cleopatra from [[Alexandria]]. She escaped with the help of her follower [[Apollodorus]] and began rebuilding her forces, recruiting the [[Medjay]] [[Aya]] as an agent. ||@Assassin's Creed: Origins: Aya and her husband [[Bayek]] had lost their son [[Khemu]] to the Order's schemes in [[Siwa]]||, and each pursued revenge. In 48 BCE Bayek met Cleopatra at [[Apollodorus' Estate|Apollodorus' villa]] and became her agent against the Order across [[Egypt]].\n\nIn the [[Roman Republic]], [[Pompey]] fled to Egypt after losing the Battle of Pharsalus to [[Gaius Julius Caesar]]. Cleopatra sent Aya and the admiral [[Phoxidas]] to the [[Aegean Sea]] to meet Pompey's fleet, and he agreed to an alliance. He was due to meet her in [[Herakleion Nome]], but ||@Assassin's Creed: Origins: on landing he was assassinated by [[Lucius Septimius]], a [[Gabiniani]] and Order member who had served under him||. The eunuch [[Pothinus]], adviser to Ptolemy XIII, had proposed it, judging that Caesar would welcome the removal of his enemy.\n\nCleopatra then went to Alexandria to propose an alliance to Caesar herself. With Phoxidas' fleet, and later Aya, Bayek and Apollodorus, she got into the [[Ptolemaic Royal Palace|royal palace]] and interrupted Caesar's meeting with Ptolemy. Caesar was displeased over Pompey, turned down Ptolemy's plans, listened to Cleopatra and sided with her."
+    },
+    {
+      "heading": "Caesar besieged",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "With about 4,000 soldiers shut in the palace and enemy troops close, Caesar called for help from [[Syria]], [[Rhodes]] and [[Cilicia]]. His men dug a ditch around the palace and built a wall to the harbor to keep the sea open. The Egyptian general [[Achillas]] then entered the city with 20,000 men. Caesar, too weak to fight yet, sent envoys speaking for Ptolemy to ask for a truce. Achillas knew the young king had sent no such message, resented his captivity, and had the envoys killed. Street fighting lasted several days and nights, and the outnumbered Romans held.\n\nAchillas turned to the Roman fleet in the harbor. Caesar retook the port but saw he could not keep it, so he had the ships burned and cut his way to the [[Lighthouse of Alexandria]] on Pharos island. There he could write to allies for troops and supplies, and the chains the Egyptians used to regulate shipping let him control the harbor. The Egyptians then poured salt water into the city's aqueducts to drive him out. Caesar noticed the porous [[limestone]] and had wells dug.\n\nDays later the 37th Legion, made up of Pompey's former soldiers, arrived by sea but could not land in the winds. Caesar went to meet it at Cape Chersonese, and the Egyptians rushed to cut him off. With a Rhodian ship crewed by skilled sailors and help from allied ships, he won, drove the Egyptians back and secured the lighthouse. The enemy regrouped and prepared to storm the island, and many Romans abandoned their posts. Enemy ships blocked his way out through Port Eunostos, so he swam to an allied ship farther out and shed his purple garment to keep from drowning. The Alexandrians found it and paraded it as a trophy.\n\nThe Alexandrians then asked for their king back. Caesar freed Ptolemy XIII after urging him to spare the kingdom and stay loyal to Rome. Ptolemy broke the agreement and kept fighting."
+    },
+    {
+      "heading": "Aftermath",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Caesar sent the [[Hidden Ones|Hidden One]] Aya after Ptolemy, who was trying to flee through the [[Nile|Nile Delta]]. At the [[Battle of the Nile]] she chose to spare him. ||A few moments later crocodiles attacked his boat and he drowned.||\n\nCleopatra ruled Egypt until 30 BCE. Alexandria settled into its place in the [[Roman Empire]] and later passed [[Athens]] as one of its most important cities. Caesar stayed in Egypt for a short time, and he and Cleopatra later had a son, [[Caesarion]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": -51,
+      "label": "51 BCE",
+      "text": "Ptolemy XII Auletes dies. His children Cleopatra and Ptolemy XIII succeed him and co-rule as pharaohs until 49 BCE.",
+      "media": [
+        "Assassin's Creed Origins: Official Game Guide"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Ptolemy XII Auletes",
+        "Cleopatra",
+        "Ptolemy XIII"
+      ]
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "The Order of the Ancients manipulates Ptolemy XIII into exiling Cleopatra from Alexandria.",
+      "media": [
+        "Assassin's Creed Origins: Official Game Guide"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Order of the Ancients",
+        "Cleopatra"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Bayek is introduced to Cleopatra at Apollodorus' villa and becomes her agent against the Order of the Ancients.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Cleopatra",
+        "Apollodorus"
+      ]
+    },
+    {
+      "year": -48,
+      "circa": true,
+      "label": "c. 48 BCE",
+      "text": "||Pompey is assassinated by Lucius Septimius on landing in Egypt.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Herakleion Nome",
+      "refs": [
+        "Pompey",
+        "Lucius Septimius",
+        "Pothinus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Cleopatra enters the royal palace, interrupts Caesar's meeting with Ptolemy and wins Caesar to her side.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Cleopatra",
+        "Gaius Julius Caesar",
+        "Ptolemaic Royal Palace"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Achillas arrives with 20,000 men and the fighting in Alexandria begins. Caesar burns the Roman fleet and withdraws to the Lighthouse of Alexandria.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Achillas",
+        "Lighthouse of Alexandria"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Caesar escapes the fighting at Port Eunostos by swimming to an allied ship, and the Alexandrians parade his purple garment as a trophy.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Gaius Julius Caesar"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Caesar releases Ptolemy XIII, who defies the agreement and goes on fighting.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Gaius Julius Caesar",
+        "Ptolemy XIII"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "||At the Battle of the Nile Aya spares Ptolemy XIII, and moments later crocodiles attack his boat and he drowns.||",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Nile",
+      "refs": [
+        "Aya",
+        "Ptolemy XIII",
+        "Battle of the Nile"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Alexandrine war",
+      "kind": "part-of",
+      "label": "Alexandrine war"
+    },
+    {
+      "to": "Alexandria",
+      "kind": "occurred-at",
+      "label": "Alexandria"
+    },
+    {
+      "to": "Lighthouse of Alexandria",
+      "kind": "occurred-at",
+      "label": "Caesar's refuge on Pharos island"
+    },
+    {
+      "to": "Battle of the Nile",
+      "kind": "predecessor-of",
+      "label": "Battle of the Nile",
+      "note": "Aya was sent after Ptolemy XIII once the siege ended."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "major",
+      "note": "Cleopatra and Caesar hold out against Ptolemy's army."
+    },
+    {
+      "media": "Discovery Tour: Ancient Egypt",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Siege of Alexandria",
+      "url": "https://assassinscreed.fandom.com/wiki/Siege_of_Alexandria",
+      "site": "acwiki"
+    }
+  ]
+}

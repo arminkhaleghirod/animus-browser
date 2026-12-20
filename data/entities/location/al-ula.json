@@ -1,0 +1,87 @@
+{
+  "id": "al-ula",
+  "type": "location",
+  "wiki_title": "Al-Ula",
+  "name": "Al-Ula",
+  "aliases": [
+    "AlUla"
+  ],
+  "tagline": "Archaeological city in Arabia and UNESCO World Heritage Site, visited by Basim in the 9th century",
+  "summary": "Al-Ula is an archaeological city in Arabia, in what is now Medina Province, Saudi Arabia. It is a UNESCO World Heritage Site. It is the setting of the free *Valley of Memory* chapter for *Assassin's Creed Mirage*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 800,
+    "end": 899,
+    "label": "9th century Abbasid Arabia"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Arabia",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A visit under Abbasid rule",
+      "media": [
+        "Assassin's Creed: Mirage",
+        "Valley of Memory"
+      ],
+      "body": "During the 9th century the city was under the administrative control of the [[Abbasid Caliphate]]. The [[Hidden Ones of Alamut|Alamut Hidden One]] [[Basim Ibn Ishaq]] visited it. The free story chapter and missions of *Valley of Memory*, added to *Assassin's Creed Mirage*, take place there."
+    }
+  ],
+  "moments": [
+    {
+      "year": 800,
+      "circa": true,
+      "label": "9th century",
+      "text": "Basim Ibn Ishaq visits the city while the Abbasid Caliphate administers it.",
+      "media": [
+        "Valley of Memory"
+      ],
+      "refs": [
+        "Basim Ibn Ishaq",
+        "Abbasid Caliphate"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Abbasid Caliphate",
+      "kind": "located-in",
+      "label": "administering power",
+      "note": "The caliphate controlled the city in the 9th century."
+    },
+    {
+      "to": "Basim Ibn Ishaq",
+      "kind": "occurred-at",
+      "label": "Basim Ibn Ishaq",
+      "note": "He visited the city."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Valley of Memory",
+      "role": "main-setting",
+      "note": "Basim visits the city in a new story chapter."
+    },
+    {
+      "media": "Assassin's Creed: Mirage",
+      "role": "mentioned",
+      "note": "Added to the game through the free expansion."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Al-Ula (Assassin's Creed Wiki)",
+      "url": "https://assassinscreed.fandom.com/wiki/Al-Ula",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed on Twitter, announcement of the 9th century AlUla chapter",
+      "url": "https://twitter.com/assassinscreed/status/1959169826619875735",
+      "site": "other"
+    }
+  ]
+}

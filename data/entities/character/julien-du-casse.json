@@ -1,0 +1,300 @@
+{
+  "id": "julien-du-casse",
+  "type": "character",
+  "wiki_title": "Julien du Casse",
+  "name": "Julien du Casse",
+  "aliases": [],
+  "tagline": "French arms dealer and Templar of the West Indies",
+  "summary": "Julien du Casse was born in Montpellier in 1682, deserted the French Navy and spent a decade as a mercenary in the West Indies. In 1715 he joined the Templars under Laureano de Torres y Ayala and became their main supplier of weapons and ammunition, working from a hideout on Great Inagua. He appears in *Assassin's Creed IV: Black Flag*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1682,
+    "end": 1715,
+    "label": "The West Indies, early 18th century"
+  },
+  "facts": {
+    "born": {
+      "year": 1682,
+      "label": "1682",
+      "place": "Montpellier"
+    },
+    "died": {
+      "year": 1715,
+      "month": 9,
+      "label": "September 1715",
+      "place": "Great Inagua",
+      "cause": "assassinated",
+      "killer": "Edward Kenway"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "French",
+    "occupations": [
+      "arms dealer",
+      "mercenary",
+      "privateer",
+      "sea captain",
+      "gunner"
+    ],
+    "affiliations": [
+      {
+        "group": "French Navy",
+        "to": 1704
+      },
+      {
+        "group": "West Indies Rite of the Templar Order",
+        "from": 1715,
+        "to": 1715
+      },
+      {
+        "group": "Templars",
+        "from": 1715,
+        "to": 1715
+      }
+    ],
+    "voice": "Alex Ivanovici",
+    "first_appearance": "Assassin's Creed IV: Black Flag"
+  },
+  "sections": [
+    {
+      "heading": "From French gunner to Caribbean mercenary",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "Julien du Casse was born in [[Montpellier]] in 1682. Following his uncle [[Jean-Baptiste du Casse]], he went to sea young and fought for King [[Philip V of Spain]] in the [[War of the Spanish Succession]], becoming a skilled gunner. He grew disgusted with the French and Spanish crowns, which rewarded birth and reputation over skill, yet kept serving.\n\nIn 1704 he deserted the [[French Navy]] during the Battle of Vélez-Málaga and sailed for the New World to seek his fortune. He first found work in [[Africa]] as a slave trader, but he lacked the cruelty for it and left for the West Indies after a year. For the next ten years he hired out as a mercenary to any paying employer. That brought him into contact with [[Laureano de Torres y Ayala]], governor of [[Cuba]], who became his friend and confidant."
+    },
+    {
+      "heading": "Induction in Havana",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Torres brought the Templars of the [[West Indies Rite of the Templar Order|West Indies Rite]] together in July 1715 to induct du Casse, [[Woodes Rogers]] and [[Duncan Walpole]]. Du Casse and Rogers waited at the governor's residence in [[Havana]] for a man they took for Walpole, who arrived a week late. ||He was [[Edward Kenway]], a pirate who had taken Walpole's identity to claim a reward.|| The three held a shooting contest while they waited. Noticing that \"Duncan\" had no [[Hidden Blade|wristblades]], du Casse gave him a pair he had collected from dead Assassins. He and Rogers then asked for a demonstration of assassination techniques, which Edward's freerunning let him copy. Torres inspected Edward's blood vial and inducted all three.\n\nTorres explained that he meant to find the [[Observatory (Isu)|Observatory]] with the help of a Sage, [[Bartholomew Roberts|John Roberts]]. Du Casse doubted it, since no Sage had been found in over four decades. The next day the Templars met the captive Roberts at the [[Castillo de San Salvador de la Punta]], learned that a Sage's blood was needed to enter the Observatory, and fought off an Assassin attack on the way to Torres' mansion. Roberts escaped that night. ||At the prison the Templars found Edward, saw through him and sent him as a prisoner with the [[Spanish Treasure Fleet]].||"
+    },
+    {
+      "heading": "Captain of El Arca del Maestro",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ],
+      "body": "Du Casse earned Torres' trust and was charged with keeping weapons, ammunition and gold flowing to the Grand Master. Torres gave him command of the galleon [[El Arca del Maestro]], which he often docked in the cove of [[Great Inagua]], where he kept a hideout.\n\n||@Assassin's Creed IV: Black Flag: Edward escaped the fleet and wanted the ship for the defense of the pirate republic at [[Nassau]]. He also wanted to stop word of his survival reaching the Templars. He slipped past the guards on Great Inagua and, while du Casse prepared another voyage, struck him from the rigging of the ship. As du Casse lay dying he called Edward a parasite with small ambitions, refused to say what the key he carried was for, and cursed him. Edward took the [[Templar keys|key]] and the hideout, and collected the other four keys to unlock a set of armor.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1682,
+      "label": "1682",
+      "text": "Born in Montpellier, France.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Montpellier"
+    },
+    {
+      "year": 1704,
+      "label": "1704",
+      "text": "Deserted the French Navy during the Battle of Vélez-Málaga and went to the New World, first working in Africa as a slave trader.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ],
+      "refs": [
+        "French Navy",
+        "Africa"
+      ]
+    },
+    {
+      "year": 1705,
+      "label": "c. 1705",
+      "circa": true,
+      "text": "After a year in Africa he left for the West Indies and spent the next ten years as a mercenary.",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Initiates"
+      ]
+    },
+    {
+      "year": 1715,
+      "month": 7,
+      "label": "July 1715",
+      "text": "Inducted into the Templar Order at Havana with Woodes Rogers and ||Edward Kenway, posing as Duncan Walpole||.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Havana",
+      "refs": [
+        "Laureano de Torres y Ayala",
+        "Woodes Rogers",
+        "Duncan Walpole"
+      ]
+    },
+    {
+      "year": 1715,
+      "label": "Summer 1715",
+      "text": "Helped hold the captive Sage Roberts, lost him when he escaped, and took the impostor Edward Kenway prisoner.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Havana",
+      "refs": [
+        "Bartholomew Roberts",
+        "Edward Kenway"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1715,
+      "month": 9,
+      "label": "September 1715",
+      "text": "Killed by Edward Kenway on Great Inagua.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Great Inagua",
+      "refs": [
+        "Edward Kenway"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Templars",
+      "kind": "member-of"
+    },
+    {
+      "to": "West Indies Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "Laureano de Torres y Ayala",
+      "kind": "friend-of",
+      "label": "Grand Master and friend",
+      "note": "He met Torres as a mercenary and later served him as hitman and supplier."
+    },
+    {
+      "to": "Laureano de Torres y Ayala",
+      "kind": "served",
+      "label": "Grand Master"
+    },
+    {
+      "to": "Jean-Baptiste du Casse",
+      "kind": "relative-of",
+      "label": "uncle"
+    },
+    {
+      "to": "Woodes Rogers",
+      "kind": "ally-of",
+      "label": "fellow inductee"
+    },
+    {
+      "to": "Bartholomew Roberts",
+      "kind": "enemy-of",
+      "label": "captive Sage",
+      "note": "He helped hold Roberts, who escaped."
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "enemy-of",
+      "label": "impostor",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Edward Kenway",
+      "kind": "killed-by",
+      "label": "assassin",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "Philip V of Spain",
+      "kind": "served",
+      "label": "king he fought for"
+    },
+    {
+      "to": "French Navy",
+      "kind": "member-of",
+      "label": "deserted in 1704",
+      "until": 1704
+    },
+    {
+      "to": "Montpellier",
+      "kind": "born-in"
+    },
+    {
+      "to": "Great Inagua",
+      "kind": "based-in",
+      "label": "island hideout"
+    },
+    {
+      "to": "Great Inagua",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed IV: Black Flag"
+    },
+    {
+      "to": "War of the Spanish Succession",
+      "kind": "participated-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "supporting",
+      "note": "First appearance; voiced by Alex Ivanovici."
+    },
+    {
+      "media": "Assassin's Creed: Black Flag",
+      "role": "supporting"
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned",
+      "note": "Has a database entry, \"A Collector of Hidden Blades\"."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Black Flag Resynced",
+      "role": "supporting"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Julien is a French form of Julian, from the Greek ioulos, \"downy-bearded\". Casse means \"broken\" or \"imperfect\" in French."
+    },
+    {
+      "kind": "history",
+      "text": "Julien is fictional but his uncle Jean-Baptiste du Casse was a real privateer. Much of Julien's background, a French privateer in the War of the Spanish Succession, looks modeled on Jean's."
+    },
+    {
+      "kind": "continuity",
+      "text": "In the novelization of *Black Flag* ||du Casse curses Edward in English as he dies||. In the game he does so in French."
+    },
+    {
+      "kind": "continuity",
+      "text": "He is one of the few Templars known to have owned a Hidden Blade, along with Haytham Kenway, Shay Cormac and Francis Cotton."
+    },
+    {
+      "kind": "continuity",
+      "text": "In the game he never takes back the Hidden Blades he gave Edward ||after Edward's identity is discovered||. In the novel he takes them from Edward after his capture and throws them to the ground."
+    },
+    {
+      "kind": "continuity",
+      "text": "His database entry says he was appointed captain of *El Arca del Maestro* in July 1717, ||nearly two years after his death in September 1715||.",
+      "certainty": "disputed"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Julien du Casse",
+      "url": "https://assassinscreed.fandom.com/wiki/Julien_du_Casse",
+      "site": "acwiki"
+    }
+  ]
+}

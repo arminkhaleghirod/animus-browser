@@ -1,0 +1,99 @@
+{
+  "id": "agate-s-hut",
+  "type": "location",
+  "wiki_title": "Agaté's Hut",
+  "name": "Agaté's Hut",
+  "aliases": [],
+  "tagline": "Treehouse hideout of the Assassin Mentor Agaté in the Louisiana Bayou",
+  "summary": "Agaté's hut was a large treehouse and the ground around it, built in a hollow of the Louisiana Bayou around 1766. The Assassin Mentor Agaté used it as his home and hideout.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1766,
+    "end": 1777,
+    "label": "Colonial Louisiana, 1766 to 1777"
+  },
+  "facts": {
+    "kind": "hideout",
+    "parent": "Louisiana Bayou",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "A treehouse in the bayou",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "The hut stood in a natural hollow of the [[Louisiana Bayou]]. The Assassin [[Mentor]] [[Agaté]] had it built around 1766, after Templar activity in the region increased, and lived and hid there. Natural and man-made barricades made it hard to reach, though it was easy to see from a distance, and it was the only structure in the bayou clearly visible from [[New Orleans]].\n\nAt the foot of the tree were training dummies, a campfire and a tiny cabin in the trunk that doubled as a [[Dressing chambers|dressing chamber]]. A broad wooden platform on the first floor carried a small dwelling and an animal cage. The second floor, reached by climbing, had a ritual altar and a ladder to the overhanging roof. Above that, only skilled [[Freerunning|freerunners]] could make their way up the branches to the top."
+    },
+    {
+      "heading": "Aveline and Agaté, 1777",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "In 1777 Agaté met his disciple [[Aveline de Grandpré]] outside the hut. ||She told him that her stepmother, [[Madeleine de L'Isle]], was the leading Templar of the region, and he attacked her, using hallucinatory poisons. Aveline chased him to the top of the treehouse, where he jumped from the platform out of shame and died. The hut was presumably abandoned afterwards.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1766,
+      "circa": true,
+      "label": "c. 1766",
+      "text": "Agaté has the treehouse built in the Louisiana Bayou, after Templar activity in the region increased.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Louisiana Bayou"
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Agaté meets Aveline de Grandpré outside the hut. ||Their meeting ends in a fight, and Agaté dies by jumping from the top of the treehouse.||",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Louisiana Bayou",
+      "refs": [
+        "Agaté",
+        "Aveline de Grandpré"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Louisiana Bayou",
+      "kind": "located-in",
+      "label": "region"
+    },
+    {
+      "to": "Agaté",
+      "kind": "owned-by",
+      "label": "builder and resident",
+      "note": "He had it built around 1766 and used it as his residence and hideout."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "setting",
+      "note": "Agaté meets Aveline outside the hut, and the meeting ends in a chase to the top of the treehouse."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In the HD remake, the path to the top of the treehouse has a slightly different structure, with an extra platform and handholds carved into the bark just below the summit.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Agaté's Hut",
+      "url": "https://assassinscreed.fandom.com/wiki/Agaté's_Hut",
+      "site": "acwiki"
+    }
+  ]
+}

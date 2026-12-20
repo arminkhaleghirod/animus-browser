@@ -1,0 +1,262 @@
+{
+  "id": "seven-years-war",
+  "type": "event",
+  "wiki_title": "Seven Years' War",
+  "name": "Seven Years' War",
+  "aliases": [
+    "French and Indian War"
+  ],
+  "tagline": "The global war between Britain and France from 1754 or 1756 to 1763",
+  "summary": "The Seven Years' War was fought between the colonial empires of Britain and France, with other European powers on each side, and reached across Europe, North America, Africa and Asia. In North America it is called the French and Indian War. It forms the backdrop of the Colonial Assassins' and Templars' struggle in *Assassin's Creed III* and *Assassin's Creed: Rogue*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1754,
+    "end": 1763,
+    "label": "French and Indian War and Seven Years' War"
+  },
+  "facts": {
+    "start": {
+      "year": 1754,
+      "label": "1754 (French and Indian War), 1756 (Seven Years' War)"
+    },
+    "end": {
+      "year": 1763,
+      "label": "1763"
+    },
+    "place": "Europe",
+    "outcome": "Britain won in North America, and the Treaty of Paris of 1763 gave Britain and its allies holdings across the Americas.",
+    "part_of": "Assassin-Templar War"
+  },
+  "sections": [
+    {
+      "heading": "A war on several continents",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "The war was a struggle for global dominance between [[United Kingdom|Great Britain]] and [[Kingdom of France|France]]. It began in 1754 over shifting borders and alliances in Europe and the scramble for land beyond Britain's [[United States|Thirteen Colonies]], and became international in 1756. It ended in 1763, and the name comes from those years, though the fighting lasted nine. [[Portugal]], [[Spain]], [[Russia]], [[Prussia]], [[Austria]], the [[Holy Roman Empire]] and the [[Iroquois]] joined one side or the other.\n\nSieges and battles took place in [[Canada]], the [[Caribbean|West Indies]], along the Atlantic coast and as far east as the Russian city of [[Moscow]], and the war also reached [[Africa]], [[Asia]] and [[South America]]. Some call it the first world war. The North American theatre is the French and Indian War, named for the main opponents the British colonists faced."
+    },
+    {
+      "heading": "The French and Indian War and the Assassin-Templar War",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The fighting in North America followed the frontier that divided New France from the British colonies between [[Virginia (state)|Virginia]] and Nova Scotia. The Templars of the new Colonial Rite fought for the British. On the other side, the Colonial Assassins allied with the French and their native partners and helped them at the [[Siege of Fort William Henry]].\n\nEarly in the war the British general [[Edward Braddock]], a former Templar, planned an [[Braddock Expedition|expedition]] against the French-held [[Fort Duquesne]]. French regulars, their native allies and Templars ambushed it. ||@Assassin's Creed III: The Templars were led by [[Haytham Kenway]], who wanted to stop the atrocities Braddock's troops committed against the natives.||\n\nThe [[River Valley]] saw heavy fighting, with both sides building forts and camps. ||@Assassin's Creed: Rogue: [[Shay Cormac]], an Assassin who had become a Templar, took several French forts and settlements and helped the British turn the tide.|| His ship *[[Morrigan]]* won a number of British victories at sea, among them the [[Siege of Louisbourg]], where he commanded the [[Man O' War]] [[HMS Pembroke|HMS *Pembroke*]].\n\n[[George Washington]], the future president, took part, as did the Templars [[John Pitcairn]] and [[Charles Lee]]. The French Assassin [[Pierre Bellec]] served in the French colonial militia. ||@Assassin's Creed: Rogue: By the end the Templars had nearly wiped out the Colonial Assassins in the [[Great Purge (1757-1763)|Great Purge]].||"
+    },
+    {
+      "heading": "The peace and its price",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "By 1760 France was losing in North America and sold the western half of New France, including [[Louisiana]], to the [[Spanish Empire]]. Spain began to govern it formally only some years after the war. Britain took French Canada, most of the French Caribbean islands and the western part of Spanish [[Florida]], though these territories stayed separate from the Thirteen Colonies. Of its North American empire France kept only [[Haiti]], Guadeloupe and [[Martinique]].\n\nThe Treaty of Paris of 1763 gave Britain and its allies holdings across the Americas. The colonists expanded into native territory and displaced its peoples, some of whom were forced as far west as Spanish Louisiana. Britain's war costs, and its attempts to recover them from the colonies, bred resentment that led to the [[American Revolutionary War]] in 1775."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1754,
+      "label": "1754",
+      "text": "The French and Indian War, the North American theatre, begins.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 1755,
+      "label": "1755",
+      "text": "General Edward Braddock leads his expedition against Fort Duquesne and is ambushed.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Fort Duquesne",
+      "refs": [
+        "Edward Braddock",
+        "Braddock Expedition",
+        "Fort Duquesne"
+      ]
+    },
+    {
+      "year": 1756,
+      "label": "1756",
+      "text": "The war becomes international.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 1757,
+      "label": "1757 to 1762",
+      "text": "Sweden fights on the French side.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "year": 1760,
+      "label": "By 1760",
+      "text": "France, losing in North America, sells the west side of New France, including Louisiana, to Spain.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Louisiana",
+      "refs": [
+        "Louisiana"
+      ]
+    },
+    {
+      "year": 1762,
+      "label": "1762",
+      "text": "Portugal joins the British side and Spain joins the French side, while Russia leaves the war.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Portugal",
+        "Spain",
+        "Russia"
+      ]
+    },
+    {
+      "year": 1763,
+      "label": "1763",
+      "text": "The Treaty of Paris ends the war with a British victory in North America.",
+      "media": [
+        "Assassin's Creed III"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin-Templar War",
+      "kind": "part-of",
+      "label": "larger conflict",
+      "note": "The Assassin-Templar War intensified sharply by the war's end."
+    },
+    {
+      "to": "1751 Port-au-Prince earthquake",
+      "kind": "successor-of",
+      "label": "previous event",
+      "note": "The wiki timeline places the war after it."
+    },
+    {
+      "to": "American Revolutionary War",
+      "kind": "predecessor-of",
+      "label": "later war",
+      "note": "Britain's war debts led Parliament to tax the colonies."
+    },
+    {
+      "to": "Europe",
+      "kind": "occurred-at",
+      "label": "theatre"
+    },
+    {
+      "to": "North America",
+      "kind": "occurred-at",
+      "label": "theatre"
+    },
+    {
+      "to": "South America",
+      "kind": "occurred-at",
+      "label": "theatre"
+    },
+    {
+      "to": "Africa",
+      "kind": "occurred-at",
+      "label": "theatre"
+    },
+    {
+      "to": "Asia",
+      "kind": "occurred-at",
+      "label": "theatre"
+    },
+    {
+      "to": "George II of Great Britain",
+      "kind": "commanded-by",
+      "label": "British king until 1760"
+    },
+    {
+      "to": "George III of the United Kingdom",
+      "kind": "commanded-by",
+      "label": "British king from 1760"
+    },
+    {
+      "to": "Louis XV of France",
+      "kind": "commanded-by",
+      "label": "French king"
+    },
+    {
+      "to": "Peter III of Russia",
+      "kind": "commanded-by",
+      "label": "Russian emperor from 1762"
+    },
+    {
+      "to": "Edward Braddock",
+      "kind": "commanded-by",
+      "label": "British general",
+      "note": "He led the failed expedition against Fort Duquesne."
+    },
+    {
+      "to": "American Rite of the Templar Order",
+      "kind": "part-of",
+      "label": "Templar side in the colonies"
+    },
+    {
+      "to": "American Brotherhood of Assassins",
+      "kind": "part-of",
+      "label": "Assassin side in the colonies"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "major",
+      "note": "The war is the backdrop to Haytham's arrival and the Braddock Expedition."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "major",
+      "note": "Shay Cormac's campaign takes place during the war."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "minor",
+      "note": "The French defeat leads to Spanish rule over New Orleans."
+    },
+    {
+      "media": "Assassin's Creed: Memories",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "mentioned",
+      "note": "Pierre Bellec served in the French colonial militia."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Seven Years' War",
+      "url": "https://assassinscreed.fandom.com/wiki/Seven_Years'_War",
+      "site": "acwiki"
+    },
+    {
+      "title": "Great Purge (1757-1763)",
+      "url": "https://assassinscreed.fandom.com/wiki/Great_Purge_(1757-1763)",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "assignment": "stage-c",
+  "batch": 65,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "perrault",
+      "title": "Perrault",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/pe/perrault.wiki",
+      "source_chars": 1653,
+      "wikipedia": null,
+      "output": "data/entities/character/perrault.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "supporting",
+          "note": "Templar messenger whose urgent letter Arno fails to deliver."
+        }
+      ]
+    },
+    {
+      "id": "kurush",
+      "title": "Kurush",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ku/kurush.wiki",
+      "source_chars": 1587,
+      "wikipedia": null,
+      "output": "data/entities/character/kurush.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Persian commander slain by Leonidas at Thermopylae"
+        }
+      ]
+    }
+  ]
+}

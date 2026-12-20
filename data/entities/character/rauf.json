@@ -1,0 +1,158 @@
+{
+  "id": "rauf",
+  "type": "character",
+  "wiki_title": "Rauf",
+  "name": "Rauf",
+  "aliases": [],
+  "tagline": "Masyaf combat instructor who trained recruits and befriended Altaïr",
+  "summary": "Rauf was a member of the Levantine Brotherhood of Assassins who taught swordsmanship to new recruits at Masyaf. He greeted Altaïr on his return from Solomon's Temple in 1191 and stood beside him during the Templar attack on the fortress. He appears in *Assassin's Creed* and *Assassin's Creed: The Secret Crusade*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1191,
+    "end": 1226,
+    "label": "Masyaf under Al Mualim and Altaïr"
+  },
+  "facts": {
+    "died": {
+      "year": 1226,
+      "circa": true,
+      "label": "c. 1226",
+      "place": "Masyaf",
+      "cause": "murdered"
+    },
+    "gender": "male",
+    "species": "human",
+    "occupations": [
+      "Assassin",
+      "combat instructor"
+    ],
+    "affiliations": [
+      {
+        "group": "Levantine Brotherhood of Assassins",
+        "role": "combat instructor"
+      }
+    ],
+    "historical": false,
+    "voice": "Jake Eberle",
+    "first_appearance": "Assassin's Creed"
+  },
+  "sections": [
+    {
+      "heading": "Instructor at Masyaf",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "Rauf taught swordsmanship to the recruits of the [[Levantine Brotherhood of Assassins|Levantine Brotherhood]] at [[Masyaf]]. In 1191 he was the first to welcome the [[Master Assassin]] [[Altaïr Ibn-La'Ahad]] home after the failed mission at [[Solomon's Temple]], cheerful and unaware that Altaïr had made an error there.\n\nThe [[Templars|Templar Order]] attacked Masyaf soon afterward, and Rauf met Altaïr again at the fortress gates. Civilians were still trapped in the village, so Altaïr was to draw the enemy off while Rauf and others brought them inside. When that was done, Rauf told him that [[Al Mualim]] had a plan to rout the Templars. He, Altaïr and a third Assassin made a [[Leap of Faith]] together to show they did not fear death. Altaïr and Rauf landed in bales of hay; the third man broke his leg, and Rauf stayed to tend him while Altaïr went on to carry out the last step.\n\nAfter the siege Rauf went back to the courtyard to instruct students and sometimes asked Altaïr to show them what he knew. *Assassin's Creed: The Secret Crusade* says he respected Altaïr greatly. ||@Assassin's Creed: When Al Mualim betrayed the Order||, Rauf was among the Assassins who stayed loyal to Altaïr, and the two became close friends."
+    },
+    {
+      "heading": "The years of Altaïr's absence",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "body": "Sometime between 1217 and 1227, [[Altaïr Ibn-La'Ahad|Altaïr]], [[Maria Thorpe]] and their eldest son [[Darim Ibn-La'Ahad]] traveled to [[Mongolia]] to kill [[Genghis Khan]]. ||Rauf was murdered in their absence by [[Swami]], the right-hand man of [[Abbas Sofian]], as part of Abbas's coup against the Order. When Altaïr came back, Swami told him that Rauf had died of a fever.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Greets Altaïr on his return to Masyaf after the failed mission at Solomon's Temple.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Altaïr Ibn-La'Ahad",
+        "Solomon's Temple"
+      ]
+    },
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Brings trapped villagers into the fortress while Altaïr distracts the attacking Templars, then makes the Leap of Faith with him and a third Assassin.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Defense of Masyaf",
+        "Leap of Faith"
+      ]
+    },
+    {
+      "year": 1226,
+      "circa": true,
+      "label": "c. 1226",
+      "text": "Murdered by Swami during Abbas Sofian's coup. Swami later says he died of a fever.",
+      "media": [
+        "Assassin's Creed: The Secret Crusade"
+      ],
+      "place": "Masyaf",
+      "refs": [
+        "Swami",
+        "Abbas Sofian",
+        "Decline of the Levantine Assassins"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "member-of",
+      "label": "combat instructor"
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "friend-of",
+      "label": "close friend",
+      "note": "He stayed loyal to Altaïr and became a close friend."
+    },
+    {
+      "to": "Masyaf",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Defense of Masyaf",
+      "kind": "participated-in",
+      "note": "He evacuated the villagers into the fortress."
+    },
+    {
+      "to": "Swami",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: The Secret Crusade"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "Greets Altaïr after Solomon's Temple and helps defend Masyaf."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "minor"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Rauf is an Arabic name meaning compassionate, sympathetic or kind. Ar-Ra'uf is one of the 99 names of Allah."
+    },
+    {
+      "kind": "development",
+      "text": "Although he carries a Hidden Blade, Rauf's model in *Assassin's Creed* keeps its left ring finger, an error shared by most Assassins in the game other than Altaïr."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rauf",
+      "url": "https://assassinscreed.fandom.com/wiki/Rauf",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 30,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "sekiryu-dual-pack",
+      "title": "Sekiryu Dual Pack",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/se/sekiryu-dual-pack.wiki",
+      "source_chars": 584,
+      "wikipedia": null,
+      "output": "data/entities/media/sekiryu-dual-pack.json",
+      "appears_in": []
+    }
+  ]
+}

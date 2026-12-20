@@ -1,0 +1,82 @@
+{
+  "game": "assassin-s-creed-syndicate",
+  "title": "Assassin's Creed: Syndicate",
+  "batch": 2,
+  "of": 15,
+  "group": "chain 1 of 10",
+  "output": "research/digests/assassin-s-creed-syndicate/02.md",
+  "pages": [
+    {
+      "title": "End of the Line",
+      "slug": "end-of-the-line",
+      "path": "research/cache/acwiki/text/en/end-of-the-line.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob FryeCrawford Starrick",
+      "length": 9440
+    },
+    {
+      "title": "A Case of Identity",
+      "slug": "a-case-of-identity",
+      "path": "research/cache/acwiki/text/a-/a-case-of-identity.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 5588
+    },
+    {
+      "title": "One Good Deed",
+      "slug": "one-good-deed",
+      "path": "research/cache/acwiki/text/on/one-good-deed.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Evie Frye",
+      "length": 3890
+    },
+    {
+      "title": "A Spot of Tea",
+      "slug": "a-spot-of-tea",
+      "path": "research/cache/acwiki/text/a-/a-spot-of-tea.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 4668
+    },
+    {
+      "title": "A Thorne in the Side",
+      "slug": "a-thorne-in-the-side",
+      "path": "research/cache/acwiki/text/a-/a-thorne-in-the-side.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Evie FryeCrawford Starrick",
+      "length": 10219
+    },
+    {
+      "title": "A Bad Penny",
+      "slug": "a-bad-penny",
+      "path": "research/cache/acwiki/text/a-/a-bad-penny.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob FryeCrawford Starrick",
+      "length": 9751
+    },
+    {
+      "title": "Playing Politics",
+      "slug": "playing-politics",
+      "path": "research/cache/acwiki/text/pl/playing-politics.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 6262
+    },
+    {
+      "title": "The Bodyguard",
+      "slug": "the-bodyguard",
+      "path": "research/cache/acwiki/text/th/the-bodyguard.wiki",
+      "date": "1868",
+      "location": "London, United Kingdom",
+      "source": "Jacob Frye",
+      "length": 4905
+    }
+  ]
+}

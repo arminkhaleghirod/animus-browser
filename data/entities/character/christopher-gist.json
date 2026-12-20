@@ -1,0 +1,372 @@
+{
+  "id": "christopher-gist",
+  "type": "character",
+  "wiki_title": "Christopher Gist",
+  "name": "Christopher Gist",
+  "aliases": [],
+  "tagline": "Colonial frontiersman and Templar, first mate of the Morrigan in the Seven Years' War",
+  "summary": "Christopher Gist was a surveyor and frontiersman born in Baltimore in 1706, and a member of the British and Colonial Rites of the Templar Order. During the Seven Years' War he was first mate of Shay Cormac's sloop-of-war, the Morrigan. He is a real historical figure, voiced by Richard M. Dumont in *Assassin's Creed: Rogue*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1706,
+    "end": 1760,
+    "label": "Colonial America"
+  },
+  "facts": {
+    "born": {
+      "year": 1706,
+      "label": "1706",
+      "place": "Baltimore"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "American",
+    "occupations": [
+      "explorer",
+      "surveyor",
+      "frontiersman",
+      "first mate of the Morrigan"
+    ],
+    "affiliations": [
+      {
+        "group": "Templars",
+        "role": "associate from about 1746, inducted 1751"
+      },
+      {
+        "group": "British Rite of the Templar Order"
+      },
+      {
+        "group": "American Rite of the Templar Order"
+      },
+      {
+        "group": "British Army"
+      },
+      {
+        "group": "Morrigan",
+        "role": "first mate",
+        "from": 1756,
+        "to": 1760
+      }
+    ],
+    "historical": true,
+    "voice": "Richard M. Dumont",
+    "first_appearance": "Assassin's Creed: Rogue"
+  },
+  "sections": [
+    {
+      "heading": "Frontiersman and Templar",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "Gist was born in [[Baltimore]] in 1706. He trained as a surveyor and became a frontiersman, settling in [[North Carolina]] as a neighbor of [[Daniel Boone]]. In [[Albany]] he caught the young thief [[Jack Weeks]] picking his pocket and hired him as an errand boy.\n\nAround 1746 he became an associate of the Templars in the colonies, led by [[Lawrence Washington]], who wrote to him that year about a front company that could double as a communications network. By 1750 Gist and the Templar [[James Wardrop]] were acquiring land for the Order and evicting native tribes. In 1751 Colonel [[George Monro]] inducted Gist and Weeks.\n\nIn 1753 Gist went with [[George Washington]] to tell the French forces to withdraw, the message that began the French and Indian War. Both men took part in the [[Braddock Expedition]] in July 1755."
+    },
+    {
+      "heading": "First mate of the Morrigan",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "||In early 1756 Monro's men found [[Shay Cormac]] unconscious in the [[Atlantic Ocean]]. Gist and the other Templars saw that he was an Assassin who had turned from his Brotherhood, and kept their allegiance from him.|| Months later Gist tried to take the gangs' base at [[Fort Arsenal]] in [[New York City]], was captured and set to be hanged, and was freed by Shay, whom Monro had sent.\n\nShay cleared the harbor where the gangs held his old ship, the [[Morrigan]], while Gist found a crew and asked for the post of first mate. Shay accepted. At a French fort near Albany Gist found a treasury and a map of French trade routes, and proposed building a fleet to serve the [[Royal Navy]] and fill their pockets.\n\nIn August 1757 Gist told Shay that the Templars had long known his past. They sailed to [[Fort William Henry]] to help Monro against the [[Abenaki]]. ||At Albany Shay killed the Assassin [[Kesegowaase]], but the Assassin [[Liam O'Brien]] killed Monro.|| The Templars then inducted Shay, and Gist attended at Fort Arsenal."
+    },
+    {
+      "heading": "The war on the Assassins",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III"
+      ],
+      "body": "In June 1758 Gist, Shay and the Colonial Grand Master [[Haytham Kenway]] fought at the [[Siege of Louisbourg]] aboard [[James Cook]]'s [[HMS Pembroke]] against the *Experto Crede*, captained by the Assassin [[Adéwalé]]. ||@Assassin's Creed: Rogue: The Templars later killed Adéwalé at [[Vieille Carrière]], and Gist told a remorseful Shay that Lawrence Washington, Samuel Smith and Wardrop, whom Shay had killed as an Assassin, were good men too.||\n\nIn early 1760 Gist and Shay sailed to [[Anticosti Island]] to steal the maps of the Assassin [[Louis-Joseph Gaultier, Chevalier de la Vérendrye]]. The maps let Cook find de la Vérendrye's fleet. ||@Assassin's Creed: Rogue: The *Morrigan* sank it.|| Gist stayed aboard while Shay and Haytham went ashore at the [[Arctic Temple]].\n\nShay then left for [[Europe]]. ||@Assassin's Creed: Rogue: Haytham put Gist in charge of the purge of the Colonial Brotherhood.|| ||@Assassin's Creed III: Gist succeeded, and for nearly a decade the colonies had no Assassin presence.||"
+    },
+    {
+      "heading": "Character",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "Gist was friendly and eloquent, with a joke for his fellow Templars, but he believed in the Templar cause. He was loyal to Shay after Shay saved him, and became his confidant."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1706,
+      "label": "1706",
+      "text": "Born in Baltimore.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Baltimore"
+    },
+    {
+      "year": 1746,
+      "circa": true,
+      "label": "c. 1746",
+      "text": "Becomes an associate of the Colonial Templars under Lawrence Washington, who writes to him about a front company and about winning over William Johnson.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Lawrence Washington",
+        "William Johnson"
+      ]
+    },
+    {
+      "year": 1750,
+      "label": "By 1750",
+      "text": "Works with James Wardrop to acquire North American land for the Templars, evicting native tribes.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "James Wardrop"
+      ]
+    },
+    {
+      "year": 1751,
+      "label": "1751",
+      "text": "Inducted into the Templar Order with Jack Weeks by Colonel George Monro.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "George Monro",
+        "Jack Weeks"
+      ]
+    },
+    {
+      "year": 1753,
+      "label": "1753",
+      "text": "Accompanies George Washington to deliver the message to the French that began the French and Indian War.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "George Washington"
+      ]
+    },
+    {
+      "year": 1755,
+      "month": 7,
+      "label": "July 1755",
+      "text": "Takes part with Washington in the Braddock Expedition.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Braddock Expedition"
+      ]
+    },
+    {
+      "year": 1756,
+      "label": "1756",
+      "text": "Captured at Fort Arsenal and rescued by Shay Cormac, then becomes first mate of the Morrigan.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "New York City",
+      "refs": [
+        "Shay Cormac",
+        "Morrigan",
+        "Fort Arsenal"
+      ]
+    },
+    {
+      "year": 1757,
+      "month": 8,
+      "label": "August 1757",
+      "text": "Tells Shay the Templars have long known his past, and sails with him to Fort William Henry.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Fort William Henry",
+      "refs": [
+        "Fort William Henry"
+      ]
+    },
+    {
+      "year": 1758,
+      "month": 6,
+      "label": "June 1758",
+      "text": "Fights at the Siege of Louisbourg aboard the HMS Pembroke.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Louisbourg",
+      "refs": [
+        "Siege of Louisbourg",
+        "HMS Pembroke"
+      ]
+    },
+    {
+      "year": 1760,
+      "label": "Early 1760",
+      "text": "Sails with Shay to Anticosti Island for de la Vérendrye's maps, then to the Arctic Temple.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Anticosti Island",
+      "refs": [
+        "Louis-Joseph Gaultier, Chevalier de la Vérendrye",
+        "Arctic Temple"
+      ]
+    },
+    {
+      "year": 1760,
+      "label": "1760",
+      "text": "Put in charge of the purge of the Colonial Brotherhood by Haytham Kenway.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Haytham Kenway",
+        "Great Purge (1757-1763)"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Shay Cormac",
+      "kind": "served",
+      "label": "captain",
+      "note": "First mate of the Morrigan under Shay."
+    },
+    {
+      "to": "Shay Cormac",
+      "kind": "friend-of",
+      "label": "confidant",
+      "note": "Shay confided his remorse over killing former comrades to Gist."
+    },
+    {
+      "to": "George Monro",
+      "kind": "served",
+      "label": "Colonel and sponsor",
+      "note": "Monro inducted Gist into the Order in 1751."
+    },
+    {
+      "to": "Haytham Kenway",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "note": "Haytham put him in charge of the purge of the Colonial Brotherhood."
+    },
+    {
+      "to": "Jack Weeks",
+      "kind": "mentor-of",
+      "label": "protege",
+      "note": "Hired him as an errand boy and taught him trade and impersonation."
+    },
+    {
+      "to": "Lawrence Washington",
+      "kind": "ally-of",
+      "label": "Templar leader",
+      "note": "Lawrence Washington led the colonial Templars when Gist became an associate."
+    },
+    {
+      "to": "James Wardrop",
+      "kind": "ally-of",
+      "label": "fellow Templar",
+      "note": "They acquired land for the Order together by 1750."
+    },
+    {
+      "to": "Samuel Smith",
+      "kind": "friend-of",
+      "label": "drinking companion"
+    },
+    {
+      "to": "William Johnson",
+      "kind": "ally-of",
+      "label": "fellow Templar"
+    },
+    {
+      "to": "George Washington",
+      "kind": "ally-of",
+      "label": "companion in the Ohio mission",
+      "note": "Delivered the message to the French in 1753 and fought at his side."
+    },
+    {
+      "to": "James Cook",
+      "kind": "ally-of",
+      "label": "naval ally",
+      "note": "Cook's HMS Pembroke carried Gist at Louisbourg."
+    },
+    {
+      "to": "Adéwalé",
+      "kind": "enemy-of",
+      "label": "opposing captain"
+    },
+    {
+      "to": "Louis-Joseph Gaultier, Chevalier de la Vérendrye",
+      "kind": "enemy-of",
+      "label": "hunted Assassin"
+    },
+    {
+      "to": "Templars",
+      "kind": "member-of"
+    },
+    {
+      "to": "British Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "American Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "Morrigan",
+      "kind": "member-of",
+      "label": "crew",
+      "note": "First mate from 1756."
+    },
+    {
+      "to": "Baltimore",
+      "kind": "born-in"
+    },
+    {
+      "to": "North Carolina",
+      "kind": "lived-in",
+      "note": "Settled there before the Seven Years' War, as Daniel Boone's neighbor."
+    },
+    {
+      "to": "Braddock Expedition",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Siege of Louisbourg",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Great Purge (1757-1763)",
+      "kind": "participated-in",
+      "label": "led the purge",
+      "note": "Placed in charge of it by Haytham Kenway.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting",
+      "note": "First mate of the Morrigan; voiced by Richard M. Dumont."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "The historical Gist was part of the Braddock Expedition and is believed to have saved George Washington twice, once from an attack by Native Americans and once by helping him onto a raft. The game mentions neither rescue, nor his or Haytham Kenway's part in the expedition."
+    },
+    {
+      "kind": "history",
+      "text": "Gist is generally believed to have died in 1759, which the game contradicts by showing him alive in 1760. Some reports place his death as late as 1794, but historians accept this less often."
+    },
+    {
+      "kind": "development",
+      "text": "Richard M. Dumont voices Gist, with a Mid-Atlantic accent."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Christopher Gist",
+      "url": "https://assassinscreed.fandom.com/wiki/Christopher_Gist",
+      "site": "acwiki"
+    }
+  ]
+}

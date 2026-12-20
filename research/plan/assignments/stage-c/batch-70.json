@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 70,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "animus-mod",
+      "title": "Animus mod",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/an/animus-mod.wiki",
+      "source_chars": 3661,
+      "wikipedia": null,
+      "output": "data/entities/concept/animus-mod.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Modified Animus through which the twins' memories are downloaded"
+        }
+      ]
+    },
+    {
+      "id": "amun-deity",
+      "title": "Amun (deity)",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/am/amun-deity.wiki",
+      "source_chars": 2880,
+      "wikipedia": null,
+      "output": "data/entities/concept/amun-deity.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Deity whose temple hides the vault Bayek is abducted to."
+        }
+      ]
+    },
+    {
+      "id": "apis",
+      "title": "Apis",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ap/apis.wiki",
+      "source_chars": 2683,
+      "wikipedia": null,
+      "output": "data/entities/concept/apis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "The Festival of Apis that Hetepi plans to sabotage."
+        }
+      ]
+    },
+    {
+      "id": "shieldmaiden",
+      "title": "Shieldmaiden",
+      "type": "concept",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sh/shieldmaiden.wiki",
+      "source_chars": 2248,
+      "wikipedia": null,
+      "output": "data/entities/concept/shieldmaiden.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Warrior women of the Norse, the role Eivor's story frames."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "assignment": "wave1b",
+  "batch": 94,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "eudoros",
+      "title": "Eudoros",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/eu/eudoros.wiki",
+      "source_chars": 6270,
+      "wikipedia": null,
+      "output": "data/entities/character/eudoros.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": "antagonist",
+          "note": "Royal scribe who is the Snake, the first Order target."
+        }
+      ]
+    },
+    {
+      "id": "alessandro-valignano",
+      "title": "Alessandro Valignano",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/al/alessandro-valignano.wiki",
+      "source_chars": 5995,
+      "wikipedia": null,
+      "output": "data/entities/character/alessandro-valignano.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "major",
+          "note": "Italian Templar who held Yasuke after the Jesuits rescued him."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-tahir",
+      "title": "Muhammad ibn Tahir",
+      "type": "character",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/mu/muhammad-ibn-tahir.wiki",
+      "source_chars": 5945,
+      "wikipedia": null,
+      "output": "data/entities/character/muhammad-ibn-tahir.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Baghdad governor who makes a deal with the Order over Alamut."
+        }
+      ]
+    }
+  ]
+}

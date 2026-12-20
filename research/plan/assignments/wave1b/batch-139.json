@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 139,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "frontier",
+      "title": "Frontier",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/fr/frontier.wiki",
+      "source_chars": 5704,
+      "wikipedia": null,
+      "output": "data/entities/location/frontier.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Large countryside region holding a third of content"
+        }
+      ]
+    },
+    {
+      "id": "bastille",
+      "title": "Bastille",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ba/bastille.wiki",
+      "source_chars": 5701,
+      "wikipedia": null,
+      "output": "data/entities/location/bastille.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Prison where Arno is framed, and its 1789 storming."
+        }
+      ]
+    },
+    {
+      "id": "gateway-to-the-lost-city",
+      "title": "Gateway to the Lost City",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ga/gateway-to-the-lost-city.wiki",
+      "source_chars": 5563,
+      "wikipedia": null,
+      "output": "data/entities/location/gateway-to-the-lost-city.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Underground Thera entrance to Atlantis"
+        }
+      ]
+    },
+    {
+      "id": "bank-of-england",
+      "title": "Bank of England",
+      "type": "location",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ba/bank-of-england.wiki",
+      "source_chars": 5271,
+      "wikipedia": null,
+      "output": "data/entities/location/bank-of-england.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Target of a planned robbery and printing-plate theft"
+        }
+      ]
+    }
+  ]
+}

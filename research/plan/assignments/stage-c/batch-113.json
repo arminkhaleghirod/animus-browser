@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 113,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "governor-s-mansion-new-orleans",
+      "title": "Governor's Mansion (New Orleans)",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/go/governor-s-mansion-new-orleans.wiki",
+      "source_chars": 2198,
+      "wikipedia": null,
+      "output": "data/entities/location/governor-s-mansion-new-orleans.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Where Aveline kills d'Abbadie and later attends the ball"
+        }
+      ]
+    },
+    {
+      "id": "nero-s-golden-palace",
+      "title": "Nero's Golden Palace",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ne/nero-s-golden-palace.wiki",
+      "source_chars": 2184,
+      "wikipedia": null,
+      "output": "data/entities/location/nero-s-golden-palace.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": null,
+          "note": "Followers of Romulus lair Ezio explores early in Rome."
+        }
+      ]
+    },
+    {
+      "id": "caravanserai-baghdad",
+      "title": "Caravanserai, Baghdad",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ca/caravanserai-baghdad.wiki",
+      "source_chars": 2174,
+      "wikipedia": null,
+      "output": "data/entities/location/caravanserai-baghdad.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Where Basim assassinates Mas'ood during a slave purchase."
+        }
+      ]
+    },
+    {
+      "id": "jarjaraya",
+      "title": "Jarjaraya",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/jarjaraya.wiki",
+      "source_chars": 2120,
+      "wikipedia": null,
+      "output": "data/entities/location/jarjaraya.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Sharqiyah town where Dogan's executions and two Ancients are dealt with."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "ptolemy-xiii",
+  "type": "character",
+  "wiki_title": "Ptolemy XIII",
+  "name": "Ptolemy XIII",
+  "aliases": [
+    "Ptolemy XIII Theos Philopator"
+  ],
+  "tagline": "Boy pharaoh of Egypt, co-ruler with his sister Cleopatra and a pawn of the Order of the Ancients",
+  "summary": "Ptolemy XIII Theos Philopator was one of the last pharaohs of the Ptolemaic dynasty, born around 62 BCE. He ruled Egypt with his older sister-wife Cleopatra VII from 51 BCE, then exiled her and fought a war against her with the help of the Order of the Ancients, who used him as a puppet.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -62,
+    "end": -47,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -62,
+      "circa": true,
+      "label": "c. 62 BCE",
+      "place": "Alexandria"
+    },
+    "died": {
+      "year": -47,
+      "month": 1,
+      "day": 13,
+      "label": "13 January 47 BCE",
+      "place": "Nile Delta",
+      "cause": "devoured by crocodiles"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "pharaoh"
+    ],
+    "historical": true,
+    "affiliations": [
+      {
+        "group": "Ptolemaic dynasty",
+        "role": "pharaoh",
+        "from": -51,
+        "to": -47
+      },
+      {
+        "group": "Order of the Ancients",
+        "role": "puppet ruler"
+      }
+    ],
+    "voice": "Jamie Mayers",
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "A pharaoh and his sister",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "When their father [[Ptolemy XII Auletes]] died in 51 BCE, Ptolemy XIII became co-ruler of Egypt with his older sister [[Cleopatra]], who was also his wife. He later exiled her from [[Alexandria]]. The [[Order of the Ancients]] had backed him, and as pharaoh he was their pawn in his [[Alexandrine war|war]] against her.\n\nHe was a weak-willed boy more interested in the appearance of power than in governing. That, with his docile nature, was the Order's reason for putting him on the throne. He did not grasp that he was a puppet, or how much the Order's rule hurt ordinary Egyptians, including [[Bayek]] and [[Amunet|Aya]], who hated him for it."
+    },
+    {
+      "heading": "Pompey, Caesar and the war",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In September 48 BCE Ptolemy heard that the Roman general [[Pompey]], who had accepted Cleopatra's offer of an alliance, had arrived. He sent [[Lucius Septimius]] and the [[Gabiniani]] to kill him. ||@Assassin's Creed: Origins: Pompey was beheaded and the head brought to Ptolemy||, who meant it as a gift to win the favor of [[Gaius Julius Caesar|Julius Caesar]]. Caesar's attitude toward Pompey was favorable, so the plan failed.\n\nWhen Caesar reached Alexandria, Cleopatra interrupted their meeting, brought in by [[Apollodorus]], Bayek of [[Siwa]] and Aya, who had slipped into the city. She won Caesar over and became his lover. Ptolemy threatened to kill every Roman in Alexandria if Caesar sided with his sister. The two dismissed him, and he ran off. Under [[Achillas]] and [[Ganymedes]], his armies [[Siege of Alexandria|attacked]] Alexandria and trapped Caesar's army there, until Caesar broke out with Bayek's help and the arrival of his fleet."
+    },
+    {
+      "heading": "The Battle of the Nile",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins",
+      "body": "At the [[Battle of the Nile]] in early 47 BCE, Caesar, Bayek and Aya defeated Ptolemy's regent [[Pothinus]] and his soldiers. Ptolemy tried to escape on a raft with one soldier beside him. He saw Aya, who lowered her bow, and he nodded to her. She watched as [[crocodile]]s attacked the raft and devoured the boy-king."
+    }
+  ],
+  "moments": [
+    {
+      "year": -62,
+      "circa": true,
+      "label": "c. 62 BCE",
+      "text": "Born in Alexandria.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria"
+    },
+    {
+      "year": -51,
+      "label": "51 BCE",
+      "text": "After the death of Ptolemy XII Auletes, Ptolemy XIII becomes co-ruler of Egypt with Cleopatra.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Ptolemy XII Auletes",
+        "Cleopatra"
+      ]
+    },
+    {
+      "year": -48,
+      "month": 9,
+      "label": "September 48 BCE",
+      "text": "Ptolemy sends Lucius Septimius and the Gabiniani to kill Pompey, whose head is brought to him as a gift for Caesar.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Pompey",
+        "Lucius Septimius",
+        "Gabiniani"
+      ],
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "After Caesar sides with Cleopatra, Ptolemy's armies under Achillas and Ganymedes attack Alexandria and trap Caesar's army.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Achillas",
+        "Ganymedes",
+        "Gaius Julius Caesar"
+      ]
+    },
+    {
+      "year": -47,
+      "month": 1,
+      "label": "Early 47 BCE",
+      "text": "Ptolemy is killed by crocodiles while fleeing the Battle of the Nile. Accounts give the date as 13 January or as February.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Nile Delta",
+      "refs": [
+        "Battle of the Nile"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins",
+      "certainty": "disputed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ptolemy XII Auletes",
+      "kind": "child-of",
+      "label": "father"
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "sibling-of",
+      "label": "older sister and wife"
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "spouse-of",
+      "label": "sister-wife"
+    },
+    {
+      "to": "Cleopatra",
+      "kind": "enemy-of",
+      "note": "Exiled her from Alexandria and fought a war against her."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "served-by",
+      "label": "puppeteers",
+      "note": "The Order backed him and used him as a puppet ruler."
+    },
+    {
+      "to": "Ptolemaic dynasty",
+      "kind": "member-of"
+    },
+    {
+      "to": "Pothinus",
+      "kind": "served-by",
+      "label": "regent"
+    },
+    {
+      "to": "Lucius Septimius",
+      "kind": "commanded",
+      "note": "Sent him to kill Pompey."
+    },
+    {
+      "to": "Achillas",
+      "kind": "commanded",
+      "label": "general"
+    },
+    {
+      "to": "Ganymedes",
+      "kind": "commanded",
+      "label": "general"
+    },
+    {
+      "to": "Pompey",
+      "kind": "enemy-of",
+      "note": "Had him killed on arrival in Egypt.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Gaius Julius Caesar",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Bayek",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Amunet",
+      "kind": "enemy-of",
+      "note": "Aya watched crocodiles kill him.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Battle of the Nile",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Alexandria",
+      "kind": "born-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "antagonist",
+      "note": "First appearance."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Jamie Mayers voices Ptolemy in Origins."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ptolemy XIII",
+      "url": "https://assassinscreed.fandom.com/wiki/Ptolemy_XIII",
+      "site": "acwiki"
+    },
+    {
+      "title": "Ptolemy XIII Theos Philopator (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ptolemy_XIII_Theos_Philopator",
+      "site": "wikipedia"
+    }
+  ]
+}

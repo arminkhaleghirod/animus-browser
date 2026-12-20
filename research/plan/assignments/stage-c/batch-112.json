@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 112,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "madrasah-al-kallasah",
+      "title": "Madrasah Al-Kallāsah",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ma/madrasah-al-kallasah.wiki",
+      "source_chars": 2328,
+      "wikipedia": null,
+      "output": "data/entities/location/madrasah-al-kallasah.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Damascus school where Jubair al Hakim runs his purge"
+        }
+      ]
+    },
+    {
+      "id": "soap-boiler-s-district",
+      "title": "Soap Boiler's District",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/so/soap-boiler-s-district.wiki",
+      "source_chars": 2315,
+      "wikipedia": null,
+      "output": "data/entities/location/soap-boiler-s-district.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Where Mas'ood's soap mill and the Order's first target sit."
+        }
+      ]
+    },
+    {
+      "id": "temple-of-amun",
+      "title": "Temple of Amun",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/te/temple-of-amun.wiki",
+      "source_chars": 2269,
+      "wikipedia": null,
+      "output": "data/entities/location/temple-of-amun.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Temple above the Siwa Vault where the masked men strike."
+        }
+      ]
+    },
+    {
+      "id": "the-great-garrison",
+      "title": "The Great Garrison",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/the-great-garrison.wiki",
+      "source_chars": 2206,
+      "wikipedia": null,
+      "output": "data/entities/location/the-great-garrison.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "Sharqiyah fortress where Wasif and the Zanj captives are held."
+        }
+      ]
+    }
+  ]
+}

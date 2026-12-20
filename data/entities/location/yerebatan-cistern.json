@@ -1,0 +1,119 @@
+{
+  "id": "yerebatan-cistern",
+  "type": "location",
+  "wiki_title": "Yerebatan Cistern",
+  "name": "Yerebatan Cistern",
+  "aliases": [
+    "Basilica Cistern",
+    "Yerebatan Sarayı",
+    "Yerebatan Sarnıcı"
+  ],
+  "tagline": "Constantinople's largest underground cistern, where the first Masyaf Key was hidden",
+  "summary": "The Yerebatan Cistern, or Basilica Cistern, is the largest of several hundred ancient cisterns beneath Constantinople. It began as a basilica, became a water store for the palace complex and was later forgotten by most of the city. Niccolò Polo hid the first of Altaïr's Masyaf Keys there in 1257.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1257,
+    "end": 1512,
+    "label": "Byzantine and Ottoman Constantinople"
+  },
+  "facts": {
+    "kind": "landmark",
+    "parent": "Constantinople",
+    "real_world": true,
+    "status": "forgotten by most of the city's people, rediscovered late in the reign of Suleiman I"
+  },
+  "sections": [
+    {
+      "heading": "A basilica turned reservoir",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "The cistern lies 150 meters southwest of the [[Hagia Sophia]]. Yerebatan is Turkish for sunken, and the place is also called Yerebatan Sarayı (Sunken Palace) and Yerebatan Sarnıcı (Sunken Cistern).\n\nIt was first a basilica. The [[Byzantine Empire|Byzantine]] emperor [[Justinian I]] turned it into a reservoir serving the palace complex directly to the east. Once the Latin dynasty fell and the Palaiologoi were restored, it went out of use, and few people in [[Constantinople]] remembered it. By 1512 its existence was unknown to the general population, though rumors persisted. A visiting diplomat rediscovered it late in the reign of [[Suleiman I]] and told the Sultan what he had found."
+    },
+    {
+      "heading": "The first Masyaf Key",
+      "media": [
+        "Assassin's Creed: Revelations",
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "body": "In 1257 [[Niccolò Polo]] had the first of [[Altaïr Ibn-La'Ahad]]'s [[Masyaf Key]]s hidden in the cistern. In 1511 the Italian Assassin [[Ezio Auditore da Firenze]] reached it by a secret passage in the old Polo trading post, which had become a bookshop run by [[Sofia Sartor]]. He found that the [[Byzantine Rite of the Templar Order|Byzantine Templars]] had searched for the key for thirteen months without success. Ezio crept through the cistern, took the key and found a map marking where the Polos had hidden the rest.\n\nAfter Ezio had collected every key and opened Altaïr's [[Library of Altaïr Ibn-La'Ahad|library]] at [[Masyaf]], he and Sofia spent a brief stay in Constantinople in June 1512. In the novel, they sold the shop to the [[Ottoman Brotherhood of Assassins|Ottoman Assassins]], and Ezio gave them the keys to hide in the cistern, in the spot where he had found the first one."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1257,
+      "label": "1257",
+      "text": "Niccolò Polo has the first of Altaïr's Masyaf Keys hidden in the Yerebatan Cistern.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Niccolò Polo",
+        "Masyaf Key"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Ezio Auditore enters the cistern through a secret passage in the Polo trading post, finds the Byzantine Templars still searching, and recovers the key and a map to the other keys.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Sofia Sartor",
+        "Byzantine Rite of the Templar Order"
+      ]
+    },
+    {
+      "year": 1512,
+      "month": 6,
+      "label": "June 1512",
+      "text": "Back in Constantinople, Ezio and Sofia Sartor sell her bookshop to the Ottoman Assassins, and Ezio gives them the keys to hide in the cistern.",
+      "media": [
+        "Assassin's Creed: Revelations (novel)"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Sofia Sartor",
+        "Ottoman Brotherhood of Assassins"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Constantinople",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Imperial District",
+      "kind": "located-in",
+      "label": "district"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Ezio recovers the first Masyaf Key and a map to the others."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "setting",
+      "note": "Ezio gives the keys to the Ottoman Assassins to hide there in 1512."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Yerebatan Cistern",
+      "url": "https://assassinscreed.fandom.com/wiki/Yerebatan_Cistern",
+      "site": "acwiki"
+    }
+  ]
+}

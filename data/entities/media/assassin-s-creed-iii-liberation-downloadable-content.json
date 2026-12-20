@@ -1,0 +1,127 @@
+{
+  "id": "assassin-s-creed-iii-liberation-downloadable-content",
+  "type": "media",
+  "wiki_title": "Assassin's Creed III: Liberation downloadable content",
+  "name": "Assassin's Creed III: Liberation downloadable content",
+  "aliases": [],
+  "tagline": "Extra weapons, memories and upgrades released for Assassin's Creed III: Liberation",
+  "summary": "The downloadable content for *Assassin's Creed III: Liberation* came in separate sets for the PlayStation Vita original and the later HD version. It adds weapons, pouch upgrades, a hat, two multiplayer avatars and one extra memory, which replays a mission from the point of view of Connor.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1777,
+    "end": 1777,
+    "label": "Colonial America"
+  },
+  "facts": {
+    "kind": "dlc",
+    "expands": "Assassin's Creed III: Liberation",
+    "series_role": "expansion",
+    "platforms": [
+      "PlayStation Vita",
+      "Xbox 360"
+    ],
+    "setting": {
+      "start": 1777,
+      "end": 1777,
+      "places": [
+        "New York"
+      ]
+    },
+    "protagonists": [
+      "Aveline de Grandpré"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Vita content and the pre-order pack",
+      "body": "The *Mysteries of the Bayou Pack* was first offered as a pre-order bonus for the PlayStation Vita version of [[Assassin's Creed III: Liberation]]. It held the [[Ceremonial Blade]], a larger capacity for the [[Poison darts|poison dart]] pouch, the [[Mackandal Bodyguard]] Animi Avatar and the Alligator Hunter Hat.\n\nContent for players who owned both games came separately. Connecting the Vita to a PlayStation 3 copy of [[Assassins Creed III]] unlocked a further memory, \"[[Connor's Way]]\", along with Connor's [[Assassin Tomahawk|tomahawk]], the [[Warrior|French Agile]] Animi Avatar and bigger ammunition pouches. Connor's Way is set in 1777 in the New York frontier. In it Aveline meets [[Ratonhnhaké:ton]], who is called Connor, while she hunts a Loyalist officer, and the player relives the same mission as Connor.",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed III"
+      ]
+    },
+    {
+      "heading": "The HD version",
+      "body": "The HD release reshuffled the same items. Its *Voodoo Pack* contained the [[Pirate Scimitar]], the Ceremonial Blade and ammunition pouch upgrades. The Ceremonial Blade had been renamed Voodoo Dagger by then, and the pack was a pre-order bonus under the name Assassin Voodoo Pack.\n\nThe [[Ubisoft Club]] supplied the rest, paid for with Uplay points. \"A Different Point of View\" cost 40 points and unlocked the Connor's Way memory. The Alligator Hunter Hat cost 30 and Connor's tomahawk 20. A desktop wallpaper for the HD release was free.",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Mysteries of the Bayou Pack"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "The Connor's Way memory takes place in the New York frontier, where Aveline de Grandpré meets Connor while searching for a Loyalist officer.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "New York",
+      "refs": [
+        "Connor's Way",
+        "Aveline de Grandpré",
+        "Ratonhnhaké:ton"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Assassin's Creed III: Liberation",
+      "kind": "related-to",
+      "label": "base game",
+      "note": "The content is assigned to this game and was added to it after release."
+    },
+    {
+      "to": "Assassin's Creed III",
+      "kind": "related-to",
+      "label": "PlayStation 3 link",
+      "note": "Connecting a Vita to a PlayStation 3 copy of this game unlocked the multiplatform content."
+    },
+    {
+      "to": "Mysteries of the Bayou Pack",
+      "kind": "related-to",
+      "label": "pre-order pack",
+      "note": "The Vita pre-order bonus that held the Ceremonial Blade, a pouch upgrade, the Mackandal Bodyguard and the hat."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "major"
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "minor",
+      "note": "A PlayStation 3 copy unlocked part of the Vita content."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Voodoo Pack is not offered on Xbox 360, because the Xbox 360 version of the game already includes all of its content.",
+      "kind": "development"
+    },
+    {
+      "text": "The HD version has no online component, so the two Animi Avatars (Mackandal Bodyguard and French Agile) stay exclusive to the multiplayer of the Vita version.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Assassin's Creed III: Liberation downloadable content",
+      "url": "https://assassinscreed.fandom.com/wiki/Assassin%27s_Creed_III:_Liberation_downloadable_content",
+      "site": "acwiki"
+    },
+    {
+      "title": "Mysteries of the Bayou Pack",
+      "url": "https://assassinscreed.fandom.com/wiki/Mysteries_of_the_Bayou_Pack",
+      "site": "acwiki"
+    },
+    {
+      "title": "Connor's Way",
+      "url": "https://assassinscreed.fandom.com/wiki/Connor%27s_Way",
+      "site": "acwiki"
+    }
+  ]
+}

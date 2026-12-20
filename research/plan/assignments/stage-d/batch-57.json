@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 57,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-the-secret-crusade",
+      "title": "Assassin's Creed: The Secret Crusade",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-the-secret-crusade.wiki",
+      "source_chars": 44241,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-the-secret-crusade.json",
+      "appears_in": []
+    }
+  ]
+}

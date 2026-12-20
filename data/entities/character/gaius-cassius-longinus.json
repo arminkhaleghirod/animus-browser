@@ -1,0 +1,284 @@
+{
+  "id": "gaius-cassius-longinus",
+  "type": "character",
+  "wiki_title": "Gaius Cassius Longinus",
+  "name": "Gaius Cassius Longinus",
+  "aliases": [
+    "Cassius"
+  ],
+  "tagline": "Roman senator and general, brother-in-law of Brutus and an early Hidden One in Rome",
+  "summary": "Gaius Cassius Longinus was a Roman senator and general, born around 86 BCE. He joined the Hidden Ones in 47 BCE, recruited by Aya alongside his brother-in-law Brutus, and helped found their branch in Rome. He appears in *Assassin's Creed: Origins* and its comic series.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -86,
+    "end": -42,
+    "label": "Late Roman Republic"
+  },
+  "facts": {
+    "born": {
+      "year": -86,
+      "circa": true,
+      "label": "c. 86 BCE",
+      "place": "Roman Republic"
+    },
+    "died": {
+      "year": -42,
+      "month": 10,
+      "day": 3,
+      "label": "3 October 42 BCE",
+      "place": "Philippi"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Roman",
+    "occupations": [
+      "Senator",
+      "general",
+      "Hidden One"
+    ],
+    "affiliations": [
+      {
+        "group": "Roman Hidden Ones",
+        "role": "member of the Liberatores",
+        "from": -47,
+        "to": -42
+      }
+    ],
+    "historical": true,
+    "voice": "James Barriscale",
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "Recruitment and the plot against Caesar",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed: Project Legacy"
+      ],
+      "body": "Gaius Cassius Longinus was a senator and general of the [[Roman Republic]], born around 86 BCE. In 47 BCE [[Amunet|Aya]] recruited him into the [[Assassins|Hidden Ones]] together with [[Marcus Junius Brutus]], his brother-in-law. The two joined her in the [[The Den|hideout]] below the [[Library of Alexandria]] to prepare a campaign against the [[Order of the Ancients]] in [[Rome]]. They later helped Aya against Roman ships in the [[Mediterranean Sea]], then travelled to Rome and set up a Hidden Ones branch there.\n\nAfter [[Gaius Julius Caesar]] became dictator, the branch recruited thirty-nine senators and called itself the [[Roman Hidden Ones|Liberatores]]. On 14 March 44 BCE Cassius met the others beneath Rome and told them the attempt to stop Caesar's rise had failed. He and Brutus agreed that killing Caesar was now the only course. They asked Aya not to strike at once, because Caesar had to die in public and leave the Roman people to answer what they saw."
+    },
+    {
+      "heading": "The Ides of March and the flight from Rome",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Origins (comic)",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "On the Ides of March, 15 March 44 BCE, Cassius went to the [[Theatre of Pompey]] with Aya and Brutus. Aya left to deal with [[Lucius Septimius]], an Order member, while Cassius and Brutus stayed behind to hold Caesar's attention. ||@Assassin's Creed: Origins: After Aya reached the Senate and delivered the first blow, Cassius, Brutus and twenty-three other senators followed and stabbed Caesar to death.||\n\nThree hours later Rome began to riot, and [[Marcus Antonius|Mark Antony]] stoked the unrest. Cassius and Brutus took shelter in an aqueduct supply store and had the injured Aya brought to them. When she recovered she quarrelled with Brutus over how the killing had been carried out: he argued for the Roman way and she for the Alexandrian. Cassius tried to calm them and said they had to flee.\n\nAntony later captured Aya and threw her into an aqueduct full of hippopotamuses. Cassius and Brutus came to her rescue and the three escaped through an underwater opening, only to meet Antony and his men outside. Brutus was furious at Antony's attempt to rule the crowd through fear, but spared his life. Cassius then followed Brutus out of Rome to hide in [[Philippi]] in [[Makedonia]]. ||@Assassin's Creed: Origins (comic): Antony's men found them in 42 BCE, Cassius was killed in the [[Battle of Philippi]], and Brutus fled and took his own life soon after.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -86,
+      "circa": true,
+      "label": "c. 86 BCE",
+      "text": "Born in the Roman Republic.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Roman Republic"
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Recruited into the Hidden Ones by Aya, together with Brutus; the two regroup in the hideout below the Library of Alexandria.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Alexandria",
+      "refs": [
+        "Amunet",
+        "Marcus Junius Brutus",
+        "Library of Alexandria"
+      ]
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 14,
+      "label": "14 March 44 BCE",
+      "text": "Meets the Liberatores beneath Rome and tells them the plan to stop Caesar's ascension has failed. He and Brutus ask Aya to kill Caesar in public.",
+      "media": [
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Roman Hidden Ones",
+        "Amunet",
+        "Marcus Junius Brutus"
+      ]
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "text": "Goes to the Theatre of Pompey with Aya and Brutus, and with them takes part in the killing of Caesar.",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Theatre of Pompey",
+      "refs": [
+        "Assassination of Julius Caesar",
+        "Gaius Julius Caesar",
+        "Amunet",
+        "Marcus Junius Brutus"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -44,
+      "month": 3,
+      "day": 15,
+      "label": "15 March 44 BCE",
+      "text": "Three hours after Caesar's death Rome riots under Antony's agitation, and Cassius and Brutus retreat to the aqueduct supply storage.",
+      "media": [
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Marcus Antonius"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "year": -42,
+      "month": 10,
+      "day": 3,
+      "label": "3 October 42 BCE",
+      "text": "Killed at the Battle of Philippi.",
+      "media": [
+        "Assassin's Creed: Origins (comic)"
+      ],
+      "place": "Philippi",
+      "refs": [
+        "Battle of Philippi"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins (comic)"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Roman Hidden Ones",
+      "kind": "member-of",
+      "label": "Roman Brotherhood",
+      "note": "One of the Liberatores who plotted against Caesar."
+    },
+    {
+      "to": "Amunet",
+      "kind": "ally-of",
+      "label": "recruiter",
+      "note": "Aya recruited him into the Hidden Ones in 47 BCE."
+    },
+    {
+      "to": "Marcus Junius Brutus",
+      "kind": "relative-of",
+      "label": "brother-in-law",
+      "note": "Recruited with him in 47 BCE."
+    },
+    {
+      "to": "Marcus Junius Brutus",
+      "kind": "ally-of",
+      "label": "fellow Liberator"
+    },
+    {
+      "to": "Amunet",
+      "kind": "rescued",
+      "label": "Aya",
+      "note": "He and Brutus pulled her out of an aqueduct after Antony threw her in.",
+      "spoiler": "minor",
+      "spoiler_media": "Assassin's Creed: Origins (comic)"
+    },
+    {
+      "to": "Gaius Julius Caesar",
+      "kind": "killed",
+      "label": "Caesar",
+      "note": "One of the senators who stabbed him at the Theatre of Pompey.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Assassination of Julius Caesar",
+      "kind": "participated-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Marcus Antonius",
+      "kind": "enemy-of",
+      "label": "Mark Antony",
+      "note": "Antony inflamed the Roman riots after Caesar's death and later captured Aya."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of",
+      "note": "The Hidden Ones' campaign in Rome was aimed at the Order."
+    },
+    {
+      "to": "Battle of Philippi",
+      "kind": "participated-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins (comic)"
+    },
+    {
+      "to": "Philippi",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins (comic)"
+    },
+    {
+      "to": "Roman Republic",
+      "kind": "born-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "mentioned",
+      "note": "Named in the Scrolls of Romulus as one of the senators who stabbed Caesar."
+    },
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "mentioned",
+      "note": "The Roman Hidden Ones are called the Liberatores."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "First appearance; recruited by Aya and joins the killing of Caesar."
+    },
+    {
+      "media": "Assassin's Creed: Origins (comic)",
+      "role": "supporting",
+      "note": "Flees Rome with Brutus and Aya after the assassination."
+    },
+    {
+      "media": "Assassin's Creed: Where's the Assassin?",
+      "role": "cameo",
+      "note": "Non-canonical appearance."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Cassius is a historical figure. He first appears in *Assassin's Creed: Origins* (2017), voiced by the English actor James Barriscale."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gaius Cassius Longinus",
+      "url": "https://assassinscreed.fandom.com/wiki/Gaius_Cassius_Longinus",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "izumi-settsu",
+  "type": "location",
+  "wiki_title": "Izumi Settsu",
+  "name": "Izumi Settsu",
+  "aliases": [],
+  "tagline": "Region of Sengoku-period Japan covering the Osaka area and part of Hyogo",
+  "summary": "Izumi Settsu is a region of Japan that covers today's Osaka Prefecture and parts of Hyogo Prefecture. It combines three provinces, Kawachi, Izumi and Settsu, and includes the port city of Sakai. It is a region of *Assassin's Creed: Shadows*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1467,
+    "end": 1615,
+    "label": "Sengoku period"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Japan",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Geography and provinces",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "In the Sengoku period, Izumi Settsu bordered [[Harima]] to the west, [[Yamashiro]] to the north, [[Yamato]] to the east and [[Kii]] to the south.\n\nIt was made up of three provinces. Kawachi formed the eastern border. Izumi lay in the center and held [[Sakai]], the main trading and commercial port. Settsu, in the west, held the cities of [[Osaka]], [[Amagasaki]], [[Katano]] and [[Takatsuki]]."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Japan",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "setting",
+      "note": "The region is part of the game's Japan."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Izumi Settsu",
+      "url": "https://assassinscreed.fandom.com/wiki/Izumi_Settsu",
+      "site": "acwiki"
+    },
+    {
+      "title": "Database: The Provinces of Settsu, Izumi, and Kawachi",
+      "url": "https://assassinscreed.fandom.com/wiki/Database:_The_Provinces_of_Settsu,_Izumi,_and_Kawachi",
+      "site": "acwiki"
+    }
+  ]
+}

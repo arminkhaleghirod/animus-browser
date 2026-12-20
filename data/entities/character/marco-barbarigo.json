@@ -1,0 +1,314 @@
+{
+  "id": "marco-barbarigo",
+  "type": "character",
+  "wiki_title": "Marco Barbarigo",
+  "name": "Marco Barbarigo",
+  "aliases": [],
+  "tagline": "Venetian nobleman of the House of Barbarigo and member of the Templar Order",
+  "summary": "Marco Barbarigo was born around 1413 into one of the wealthiest noble families of Venice. He was a member of the Roman Rite of the Templar Order and a loyal servant of Rodrigo Borgia. He appears in *Assassin's Creed: Lineage* and as an antagonist of *Assassin's Creed II*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1413,
+    "end": 1486,
+    "label": "Renaissance Italy"
+  },
+  "facts": {
+    "born": {
+      "year": 1413,
+      "circa": true,
+      "label": "c. 1413",
+      "place": "Venice"
+    },
+    "died": {
+      "year": 1486,
+      "month": 2,
+      "day": 15,
+      "label": "15 February 1486",
+      "place": "Venice",
+      "cause": "shot with a hidden gun",
+      "killer": "Ezio Auditore da Firenze"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Venetian",
+    "occupations": [
+      "nobleman"
+    ],
+    "affiliations": [
+      {
+        "group": "House of Barbarigo"
+      },
+      {
+        "group": "Templars"
+      },
+      {
+        "group": "Roman Rite of the Templar Order"
+      }
+    ],
+    "historical": true,
+    "voice": "Tony Robinow",
+    "first_appearance": "Assassin's Creed: Lineage"
+  },
+  "sections": [
+    {
+      "heading": "A spoiled nobleman",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "Marco Barbarigo was born around 1413 in [[Venice]] into the [[House of Barbarigo]], one of the wealthiest families of the Venetian nobility. His family indulged him as the older of two sons and handed over ships, gold and jewelry whenever he asked. He grew into a tyrant who demanded total obedience from the people who worked for him. His brother was [[Agostino Barbarigo]], and [[Silvio Barbarigo|Silvio]] and [[Emilio Barbarigo]] were his cousins, both fellow Templars.\n\nHis hunger for power brought him into the [[Templars|Templar Order]], in its [[Roman Rite of the Templar Order|Roman Rite]]. He was vain about his appearance: he wore bright, expensive clothes, a white ermine mantle and a hat over his thinning hair, with rings and chains on show, so that the poor of Venice would envy him."
+    },
+    {
+      "heading": "Dante and Carlotta",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "[[Dante Moro]] had been Marco's friend and worked for him as bodyguard. By Marco's own account he had saved his life twice. Marco wanted Dante's wife, [[Carlotta Moro]]. ||He sent men to kill Dante, who was stabbed three times in the torso and once in the skull. Dante lived, but the head wound destroyed his higher thinking and left him little more than a drone.\n\nMarco made Dante renounce the marriage, kept him as a personal slave, and married Carlotta himself. She never gave up hope that Dante would recover.||"
+    },
+    {
+      "heading": "The letter to Sixtus IV",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ],
+      "body": "In 1476 Marco was entrusted with a letter for Pope [[Sixtus IV]] in [[Rome]]. In the [[Palazzo Ducale]] he gave it to a courier who would carry it on to the Templar [[Grand Master of the Templar Order|Grand Master]] [[Rodrigo Borgia]]. The Assassin [[Giovanni Auditore da Firenze]] intercepted the courier and compromised the letter.\n\nAfter Giovanni confronted Rodrigo in Rome, the Grand Master called a meeting about the [[Pazzi conspiracy]] and the need to remove Giovanni. Marco was one of the Templars present."
+    },
+    {
+      "heading": "The Borgia plot in Venice",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "Marco, like most of his family, joined Rodrigo Borgia's plan to take over the Venetian government. In 1485, after ||Emilio's murder||, he met Rodrigo, Dante, Silvio and [[Carlo Grimaldi]] to plan ||the assassination of the Doge, [[Giovanni Mocenigo]]||. The others argued about who would take Mocenigo's place until Rodrigo arrived, reprimanded them, and ||named Marco||. Marco apologized that they wished only to serve.\n\nThe Assassin [[Ezio Auditore da Firenze]] listened to the meeting unseen and learned of the Barbarigo allegiance. ||Mocenigo died despite Ezio's attempt to save him, and Marco became Doge. He declared Ezio an enemy of Venice for the murder, then stayed out of sight in the Palazzo Ducale.||"
+    },
+    {
+      "heading": "Carnevale",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "body": "||During [[Carnevale]] Marco held a private party. Ezio got in with a [[Golden Mask]] stolen from Dante, and when Dante found the theft he alerted the city guards and joined the search. The Assassin stayed hidden among Marco's hired courtesans until Marco stepped from his boat to celebrate with the people, and then shot him down with the [[Hidden Gun|hidden gun]]. Agostino, who sympathized with the Assassins, took his brother's place as Doge.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1413,
+      "circa": true,
+      "label": "c. 1413",
+      "text": "Born in Venice into the House of Barbarigo.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice"
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Receives a letter for Pope Sixtus IV and hands it to a courier bound for Rodrigo Borgia; Giovanni Auditore intercepts the courier.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ],
+      "place": "Palazzo Ducale",
+      "refs": [
+        "Sixtus IV",
+        "Rodrigo Borgia",
+        "Giovanni Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1476,
+      "label": "1476",
+      "text": "Attends Rodrigo Borgia's meeting on the Pazzi conspiracy and the need to eliminate Giovanni Auditore.",
+      "media": [
+        "Assassin's Creed: Lineage"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Rodrigo Borgia",
+        "Pazzi conspiracy",
+        "Giovanni Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1485,
+      "label": "1485",
+      "text": "||Meets Rodrigo, Dante Moro, Silvio Barbarigo and Carlo Grimaldi to plan the killing of Doge Giovanni Mocenigo; Rodrigo names Marco as the next Doge.||",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Rodrigo Borgia",
+        "Dante Moro",
+        "Silvio Barbarigo",
+        "Carlo Grimaldi",
+        "Giovanni Mocenigo"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1485,
+      "label": "1485",
+      "text": "||Becomes Doge of Venice after Mocenigo's death and declares Ezio an enemy of Venice.||",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Giovanni Mocenigo",
+        "Ezio Auditore da Firenze"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1486,
+      "month": 2,
+      "day": 15,
+      "label": "15 February 1486",
+      "text": "||Shot dead by Ezio during Carnevale; his brother Agostino succeeds him as Doge.||",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Venice",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Agostino Barbarigo"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Agostino Barbarigo",
+      "kind": "sibling-of",
+      "label": "brother",
+      "note": "Marco was the elder of the two sons; Agostino was sympathetic to the Assassins."
+    },
+    {
+      "to": "Silvio Barbarigo",
+      "kind": "relative-of",
+      "label": "cousin"
+    },
+    {
+      "to": "Emilio Barbarigo",
+      "kind": "relative-of",
+      "label": "cousin"
+    },
+    {
+      "to": "Rodrigo Borgia",
+      "kind": "commanded-by",
+      "label": "Grand Master",
+      "note": "Took part in his plot against the Venetian government."
+    },
+    {
+      "to": "Carlo Grimaldi",
+      "kind": "ally-of",
+      "label": "fellow conspirator"
+    },
+    {
+      "to": "Dante Moro",
+      "kind": "served-by",
+      "label": "bodyguard and attendant"
+    },
+    {
+      "to": "Dante Moro",
+      "kind": "betrayed",
+      "label": "former friend",
+      "note": "Had him attacked in order to take his wife.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Carlotta Moro",
+      "kind": "spouse-of",
+      "label": "wife",
+      "note": "Taken from Dante Moro.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of",
+      "label": "Assassin"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "killed-by",
+      "label": "Assassin",
+      "note": "Shot with the hidden gun during Carnevale.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Giovanni Mocenigo",
+      "kind": "successor-of",
+      "label": "previous Doge",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "Agostino Barbarigo",
+      "kind": "predecessor-of",
+      "label": "next Doge",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    },
+    {
+      "to": "House of Barbarigo",
+      "kind": "member-of"
+    },
+    {
+      "to": "Roman Rite of the Templar Order",
+      "kind": "member-of"
+    },
+    {
+      "to": "Venice",
+      "kind": "born-in"
+    },
+    {
+      "to": "Venice",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed II"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Lineage",
+      "role": "supporting",
+      "note": "First appearance; played by Frank Fontaine."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "antagonist",
+      "note": "Voiced by Tony Robinow."
+    },
+    {
+      "media": "Assassin's Creed: Renaissance",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned",
+      "note": "Ezio sings of him at Suleiman's banquet in 1511 as Venezia's grim Doge."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "history",
+      "text": "||The historical Marco Barbarigo did not die at Carnevale. He died in August, supposedly after a fight with his brother Agostino during a senate meeting.||"
+    },
+    {
+      "kind": "history",
+      "text": "Surviving portraits show him clean-shaven and slighter in build, without the flowing white hair of his in-game appearance. His historical dogaressa was Lucia Ruzzini. Carlotta was not his wife."
+    },
+    {
+      "kind": "continuity",
+      "text": "||If Ezio shoots Marco with the hidden gun, Ezio is still placed next to Marco in the Memory Corridor sequence, though he stays where he is after the final words.||"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Marco Barbarigo",
+      "url": "https://assassinscreed.fandom.com/wiki/Marco_Barbarigo",
+      "site": "acwiki"
+    }
+  ]
+}

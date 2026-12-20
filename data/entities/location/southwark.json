@@ -1,0 +1,57 @@
+{
+  "id": "southwark",
+  "type": "location",
+  "wiki_title": "Southwark",
+  "name": "Southwark",
+  "tagline": "Industrial London borough held by Templar Octavia Plumb",
+  "summary": "Southwark is one of the seven boroughs of London and was the center of the city's economy during the Industrial Revolution. In *Assassin's Creed Syndicate* the Templar Octavia Plumb oversees it.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1868,
+    "end": 1868,
+    "label": "Victorian London"
+  },
+  "facts": {
+    "kind": "district",
+    "parent": "London",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "A Templar borough",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "The [[Templars|Templar]] [[Octavia Plumb]] oversees the borough, and [[Jacob Frye|Jacob]] and [[Evie Frye]] must remove several threats before they can take it. Her Templars are [[Phillip Beckinridge]] and [[Myrtle Platt]]. The strongholds are [[The Mint]] and [[Jacob's Island]], the [[Blighters]] are [[Anna Abramson]] and [[Albie Vassell]], and the factories are [[Blackburn Bellows]], [[Hightower Coal]] and [[Southwark Spinning Mill]].\n\nOnce those are cleared, a [[Gang War (Southwark)|Gang War]] is arranged to end the grip of the [[British Rite of the Templar Order|British Rite]] on the borough."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "London",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Octavia Plumb",
+      "kind": "ruled",
+      "label": "Templar overseer"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "setting",
+      "note": "Jacob and Evie Frye clear Octavia Plumb's Templars and strongholds, then fight a Gang War for the borough."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Southwark",
+      "url": "https://assassinscreed.fandom.com/wiki/Southwark",
+      "site": "acwiki"
+    }
+  ]
+}

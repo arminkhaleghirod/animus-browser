@@ -1,0 +1,28 @@
+{
+  "game": "assassin-s-creed",
+  "title": "Assassin's Creed",
+  "batch": 7,
+  "of": 10,
+  "group": "chain 7 of 10",
+  "output": "research/digests/assassin-s-creed/07.md",
+  "pages": [
+    {
+      "title": "Knowledge (Sibrand)",
+      "slug": "knowledge-sibrand",
+      "path": "research/cache/acwiki/text/kn/knowledge-sibrand.wiki",
+      "date": "August 1191",
+      "location": "Acre, Kingdom of Jerusalem",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 3500
+    },
+    {
+      "title": "Assassination (Sibrand)",
+      "slug": "assassination-sibrand",
+      "path": "research/cache/acwiki/text/as/assassination-sibrand.wiki",
+      "date": "August 1191",
+      "location": "Acre, Kingdom of JerusalemMasyaf, Levant",
+      "source": "Altaïr Ibn-La'Ahad",
+      "length": 9936
+    }
+  ]
+}

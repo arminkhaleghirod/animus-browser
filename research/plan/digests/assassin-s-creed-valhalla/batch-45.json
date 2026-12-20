@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 45,
+  "of": 93,
+  "group": "chain 11 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/45.md",
+  "pages": [
+    {
+      "title": "A Fiend out of Hell",
+      "slug": "a-fiend-out-of-hell",
+      "path": "research/cache/acwiki/text/a-/a-fiend-out-of-hell.wiki",
+      "date": "c. 873",
+      "location": "East Anglia",
+      "source": "Eivor Varinsdottir",
+      "length": 8596
+    },
+    {
+      "title": "Prey in the High Hall",
+      "slug": "prey-in-the-high-hall",
+      "path": "research/cache/acwiki/text/pr/prey-in-the-high-hall.wiki",
+      "date": "c. 873",
+      "location": "East Anglia",
+      "source": "Eivor Varinsdottir",
+      "length": 9313
+    },
+    {
+      "title": "Ever As Fate Must",
+      "slug": "ever-as-fate-must",
+      "path": "research/cache/acwiki/text/ev/ever-as-fate-must.wiki",
+      "date": "c. 873",
+      "location": "East Anglia",
+      "source": "Eivor Varinsdottir",
+      "length": 6923
+    }
+  ]
+}

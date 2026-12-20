@@ -1,0 +1,91 @@
+{
+  "id": "atlas-village",
+  "type": "location",
+  "wiki_title": "Atlas Village",
+  "name": "Atlas Village",
+  "tagline": "Syrian mountain village near Masyaf",
+  "summary": "Atlas Village was a mountain village in the [[An-Nusayriyah Mountains]] of Syria near [[Masyaf]]. A Byzantine Templar captain fled there in 1511.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1511,
+    "end": 1511,
+    "label": "Ottoman Syria"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "An-Nusayriyah Mountains",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "The chase to Atlas Village",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1511 [[Leandros]], a captain of the [[Byzantine Rite of the Templar Order|Byzantine Templars]], drove a horse-drawn carriage into the village to get away from [[Ezio Auditore da Firenze]]. Ezio, Mentor of the [[Italian Brotherhood of Assassins]], had come to Masyaf looking for the [[library of Altaïr Ibn-La'Ahad|library]] of [[Altaïr Ibn-La'Ahad]].\n\nLeandros took refuge in the village fortress. ||Ezio, hurt during the pursuit, still found him there and killed him, then took [[Niccolò Polo]]'s journal from the body.||\n\nThe village has a large noria like those of Hama in Syria."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Leandros flees to Atlas Village in a carriage to escape Ezio, who has come to Masyaf.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Atlas Village",
+      "refs": [
+        "Leandros",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Ezio kills Leandros in the fortress and recovers Niccolò Polo's journal.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Atlas Village",
+      "refs": [
+        "Leandros",
+        "Niccolò Polo"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Masyaf",
+      "kind": "located-in",
+      "label": "nearby fortress town",
+      "note": "The village lay not far from Masyaf."
+    },
+    {
+      "to": "An-Nusayriyah Mountains",
+      "kind": "located-in",
+      "label": "mountain range"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Ezio chases Leandros here and kills him in the fortress."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The village contains a large noria resembling those of Hama in Syria.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Atlas Village",
+      "url": "https://assassinscreed.fandom.com/wiki/Atlas_Village",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "assignment": "theories",
+  "batch": 2,
+  "of": 5,
+  "theories": [
+    {
+      "id": "theory-eve-s-bloodline",
+      "output": "data/entities/theory/theory-eve-s-bloodline.json",
+      "candidates": [
+        {
+          "title": "Adam and Eve in The Truth are the first Assassins",
+          "claim": "The Truth video shows Adam and Eve fleeing Eden with an Apple of Eden to free humanity, which makes them the first Assassins.",
+          "status": "partly-confirmed",
+          "status_reason": "Later canon (Assassin's Creed: Into the Animus, as cited on the Eve wiki page) calls Eve and Adam proto-Assassins, but the games never state it as a plain fact in the Truth video itself.",
+          "popularity": "widespread",
+          "summary": "The Truth video is one of the most discussed Assassin's Creed II clips. Fans saw Eve taking the apple and running from a pursuer as an act of rebellion, then linked it to the Assassin creed of freedom. Later sources confirmed Adam and Eve as rebels against the Isu, though fans still argue about how far that makes them Assassins rather than just rebels.",
+          "evidence_for": [
+            "Assassin's Creed II: The Truth video shows Adam and Eve escaping Eden with the apple.",
+            "Assassin's Creed: Into the Animus (as cited on the cached Eve page): Eve and Adam are listed among the first proto-Assassins."
+          ],
+          "evidence_against": [
+            "Assassin's Creed II: The Truth video never shows either character in an Assassin role, only a fleeing pair.",
+            "Assassin's Creed: Revelations and later entries describe Eve as a rebel leader, not explicitly as an Assassin."
+          ],
+          "entities": [
+            "Adam",
+            "Eve",
+            "The Truth",
+            "Apple of Eden",
+            "Isu",
+            "Assassins"
+          ],
+          "first_seen": "Fan discussion after Assassin's Creed II, 2010, as recorded in the Game Informer reader theories piece",
+          "sources": [
+            {
+              "title": "Reader Bytes: Assassin's Creed II Theories (Game Informer, 4 January 2010)",
+              "url": "https://gameinformer.com/blogs/editors/b/gireiner_blog/archive/2010/01/04/reader-bytes-assassin-s-creed-ii-theories",
+              "site": "press"
+            },
+            {
+              "title": "The Eve Enigma (accesstheanimus fan site)",
+              "url": "https://accesstheanimus.com/The_Eve_enigma.html",
+              "site": "fansite"
+            }
+          ],
+          "angle": "desmond-saga"
+        },
+        {
+          "title": "Eve's bloodline still exists in the present day",
+          "claim": "Eve, or a line descended from her, survives in the modern day, and one of the present-day characters (possibly Lucy) is a candidate for a new Eve in the story.",
+          "status": "open",
+          "status_reason": "Nothing released so far confirms a surviving Eve line; Revelations' DNA findings place Desmond and Clay in Adam's descent, which leaves the Eve question unresolved.",
+          "popularity": "known",
+          "summary": "Fans look at Subject 16's dying words about Eve and her DNA and ask whether Eve is still around in some form. Some argue Desmond's line was meant to reach her; others point to Lucy as a possible replacement for Desmond's Eve role. The main counter is that Revelations ties Desmond and Clay to Adam, not Eve, and Lucy's death in Brotherhood ended that path.",
+          "evidence_for": [
+            "Assassin's Creed: Brotherhood: Subject 16's glyph messages tell Desmond to find Eve and her DNA as the key.",
+            "Assassin's Creed: Revelations: Desmond and Clay are shown to descend from Adam, leaving Eve's line unexplained."
+          ],
+          "evidence_against": [
+            "Assassin's Creed: Brotherhood: Lucy is killed off, which removes the most obvious candidate.",
+            "Assassin's Creed: Revelations: the genetic data puts Desmond and Clay on Adam's line rather than an Eve line."
+          ],
+          "entities": [
+            "Eve",
+            "Adam",
+            "Subject 16",
+            "Clay Kaczmarek",
+            "Desmond Miles",
+            "Lucy Stillman"
+          ],
+          "first_seen": "Fan wiki speculation about Eve's fate, most visible on the accesstheanimus fan site",
+          "sources": [
+            {
+              "title": "The Eve Enigma (accesstheanimus fan site)",
+              "url": "https://accesstheanimus.com/The_Eve_enigma.html",
+              "site": "fansite"
+            }
+          ],
+          "angle": "desmond-saga"
+        }
+      ]
+    },
+    {
+      "id": "theory-clay-lives-on-in-desmond",
+      "output": "data/entities/theory/theory-clay-lives-on-in-desmond.json",
+      "candidates": [
+        {
+          "title": "Clay's mind survives inside Desmond",
+          "claim": "After Clay's construct stopped working, part of his consciousness was carried into Desmond's mind, which is why Clay's voice and knowledge keep returning in the later games.",
+          "status": "open",
+          "status_reason": "No release states this outright; the games show Clay helping Desmond through the Animus, but whether his mind moved into Desmond is still fan reading.",
+          "popularity": "widespread",
+          "summary": "Fans point out that Clay's construct helped Desmond recover in the Black Room and that Clay's voice and glyphs recur. The theory says his consciousness was saved into Desmond when his own mind was wiped, and that this left Desmond with the ability to see Clay's messages and Eagle Vision. Supporters also link it to later games where Clay's presence seems to shape Desmond's choices. Critics say it is a convenient way to explain a character who was otherwise gone.",
+          "evidence_for": [
+            "Assassin's Creed: Revelations: Clay's construct helps Desmond regain consciousness and repair his subconscious.",
+            "Assassin's Creed III: the Gameranx article reads Subject 16 as having saved Desmond's consciousness, the basis of the theory."
+          ],
+          "evidence_against": [
+            "Assassin's Creed: Revelations: Clay's own mind is described as lost, which leaves no clear route for his consciousness to move on.",
+            "No release describes Clay's mind as stored inside Desmond in so many words."
+          ],
+          "entities": [
+            "Clay Kaczmarek",
+            "Subject 16",
+            "Desmond Miles",
+            "Black Room",
+            "Eagle Vision"
+          ],
+          "first_seen": "Gameranx fan theory article dated 6 October 2014, which ties it to the Unity glyph speculation",
+          "sources": [
+            {
+              "title": "Assassin's Creed Unity fan theory: how Desmond could come back (Gameranx, 6 October 2014)",
+              "url": "https://gameranx.com/updates/id/24519/article/assassin-s-creed-unity-fan-theory-how-desmond-could-come-back/",
+              "site": "press"
+            }
+          ],
+          "angle": "desmond-saga"
+        }
+      ]
+    },
+    {
+      "id": "theory-basim-is-loki",
+      "output": "data/entities/theory/theory-basim-is-loki.json",
+      "candidates": [
+        {
+          "title": "Basim is the Loki reincarnation",
+          "claim": "Basim Ibn Ishaq is a reincarnation of the Isu god Loki, and Nehal is Loki's remnant inside his mind.",
+          "status": "confirmed",
+          "status_reason": "Valhalla establishes Basim as Loki's reincarnation, and the Mirage ending reveals Nehal as Loki's manifestation in Basim's psyche.",
+          "popularity": "widespread",
+          "summary": "Fans argued from Basim's Valhalla role that he carried Loki's soul, and then read Mirage's Nehal and the sarcophagus scenes as the same idea. The debate moved on to how far Basim's own kinder side could check Loki's trickery, and whether Mirage only hinted at it.",
+          "evidence_for": [
+            "Valhalla: Basim is identified as the reincarnation of Loki, with Isu memories and an Isu-tied consciousness in the Grey",
+            "Mirage: Loki's remains are found in the sarcophagus, linking the figure of Nehal to Loki",
+            "Mirage ending: Basim's closing line signals Loki taking control"
+          ],
+          "evidence_against": [
+            "Some guide writers say Mirage only suggests the Loki link through memory seals and the Jinni, rather than stating it outright",
+            "The Jinni's identity as Loki's tortured memory is treated as interpretation rather than fact"
+          ],
+          "entities": [
+            "Basim Ibn Ishaq",
+            "Loki",
+            "Nehal",
+            "the Jinni",
+            "the Grey"
+          ],
+          "first_seen": "Valhalla fan discussion after release (2020) and the Mirage speculation that followed",
+          "sources": [
+            {
+              "title": "Assassin's Creed Mirage Ending Explained (GGRecon)",
+              "url": "https://www.ggrecon.com/guides/assassins-creed-mirage-ending-explained/",
+              "site": "press"
+            },
+            {
+              "title": "Assassin's Creed Mirage Ending: Basim's Story Explained (Gamer Guides)",
+              "url": "https://www.gamerguides.com/assassins-creed-mirage/guide/investigation-walkthroughs/ending/assassins-creed-mirage-ending-basims-story-explained",
+              "site": "press"
+            }
+          ],
+          "angle": "ancient-era"
+        },
+        {
+          "title": "Eivor is Odin reborn",
+          "claim": "Eivor is Odin reincarnated, so Odin's Isu DNA and memories live on in her.",
+          "status": "partly-confirmed",
+          "status_reason": "Valhalla confirms that Eivor carries Odin's memories and DNA through the Isu reincarnation mead, but the game does not make Eivor Odin himself, and Havi is a separate character.",
+          "popularity": "widespread",
+          "summary": "Fans built the theory from the Isu survivors drinking a reincarnation mead, and from Eivor's Odin-like visions and ravens. Many argued she was Odin outright. Critics then used the in-game explanation to argue it only partly holds, because the memories are inherited rather than identity being transferred.",
+          "evidence_for": [
+            "Valhalla: Isu survivors of Ragnarok reincarnate by drinking a special mead, and Eivor holds Odin's memories and DNA",
+            "Valhalla: Odin-linked imagery and ravens around Eivor and her companions"
+          ],
+          "evidence_against": [
+            "Valhalla: Havi/Odin is shown as a separate character, and Eivor is not Odin himself",
+            "Game Rant analysis (2020) argues the in-game reincarnation explanation undermines the pre-release Odin theory"
+          ],
+          "entities": [
+            "Eivor",
+            "Odin",
+            "Havi",
+            "Loki",
+            "Ragnarok",
+            "the Isu"
+          ],
+          "first_seen": "pre-release Valhalla fan speculation, roughly 2020",
+          "sources": [
+            {
+              "title": "Assassin's Creed Valhalla's 'Both Genders are Canon' Explanation Doesn't Hold Water (Game Rant)",
+              "url": "https://gamerant.com/assassins-creed-valhalla-male-female-eivor-canon-odin/",
+              "site": "press"
+            }
+          ],
+          "angle": "ancient-era"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": "medjay",
+  "type": "concept",
+  "wiki_title": "Medjay",
+  "name": "Medjay",
+  "aliases": [],
+  "tagline": "Egyptian guardians of the pharaoh and the people, sworn to protect them",
+  "summary": "The Medjay were an elite Egyptian paramilitary police who scouted the desert and guarded sites of Pharaonic interest. Their duty passed from father to son, and by the last years of the Ptolemaic dynasty only a handful remained. Bayek of Siwa was the best known of them, and Assassin teaching grew directly out of their own.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -70,
+    "end": -47,
+    "label": "Late Ptolemaic Egypt"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Guardians of the pharaoh",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Origins – Desert Oath"
+      ],
+      "body": "The Medjay were an Egyptian paramilitary police force of the Old, Middle and New Kingdom periods. Its members scouted the desert, guarded sites that mattered to the pharaohs, and were sworn to defend both the ruler and the nation. At their peak they stood for honor and duty, and their badge bore the Eye of [[Horus]], an emblem of protection for the Egyptian people. The duty reached past death: they were also trusted to guard mummification temples such as the [[Wabet of Memphis]].\n\nThe office was hereditary at least in part. A Medjay handed his duties to a son, and some families served for generations.\n\nThe Medjay lived by a spoken prayer, passed down by voice as the Assassins later passed down [[the Creed]]. It opens with \"I am a Medjay. I am a feather in the eagle's wing.\" Bayek said it every morning of his childhood with his father. The [[Assassins]] evolved directly from Medjay teaching. ||@Assassin's Creed: Origins: Bayek recalled the prayer while watching [[Taimhotep]] and her maidservant [[Mara]] perform a protective ritual, and regretted that he had never taught it to his son before the boy's early death.||"
+    },
+    {
+      "heading": "The last three Medjay",
+      "media": [
+        "Assassin's Creed: Origins – Desert Oath"
+      ],
+      "body": "By 70 BCE, under the [[Ptolemaic dynasty]], the Medjay had dwindled to three: [[Emsaf]] of [[Hebenou]], [[Hemon]] of [[Djerty]] and [[Sabu]] of [[Siwa]]. That year [[Raia]], a member of the [[Order of the Ancients]], hired the mercenary [[Bion]] to wipe out their bloodlines. The Order meant to unify and control Egypt through Hellenization, and the Medjay, as protectors of the people and a symbol of the Old Kingdom, stood in its way.\n\n||Bion killed Emsaf and his family. Sabu then went to warn Hemon, and after Sabu left the city Bion executed Hemon and Hemon's son [[Sabestet]].|| Knowing nothing of this, Sabu resolved to keep the tradition alive by training his own son [[Bayek]] as a Medjay. Bayek in turn taught his lover [[Amunet|Aya]] of [[Alexandria]].\n\nIn 56 BCE Aya unwittingly led Bion to the training camp. ||Sabu pushed Bayek into a river before Bion killed him.|| Aya fled to Siwa, where Bion caught her and worked out that she was carrying Bayek's child. ||Bayek reached Siwa and killed Bion, who named his employer with his last breath. Bayek then assassinated Raia in Alexandria, which ended the threat to the Medjay.|| He married Aya, and she gave birth to their son [[Khemu]]."
+    },
+    {
+      "heading": "Bayek and the title of Medjay",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed: Origins – Desert Oath"
+      ],
+      "body": "As the last Medjay, Bayek acted as a kind of sheriff for Siwa, and Aya was a Medjay too. The [[Phylakitai]] had taken over most of their work, yet Egyptians across the land still knew the Medjay symbol and called Bayek a protector.\n\nIn 48 BCE [[Cleopatra]] appealed to his sense of duty by giving him the title of Egypt's Medjay, together with a gold badge to replace his leather one. ||@Assassin's Creed: Origins: Bayek discarded the title when the Hidden Ones were founded.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -70,
+      "label": "70 BCE",
+      "text": "Raia, of the Order of the Ancients, hires the mercenary Bion to exterminate the Medjay bloodlines. Only Emsaf, Hemon and Sabu remain.",
+      "media": [
+        "Assassin's Creed: Origins – Desert Oath"
+      ],
+      "refs": [
+        "Raia",
+        "Bion",
+        "Emsaf",
+        "Hemon",
+        "Sabu"
+      ]
+    },
+    {
+      "year": -56,
+      "label": "56 BCE",
+      "text": "Aya leads Bion to the Medjay training camp. Sabu is killed, and Aya flees to Siwa.",
+      "media": [
+        "Assassin's Creed: Origins – Desert Oath"
+      ],
+      "refs": [
+        "Amunet",
+        "Bion",
+        "Sabu",
+        "Siwa"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins – Desert Oath"
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Bayek tells his son Khemu what a Medjay is for: to protect all the people of Egypt and work for their well-being.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek",
+        "Khemu"
+      ]
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Cleopatra names Bayek Egypt's Medjay and gives him a gold badge to replace his leather one.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Cleopatra",
+        "Bayek"
+      ]
+    },
+    {
+      "year": -47,
+      "label": "47 BCE",
+      "text": "Bayek's time as a Medjay ends.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "refs": [
+        "Bayek"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Bayek",
+      "kind": "served-by",
+      "label": "last Medjay",
+      "note": "He trained as a Medjay under his father and kept the title until the Hidden Ones were founded."
+    },
+    {
+      "to": "Sabu",
+      "kind": "served-by",
+      "label": "Medjay of Siwa",
+      "note": "One of the last three Medjay in 70 BCE."
+    },
+    {
+      "to": "Hemon",
+      "kind": "served-by",
+      "label": "Medjay of Djerty",
+      "note": "One of the last three Medjay in 70 BCE."
+    },
+    {
+      "to": "Emsaf",
+      "kind": "served-by",
+      "label": "Medjay of Hebenou",
+      "note": "One of the last three Medjay in 70 BCE."
+    },
+    {
+      "to": "Amunet",
+      "kind": "served-by",
+      "label": "Aya",
+      "note": "Bayek taught her, and she was a Medjay alongside him."
+    },
+    {
+      "to": "Assassins",
+      "kind": "predecessor-of",
+      "label": "Assassins",
+      "note": "The Assassins evolved directly from Medjay teachings."
+    },
+    {
+      "to": "Phylakitai",
+      "kind": "predecessor-of",
+      "label": "Phylakitai",
+      "note": "They took over most of the Medjay's duties by Bayek's time."
+    },
+    {
+      "to": "Order of the Ancients",
+      "kind": "enemy-of",
+      "label": "Order of the Ancients",
+      "note": "The Order sought the Medjay's end because they were a symbol of the Old Kingdom and stood against Hellenization."
+    },
+    {
+      "to": "Raia",
+      "kind": "enemy-of",
+      "label": "Raia",
+      "note": "He hired Bion to wipe out the bloodlines."
+    },
+    {
+      "to": "Bion",
+      "kind": "enemy-of",
+      "label": "Bion",
+      "note": "The mercenary hired to exterminate them."
+    },
+    {
+      "to": "Egypt",
+      "kind": "based-in",
+      "label": "Egypt"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins – Desert Oath",
+      "role": "major",
+      "note": "Follows the last three Medjay and the attempt to wipe out their bloodlines."
+    },
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "major",
+      "note": "Bayek's role as the last Medjay anchors the story."
+    },
+    {
+      "media": "Assassin's Creed Roleplaying Game",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The in-game text calls the design on the Medjay badge the Eye of Horus. The image on it is a right wedjat-eye, the form used for the Eye of Ra.",
+      "kind": "continuity"
+    },
+    {
+      "text": "Origins centers on Bayek as the last Medjay of Egypt in the closing years of the Ptolemaic dynasty. Historically, the Medjay are not attested after the Twentieth Dynasty, so their survival into that period is potentially anachronistic.",
+      "kind": "history"
+    },
+    {
+      "text": "A crew skin called Medjays, sold through the Helix Store, dresses the crew of the ship Adrestia in Assassin's Creed: Odyssey in Medjay badges.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Medjay",
+      "url": "https://assassinscreed.fandom.com/wiki/Medjay",
+      "site": "acwiki"
+    }
+  ]
+}

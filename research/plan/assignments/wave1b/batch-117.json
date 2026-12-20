@@ -1,0 +1,74 @@
+{
+  "assignment": "wave1b",
+  "batch": 117,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "american-rite-of-the-templar-order",
+      "title": "American Rite of the Templar Order",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/am/american-rite-of-the-templar-order.wiki",
+      "source_chars": 111574,
+      "wikipedia": null,
+      "output": "data/entities/faction/american-rite-of-the-templar-order.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Colonial Templar Rite that inducts Shay."
+        }
+      ]
+    },
+    {
+      "id": "abstergo-industries",
+      "title": "Abstergo Industries",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ab/abstergo-industries.wiki",
+      "source_chars": 47280,
+      "wikipedia": null,
+      "output": "data/entities/faction/abstergo-industries.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Present-day Templar front that runs the Animus"
+        },
+        {
+          "game": "assassin-s-creed-ii",
+          "role": null,
+          "note": "Modern Templar front holding Desmond"
+        },
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Modern corporation holding Desmond and running the Animus"
+        },
+        {
+          "game": "assassin-s-creed-iii-liberation",
+          "role": null,
+          "note": "Templar company that released Liberation as propaganda"
+        }
+      ]
+    },
+    {
+      "id": "abbasid-caliphate",
+      "title": "Abbasid Caliphate",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ab/abbasid-caliphate.wiki",
+      "source_chars": 10409,
+      "wikipedia": null,
+      "output": "data/entities/faction/abbasid-caliphate.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "The state whose capital, politics and succession the story turns on."
+        }
+      ]
+    }
+  ]
+}

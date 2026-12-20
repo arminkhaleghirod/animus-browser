@@ -1,0 +1,155 @@
+{
+  "id": "palace-of-versailles",
+  "type": "location",
+  "wiki_title": "Palace of Versailles",
+  "name": "Palace of Versailles",
+  "aliases": [
+    "Palais de Versailles"
+  ],
+  "tagline": "Royal residence of the French kings, twenty kilometres southwest of Paris",
+  "summary": "The Palace of Versailles was the royal residence of the King of France and the centre of French political power for over a hundred years. It began as a hunting lodge for Louis XIII and stands in the town of Versailles, southwest of Paris. It is a setting in *Assassin's Creed: Rogue* and *Assassin's Creed: Unity*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1776,
+    "end": 1793,
+    "label": "Pre-Revolutionary and Revolutionary France"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Versailles",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "From hunting lodge to royal court",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "The palace began as a hunting lodge for King [[Louis XIII of France|Louis XIII]]. His son and successor, [[Louis XIV of France|Louis XIV]], expanded and renovated it over the century that followed. Its opulence became a visual measure of the widening gap between the aristocracy and the [[Civilians|populace]] they ruled. By 1776 it was home to the newly ascended [[Louis XVI of France|Louis XVI]] and his wife, [[Marie Antoinette]]."
+    },
+    {
+      "heading": "December 1776",
+      "media": [
+        "Assassin's Creed: Unity",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "On 27 December 1776 members of the [[Assassins|Assassin Order]], [[Charles Dorian]] among them, met the king at the palace to conduct business. The Templar [[Shay Cormac]] had entered the grounds with the help of [[Benjamin Franklin]], on the pretext of meeting a business associate. He was looking for the [[Precursor boxes|Precursor box]]. ||@Assassin's Creed: Rogue: Shay assassinated Charles and took the box.||\n\nCharles's son [[Arno Dorian|Arno]] came back from chasing [[Élise de la Serre]] through the courtyards and ||@Assassin's Creed: Unity: found a crowd around his father's body.|| ||@Assassin's Creed: Unity: Élise's father, [[François de la Serre|François]], took Arno in, although he was Grand Master of the French Templars.||"
+    },
+    {
+      "heading": "The Revolution reaches Versailles",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "body": "In 1789 a celebration was held in the central courtyard for Élise's induction into the [[Templars|Templar Order]]. ||François was assassinated there by [[Charles Gabriel Sivert]] and the [[Roi des Thunes]]. Arno, who had witnessed the murder, ran to help him, was arrested for it and was thrown into the [[Bastille]].||\n\nOn 6 October 1789 [[Théroigne de Méricourt]] led a march from Paris to the palace, which forced the royal family to move to Paris, the new capital. The palace stayed under guard for a while, but its upkeep fell to the townspeople. As the [[French Revolution]] went on, troops and citizens alike abandoned it.\n\nBy 1793 looters were targeting the palace. That year Arno, ||@Assassin's Creed: Unity: exiled from the Assassins and rejected by Élise,|| returned to Versailles and lost his heirloom watch after a tavern brawl. He went into the palace to get it back and killed the leader of the thieves. There he met Élise, who recovered the watch. ||She persuaded him to come back to Paris and help her bring down [[François-Thomas Germain]], who she held responsible for her father's death and who had taken over the Templar Order with his extremists.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1776,
+      "month": 12,
+      "day": 27,
+      "label": "27 December 1776",
+      "text": "Assassins including Charles Dorian meet King Louis XVI at the palace. Shay Cormac enters the grounds with Benjamin Franklin's help and kills Charles while taking the Precursor box.",
+      "media": [
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Palace of Versailles",
+      "refs": [
+        "Charles Dorian",
+        "Shay Cormac",
+        "Benjamin Franklin",
+        "Louis XVI of France"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "year": 1789,
+      "label": "1789",
+      "text": "François de la Serre is assassinated in the central courtyard by Charles Gabriel Sivert and the Roi des Thunes during the celebration of Élise's induction. Arno is arrested and sent to the Bastille.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Palace of Versailles",
+      "refs": [
+        "François de la Serre",
+        "Charles Gabriel Sivert",
+        "Roi des Thunes",
+        "Arno Dorian",
+        "Bastille"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Unity"
+    },
+    {
+      "year": 1789,
+      "month": 10,
+      "day": 6,
+      "label": "6 October 1789",
+      "text": "Théroigne de Méricourt leads a march from Paris to the palace, and the royal family relocates to Paris.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Palace of Versailles",
+      "refs": [
+        "Théroigne de Méricourt",
+        "French Revolution"
+      ]
+    },
+    {
+      "year": 1793,
+      "label": "1793",
+      "text": "Arno returns to the looted palace to recover his stolen watch, kills the thieves' leader and meets Élise there.",
+      "media": [
+        "Assassin's Creed: Unity"
+      ],
+      "place": "Palace of Versailles",
+      "refs": [
+        "Arno Dorian",
+        "Élise de la Serre"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Versailles",
+      "kind": "located-in",
+      "label": "town"
+    },
+    {
+      "to": "France",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting",
+      "note": "||Shay finds and takes the box from Charles Dorian here.||"
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "setting",
+      "note": "||Charles Dorian dies here,|| Arno meets Élise, and the palace is revisited in 1789 and 1793."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Palace of Versailles",
+      "url": "https://assassinscreed.fandom.com/wiki/Palace_of_Versailles",
+      "site": "acwiki"
+    }
+  ]
+}

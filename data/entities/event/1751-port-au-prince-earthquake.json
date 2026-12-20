@@ -1,0 +1,123 @@
+{
+  "id": "1751-port-au-prince-earthquake",
+  "type": "event",
+  "wiki_title": "1751 Port-au-Prince earthquake",
+  "name": "1751 Port-au-Prince earthquake",
+  "aliases": [],
+  "tagline": "Earthquake and sea wave that struck Port-au-Prince, Saint-Domingue, on 21 November 1751",
+  "summary": "On 21 November 1751 an earthquake, followed by a sea wave, hit Port-au-Prince in the French colony of Saint-Domingue. In the Assassin's Creed story the cause was an Isu Temple on the site, and the disaster drew Assassins and a Templar into the same few months in Haiti.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1751,
+    "end": 1751,
+    "label": "Colonial Saint-Domingue"
+  },
+  "facts": {
+    "start": {
+      "year": 1751,
+      "month": 11,
+      "day": 21,
+      "label": "21 November 1751",
+      "place": "Port-au-Prince"
+    },
+    "place": "Port-au-Prince",
+    "outcome": "The earthquake and sea wave struck Port-au-Prince, and the Templar Lawrence Washington stole a Precursor box and the Voynich manuscript from Mackandal's camp."
+  },
+  "sections": [
+    {
+      "heading": "The Temple's defences",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The quake began in an [[Port-au-Prince Temple|Isu Temple]] near [[Port-au-Prince]]. The Haitian Assassin [[Vendredi]], of the [[Saint-Domingue Brotherhood of Assassins]], had been sent to explore the site by his Mentor, [[François Mackandal]], and his presence set off the building's defence mechanism. A sea wave followed the tremor.\n\nVendredi tried to escape, but falling debris pinned his legs. The Templar [[Lawrence Washington]] caught him there and questioned him about the location of Mackandal's camp. ||Washington then killed him.|| Washington stole a [[Precursor box]] and the [[Voynich manuscript]] from the camp."
+    },
+    {
+      "heading": "Aid and recruitment",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "After the disaster the Caribbean Assassin [[Adéwalé]], of the [[West Indies Brotherhood of Assassins]], sailed to Port-au-Prince to offer help. There he met his teenage son [[Babatunde Josèphe]] and recruited him into the Brotherhood.\n\nAdéwalé then left Saint-Domingue to pursue Washington. He came back some months later with supplies obtained from the [[American Brotherhood of Assassins|Colonial Assassins]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1751,
+      "month": 11,
+      "day": 21,
+      "label": "21 November 1751",
+      "text": "An earthquake and a sea wave strike Port-au-Prince after Vendredi triggers the defences of an Isu Temple.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Port-au-Prince",
+      "refs": [
+        "Vendredi",
+        "Port-au-Prince Temple"
+      ]
+    },
+    {
+      "year": 1751,
+      "month": 11,
+      "day": 21,
+      "label": "21 November 1751",
+      "text": "||Lawrence Washington kills the trapped Vendredi after questioning him about Mackandal's camp.||",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Port-au-Prince",
+      "refs": [
+        "Lawrence Washington",
+        "Vendredi",
+        "François Mackandal"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Rogue"
+    },
+    {
+      "year": 1751,
+      "label": "After 21 November 1751",
+      "text": "Adéwalé arrives to help in the aftermath, meets his son Babatunde Josèphe and recruits him into the Brotherhood.",
+      "media": [
+        "Assassin's Creed: Initiates",
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Port-au-Prince",
+      "refs": [
+        "Adéwalé",
+        "Babatunde Josèphe"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Port-au-Prince",
+      "kind": "occurred-at",
+      "label": "Port-au-Prince"
+    },
+    {
+      "to": "Port-au-Prince Temple",
+      "kind": "occurred-at",
+      "label": "Isu Temple that caused the quake"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "1751 Port-au-Prince earthquake",
+      "url": "https://assassinscreed.fandom.com/wiki/1751_Port-au-Prince_earthquake",
+      "site": "acwiki"
+    }
+  ]
+}

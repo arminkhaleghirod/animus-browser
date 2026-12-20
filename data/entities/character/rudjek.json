@@ -1,0 +1,216 @@
+{
+  "id": "rudjek",
+  "type": "character",
+  "wiki_title": "Rudjek",
+  "name": "Rudjek",
+  "aliases": [
+    "The Heron"
+  ],
+  "tagline": "Nomarch of the Saqqara Nome and masked member of the Order of the Ancients",
+  "summary": "Rudjek, called the Heron, was the nomarch of the Saqqara Nome under Ptolemy XIII and a member of the Order of the Ancients. In 49 BCE he was one of five masked Ancients who held the Medjay Bayek and his son at the Siwa vault. He is an antagonist of *Assassin's Creed Origins*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -81,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "born": {
+      "year": -81,
+      "circa": true,
+      "label": "c. 81 BCE"
+    },
+    "died": {
+      "year": -48,
+      "label": "48 BCE",
+      "place": "Bent Pyramid",
+      "cause": "a knife driven through his skull",
+      "killer": "Bayek"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "nomarch of the Saqqara Nome"
+    ],
+    "affiliations": [
+      {
+        "group": "Order of the Ancients",
+        "role": "member, cryptonym the Heron"
+      }
+    ],
+    "voice": "Kwasi Songui",
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "The Heron of Saqqara",
+      "media": [
+        "Assassin's Creed: Origins",
+        "Assassin's Creed Origins: Official Game Guide"
+      ],
+      "body": "Rudjek ruled the [[Saqqara Nome]] from [[Giza]] and profited from the [[natron]] trade of its mines. As the Heron he sat in the [[Order of the Ancients]], which wanted a [[New World Order]] under its own rule. The Order had given him wealth, and that made him a firm supporter of its puppet, [[Ptolemy XIII]]. His loyalty was to the status the Order gave him, and the aims mattered little to him. He had no idea why anyone would oppose the boy pharaoh."
+    },
+    {
+      "heading": "The Siwa vault",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "In 49 BCE the Order tried to open an [[Isu]] vault beneath the [[Temple of Amun]] in [[Siwa]]. Rudjek and four other masked Ancients, [[Flavius Metellus]], [[Lucius Septimius]], [[Pothinus]] and [[Medunamun]], carried an [[Apple of Eden 2|Apple of Eden]] with them, yet the door stayed shut. Their best lead, they decided, was the local [[Medjay]], [[Bayek]].\n\nThrough a village boy, [[Chenzira]], and his mother [[Rebecca (Siwa)|Rebecca]], they located Bayek at [[Halma Point]] and seized him along with his son [[Khemu]]. That night, before the vault, Rudjek insisted that a Medjay must know how to open it. Bayek did not. Khemu stole a knife from Rudjek, and Bayek used it to cut his bonds. ||In the struggle Flavius drove the knife into Khemu's chest and killed him.||"
+    },
+    {
+      "heading": "The Bent Pyramid",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "||The next year Bayek hunted down the Ancients, and Rudjek was the first he found. He caught Rudjek in the Bent Pyramid of [[Sneferu]], where the Heron's bodyguard [[Hypatos (bodyguard)|Hypatos]] lay incapacitated. Rudjek threw the knife that had killed Khemu at Bayek's head. Bayek caught it on the mask in his hand and drove the mask back into Rudjek's face, the knife still in it.||\n\n||Rudjek's wife blamed Bayek for good: when he came to see Nefertari, she kicked him. His mistress [[Suphia]] found the body and buried him in a tomb inside the pyramid. She and Hypatos, who had survived, each plotted revenge. Hypatos trailed Bayek for months before attacking above an Old Kingdom tomb outside Siwa, where he died by Bayek's blades. Suphia tried to lead the Saqqara rebels into an ambush by Ptolemy's soldiers, but it failed to kill Bayek, and she met a similar end.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": -81,
+      "circa": true,
+      "label": "c. 81 BCE",
+      "text": "Born in the Ptolemaic Kingdom.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ]
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "With four other Ancients he holds Bayek and Khemu at the Siwa vault.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Bayek",
+        "Khemu",
+        "Flavius Metellus",
+        "Lucius Septimius",
+        "Pothinus",
+        "Medunamun"
+      ]
+    },
+    {
+      "year": -49,
+      "label": "49 BCE",
+      "text": "Flavius Metellus kills Khemu with the knife Khemu took from Rudjek.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Siwa",
+      "refs": [
+        "Khemu",
+        "Flavius Metellus"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Killed by Bayek in the Bent Pyramid, the first of the Order members Bayek hunts.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Bent Pyramid",
+      "refs": [
+        "Bayek"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Order of the Ancients",
+      "kind": "member-of",
+      "label": "Order member",
+      "note": "Cryptonym the Heron."
+    },
+    {
+      "to": "Ptolemy XIII",
+      "kind": "served",
+      "label": "puppet pharaoh",
+      "note": "Supported him out of loyalty to the position the Order gave him."
+    },
+    {
+      "to": "Flavius Metellus",
+      "kind": "ally-of",
+      "label": "fellow Ancient"
+    },
+    {
+      "to": "Lucius Septimius",
+      "kind": "ally-of",
+      "label": "fellow Ancient"
+    },
+    {
+      "to": "Pothinus",
+      "kind": "ally-of",
+      "label": "fellow Ancient"
+    },
+    {
+      "to": "Medunamun",
+      "kind": "ally-of",
+      "label": "fellow Ancient"
+    },
+    {
+      "to": "Bayek",
+      "kind": "enemy-of",
+      "label": "adversary",
+      "note": "Held him and Khemu at the Siwa vault."
+    },
+    {
+      "to": "Bayek",
+      "kind": "killed-by",
+      "label": "killer",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Hypatos (bodyguard)",
+      "kind": "served-by",
+      "label": "bodyguard"
+    },
+    {
+      "to": "Suphia",
+      "kind": "partner-of",
+      "label": "mistress",
+      "note": "Buried him after his death.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    },
+    {
+      "to": "Saqqara Nome",
+      "kind": "ruled",
+      "label": "nomarch"
+    },
+    {
+      "to": "Bent Pyramid",
+      "kind": "died-in",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Origins"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "antagonist",
+      "note": "The Heron, a masked member of the Order of the Ancients."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Rudjek is a fictional character created for the game. His name, rwdj.k, means \"you who is firm\", and rwdj means firm like stone, which suits the nomarch of the stone necropolis of Saqqara."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rudjek",
+      "url": "https://assassinscreed.fandom.com/wiki/Rudjek",
+      "site": "acwiki"
+    }
+  ]
+}

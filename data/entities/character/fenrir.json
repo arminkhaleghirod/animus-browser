@@ -1,0 +1,188 @@
+{
+  "id": "fenrir",
+  "type": "character",
+  "wiki_title": "Fenrir",
+  "name": "Fenrir",
+  "aliases": [],
+  "tagline": "Isu son of Loki, remembered in Norse myth as the great wolf bound by the gods",
+  "summary": "Fenrir was an Isu, a son of Loki, whom Odin imprisoned because of a prophecy. Norse myth turned him into a giant wolf and a brother of Jörmungandr and Hel. He first appeared as a character in *Assassin's Creed: Valhalla*, where Eivor sees him in visions, and two weapons in the game are named after him.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -75000,
+    "end": -75000,
+    "label": "Isu era"
+  },
+  "facts": {
+    "died": {
+      "year": -75000,
+      "label": "75,000 BCE (2306 IE)",
+      "cause": "a battle between Isu, fought beside Loki"
+    },
+    "species": "isu",
+    "occupations": [],
+    "first_appearance": "Assassin's Creed: Valhalla"
+  },
+  "sections": [
+    {
+      "heading": "Son of Loki",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Dawn of Ragnarök"
+      ],
+      "body": "Fenrir was an [[Isu]], a son of [[Loki]] and [[Aletheia|Angrboða]], and a brother of [[Jörmungandr]] and [[Hel]]. Loki's wife was [[Sigyn]]. When [[Odin]] learned that Fenrir was fated to kill him, he threatened to imprison him. Loki called the charge an invented crime, but Odin made good on the threat before the [[Great Catastrophe]]. Loki wanted to help his son, yet Angrboða reminded him that they would have to explain themselves to Sigyn, and she feared for their other children.\n\n||@Assassin's Creed: Valhalla: In revenge for the imprisonment, Loki poisoned Odin's son [[Baldr]], who died.|| ||@Dawn of Ragnarök: Loki later freed Fenrir, and the two fought in a battle between Isu from which neither survived.||"
+    },
+    {
+      "heading": "Fenrir in Eivor's visions",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "In the ninth century [[Eivor Varinsdottir]], ||@Assassin's Creed: Valhalla: the incarnation of Odin||, drank psychoactive mixtures made by her clan's oracle [[Valka]] and saw herself as \"Havi\" in the worlds of Norse myth. Fenrir appeared in them as a giant wolf.\n\nHe was born in a cave beneath a waterfall just south of the [[Heart of the Wood]] in [[Jötunheimr]]. Fearing the fallout, Loki broke into the [[Urðarbrunnr|Well of Urðr]] and hid the cub there. Odin and [[Týr]] were alerted when the lenses locking the Well were moved. Odin entered and met the cub. Fearing the [[Nornir]]'s prophecy that a wolf would kill him, he nearly killed it, but Týr stopped him: taking a life inside the Well was forbidden.\n\nIn Asgard the fast-growing wolf broke free and led Havi on a chase to a plateau, where Loki stepped in and admitted Fenrir was his son. Havi ordered Týr to imprison the wolf in [[Lyngvi]]. The dwarf [[Ivaldi]] forged the cord [[Gleipnir]] to hold him until Ragnarök. Odin later found that the wolf had turned cruel under their treatment. He lied to Týr and Fenrir both, promising to fit Fenrir with a tracking collar and let him roam free, and to ease the wolf's fear of betrayal Týr put his right hand in its mouth. The cord burned Fenrir as it was fastened, and he bit down and tore Týr's hand off at the elbow. He attacked Odin, taunting him with the prophecy he told himself every night. Odin beat him, bound him and left him badly hurt."
+    },
+    {
+      "heading": "Myth and memory",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Assassin's Creed: Last Descendants – Fate of the Gods",
+        "Echoes of History",
+        "Assassin's Creed: Valhalla – Song of Glory",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "After the Great Catastrophe Fenrir passed into myth as a great wolf with his parentage intact. The Æsir feared the prophecy that he would kill Odin at [[Ragnarök]]; ||@Assassin's Creed: Last Descendants – Fate of the Gods: in that myth [[Víðarr]] then kills the wolf, avenging his father||. *Echoes of History: Vikings* says that when the gods imprisoned him he bit off the arm of one of his captors, Týr.\n\nVikings, among them Eivor and [[Dag Nithisson]], swore curses by the wolf. In East Anglia, Viking children played hide-and-hunt with one child as Fenrir; Eivor joined a group and won by hiding well. In 2020 [[Layla Hassan]], reliving Eivor's memories, modified her [[Animus]] to add two weapons named for the wolf: the shield [[Fenrir's Bite]] and the dagger [[Fenrir's Incisor]]. The name is Old Norse for fen-dweller."
+    }
+  ],
+  "moments": [
+    {
+      "year": -75000,
+      "label": "75,000 BCE (2306 IE)",
+      "text": "Dies fighting alongside Loki in a battle between Isu.",
+      "media": [
+        "Dawn of Ragnarök"
+      ],
+      "refs": [
+        "Loki"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Dawn of Ragnarök"
+    },
+    {
+      "year": 2020,
+      "label": "2020",
+      "text": "Layla Hassan modifies her Animus to include the shield Fenrir's Bite and the dagger Fenrir's Incisor.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Layla Hassan",
+        "Fenrir's Bite",
+        "Fenrir's Incisor"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Loki",
+      "kind": "child-of",
+      "label": "father"
+    },
+    {
+      "to": "Aletheia",
+      "kind": "child-of",
+      "label": "mother (Angrboða)"
+    },
+    {
+      "to": "Jörmungandr",
+      "kind": "sibling-of",
+      "label": "brother"
+    },
+    {
+      "to": "Hel",
+      "kind": "sibling-of",
+      "label": "sister"
+    },
+    {
+      "to": "Odin",
+      "kind": "enemy-of",
+      "label": "jailer",
+      "note": "Odin imprisoned him because of a prophecy that the wolf would kill him."
+    },
+    {
+      "to": "Týr",
+      "kind": "enemy-of",
+      "label": "captor",
+      "note": "Fenrir tore off Týr's hand or arm when bound with Gleipnir."
+    },
+    {
+      "to": "Loki",
+      "kind": "rescued-by",
+      "label": "liberator",
+      "spoiler": "major",
+      "spoiler_media": "Dawn of Ragnarök"
+    },
+    {
+      "to": "Víðarr",
+      "kind": "killed-by",
+      "label": "slayer in myth",
+      "note": "In the myth as the novel tells it, Víðarr kills the wolf during Ragnarök, avenging his father.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Last Descendants – Fate of the Gods"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Last Descendants – Fate of the Gods",
+      "role": "mentioned",
+      "note": "First mention, as a mythological being."
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Song of Glory",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed Valhalla: Geirmund's Saga",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "supporting",
+      "note": "First appearance as a character."
+    },
+    {
+      "media": "Dawn of Ragnarök",
+      "role": "mentioned"
+    },
+    {
+      "media": "The Last Chapter",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "mentioned"
+    },
+    {
+      "media": "Discovery Tour: Viking Age",
+      "role": "mentioned"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Fenrir was first mentioned in the Assassin's Creed series in the 2017 young adult novel *Fate of the Gods*, and first presented as a character in the 2020 game *Assassin's Creed: Valhalla*."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fenrir",
+      "url": "https://assassinscreed.fandom.com/wiki/Fenrir",
+      "site": "acwiki"
+    }
+  ]
+}

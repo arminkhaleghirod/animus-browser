@@ -1,0 +1,93 @@
+{
+  "id": "solomon-s-temple",
+  "type": "location",
+  "wiki_title": "Solomon's Temple",
+  "name": "Solomon's Temple",
+  "tagline": "The First Temple of the Jews in Jerusalem, built over an older Isu vault",
+  "summary": "Solomon's Temple was the Jews' First Temple, raised by King Solomon on Mount Moriah in Jerusalem. In 1191 Al Mualim sent three Assassins to the vault beneath it.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1191,
+    "end": 1191,
+    "label": "Third Crusade Jerusalem"
+  },
+  "facts": {
+    "kind": "temple",
+    "parent": "Jerusalem",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Temple over a vault",
+      "media": [
+        "Assassin's Creed",
+        "Assassin's Creed II"
+      ],
+      "body": "The First Temple of the Jews was raised by King [[Solomon]] on [[Temple Mount|Mount Moriah]] in [[Jerusalem]], over the remains of the [[Jerusalem Vault]], an [[Temple (Isu)|Isu temple]]. In *Assassin's Creed II* a database entry adds that its architecture later inspired the [[Sistine Chapel]] in [[Rome]], built in the late 15th century.\n\nIn 1191 [[Al Mualim]] sent the Assassins [[Altaïr Ibn-La'Ahad]], [[Kadar Al-Sayf|Kadar]] and [[Malik Al-Sayf]] into the vault beneath the temple to recover an [[Apple of Eden 2|artifact]] kept inside a [[Ark of the Covenant|casing]]."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "label": "1191",
+      "text": "Al Mualim sends Altaïr, Kadar and Malik into the vault beneath the temple to retrieve an artifact.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "refs": [
+        "Al Mualim",
+        "Altaïr Ibn-La'Ahad",
+        "Kadar Al-Sayf",
+        "Malik Al-Sayf"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Jerusalem",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Solomon",
+      "kind": "created-by",
+      "label": "builder"
+    },
+    {
+      "to": "Jerusalem Vault",
+      "kind": "successor-of",
+      "label": "Isu temple beneath it",
+      "note": "The temple was built on the vault's remains."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "setting",
+      "note": "Altaïr, Kadar and Malik enter the vault beneath the temple for the artifact."
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "A database entry says its architecture inspired the Sistine Chapel."
+    },
+    {
+      "media": "Assassin's Creed: Initiates",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "mentioned",
+      "note": "Appears as a drawing."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Solomon's Temple",
+      "url": "https://assassinscreed.fandom.com/wiki/Solomon's_Temple",
+      "site": "acwiki"
+    }
+  ]
+}

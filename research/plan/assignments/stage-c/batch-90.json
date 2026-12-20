@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 90,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "attaway-transport",
+      "title": "Attaway Transport",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/at/attaway-transport.wiki",
+      "source_chars": 1725,
+      "wikipedia": null,
+      "output": "data/entities/faction/attaway-transport.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Omnibus firm owned by Pearl Attaway"
+        }
+      ]
+    },
+    {
+      "id": "portuguese-empire",
+      "title": "Portuguese Empire",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/po/portuguese-empire.wiki",
+      "source_chars": 1476,
+      "wikipedia": null,
+      "output": "data/entities/faction/portuguese-empire.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Power holding the Príncipe camp and blood vials"
+        }
+      ]
+    },
+    {
+      "id": "ashikaga-shogunate",
+      "title": "Ashikaga shogunate",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/ashikaga-shogunate.wiki",
+      "source_chars": 1417,
+      "wikipedia": null,
+      "output": "data/entities/faction/ashikaga-shogunate.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Shogunate Yoshiaki claims to lead against Nobunaga."
+        }
+      ]
+    },
+    {
+      "id": "millner-company",
+      "title": "Millner Company",
+      "type": "faction",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/mi/millner-company.wiki",
+      "source_chars": 1388,
+      "wikipedia": null,
+      "output": "data/entities/faction/millner-company.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Omnibus rival destroyed by Jacob's partnership"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 11,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "samuel-adams",
+      "title": "Samuel Adams",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/sa/samuel-adams.wiki",
+      "source_chars": 15083,
+      "wikipedia": null,
+      "output": "data/entities/character/samuel-adams.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Boston patriot who advises Connor on notoriety"
+        }
+      ]
+    },
+    {
+      "id": "william-of-montferrat",
+      "title": "William of Montferrat",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/wi/william-of-montferrat.wiki",
+      "source_chars": 15071,
+      "wikipedia": null,
+      "output": "data/entities/character/william-of-montferrat.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Acre regent and Templar, one of the nine targets"
+        }
+      ]
+    },
+    {
+      "id": "duleep-singh",
+      "title": "Duleep Singh",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/du/duleep-singh.wiki",
+      "source_chars": 14765,
+      "wikipedia": null,
+      "output": "data/entities/character/duleep-singh.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": "supporting",
+          "note": "Exiled Maharaja Evie drives for; crypt plans lead"
+        }
+      ]
+    }
+  ]
+}

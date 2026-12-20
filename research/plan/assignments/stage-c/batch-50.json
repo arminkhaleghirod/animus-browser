@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 50,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "cyclops-of-kephallonia",
+      "title": "Cyclops of Kephallonia",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/cy/cyclops-of-kephallonia.wiki",
+      "source_chars": 4786,
+      "wikipedia": null,
+      "output": "data/entities/character/cyclops-of-kephallonia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Kephallonian crime lord Kassandra kills early on"
+        }
+      ]
+    },
+    {
+      "id": "thor",
+      "title": "Thor",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/th/thor.wiki",
+      "source_chars": 4615,
+      "wikipedia": null,
+      "output": "data/entities/character/thor.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": "supporting",
+          "note": "God of thunder appearing in the Norse mythology plot."
+        }
+      ]
+    },
+    {
+      "id": "fabio-orsini",
+      "title": "Fabio Orsini",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/fa/fabio-orsini.wiki",
+      "source_chars": 4602,
+      "wikipedia": null,
+      "output": "data/entities/character/fabio-orsini.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "supporting",
+          "note": "Captures Cesare at the gates of Rome by the new Pope's order."
+        }
+      ]
+    }
+  ]
+}

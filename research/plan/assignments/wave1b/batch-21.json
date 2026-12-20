@@ -1,0 +1,30 @@
+{
+  "assignment": "wave1b",
+  "batch": 21,
+  "of": 149,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "achilles-davenport",
+      "title": "Achilles Davenport",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ac/achilles-davenport.wiki",
+      "source_chars": 52380,
+      "wikipedia": null,
+      "output": "data/entities/character/achilles-davenport.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "major",
+          "note": "Assassin elder who takes Connor in and trains him"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": "major",
+          "note": "Colonial Assassin mentor whose Precursor-box mistake ignites the plot."
+        }
+      ]
+    }
+  ]
+}

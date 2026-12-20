@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 47,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "girolamo-riario",
+      "title": "Girolamo Riario",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/gi/girolamo-riario.wiki",
+      "source_chars": 5347,
+      "wikipedia": null,
+      "output": "data/entities/character/girolamo-riario.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "antagonist",
+          "note": "Papal nephew and tyrant of Forlì, Ezio's target"
+        }
+      ]
+    },
+    {
+      "id": "philip-iv-of-france",
+      "title": "Philip IV of France",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ph/philip-iv-of-france.wiki",
+      "source_chars": 5334,
+      "wikipedia": null,
+      "output": "data/entities/character/philip-iv-of-france.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": "antagonist",
+          "note": "King whose forces storm the Temple in 1307."
+        }
+      ]
+    },
+    {
+      "id": "medusa",
+      "title": "Medusa",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/me/medusa.wiki",
+      "source_chars": 5309,
+      "wikipedia": null,
+      "output": "data/entities/character/medusa.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": "antagonist",
+          "note": "Gorgon at the center of the Medusa side hunt"
+        }
+      ]
+    }
+  ]
+}

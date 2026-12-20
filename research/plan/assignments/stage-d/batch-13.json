@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 13,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-iii-liberation-downloadable-content",
+      "title": "Assassin's Creed III: Liberation downloadable content",
+      "type": "media",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-iii-liberation-downloadable-content.wiki",
+      "source_chars": 2325,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-iii-liberation-downloadable-content.json",
+      "appears_in": []
+    }
+  ]
+}

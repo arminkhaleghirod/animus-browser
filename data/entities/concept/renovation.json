@@ -1,0 +1,213 @@
+{
+  "id": "renovation",
+  "type": "concept",
+  "wiki_title": "Renovation",
+  "name": "Renovation",
+  "aliases": [],
+  "tagline": "Rebuilding towns, shops and estates to help civilians and earn income",
+  "summary": "Renovation is the repair and revival of broken or outdated buildings. Assassins and Templars both ran renovation projects, which helped the civilians who lived there and also increased the sponsor's influence and income in the area.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1454,
+    "end": 1790,
+    "label": "Renaissance to the 18th century"
+  },
+  "facts": {},
+  "sections": [
+    {
+      "heading": "Monteriggioni",
+      "media": [
+        "Assassin's Creed II",
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "[[Monteriggioni]], built in 1290, became the base of the [[Italian Brotherhood of Assassins|Italian Assassins]] when [[Domenico Auditore]] settled his family in the [[Villa Auditore]] in the 14th century. Between 1454 and 1476 the town decayed: its ruler [[Mario Auditore]] spent his energy on campaigns with his [[Mercenary|mercenaries]], most shops closed, visitors dwindled and the villa was neglected.\n\n[[Ezio Auditore da Firenze|Ezio]], Mario's nephew, arrived in 1477. With his uncle's agreement he paid for repairs to shops and landmarks out of the money he collected on his travels, while his sister [[Claudia Auditore da Firenze|Claudia]] kept the accounts and gathered the takings from shops and travelers. The [[blacksmith]] and [[doctor]] had their shops restored, and Ezio opened an [[art merchant]], a [[tailor]] and a [[bank]]. He also reopened the mines, the well by the villa and the church. A barracks for the mercenaries, a guild for the [[Thief|thieves]] and the brothel *Felina* for the courtesans moved in as well. Renovated shops gave him better prices, and renovated landmarks held [[treasure chest]]s. As he filled the villa's gallery with armor, weapons and paintings, the population rose from 30 to 3500 in two decades.\n\n||@Assassin's Creed: Brotherhood: In 1500 the town fell again when Papal troops under [[Cesare Borgia]] besieged it, and it passed to the Templars until the Auditore took it back.||"
+    },
+    {
+      "heading": "Rome and Constantinople",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In Rome Ezio renovated shops, [[stable]]s, [[aqueduct]]s and landmarks while freeing the city from the [[House of Borgia|Borgia]]. Each district first needed its [[Borgia captain]] killed and its [[Borgia Towers|towers]] burned. In [[Constantinople]], where he was searching for the [[Masyaf Keys]], he helped the [[Ottoman Brotherhood of Assassins|Ottoman Assassins]] take the city back from the [[Byzantine Rite of the Templar Order|Byzantine Templars]]. Once a [[Assassin Dens|den]] was cleared he could renovate the shops and landmarks of that district."
+    },
+    {
+      "heading": "The 18th century",
+      "media": [
+        "Assassin's Creed IV: Black Flag",
+        "Assassin's Creed: Forgotten Temple",
+        "Assassin's Creed: Rogue",
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed III",
+        "Assassin's Creed: Unity"
+      ],
+      "body": "[[Edward Kenway]] won command of [[Great Inagua]] in 1715 and made it his hideout. He rebuilt its buildings, among them the manor, and added shops that drew visitors, mostly [[Piracy|pirates]]. In 1725 he sheltered in a [[Zhang's village|village]] near [[Macau]] while searching for Pieces of Eden in Southeast Asia and paid for repairs that raised its people's living standards. After founding the [[Zhawang Corporation|Zhang Wei Union]] he had a new village built south of Macau as the Union's headquarters, later turned into the A-Ma Cultural Village, a tourist attraction.\n\n[[Shay Cormac]] met the Templar [[George Monro]] in 1756 and went on to renovate buildings in [[New York City]], the [[River Valley]] and the North Atlantic. The work improved local infrastructure, and ||@Assassin's Creed: Rogue: it gave Shay and the Templars steady passive income||. [[Aveline de Grandpré]] renovated dressing chambers and equipment shops across [[New Orleans]] and the bayou as part of her rivalry with other businesses. [[Ratonhnhaké:ton]] attracted new residents to the [[Davenport Homestead]], built houses for them and restored its defunct facilities, which gave him a constant revenue. [[Arno Dorian]], once an Assassin, took over the [[Café Théâtre]] in [[Paris]], restored it, and renovated more shops around the city to raise its revenue."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1290,
+      "label": "1290",
+      "text": "Monteriggioni is built.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Monteriggioni"
+    },
+    {
+      "year": 1454,
+      "label": "1454 to 1476",
+      "text": "Monteriggioni falls into disrepair while Mario Auditore is occupied with military campaigns.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Mario Auditore"
+      ]
+    },
+    {
+      "year": 1477,
+      "label": "1477",
+      "text": "Ezio Auditore arrives in Monteriggioni and begins renovating its shops and landmarks.",
+      "media": [
+        "Assassin's Creed II"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1500,
+      "label": "1500",
+      "text": "Cesare Borgia's Papal troops besiege Monteriggioni and undo the renovation.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni",
+      "refs": [
+        "Cesare Borgia",
+        "Siege of Monteriggioni"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1715,
+      "label": "1715",
+      "text": "Edward Kenway takes command of Great Inagua and builds it into his hideout.",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "place": "Great Inagua",
+      "refs": [
+        "Edward Kenway"
+      ]
+    },
+    {
+      "year": 1725,
+      "label": "1725",
+      "text": "Edward Kenway pays for renovations to a village near Macau.",
+      "media": [
+        "Assassin's Creed: Forgotten Temple"
+      ],
+      "place": "Macau",
+      "refs": [
+        "Edward Kenway",
+        "Zhang's village"
+      ]
+    },
+    {
+      "year": 1756,
+      "label": "1756",
+      "text": "Shay Cormac meets George Monro, after which he renovates buildings in New York City, the River Valley and the North Atlantic.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Shay Cormac",
+        "George Monro"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Monteriggioni",
+      "kind": "occurred-at",
+      "label": "Ezio's rebuilding",
+      "note": "Ezio's renovation of the town began in 1477."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed II",
+      "role": "major",
+      "note": "Ezio rebuilds Monteriggioni."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major",
+      "note": "Renovation of Rome's shops and landmarks."
+    },
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "major",
+      "note": "Renovation of Constantinople's districts."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "major",
+      "note": "The Davenport Homestead."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "supporting",
+      "note": "Aveline renovates shops in New Orleans."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "major",
+      "note": "Great Inagua."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "major",
+      "note": "Colonial buildings renovated under George Monro."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "major",
+      "note": "The Café Théâtre and Paris shops."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "mentioned"
+    },
+    {
+      "media": "Wrath of the Druids",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood of Venice",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Forgotten Temple",
+      "role": "major",
+      "note": "Edward's work near Macau."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Renovation",
+      "url": "https://assassinscreed.fandom.com/wiki/Renovation",
+      "site": "acwiki"
+    }
+  ]
+}

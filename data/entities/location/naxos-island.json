@@ -1,0 +1,102 @@
+{
+  "id": "naxos-island",
+  "type": "location",
+  "wiki_title": "Naxos Island",
+  "name": "Naxos Island",
+  "aliases": [],
+  "tagline": "Largest of the Kyklades, known for its white marble and its wine",
+  "summary": "Naxos Island is the largest of the Kyklades, in the Aegean Sea of Greece. It was famous for marble and emery, and in the 5th century BCE its oligarch was Myrrine, a daughter of King Leonidas of Sparta. It is an island of *Assassin's Creed: Odyssey*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -500,
+    "end": -400,
+    "label": "Classical Greece, 5th century BCE"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Kyklades",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Marble, emery and wine",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "Naxos is the largest of the [[Kyklades]], in the [[Aegean Sea]]. Its capital is [[Naxos]], also called Chora, the Greek word for town. The other notable settlement is [[Apollonas]], which grew up around the island's [[Naxos Quarry|marble quarry]]. The island has white beaches, cypress trees and clear blue water.\n\nSculptors and masons across Greece sought its pure white marble, and Naxian stone went into the [[Sanctuary of Olympia]] and the [[Akropolis Sanctuary]] in [[Athens]]. Emery was mined near the [[Routsouna Waterfall]]. The island made enough [[wine]] to export. In the 5th century BCE work began on its own [[Temple of Apollo, Naxos|temple of Apollo]], but it was never finished.\n\nThe island's banner shows a *kantharos* between bunches of [[grape]]s, like the coins struck there, and recalls both its wine and its devotion to [[Dionysos]]. In the 5th century BCE it was divided into four regions named for its myths: [[Ariadne's Fate]], [[Maenad's Hills]], [[Marble Bay]] and [[Zeus' Cove]]."
+    },
+    {
+      "heading": "Myth",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "Greek myth made Naxos the birthplace of Dionysos and of the [[Aloadai]], giants who were sons of [[Poseidon]] and [[Iphimedeia]]. It was also the island where [[Theseus]] left the Kretan princess [[Ariadne]], who died there afterward.",
+      "certainty": "canon"
+    },
+    {
+      "heading": "Myrrine and the Parian revolt",
+      "media": [
+        "Assassin's Creed: Odyssey"
+      ],
+      "body": "Some time before the [[Peloponnesian War]], [[Myrrine]], daughter of King [[Leonidas I of Sparta]], came to Naxos and became its oligarch.\n\nNaxos controlled the neighboring islands of [[Paros Island|Paros]] and [[Andros]], and the Parians resented it. Under [[Silanos]], ||who was secretly a member of the [[Peloponnesian League (Cult of Kosmos)|Peloponnesian League]] branch of the [[Cult of Kosmos]]||, they gathered strength and challenged the island. ||With help from the [[Sparta]]ns and the *[[Mercenary|misthios]]* [[Kassandra]], the Naxians under Myrrine defeated Silanos and his forces.||"
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Kyklades",
+      "kind": "part-of",
+      "label": "island group"
+    },
+    {
+      "to": "Paros Island",
+      "kind": "ruled",
+      "label": "neighboring island",
+      "note": "Naxos controlled Paros until the Parians challenged it."
+    },
+    {
+      "to": "Andros",
+      "kind": "ruled",
+      "label": "neighboring island",
+      "note": "Naxos controlled Andros as well."
+    },
+    {
+      "to": "Silanos",
+      "kind": "enemy-of",
+      "label": "Parian leader",
+      "note": "He led the Parians against Naxos."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "Myrrine rules the island, and Kassandra helps its people against the Parian uprising."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "setting"
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In *Assassin's Creed: Odyssey* the island carries the epithet \"Vineyard of Dionysos\", but Ubisoft's own site for the game calls it \"White Marble Islands\", after its marble production.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Naxos Island",
+      "url": "https://assassinscreed.fandom.com/wiki/Naxos_Island",
+      "site": "acwiki"
+    },
+    {
+      "title": "Assassin's Creed: Odyssey - Worlds: Paradise Islands",
+      "url": "https://assassinscreed.ubisoft.com/game/en-us/odyssey/map/paradise-islands",
+      "site": "ubisoft"
+    }
+  ]
+}

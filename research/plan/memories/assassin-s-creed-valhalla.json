@@ -1,0 +1,2898 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "count": 315,
+  "chains": [
+    [
+      {
+        "title": "Prologue (Valhalla)",
+        "slug": "prologue-valhalla",
+        "path": "research/cache/acwiki/text/pr/prologue-valhalla.wiki",
+        "date": "856",
+        "location": "Heillboer, Rygjafylke, Norway",
+        "source": "Eivor Varinsdottir",
+        "length": 14015
+      },
+      {
+        "title": "Honor Bound",
+        "slug": "honor-bound",
+        "path": "research/cache/acwiki/text/ho/honor-bound.wiki",
+        "date": "872 CE",
+        "location": "Rygjafylke, Norway",
+        "source": "Eivor Varinsdottir",
+        "length": 15083
+      },
+      {
+        "title": "A Seer's Solace",
+        "slug": "a-seer-s-solace",
+        "path": "research/cache/acwiki/text/a-/a-seer-s-solace.wiki",
+        "date": "872 CE",
+        "location": "Fornburg, Norway",
+        "source": "Eivor Varinsdottir",
+        "length": 9208
+      },
+      {
+        "title": "Family Matters",
+        "slug": "family-matters",
+        "path": "research/cache/acwiki/text/fa/family-matters.wiki",
+        "date": "872 CE",
+        "location": "Fornburg, Rygjafylke, Norway",
+        "source": "Eivor Varinsdottir",
+        "length": 14389
+      },
+      {
+        "title": "The Prodigal Prince",
+        "slug": "the-prodigal-prince",
+        "path": "research/cache/acwiki/text/th/the-prodigal-prince.wiki",
+        "date": "872 CE",
+        "location": "Fornburg, Rygjafylke, Norway",
+        "source": "Eivor Varinsdottir",
+        "length": 17935
+      },
+      {
+        "title": "Rude Awakening",
+        "slug": "rude-awakening",
+        "path": "research/cache/acwiki/text/ru/rude-awakening.wiki",
+        "date": "872 CE",
+        "location": "Rygjafylke, Norway",
+        "source": "Eivor Varinsdottir",
+        "length": 11163
+      },
+      {
+        "title": "A Cruel Destiny",
+        "slug": "a-cruel-destiny",
+        "path": "research/cache/acwiki/text/a-/a-cruel-destiny.wiki",
+        "date": "872 CE",
+        "location": "Agder, Rygjafylke, Norway",
+        "source": "Eivor Varinsdottir",
+        "length": 12841
+      },
+      {
+        "title": "Birthrights",
+        "slug": "birthrights",
+        "path": "research/cache/acwiki/text/bi/birthrights.wiki",
+        "date": "872 CE",
+        "location": "Alrekstad, Hordafylke, Norway",
+        "source": "Eivor Varinsdottir",
+        "length": 18077
+      },
+      {
+        "title": "The Seas of Fate",
+        "slug": "the-seas-of-fate",
+        "path": "research/cache/acwiki/text/th/the-seas-of-fate.wiki",
+        "date": "December 872 CE",
+        "location": "Fornburg, Rygjafylke, Norway",
+        "source": "Eivor Varinsdottir",
+        "length": 13329
+      },
+      {
+        "title": "The Swan-Road Home",
+        "slug": "the-swan-road-home",
+        "path": "research/cache/acwiki/text/th/the-swan-road-home.wiki",
+        "date": "January 873 CE",
+        "location": "Ledecestrescire, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 9595
+      },
+      {
+        "title": "Unwelcome",
+        "slug": "unwelcome",
+        "path": "research/cache/acwiki/text/un/unwelcome.wiki",
+        "date": "873 CE",
+        "location": "Ledecestrescire, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 7894
+      },
+      {
+        "title": "Settling Down",
+        "slug": "settling-down",
+        "path": "research/cache/acwiki/text/se/settling-down.wiki",
+        "date": "873 CE",
+        "location": "Ravensthorpe, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 11995
+      },
+      {
+        "title": "The Alliance Map",
+        "slug": "the-alliance-map",
+        "path": "research/cache/acwiki/text/th/the-alliance-map.wiki",
+        "date": "873 CE",
+        "location": "Ravensthorpe, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 3445
+      },
+      {
+        "title": "The Great Scattered Army",
+        "slug": "the-great-scattered-army",
+        "path": "research/cache/acwiki/text/th/the-great-scattered-army.wiki",
+        "date": "873 CE",
+        "location": "Grantebridgescire, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 10571
+      },
+      {
+        "title": "Orphans of the Fens",
+        "slug": "orphans-of-the-fens",
+        "path": "research/cache/acwiki/text/or/orphans-of-the-fens.wiki",
+        "date": "873 CE",
+        "location": "Grantebridgescire, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 12135
+      },
+      {
+        "title": "Glory Regained",
+        "slug": "glory-regained",
+        "path": "research/cache/acwiki/text/gl/glory-regained.wiki",
+        "date": "873 CE",
+        "location": "Grantebridgescire, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 14392
+      },
+      {
+        "title": "Razing Earnningstone",
+        "slug": "razing-earnningstone",
+        "path": "research/cache/acwiki/text/ra/razing-earnningstone.wiki",
+        "date": "873 CE",
+        "location": "Earnningstone, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 4668
+      },
+      {
+        "title": "The Stench of Treachery",
+        "slug": "the-stench-of-treachery",
+        "path": "research/cache/acwiki/text/th/the-stench-of-treachery.wiki",
+        "date": "873",
+        "location": "Grantebridgescire, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 34532
+      },
+      {
+        "title": "An Island of Eels",
+        "slug": "an-island-of-eels",
+        "path": "research/cache/acwiki/text/an/an-island-of-eels.wiki",
+        "date": "873 CE",
+        "location": "Isle of Ely Monastery, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 25529
+      },
+      {
+        "title": "Reporting on Grantebridgescire",
+        "slug": "reporting-on-grantebridgescire",
+        "path": "research/cache/acwiki/text/re/reporting-on-grantebridgescire.wiki",
+        "date": "873 CE",
+        "location": "Ravensthorpe, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2784
+      },
+      {
+        "title": "The Sons of Ragnar",
+        "slug": "the-sons-of-ragnar",
+        "path": "research/cache/acwiki/text/th/the-sons-of-ragnar.wiki",
+        "date": "873 CE",
+        "location": "Ledecestrescire, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 37351
+      },
+      {
+        "title": "Bartering",
+        "slug": "bartering",
+        "path": "research/cache/acwiki/text/ba/bartering.wiki",
+        "date": "873 CE",
+        "location": "Tonnastadir, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 15875
+      },
+      {
+        "title": "Rumors of Ledecestre",
+        "slug": "rumors-of-ledecestre",
+        "path": "research/cache/acwiki/text/ru/rumors-of-ledecestre.wiki",
+        "date": "873 CE",
+        "location": "Ledecestre, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 12663
+      },
+      {
+        "title": "The Walls of Templebrough",
+        "slug": "the-walls-of-templebrough",
+        "path": "research/cache/acwiki/text/th/the-walls-of-templebrough.wiki",
+        "date": "873 CE",
+        "location": "Templebrough Fort, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 11022
+      },
+      {
+        "title": "Tilting the Balance",
+        "slug": "tilting-the-balance",
+        "path": "research/cache/acwiki/text/ti/tilting-the-balance.wiki",
+        "date": "873 CE",
+        "location": "Ledecestrescire, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 16863
+      },
+      {
+        "title": "Heavy is the Head",
+        "slug": "heavy-is-the-head",
+        "path": "research/cache/acwiki/text/he/heavy-is-the-head.wiki",
+        "date": "873 CE",
+        "location": "Ledecestrescire, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 24259
+      },
+      {
+        "title": "Hunted (Valhalla)",
+        "slug": "hunted-valhalla",
+        "path": "research/cache/acwiki/text/hu/hunted-valhalla.wiki",
+        "date": "873 CE",
+        "location": "Venonis, Ledecestrescire, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2237
+      },
+      {
+        "title": "Reporting on Ledecestrescire",
+        "slug": "reporting-on-ledecestrescire",
+        "path": "research/cache/acwiki/text/re/reporting-on-ledecestrescire.wiki",
+        "date": "873 CE",
+        "location": "Ravensthorpe, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 3448
+      },
+      {
+        "title": "A Toast to our Success",
+        "slug": "a-toast-to-our-success",
+        "path": "research/cache/acwiki/text/a-/a-toast-to-our-success.wiki",
+        "date": "873 CE",
+        "location": "Ravensthorpe, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 6882
+      },
+      {
+        "title": "Uninvited Guests",
+        "slug": "uninvited-guests",
+        "path": "research/cache/acwiki/text/un/uninvited-guests.wiki",
+        "date": "873 CE",
+        "location": "Ravensthorpe, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 8039
+      },
+      {
+        "title": "Kingmaker",
+        "slug": "kingmaker",
+        "path": "research/cache/acwiki/text/ki/kingmaker.wiki",
+        "date": "873 CE",
+        "location": "Kingdom of East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 20741
+      },
+      {
+        "title": "The Measure of a Norseman",
+        "slug": "the-measure-of-a-norseman",
+        "path": "research/cache/acwiki/text/th/the-measure-of-a-norseman.wiki",
+        "date": "873 CE",
+        "location": "Kingdom of East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 16751
+      },
+      {
+        "title": "A Triumphant Return",
+        "slug": "a-triumphant-return",
+        "path": "research/cache/acwiki/text/a-/a-triumphant-return.wiki",
+        "date": "873 CE",
+        "location": "Kingdom of East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 21006
+      },
+      {
+        "title": "Raising Iron",
+        "slug": "raising-iron",
+        "path": "research/cache/acwiki/text/ra/raising-iron.wiki",
+        "date": "873 CE",
+        "location": "Kingdom of East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 14468
+      },
+      {
+        "title": "A Fury from the Sea",
+        "slug": "a-fury-from-the-sea",
+        "path": "research/cache/acwiki/text/a-/a-fury-from-the-sea.wiki",
+        "date": "873 CE",
+        "location": "Burgh Castle, Kingdom of East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 24430
+      },
+      {
+        "title": "Wedding Horns",
+        "slug": "wedding-horns",
+        "path": "research/cache/acwiki/text/we/wedding-horns.wiki",
+        "date": "873 CE",
+        "location": "Elmenham, Kingdom of East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 33994
+      },
+      {
+        "title": "Reporting on East Anglia",
+        "slug": "reporting-on-east-anglia",
+        "path": "research/cache/acwiki/text/re/reporting-on-east-anglia.wiki",
+        "date": "873 CE",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2869
+      },
+      {
+        "title": "Walls and Shadows",
+        "slug": "walls-and-shadows",
+        "path": "research/cache/acwiki/text/wa/walls-and-shadows.wiki",
+        "date": "873 CE",
+        "location": "Lunden, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 25683
+      },
+      {
+        "title": "Smashing the Compass",
+        "slug": "smashing-the-compass",
+        "path": "research/cache/acwiki/text/sm/smashing-the-compass.wiki",
+        "date": "873 CE",
+        "location": "Lunden, Danelaw",
+        "source": "Eivor Varinsdottir",
+        "length": 16458
+      },
+      {
+        "title": "Reporting on Lunden",
+        "slug": "reporting-on-lunden",
+        "path": "research/cache/acwiki/text/re/reporting-on-lunden.wiki",
+        "date": "873 CE",
+        "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2874
+      },
+      {
+        "title": "Brewing Rebellion",
+        "slug": "brewing-rebellion",
+        "path": "research/cache/acwiki/text/br/brewing-rebellion.wiki",
+        "date": "c. 874",
+        "location": "Oxenefordscire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 34365
+      },
+      {
+        "title": "Chipping Away",
+        "slug": "chipping-away",
+        "path": "research/cache/acwiki/text/ch/chipping-away.wiki",
+        "date": "c. 874 CE",
+        "location": "Oxenefordscire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 6640
+      },
+      {
+        "title": "Ringing Cyne Belle",
+        "slug": "ringing-cyne-belle",
+        "path": "research/cache/acwiki/text/ri/ringing-cyne-belle.wiki",
+        "date": "c. 874",
+        "location": "Derelict Shrine of Camulus, Oxenefordscire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 5613
+      },
+      {
+        "title": "The Saga Stone",
+        "slug": "the-saga-stone",
+        "path": "research/cache/acwiki/text/th/the-saga-stone.wiki",
+        "date": "c. 874 CE",
+        "location": "Cyne Belle Castle, Oxenefordscire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 17085
+      },
+      {
+        "title": "Reporting on Oxenefordscire",
+        "slug": "reporting-on-oxenefordscire",
+        "path": "research/cache/acwiki/text/re/reporting-on-oxenefordscire.wiki",
+        "date": "c. 874",
+        "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 3081
+      },
+      {
+        "title": "The Abbot's Gambit",
+        "slug": "the-abbot-s-gambit",
+        "path": "research/cache/acwiki/text/th/the-abbot-s-gambit.wiki",
+        "date": "c. 874",
+        "location": "Cent, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 30187
+      },
+      {
+        "title": "Puppets and Prisoners",
+        "slug": "puppets-and-prisoners",
+        "path": "research/cache/acwiki/text/pu/puppets-and-prisoners.wiki",
+        "date": "c. 874",
+        "location": "Folcanstan, Cent, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 28809
+      },
+      {
+        "title": "The Man Behind the Man",
+        "slug": "the-man-behind-the-man",
+        "path": "research/cache/acwiki/text/th/the-man-behind-the-man.wiki",
+        "date": "c. 874",
+        "location": "Rouecistre Fortress, Cent, Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 14020
+      },
+      {
+        "title": "A Bloody Welcome",
+        "slug": "a-bloody-welcome",
+        "path": "research/cache/acwiki/text/a-/a-bloody-welcome.wiki",
+        "date": "c. 874",
+        "location": "Cent, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 21648
+      },
+      {
+        "title": "Reporting on Cent",
+        "slug": "reporting-on-cent",
+        "path": "research/cache/acwiki/text/re/reporting-on-cent.wiki",
+        "date": "c. 875",
+        "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2779
+      },
+      {
+        "title": "A Brewing Storm",
+        "slug": "a-brewing-storm",
+        "path": "research/cache/acwiki/text/a-/a-brewing-storm.wiki",
+        "date": "c. 875",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 9379
+      },
+      {
+        "title": "The Welcoming Party",
+        "slug": "the-welcoming-party",
+        "path": "research/cache/acwiki/text/th/the-welcoming-party.wiki",
+        "date": "c. 874",
+        "location": "Jorvik, Kingdom of Northumbria",
+        "source": "Eivor Varinsdottir",
+        "length": 22849
+      },
+      {
+        "title": "Burning the Firebrand",
+        "slug": "burning-the-firebrand",
+        "path": "research/cache/acwiki/text/bu/burning-the-firebrand.wiki",
+        "date": "c. 874",
+        "location": "Jorvik, Kingdom of Northumbria",
+        "source": "Eivor Varinsdottir",
+        "length": 21744
+      },
+      {
+        "title": "Pricking the Needle",
+        "slug": "pricking-the-needle",
+        "path": "research/cache/acwiki/text/pr/pricking-the-needle.wiki",
+        "date": "c. 874",
+        "location": "Jorvik, Kingdom of Jorvik",
+        "source": "Eivor Varinsdottir",
+        "length": 20056
+      },
+      {
+        "title": "Closing the Vault",
+        "slug": "closing-the-vault",
+        "path": "research/cache/acwiki/text/cl/closing-the-vault.wiki",
+        "date": "c. 874",
+        "location": "Jorvik, Kingdom of Northumbria",
+        "source": "Eivor Varinsdottir",
+        "length": 26935
+      },
+      {
+        "title": "Reporting on Jorvik",
+        "slug": "reporting-on-jorvik",
+        "path": "research/cache/acwiki/text/re/reporting-on-jorvik.wiki",
+        "date": "c. 875",
+        "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 3027
+      },
+      {
+        "title": "A Noble Escort",
+        "slug": "a-noble-escort",
+        "path": "research/cache/acwiki/text/a-/a-noble-escort.wiki",
+        "date": "c. 875",
+        "location": "Ravensthorpe, Ledecestrescire, Danish MerciaBotolphston, Lincolnscire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 18996
+      },
+      {
+        "title": "Homecoming (Valhalla)",
+        "slug": "homecoming-valhalla",
+        "path": "research/cache/acwiki/text/ho/homecoming-valhalla.wiki",
+        "date": "c. 875",
+        "location": "Lincoln, Lincolnscire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 17585
+      },
+      {
+        "title": "In the Absence of an Ealdorman",
+        "slug": "in-the-absence-of-an-ealdorman",
+        "path": "research/cache/acwiki/text/in/in-the-absence-of-an-ealdorman.wiki",
+        "date": "c. 875",
+        "location": "Lincoln, Lincolnscire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 25519
+      },
+      {
+        "title": "Salve for a Fresh Wound",
+        "slug": "salve-for-a-fresh-wound",
+        "path": "research/cache/acwiki/text/sa/salve-for-a-fresh-wound.wiki",
+        "date": "c. 875",
+        "location": "Lincolnscire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 17484
+      },
+      {
+        "title": "Where the Stone Falls",
+        "slug": "where-the-stone-falls",
+        "path": "research/cache/acwiki/text/wh/where-the-stone-falls.wiki",
+        "date": "c. 875",
+        "location": "Lincoln, Lincolnscire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 21371
+      },
+      {
+        "title": "A Sword-Shower in Anecastre",
+        "slug": "a-sword-shower-in-anecastre",
+        "path": "research/cache/acwiki/text/a-/a-sword-shower-in-anecastre.wiki",
+        "date": "c. 875",
+        "location": "Anecastre, Lincolnscire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 21782
+      },
+      {
+        "title": "Reporting on Lincolnscire",
+        "slug": "reporting-on-lincolnscire",
+        "path": "research/cache/acwiki/text/re/reporting-on-lincolnscire.wiki",
+        "date": "c. 875",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 9170
+      },
+      {
+        "title": "An Uncommon Proposition",
+        "slug": "an-uncommon-proposition",
+        "path": "research/cache/acwiki/text/an/an-uncommon-proposition.wiki",
+        "date": "c. 875",
+        "location": "Essex, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 25820
+      },
+      {
+        "title": "Old Wounds",
+        "slug": "old-wounds",
+        "path": "research/cache/acwiki/text/ol/old-wounds.wiki",
+        "date": "c. 875",
+        "location": "Essex, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 21674
+      },
+      {
+        "title": "Taken",
+        "slug": "taken",
+        "path": "research/cache/acwiki/text/ta/taken.wiki",
+        "date": "c. 875",
+        "location": "Essex, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 9776
+      },
+      {
+        "title": "Twists and Turns",
+        "slug": "twists-and-turns",
+        "path": "research/cache/acwiki/text/tw/twists-and-turns.wiki",
+        "date": "c. 875",
+        "location": "Essexe, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 14470
+      },
+      {
+        "title": "Reporting on Essexe",
+        "slug": "reporting-on-essexe",
+        "path": "research/cache/acwiki/text/re/reporting-on-essexe.wiki",
+        "date": "c. 875",
+        "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 1708
+      },
+      {
+        "title": "Reaver of the South",
+        "slug": "reaver-of-the-south",
+        "path": "research/cache/acwiki/text/re/reaver-of-the-south.wiki",
+        "date": "c. 875",
+        "location": "Suthsexe, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 28551
+      },
+      {
+        "title": "Arrive Unexpected",
+        "slug": "arrive-unexpected",
+        "path": "research/cache/acwiki/text/ar/arrive-unexpected.wiki",
+        "date": "c. 875",
+        "location": "Suthsexe, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 11960
+      },
+      {
+        "title": "Let Them Eat Ashes",
+        "slug": "let-them-eat-ashes",
+        "path": "research/cache/acwiki/text/le/let-them-eat-ashes.wiki",
+        "date": "c. 875",
+        "location": "Guildford, Suthsexe, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 6365
+      },
+      {
+        "title": "Storming the Walls",
+        "slug": "storming-the-walls",
+        "path": "research/cache/acwiki/text/st/storming-the-walls.wiki",
+        "date": "c. 875",
+        "location": "Portcestre, Suthsexe, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 33619
+      },
+      {
+        "title": "Of All That Has Passed...",
+        "slug": "of-all-that-has-passed",
+        "path": "research/cache/acwiki/text/of/of-all-that-has-passed.wiki",
+        "date": "c. 875",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 14240
+      },
+      {
+        "title": "Reporting on Suthsexe",
+        "slug": "reporting-on-suthsexe",
+        "path": "research/cache/acwiki/text/re/reporting-on-suthsexe.wiki",
+        "date": "c. 875",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2790
+      },
+      {
+        "title": "Reap What Was Sown",
+        "slug": "reap-what-was-sown",
+        "path": "research/cache/acwiki/text/re/reap-what-was-sown.wiki",
+        "date": "c. 875",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 4072
+      }
+    ],
+    [
+      {
+        "title": "Strangers Bearing Gifts",
+        "slug": "strangers-bearing-gifts",
+        "path": "research/cache/acwiki/text/st/strangers-bearing-gifts.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 11654
+      },
+      {
+        "title": "To Francia",
+        "slug": "to-francia",
+        "path": "research/cache/acwiki/text/to/to-francia.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Danish MerciaMelunois, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 2421
+      },
+      {
+        "title": "Warlord of Melun",
+        "slug": "warlord-of-melun",
+        "path": "research/cache/acwiki/text/wa/warlord-of-melun.wiki",
+        "date": "886",
+        "location": "Melunois, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 14242
+      },
+      {
+        "title": "The Rot in the Slums",
+        "slug": "the-rot-in-the-slums",
+        "path": "research/cache/acwiki/text/th/the-rot-in-the-slums.wiki",
+        "date": "886",
+        "location": "Paris, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 36917
+      },
+      {
+        "title": "Majesty in the Dark",
+        "slug": "majesty-in-the-dark",
+        "path": "research/cache/acwiki/text/ma/majesty-in-the-dark.wiki",
+        "date": "886",
+        "location": "Paris, West FranciaMelun, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 19001
+      },
+      {
+        "title": "The Missing Queen",
+        "slug": "the-missing-queen",
+        "path": "research/cache/acwiki/text/th/the-missing-queen.wiki",
+        "date": "886",
+        "location": "Evresin, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 8311
+      },
+      {
+        "title": "Sister of Sorrow",
+        "slug": "sister-of-sorrow",
+        "path": "research/cache/acwiki/text/si/sister-of-sorrow.wiki",
+        "date": "886",
+        "location": "Evresin, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 22943
+      },
+      {
+        "title": "The Queen's Gambit",
+        "slug": "the-queen-s-gambit",
+        "path": "research/cache/acwiki/text/th/the-queen-s-gambit.wiki",
+        "date": "886",
+        "location": "Evresin, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 12194
+      },
+      {
+        "title": "Honor and Enemies",
+        "slug": "honor-and-enemies",
+        "path": "research/cache/acwiki/text/ho/honor-and-enemies.wiki",
+        "date": "886",
+        "location": "Paris, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 25644
+      },
+      {
+        "title": "Fire From Heaven",
+        "slug": "fire-from-heaven",
+        "path": "research/cache/acwiki/text/fi/fire-from-heaven.wiki",
+        "date": "886",
+        "location": "Paris, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 9817
+      },
+      {
+        "title": "Dark Before Dawn",
+        "slug": "dark-before-dawn",
+        "path": "research/cache/acwiki/text/da/dark-before-dawn.wiki",
+        "date": "c. 886",
+        "location": "Paris, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 10274
+      },
+      {
+        "title": "The Siege of Paris (memory)",
+        "slug": "the-siege-of-paris-memory",
+        "path": "research/cache/acwiki/text/th/the-siege-of-paris-memory.wiki",
+        "date": "886",
+        "location": "Paris, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 14343
+      },
+      {
+        "title": "The Count of Paris",
+        "slug": "the-count-of-paris",
+        "path": "research/cache/acwiki/text/th/the-count-of-paris.wiki",
+        "date": "c. 886",
+        "location": "Paris, West FranciaMelun, Melunois, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 32952
+      },
+      {
+        "title": "Skal!",
+        "slug": "skal",
+        "path": "research/cache/acwiki/text/sk/skal.wiki",
+        "date": "c. 886",
+        "location": "Melun, Melunois, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 19466
+      },
+      {
+        "title": "Fire and Faith",
+        "slug": "fire-and-faith",
+        "path": "research/cache/acwiki/text/fi/fire-and-faith.wiki",
+        "date": "c. 887",
+        "location": "West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 23158
+      },
+      {
+        "title": "Madness of King Charles",
+        "slug": "madness-of-king-charles",
+        "path": "research/cache/acwiki/text/ma/madness-of-king-charles.wiki",
+        "date": "887",
+        "location": "Amiens, Amienois, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 18148
+      },
+      {
+        "title": "Victory",
+        "slug": "victory",
+        "path": "research/cache/acwiki/text/vi/victory.wiki",
+        "date": "887",
+        "location": "Melun, Melunois, West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 10470
+      },
+      {
+        "title": "Homecoming (The Siege of Paris)",
+        "slug": "homecoming-the-siege-of-paris",
+        "path": "research/cache/acwiki/text/ho/homecoming-the-siege-of-paris.wiki",
+        "date": "887",
+        "location": "Ravensthorpe, Ledecestrescire, Danelaw",
+        "source": "Eivor Varinsdottir",
+        "length": 3375
+      }
+    ],
+    [
+      {
+        "title": "Restless Dreams",
+        "slug": "restless-dreams",
+        "path": "research/cache/acwiki/text/re/restless-dreams.wiki",
+        "date": "",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 11668
+      },
+      {
+        "title": "The Rescue (Valhalla)",
+        "slug": "the-rescue-valhalla",
+        "path": "research/cache/acwiki/text/th/the-rescue-valhalla.wiki",
+        "date": "",
+        "location": "Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 11209
+      },
+      {
+        "title": "Gift to the God",
+        "slug": "gift-to-the-god",
+        "path": "research/cache/acwiki/text/gi/gift-to-the-god.wiki",
+        "date": "",
+        "location": "Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 26536
+      },
+      {
+        "title": "Seeking Shelter",
+        "slug": "seeking-shelter",
+        "path": "research/cache/acwiki/text/se/seeking-shelter.wiki",
+        "date": "",
+        "location": "Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 8632
+      },
+      {
+        "title": "Crystal Cave",
+        "slug": "crystal-cave",
+        "path": "research/cache/acwiki/text/cr/crystal-cave.wiki",
+        "date": "",
+        "location": "Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 5131
+      },
+      {
+        "title": "Finding Fritjof",
+        "slug": "finding-fritjof",
+        "path": "research/cache/acwiki/text/fi/finding-fritjof.wiki",
+        "date": "",
+        "location": "Gullnámar, Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 27597
+      },
+      {
+        "title": "The Scholar and the Sunstone",
+        "slug": "the-scholar-and-the-sunstone",
+        "path": "research/cache/acwiki/text/th/the-scholar-and-the-sunstone.wiki",
+        "date": "",
+        "location": "Hreidmar Palace, Gullnámar, Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 21681
+      },
+      {
+        "title": "The Vault of the Ancients",
+        "slug": "the-vault-of-the-ancients",
+        "path": "research/cache/acwiki/text/th/the-vault-of-the-ancients.wiki",
+        "date": "",
+        "location": "Old City, Gullnámar, Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 23410
+      },
+      {
+        "title": "The Masters",
+        "slug": "the-masters",
+        "path": "research/cache/acwiki/text/th/the-masters.wiki",
+        "date": "",
+        "location": "Vangrinn, Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 19997
+      },
+      {
+        "title": "Forging Bonds",
+        "slug": "forging-bonds",
+        "path": "research/cache/acwiki/text/fo/forging-bonds.wiki",
+        "date": "",
+        "location": "Vangrinn, Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 11398
+      },
+      {
+        "title": "Warpath",
+        "slug": "warpath",
+        "path": "research/cache/acwiki/text/wa/warpath.wiki",
+        "date": "",
+        "location": "Vangrinn, Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 9934
+      },
+      {
+        "title": "Pride of the Aesir",
+        "slug": "pride-of-the-aesir",
+        "path": "research/cache/acwiki/text/pr/pride-of-the-aesir.wiki",
+        "date": "",
+        "location": "Vangrinn, Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 15371
+      },
+      {
+        "title": "Beyond Fear",
+        "slug": "beyond-fear",
+        "path": "research/cache/acwiki/text/be/beyond-fear.wiki",
+        "date": "",
+        "location": "Southeast of Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 5042
+      },
+      {
+        "title": "The Reckoning",
+        "slug": "the-reckoning",
+        "path": "research/cache/acwiki/text/th/the-reckoning.wiki",
+        "date": "",
+        "location": "Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 17346
+      }
+    ],
+    [
+      {
+        "title": "A River to Raid",
+        "slug": "a-river-to-raid",
+        "path": "research/cache/acwiki/text/a-/a-river-to-raid.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Danish MerciaRiver Exe, Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 7258
+      },
+      {
+        "title": "The Legend of Saint George",
+        "slug": "the-legend-of-saint-george",
+        "path": "research/cache/acwiki/text/th/the-legend-of-saint-george.wiki",
+        "date": "870s",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2180
+      },
+      {
+        "title": "Treasures of River Exe",
+        "slug": "treasures-of-river-exe",
+        "path": "research/cache/acwiki/text/tr/treasures-of-river-exe.wiki",
+        "date": "870s",
+        "location": "Kingdom of Wessex",
+        "source": "Eivor Varinsdottir",
+        "length": 1627
+      },
+      {
+        "title": "The Legacy of Saint George",
+        "slug": "the-legacy-of-saint-george",
+        "path": "research/cache/acwiki/text/th/the-legacy-of-saint-george.wiki",
+        "date": "c. 873",
+        "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2393
+      },
+      {
+        "title": "Treasures of River Dee",
+        "slug": "treasures-of-river-dee",
+        "path": "research/cache/acwiki/text/tr/treasures-of-river-dee.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 1625
+      },
+      {
+        "title": "The Sword of Saint George",
+        "slug": "the-sword-of-saint-george",
+        "path": "research/cache/acwiki/text/th/the-sword-of-saint-george.wiki",
+        "date": "870s",
+        "location": "Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2599
+      },
+      {
+        "title": "The Legend of Lugh",
+        "slug": "the-legend-of-lugh",
+        "path": "research/cache/acwiki/text/th/the-legend-of-lugh.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 3655
+      },
+      {
+        "title": "The Spear of Lugh",
+        "slug": "the-spear-of-lugh",
+        "path": "research/cache/acwiki/text/th/the-spear-of-lugh.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2593
+      },
+      {
+        "title": "The Ulfberht Sword",
+        "slug": "the-ulfberht-sword",
+        "path": "research/cache/acwiki/text/th/the-ulfberht-sword.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 4667
+      },
+      {
+        "title": "Champions of the Faith",
+        "slug": "champions-of-the-faith",
+        "path": "research/cache/acwiki/text/ch/champions-of-the-faith.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 3108
+      },
+      {
+        "title": "England's Protector",
+        "slug": "england-s-protector",
+        "path": "research/cache/acwiki/text/en/england-s-protector.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2004
+      },
+      {
+        "title": "Ireland's Defender",
+        "slug": "ireland-s-defender",
+        "path": "research/cache/acwiki/text/ir/ireland-s-defender.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2406
+      }
+    ],
+    [
+      {
+        "title": "Ostara Festival",
+        "slug": "ostara-festival",
+        "path": "research/cache/acwiki/text/os/ostara-festival.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2499
+      },
+      {
+        "title": "Let's Get Festive",
+        "slug": "let-s-get-festive",
+        "path": "research/cache/acwiki/text/le/let-s-get-festive.wiki",
+        "date": "c. 873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2341
+      },
+      {
+        "title": "Egg Hunt",
+        "slug": "egg-hunt",
+        "path": "research/cache/acwiki/text/eg/egg-hunt.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 3122
+      },
+      {
+        "title": "The May Queen",
+        "slug": "the-may-queen",
+        "path": "research/cache/acwiki/text/th/the-may-queen.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 5743
+      },
+      {
+        "title": "Spiritual Defense",
+        "slug": "spiritual-defense",
+        "path": "research/cache/acwiki/text/sp/spiritual-defense.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 4627
+      },
+      {
+        "title": "Braun's Folly",
+        "slug": "braun-s-folly",
+        "path": "research/cache/acwiki/text/br/braun-s-folly.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 1998
+      },
+      {
+        "title": "Twirling Targets",
+        "slug": "twirling-targets",
+        "path": "research/cache/acwiki/text/tw/twirling-targets.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2544
+      },
+      {
+        "title": "Yule Brawl",
+        "slug": "yule-brawl",
+        "path": "research/cache/acwiki/text/yu/yule-brawl.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2727
+      }
+    ],
+    [
+      {
+        "title": "A Fated Encounter",
+        "slug": "a-fated-encounter",
+        "path": "research/cache/acwiki/text/a-/a-fated-encounter.wiki",
+        "date": "c. 878",
+        "location": "Ravensthorpe, Ledecestrescire, MerciaIsle of Skye, Scotland",
+        "source": "Eivor Varinsdottir",
+        "length": 1550
+      },
+      {
+        "title": "A Distorted Dream",
+        "slug": "a-distorted-dream",
+        "path": "research/cache/acwiki/text/a-/a-distorted-dream.wiki",
+        "date": "",
+        "location": "Ravensthorpe, Ledecestrescire, Danish MerciaIsle of Skye",
+        "source": "Eivor Varinsdottir",
+        "length": 8063
+      },
+      {
+        "title": "Tossing and Turning",
+        "slug": "tossing-and-turning",
+        "path": "research/cache/acwiki/text/to/tossing-and-turning.wiki",
+        "date": "",
+        "location": "Isle of Skye",
+        "source": "Eivor Varinsdottir",
+        "length": 20279
+      },
+      {
+        "title": "Night and Day",
+        "slug": "night-and-day",
+        "path": "research/cache/acwiki/text/ni/night-and-day.wiki",
+        "date": "",
+        "location": "Isle of Skye",
+        "source": "Eivor Varinsdottir",
+        "length": 14482
+      },
+      {
+        "title": "Counting Sheep",
+        "slug": "counting-sheep",
+        "path": "research/cache/acwiki/text/co/counting-sheep.wiki",
+        "date": "",
+        "location": "Isle of Skye",
+        "source": "Eivor Varinsdottir",
+        "length": 10736
+      },
+      {
+        "title": "What Dreams May Come",
+        "slug": "what-dreams-may-come",
+        "path": "research/cache/acwiki/text/wh/what-dreams-may-come.wiki",
+        "date": "",
+        "location": "Cave of Gold, Isle of Skye",
+        "source": "Eivor Varinsdottir",
+        "length": 11056
+      },
+      {
+        "title": "One Last Sleepless Night",
+        "slug": "one-last-sleepless-night",
+        "path": "research/cache/acwiki/text/on/one-last-sleepless-night.wiki",
+        "date": "",
+        "location": "Kiltaraglen, Isle of Skye",
+        "source": "Eivor Varinsdottir",
+        "length": 15411
+      }
+    ],
+    [
+      {
+        "title": "Irish Trade",
+        "slug": "irish-trade",
+        "path": "research/cache/acwiki/text/ir/irish-trade.wiki",
+        "date": "c. 879",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 6221
+      },
+      {
+        "title": "Irish Adventure",
+        "slug": "irish-adventure",
+        "path": "research/cache/acwiki/text/ir/irish-adventure.wiki",
+        "date": "c. 879",
+        "location": "Ravensthorpe, Ledecestrescire, MerciaDublin, Ireland",
+        "source": "Eivor Varinsdottir",
+        "length": 3864
+      },
+      {
+        "title": "Blood Bond",
+        "slug": "blood-bond",
+        "path": "research/cache/acwiki/text/bl/blood-bond.wiki",
+        "date": "c. 879",
+        "location": "Dublin,",
+        "source": "Eivor Varinsdottir",
+        "length": 20509
+      },
+      {
+        "title": "Snaring Thorstein",
+        "slug": "snaring-thorstein",
+        "path": "research/cache/acwiki/text/sn/snaring-thorstein.wiki",
+        "date": "c. 879",
+        "location": "Dublin,",
+        "source": "Eivor Varinsdottir",
+        "length": 9479
+      },
+      {
+        "title": "Rathdown Build Up",
+        "slug": "rathdown-build-up",
+        "path": "research/cache/acwiki/text/ra/rathdown-build-up.wiki",
+        "date": "c. 879",
+        "location": "Kingdom of Dublin",
+        "source": "Eivor Varinsdottir",
+        "length": 6044
+      },
+      {
+        "title": "Dublin's Reach",
+        "slug": "dublin-s-reach",
+        "path": "research/cache/acwiki/text/du/dublin-s-reach.wiki",
+        "date": "c. 879",
+        "location": "Dublin,",
+        "source": "Eivor Varinsdottir",
+        "length": 6656
+      },
+      {
+        "title": "An Eye for an Eye (Valhalla)",
+        "slug": "an-eye-for-an-eye-valhalla",
+        "path": "research/cache/acwiki/text/an/an-eye-for-an-eye-valhalla.wiki",
+        "date": "879 – 882",
+        "location": "Dublin,",
+        "source": "Eivor Varinsdottir",
+        "length": 4588
+      }
+    ],
+    [
+      {
+        "title": "Sigrblot Festival",
+        "slug": "sigrblot-festival",
+        "path": "research/cache/acwiki/text/si/sigrblot-festival.wiki",
+        "date": "c. 886",
+        "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2734
+      },
+      {
+        "title": "The War Effort",
+        "slug": "the-war-effort",
+        "path": "research/cache/acwiki/text/th/the-war-effort.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 3203
+      },
+      {
+        "title": "Feeding the Wolf",
+        "slug": "feeding-the-wolf",
+        "path": "research/cache/acwiki/text/fe/feeding-the-wolf.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 6557
+      },
+      {
+        "title": "Final Offering",
+        "slug": "final-offering",
+        "path": "research/cache/acwiki/text/fi/final-offering.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2765
+      },
+      {
+        "title": "Test Your Metal",
+        "slug": "test-your-metal",
+        "path": "research/cache/acwiki/text/te/test-your-metal.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 3541
+      },
+      {
+        "title": "War Games",
+        "slug": "war-games",
+        "path": "research/cache/acwiki/text/wa/war-games.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 1679
+      }
+    ],
+    [
+      {
+        "title": "Trade: Dyed in the Wool",
+        "slug": "trade-dyed-in-the-wool",
+        "path": "research/cache/acwiki/text/tr/trade-dyed-in-the-wool.wiki",
+        "date": "879 — 882",
+        "location": "Kingdom of Meath, Ireland",
+        "source": "Eivor Varinsdottir",
+        "length": 2302
+      },
+      {
+        "title": "Trade: Giving Your Words",
+        "slug": "trade-giving-your-words",
+        "path": "research/cache/acwiki/text/tr/trade-giving-your-words.wiki",
+        "date": "879 — 882",
+        "location": "Kingdom of Meath, Ireland",
+        "source": "Eivor Varinsdottir",
+        "length": 2241
+      },
+      {
+        "title": "Trade: Illuminating Event",
+        "slug": "trade-illuminating-event",
+        "path": "research/cache/acwiki/text/tr/trade-illuminating-event.wiki",
+        "date": "879 — 882",
+        "location": "Kingdom of Ulster, Ireland",
+        "source": "Eivor Varinsdottir",
+        "length": 2428
+      },
+      {
+        "title": "Trade: Sweetening the Pot",
+        "slug": "trade-sweetening-the-pot",
+        "path": "research/cache/acwiki/text/tr/trade-sweetening-the-pot.wiki",
+        "date": "879 — 882",
+        "location": "Kingdom of Ulster, Ireland",
+        "source": "Eivor Varinsdottir",
+        "length": 2387
+      },
+      {
+        "title": "Trade: The Ivory Post",
+        "slug": "trade-the-ivory-post",
+        "path": "research/cache/acwiki/text/tr/trade-the-ivory-post.wiki",
+        "date": "879 — 882",
+        "location": "Kingdom of Connacht, Ireland",
+        "source": "Eivor Varinsdottir",
+        "length": 2445
+      },
+      {
+        "title": "Trade: Trouble Brewing",
+        "slug": "trade-trouble-brewing",
+        "path": "research/cache/acwiki/text/tr/trade-trouble-brewing.wiki",
+        "date": "879 – 882",
+        "location": "Kingdom of Connacht, Ireland",
+        "source": "Eivor Varinsdottir",
+        "length": 2485
+      }
+    ],
+    [
+      {
+        "title": "A Challenge from the Gods",
+        "slug": "a-challenge-from-the-gods",
+        "path": "research/cache/acwiki/text/a-/a-challenge-from-the-gods.wiki",
+        "date": "c. 883",
+        "location": "Ledecestrescire, Danelaw",
+        "source": "Eivor Varinsdottir",
+        "length": 9898
+      },
+      {
+        "title": "The Cryptic Tutelage of Hildiran",
+        "slug": "the-cryptic-tutelage-of-hildiran",
+        "path": "research/cache/acwiki/text/th/the-cryptic-tutelage-of-hildiran.wiki",
+        "date": "c. 883",
+        "location": "England",
+        "source": "Eivor Varinsdottir",
+        "length": 6955
+      },
+      {
+        "title": "The All-Seeing Eye",
+        "slug": "the-all-seeing-eye",
+        "path": "research/cache/acwiki/text/th/the-all-seeing-eye.wiki",
+        "date": "c. 888",
+        "location": "Ravensthorpe, Ledecestrescire, Danish MerciaEngland",
+        "source": "Eivor Varinsdottir",
+        "length": 18788
+      }
+    ],
+    [
+      {
+        "title": "A Fiend out of Hell",
+        "slug": "a-fiend-out-of-hell",
+        "path": "research/cache/acwiki/text/a-/a-fiend-out-of-hell.wiki",
+        "date": "c. 873",
+        "location": "East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 8596
+      },
+      {
+        "title": "Prey in the High Hall",
+        "slug": "prey-in-the-high-hall",
+        "path": "research/cache/acwiki/text/pr/prey-in-the-high-hall.wiki",
+        "date": "c. 873",
+        "location": "East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 9313
+      },
+      {
+        "title": "Ever As Fate Must",
+        "slug": "ever-as-fate-must",
+        "path": "research/cache/acwiki/text/ev/ever-as-fate-must.wiki",
+        "date": "c. 873",
+        "location": "East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 6923
+      }
+    ],
+    [
+      {
+        "title": "Last Goodbyes",
+        "slug": "last-goodbyes",
+        "path": "research/cache/acwiki/text/la/last-goodbyes.wiki",
+        "date": "c. 889",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 7770
+      },
+      {
+        "title": "Fare Thee Well, Young Eagle",
+        "slug": "fare-thee-well-young-eagle",
+        "path": "research/cache/acwiki/text/fa/fare-thee-well-young-eagle.wiki",
+        "date": "c. 889",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 3551
+      },
+      {
+        "title": "Fare Thee Well, My Ravens",
+        "slug": "fare-thee-well-my-ravens",
+        "path": "research/cache/acwiki/text/fa/fare-thee-well-my-ravens.wiki",
+        "date": "c. 889",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 3823
+      }
+    ],
+    [
+      {
+        "title": "Oskoreia Festival",
+        "slug": "oskoreia-festival",
+        "path": "research/cache/acwiki/text/os/oskoreia-festival.wiki",
+        "date": "",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 4653
+      },
+      {
+        "title": "Hunting for Honor",
+        "slug": "hunting-for-honor",
+        "path": "research/cache/acwiki/text/hu/hunting-for-honor.wiki",
+        "date": "",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 1418
+      },
+      {
+        "title": "A Measure of Respect",
+        "slug": "a-measure-of-respect",
+        "path": "research/cache/acwiki/text/a-/a-measure-of-respect.wiki",
+        "date": "",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2824
+      }
+    ],
+    [
+      {
+        "title": "The Huntress",
+        "slug": "the-huntress",
+        "path": "research/cache/acwiki/text/th/the-huntress.wiki",
+        "date": "873 CE",
+        "location": "Ledecestrescire, Kingdom of Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 9384
+      },
+      {
+        "title": "Have You Seen This Man?",
+        "slug": "have-you-seen-this-man",
+        "path": "research/cache/acwiki/text/ha/have-you-seen-this-man.wiki",
+        "date": "c. 873 CE",
+        "location": "Ledecestrescire, Danish MerciaLincolnscire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 18626
+      },
+      {
+        "title": "Archery Contest",
+        "slug": "archery-contest",
+        "path": "research/cache/acwiki/text/ar/archery-contest.wiki",
+        "date": "c. 873 CE",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 1110
+      }
+    ],
+    [
+      {
+        "title": "The Mysterious Berserker",
+        "slug": "the-mysterious-berserker",
+        "path": "research/cache/acwiki/text/th/the-mysterious-berserker.wiki",
+        "date": "870s",
+        "location": "East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 7131
+      },
+      {
+        "title": "The Ritual of the Berserker",
+        "slug": "the-ritual-of-the-berserker",
+        "path": "research/cache/acwiki/text/th/the-ritual-of-the-berserker.wiki",
+        "date": "870s",
+        "location": "East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 4968
+      },
+      {
+        "title": "The Vengeance of the Berserker",
+        "slug": "the-vengeance-of-the-berserker",
+        "path": "research/cache/acwiki/text/th/the-vengeance-of-the-berserker.wiki",
+        "date": "870s",
+        "location": "East Anglia",
+        "source": "Eivor Varinsdottir",
+        "length": 5813
+      }
+    ],
+    [
+      {
+        "title": "Yule Festival",
+        "slug": "yule-festival",
+        "path": "research/cache/acwiki/text/yu/yule-festival.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 2490
+      },
+      {
+        "title": "Cow Catcher",
+        "slug": "cow-catcher",
+        "path": "research/cache/acwiki/text/co/cow-catcher.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 6301
+      },
+      {
+        "title": "The Case of the Missing Ale",
+        "slug": "the-case-of-the-missing-ale",
+        "path": "research/cache/acwiki/text/th/the-case-of-the-missing-ale.wiki",
+        "date": "873",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 5198
+      }
+    ],
+    [
+      {
+        "title": "The Baker's Plaint",
+        "slug": "the-baker-s-plaint",
+        "path": "research/cache/acwiki/text/th/the-baker-s-plaint.wiki",
+        "date": "c. 873 CE",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 6786
+      },
+      {
+        "title": "Man of Mystery",
+        "slug": "man-of-mystery",
+        "path": "research/cache/acwiki/text/ma/man-of-mystery.wiki",
+        "date": "870s",
+        "location": "Ledecestrescire, Danish Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 18359
+      }
+    ],
+    [
+      {
+        "title": "A Gift from the Otherworld",
+        "slug": "a-gift-from-the-otherworld",
+        "path": "research/cache/acwiki/text/a-/a-gift-from-the-otherworld.wiki",
+        "date": "880s",
+        "location": "Ravensthorpe, Ledecestrescire, Danish MerciaOdin's CampNiflheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 100324
+      }
+    ],
+    [
+      {
+        "title": "A Little Problem",
+        "slug": "a-little-problem",
+        "path": "research/cache/acwiki/text/a-/a-little-problem.wiki",
+        "date": "873 CE",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 12402
+      }
+    ],
+    [
+      {
+        "title": "A Rivalry for the Ages",
+        "slug": "a-rivalry-for-the-ages",
+        "path": "research/cache/acwiki/text/a-/a-rivalry-for-the-ages.wiki",
+        "date": "873 CE",
+        "location": "Ravensthorpe, Ledecestrescire, Danish MerciaLunden, Danelaw",
+        "source": "Eivor Varinsdottir",
+        "length": 3931
+      }
+    ],
+    [
+      {
+        "title": "Heroic Scholar",
+        "slug": "heroic-scholar",
+        "path": "research/cache/acwiki/text/he/heroic-scholar.wiki",
+        "date": "",
+        "location": "Svartálfaheimr",
+        "source": "Eivor Varinsdottir",
+        "length": 4061
+      }
+    ],
+    [
+      {
+        "title": "Hidden",
+        "slug": "hidden",
+        "path": "research/cache/acwiki/text/hi/hidden.wiki",
+        "date": "886 – 888",
+        "location": "West Francia",
+        "source": "Eivor Varinsdottir",
+        "length": 9671
+      }
+    ],
+    [
+      {
+        "title": "Pending Deliveries",
+        "slug": "pending-deliveries",
+        "path": "research/cache/acwiki/text/pe/pending-deliveries.wiki",
+        "date": "873 CE",
+        "location": "Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 5678
+      }
+    ],
+    [
+      {
+        "title": "The Lost Drengir of Ragnar Lothbrok",
+        "slug": "the-lost-drengir-of-ragnar-lothbrok",
+        "path": "research/cache/acwiki/text/th/the-lost-drengir-of-ragnar-lothbrok.wiki",
+        "date": "878 CE",
+        "location": "",
+        "source": "Eivor Varinsdottir",
+        "length": 20139
+      }
+    ],
+    [
+      {
+        "title": "The Raven and the Cuckoo",
+        "slug": "the-raven-and-the-cuckoo",
+        "path": "research/cache/acwiki/text/th/the-raven-and-the-cuckoo.wiki",
+        "date": "c. 880s",
+        "location": "Ravensthorpe, Ledecestrescire, Danish MerciaRavensburg, Grantebridgescire",
+        "source": "Eivor Varinsdottir",
+        "length": 24100
+      }
+    ],
+    [
+      {
+        "title": "Thorgest's Drengir",
+        "slug": "thorgest-s-drengir",
+        "path": "research/cache/acwiki/text/th/thorgest-s-drengir.wiki",
+        "date": "882",
+        "location": "Ireland",
+        "source": "Eivor Varinsdottir",
+        "length": 8075
+      }
+    ],
+    [
+      {
+        "title": "Treasures of River Berbha",
+        "slug": "treasures-of-river-berbha",
+        "path": "research/cache/acwiki/text/tr/treasures-of-river-berbha.wiki",
+        "date": "886",
+        "location": "Ravensthorpe, Ledecestrescire, Mercia",
+        "source": "Eivor Varinsdottir",
+        "length": 1303
+      }
+    ]
+  ],
+  "loose": [
+    {
+      "title": "A Brief History of the Hidden Ones",
+      "slug": "a-brief-history-of-the-hidden-ones",
+      "path": "research/cache/acwiki/text/a-/a-brief-history-of-the-hidden-ones.wiki",
+      "date": "873 – 878",
+      "location": "Great Britain",
+      "source": "Eivor Varinsdottir",
+      "length": 24028
+    },
+    {
+      "title": "A Brother's Keeper",
+      "slug": "a-brother-s-keeper",
+      "path": "research/cache/acwiki/text/a-/a-brother-s-keeper.wiki",
+      "date": "December 877",
+      "location": "Yggdrasil Chamber, Hordafylke, Kingdom of Norway",
+      "source": "Eivor Varinsdottir",
+      "length": 55736
+    },
+    {
+      "title": "A Feast to Remember",
+      "slug": "a-feast-to-remember",
+      "path": "research/cache/acwiki/text/a-/a-feast-to-remember.wiki",
+      "date": "",
+      "location": "Útgarðar, Jötunheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 46815
+    },
+    {
+      "title": "A Feline's Footfall",
+      "slug": "a-feline-s-footfall",
+      "path": "research/cache/acwiki/text/a-/a-feline-s-footfall.wiki",
+      "date": "",
+      "location": "Asgard",
+      "source": "Eivor Varinsdottir",
+      "length": 2603
+    },
+    {
+      "title": "A Gift from the Past",
+      "slug": "a-gift-from-the-past",
+      "path": "research/cache/acwiki/text/a-/a-gift-from-the-past.wiki",
+      "date": "",
+      "location": "Thrym's House, Jötunheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 2756
+    },
+    {
+      "title": "A Hidden Weakness",
+      "slug": "a-hidden-weakness",
+      "path": "research/cache/acwiki/text/a-/a-hidden-weakness.wiki",
+      "date": "886",
+      "location": "Paris, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 14561
+    },
+    {
+      "title": "A Love Betrayed",
+      "slug": "a-love-betrayed",
+      "path": "research/cache/acwiki/text/a-/a-love-betrayed.wiki",
+      "date": "876",
+      "location": "Glowecestre, Glowecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 18257
+    },
+    {
+      "title": "A New Home",
+      "slug": "a-new-home",
+      "path": "research/cache/acwiki/text/a-/a-new-home.wiki",
+      "date": "873 – 878 CE",
+      "location": "Ravensthorpe, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 21900
+    },
+    {
+      "title": "A Quiet Homecoming",
+      "slug": "a-quiet-homecoming",
+      "path": "research/cache/acwiki/text/a-/a-quiet-homecoming.wiki",
+      "date": "877 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 8325
+    },
+    {
+      "title": "A Scourging of Snakes",
+      "slug": "a-scourging-of-snakes",
+      "path": "research/cache/acwiki/text/a-/a-scourging-of-snakes.wiki",
+      "date": "882",
+      "location": "Kingdom of Ulster, Ireland",
+      "source": "Eivor Varinsdottir",
+      "length": 12088
+    },
+    {
+      "title": "A Show of Character",
+      "slug": "a-show-of-character",
+      "path": "research/cache/acwiki/text/a-/a-show-of-character.wiki",
+      "date": "c. 879",
+      "location": "Durrow, Kingdom of Meath",
+      "source": "Eivor Varinsdottir",
+      "length": 14748
+    },
+    {
+      "title": "A Wise Friend",
+      "slug": "a-wise-friend",
+      "path": "research/cache/acwiki/text/a-/a-wise-friend.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 7373
+    },
+    {
+      "title": "Adorning the Adorned",
+      "slug": "adorning-the-adorned",
+      "path": "research/cache/acwiki/text/ad/adorning-the-adorned.wiki",
+      "date": "c. 876",
+      "location": "Hemthorpe, Snotinghamscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 7032
+    },
+    {
+      "title": "Amber Sun",
+      "slug": "amber-sun",
+      "path": "research/cache/acwiki/text/am/amber-sun.wiki",
+      "date": "879 – 882",
+      "location": "Asfinn, Kingdom of Connacht",
+      "source": "Eivor Varinsdottir",
+      "length": 9020
+    },
+    {
+      "title": "An Honorable Death",
+      "slug": "an-honorable-death",
+      "path": "research/cache/acwiki/text/an/an-honorable-death.wiki",
+      "date": "",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2586
+    },
+    {
+      "title": "Binding Fate",
+      "slug": "binding-fate",
+      "path": "research/cache/acwiki/text/bi/binding-fate.wiki",
+      "date": "",
+      "location": "Lyngvi, Asgard",
+      "source": "Eivor Varinsdottir",
+      "length": 9364
+    },
+    {
+      "title": "Blame and Sail",
+      "slug": "blame-and-sail",
+      "path": "research/cache/acwiki/text/bl/blame-and-sail.wiki",
+      "date": "c. 875",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 11079
+    },
+    {
+      "title": "Blazing a Trail",
+      "slug": "blazing-a-trail",
+      "path": "research/cache/acwiki/text/bl/blazing-a-trail.wiki",
+      "date": "",
+      "location": "Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 13153
+    },
+    {
+      "title": "Bleeding The Leech",
+      "slug": "bleeding-the-leech",
+      "path": "research/cache/acwiki/text/bl/bleeding-the-leech.wiki",
+      "date": "873 CE",
+      "location": "Lunden, Danelaw",
+      "source": "Eivor Varinsdottir",
+      "length": 21521
+    },
+    {
+      "title": "Blood from a Stone",
+      "slug": "blood-from-a-stone",
+      "path": "research/cache/acwiki/text/bl/blood-from-a-stone.wiki",
+      "date": "c. 874",
+      "location": "Oxenefordscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 12805
+    },
+    {
+      "title": "Bloody Path to Peace",
+      "slug": "bloody-path-to-peace",
+      "path": "research/cache/acwiki/text/bl/bloody-path-to-peace.wiki",
+      "date": "c. 873 CE",
+      "location": "Wesberie, Sciropescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 30777
+    },
+    {
+      "title": "Bound to Fate",
+      "slug": "bound-to-fate",
+      "path": "research/cache/acwiki/text/bo/bound-to-fate.wiki",
+      "date": "877 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 3654
+    },
+    {
+      "title": "Breaking the Order",
+      "slug": "breaking-the-order",
+      "path": "research/cache/acwiki/text/br/breaking-the-order.wiki",
+      "date": "873 CE – 878 CE",
+      "location": "Great Britain",
+      "source": "Eivor Varinsdottir",
+      "length": 49181
+    },
+    {
+      "title": "Carrying the Torch",
+      "slug": "carrying-the-torch",
+      "path": "research/cache/acwiki/text/ca/carrying-the-torch.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 9412
+    },
+    {
+      "title": "Cheating Fate",
+      "slug": "cheating-fate",
+      "path": "research/cache/acwiki/text/ch/cheating-fate.wiki",
+      "date": "",
+      "location": "Ásgarðr",
+      "source": "Eivor Varinsdottir",
+      "length": 8126
+    },
+    {
+      "title": "Childhood Sweetheart",
+      "slug": "childhood-sweetheart",
+      "path": "research/cache/acwiki/text/ch/childhood-sweetheart.wiki",
+      "date": "c. 875",
+      "location": "Essex, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 11735
+    },
+    {
+      "title": "Children of Danu (memory)",
+      "slug": "children-of-danu-memory",
+      "path": "research/cache/acwiki/text/ch/children-of-danu-memory.wiki",
+      "date": "879 – 882",
+      "location": "Ireland",
+      "source": "Eivor Varinsdottir",
+      "length": 2269
+    },
+    {
+      "title": "Choking the Gallows",
+      "slug": "choking-the-gallows",
+      "path": "research/cache/acwiki/text/ch/choking-the-gallows.wiki",
+      "date": "c. 877",
+      "location": "Wincestre, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 9469
+    },
+    {
+      "title": "Clues and Riddles",
+      "slug": "clues-and-riddles",
+      "path": "research/cache/acwiki/text/cl/clues-and-riddles.wiki",
+      "date": "c. 876",
+      "location": "Glowecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 18266
+    },
+    {
+      "title": "Cold Embers",
+      "slug": "cold-embers",
+      "path": "research/cache/acwiki/text/co/cold-embers.wiki",
+      "date": "",
+      "location": "Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 19461
+    },
+    {
+      "title": "Courting the Kings",
+      "slug": "courting-the-kings",
+      "path": "research/cache/acwiki/text/co/courting-the-kings.wiki",
+      "date": "c. 879",
+      "location": "Kingdom of Ulster, Ireland",
+      "source": "Eivor Varinsdottir",
+      "length": 10911
+    },
+    {
+      "title": "Defensive Measures",
+      "slug": "defensive-measures",
+      "path": "research/cache/acwiki/text/de/defensive-measures.wiki",
+      "date": "",
+      "location": "Asgard",
+      "source": "Eivor Varinsdottir",
+      "length": 9153
+    },
+    {
+      "title": "Extended Family",
+      "slug": "extended-family",
+      "path": "research/cache/acwiki/text/ex/extended-family.wiki",
+      "date": "",
+      "location": "Asgard",
+      "source": "Eivor Varinsdottir",
+      "length": 10890
+    },
+    {
+      "title": "Fare Thee Well, Aelfred Rex",
+      "slug": "fare-thee-well-aelfred-rex",
+      "path": "research/cache/acwiki/text/fa/fare-thee-well-aelfred-rex.wiki",
+      "date": "c. 889",
+      "location": "Wincestre, Wessex, England",
+      "source": "Eivor Varinsdottir",
+      "length": 3566
+    },
+    {
+      "title": "Fare Thee Well, Aethelstan",
+      "slug": "fare-thee-well-aethelstan",
+      "path": "research/cache/acwiki/text/fa/fare-thee-well-aethelstan.wiki",
+      "date": "c. 889",
+      "location": "Northwic, East Anglia, England",
+      "source": "Eivor Varinsdottir",
+      "length": 3581
+    },
+    {
+      "title": "Fare Thee Well, King Fair-Hair",
+      "slug": "fare-thee-well-king-fair-hair",
+      "path": "research/cache/acwiki/text/fa/fare-thee-well-king-fair-hair.wiki",
+      "date": "c. 889",
+      "location": "Alrekstad, Hordafylke, Norway",
+      "source": "Eivor Varinsdottir",
+      "length": 4586
+    },
+    {
+      "title": "Farewells and Legacies",
+      "slug": "farewells-and-legacies",
+      "path": "research/cache/acwiki/text/fa/farewells-and-legacies.wiki",
+      "date": "c. 876",
+      "location": "Snotinghamscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 18120
+    },
+    {
+      "title": "Fiery Ambush",
+      "slug": "fiery-ambush",
+      "path": "research/cache/acwiki/text/fi/fiery-ambush.wiki",
+      "date": "c. 874",
+      "location": "Eatun Barn, Oxenefordscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 9723
+    },
+    {
+      "title": "Fight or Flyte",
+      "slug": "fight-or-flyte",
+      "path": "research/cache/acwiki/text/fi/fight-or-flyte.wiki",
+      "date": "886",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 4273
+    },
+    {
+      "title": "Firing the Arrow",
+      "slug": "firing-the-arrow",
+      "path": "research/cache/acwiki/text/fi/firing-the-arrow.wiki",
+      "date": "873 CE",
+      "location": "Lunden, Danelaw",
+      "source": "Eivor Varinsdottir",
+      "length": 21923
+    },
+    {
+      "title": "Flann over Ireland",
+      "slug": "flann-over-ireland",
+      "path": "research/cache/acwiki/text/fl/flann-over-ireland.wiki",
+      "date": "c. 879",
+      "location": "Tara, Kingdom of Meath",
+      "source": "Eivor Varinsdottir",
+      "length": 19554
+    },
+    {
+      "title": "Foothold in Connacht",
+      "slug": "foothold-in-connacht",
+      "path": "research/cache/acwiki/text/fo/foothold-in-connacht.wiki",
+      "date": "879 – 881",
+      "location": "Kingdom of Meath, Ireland",
+      "source": "Eivor Varinsdottir",
+      "length": 10820
+    },
+    {
+      "title": "Forging a Bond",
+      "slug": "forging-a-bond",
+      "path": "research/cache/acwiki/text/fo/forging-a-bond.wiki",
+      "date": "",
+      "location": "Asgard",
+      "source": "Eivor Varinsdottir",
+      "length": 13421
+    },
+    {
+      "title": "Francia's Anointed",
+      "slug": "francia-s-anointed",
+      "path": "research/cache/acwiki/text/fr/francia-s-anointed.wiki",
+      "date": "886",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2387
+    },
+    {
+      "title": "Gathering Strength",
+      "slug": "gathering-strength",
+      "path": "research/cache/acwiki/text/ga/gathering-strength.wiki",
+      "date": "c. 879",
+      "location": "Knockfree, Kingdom of Meath, Ireland",
+      "source": "Eivor Varinsdottir",
+      "length": 3019
+    },
+    {
+      "title": "Going Deeper...",
+      "slug": "going-deeper",
+      "path": "research/cache/acwiki/text/go/going-deeper.wiki",
+      "date": "876 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 3795
+    },
+    {
+      "title": "Holy Day",
+      "slug": "holy-day",
+      "path": "research/cache/acwiki/text/ho/holy-day.wiki",
+      "date": "878",
+      "location": "Cippanhamm, Hamtunscire, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 43680
+    },
+    {
+      "title": "Homeward",
+      "slug": "homeward",
+      "path": "research/cache/acwiki/text/ho/homeward.wiki",
+      "date": "870s",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1994
+    },
+    {
+      "title": "Honor Has Two Edges",
+      "slug": "honor-has-two-edges",
+      "path": "research/cache/acwiki/text/ho/honor-has-two-edges.wiki",
+      "date": "876",
+      "location": "Eurvicscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 20130
+    },
+    {
+      "title": "Honor's Hubris",
+      "slug": "honor-s-hubris",
+      "path": "research/cache/acwiki/text/ho/honor-s-hubris.wiki",
+      "date": "876",
+      "location": "Eurvicscire, Kingdom of Northumbria",
+      "source": "Eivor Varinsdottir",
+      "length": 13985
+    },
+    {
+      "title": "Hunter and Gatherer",
+      "slug": "hunter-and-gatherer",
+      "path": "research/cache/acwiki/text/hu/hunter-and-gatherer.wiki",
+      "date": "",
+      "location": "Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 3243
+    },
+    {
+      "title": "Hunter of Beasts",
+      "slug": "hunter-of-beasts",
+      "path": "research/cache/acwiki/text/hu/hunter-of-beasts.wiki",
+      "date": "c. 875",
+      "location": "Karonhiakèn:iate', Vinland",
+      "source": "Eivor Varinsdottir",
+      "length": 12691
+    },
+    {
+      "title": "Hunter's Repast",
+      "slug": "hunter-s-repast",
+      "path": "research/cache/acwiki/text/hu/hunter-s-repast.wiki",
+      "date": "875",
+      "location": "Vinland",
+      "source": "Eivor Varinsdottir",
+      "length": 12266
+    },
+    {
+      "title": "Impaling the Seax",
+      "slug": "impaling-the-seax",
+      "path": "research/cache/acwiki/text/im/impaling-the-seax.wiki",
+      "date": "c. 877",
+      "location": "Wincestre, Hamtunscire, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 25883
+    },
+    {
+      "title": "In Dreams...",
+      "slug": "in-dreams-250248",
+      "path": "research/cache/acwiki/text/in/in-dreams-250248.wiki",
+      "date": "873 CE",
+      "location": "Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6480
+    },
+    {
+      "title": "In a Strange Land",
+      "slug": "in-a-strange-land",
+      "path": "research/cache/acwiki/text/in/in-a-strange-land.wiki",
+      "date": "875",
+      "location": "Ravensthorpe, Ledecestrescire, Danish MerciaNyhofn, Vinland",
+      "source": "Eivor Varinsdottir",
+      "length": 8361
+    },
+    {
+      "title": "Into the Fog",
+      "slug": "into-the-fog",
+      "path": "research/cache/acwiki/text/in/into-the-fog.wiki",
+      "date": "c. 879",
+      "location": "Tuam, Kingdom of Connacht",
+      "source": "Eivor Varinsdottir",
+      "length": 15411
+    },
+    {
+      "title": "King Killer",
+      "slug": "king-killer",
+      "path": "research/cache/acwiki/text/ki/king-killer.wiki",
+      "date": "c. 873 CE",
+      "location": "Sciropescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 24620
+    },
+    {
+      "title": "Kingdom's End",
+      "slug": "kingdom-s-end",
+      "path": "research/cache/acwiki/text/ki/kingdom-s-end.wiki",
+      "date": "878",
+      "location": "Hamtunscire, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 21689
+    },
+    {
+      "title": "Legendary Hoard",
+      "slug": "legendary-hoard",
+      "path": "research/cache/acwiki/text/le/legendary-hoard.wiki",
+      "date": "",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 10708
+    },
+    {
+      "title": "Lost Glory",
+      "slug": "lost-glory",
+      "path": "research/cache/acwiki/text/lo/lost-glory.wiki",
+      "date": "c. 876",
+      "location": "Eurvicscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 7145
+    },
+    {
+      "title": "Malvigr (memory)",
+      "slug": "malvigr-memory",
+      "path": "research/cache/acwiki/text/ma/malvigr-memory.wiki",
+      "date": "",
+      "location": "Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 19223
+    },
+    {
+      "title": "Mane and Tail",
+      "slug": "mane-and-tail",
+      "path": "research/cache/acwiki/text/ma/mane-and-tail.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 10390
+    },
+    {
+      "title": "Mistress of the Iron Wood",
+      "slug": "mistress-of-the-iron-wood",
+      "path": "research/cache/acwiki/text/mi/mistress-of-the-iron-wood.wiki",
+      "date": "",
+      "location": "Jötunheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 17069
+    },
+    {
+      "title": "More Intel",
+      "slug": "more-intel",
+      "path": "research/cache/acwiki/text/mo/more-intel.wiki",
+      "date": "c. 877 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 5263
+    },
+    {
+      "title": "Of Blood and Bonds",
+      "slug": "of-blood-and-bonds",
+      "path": "research/cache/acwiki/text/of/of-blood-and-bonds.wiki",
+      "date": "876",
+      "location": "Jorvik, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 13632
+    },
+    {
+      "title": "Of Blood and Gods",
+      "slug": "of-blood-and-gods",
+      "path": "research/cache/acwiki/text/of/of-blood-and-gods.wiki",
+      "date": "c. 876",
+      "location": "Snotinghamscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 10074
+    },
+    {
+      "title": "Old Friends",
+      "slug": "old-friends",
+      "path": "research/cache/acwiki/text/ol/old-friends.wiki",
+      "date": "c. 876",
+      "location": "Snotinghamscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 17427
+    },
+    {
+      "title": "On Borrowed Time",
+      "slug": "on-borrowed-time",
+      "path": "research/cache/acwiki/text/on/on-borrowed-time.wiki",
+      "date": "c. 876",
+      "location": "Snotinghamscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 21512
+    },
+    {
+      "title": "Pilgrimage to St. Albanes",
+      "slug": "pilgrimage-to-st-albanes",
+      "path": "research/cache/acwiki/text/pi/pilgrimage-to-st-albanes.wiki",
+      "date": "c. 874",
+      "location": "Oxenefordscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 14882
+    },
+    {
+      "title": "Plucking the Quill",
+      "slug": "plucking-the-quill",
+      "path": "research/cache/acwiki/text/pl/plucking-the-quill.wiki",
+      "date": "877",
+      "location": "Wincestre, Hamtunscire, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 19051
+    },
+    {
+      "title": "Potion of Blood",
+      "slug": "potion-of-blood",
+      "path": "research/cache/acwiki/text/po/potion-of-blood.wiki",
+      "date": "879 – 881",
+      "location": "Kingdom of Meath, Ireland",
+      "source": "Eivor Varinsdottir",
+      "length": 14862
+    },
+    {
+      "title": "Ransacking Wenlocan",
+      "slug": "ransacking-wenlocan",
+      "path": "research/cache/acwiki/text/ra/ransacking-wenlocan.wiki",
+      "date": "c. 873",
+      "location": "Wenlocan Outpost, Sciropescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 4068
+    },
+    {
+      "title": "Reporting on Eurvicscire",
+      "slug": "reporting-on-eurvicscire",
+      "path": "research/cache/acwiki/text/re/reporting-on-eurvicscire.wiki",
+      "date": "876",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1690
+    },
+    {
+      "title": "Reporting on Glowecestrescire",
+      "slug": "reporting-on-glowecestrescire",
+      "path": "research/cache/acwiki/text/re/reporting-on-glowecestrescire.wiki",
+      "date": "c. 876",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2261
+    },
+    {
+      "title": "Reporting on Hamtunscire",
+      "slug": "reporting-on-hamtunscire",
+      "path": "research/cache/acwiki/text/re/reporting-on-hamtunscire.wiki",
+      "date": "878",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 3493
+    },
+    {
+      "title": "Reporting on Sciropescire",
+      "slug": "reporting-on-sciropescire",
+      "path": "research/cache/acwiki/text/re/reporting-on-sciropescire.wiki",
+      "date": "874 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1803
+    },
+    {
+      "title": "Reporting on Snotinghamscire",
+      "slug": "reporting-on-snotinghamscire",
+      "path": "research/cache/acwiki/text/re/reporting-on-snotinghamscire.wiki",
+      "date": "c. 876",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2045
+    },
+    {
+      "title": "Reporting on Vinland",
+      "slug": "reporting-on-vinland",
+      "path": "research/cache/acwiki/text/re/reporting-on-vinland.wiki",
+      "date": "c. 875",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2689
+    },
+    {
+      "title": "Reporting on Wincestre",
+      "slug": "reporting-on-wincestre",
+      "path": "research/cache/acwiki/text/re/reporting-on-wincestre.wiki",
+      "date": "c. 877",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2394
+    },
+    {
+      "title": "Riding for Glory",
+      "slug": "riding-for-glory",
+      "path": "research/cache/acwiki/text/ri/riding-for-glory.wiki",
+      "date": "870s",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1323
+    },
+    {
+      "title": "Road to Hamartia",
+      "slug": "road-to-hamartia",
+      "path": "research/cache/acwiki/text/ro/road-to-hamartia.wiki",
+      "date": "876",
+      "location": "Eurvicscire. Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 23624
+    },
+    {
+      "title": "Rowdy Raiders",
+      "slug": "rowdy-raiders",
+      "path": "research/cache/acwiki/text/ro/rowdy-raiders.wiki",
+      "date": "c. 876",
+      "location": "Hemthorpe, Snotinghamscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 11840
+    },
+    {
+      "title": "Royal Fox Hunt",
+      "slug": "royal-fox-hunt",
+      "path": "research/cache/acwiki/text/ro/royal-fox-hunt.wiki",
+      "date": "886",
+      "location": "Paris, West FranciaAmiens, West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 15444
+    },
+    {
+      "title": "Scorched Earth",
+      "slug": "scorched-earth",
+      "path": "research/cache/acwiki/text/sc/scorched-earth.wiki",
+      "date": "c. 875",
+      "location": "Crawleah, Suthsexe, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 6245
+    },
+    {
+      "title": "Severing the Lines",
+      "slug": "severing-the-lines",
+      "path": "research/cache/acwiki/text/se/severing-the-lines.wiki",
+      "date": "c. 875",
+      "location": "Briggworth, Suthsexe, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 6197
+    },
+    {
+      "title": "Storming Ravensburg",
+      "slug": "storming-ravensburg",
+      "path": "research/cache/acwiki/text/st/storming-ravensburg.wiki",
+      "date": "873 CE",
+      "location": "Ravensburg, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6040
+    },
+    {
+      "title": "Taken for Granted",
+      "slug": "taken-for-granted",
+      "path": "research/cache/acwiki/text/ta/taken-for-granted.wiki",
+      "date": "873",
+      "location": "Grantebridgescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 25472
+    },
+    {
+      "title": "Taking Root",
+      "slug": "taking-root",
+      "path": "research/cache/acwiki/text/ta/taking-root.wiki",
+      "date": "",
+      "location": "Asgard",
+      "source": "Eivor Varinsdottir",
+      "length": 2483
+    },
+    {
+      "title": "Targeted Strategy",
+      "slug": "targeted-strategy",
+      "path": "research/cache/acwiki/text/ta/targeted-strategy.wiki",
+      "date": "870s",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2380
+    },
+    {
+      "title": "The Big Finish",
+      "slug": "the-big-finish",
+      "path": "research/cache/acwiki/text/th/the-big-finish.wiki",
+      "date": "",
+      "location": "Asgard",
+      "source": "Eivor Varinsdottir",
+      "length": 17702
+    },
+    {
+      "title": "The Burning of the Wicker Man",
+      "slug": "the-burning-of-the-wicker-man",
+      "path": "research/cache/acwiki/text/th/the-burning-of-the-wicker-man.wiki",
+      "date": "876",
+      "location": "Glowecestre, Glowecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 12228
+    },
+    {
+      "title": "The Cost of Betrayal",
+      "slug": "the-cost-of-betrayal",
+      "path": "research/cache/acwiki/text/th/the-cost-of-betrayal.wiki",
+      "date": "882",
+      "location": "Kingdom of Ulster, Ireland",
+      "source": "Eivor Varinsdottir",
+      "length": 18224
+    },
+    {
+      "title": "The First Night of Samhain",
+      "slug": "the-first-night-of-samhain",
+      "path": "research/cache/acwiki/text/th/the-first-night-of-samhain.wiki",
+      "date": "31 October 876",
+      "location": "Glowecestre, Glowecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 42212
+    },
+    {
+      "title": "The Forge and the Flame",
+      "slug": "the-forge-and-the-flame",
+      "path": "research/cache/acwiki/text/th/the-forge-and-the-flame.wiki",
+      "date": "878",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 19726
+    },
+    {
+      "title": "The Gutted Lamb",
+      "slug": "the-gutted-lamb",
+      "path": "research/cache/acwiki/text/th/the-gutted-lamb.wiki",
+      "date": "876",
+      "location": "Aelfwood, Glowecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 9899
+    },
+    {
+      "title": "The Hunting Grounds",
+      "slug": "the-hunting-grounds",
+      "path": "research/cache/acwiki/text/th/the-hunting-grounds.wiki",
+      "date": "875",
+      "location": "Vinland",
+      "source": "Eivor Varinsdottir",
+      "length": 17243
+    },
+    {
+      "title": "The Letter",
+      "slug": "the-letter",
+      "path": "research/cache/acwiki/text/th/the-letter.wiki",
+      "date": "878 CE",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 3290
+    },
+    {
+      "title": "The Lost Cauldron",
+      "slug": "the-lost-cauldron",
+      "path": "research/cache/acwiki/text/th/the-lost-cauldron.wiki",
+      "date": "",
+      "location": "Skrymir's Mitten, Jötunheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 7646
+    },
+    {
+      "title": "The Mask of Diplomacy",
+      "slug": "the-mask-of-diplomacy",
+      "path": "research/cache/acwiki/text/th/the-mask-of-diplomacy.wiki",
+      "date": "881",
+      "location": "Clogher, Kingdom of Ulster",
+      "source": "Eivor Varinsdottir",
+      "length": 10412
+    },
+    {
+      "title": "The Northern Reach",
+      "slug": "the-northern-reach",
+      "path": "research/cache/acwiki/text/th/the-northern-reach.wiki",
+      "date": "c. 879",
+      "location": "Kingdom of Ulster, Ireland",
+      "source": "Eivor Varinsdottir",
+      "length": 6024
+    },
+    {
+      "title": "The Poor Fellow-Soldier",
+      "slug": "the-poor-fellow-soldier",
+      "path": "research/cache/acwiki/text/th/the-poor-fellow-soldier.wiki",
+      "date": "878",
+      "location": "Hamtunscire, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 16798
+    },
+    {
+      "title": "The Price of Wisdom",
+      "slug": "the-price-of-wisdom",
+      "path": "research/cache/acwiki/text/th/the-price-of-wisdom.wiki",
+      "date": "",
+      "location": "Well of Mímir, Jötunheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 10163
+    },
+    {
+      "title": "The Reeve of Wincestre",
+      "slug": "the-reeve-of-wincestre",
+      "path": "research/cache/acwiki/text/th/the-reeve-of-wincestre.wiki",
+      "date": "c. 877",
+      "location": "Wincestre, Kingdom of Wessex",
+      "source": "Eivor Varinsdottir",
+      "length": 28271
+    },
+    {
+      "title": "The Road to Valhalla",
+      "slug": "the-road-to-valhalla",
+      "path": "research/cache/acwiki/text/th/the-road-to-valhalla.wiki",
+      "date": "877",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 4097
+    },
+    {
+      "title": "The Stolen King",
+      "slug": "the-stolen-king",
+      "path": "research/cache/acwiki/text/th/the-stolen-king.wiki",
+      "date": "c. 876",
+      "location": "Glowecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 11339
+    },
+    {
+      "title": "The Supply Line",
+      "slug": "the-supply-line",
+      "path": "research/cache/acwiki/text/th/the-supply-line.wiki",
+      "date": "c. 873",
+      "location": "Sciropescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6870
+    },
+    {
+      "title": "The Thegn of Lincoln",
+      "slug": "the-thegn-of-lincoln",
+      "path": "research/cache/acwiki/text/th/the-thegn-of-lincoln.wiki",
+      "date": "c. 875",
+      "location": "Lincolnscire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 12601
+    },
+    {
+      "title": "The Thousand Eyes",
+      "slug": "the-thousand-eyes",
+      "path": "research/cache/acwiki/text/th/the-thousand-eyes.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6090
+    },
+    {
+      "title": "The Wages of War",
+      "slug": "the-wages-of-war",
+      "path": "research/cache/acwiki/text/th/the-wages-of-war.wiki",
+      "date": "881",
+      "location": "Kingdom of Ulster, Ireland",
+      "source": "Eivor Varinsdottir",
+      "length": 5937
+    },
+    {
+      "title": "The Warlord's Daughter",
+      "slug": "the-warlord-s-daughter",
+      "path": "research/cache/acwiki/text/th/the-warlord-s-daughter.wiki",
+      "date": "",
+      "location": "Svaladal, Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 20295
+    },
+    {
+      "title": "This Son of Jorvik",
+      "slug": "this-son-of-jorvik",
+      "path": "research/cache/acwiki/text/th/this-son-of-jorvik.wiki",
+      "date": "c. 876",
+      "location": "JorvikEurvicscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 20514
+    },
+    {
+      "title": "Three Big Pigs",
+      "slug": "three-big-pigs",
+      "path": "research/cache/acwiki/text/th/three-big-pigs.wiki",
+      "date": "886",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 4542
+    },
+    {
+      "title": "To Serve the Light...",
+      "slug": "to-serve-the-light",
+      "path": "research/cache/acwiki/text/to/to-serve-the-light.wiki",
+      "date": "873 CE",
+      "location": "Ravensthorpe, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 13506
+    },
+    {
+      "title": "Treasures of River Erriff",
+      "slug": "treasures-of-river-erriff",
+      "path": "research/cache/acwiki/text/tr/treasures-of-river-erriff.wiki",
+      "date": "886",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1589
+    },
+    {
+      "title": "Treasures of River Severn",
+      "slug": "treasures-of-river-severn",
+      "path": "research/cache/acwiki/text/tr/treasures-of-river-severn.wiki",
+      "date": "873",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1675
+    },
+    {
+      "title": "Under the Skin",
+      "slug": "under-the-skin",
+      "path": "research/cache/acwiki/text/un/under-the-skin.wiki",
+      "date": "c. 876",
+      "location": "Snotinghamscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 14133
+    },
+    {
+      "title": "Unholy Father",
+      "slug": "unholy-father",
+      "path": "research/cache/acwiki/text/un/unholy-father.wiki",
+      "date": "873 CE",
+      "location": "Walden, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 6518
+    },
+    {
+      "title": "Veiled Threats",
+      "slug": "veiled-threats",
+      "path": "research/cache/acwiki/text/ve/veiled-threats.wiki",
+      "date": "870s",
+      "location": "Ravensthorpe, Ledecestrescire, Danish Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 1570
+    },
+    {
+      "title": "View Above All",
+      "slug": "view-above-all",
+      "path": "research/cache/acwiki/text/vi/view-above-all.wiki",
+      "date": "",
+      "location": "Asgard",
+      "source": "Eivor Varinsdottir",
+      "length": 20084
+    },
+    {
+      "title": "Viking Brawl",
+      "slug": "viking-brawl",
+      "path": "research/cache/acwiki/text/vi/viking-brawl.wiki",
+      "date": "873",
+      "location": "Ravensthorpe, Ledecestrescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 2242
+    },
+    {
+      "title": "Viking for Hire",
+      "slug": "viking-for-hire",
+      "path": "research/cache/acwiki/text/vi/viking-for-hire.wiki",
+      "date": "c. 873 CE",
+      "location": "England",
+      "source": "Eivor Varinsdottir",
+      "length": 1403
+    },
+    {
+      "title": "Vive la Résistance",
+      "slug": "vive-la-resistance",
+      "path": "research/cache/acwiki/text/vi/vive-la-resistance.wiki",
+      "date": "886",
+      "location": "West Francia",
+      "source": "Eivor Varinsdottir",
+      "length": 12368
+    },
+    {
+      "title": "War Efforts",
+      "slug": "war-efforts",
+      "path": "research/cache/acwiki/text/wa/war-efforts.wiki",
+      "date": "c. 879",
+      "location": "Kingdom of Meath",
+      "source": "Eivor Varinsdottir",
+      "length": 4432
+    },
+    {
+      "title": "War Weary",
+      "slug": "war-weary",
+      "path": "research/cache/acwiki/text/wa/war-weary.wiki",
+      "date": "c. 873",
+      "location": "Quatford, Sciropescire, Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 27454
+    },
+    {
+      "title": "War in the North",
+      "slug": "war-in-the-north",
+      "path": "research/cache/acwiki/text/wa/war-in-the-north.wiki",
+      "date": "876",
+      "location": "Eurvicscire, Kingdom of Jorvik",
+      "source": "Eivor Varinsdottir",
+      "length": 23873
+    },
+    {
+      "title": "Well-Traveled",
+      "slug": "well-traveled",
+      "path": "research/cache/acwiki/text/we/well-traveled.wiki",
+      "date": "",
+      "location": "Asgard",
+      "source": "Eivor Varinsdottir",
+      "length": 15665
+    },
+    {
+      "title": "Where Legends Are Born",
+      "slug": "where-legends-are-born",
+      "path": "research/cache/acwiki/text/wh/where-legends-are-born.wiki",
+      "date": "877",
+      "location": "Alrekstad, Hordafylke, Norway",
+      "source": "Eivor Varinsdottir",
+      "length": 20184
+    },
+    {
+      "title": "World's End",
+      "slug": "world-s-end",
+      "path": "research/cache/acwiki/text/wo/world-s-end.wiki",
+      "date": "",
+      "location": "Svartálfaheimr",
+      "source": "Eivor Varinsdottir",
+      "length": 7183
+    }
+  ]
+}

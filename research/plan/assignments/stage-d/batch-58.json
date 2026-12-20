@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 58,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-forsaken",
+      "title": "Assassin's Creed: Forsaken",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-forsaken.wiki",
+      "source_chars": 40687,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-forsaken.json",
+      "appears_in": []
+    }
+  ]
+}

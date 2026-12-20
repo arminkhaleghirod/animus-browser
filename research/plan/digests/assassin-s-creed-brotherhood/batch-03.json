@@ -1,0 +1,118 @@
+{
+  "game": "assassin-s-creed-brotherhood",
+  "title": "Assassin's Creed: Brotherhood",
+  "batch": 3,
+  "of": 5,
+  "group": "chain 1 of 1",
+  "output": "research/digests/assassin-s-creed-brotherhood/03.md",
+  "pages": [
+    {
+      "title": "Man of the People",
+      "slug": "man-of-the-people",
+      "path": "research/cache/acwiki/text/ma/man-of-the-people.wiki",
+      "date": "30 June 1501",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4421
+    },
+    {
+      "title": "Serial Offender",
+      "slug": "serial-offender",
+      "path": "research/cache/acwiki/text/se/serial-offender.wiki",
+      "date": "1502",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3228
+    },
+    {
+      "title": "Human Cargo",
+      "slug": "human-cargo",
+      "path": "research/cache/acwiki/text/hu/human-cargo.wiki",
+      "date": "1502",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4062
+    },
+    {
+      "title": "An Unexpected Visitor",
+      "slug": "an-unexpected-visitor",
+      "path": "research/cache/acwiki/text/an/an-unexpected-visitor.wiki",
+      "date": "1502",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 5707
+    },
+    {
+      "title": "War Plans (Machine Gun)",
+      "slug": "war-plans-machine-gun",
+      "path": "research/cache/acwiki/text/wa/war-plans-machine-gun.wiki",
+      "date": "1502",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 1777
+    },
+    {
+      "title": "Outgunned",
+      "slug": "outgunned",
+      "path": "research/cache/acwiki/text/ou/outgunned.wiki",
+      "date": "1502",
+      "location": "Alban Hills,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4691
+    },
+    {
+      "title": "The Plan",
+      "slug": "the-plan",
+      "path": "research/cache/acwiki/text/th/the-plan.wiki",
+      "date": "1503",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 4553
+    },
+    {
+      "title": "Escape From Debt",
+      "slug": "escape-from-debt",
+      "path": "research/cache/acwiki/text/es/escape-from-debt.wiki",
+      "date": "1 August 1503",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 6949
+    },
+    {
+      "title": "Follow the Money",
+      "slug": "follow-the-money",
+      "path": "research/cache/acwiki/text/fo/follow-the-money.wiki",
+      "date": "1 August 1503",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 5037
+    },
+    {
+      "title": "When in Rome...",
+      "slug": "when-in-rome",
+      "path": "research/cache/acwiki/text/wh/when-in-rome.wiki",
+      "date": "1 August 1503",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 3392
+    },
+    {
+      "title": "In and Out",
+      "slug": "in-and-out",
+      "path": "research/cache/acwiki/text/in/in-and-out.wiki",
+      "date": "1 August 1503",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 7180
+    },
+    {
+      "title": "Paper Trail",
+      "slug": "paper-trail",
+      "path": "research/cache/acwiki/text/pa/paper-trail.wiki",
+      "date": "1 August 1503",
+      "location": "Rome,",
+      "source": "Ezio Auditore da Firenze",
+      "length": 2492
+    }
+  ]
+}

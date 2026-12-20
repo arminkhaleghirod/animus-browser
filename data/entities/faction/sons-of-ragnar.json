@@ -1,0 +1,339 @@
+{
+  "id": "sons-of-ragnar",
+  "type": "faction",
+  "wiki_title": "Sons of Ragnar",
+  "name": "Sons of Ragnar",
+  "aliases": [],
+  "tagline": "Viking faction of Ragnar Lothbrok's sons within the Great Heathen Army in England",
+  "summary": "The Sons of Ragnar were the sons of the Viking king Ragnar Lothbrok, who led a part of the Great Heathen Army that invaded England in the 9th century. By the 870s Halfdan, Ubba and Ivarr were the brothers still active there, holding Jorvik and Repton under the raven banner. In *Assassin's Creed: Valhalla* they are powers that Eivor and the Raven Clan must deal with.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 865,
+    "end": 878,
+    "label": "Viking invasion of England"
+  },
+  "facts": {
+    "kind": "military",
+    "founded": {
+      "year": 865,
+      "circa": true,
+      "label": "c. 865"
+    },
+    "headquarters": "Jorvik",
+    "parent": "Great Heathen Army",
+    "leaders": [
+      {
+        "who": "Halfdan Ragnarsson"
+      },
+      {
+        "who": "Ubba Ragnarsson"
+      },
+      {
+        "who": "Ivarr the Boneless"
+      }
+    ],
+    "creed": "To conquer the English kingdoms and set puppet kings over them."
+  },
+  "sections": [
+    {
+      "heading": "Landing and the conquest of the east",
+      "media": [
+        "Echoes of History",
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "The Sons of Ragnar were the sons of the [[Sweden|Swedish]] king and Viking leader [[Ragnar Lothbrok]], and they formed a faction inside the [[Great Heathen Army]] that [[Viking expansion|invaded]] [[England]] in the 9th century. [[Sigurd Snake-in-the-Eye]] and [[Björn Ironside]] were among them at first, but by the 870s only [[Halfdan Ragnarsson]] and his brothers [[Ubba Ragnarsson]] and [[Ivarr the Boneless]] were active in England. Their banner was the raven, and their seats were [[York|Jorvik]] and [[Repton]].\n\nThey arrived around 865, after ||@Echoes of History: King [[Ælla of Northumbria|Ælla]] of [[Northumbria]] killed Ragnar||. The brothers took Northumbria and [[East Anglia]] quickly, and ||@Assassin's Creed: Valhalla: executed the kings of both, Ælla and [[Edmund the Martyr|Edmund]]||. Halfdan allied with the jarl [[Hemming]] and stayed in Northumbria to fight the [[Picts]], while [[Finnr]] was sent to find a puppet king for East Anglia. When the [[Great Summer Army]] arrived in 871, the brothers could concentrate on controlling Northumbria and the east."
+    },
+    {
+      "heading": "Mercia and the west",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "In the 870s the brothers turned west, against [[Mercia]] under King [[Burgred of Mercia]] and against the [[Britons]] under King [[Rhodri the Great]]. Halfdan returned north and left Ubba and Ivarr to pacify the region and find a new king. They allied with the [[Raven Clan]], forced Burgred to flee to [[Rome]] in 874, and placed [[Ceolwulf II of Mercia|Ceolwulf II]] on the throne.\n\nAbout a year later Ivarr led forces in [[Sciropscire]]. ||He finally killed his longtime enemy Rhodri there, and then died to [[Eivor Varinsdottir]] in a holmgang fought over the death of Ceolwulf's son [[Ceolbert]]||. The surviving brothers stayed allied with Eivor and the Raven Clan. Ubba answered Eivor's call for allies to back [[Guthrum]], who led the Great Summer Army across [[Sussex|Suthsexe]] and besieged [[Portcestre]]."
+    },
+    {
+      "heading": "Northumbria in the late 870s",
+      "media": [
+        "Assassin's Creed: Valhalla",
+        "Echoes of History"
+      ],
+      "body": "In the north the Picts resisted Halfdan, and by 876 they had secretly allied with his puppet king, [[Ricsige of Northumbria]]. ||@Assassin's Creed: Valhalla: With Eivor's help Ricsige and his Pictish allies were defeated||, and Halfdan officially took the throne in Jorvik.\n\nBy 878 Ubba was the last leader of the faction. ||@Assassin's Creed: Valhalla: Answering a call for reinforcements from Guthrum, he was ambushed and killed by the forces of the ealdorman [[Odda, Ealdorman of Devon|Odda]] of Devon near the [[Afon Blockade|blockade]] on the [[River Avon|Afon River]], and the faction ended with him||. ||@Echoes of History: Halfdan's reign as king of Northumbria was short, and he was killed in 879 fighting King [[Bárid mac Ímair]] of [[Dublin]]||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 865,
+      "circa": true,
+      "label": "c. 865",
+      "text": "The Sons of Ragnar arrive in England with the Great Heathen Army, after ||@Echoes of History: Ælla of Northumbria kills Ragnar Lothbrok||.",
+      "media": [
+        "Echoes of History"
+      ],
+      "place": "England",
+      "refs": [
+        "Ragnar Lothbrok",
+        "Great Heathen Army"
+      ]
+    },
+    {
+      "year": 871,
+      "label": "871",
+      "text": "The Great Summer Army arrives, letting the Sons of Ragnar concentrate on controlling Northumbria and eastern England.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "refs": [
+        "Great Summer Army"
+      ]
+    },
+    {
+      "year": 874,
+      "label": "874",
+      "text": "King Burgred of Mercia flees to Rome. Ubba and Ivarr put Ceolwulf II on the Mercian throne.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Mercia",
+      "refs": [
+        "Burgred of Mercia",
+        "Ceolwulf II of Mercia"
+      ]
+    },
+    {
+      "year": 875,
+      "circa": true,
+      "label": "c. 875",
+      "text": "Ivarr leads forces in Sciropscire. ||He kills King Rhodri and then dies to Eivor in a holmgang over the death of Ceolbert||.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Sciropscire",
+      "refs": [
+        "Ivarr the Boneless",
+        "Rhodri the Great",
+        "Eivor Varinsdottir",
+        "Ceolbert"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 876,
+      "label": "By 876",
+      "text": "The Picts have secretly allied with Ricsige of Northumbria, Halfdan's puppet king.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Northumbria",
+      "refs": [
+        "Ricsige of Northumbria",
+        "Picts"
+      ]
+    },
+    {
+      "year": 878,
+      "circa": true,
+      "label": "c. 878",
+      "text": "Ubba is ambushed and killed by Odda of Devon's forces near the Afon blockade, and the Sons of Ragnar collapse.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "River Avon",
+      "refs": [
+        "Ubba Ragnarsson",
+        "Odda, Ealdorman of Devon"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 879,
+      "label": "879",
+      "text": "Halfdan, by then King of Northumbria, is killed fighting Bárid mac Ímair of Dublin.",
+      "media": [
+        "Echoes of History"
+      ],
+      "refs": [
+        "Halfdan Ragnarsson",
+        "Bárid mac Ímair"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Great Heathen Army",
+      "kind": "part-of",
+      "label": "parent army"
+    },
+    {
+      "to": "Great Summer Army",
+      "kind": "ally-of",
+      "label": "reinforcing army",
+      "note": "Its arrival in 871 let the brothers concentrate on Northumbria and the east."
+    },
+    {
+      "to": "Ragnar Lothbrok",
+      "kind": "relative-of",
+      "label": "father of its leaders"
+    },
+    {
+      "to": "Halfdan Ragnarsson",
+      "kind": "commanded-by",
+      "label": "leader"
+    },
+    {
+      "to": "Ubba Ragnarsson",
+      "kind": "commanded-by",
+      "label": "leader"
+    },
+    {
+      "to": "Ivarr the Boneless",
+      "kind": "commanded-by",
+      "label": "leader"
+    },
+    {
+      "to": "Sigurd Snake-in-the-Eye",
+      "kind": "served-by",
+      "label": "original member"
+    },
+    {
+      "to": "Björn Ironside",
+      "kind": "served-by",
+      "label": "original member"
+    },
+    {
+      "to": "Faravid",
+      "kind": "served-by",
+      "label": "member"
+    },
+    {
+      "to": "Finnr",
+      "kind": "served-by",
+      "label": "member",
+      "note": "He was left in charge of finding a puppet king for East Anglia."
+    },
+    {
+      "to": "Ælla of Northumbria",
+      "kind": "killed",
+      "label": "executed king of Northumbria",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Edmund the Martyr",
+      "kind": "killed",
+      "label": "executed king of East Anglia",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Hemming",
+      "kind": "ally-of",
+      "label": "jarl",
+      "note": "Halfdan allied with him in Northumbria."
+    },
+    {
+      "to": "Raven Clan",
+      "kind": "ally-of",
+      "label": "Eivor's clan",
+      "note": "The brothers allied with the clan in Mercia and remained allies afterwards."
+    },
+    {
+      "to": "Eivor Varinsdottir",
+      "kind": "ally-of",
+      "label": "Viking ally",
+      "note": "Ubba responded to Eivor's call for allies to support Guthrum."
+    },
+    {
+      "to": "Guthrum",
+      "kind": "ally-of",
+      "label": "leader of the Great Summer Army"
+    },
+    {
+      "to": "Burgred of Mercia",
+      "kind": "enemy-of",
+      "label": "king of Mercia",
+      "note": "He fled to Rome in 874."
+    },
+    {
+      "to": "Rhodri the Great",
+      "kind": "enemy-of",
+      "label": "king of the Britons"
+    },
+    {
+      "to": "Picts",
+      "kind": "enemy-of",
+      "label": "northern resistance",
+      "note": "Halfdan fought them from Northumbria."
+    },
+    {
+      "to": "Odda, Ealdorman of Devon",
+      "kind": "enemy-of",
+      "label": "ealdorman of Devon",
+      "note": "His forces ambushed and killed Ubba near the Afon blockade.",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Valhalla"
+    },
+    {
+      "to": "Bárid mac Ímair",
+      "kind": "enemy-of",
+      "label": "king of Dublin",
+      "note": "Halfdan was killed fighting him in 879.",
+      "spoiler": "major",
+      "spoiler_media": "Echoes of History"
+    },
+    {
+      "to": "Ceolwulf II of Mercia",
+      "kind": "served-by",
+      "label": "king of Mercia",
+      "note": "Placed on the throne after Burgred fled in 874."
+    },
+    {
+      "to": "Ricsige of Northumbria",
+      "kind": "served-by",
+      "label": "puppet king of Northumbria",
+      "note": "By 876 he had secretly allied with the Picts against Halfdan."
+    },
+    {
+      "to": "York",
+      "kind": "based-in",
+      "label": "Jorvik"
+    },
+    {
+      "to": "Repton",
+      "kind": "based-in",
+      "label": "seat"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned",
+      "note": "First mention."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "major",
+      "note": "First appearance."
+    },
+    {
+      "media": "The Siege of Paris",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Blood Brothers",
+      "role": "supporting"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Sons of Ragnar",
+      "url": "https://assassinscreed.fandom.com/wiki/Sons_of_Ragnar",
+      "site": "acwiki"
+    }
+  ]
+}

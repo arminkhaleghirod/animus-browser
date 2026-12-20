@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 62,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "storming-of-the-bastille",
+      "title": "Storming of the Bastille",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/st/storming-of-the-bastille.wiki",
+      "source_chars": 4463,
+      "wikipedia": null,
+      "output": "data/entities/event/storming-of-the-bastille.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Revolutionaries free Arno and Bellec from the Bastille."
+        }
+      ]
+    },
+    {
+      "id": "destruction-of-the-great-chain",
+      "title": "Destruction of the Great Chain",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/de/destruction-of-the-great-chain.wiki",
+      "source_chars": 3748,
+      "wikipedia": null,
+      "output": "data/entities/event/destruction-of-the-great-chain.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-revelations",
+          "role": null,
+          "note": "Ezio's breach of Constantinople's harbor defence"
+        }
+      ]
+    },
+    {
+      "id": "tensho-iga-war",
+      "title": "Tenshō Iga War",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/te/tensho-iga-war.wiki",
+      "source_chars": 3707,
+      "wikipedia": null,
+      "output": "data/entities/event/tensho-iga-war.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Nobunaga's invasions of Iga that drive Naoe's story."
+        }
+      ]
+    },
+    {
+      "id": "execution-of-louis-xvi",
+      "title": "Execution of Louis XVI",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ex/execution-of-louis-xvi.wiki",
+      "source_chars": 3598,
+      "wikipedia": null,
+      "output": "data/entities/event/execution-of-louis-xvi.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "The execution Arno witnesses while pursuing Germain."
+        }
+      ]
+    }
+  ]
+}

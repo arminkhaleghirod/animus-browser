@@ -1,0 +1,175 @@
+{
+  "id": "oia-ner",
+  "type": "character",
+  "wiki_title": "Oiá:ner",
+  "name": "Oiá:ner",
+  "aliases": [
+    "Clan Mother"
+  ],
+  "tagline": "Clan Mother of the Kanien'kehá:ka village of Kanatahséton",
+  "summary": "Oiá:ner, whose title means Clan Mother, led the Kanien'kehá:ka village of Kanatahséton in the Mohawk Valley. She and her people guarded the ground on which the village and the Grand Temple stood, and she kept the village's Crystal Ball. She is a guide to Ratonhnhaké:ton in *Assassin's Creed III*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1769,
+    "end": 1778,
+    "label": "American Revolution"
+  },
+  "facts": {
+    "gender": "female",
+    "species": "human",
+    "nationality": "Kanien'kehá:ka",
+    "occupations": [
+      "Clan Mother",
+      "keeper of the Crystal Ball"
+    ],
+    "affiliations": [
+      {
+        "group": "Kanien'kehá:ka",
+        "role": "Clan Mother of Kanatahséton",
+        "from": 1769,
+        "to": 1778
+      }
+    ],
+    "first_appearance": "Assassin's Creed III"
+  },
+  "sections": [
+    {
+      "heading": "Keeper of the Crystal Ball",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "Oiá:ner led the [[Kanien'kehá:ka]] village of [[Kanatahséton]]. She and the villagers guarded the sacred ground on which both the village and the [[Grand Temple]] stood, and she kept the village's [[Crystal Balls|Crystal Ball]].\n\nIn 1769 [[Ratonhnhaké:ton]] came back from a hunt, and she showed him the Crystal Ball and let him touch it. It drew him into the [[Nexus]], where he spoke with [[Juno]] and learned of his destiny among the [[Assassins]]. Over the following years he returned from time to time to talk about his journey, ||the death of [[William Johnson]]|| and the village's part in the [[American Revolutionary War]]. She told him the village had long stood apart from the Haudenosaunee and from all others, and that she sometimes questioned that duty, though she would not abandon it."
+    },
+    {
+      "heading": "The year 1778",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "body": "In 1778 the village stayed neutral in the war, yet it was threatened with destruction like the attack it had suffered years earlier. [[Charles Lee]] saw a way to push the villagers toward ruin and talked [[Kanen'tó:kon]] and other men into attacking the [[Continental Army|Continental]] soldiers who had arrived to harm them. Oiá:ner told Ratonhnhaké:ton what Lee had done when he came to stop the attack. He overpowered the warriors so the Patriots could not claim a just reason to slaughter the village. ||Kanen'tó:kon, turned against his friend by Lee, left him no choice but to kill him in self-defense.||\n\n||Some time later Oiá:ner told him she planned to move her people west, as many other nations were doing, to escape the war. Ratonhnhaké:ton reacted badly, she answered that she would do what was best for her people, and he left. When he returned years later, the village was empty except for a frontiersman, who told him the villagers had gone west.||"
+    },
+    {
+      "heading": "The alternate timeline",
+      "media": [
+        "The Tyranny of King Washington: The Infamy"
+      ],
+      "certainty": "non-canon",
+      "body": "In the alternate timeline conjured by an [[Apple of Eden 3|Apple of Eden]] in *The Tyranny of King Washington*, Oiá:ner is again Clan Mother of Kanatahséton, but she urges her people to resist the army of King [[George Washington|Washington]]. She suggests that Ratonhnhaké:ton drink [[Red Willow]] tea to gain the power to defeat the king, against the wishes of his mother [[Kaniehtí:io]]. She also leads the Native resistance.\n\n||A Bluecoat raid defeats her and the villagers. As she dies she tells Ratonhnhaké:ton to go after [[Benedict Arnold]] and warns him to respect the power of the tea.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1769,
+      "label": "1769",
+      "text": "Shows the village's Crystal Ball to Ratonhnhaké:ton on his return from a hunt, and it draws him into the Nexus, where he speaks with Juno.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Kanatahséton",
+      "refs": [
+        "Ratonhnhaké:ton",
+        "Juno",
+        "Nexus"
+      ]
+    },
+    {
+      "year": 1778,
+      "label": "1778",
+      "text": "Tells Ratonhnhaké:ton that Charles Lee has turned Kanen'tó:kon and other men against the Continental soldiers threatening the village.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Kanatahséton",
+      "refs": [
+        "Charles Lee",
+        "Kanen'tó:kon"
+      ]
+    },
+    {
+      "year": 1778,
+      "circa": true,
+      "label": "After 1778",
+      "text": "Tells Ratonhnhaké:ton she plans to move her people west to escape the war.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "place": "Kanatahséton",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Kanien'kehá:ka",
+      "kind": "member-of",
+      "label": "Clan Mother"
+    },
+    {
+      "to": "Kanatahséton",
+      "kind": "leader-of",
+      "label": "village"
+    },
+    {
+      "to": "Kanatahséton",
+      "kind": "lived-in"
+    },
+    {
+      "to": "Crystal Balls",
+      "kind": "owner-of",
+      "label": "keeper of the village's Crystal Ball"
+    },
+    {
+      "to": "Ratonhnhaké:ton",
+      "kind": "ally-of",
+      "label": "visitor she guides",
+      "note": "She shows him the Crystal Ball in 1769 and talks with him on later visits."
+    },
+    {
+      "to": "Kaniehtí:io",
+      "kind": "rival-of",
+      "label": "Ratonhnhaké:ton's mother",
+      "note": "In the alternate timeline she urges him to drink the Red Willow tea against his mother's wishes.",
+      "certainty": "non-canon"
+    },
+    {
+      "to": "George Washington",
+      "kind": "enemy-of",
+      "label": "tyrant king",
+      "note": "In the alternate timeline she leads the resistance to his army.",
+      "certainty": "non-canon"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "Clan Mother who shows Ratonhnhaké:ton the Crystal Ball and speaks with him over the years."
+    },
+    {
+      "media": "The Tyranny of King Washington: The Infamy",
+      "role": "supporting",
+      "note": "In the alternate timeline she urges resistance to King Washington."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "development",
+      "text": "Oiá:ner is the Kanien'keha word for clan mother and translates as \"righteous\" or \"she is good\". *Assassin's Creed III* never gives the Kanatahséton clan mother's personal name."
+    },
+    {
+      "kind": "development",
+      "text": "In any of her floating conversations the player can kill her with ranged weapons, and it has no effect on the story."
+    },
+    {
+      "kind": "continuity",
+      "text": "In *The Tyranny of King Washington* she speaks English, like the other Kanien'kehá:ka characters, although she speaks only Mohawk in *Assassin's Creed III*."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Oiá:ner",
+      "url": "https://assassinscreed.fandom.com/wiki/Oi%C3%A1:ner",
+      "site": "acwiki"
+    }
+  ]
+}

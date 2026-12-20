@@ -1,0 +1,310 @@
+{
+  "id": "french-army",
+  "type": "faction",
+  "wiki_title": "French Army",
+  "name": "French Army",
+  "aliases": [],
+  "tagline": "Land army of France, seen in Renaissance Rome, colonial North America and Napoleon's wars",
+  "summary": "The French Army is the land component of the French armed forces. It appears in the series as the garrison that Louis XII sent to Rome to back Cesare Borgia, and as the colonial soldiers of New France in the 18th century. The Troupes de la Marine wore white uniforms in the colonies.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1499,
+    "label": "From the Italian Wars to the Napoleonic era"
+  },
+  "facts": {
+    "kind": "military",
+    "headquarters": "Castra Praetoria",
+    "parent": "France",
+    "leaders": [
+      {
+        "who": "Octavian de Valois",
+        "from": 1499,
+        "to": 1503
+      },
+      {
+        "who": "Gilbert du Motier, Marquis de Lafayette"
+      },
+      {
+        "who": "Napoleon Bonaparte"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Rome and the Italian Wars",
+      "body": "In 1499 King [[Louis XII of France|Louis XII]] made a secret alliance with [[Cesare Borgia]], son of [[Rodrigo Borgia|Pope Alexander VI]]. The link ran through Louis' distant cousin Baron [[Octavian de Valois]], who had a relationship with Cesare. Cesare, the de facto leader of the [[Templars|Templar Order]], meant to conquer [[Italy]], and Louis sent soldiers under Octavian to help him.\n\nThe army based itself in the [[Castra Praetoria]] in [[Rome]], where it remained for three years as protection for the Vatican against the [[Assassins]]. In early 1500 French troops joined the Papal army under Cesare and Octavian in storming [[Monteriggioni]] and destroying the Assassin forces there. They then clashed with the mercenary guild of the Assassin condottiero [[Bartolomeo d'Alviano]].\n\nIn August 1503 the Master Assassin [[Ezio Auditore da Firenze]] sided with the mercenaries against the French in Rome after Octavian kidnapped Bartolomeo's wife, [[Pantasilea Baglioni]]. Ezio and a regiment of mercenaries entered the Castra Praetoria dressed as French soldiers, pretending to hand Bartolomeo over in exchange for her. ||@Assassin's Creed: Brotherhood: Octavian chose to kill Pantasilea instead. The mercenaries attacked at Ezio's signal, and Ezio pursued Octavian into the fortress and assassinated him. The remaining French forces then left Rome||.\n\nIn 1509 France was at war with the [[Republic of Venice]]. Despite Bartolomeo's efforts the French won the [[Battle of Agnadello]], and the Assassins stationed there briefly lost the [[Shroud of Eden 1|Shroud of Eden]] to [[Niccolò di Pitigliano]]. Four years later France and Venice joined forces against [[Milan]], and Bartolomeo served under French command.",
+      "media": [
+        "Assassin's Creed: Brotherhood",
+        "Assassin's Creed: Project Legacy"
+      ]
+    },
+    {
+      "heading": "New France and the Seven Years' War",
+      "body": "When European states raced to colonise the [[North America|New World]] after the [[Age of Discovery]], France took part alongside Britain, with colonies in present-day [[Canada]] and the [[United States]] and in [[Haiti|Saint-Domingue]] in the Caribbean. French soldiers garrisoned every one of them and upheld French authority. Soldiers stationed there in the late 17th century and the 18th were the Troupes de la Marine, who wore white uniforms with blue coat tails and sleeves and black tricorne hats.\n\nThe [[Seven Years' War]] broke out in 1754, and the French built [[Fort Duquesne]] in the north-east. They allied with the [[Shawnee]], [[Abenaki]] and [[Lenape]] and struck first against the [[Braddock Expedition]]. France lost the war in 1763 and gave up [[Quebec]] to the British, having secretly agreed before signing the treaty to hand [[Louisiana]] to the [[Spanish Empire]]. More than a decade later French soldiers under the [[Gilbert du Motier, Marquis de Lafayette|Marquis de Lafayette]] and the [[French Navy]] helped the [[Continental Army]] win the [[American Revolutionary War]].",
+      "media": [
+        "Assassin's Creed III",
+        "Assassin's Creed III: Liberation"
+      ]
+    },
+    {
+      "heading": "After the Revolution",
+      "body": "After the [[French Revolution]] [[Napoleon Bonaparte]] led the army, now called the Grande Armée, to victories across Europe with an [[Apple of Eden 1|Apple of Eden]].",
+      "media": [
+        "Assassin's Creed II"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "year": 1499,
+      "label": "1499",
+      "text": "Louis XII allies secretly with Cesare Borgia and sends an army under Octavian de Valois to Italy.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "refs": [
+        "Louis XII of France",
+        "Cesare Borgia",
+        "Octavian de Valois"
+      ]
+    },
+    {
+      "year": 1500,
+      "label": "Early 1500",
+      "text": "French troops and the Papal army under Cesare and Octavian storm Monteriggioni.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Monteriggioni"
+    },
+    {
+      "year": 1503,
+      "month": 8,
+      "label": "August 1503",
+      "text": "Ezio Auditore and the mercenaries infiltrate the Castra Praetoria. Octavian de Valois is assassinated and the French leave Rome.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Rome",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Octavian de Valois",
+        "Pantasilea Baglioni",
+        "Castra Praetoria"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Brotherhood"
+    },
+    {
+      "year": 1509,
+      "label": "1509",
+      "text": "The French defeat Venice at the Battle of Agnadello, and the Assassins temporarily lose the Shroud of Eden to Niccolò di Pitigliano.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "refs": [
+        "Battle of Agnadello",
+        "Niccolò di Pitigliano"
+      ]
+    },
+    {
+      "year": 1513,
+      "label": "1513",
+      "text": "France and Venice unite against Milan, and Bartolomeo d'Alviano serves under French command.",
+      "media": [
+        "Assassin's Creed: Project Legacy"
+      ],
+      "refs": [
+        "Bartolomeo d'Alviano"
+      ]
+    },
+    {
+      "year": 1754,
+      "label": "1754",
+      "text": "The Seven Years' War begins. The French build Fort Duquesne and, with Native allies, strike first against the Braddock Expedition.",
+      "media": [
+        "Assassin's Creed III"
+      ],
+      "refs": [
+        "Seven Years' War",
+        "Fort Duquesne",
+        "Braddock Expedition"
+      ]
+    },
+    {
+      "year": 1763,
+      "label": "1763",
+      "text": "France loses the Seven Years' War and cedes Quebec to Britain, having secretly agreed to give Louisiana to Spain.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Quebec",
+        "Louisiana"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "France",
+      "kind": "part-of"
+    },
+    {
+      "to": "Louis XII of France",
+      "kind": "served",
+      "note": "He sent the army to Italy in 1499."
+    },
+    {
+      "to": "Octavian de Valois",
+      "kind": "commanded-by",
+      "label": "commander in Rome"
+    },
+    {
+      "to": "Gilbert du Motier, Marquis de Lafayette",
+      "kind": "commanded-by",
+      "label": "commander in the American Revolutionary War"
+    },
+    {
+      "to": "Napoleon Bonaparte",
+      "kind": "commanded-by",
+      "label": "commander of the Grande Armée"
+    },
+    {
+      "to": "Cesare Borgia",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Assassins",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Ezio Auditore da Firenze",
+      "kind": "enemy-of"
+    },
+    {
+      "to": "Bartolomeo d'Alviano",
+      "kind": "enemy-of",
+      "from": 1500,
+      "until": 1503,
+      "note": "Later he served under French command in the war against Milan."
+    },
+    {
+      "to": "British Army",
+      "kind": "rival-of",
+      "note": "The two armies regularly fought for power and influence."
+    },
+    {
+      "to": "Republic of Venice",
+      "kind": "enemy-of",
+      "from": 1509,
+      "until": 1513
+    },
+    {
+      "to": "Shawnee",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Abenaki",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Lenape",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Continental Army",
+      "kind": "ally-of"
+    },
+    {
+      "to": "Castra Praetoria",
+      "kind": "based-in"
+    },
+    {
+      "to": "Battle of Agnadello",
+      "kind": "participated-in"
+    },
+    {
+      "to": "Seven Years' War",
+      "kind": "participated-in"
+    },
+    {
+      "to": "American Revolutionary War",
+      "kind": "participated-in"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Project Legacy",
+      "role": "supporting",
+      "note": "The Battle of Agnadello and the war against Milan."
+    },
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "major",
+      "note": "The garrison of Rome under Octavian de Valois."
+    },
+    {
+      "media": "Assassin's Creed III",
+      "role": "supporting",
+      "note": "French soldiers in the Seven Years' War and the Revolutionary War."
+    },
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "supporting",
+      "note": "Colonial soldiers in Louisiana."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "supporting",
+      "note": "Enemy forces in the colonial campaign of the Seven Years' War."
+    },
+    {
+      "media": "Assassin's Creed: Unity",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Heresy",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "role": "minor"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed II",
+      "role": "mentioned",
+      "note": "Napoleon's Grande Armée and the Apple of Eden."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "After the memory Au Revoir in *Assassin's Creed: Brotherhood*, no French forces can be met in Rome outside mission replays.",
+      "kind": "development",
+      "spoiler": "major"
+    },
+    {
+      "text": "*Assassin's Creed III* and *Assassin's Creed III: Liberation* are set in the same period, but French soldiers wear different uniforms in each. In *Assassin's Creed: Rogue* they wear a white jacket over a blue vest with golden shoulder pads, while in *Assassin's Creed III* they wear a plain white jacket and black vest.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "French Army",
+      "url": "https://assassinscreed.fandom.com/wiki/French_Army",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "batch": 2,
+  "of": 23,
+  "group": "chain 1 of 8",
+  "output": "research/digests/assassin-s-creed-shadows/02.md",
+  "pages": [
+    {
+      "title": "An Unpayable Debt",
+      "slug": "an-unpayable-debt",
+      "path": "research/cache/acwiki/text/an/an-unpayable-debt.wiki",
+      "date": "Late 1581 – Early 1582",
+      "location": "Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 17369
+    },
+    {
+      "title": "From Spark to Flame",
+      "slug": "from-spark-to-flame",
+      "path": "research/cache/acwiki/text/fr/from-spark-to-flame.wiki",
+      "date": "Early 1582",
+      "location": "Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 10854
+    },
+    {
+      "title": "The Fatherless Monk",
+      "slug": "the-fatherless-monk",
+      "path": "research/cache/acwiki/text/th/the-fatherless-monk.wiki",
+      "date": "Early 1582",
+      "location": "Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 7195
+    },
+    {
+      "title": "The Killing Field",
+      "slug": "the-killing-field",
+      "path": "research/cache/acwiki/text/th/the-killing-field.wiki",
+      "date": "Early 1582",
+      "location": "Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 3057
+    },
+    {
+      "title": "Heads Will Roll (Shadows)",
+      "slug": "heads-will-roll-shadows",
+      "path": "research/cache/acwiki/text/he/heads-will-roll-shadows.wiki",
+      "date": "Early 1582",
+      "location": "Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 9084
+    },
+    {
+      "title": "Searching Sakai",
+      "slug": "searching-sakai",
+      "path": "research/cache/acwiki/text/se/searching-sakai.wiki",
+      "date": "Early 1582",
+      "location": "Sakai, Izumi Settsu, Japan",
+      "source": "Fujibayashi Naoe",
+      "length": 10748
+    }
+  ]
+}

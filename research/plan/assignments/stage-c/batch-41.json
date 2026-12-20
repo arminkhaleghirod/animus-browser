@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 41,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "nadir-ibn-havid",
+      "title": "Nadir ibn Havid",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/na/nadir-ibn-havid.wiki",
+      "source_chars": 6335,
+      "wikipedia": null,
+      "output": "data/entities/character/nadir-ibn-havid.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Ancient answering to the Sharqiyah captain; killed by Basim."
+        }
+      ]
+    },
+    {
+      "id": "jasoor-ibn-basil",
+      "title": "Jasoor ibn Basil",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ja/jasoor-ibn-basil.wiki",
+      "source_chars": 6162,
+      "wikipedia": null,
+      "output": "data/entities/character/jasoor-ibn-basil.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": "antagonist",
+          "note": "Ancient killed by Basim in Jarjaraya."
+        }
+      ]
+    },
+    {
+      "id": "wada-koretake",
+      "title": "Wada Koretake",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/wa/wada-koretake.wiki",
+      "source_chars": 6132,
+      "wikipedia": null,
+      "output": "data/entities/character/wada-koretake.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": "supporting",
+          "note": "Nobunaga retainer tasked with crushing Kyonyo's ikki."
+        }
+      ]
+    }
+  ]
+}

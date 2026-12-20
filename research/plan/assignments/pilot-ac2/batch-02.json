@@ -1,0 +1,30 @@
+{
+  "assignment": "pilot-ac2",
+  "batch": 2,
+  "of": 14,
+  "model": "opus",
+  "entities": [
+    {
+      "id": "rodrigo-borgia",
+      "title": "Rodrigo Borgia",
+      "type": "character",
+      "tier": "S",
+      "source": "research/cache/acwiki/text/ro/rodrigo-borgia.wiki",
+      "source_chars": 42806,
+      "wikipedia": null,
+      "output": "data/entities/character/rodrigo-borgia.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-ii",
+          "role": "antagonist",
+          "note": "Templar Grand Master and future Pope; the conspiracy's head"
+        },
+        {
+          "game": "assassin-s-creed-brotherhood",
+          "role": "antagonist",
+          "note": "Pope and Templar patriarch; escapes the Vatican, then killed by Cesare."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "game": "assassin-s-creed-shadows",
+  "title": "Assassin's Creed: Shadows",
+  "batch": 16,
+  "of": 23,
+  "group": "memories with no previous/next links",
+  "output": "research/digests/assassin-s-creed-shadows/16.md",
+  "pages": [
+    {
+      "title": "Lords of Azuchi",
+      "slug": "lords-of-azuchi",
+      "path": "research/cache/acwiki/text/lo/lords-of-azuchi.wiki",
+      "date": "Autumn 1581Late June 1582",
+      "location": "Azuchi Castle, Ōmi, Japan",
+      "source": "Yasuke",
+      "length": 17839
+    },
+    {
+      "title": "Losing Hand",
+      "slug": "losing-hand",
+      "path": "research/cache/acwiki/text/lo/losing-hand.wiki",
+      "date": "Late June 1582",
+      "location": "Harima, Japan",
+      "source": "Fujibayashi Naoe / Yasuke",
+      "length": 6857
+    },
+    {
+      "title": "Lost Honor",
+      "slug": "lost-honor",
+      "path": "research/cache/acwiki/text/lo/lost-honor.wiki",
+      "date": "Late June 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi NaoeYasuke",
+      "length": 7852
+    },
+    {
+      "title": "Missing Missive",
+      "slug": "missing-missive",
+      "path": "research/cache/acwiki/text/mi/missing-missive.wiki",
+      "date": "Late June 1582",
+      "location": "Yamashiro, Japan",
+      "source": "Fujibayashi NaoeYasuke",
+      "length": 8985
+    },
+    {
+      "title": "My Name is Yasuke",
+      "slug": "my-name-is-yasuke",
+      "path": "research/cache/acwiki/text/my/my-name-is-yasuke.wiki",
+      "date": "Late June 1582",
+      "location": "Wakasa, Japan",
+      "source": "Yasuke",
+      "length": 6116
+    },
+    {
+      "title": "Nagahama Black Powder",
+      "slug": "nagahama-black-powder",
+      "path": "research/cache/acwiki/text/na/nagahama-black-powder.wiki",
+      "date": "Late June 1582",
+      "location": "Ōmi, Japan",
+      "source": "Yasuke",
+      "length": 5350
+    }
+  ]
+}

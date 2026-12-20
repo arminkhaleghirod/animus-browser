@@ -1,0 +1,94 @@
+{
+  "id": "mered",
+  "type": "character",
+  "wiki_title": "Mered",
+  "name": "Mered",
+  "aliases": [],
+  "tagline": "Giza stall-keeper who sold information to Apollodorus",
+  "summary": "Mered was an Egyptian merchant in Giza during the reign of Ptolemy XIII. He ran a stall in the market near the Great Sphinx and passed information to Apollodorus. In 48 BCE Bayek of Siwa came to him for news of a member of the Order of the Ancients.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -48,
+    "end": -48,
+    "label": "Ptolemaic Egypt"
+  },
+  "facts": {
+    "gender": "male",
+    "species": "human",
+    "nationality": "Egyptian",
+    "occupations": [
+      "merchant",
+      "informant"
+    ],
+    "affiliations": [
+      {
+        "group": "Apollodorus' informants",
+        "role": "informant"
+      }
+    ],
+    "historical": false,
+    "first_appearance": "Assassin's Creed: Origins"
+  },
+  "sections": [
+    {
+      "heading": "The merchant of Mered's Wares",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "His stall, Mered's Wares, stood in a market in the ruins south of the [[Great Sphinx of Giza]]. He was one of the [[Apollodorus' informants|informants]] of [[Apollodorus]] in [[Giza]], at a time when [[Ptolemy XIII]] was king.\n\nIn 48 BCE Apollodorus sent the [[Medjay]] [[Bayek]] of [[Siwa]] to him. Mered had information about the Hyena, a member of the [[Order of the Ancients]]. He took a payment in drachmae and told Bayek ||that her real name was [[Khaliset]]||. For news of where she could be found he wanted a favor: his horse, which he said customers had stolen, was being held in a [[Depleted Quarry Hideout|hideout]] south of the market."
+    },
+    {
+      "heading": "The horse and the Hyena",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "body": "Bayek went to the hideout with several of Mered's men and brought the horse back to the market. Mered kept the bargain. ||He told Bayek that Khaliset lived in a cavern in the hills west of the Giza pyramids and wandered the desert gathering [[silica]]||."
+    }
+  ],
+  "moments": [
+    {
+      "year": -48,
+      "label": "48 BCE",
+      "text": "Mered tells Bayek the Hyena's name for a payment, asks him to recover a horse, and once it is back tells him where she lives.",
+      "media": [
+        "Assassin's Creed: Origins"
+      ],
+      "place": "Giza",
+      "refs": [
+        "Bayek",
+        "Apollodorus",
+        "Khaliset"
+      ],
+      "spoiler": "minor"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Apollodorus",
+      "kind": "served",
+      "label": "employer",
+      "note": "Mered was one of his informants in Giza."
+    },
+    {
+      "to": "Giza",
+      "kind": "based-in",
+      "label": "market stall"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Origins",
+      "role": "supporting",
+      "note": "Appears in the quest The Hyena."
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Mered",
+      "url": "https://assassinscreed.fandom.com/wiki/Mered",
+      "site": "acwiki"
+    }
+  ]
+}

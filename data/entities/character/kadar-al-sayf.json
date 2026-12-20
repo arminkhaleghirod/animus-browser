@@ -1,0 +1,162 @@
+{
+  "id": "kadar-al-sayf",
+  "type": "character",
+  "wiki_title": "Kadar Al-Sayf",
+  "name": "Kadar Al-Sayf",
+  "aliases": [],
+  "tagline": "Younger brother of Malik and junior member of the Levantine Brotherhood",
+  "summary": "Kadar Al-Sayf was a young Assassin of the Levantine Brotherhood, raised in the fortress of Masyaf with his older brother Malik. He looked up to the Master Assassin Altaïr Ibn-La'Ahad, and in 1191 he was sent with both of them to recover a treasure from beneath Solomon's Temple in Jerusalem.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1191,
+    "end": 1191,
+    "label": "Third Crusade"
+  },
+  "facts": {
+    "died": {
+      "year": 1191,
+      "month": 7,
+      "label": "July 1191",
+      "place": "Jerusalem",
+      "cause": "killed in a fight with Templars beneath Solomon's Temple"
+    },
+    "gender": "male",
+    "species": "human",
+    "nationality": "Levantine",
+    "occupations": [
+      "Assassin"
+    ],
+    "affiliations": [
+      {
+        "group": "Levantine Brotherhood of Assassins",
+        "role": "junior Assassin",
+        "to": 1191
+      }
+    ],
+    "historical": false,
+    "voice": "Jake Eberle",
+    "first_appearance": "Assassin's Creed"
+  },
+  "sections": [
+    {
+      "heading": "A boy of Masyaf",
+      "media": [
+        "Assassin's Creed: The Secret Crusade",
+        "Assassin's Creed"
+      ],
+      "body": "Kadar was the son of the Master Assassin [[Faheem Al-Sayf]] and grew up in the fortress of [[Masyaf]] beside his older brother [[Malik Al-Sayf]]. He trained from childhood for service in the Brotherhood. He was the uncle of Malik's son [[Tazim Al-Sayf]].\n\n*Assassin's Creed: The Secret Crusade* describes how the brothers differed over Altaïr. Kadar saw [[Altaïr Ibn-La'Ahad]] as the best of the Order, in skill and in strength, and tried to copy him. Malik envied Altaïr and disliked his arrogance. Kadar ignored Malik's warnings and followed Altaïr's methods in place of his brother's more careful ones.\n\nBy 1191 Kadar was a capable fighter, though his rank was not far above novice. He carried a [[Hidden Blade]], throwing knives and a sword, weapons given only to Assassins who had proved themselves. He was eager and aggressive, preferred open confrontation to stealth, and still showed the obedience the Creed required."
+    },
+    {
+      "heading": "The raid on Solomon's Temple",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "body": "In 1191 Kadar was assigned to a recovery mission at [[Solomon's Temple]] with Malik and Altaïr. Because of his junior standing nobody had told him what the objective was, and he asked Altaïr, since Malik had said only that he should feel honored to be chosen.\n\nSoon after they entered, Altaïr killed an innocent old man near the entrance. Malik rebuked him for breaking the second tenet of the [[The Creed|Creed]]. Kadar was unmoved, praised Altaïr's use of the Hidden Blade, and went on admiring him as they moved through the tunnels beneath the ruins, with a guard quietly eliminated on the way.\n\nThey reached a ledge above a large chamber that laborers from [[Jerusalem]] had recently dug out. A decorated golden chest stood among the scaffolds, and Malik named it as their objective. Kadar nervously asked whether it was the [[Ark of the Covenant]]. Altaïr told him the Ark was only a story. A Templar detachment led by the Grand Master, [[Robert de Sablé]], then arrived.\n\nMalik wanted to take the treasure and leave. Altaïr instead challenged Robert openly, breaking the tenet of discretion. Robert parried the attack easily and threw him out of the chamber, sparing his life so that he could carry a message to [[Al Mualim]]. Malik and Kadar were left to face the Templars without him."
+    },
+    {
+      "heading": "The fight in the chamber",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "spoiler": "major",
+      "body": "||Five Templars, Robert among them, faced the two brothers. Malik secured the treasure but took a serious wound to his arm, which later had to be amputated. Kadar had too little fighting experience to survive and was killed in the struggle.|| ||Malik escaped to Masyaf with the artifact. He blamed Altaïr's recklessness for his brother's death and resented him deeply.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1191,
+      "month": 7,
+      "label": "July 1191",
+      "text": "Kadar goes to Solomon's Temple with Malik and Altaïr, and ||dies in the fight with the Templars that follows||.",
+      "media": [
+        "Assassin's Creed"
+      ],
+      "place": "Solomon's Temple",
+      "refs": [
+        "Malik Al-Sayf",
+        "Altaïr Ibn-La'Ahad",
+        "Robert de Sablé"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Malik Al-Sayf",
+      "kind": "sibling-of",
+      "label": "older brother",
+      "note": "Cautious and resentful of Altaïr, where Kadar admired him."
+    },
+    {
+      "to": "Faheem Al-Sayf",
+      "kind": "child-of",
+      "label": "father",
+      "note": "A Master Assassin."
+    },
+    {
+      "to": "Tazim Al-Sayf",
+      "kind": "relative-of",
+      "label": "nephew",
+      "note": "Son of Malik."
+    },
+    {
+      "to": "Altaïr Ibn-La'Ahad",
+      "kind": "ally-of",
+      "label": "role model",
+      "note": "Kadar copied Altaïr's methods and admired his skill."
+    },
+    {
+      "to": "Levantine Brotherhood of Assassins",
+      "kind": "member-of"
+    },
+    {
+      "to": "Masyaf",
+      "kind": "lived-in",
+      "label": "home fortress"
+    },
+    {
+      "to": "Robert de Sablé",
+      "kind": "enemy-of",
+      "label": "Templar Grand Master",
+      "note": "Led the Templar detachment that faced the brothers beneath the temple."
+    },
+    {
+      "to": "Solomon's Temple",
+      "kind": "died-in",
+      "label": "place of death",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed",
+      "role": "supporting",
+      "note": "Appears in the Acquisition and Failure memories; voiced by Jake Eberle."
+    },
+    {
+      "media": "Assassin's Creed: The Secret Crusade",
+      "role": "supporting",
+      "note": "Shown growing up beside Malik and idolizing Altaïr."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "In Arabic, Kadar (from Qadir) means powerful or strong, and Al-Sayf means the sword.",
+      "kind": "development"
+    },
+    {
+      "text": "Unlike many Assassins of the Levantine Brotherhood, Kadar still has his ring finger although he wields a Hidden Blade.",
+      "kind": "easter-egg"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kadar Al-Sayf",
+      "url": "https://assassinscreed.fandom.com/wiki/Kadar_Al-Sayf",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-c",
+  "batch": 118,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "temple-mount",
+      "title": "Temple Mount",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/te/temple-mount.wiki",
+      "source_chars": 1452,
+      "wikipedia": null,
+      "output": "data/entities/location/temple-mount.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "Jerusalem hill where Solomon's Temple stood"
+        }
+      ]
+    },
+    {
+      "id": "chippenham",
+      "title": "Chippenham",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ch/chippenham.wiki",
+      "source_chars": 1420,
+      "wikipedia": null,
+      "output": "data/entities/location/chippenham.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "Site of the winter campaign against Wessex in 878."
+        }
+      ]
+    },
+    {
+      "id": "al-ula",
+      "title": "Al-Ula",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/al/al-ula.wiki",
+      "source_chars": 1119,
+      "wikipedia": null,
+      "output": "data/entities/location/al-ula.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-mirage",
+          "role": null,
+          "note": "UNESCO site and setting of the free Valley of Memory chapter."
+        }
+      ]
+    },
+    {
+      "id": "nile",
+      "title": "Nile",
+      "type": "location",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ni/nile.wiki",
+      "source_chars": 1010,
+      "wikipedia": null,
+      "output": "data/entities/location/nile.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "River where Ptolemy XIII meets his end."
+        }
+      ]
+    }
+  ]
+}

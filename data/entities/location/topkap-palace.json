@@ -1,0 +1,145 @@
+{
+  "id": "topkap-palace",
+  "type": "location",
+  "wiki_title": "Topkapı Palace",
+  "name": "Topkapı Palace",
+  "aliases": [
+    "Yeni Saray",
+    "New Palace"
+  ],
+  "tagline": "Residence of the Ottoman sultans on the tip of the Constantinople peninsula",
+  "summary": "Topkapı Palace is a palace in the Imperial District of Constantinople, built for the Ottoman sultans. It appears in *Assassin's Creed: Revelations*, where Ezio Auditore meets Prince Suleiman there, and is also part of the story of *Assassin's Creed: Recollection* and mentioned in *Assassin's Creed: Forsaken*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1459,
+    "end": 1856,
+    "label": "Ottoman Constantinople"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Constantinople",
+    "real_world": true,
+    "status": "Home of the Ottoman sultans from about 1465 until 1856"
+  },
+  "sections": [
+    {
+      "heading": "Mehmed's New Palace",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "By the last years of the [[Byzantine Empire]] many imperial palaces in [[Constantinople]] lay in ruins. After the Ottoman conquest Sultan [[Mehmed II]] chose First Hill, the tip of the peninsula, for a new palace because it was easy to secure. Building began in 1459 under the name Yeni Saray, the New Palace, and finished nearly a decade later, though every later sultan went on adding to it. The sultans lived there from about 1465 until 1856.\n\nThe complex held the [[Harem]], where future royal wives were raised and educated, the Divan, where the sultan met the Sublime Porte, barracks for the [[Janissary|Janissaries]], and the sultan's own residence."
+    },
+    {
+      "heading": "Bayezid's absence",
+      "media": [
+        "Assassin's Creed: Recollection",
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "Late in his reign [[Bayezid II]] moved his throne to [[Edirne|Adrianople]], the first Ottoman capital, after an [[Little Judgment Day|earthquake]]. The tremor exposed tunnels beneath the palace, and Prince [[Ahmet]] ordered his confidant [[Hasan Pasha]] to recover a [[Memory Seals|Memory Seal]] from them. With the sultan gone, the palace was mostly unguarded in 1511 even though it was a restricted area."
+    },
+    {
+      "heading": "The prince's banquet of 1511",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In 1511 *Shehzade* [[Suleiman I|Suleiman]], Ahmet's nephew, hosted a banquet at the palace and became the target of a kidnapping plot by [[Byzantine Rite of the Templar Order|Byzantine Templars]]. ||Ahmet was the Templar [[Grand Master of the Templar Order|Grand Master]] and planned to \"rescue\" Suleiman from the Byzantines, be praised as a hero and so strengthen his claim to succeed Bayezid.|| Word of the plot reached the Ottoman Assassins under [[Yusuf Tazim]] and the Italian [[Mentor]] [[Ezio Auditore da Firenze]]. They went into the banquet dressed as minstrels and killed the Byzantine attackers.\n\nSuleiman and Ezio then became acquainted. Suleiman asked for help in investigating [[Tarik Barleti]], captain of the Janissaries, whom he suspected of a part in the Templar conspiracy. The palace became their regular meeting place for reports on the inquiry."
+    },
+    {
+      "heading": "The harem in the 18th century",
+      "media": [
+        "Assassin's Creed: Forsaken"
+      ],
+      "body": "In the 18th century [[Jennifer Scott]] was sold into the Harem. When she grew too old she was sent to [[Damascus]] to work as a servant."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1459,
+      "label": "1459",
+      "text": "Construction of the New Palace begins on First Hill, ordered by Mehmed II.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Mehmed II"
+      ]
+    },
+    {
+      "year": 1465,
+      "circa": true,
+      "label": "c. 1465",
+      "text": "The Ottoman sultans begin to live at the palace.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople"
+    },
+    {
+      "year": 1511,
+      "label": "1511",
+      "text": "Prince Suleiman hosts a banquet at the palace, and a Byzantine plot to kidnap him is stopped by Yusuf Tazim and Ezio Auditore.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople",
+      "refs": [
+        "Suleiman I",
+        "Yusuf Tazim",
+        "Ezio Auditore da Firenze"
+      ]
+    },
+    {
+      "year": 1856,
+      "label": "1856",
+      "text": "The sultans' residence in the palace ends.",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Constantinople"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Constantinople",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Imperial District",
+      "kind": "located-in",
+      "label": "district"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "main-setting",
+      "note": "Suleiman's banquet is held here, and Ezio later meets Suleiman at the palace to discuss the investigation of Tarik Barleti."
+    },
+    {
+      "media": "Assassin's Creed: Recollection",
+      "role": "setting",
+      "note": "Prince Ahmet sends Hasan Pasha into the tunnels under the palace to recover a Memory Seal."
+    },
+    {
+      "media": "Assassin's Creed: Forsaken",
+      "role": "mentioned",
+      "note": "Jennifer Scott is sold to the palace Harem in the 18th century."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The name Topkapı is anachronistic in *Revelations*. The palace did not take it until the 19th century, and in 1511 it would have been called the New Palace, or Yeni Sarayı in Turkish.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Topkapı Palace",
+      "url": "https://assassinscreed.fandom.com/wiki/Topkapı_Palace",
+      "site": "acwiki"
+    }
+  ]
+}

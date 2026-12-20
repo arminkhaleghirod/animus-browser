@@ -1,0 +1,136 @@
+{
+  "id": "louisiana-bayou",
+  "type": "location",
+  "wiki_title": "Louisiana Bayou",
+  "name": "Louisiana Bayou",
+  "aliases": [],
+  "tagline": "Swamp near New Orleans, a smuggling route and Aveline's hideout country",
+  "summary": "The Louisiana Bayou is a swamp region near New Orleans, open to the Gulf of Mexico. Its value as a trade route made it one of the city's main sources of income in the 18th century, and several factions fought to control it. It is a main area of *Assassin's Creed III: Liberation*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1766,
+    "end": 1777,
+    "label": "Aveline's years in Louisiana"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Louisiana",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Smugglers, Templars and the Assassin Mentor",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "body": "Roussillon and [[Élise Lafleur]] ran smuggling operations in the bayou. In 1766 a dissident Assassin, [[Baptiste]], gathered followers in camps across the swamp, meaning to take over the smugglers' trade and join the Templars. ||[[Aveline de Grandpré]] assassinated him||.\n\nTemplar activity continued. [[Fort Saint-Jean]], held by the Spanish, housed kidnapped slaves bound for a Templar work site in Mexico, and in 1768 Aveline found the practice and shut it down. By 1771 Spanish soldiers under the Templar [[Diego Vázquez]] were trying to seize the smugglers' trade. On the orders of her Mentor [[Agaté]], Aveline poisoned guards with her blowpipe beside his voodoo artifacts until the survivors fled, believing themselves cursed. Vázquez's men returned after she left for Mexico, and in 1776 they blocked a delivery of supplies to the Patriots, which Aveline and [[George Davidson|George]] helped the smugglers complete. ||Aveline later killed Vázquez, and in 1777 Agaté, who suspected her of siding with the Templars, attacked her at his hut; she spared him and he leapt to his death||.\n\nThe swamp holds alligators and bobcats, one road between Fort Saint-Jean and New Orleans, the escaped slaves' town of [[San Danje]] in the northeast, an abandoned plantation in the southwest that was the smugglers' base, and Agaté's treehouse in the southeast."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1766,
+      "label": "1766",
+      "text": "The dissident Assassin Baptiste becomes active in the bayou and gathers followers; Aveline de Grandpré later assassinates him.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Baptiste",
+        "Aveline de Grandpré"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1768,
+      "label": "1768",
+      "text": "Aveline discovers that Fort Saint-Jean holds kidnapped slaves bound for a Templar work site in Mexico and shuts the practice down.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Fort Saint-Jean",
+        "Aveline de Grandpré"
+      ]
+    },
+    {
+      "year": 1771,
+      "label": "1771",
+      "text": "Spanish soldiers under Diego Vázquez enter the bayou, and Aveline drives them off with Agaté's voodoo ruse.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Diego Vázquez",
+        "Agaté"
+      ]
+    },
+    {
+      "year": 1776,
+      "label": "1776",
+      "text": "Aveline and George Davidson help the smugglers deliver supplies to the Patriots' representative Hopton despite Vázquez's men.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "George Davidson",
+        "Hopton",
+        "Patriots"
+      ]
+    },
+    {
+      "year": 1777,
+      "label": "1777",
+      "text": "Aveline confronts Agaté at his hideout in the bayou.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "refs": [
+        "Agaté's Hut"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Louisiana",
+      "kind": "located-in",
+      "label": "colony"
+    },
+    {
+      "to": "New Orleans",
+      "kind": "located-in",
+      "label": "nearest city"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "main-setting",
+      "note": "Swamp hideout territory and smuggling route central to the plot."
+    }
+  ],
+  "trivia": [
+    {
+      "kind": "continuity",
+      "text": "French soldiers appear in the bayou and New Orleans only in Sequences 1 and 2. Later, Spanish guards replace them, as Spain had begun to assert control of the colony."
+    },
+    {
+      "kind": "easter-egg",
+      "text": "From the top of the fort's lighthouse a whale can be heard, and sometimes seen jumping, over the Lake Pontchartrain area."
+    },
+    {
+      "kind": "development",
+      "text": "Aveline cannot use her Lady persona in the bayou."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Louisiana Bayou",
+      "url": "https://assassinscreed.fandom.com/wiki/Louisiana_Bayou",
+      "site": "acwiki"
+    }
+  ]
+}

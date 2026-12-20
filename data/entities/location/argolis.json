@@ -1,0 +1,93 @@
+{
+  "id": "argolis",
+  "type": "location",
+  "wiki_title": "Argolis",
+  "name": "Argolis",
+  "aliases": [
+    "Argolid"
+  ],
+  "tagline": "Peloponnesian region of Argos and the Sanctuary of Asklepios, called the Birthplace of Medicine",
+  "summary": "Argolis, also called the Argolid, is a regional unit in the easternmost part of the Peloponnese, in Greece. Its capital Argos was a dominant power in the Mycenaean period. In *Assassin's Creed: Odyssey* it is the region of the Sanctuary of Asklepios, and it also appears in *Assassin's Creed: Rebellion*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": -500,
+    "end": -401,
+    "label": "Classical Greece, 5th century BCE"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Peloponnese",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Home of Agamemnon and Perseus",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Discovery Tour: Ancient Greece"
+      ],
+      "body": "In [[Greek mythology]] Argolis was the home of [[Agamemnon]] and [[Perseus]]. It also held the [[Learna Swamp]], the dwelling of the [[Lernaean Hydra]], which [[Herakles]] killed as one of his [[Labours of Hercules|labors]]. Nearby lay [[Nemea]], where the [[Nemean Lion]] met the same end. Myth also made Argives of the [[bandit]] [[Periphetes]], the kings [[Danaos]] and [[Aigyptos]] with their [[Danaides|daughters]] and sons, [[Hippomedon]] and [[Tydeus]].\n\nThe map divides the region into twelve areas and the island volcano of the [[Foundry of Hephaistos]]. They include [[Argos]], the [[Palace of Agamemnon]], [[Hera's Watch]], the [[Wetlands of the Hydra]] and the [[Sinkholes of Herakles]]."
+    },
+    {
+      "heading": "The Peloponnesian War and the sanctuary",
+      "media": [
+        "Assassin's Creed: Odyssey",
+        "Assassin's Creed: Rebellion"
+      ],
+      "body": "In the 5th century BCE the region earned its living from the [[bronze]] statues of the sculptor [[Polykleitos]] and from visitors to the [[Sanctuary of Asklepios]] near [[Epidaurus]]. Travelers came to the sanctuary, often seeking the physician [[Hippokrates]], and its flowers and herbs made Argolis a source of medicines.\n\nDuring the [[Peloponnesian War]] the land passed between [[Athens]]' [[Delian League]] and the [[Peloponnesian League]] of [[Sparta]]. ||@Assassin's Creed: Odyssey: Drawn by the region's myths, the [[Followers of Ares]], led by [[Harpalos]] of the [[Worshippers of the Bloodline]], a branch of the [[Cult of Kosmos]], looked here for traces of Agamemnon's bloodline in order to resurrect it. Failing that, [[Midas]], a banker in Argos and a member of the [[Eyes of Kosmos]], was assigned to destroy every trace of the search. [[Chrysis]], also of the Worshippers of the Bloodline, had risen to be regarded as the high priestess of [[Hera]] and held the [[Priests of Asklepios|priests]] of the sanctuary under her control||. When the Spartan [[Mercenary|misthios]] [[Kassandra]] came looking for news of her mother [[Myrrine]], Chrysis ordered the priests to tell her nothing on pain of death.\n\nIn *Assassin's Creed: Rebellion* soldiers of Athens or Sparta are held as prisoners in an Argive village until a group of mercenaries frees them, and the same group destroys the rival side's supplies."
+    }
+  ],
+  "moments": [],
+  "relations": [
+    {
+      "to": "Peloponnese",
+      "kind": "located-in",
+      "label": "peninsula",
+      "note": "Argolis lies in the easternmost part of the Peloponnese."
+    },
+    {
+      "to": "Greece",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Odyssey",
+      "role": "setting",
+      "note": "Region of the Sanctuary of Asklepios, where Kassandra searches for news of her mother."
+    },
+    {
+      "media": "Assassin's Creed: Rebellion",
+      "role": "setting",
+      "note": "Prisoners are freed and supplies destroyed in the missions For Democracy! and Spears for Hire."
+    },
+    {
+      "media": "Discovery Tour: Ancient Greece",
+      "role": "setting",
+      "note": "Historical location covering the region's mythology and its banner."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The region's emblem is a wolf's head, a common motif on Argive coins, since Argolis had a significant sanctuary of Apollo in his aspect as Lykaios. The banners in the game show the wolf with its mouth open and teeth bared, while the emblem in *The Art of Assassin's Creed: Odyssey* and on the message boards shows it with its mouth shut.",
+      "kind": "development"
+    },
+    {
+      "text": "In *Odyssey* Argolis carries the epithet \"Birthplace of Medicine\", after the healing sanctuary of Asklepios and Hippokrates' practice.",
+      "kind": "development"
+    },
+    {
+      "text": "In Greek myth Argolis was also the home of Argus Panoptes, an all-seeing giant set by Hera to guard the nymph Io against Zeus.",
+      "kind": "history"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Argolis",
+      "url": "https://assassinscreed.fandom.com/wiki/Argolis",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,834 @@
+/*
+  The entry file: one subject under scan.
+  The subject plate pins facts to the image on hairline leaders; everything after it is ruled lines
+  in the file's own grammar. Ink and steel throughout, cyan for links and live markers, red only for
+  what is classified.
+*/
+
+/* ---------- Header ---------- */
+
+.cell--index .entry-kind {
+  display: block;
+  font-size: 1.0625rem;
+  letter-spacing: var(--track-machine);
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.cell__line {
+  display: block;
+  margin-top: 0.15rem;
+}
+
+.entry-tagline {
+  display: block;
+  max-width: 46rem;
+  text-wrap: pretty;
+}
+
+.entry-aliases {
+  display: block;
+  margin-top: 0.45rem;
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  font-style: italic;
+  color: var(--ink-2);
+}
+
+.entry-aliases .form-label {
+  margin-right: 0.35rem;
+  font-style: normal;
+}
+
+.setaside {
+  align-self: flex-start;
+}
+
+.setaside[aria-pressed="true"] {
+  margin-top: 0.3rem;
+  padding: 0;
+  min-height: 0;
+  font-size: var(--text-small);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-color: var(--steel);
+}
+
+/* ---------- Plain statements ---------- */
+
+.record-notice {
+  max-width: var(--measure);
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+.part-head {
+  margin-bottom: 0;
+}
+
+/* ---------- The subject plate ---------- */
+
+.plate-row {
+  padding: 0 var(--s7) 0 var(--s5);
+}
+
+.plate-row + .row,
+.row + .plate-row {
+  margin-top: var(--s7);
+}
+
+.plate {
+  --subject-w: 15rem;
+  --subject-ratio: 4 / 5;
+  --gap: 3rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--subject-w) minmax(0, 1fr);
+  column-gap: var(--gap);
+  align-items: center;
+}
+
+.plate--location,
+.plate--event,
+.plate--media {
+  --subject-w: 19rem;
+  --subject-ratio: 4 / 3;
+}
+
+.plate--faction,
+.plate--artifact,
+.plate--concept {
+  --subject-w: 14rem;
+  --subject-ratio: 1 / 1;
+}
+
+/* Two facts or fewer: the subject sits at the start of the text column, facts to its right. */
+.plate--one-side {
+  grid-template-columns: var(--subject-w) minmax(0, 26rem);
+  padding-left: calc(var(--margin-col) + var(--s6) - var(--s5));
+}
+
+.plate--bare {
+  grid-template-columns: var(--subject-w);
+}
+
+.plate__subject {
+  position: relative;
+  z-index: 1;
+  grid-column: auto;
+}
+
+.plate__frame {
+  position: relative;
+  aspect-ratio: var(--subject-ratio);
+  background: var(--sheet-sunk);
+  border: 1px solid var(--rule);
+}
+
+/* Scan brackets at the corners of the subject */
+.plate__frame::after {
+  content: "";
+  position: absolute;
+  inset: -7px;
+  pointer-events: none;
+  --c: var(--ink);
+  --l: 14px;
+  background:
+    linear-gradient(var(--c), var(--c)) top left / var(--l) 1px no-repeat,
+    linear-gradient(var(--c), var(--c)) top left / 1px var(--l) no-repeat,
+    linear-gradient(var(--c), var(--c)) top right / var(--l) 1px no-repeat,
+    linear-gradient(var(--c), var(--c)) top right / 1px var(--l) no-repeat,
+    linear-gradient(var(--c), var(--c)) bottom left / var(--l) 1px no-repeat,
+    linear-gradient(var(--c), var(--c)) bottom left / 1px var(--l) no-repeat,
+    linear-gradient(var(--c), var(--c)) bottom right / var(--l) 1px no-repeat,
+    linear-gradient(var(--c), var(--c)) bottom right / 1px var(--l) no-repeat;
+}
+
+.plate__image,
+.plate__frame .placeholder {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.plate__image {
+  object-fit: cover;
+  object-position: 50% 22%;
+}
+
+.plate--location .plate__image,
+.plate--media .plate__image {
+  object-position: 50% 50%;
+}
+
+.plate__caption {
+  margin-top: var(--s3);
+  text-align: center;
+}
+
+.plate--one-side .plate__caption,
+.plate--bare .plate__caption {
+  text-align: left;
+}
+
+/* Facts on leader lines */
+.plate__pins {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s5);
+  padding-block: var(--s4);
+}
+
+.pin {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.pin--left {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.pin__label {
+  display: block;
+}
+
+.pin__value {
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  line-height: 1.45;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+.pin__aside {
+  color: var(--ink-2);
+}
+
+/* A long ledger's last line: how much of it is drawn, and the press that draws the rest. */
+.fold {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s2) var(--s4);
+  /* As wide as the ledger it closes. */
+  max-width: 46rem;
+  margin: 0;
+  padding-top: var(--s3);
+  border-top: 1px solid var(--rule);
+}
+
+.fold__count {
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  letter-spacing: 0.02em;
+  color: var(--ink-3);
+}
+
+/* The rest of a long list, one press away. Reads as a link in the label face, not as a button. */
+.fold__btn,
+.pin__more {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--ink-2);
+  text-decoration: underline;
+  text-decoration-color: var(--steel);
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.fold__btn {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.fold__btn:hover,
+.pin__more:hover {
+  color: var(--ink);
+  text-decoration-color: currentColor;
+}
+
+.fold__btn:focus-visible,
+.pin__more:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.pin__machine {
+  font-family: var(--font-machine);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+}
+
+/* The leader: from the label across the gap and onto the subject, ending in a live marker. */
+.pin::after,
+.pin::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+
+.pin::after {
+  top: 0.45rem;
+  height: 1px;
+  width: calc(var(--gap) - 0.6rem + var(--reach, 3rem));
+  background: var(--steel);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--sheet) 55%, transparent);
+}
+
+.pin::before {
+  top: calc(0.45rem - 3px);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 0 2px var(--sheet);
+}
+
+.pin--left::after {
+  left: calc(100% + 0.6rem);
+}
+
+.pin--left::before {
+  left: calc(100% + var(--gap) + var(--reach, 3rem) - 3px);
+}
+
+.pin--right::after {
+  right: calc(100% + 0.6rem);
+}
+
+.pin--right::before {
+  right: calc(100% + var(--gap) + var(--reach, 3rem) - 3px);
+}
+
+/* On the one-sided plate the subject is to the left of every fact. */
+.plate--one-side .pin--right::after {
+  right: calc(100% + 0.6rem);
+}
+
+.pin.is-classified::before {
+  background: var(--red);
+}
+
+.pin__value--sealed {
+  cursor: pointer;
+  align-self: inherit;
+}
+
+.pin__value--sealed:hover .bar,
+.pin__value--sealed:focus-visible .bar {
+  background: var(--red);
+}
+
+/* ---------- Images ---------- */
+
+.entry-image {
+  background: var(--sheet-sunk);
+}
+
+.placeholder {
+  background: var(--sheet-sunk);
+}
+
+.placeholder__grid {
+  stroke: var(--rule-soft);
+  stroke-width: 0.5;
+}
+
+.placeholder__figure {
+  fill: none;
+  stroke: var(--steel);
+  stroke-width: 1.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.credit {
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  line-height: 1.35;
+  color: var(--ink-3);
+}
+
+.credit a {
+  color: var(--cyan-ink);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--cyan) 50%, transparent);
+  text-underline-offset: 0.2em;
+  transition: background-color var(--t-state) var(--ease-out);
+}
+
+.credit a:hover {
+  background: var(--cyan-wash);
+}
+
+/* ---------- Classified ---------- */
+
+.bar {
+  display: inline-block;
+  max-width: 100%;
+  height: 0.95em;
+  vertical-align: -0.14em;
+  border-radius: 1px;
+  background: var(--bar);
+  box-shadow: inset 0 0 0 1px var(--bar-edge);
+  transition: background-color var(--t-state) var(--ease-out);
+}
+
+.is-classified {
+  cursor: pointer;
+}
+
+.is-classified:hover .bar,
+.is-classified:focus-visible .bar {
+  background: var(--red);
+}
+
+.is-classified:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+/* A sealed section: its heading and text both withheld */
+.sealed {
+  max-width: var(--measure);
+  padding: var(--s4) var(--s5) var(--s5);
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-paper);
+}
+
+.sealed__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s3);
+  margin-bottom: var(--s4);
+}
+
+.sealed__mark {
+  font-family: var(--font-machine);
+  font-size: 0.6875rem;
+  letter-spacing: var(--track-machine);
+  text-transform: uppercase;
+  color: var(--red-ink);
+}
+
+.sealed__why {
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  color: var(--ink-3);
+}
+
+.sealed__bars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding-block: 0.2rem;
+  cursor: pointer;
+}
+
+.sealed__bar {
+  display: block;
+  height: 0.85rem;
+  border-radius: 1px;
+  background: var(--bar);
+  box-shadow: inset 0 0 0 1px var(--bar-edge);
+  transition: background-color var(--t-state) var(--ease-out);
+}
+
+.sealed__bars:hover .sealed__bar,
+.sealed__bars:focus-visible .sealed__bar {
+  background: var(--red);
+}
+
+.sealed__lift {
+  margin-top: var(--s4);
+}
+
+/* ---------- Margin extras ---------- */
+
+.note__list--inline {
+  margin-top: 0.3rem;
+  font-style: normal;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+}
+
+.note__count {
+  font-family: var(--font-machine);
+  font-style: normal;
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-3);
+}
+
+.sep {
+  color: var(--steel);
+}
+
+/* ---------- Ledger: ruled lines with a short label beside each ---------- */
+
+.ledger {
+  display: flex;
+  flex-direction: column;
+  max-width: 46rem;
+}
+
+.ledger__line {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  column-gap: var(--s5);
+  align-items: baseline;
+  padding: var(--s3) 0;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.ledger__line:first-child {
+  border-top: 0;
+  padding-top: 0.1rem;
+}
+
+.ledger__label {
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  color: var(--ink-2);
+}
+
+.ledger__label--machine {
+  font-family: var(--font-machine);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.ledger__body {
+  min-width: 0;
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.ledger__body .stamp {
+  margin-left: var(--s2);
+}
+
+.ledger__stamp {
+  margin-left: var(--s2);
+}
+
+.ledger__stamp .stamp {
+  margin-left: 0;
+}
+
+.ledger__prose {
+  text-wrap: pretty;
+}
+
+/* Lead facts of a theory or thread */
+.ledger--lead {
+  margin-top: var(--s4);
+}
+
+/* The audit: one label per group, the lines after it continue the group. */
+.ledger--audit .ledger__line--cont {
+  border-top-style: dotted;
+}
+
+/* ---------- Links to other files ---------- */
+
+.rel__name {
+  font-weight: 600;
+}
+
+.rel__years {
+  margin-left: var(--s2);
+  font-family: var(--font-machine);
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-3);
+}
+
+.rel__aside {
+  margin-left: var(--s2);
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  font-style: italic;
+  color: var(--ink-3);
+}
+
+.rel__note {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: var(--text-small);
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.rel.is-classified .ledger__label .bar {
+  height: 0.8em;
+}
+
+/* ---------- Chronology ---------- */
+
+.chrono {
+  display: flex;
+  flex-direction: column;
+  max-width: 46rem;
+}
+
+.moment {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  column-gap: var(--s5);
+  align-items: baseline;
+  padding: var(--s3) 0;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.moment:first-child {
+  border-top: 0;
+  padding-top: 0.1rem;
+}
+
+.moment__date {
+  font-family: var(--font-text);
+  font-size: var(--text-small);
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+.moment__text {
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.moment__meta {
+  margin-top: 0.2rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  line-height: 1.4;
+  color: var(--ink-3);
+}
+
+.moment__meta .stamp {
+  margin-left: var(--s2);
+}
+
+/* A thread's moments use the file's own margin, so the dates line up with the era tabs. */
+.thread-moment {
+  max-width: var(--measure);
+}
+
+.prose--moment p {
+  font-size: var(--text-body);
+}
+
+.thread-moment .moment__meta {
+  margin-top: var(--s2);
+}
+
+/* ---------- Appearances ---------- */
+
+.appear__title {
+  font-weight: 600;
+}
+
+.appear__note p {
+  margin-top: 0.2rem;
+  font-size: var(--text-small);
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.appear__note--place p {
+  font-size: var(--text-note);
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+/* ---------- In the saga, threads, theories ---------- */
+
+.tour__in {
+  display: block;
+  margin-top: 0.1rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  line-height: 1.4;
+  color: var(--ink-3);
+}
+
+/* ---------- A theory's claim and a thread's premise ---------- */
+
+.claim {
+  max-width: var(--measure);
+  font-family: var(--font-text);
+  font-size: var(--text-h3);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+
+.claim__summary {
+  margin-top: var(--s5);
+}
+
+/* ---------- Exhibits ---------- */
+
+.exhibits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s6) var(--s5);
+  align-items: flex-start;
+}
+
+.exhibit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  max-width: 20rem;
+}
+
+.exhibit__no {
+  font-family: var(--font-machine);
+  font-size: 0.625rem;
+  letter-spacing: var(--track-machine);
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.exhibit__image {
+  display: block;
+  max-width: 100%;
+  max-height: 16rem;
+  min-width: 6rem;
+  min-height: 6rem;
+  width: auto;
+  object-fit: contain;
+  background: var(--sheet-sunk);
+  border: 1px solid var(--rule);
+}
+
+.exhibit__missing {
+  width: 12rem;
+  padding: var(--s4);
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  color: var(--ink-3);
+  background: var(--sheet-sunk);
+  border: 1px dashed var(--rule);
+}
+
+.exhibit figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.exhibit__caption {
+  font-family: var(--font-text);
+  font-size: var(--text-small);
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+/* ---------- Cross-references ---------- */
+
+.xref {
+  max-width: 46rem;
+  font-family: var(--font-text);
+  font-size: var(--text-note);
+  line-height: 1.75;
+}
+
+.xref__more {
+  color: var(--ink-3);
+}
+
+.xref__onward {
+  margin-top: var(--s3);
+  font-family: var(--font-form);
+  font-size: var(--text-ui);
+  color: var(--ink-2);
+}
+
+.sources__site {
+  color: var(--ink-3);
+}
+
+/* ---------- Narrow windows ---------- */
+
+@media (max-width: 1280px) {
+  .plate {
+    --gap: 2.25rem;
+    --subject-w: 13rem;
+  }
+
+  .plate--location,
+  .plate--event,
+  .plate--media {
+    --subject-w: 16rem;
+  }
+
+  .plate--faction,
+  .plate--artifact,
+  .plate--concept {
+    --subject-w: 12rem;
+  }
+
+  .plate-row {
+    padding-right: var(--s5);
+  }
+
+  .ledger__line,
+  .moment {
+    grid-template-columns: 8rem minmax(0, 1fr);
+    column-gap: var(--s4);
+  }
+}
+
+/* ---------- The reader's own captures ---------- */
+
+.captures__folder {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s3);
+  margin-top: var(--s3);
+}
+
+.captures__folder code {
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  letter-spacing: 0.01em;
+  color: var(--ink-2);
+  padding: 0.15em 0.4em;
+  background: var(--sheet-sunk);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-paper);
+  overflow-wrap: anywhere;
+}

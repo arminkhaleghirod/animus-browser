@@ -1,0 +1,37 @@
+{
+  "game": "assassin-s-creed-valhalla",
+  "title": "Assassin's Creed: Valhalla",
+  "batch": 8,
+  "of": 93,
+  "group": "chain 1 of 27",
+  "output": "research/digests/assassin-s-creed-valhalla/08.md",
+  "pages": [
+    {
+      "title": "Rumors of Ledecestre",
+      "slug": "rumors-of-ledecestre",
+      "path": "research/cache/acwiki/text/ru/rumors-of-ledecestre.wiki",
+      "date": "873 CE",
+      "location": "Ledecestre, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 12663
+    },
+    {
+      "title": "The Walls of Templebrough",
+      "slug": "the-walls-of-templebrough",
+      "path": "research/cache/acwiki/text/th/the-walls-of-templebrough.wiki",
+      "date": "873 CE",
+      "location": "Templebrough Fort, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 11022
+    },
+    {
+      "title": "Tilting the Balance",
+      "slug": "tilting-the-balance",
+      "path": "research/cache/acwiki/text/ti/tilting-the-balance.wiki",
+      "date": "873 CE",
+      "location": "Ledecestrescire, Kingdom of Mercia",
+      "source": "Eivor Varinsdottir",
+      "length": 16863
+    }
+  ]
+}

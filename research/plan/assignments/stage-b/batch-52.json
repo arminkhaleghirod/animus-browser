@@ -1,0 +1,76 @@
+{
+  "assignment": "stage-b",
+  "batch": 52,
+  "of": 95,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "medjay",
+      "title": "Medjay",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/me/medjay.wiki",
+      "source_chars": 7078,
+      "wikipedia": null,
+      "output": "data/entities/concept/medjay.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-origins",
+          "role": null,
+          "note": "Bayek's protector role that anchors the whole story."
+        }
+      ]
+    },
+    {
+      "id": "ninja",
+      "title": "Ninja",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ni/ninja.wiki",
+      "source_chars": 7004,
+      "wikipedia": null,
+      "output": "data/entities/concept/ninja.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-shadows",
+          "role": null,
+          "note": "Shinobi tradition at the core of Naoe's identity and skills."
+        }
+      ]
+    },
+    {
+      "id": "kanien-keha-ka",
+      "title": "Kanien'kehá:ka",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ka/kanien-keha-ka.wiki",
+      "source_chars": 6998,
+      "wikipedia": null,
+      "output": "data/entities/concept/kanien-keha-ka.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": null,
+          "note": "Connor's people, central to the tribal removal conflict"
+        }
+      ]
+    },
+    {
+      "id": "starrick-s-soothing-syrup",
+      "title": "Starrick's Soothing Syrup",
+      "type": "concept",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/st/starrick-s-soothing-syrup.wiki",
+      "source_chars": 6023,
+      "wikipedia": null,
+      "output": "data/entities/concept/starrick-s-soothing-syrup.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-syndicate",
+          "role": null,
+          "note": "Narcotic keeping London's poor passive and controlled"
+        }
+      ]
+    }
+  ]
+}

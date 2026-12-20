@@ -1,0 +1,498 @@
+{
+  "id": "victoria",
+  "type": "character",
+  "wiki_title": "Victoria",
+  "name": "Victoria",
+  "aliases": [
+    "Alexandrina Victoria",
+    "Queen Victoria"
+  ],
+  "tagline": "Queen of the United Kingdom from 1837 and Empress of India from 1876, ally of the Frye twins",
+  "summary": "Alexandrina Victoria reigned over the United Kingdom of Great Britain and Ireland from 1837 and was Empress of India from 1876. In *Assassin's Creed: Syndicate* she hosts the Fryes at Buckingham Palace, knights them into the Order of the Sacred Garter and calls on them to protect the Crown from Templar plots. She also appears in several novels, one of which has an Assassin guard her in 1882.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1819,
+    "end": 1901,
+    "label": "Victorian era"
+  },
+  "facts": {
+    "born": {
+      "year": 1819,
+      "month": 5,
+      "day": 24,
+      "label": "24 May 1819",
+      "place": "London"
+    },
+    "died": {
+      "year": 1901,
+      "month": 1,
+      "day": 22,
+      "label": "22 January 1901",
+      "place": "Isle of Wight",
+      "cause": "declining health"
+    },
+    "gender": "female",
+    "species": "human",
+    "nationality": "British",
+    "historical": true,
+    "occupations": [
+      "Queen of the United Kingdom",
+      "Empress of India"
+    ],
+    "affiliations": [
+      {
+        "group": "British Empire",
+        "role": "monarch",
+        "from": 1837,
+        "to": 1901
+      },
+      {
+        "group": "Order of the Sacred Garter",
+        "role": "knighted the Fryes and Henry Green into it"
+      }
+    ],
+    "first_appearance": "Assassin's Creed: Syndicate"
+  },
+  "sections": [
+    {
+      "heading": "Queen and widow",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Alexandrina Victoria was born at Kensington Palace in [[London]] to Prince [[Edward, Duke of Kent and Strathearn]] and the German-born Princess [[Victoria of Saxe-Coburg-Saalfeld]]. After the deaths of her father and her grandfather [[George III of the United Kingdom|George III]], her mother raised her, in a childhood she later called \"rather melancholy\". She inherited the throne at eighteen and in 1840 married her first cousin [[Albert of Saxe-Coburg and Gotha]], proposing to him herself. Their nine children married into royal and noble houses, which earned her the name grandmother of Europe.\n\nAfter Albert died in 1861 she went into deep mourning and left public life for years. From October 1863 she grew close to his servant [[John Brown]], which set off rumors of a lover. Her letters of 1865 and 1866 show a headstrong woman who disliked Russia and the name proposed for her unborn grandson, the future [[George V]]."
+    },
+    {
+      "heading": "Friend to the Frye twins",
+      "media": [
+        "Assassin's Creed: Syndicate",
+        "The Dreadful Crimes",
+        "The Last Maharaja"
+      ],
+      "body": "In 1868 [[Mary Anne Disraeli]] introduced [[Evie Frye]] to her at a [[Buckingham Palace]] ball. Victoria remarked that Evie was behind the theft of [[William Gladstone]]'s carriage and made no move against her, because she shared the Disraelis' dislike of him. Next day, after Sergeant [[Frederick Abberline]] told her how the twins had foiled a plot against her by [[Crawford Starrick]], she knighted Evie, [[Jacob Frye]] and [[Jayadeep Mir|Henry Green]] into the [[Order of the Sacred Garter]].\n\nShe later asked the twins to investigate a royal guard found dead in her study. She suspected the killer would try to steal the Scepter of the Dove, with which she meant to knight industrialists who opposed child labor. A bomb warning proved a hoax. ||@The Dreadful Crimes: The dead guard was an impostor, Henry Raymond, who had used spider venom to fake his death and watch the Queen open her safe. He stole the scepter and seized a boy, the future [[Arthur Conan Doyle]], but the twins killed him.||\n\nVictoria asked the Fryes to stop Templars who were trying to regain power in London by terrorism, including an attempt to bomb [[Palace of Westminster|Parliament]]. She hoped they would keep strengthening the Empire, but the [[The Creed|Creed]] forbade it, and Evie suggested she give up her imperialist beliefs. She respected that and rewarded them. At a [[Tower of London]] gala, Templars stole the [[Koh-i-Noor]], a replica, and planted it on Maharaja [[Duleep Singh]]. Jacob and Evie recovered it before he was searched, and the Queen later compared the jewel to a potato."
+    },
+    {
+      "heading": "The 1882 attempt and her last years",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot",
+        "Assassin's Creed: Syndicate"
+      ],
+      "body": "Rumors of a plot against the Queen in 1882 led the British Assassin [[George Westhouse]], who suspected the Templars, to ask [[Pierrette Arnaud]] to guard her. At [[Windsor]] an unseen sniper fired on her carriage. [[Spider Wallin]]'s horse knocked the gunman out, Pierrette confirmed that the Queen was unhurt, and the Assassins went on guarding her.\n\nIn her last fourteen years she befriended her Indian servant Abdul Karim. ||@Assassin's Creed: Syndicate: She died on 22 January 1901 at the age of 81, with Abdul at her side. Her son and successor Edward VII sent him back to India and had their correspondence burned.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1819,
+      "month": 5,
+      "day": 24,
+      "label": "24 May 1819",
+      "text": "Born at Kensington Palace, London.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "London"
+    },
+    {
+      "year": 1837,
+      "label": "1837",
+      "text": "Inherits the throne at eighteen.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1840,
+      "label": "1840",
+      "text": "Marries her first cousin Prince Albert of Saxe-Coburg and Gotha, having proposed to him herself.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Albert of Saxe-Coburg and Gotha"
+      ]
+    },
+    {
+      "year": 1861,
+      "label": "1861",
+      "text": "Albert dies and Victoria goes into deep mourning, withdrawing from public life.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1863,
+      "month": 10,
+      "label": "October 1863",
+      "text": "Grows close to Albert's servant John Brown, which prompts rumors of a lover.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "John Brown"
+      ]
+    },
+    {
+      "year": 1865,
+      "month": 4,
+      "day": 27,
+      "label": "27 April 1865",
+      "text": "Replies to letters of 23 and 25 April from her uncle Leopold I of Belgium about his health, and discusses her daughter Helena's betrothal to Prince Christian of Augustenberg.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Leopold I of Belgium",
+        "Christian of Schleswig-Holstein"
+      ]
+    },
+    {
+      "year": 1865,
+      "month": 4,
+      "day": 29,
+      "label": "29 April 1865",
+      "text": "Writes to Mary Todd Lincoln to offer condolences on the assassination of Abraham Lincoln.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Mary Todd Lincoln",
+        "Abraham Lincoln"
+      ]
+    },
+    {
+      "year": 1865,
+      "month": 5,
+      "day": 21,
+      "label": "21 May 1865",
+      "text": "Receives Mary Todd Lincoln's reply thanking her for the condolences.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Mary Todd Lincoln"
+      ]
+    },
+    {
+      "year": 1865,
+      "month": 6,
+      "day": 13,
+      "label": "13 June 1865",
+      "text": "Writes to her eldest son Albert about names for his unborn son, the future George V.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "George V"
+      ]
+    },
+    {
+      "year": 1866,
+      "month": 1,
+      "day": 22,
+      "label": "22 January 1866",
+      "text": "Refuses Earl Russell's request to reopen Parliament, saying she must go on mourning.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "John Russell, 1st Earl Russell"
+      ]
+    },
+    {
+      "year": 1866,
+      "month": 2,
+      "day": 6,
+      "label": "6 February 1866",
+      "text": "Attends the State Opening of Parliament for the first time since Albert's death.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1866,
+      "month": 10,
+      "day": 16,
+      "label": "16 October 1866",
+      "text": "Writes to her son Albert about his trip to Saint Petersburg for the marriage of Dagmar of Denmark, stating her dislike of Russia but accepting his decision.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "refs": [
+        "Saint Petersburg",
+        "Maria Feodorovna"
+      ]
+    },
+    {
+      "year": 1867,
+      "month": 5,
+      "day": 22,
+      "label": "22 May 1867",
+      "text": "Announces that her son Albert is to receive the Order of the Thistle and her son Arthur the Order of the Garter.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1867,
+      "month": 10,
+      "day": 14,
+      "label": "14 October 1867",
+      "text": "Meets General Charles Grey about a possible Fenian attack; the 93rd Highlanders are posted at Abergeldie as a precaution.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1867,
+      "month": 12,
+      "day": 16,
+      "label": "16 December 1867",
+      "text": "Denies a request from Lord Stanley to observe and advise Parliament.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ]
+    },
+    {
+      "year": 1867,
+      "month": 12,
+      "day": 19,
+      "label": "19 December 1867",
+      "text": "At Osborne House on the Isle of Wight, receives General Grey's warning of rumors of an assassination plot.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Isle of Wight",
+      "refs": []
+    },
+    {
+      "year": 1868,
+      "label": "1868",
+      "text": "Meets Evie Frye at a ball at Buckingham Palace, then knights Evie, Jacob Frye and Henry Green into the Order of the Sacred Garter the next day.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Buckingham Palace",
+      "refs": [
+        "Evie Frye",
+        "Jacob Frye",
+        "Jayadeep Mir",
+        "Order of the Sacred Garter"
+      ]
+    },
+    {
+      "year": 1876,
+      "label": "1876",
+      "text": "Becomes Empress of India.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "India"
+    },
+    {
+      "year": 1882,
+      "label": "1882",
+      "text": "A sniper fires on her carriage at Windsor; Pierrette Arnaud and Spider Wallin are on hand.",
+      "media": [
+        "Assassin's Creed: The Engine of History – The Resurrection Plot"
+      ],
+      "place": "Windsor",
+      "refs": [
+        "Pierrette Arnaud",
+        "Spider Wallin",
+        "George Westhouse"
+      ]
+    },
+    {
+      "year": 1901,
+      "month": 1,
+      "day": 22,
+      "label": "22 January 1901",
+      "text": "Dies at the age of 81 with Abdul Karim at her side.",
+      "media": [
+        "Assassin's Creed: Syndicate"
+      ],
+      "place": "Isle of Wight",
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Syndicate"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Edward, Duke of Kent and Strathearn",
+      "kind": "child-of",
+      "label": "father"
+    },
+    {
+      "to": "Victoria of Saxe-Coburg-Saalfeld",
+      "kind": "child-of",
+      "label": "mother"
+    },
+    {
+      "to": "Albert of Saxe-Coburg and Gotha",
+      "kind": "spouse-of",
+      "label": "husband",
+      "note": "Her first cousin; she proposed to him."
+    },
+    {
+      "to": "Edward VII",
+      "kind": "parent-of",
+      "label": "eldest son"
+    },
+    {
+      "to": "Victoria, Princess Royal",
+      "kind": "parent-of",
+      "label": "daughter"
+    },
+    {
+      "to": "Alfred, Duke of Saxe-Coburg and Gotha",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "Helena of the United Kingdom",
+      "kind": "parent-of",
+      "label": "daughter"
+    },
+    {
+      "to": "Louise, Duchess of Argyll",
+      "kind": "parent-of",
+      "label": "daughter"
+    },
+    {
+      "to": "Arthur, Duke of Connaught and Strathearn",
+      "kind": "parent-of",
+      "label": "son"
+    },
+    {
+      "to": "George V",
+      "kind": "ancestor-of",
+      "label": "grandson"
+    },
+    {
+      "to": "Elizabeth II",
+      "kind": "ancestor-of",
+      "label": "great-great-granddaughter"
+    },
+    {
+      "to": "John Brown",
+      "kind": "friend-of",
+      "label": "servant of Albert",
+      "note": "Their closeness prompted rumors of a lover."
+    },
+    {
+      "to": "Evie Frye",
+      "kind": "ally-of",
+      "label": "Assassin she knighted"
+    },
+    {
+      "to": "Jacob Frye",
+      "kind": "ally-of",
+      "label": "Assassin she knighted"
+    },
+    {
+      "to": "Jayadeep Mir",
+      "kind": "ally-of",
+      "label": "Assassin she knighted"
+    },
+    {
+      "to": "Mary Anne Disraeli",
+      "kind": "ally-of",
+      "label": "friend who shared her dislike of Gladstone"
+    },
+    {
+      "to": "William Gladstone",
+      "kind": "rival-of",
+      "label": "disliked politician"
+    },
+    {
+      "to": "Crawford Starrick",
+      "kind": "enemy-of",
+      "label": "plotter against her life"
+    },
+    {
+      "to": "Templars",
+      "kind": "enemy-of",
+      "label": "plotters in 1868 and 1882",
+      "note": "Westhouse believed them behind the 1882 plot."
+    },
+    {
+      "to": "Pierrette Arnaud",
+      "kind": "rescued-by",
+      "label": "guard in 1882"
+    },
+    {
+      "to": "Spider Wallin",
+      "kind": "rescued-by",
+      "label": "rider who stopped the sniper"
+    },
+    {
+      "to": "Frederick Abberline",
+      "kind": "ally-of",
+      "label": "sergeant who reported the Fryes' deeds"
+    },
+    {
+      "to": "British Empire",
+      "kind": "ruled",
+      "label": "monarch"
+    },
+    {
+      "to": "London",
+      "kind": "born-in",
+      "label": "birthplace"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Syndicate",
+      "role": "supporting",
+      "note": "Knights the twins and calls on them to counter Templar plots."
+    },
+    {
+      "media": "The Dreadful Crimes",
+      "role": "supporting",
+      "note": "Asks the twins to solve a murder in her study."
+    },
+    {
+      "media": "The Last Maharaja",
+      "role": "supporting",
+      "note": "Hosts the gala at the Tower of London where the Koh-i-Noor is stolen."
+    },
+    {
+      "media": "Assassin's Creed: Underworld",
+      "role": "minor"
+    },
+    {
+      "media": "Assassin's Creed Chronicles: India",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Magus Conspiracy",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: The Engine of History – The Resurrection Plot",
+      "role": "minor",
+      "note": "Targeted by a sniper at Windsor in 1882."
+    },
+    {
+      "media": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "role": "mentioned"
+    },
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Victoria",
+      "url": "https://assassinscreed.fandom.com/wiki/Victoria",
+      "site": "acwiki"
+    }
+  ]
+}

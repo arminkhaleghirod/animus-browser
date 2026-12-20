@@ -1,0 +1,186 @@
+{
+  "id": "seismic-temple",
+  "type": "location",
+  "wiki_title": "Seismic Temple",
+  "name": "Seismic Temple",
+  "aliases": [
+    "Seismic Temples"
+  ],
+  "tagline": "Isu underground complexes whose core components hold the Earth's crust steady",
+  "summary": "The Seismic Temples are underground structures built by the Isu, each holding a core component that stabilises the ground above it. Assassins and Templars in the 18th century took the components for Pieces of Eden, with catastrophic results. A temple in Japan appears in the late 16th century.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1580,
+    "end": 1760,
+    "label": "Isu structures, 16th and 18th centuries"
+  },
+  "facts": {
+    "kind": "temple",
+    "real_world": false,
+    "status": "Several temples destroyed or sealed by 1760; the Onyu Pass temple was closed for good in the late 16th century"
+  },
+  "sections": [
+    {
+      "heading": "What the temples are",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "The [[Isu]] built the Seismic Temples as underground complexes that hold together a network beneath the Earth's crust. Each [[Temple (Isu)|Temple]] stands in a large cavern, where walkways lead to a pyramid and a pedestal carrying a core component that appears to steady the ground nearby. Remove it and the network reacts violently, and the shock can reach the whole region above.\n\nHumans never learned their purpose. In the 18th century the [[Assassins]] and [[Templars]] found several and took the core components for [[Piece of Eden|Pieces of Eden]], so both sides sought them out, often with disastrous results."
+    },
+    {
+      "heading": "Kassandra's cave in Onyu Pass",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "body": "[[Kassandra]], in her unending effort to neutralise Pieces of Eden, found a Seismic Temple under a cave in Onyu Pass, [[Japan]]. She filled the cave with treasure, set a statue of herself over the entrance and closed it behind a wall that needs an Isu keystone and glyphs spread across Japan.\n\nIn the late 16th century the treasure hunters Kinu and Yasukane found the cave but could not open it until [[Fujibayashi Naoe]] and [[Yasuke]] solved their riddles. The [[Black Cross]]es Eamon Hathaway and Nirmala, searching for the [[Observatory]], wanted it too. ||They badly wounded Yasuke and took the keystone, and Eamon toppled Kassandra's statue and opened the way.|| Naoe and [[Rufino]] followed. ||At the centre Naoe stabbed Nirmala with her [[Hidden Blade|hidden blade]], and she and Yasuke mortally wounded Eamon, who called the temple \"one of the pillars that held up the world.\"|| ||Outside, Yasuke broke the keystone in half and threw the pieces in as the entrance closed.||"
+    },
+    {
+      "heading": "The 18th-century search",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "A [[Precursor box]] and the [[Voynich manuscript]] revealed several temples in the 1750s, which the Assassins and Templars took for Isu Vaults. In 1751 the Haitian Assassin [[Vendredi]] set off a huge [[1751 Port-au-Prince earthquake|earthquake]] in [[Port-au-Prince]], killing thousands. ||[[Lawrence Washington]], a Colonial Templar, killed him before he could leave the [[Port-au-Prince Temple]].||\n\nIn late 1755 the Colonial Assassin [[Shay Cormac]] went to [[Lisbon]] to recover a relic believed to lie beneath it. At the [[Lisbon Temple]] he lifted out the core component, which disintegrated in his hands. The complex collapsed, and the [[1755 Lisbon earthquake|earthquake]] killed thousands. Shay blamed his Mentor, [[Achilles Davenport]]. ||He later defected to the Templars after stealing the Voynich manuscript to slow the Assassins' search.||\n\nIn June 1758 Shay told Grand Master [[Haytham Kenway]] that the temples were like underground roots, and the Colonial Rite turned to stopping the Assassins from touching more of them. In October 1759 the Assassins located an [[Arctic Temple|Arctic temple]]. Achilles and [[Liam O'Brien]] reached it in March 1760 and were confronted by Haytham and Shay. ||In the struggle Liam accidentally knocked the core component off its pedestal, and the complex tore itself apart in another earthquake.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1580,
+      "circa": true,
+      "label": "Late 16th century",
+      "text": "Kinu and Yasukane find the glyph cave over the Onyu Pass temple. Naoe and Yasuke solve their riddles and Naoe enters the cave.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Japan",
+      "refs": [
+        "Fujibayashi Naoe",
+        "Yasuke"
+      ]
+    },
+    {
+      "year": 1580,
+      "circa": true,
+      "label": "Late 16th century",
+      "text": "The Black Crosses Eamon Hathaway and Nirmala take the keystone from Yasuke and open the Onyu Pass temple. Naoe and Yasuke fight them in the temple, then seal it by breaking the keystone.",
+      "media": [
+        "Assassin's Creed: Shadows"
+      ],
+      "place": "Japan",
+      "refs": [
+        "Black Cross",
+        "Fujibayashi Naoe",
+        "Yasuke",
+        "Rufino"
+      ],
+      "spoiler": "major"
+    },
+    {
+      "year": 1751,
+      "label": "1751",
+      "text": "Vendredi sets off an earthquake at the Port-au-Prince Temple, killing thousands in Haiti.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Port-au-Prince",
+      "refs": [
+        "Vendredi",
+        "1751 Port-au-Prince earthquake",
+        "Port-au-Prince Temple"
+      ]
+    },
+    {
+      "year": 1755,
+      "label": "Late 1755",
+      "text": "Shay Cormac removes the core component of the Lisbon Temple, which collapses in an earthquake above magnitude 8.5. Thousands die.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Lisbon",
+      "refs": [
+        "Shay Cormac",
+        "Lisbon Temple",
+        "1755 Lisbon earthquake"
+      ]
+    },
+    {
+      "year": 1758,
+      "month": 6,
+      "label": "June 1758",
+      "text": "Shay presents his theory of the temples to Haytham Kenway, and the Colonial Rite turns to preventing the Assassins from tampering with more of them.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Shay Cormac",
+        "Haytham Kenway"
+      ]
+    },
+    {
+      "year": 1759,
+      "month": 10,
+      "label": "October 1759",
+      "text": "The Assassins power the Precursor box again and locate a temple in the Arctic.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Precursor box",
+        "Arctic Temple"
+      ]
+    },
+    {
+      "year": 1760,
+      "month": 3,
+      "label": "March 1760",
+      "text": "Achilles Davenport and Liam O'Brien reach the Arctic temple, where Haytham Kenway and Shay Cormac confront them. The complex is torn apart in another earthquake.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "place": "Arctic Temple",
+      "refs": [
+        "Achilles Davenport",
+        "Liam O'Brien",
+        "Haytham Kenway",
+        "Shay Cormac"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Isu",
+      "kind": "created-by",
+      "label": "builders"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "setting",
+      "note": "Temples under Port-au-Prince, Lisbon and the Arctic are the cause of the earthquakes that drive Shay Cormac's story."
+    },
+    {
+      "media": "Assassin's Creed: Shadows",
+      "role": "setting",
+      "note": "A temple lies under Kassandra's treasure cave in Onyu Pass, Japan."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The name \"Seismic Temple\" was first coined by the Assassin's Creed Wiki shortly after Assassin's Creed: Rogue came out in 2014, as a conjectural name that won out over the other fan proposal, \"Trees of Eden\". The first edition of *Assassin's Creed: The Essential Guide* adopted it in 2016.",
+      "kind": "development"
+    },
+    {
+      "text": "Rogue's game files call the core component the \"Merkaba Artifact\". \"Merkabah\" is Hebrew for chariot, including the throne-chariot in the prophet Ezekiel's vision. Some modern mystics also use \"merkabah\" for an energy field they claim a stellated octahedron represents, and the component is drawn in that shape.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Seismic Temple",
+      "url": "https://assassinscreed.fandom.com/wiki/Seismic_Temple",
+      "site": "acwiki"
+    }
+  ]
+}

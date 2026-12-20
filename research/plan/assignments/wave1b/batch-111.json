@@ -1,0 +1,76 @@
+{
+  "assignment": "wave1b",
+  "batch": 111,
+  "of": 149,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "battle-of-amphipolis",
+      "title": "Battle of Amphipolis",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ba/battle-of-amphipolis.wiki",
+      "source_chars": 5726,
+      "wikipedia": null,
+      "output": "data/entities/event/battle-of-amphipolis.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Final battle where Brasidas and Kleon die in 422 BCE"
+        }
+      ]
+    },
+    {
+      "id": "viking-expansion",
+      "title": "Viking expansion",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/vi/viking-expansion.wiki",
+      "source_chars": 4972,
+      "wikipedia": null,
+      "output": "data/entities/event/viking-expansion.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-valhalla",
+          "role": null,
+          "note": "The Norse invasion of England the whole story is built on."
+        }
+      ]
+    },
+    {
+      "id": "third-crusade",
+      "title": "Third Crusade",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/th/third-crusade.wiki",
+      "source_chars": 4714,
+      "wikipedia": null,
+      "output": "data/entities/event/third-crusade.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": null,
+          "note": "The 1191 war for the Holy Land that frames every memory"
+        }
+      ]
+    },
+    {
+      "id": "spanish-treasure-fleet",
+      "title": "Spanish Treasure Fleet",
+      "type": "event",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/sp/spanish-treasure-fleet.wiki",
+      "source_chars": 4709,
+      "wikipedia": null,
+      "output": "data/entities/event/spanish-treasure-fleet.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Fleet whose wreck strands Edward and begins his career"
+        }
+      ]
+    }
+  ]
+}

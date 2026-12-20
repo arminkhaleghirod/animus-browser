@@ -1,0 +1,74 @@
+{
+  "id": "cappadocia",
+  "type": "location",
+  "wiki_title": "Cappadocia",
+  "name": "Cappadocia",
+  "aliases": [],
+  "tagline": "Rocky region of Central Anatolia with underground cities, base of the Byzantine Templars",
+  "summary": "Cappadocia is a rocky region in Central Anatolia, Turkey, with large rock formations and underground cities such as Derinkuyu. The Byzantine Templars used Derinkuyu as a headquarters in the early 16th century.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": -400,
+    "end": 1512,
+    "label": "4th century BCE to the Byzantine Templars"
+  },
+  "facts": {
+    "kind": "region",
+    "parent": "Turkey",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "From Alexander to the Templars",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "body": "In the 4th century BCE [[Alexander the Great]] tried to subdue the region and failed, held back by his long campaigns. Cappadocia instead became an independent kingdom under its own king, outside the [[Makedonia|Macedonian Empire]].\n\nIn the early 16th century the [[Byzantine Rite of the Templar Order|Byzantine Templars]] held [[Derinkuyu]] as the headquarters of their operations in the [[Ottoman Empire]]. Many poor Byzantines had fled to Cappadocia after the Ottomans took [[Constantinople]]. ||In 1512 [[Ezio Auditore da Firenze]] killed [[Manuel Palaiologos]] and [[Shahkulu]] inside Derinkuyu and set off explosions that forced the underground city to be evacuated, ending the Templar occupation.||"
+    }
+  ],
+  "moments": [
+    {
+      "year": 1512,
+      "label": "1512",
+      "text": "||Ezio kills Manuel Palaiologos and Shahkulu in Derinkuyu and sets off explosions that empty the city, ending the Templar occupation.||",
+      "media": [
+        "Assassin's Creed: Revelations"
+      ],
+      "place": "Derinkuyu",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Manuel Palaiologos",
+        "Shahkulu"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed: Revelations"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Turkey",
+      "kind": "located-in",
+      "label": "country"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Revelations",
+      "role": "setting",
+      "note": "Ezio's Cappadocia arc takes place in and around Derinkuyu, the Byzantine Templars' headquarters."
+    },
+    {
+      "media": "Assassin's Creed: Revelations (novel)",
+      "role": "setting"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Cappadocia",
+      "url": "https://assassinscreed.fandom.com/wiki/Cappadocia",
+      "site": "acwiki"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "assignment": "stage-c",
+  "batch": 8,
+  "of": 120,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "tamir",
+      "title": "Tamir",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/ta/tamir.wiki",
+      "source_chars": 16717,
+      "wikipedia": null,
+      "output": "data/entities/character/tamir.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed",
+          "role": "supporting",
+          "note": "Damascus arms dealer and Templar supplier, one of the nine targets"
+        }
+      ]
+    },
+    {
+      "id": "benjamin-church",
+      "title": "Benjamin Church",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/be/benjamin-church.wiki",
+      "source_chars": 16545,
+      "wikipedia": null,
+      "output": "data/entities/character/benjamin-church.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iii",
+          "role": "supporting",
+          "note": "Betraying Templar Haytham and Connor pursue to the Caribbean"
+        }
+      ]
+    },
+    {
+      "id": "stede-bonnet",
+      "title": "Stede Bonnet",
+      "type": "character",
+      "tier": "B",
+      "source": "research/cache/acwiki/text/st/stede-bonnet.wiki",
+      "source_chars": 16540,
+      "wikipedia": null,
+      "output": "data/entities/character/stede-bonnet.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": "supporting",
+          "note": "Merchant Edward rescues, then escorts to Havana"
+        }
+      ]
+    }
+  ]
+}

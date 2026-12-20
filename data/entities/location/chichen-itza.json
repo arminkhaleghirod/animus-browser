@@ -1,0 +1,145 @@
+{
+  "id": "chichen-itza",
+  "type": "location",
+  "wiki_title": "Chichen Itza",
+  "name": "Chichen Itza",
+  "aliases": [],
+  "tagline": "Former Maya city in Yucatán where Templars ran a slave-worked dig of First Civilization ruins in the 1700s",
+  "summary": "Chichen Itza is a former Maya city on the Yucatán Peninsula in Mexico, one of the largest of the pre-Columbian Maya world. Caves and cenotes beneath it hide chambers built by the First Civilization, and in the 18th century the Templars ran an excavation there. Aveline de Grandpré visits it in *Assassin's Creed III: Liberation*.",
+  "canon": "canon",
+  "tier": "A",
+  "era": {
+    "start": 1751,
+    "end": 1772,
+    "label": "Templar excavation, 1751 to 1772"
+  },
+  "facts": {
+    "kind": "city",
+    "parent": "Yucatán Peninsula",
+    "real_world": true,
+    "status": "Mexican federally protected tourist site; Abstergo Industries wants to resume research there"
+  },
+  "sections": [
+    {
+      "heading": "A Maya city above Isu chambers",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "Chichen Itza lies on the [[Yucatán Peninsula]] in [[Mexico]]. It was among the largest cities of the pre-Columbian [[Maya]], and its architecture mixes styles from across the Maya world. Records at [[Abstergo Industries]] say the [[Isu]] contributed to it, since they were believed to have fought on the front lines of the [[Human-Isu War|human rebellion]]. The area was full of ancient relics, which is why the [[Templars]] set up an excavation in the 18th century.\n\nIn Aveline's time the settlement was a small community in the jungle. Its landmarks were the Platform of Venus, the Platform of the Eagles and Jaguars, the Great Ball Court and the [[Pyramid of Kukulkan]]. Most buildings were cottages and tents, with a more opulent mansion and a small church. Beneath it ran caves and cenotes that hid large First Civilization chambers, guarded by traps or unusual defenses."
+    },
+    {
+      "heading": "The Templar dig",
+      "media": [
+        "Assassin's Creed III: Liberation",
+        "Assassin's Creed: Rogue"
+      ],
+      "body": "[[Rafael Joaquín de Ferrer]] found Chichen Itza in 1751 while searching for the [[Precursor box]] and ordered an excavation. The Templars found proof of First Civilization artifacts in the caves and built a large slave-trafficking operation to supply labor. Workers came from [[Cuba]], [[Gorée Island]] and [[Louisiana]] to live in the community and dig. The Templars held them with false promises and threats of punishment, and most seemed fairly content.\n\nIn 1769 the Assassin [[Aveline de Grandpré]] noticed slaves and vagrants vanishing from her home city of [[New Orleans]] and went to Chichen Itza to learn how far the Templars' plans reached. ||@Assassin's Creed III: Liberation: She found evidence that her mother [[Jeanne]] was living in the settlement||, and a map to an artifact hidden deep in a cenote. In a chamber the First Civilization had built she took a fragment of the [[Prophecy Disks|Prophecy Disk]]. De Ferrer, who led the dig, confronted her. ||@Assassin's Creed III: Liberation: She beat his guards, killed him and freed the community from Templar influence||.\n\nIn 1772 another Templar, [[Diego Vázquez]], planned to retake the site, and Aveline returned. She made peace with Jeanne, who had fled in fear of her daughter, and paddled a [[canoe]] through the cenote to a second First Civilization chamber, where she found the rest of the disk. Jeanne would not go back to New Orleans and stayed to look after the new community."
+    },
+    {
+      "heading": "Abstergo and the site today",
+      "media": [
+        "Assassin's Creed IV: Black Flag"
+      ],
+      "body": "The excavation turned up many minor relics, such as [[Shards of Eden|Shards]] and rings. Together they gave Abstergo Industries an accurate picture of life before the [[Toba catastrophe]]. The site is under federal protection and is a popular tourist attraction, and the company plans more research once it has an agreement with the Mexican government."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1751,
+      "label": "1751",
+      "text": "Rafael Joaquín de Ferrer discovers Chichen Itza while looking for the Precursor box, and orders an excavation.",
+      "media": [
+        "Assassin's Creed: Rogue"
+      ],
+      "refs": [
+        "Rafael Joaquín de Ferrer",
+        "Precursor box"
+      ]
+    },
+    {
+      "year": 1769,
+      "label": "1769",
+      "text": "Aveline de Grandpré travels to Chichen Itza from New Orleans to uncover the Templars' plans. ||@Assassin's Creed III: Liberation: She finds her mother living there, takes the first piece of the Prophecy Disk and kills de Ferrer||.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Chichen Itza",
+      "refs": [
+        "Aveline de Grandpré",
+        "Jeanne",
+        "Prophecy Disks",
+        "Rafael Joaquín de Ferrer"
+      ],
+      "spoiler": "major",
+      "spoiler_media": "Assassin's Creed III: Liberation"
+    },
+    {
+      "year": 1772,
+      "label": "1772",
+      "text": "Aveline returns because Diego Vázquez means to reclaim the site. She reconciles with Jeanne and recovers the second half of the Prophecy Disk from the cenote.",
+      "media": [
+        "Assassin's Creed III: Liberation"
+      ],
+      "place": "Chichen Itza",
+      "refs": [
+        "Aveline de Grandpré",
+        "Diego Vázquez",
+        "Jeanne"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Yucatán Peninsula",
+      "kind": "located-in",
+      "label": "peninsula"
+    },
+    {
+      "to": "Maya",
+      "kind": "created-by",
+      "label": "original builders",
+      "note": "Chichen Itza was a Maya city, with contributions from the Isu."
+    },
+    {
+      "to": "Templars",
+      "kind": "owned-by",
+      "label": "18th-century excavators",
+      "note": "The Templars ran the dig from 1751 until 1769."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed III: Liberation",
+      "role": "main-setting",
+      "note": "Aveline frees the Templars' slave camp and recovers both halves of the Prophecy Disk."
+    },
+    {
+      "media": "Assassin's Creed IV: Black Flag",
+      "role": "mentioned",
+      "note": "Noob's files describe the site and Abstergo's interest in it."
+    },
+    {
+      "media": "Assassin's Creed: Rogue",
+      "role": "mentioned",
+      "note": "War Letters describe de Ferrer's discovery and the workers shipped in."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The layout of the work site's main area in the HD remake differs from the original PS Vita version: the church and several huts were moved.",
+      "kind": "development"
+    },
+    {
+      "text": "Spanish guards can still be found in the settlement afterward, although ||@Assassin's Creed III: Liberation: de Ferrer's death in 1769 ended Templar influence there||.",
+      "kind": "continuity"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chichen Itza",
+      "url": "https://assassinscreed.fandom.com/wiki/Chichen_Itza",
+      "site": "acwiki"
+    }
+  ]
+}

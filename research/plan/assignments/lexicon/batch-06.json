@@ -1,0 +1,63 @@
+{
+  "assignment": "lexicon",
+  "batch": 6,
+  "of": 16,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "instruments-of-the-first-will",
+      "title": "Instruments of the First Will",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/in/instruments-of-the-first-will.wiki",
+      "source_chars": 34726,
+      "wikipedia": null,
+      "output": "data/entities/faction/instruments-of-the-first-will.json",
+      "appears_in": []
+    },
+    {
+      "id": "cult-of-kosmos",
+      "title": "Cult of Kosmos",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/cu/cult-of-kosmos.wiki",
+      "source_chars": 25550,
+      "wikipedia": null,
+      "output": "data/entities/faction/cult-of-kosmos.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-odyssey",
+          "role": null,
+          "note": "Secret order behind both sides of the Peloponnesian War"
+        }
+      ]
+    },
+    {
+      "id": "abstergo-entertainment",
+      "title": "Abstergo Entertainment",
+      "type": "faction",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/ab/abstergo-entertainment.wiki",
+      "source_chars": 9572,
+      "wikipedia": null,
+      "output": "data/entities/faction/abstergo-entertainment.json",
+      "appears_in": [
+        {
+          "game": "assassin-s-creed-iv-black-flag",
+          "role": null,
+          "note": "Modern company running the Animus and Sample 17 Project"
+        },
+        {
+          "game": "assassin-s-creed-rogue",
+          "role": null,
+          "note": "Present-day Abstergo front running the memory analysis."
+        },
+        {
+          "game": "assassin-s-creed-unity",
+          "role": null,
+          "note": "Present-day company running the Helix and Animus frame."
+        }
+      ]
+    }
+  ]
+}

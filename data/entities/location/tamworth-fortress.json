@@ -1,0 +1,121 @@
+{
+  "id": "tamworth-fortress",
+  "type": "location",
+  "wiki_title": "Tamworth Fortress",
+  "name": "Tamworth Fortress",
+  "aliases": [],
+  "tagline": "Stronghold of the Mercian kings in Ledecestrescire",
+  "summary": "Tamworth Fortress was a fortress in Ledecestrescire, England, and the stronghold of the kings of Mercia from the reign of Offa until the late 9th century. In 873 it was the setting of negotiations between King Burgred and the Sons of Ragnar in *Assassin's Creed: Valhalla*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 873,
+    "end": 873,
+    "label": "Viking-age Mercia, 873"
+  },
+  "facts": {
+    "kind": "building",
+    "parent": "Ledecestrescire",
+    "real_world": true
+  },
+  "sections": [
+    {
+      "heading": "Seat of Mercia",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "body": "Tamworth Fortress stood in [[Ledecestrescire]], [[England]]. The kings of [[Mercia]] held it from the reign of [[Offa of Mercia|Offa]] until the late 9th century.\n\nIn 873 King [[Burgred of Mercia]] was inside with his *thegn* [[Leofrith]] when [[Ivarr the Boneless]] and [[Ubba Ragnarsson]] of the [[Sons of Ragnar]] came to bargain over the Mercian throne, bringing [[Sigurd Styrbjornsson]] and [[Eivor Varinsdottir]] as allies. Burgred had earlier bought off the Ragnarssons to head off an invasion. They returned wanting the noble [[Ceolwulf II of Mercia|Ceolwulf]] on the throne as their puppet. When Burgred refused to give up the crown, the Vikings and Ceolwulf's son [[Ceolbert]] launched the [[Assault on Tamworth Fortress|assault]]. They breached and held the stronghold, but Burgred slipped away and went into hiding.\n\nThe Ragnarssons then used Tamworth as their base while they searched for him. They held Queen [[Æthelswith]] captive there, and after ||Eivor captured Burgred|| Ceolwulf was ||crowned king in the fortress||."
+    }
+  ],
+  "moments": [
+    {
+      "year": 873,
+      "label": "873",
+      "text": "Burgred of Mercia refuses to surrender his crown to the Sons of Ragnar, and the fortress falls to their assault, though Burgred escapes.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Tamworth Fortress",
+      "refs": [
+        "Burgred of Mercia",
+        "Ivarr the Boneless",
+        "Ubba Ragnarsson",
+        "Ceolbert",
+        "Assault on Tamworth Fortress"
+      ]
+    },
+    {
+      "year": 873,
+      "label": "After 873",
+      "text": "Ceolwulf is crowned king at Tamworth after Eivor captures Burgred.",
+      "media": [
+        "Assassin's Creed: Valhalla"
+      ],
+      "place": "Tamworth Fortress",
+      "refs": [
+        "Ceolwulf II of Mercia",
+        "Eivor Varinsdottir",
+        "Burgred of Mercia"
+      ],
+      "spoiler": "major"
+    }
+  ],
+  "relations": [
+    {
+      "to": "Ledecestrescire",
+      "kind": "located-in",
+      "label": "shire"
+    },
+    {
+      "to": "Mercia",
+      "kind": "owned-by",
+      "label": "Mercian kings",
+      "note": "It was their stronghold from Offa's reign to the late 9th century."
+    },
+    {
+      "to": "Burgred of Mercia",
+      "kind": "owned-by",
+      "label": "king of Mercia",
+      "note": "He held it in 873."
+    },
+    {
+      "to": "Sons of Ragnar",
+      "kind": "owned-by",
+      "label": "captors",
+      "note": "They took it by assault and used it as their base.",
+      "from": 873
+    },
+    {
+      "to": "Assault on Tamworth Fortress",
+      "kind": "occurred-at",
+      "label": "assault"
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Echoes of History",
+      "role": "mentioned"
+    },
+    {
+      "media": "Assassin's Creed: Valhalla",
+      "role": "setting",
+      "note": "The Sons of Ragnar take the fortress from Burgred and later crown Ceolwulf there."
+    },
+    {
+      "media": "Assassin's Creed: Valhalla – Geirmund's Saga",
+      "role": "mentioned"
+    },
+    {
+      "media": "The World of Assassin's Creed Valhalla: Journey to the North – Logs and Files of a Hidden One",
+      "role": "mentioned"
+    }
+  ],
+  "trivia": [],
+  "sources": [
+    {
+      "title": "Tamworth Fortress",
+      "url": "https://assassinscreed.fandom.com/wiki/Tamworth_Fortress",
+      "site": "acwiki"
+    }
+  ]
+}

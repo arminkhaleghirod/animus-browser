@@ -1,0 +1,134 @@
+{
+  "id": "lair-of-romulus",
+  "type": "location",
+  "wiki_title": "Lair of Romulus",
+  "name": "Lair of Romulus",
+  "aliases": [
+    "Lairs of Romulus"
+  ],
+  "tagline": "Six hidden shrines across Rome, holding the keys to the Armor of Brutus",
+  "summary": "The Lairs of Romulus were six secret places scattered through Rome, most of them held by the Followers of Romulus. Each contained a shrine to Romulus, a key and a scroll with part of a letter by Marcus Junius Brutus. Ezio Auditore explores them in *Assassin's Creed: Brotherhood*.",
+  "canon": "canon",
+  "tier": "B",
+  "era": {
+    "start": 1500,
+    "end": 1500,
+    "label": "Rome, 1500"
+  },
+  "facts": {
+    "kind": "hideout",
+    "parent": "Rome",
+    "real_world": false
+  },
+  "sections": [
+    {
+      "heading": "Six shrines and six keys",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "The Lairs of Romulus were secret places across [[Rome]], most of them home to the [[Followers of Romulus]]. Each held a shrine to [[Romulus]] with treasure chests, one key and one [[Scrolls of Romulus|scroll]]. The scrolls carried parts of a letter by [[Marcus Junius Brutus]]. With all six keys, [[Ezio Auditore da Firenze]] could open the [[Armor of Brutus]] and the matching [[Dagger of Brutus|dagger of Brutus]], the treasures the Followers guarded."
+    },
+    {
+      "heading": "The six entrances",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "body": "Ezio found the first entrance after the Followers ambushed him in the [[Baths of Trajan]]. It lay down a flight of stairs at a low point of the baths, but the lair itself was in [[Nero's Golden Palace]]. A second entrance stood beside the [[Pyramid of Cestius]] and led into the [[Catacombs of Rome]]. There Ezio crossed a large hall, where two Followers cut the rope behind them, and fought up a multi-level room to the shrine.\n\nThe [[Colosseum]] entrance lay at ground level, between the inner and outer walls and just behind the stage of the play. Ezio followed a leader in a [[Jubilee]] costume through the old gladiators' corridor, a masked party and a horseback chase, and ||@Assassin's Creed: Brotherhood: assassinated him||. A [[Leap of Faith]] then dropped him into [[Colosseum Vault|Juno's temple]] and the shrine.\n\nThe entrance to the [[Lateran Palace]], the Pope's former residence, was in one of its gardens. The shrine sat in a basilica behind a steel gate. Ezio destroyed the sandbag weights holding a chandelier, which swung across the room and toppled a large cross onto the gate.\n\nAfter Ezio funded the renovation of Rome's damaged [[Aqueducts|aqueducts]], he found the entrance to the [[Baths of Diocletian]] lair over a pool in the [[Cloaca Maxima]]. ||@Assassin's Creed: Brotherhood: Three [[House of Borgia|Borgia]] leaders were disguised as Followers and mocked the blind faith that let them control the real ones. Ezio killed their Captain to reach the shrine||.\n\nThe entrance at [[St. Peter's Basilica]] was outside, to the right of the staircase to the inner sanctum. Ezio tailed a corrupt [[Cardinals|cardinal]] who was handed a key by false Followers, and ||@Assassin's Creed: Brotherhood: killed him in a room atop the basilica||. He then leapt from the tower into the shrine below."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1500,
+      "label": "1500",
+      "text": "Ezio enters the Colosseum lair to uncover the conspiracy around the Followers of Romulus and takes a scroll and a key to the Armor of Brutus.",
+      "media": [
+        "Assassin's Creed: Brotherhood"
+      ],
+      "place": "Colosseum",
+      "refs": [
+        "Ezio Auditore da Firenze",
+        "Followers of Romulus"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "to": "Rome",
+      "kind": "located-in",
+      "label": "city"
+    },
+    {
+      "to": "Baths of Trajan",
+      "kind": "located-in",
+      "label": "first entrance",
+      "note": "The entrance is down a flight of stairs, but the lair itself is in Nero's Golden Palace."
+    },
+    {
+      "to": "Pyramid of Cestius",
+      "kind": "located-in",
+      "label": "entrance",
+      "note": "The entrance beside the pyramid leads into the Catacombs of Rome."
+    },
+    {
+      "to": "Colosseum",
+      "kind": "located-in",
+      "label": "entrance",
+      "note": "The entrance is at ground level behind the stage of the play."
+    },
+    {
+      "to": "Lateran Palace",
+      "kind": "located-in",
+      "label": "entrance",
+      "note": "The entrance is in one of the palace gardens."
+    },
+    {
+      "to": "Baths of Diocletian",
+      "kind": "located-in",
+      "label": "entrance",
+      "note": "The entrance lies over a pool in the Cloaca Maxima."
+    },
+    {
+      "to": "St. Peter's Basilica",
+      "kind": "located-in",
+      "label": "entrance",
+      "note": "The entrance is outside, to the right of the staircase to the inner sanctum."
+    }
+  ],
+  "appearances": [
+    {
+      "media": "Assassin's Creed: Brotherhood",
+      "role": "main-setting",
+      "note": "Ezio visits all six lairs to collect the keys to the Armor of Brutus."
+    }
+  ],
+  "trivia": [
+    {
+      "text": "The Lateran Palace was the only lair without Followers of Romulus.",
+      "kind": "continuity"
+    },
+    {
+      "text": "The Baths of Diocletian lair could be entered without renovating every aqueduct piece, by using the Climb Leap Glove.",
+      "kind": "development"
+    },
+    {
+      "text": "St. Peter's Basilica was the only lair where civilians noticed Ezio entering and leaving. Each lair held three Borgia flags.",
+      "kind": "development"
+    },
+    {
+      "text": "On the Animus map of Rome the lairs carry a black wolf symbol. A seventh, gold wolf marks the Romulus treasury on the Palatine Hill, where the Armor of Brutus lay.",
+      "kind": "development"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lair of Romulus",
+      "url": "https://assassinscreed.fandom.com/wiki/Lair_of_Romulus",
+      "site": "acwiki"
+    },
+    {
+      "title": "Colosseum",
+      "url": "https://assassinscreed.fandom.com/wiki/Colosseum",
+      "site": "acwiki"
+    }
+  ]
+}

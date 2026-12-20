@@ -1,0 +1,30 @@
+{
+  "id": "tour-fixture-isu-many",
+  "title": "The first light",
+  "kind": "isu",
+  "period_label": "Deep past",
+  "years": {
+    "start": -75000,
+    "end": -70000
+  },
+  "protagonists": [],
+  "synopsis": "An invented prehistory chapter that draws on several releases.",
+  "sections": [
+    {
+      "title": "First light",
+      "date_label": "Deep past",
+      "year": -75000,
+      "places": [],
+      "featured": [],
+      "brief": "A very old light.",
+      "body": "An old light burns. ||The light is a signal fire||."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fixture notes",
+      "url": "https://fixture.invalid/notes",
+      "site": "other"
+    }
+  ]
+}

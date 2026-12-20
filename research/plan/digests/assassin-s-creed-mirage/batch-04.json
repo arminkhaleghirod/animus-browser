@@ -1,0 +1,55 @@
+{
+  "game": "assassin-s-creed-mirage",
+  "title": "Assassin's Creed: Mirage",
+  "batch": 4,
+  "of": 13,
+  "group": "chain 1 of 2",
+  "output": "research/digests/assassin-s-creed-mirage/04.md",
+  "pages": [
+    {
+      "title": "Branching Out",
+      "slug": "branching-out",
+      "path": "research/cache/acwiki/text/br/branching-out.wiki",
+      "date": "860s",
+      "location": "Harbiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 4354
+    },
+    {
+      "title": "Fire and Wisdom",
+      "slug": "fire-and-wisdom",
+      "path": "research/cache/acwiki/text/fi/fire-and-wisdom.wiki",
+      "date": "860s",
+      "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 5358
+    },
+    {
+      "title": "House of Wisdom (memory)",
+      "slug": "house-of-wisdom-memory",
+      "path": "research/cache/acwiki/text/ho/house-of-wisdom-memory.wiki",
+      "date": "860s",
+      "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 3173
+    },
+    {
+      "title": "Find the Missing Brother",
+      "slug": "find-the-missing-brother",
+      "path": "research/cache/acwiki/text/fi/find-the-missing-brother.wiki",
+      "date": "860s",
+      "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim ibn Ishaq",
+      "length": 16526
+    },
+    {
+      "title": "Report to the Rafiq",
+      "slug": "report-to-the-rafiq",
+      "path": "research/cache/acwiki/text/re/report-to-the-rafiq.wiki",
+      "date": "860s",
+      "location": "Abbasiyah, Baghdad, Abbasid Caliphate",
+      "source": "Basim Ibn Ishaq",
+      "length": 3354
+    }
+  ]
+}

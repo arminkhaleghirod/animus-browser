@@ -1,0 +1,19 @@
+{
+  "assignment": "stage-d",
+  "batch": 71,
+  "of": 101,
+  "model": "sonnet",
+  "entities": [
+    {
+      "id": "assassin-s-creed-fragments-the-blade-of-aizu",
+      "title": "Assassin's Creed: Fragments – The Blade of Aizu",
+      "type": "media",
+      "tier": "A",
+      "source": "research/cache/acwiki/text/as/assassin-s-creed-fragments-the-blade-of-aizu.wiki",
+      "source_chars": 44460,
+      "wikipedia": null,
+      "output": "data/entities/media/assassin-s-creed-fragments-the-blade-of-aizu.json",
+      "appears_in": []
+    }
+  ]
+}
