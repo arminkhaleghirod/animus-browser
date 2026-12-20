@@ -42,7 +42,9 @@ The assistant on the web uses your own [OpenRouter](https://openrouter.ai/keys) 
 
 ### As a desktop app (Windows)
 
-You need Rust, Node 22 or later, pnpm and Python 3.11.
+Download the installer from the [latest release](https://github.com/arminkhaleghirod/animus-browser/releases/latest). It is not code-signed, so Windows SmartScreen will ask you to confirm before it runs.
+
+To build it yourself instead, you need Rust, Node 22 or later, pnpm and Python 3.11.
 
 ```powershell
 pnpm -C app install
