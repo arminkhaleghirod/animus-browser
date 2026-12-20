@@ -28,6 +28,7 @@ import "./styles/timeline.css";
 import "./styles/search.css";
 import "./styles/assistant.css";
 import "./styles/about.css";
+import "./styles/mobile.css";
 
 const root = ReactDOM.createRoot(document.getElementById("root") as HTMLElement);
 const app = (

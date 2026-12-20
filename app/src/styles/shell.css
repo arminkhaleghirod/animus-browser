@@ -53,6 +53,11 @@
   background: var(--cyan-wash);
 }
 
+/* In a wide window the sections are plain members of the capsule. A phone docks them at the foot. */
+.capsule__sections {
+  display: contents;
+}
+
 .capsule__sep {
   width: 1px;
   height: 1.25rem;
@@ -250,6 +255,11 @@ a.storybar__turn--next:hover {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+/* The one-word turn labels a phone uses in place of the full ones. */
+.storybar__short {
+  display: none;
 }
 
 .storybar__where {

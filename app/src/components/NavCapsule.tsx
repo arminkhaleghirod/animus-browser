@@ -48,6 +48,8 @@ export function NavCapsule() {
 
       <span className="capsule__sep" aria-hidden="true" />
 
+      {/* The four sections. On a phone this group docks to the foot of the window as its own capsule. */}
+      <div className="capsule__sections">
       <NavLink to="/saga" className="capsule__item">
         <BookOpenText />
         <span className="capsule__word">Saga</span>
@@ -64,15 +66,18 @@ export function NavCapsule() {
         <CalendarRange />
         <span className="capsule__word">Timeline</span>
       </NavLink>
+      </div>
 
       <span className="capsule__sep" aria-hidden="true" />
 
       {scope ? <ScopeChip mediaId={scope} /> : null}
 
-      <button type="button" className="capsule__item capsule__search" onClick={() => setPalette(true)}>
+      <button type="button" className="capsule__item capsule__search" aria-label="Search the archive" onClick={() => setPalette(true)}>
         <span style={{ display: "inline-flex", alignItems: "center", gap: "0.45rem" }}>
           <Search />
-          Search the archive
+          <span className="capsule__search-text">
+            Search<span className="capsule__search-rest"> the archive</span>
+          </span>
         </span>
         <span className="kbd">Ctrl K</span>
       </button>

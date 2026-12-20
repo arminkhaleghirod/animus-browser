@@ -1,0 +1,1242 @@
+/*
+  Phones and narrow tablets: the same file, folded to one column.
+
+  The capsule splits in two. Its tools stay at the head of the window; the four sections dock to
+  the foot, under the thumb, and step aside while the reader scrolls down. The sheet runs nearly
+  edge to edge, margin notes move above the text they belong to, and the era tabs sit along the
+  sheet's top edge like the tabs of a folder.
+
+  Loaded last, so everything here overrides the wide layout at equal weight.
+*/
+
+/* ---------- A window between the phone and the desk: the capsule sheds what will not fit ---------- */
+
+@media (max-width: 1040px) {
+  .capsule__sync {
+    display: none;
+  }
+
+  .capsule__search {
+    min-width: 0;
+  }
+
+  .capsule__search .kbd {
+    display: none;
+  }
+
+  .capsule__mark .machine {
+    display: none;
+  }
+
+  .capsule__mark {
+    padding: 0 0.4rem;
+  }
+
+  .file {
+    --margin-col: 9.5rem;
+  }
+
+  /* The row of fields under the title wraps instead of squeezing a control out of shape. */
+  .file__fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1px;
+    background: var(--rule);
+  }
+
+  .file__fields > .cell {
+    flex: 1 1 8rem;
+    min-width: min-content;
+    max-width: 100%;
+    border: 0;
+    background: var(--sheet);
+  }
+
+  .file__fields > .ff,
+  .file__fields > .sf,
+  .file__fields > .netform {
+    flex: 0 0 100%;
+    min-width: 0;
+    background: var(--sheet);
+  }
+
+  .seg button {
+    white-space: nowrap;
+  }
+
+  .cell .seg {
+    align-self: flex-start;
+  }
+}
+
+/* ---------- Fingers, whatever the width: controls big enough to press ---------- */
+
+@media (pointer: coarse) {
+  .seg button {
+    min-height: 2.25rem;
+    padding-inline: 0.9rem;
+  }
+
+  .btn--cell {
+    min-height: 2.25rem;
+  }
+
+  .ff__letter {
+    min-width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  .tick {
+    padding-block: 0.3rem;
+  }
+
+  .tick__box {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .chart__tool,
+  .ask__icon {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .filetab__close,
+  .capsule__scope button {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .fold__btn,
+  .pin__more {
+    padding-block: 0.4rem;
+  }
+
+  .netlist__more summary {
+    padding-block: 0.4rem;
+  }
+}
+
+/* A finger cannot hover, so the preview card never opens for one. */
+@media (hover: none) {
+  .preview {
+    display: none;
+  }
+
+  .slip__foot,
+  .slip__keys,
+  .slip__widen .kbd {
+    display: none;
+  }
+
+  .slip__close {
+    display: inline-block;
+  }
+}
+
+@media (max-width: 820px) {
+  :root {
+    --frame-pad: 0.5rem;
+    --pad: clamp(1rem, 4.5vw, 2rem);
+    --dock-height: 3rem;
+    --edge-l: max(var(--frame-pad), env(safe-area-inset-left, 0px));
+    --edge-r: max(var(--frame-pad), env(safe-area-inset-right, 0px));
+    --edge-t: env(safe-area-inset-top, 0px);
+    --edge-b: env(safe-area-inset-bottom, 0px);
+
+    --text-title: 1.875rem;
+    --text-h2: 1.5rem;
+    --text-h3: 1.25rem;
+    --margin-col: 0rem;
+  }
+
+  /* iOS zooms the page when a field's text is under 16px. Every field is at least that here. */
+  .ff__input,
+  .ff__select,
+  .sf__input,
+  .sf__select,
+  .tline-select,
+  .tline-input,
+  .finder__input,
+  .tracer .finder__input,
+  .ask__field,
+  .ask__setup input,
+  .ask__setup select,
+  .storybar__where select {
+    font-size: 1rem;
+  }
+
+  /* ---------- The session ---------- */
+
+  .stage {
+    padding: calc(var(--edge-t) + var(--capsule-height) + var(--s2) + var(--s4)) var(--edge-r)
+      calc(var(--edge-b) + var(--dock-height) + var(--s7)) var(--edge-l);
+    scroll-padding-top: calc(var(--edge-t) + var(--capsule-height) + var(--s5));
+    overscroll-behavior-y: contain;
+  }
+
+  .shell:has(.capsule__scope) .stage {
+    padding-top: calc(var(--edge-t) + var(--capsule-height) + var(--s2) + var(--s4) + 2.75rem);
+  }
+
+  /* The ground closes over the sheet at the head and foot of the window, so text never runs
+     under the capsules at full strength. */
+  .shell::before,
+  .shell::after {
+    content: "";
+    position: fixed;
+    z-index: 25;
+    left: 0;
+    right: 0;
+    pointer-events: none;
+  }
+
+  .shell::before {
+    top: 0;
+    height: calc(var(--edge-t) + var(--capsule-height) + var(--s4));
+    background: linear-gradient(to bottom, var(--ground) 35%, color-mix(in srgb, var(--ground) 0%, transparent));
+  }
+
+  .shell::after {
+    bottom: 0;
+    height: calc(var(--edge-b) + var(--dock-height) + var(--s6));
+    background: linear-gradient(to top, var(--ground) 30%, color-mix(in srgb, var(--ground) 0%, transparent));
+    transition: opacity var(--t-reveal) var(--ease-out);
+  }
+
+  .shell[data-nav="away"]::after {
+    opacity: 0;
+  }
+
+  /* The floor grid sits behind a sheet that now covers nearly all of it. */
+  body::before {
+    opacity: 0.35;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  /* ---------- The capsule's tools, at the head of the window ---------- */
+
+  .capsule {
+    top: calc(var(--edge-t) + var(--s2));
+    left: 0;
+    right: 0;
+    transform: none;
+    width: min(40rem, 100% - var(--edge-l) - var(--edge-r));
+    margin-inline: auto;
+    gap: 0;
+    padding: 0 0.2rem;
+  }
+
+  .capsule__sep {
+    display: none;
+  }
+
+  .capsule__mark {
+    flex: none;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+  }
+
+  .capsule__mark svg {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .capsule__item {
+    flex: none;
+    justify-content: center;
+    min-width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+  }
+
+  .capsule__item svg {
+    width: 1.125rem;
+    height: 1.125rem;
+  }
+
+  .capsule__search {
+    flex: 1 1 auto;
+    justify-content: flex-start;
+    min-width: 0;
+    height: 2.25rem;
+    margin: 0 0.3rem 0 0.15rem;
+    padding: 0 0.8rem;
+    overflow: hidden;
+  }
+
+  .capsule__search-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* A release opened as its own world: the chip hangs under the capsule on a line of its own. */
+  .capsule__scope {
+    position: fixed;
+    top: calc(var(--edge-t) + var(--s2) + var(--capsule-height) + var(--s2));
+    left: 0;
+    right: 0;
+    width: min(40rem, 100% - var(--edge-l) - var(--edge-r));
+    max-width: none;
+    margin-inline: auto;
+    justify-content: space-between;
+    height: 2.25rem;
+    border: 1px solid var(--sheet-edge);
+    box-shadow: var(--shadow-float);
+  }
+
+  /* ---------- The four sections, docked at the foot ---------- */
+
+  .capsule__sections {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: calc(var(--edge-b) + var(--s2));
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2px;
+    width: min(28rem, 100% - var(--edge-l) - var(--edge-r));
+    height: var(--dock-height);
+    margin-inline: auto;
+    padding: 0.25rem;
+    background: var(--sheet);
+    border: 1px solid var(--sheet-edge);
+    border-radius: var(--radius-capsule);
+    box-shadow: var(--shadow-float);
+    transition: transform var(--t-reveal) var(--ease-out);
+  }
+
+  .capsule__sections .capsule__item {
+    gap: 0.4rem;
+    min-width: 0;
+    height: 100%;
+    padding: 0 0.3rem;
+    font-size: var(--text-ui);
+  }
+
+  .capsule__sections .capsule__item span.capsule__word {
+    display: inline;
+  }
+
+  .shell[data-nav="away"] .capsule__sections {
+    transform: translateY(calc(100% + var(--s4) + var(--edge-b)));
+  }
+
+  /* ---------- The story bar: above the dock, and down in its place when the dock steps aside ---------- */
+
+  .storybar,
+  .storybar--return {
+    left: 0;
+    right: 0;
+    bottom: calc(var(--edge-b) + var(--dock-height) + var(--s2) + var(--s2));
+    transform: none;
+    width: min(40rem, 100% - var(--edge-l) - var(--edge-r));
+    max-width: none;
+    margin-inline: auto;
+    transition: transform var(--t-reveal) var(--ease-out);
+  }
+
+  .shell[data-nav="away"] .storybar {
+    transform: translateY(calc(var(--dock-height) + var(--s2)));
+  }
+
+  .storybar:not(.storybar--return) {
+    display: flex;
+    min-height: 2.875rem;
+  }
+
+  .storybar:not(.storybar--return) .storybar__turn {
+    flex: none;
+    padding: 0 var(--s4);
+  }
+
+  .storybar:not(.storybar--return) .storybar__title,
+  .storybar__long,
+  .storybar__turn--none {
+    display: none;
+  }
+
+  .storybar__short {
+    display: block;
+  }
+
+  .storybar__turn--next .storybar__short {
+    opacity: 1;
+  }
+
+  .storybar__where {
+    flex: 1 1 auto;
+    min-width: 0;
+    gap: 0.05rem;
+    padding: 0.3rem var(--s3) 0.35rem;
+  }
+
+  .storybar__turn--none + .storybar__where {
+    border-left: 0;
+  }
+
+  .storybar__where .form-label {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .storybar__where select {
+    width: 100%;
+    max-width: none;
+    padding-block: 0;
+    border-bottom: 0;
+    text-overflow: ellipsis;
+  }
+
+  .storybar--return .storybar__turn {
+    padding: 0.45rem var(--s4);
+  }
+
+  .storybar__away {
+    min-width: 2.75rem;
+  }
+
+  .shell:has(.storybar) .file {
+    margin-bottom: 4rem;
+  }
+
+  /* ---------- The first-run question and the retrieval slip ---------- */
+
+  .firstrun {
+    width: calc(100% - 1rem);
+    max-height: calc(100% - 1rem);
+    padding: var(--s5) var(--pad) var(--s4);
+  }
+
+  .choice {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s3);
+  }
+
+  .choice__option {
+    padding: var(--s3) var(--s4) var(--s4);
+  }
+
+  .slip {
+    width: calc(100% - 1rem);
+    max-width: none;
+    max-height: calc(var(--vv-height, 100dvh) - 1rem);
+    margin: calc(var(--edge-t) + 0.5rem) auto 0;
+  }
+
+  .slip__keys {
+    display: none;
+  }
+
+  .slip__close {
+    display: inline-block;
+  }
+
+  .slip__head {
+    align-items: center;
+  }
+
+  .slip__head,
+  .slip__label,
+  .slip__opt,
+  .slip__none {
+    padding-inline: var(--s4);
+  }
+
+  .slip__input {
+    width: calc(100% - var(--s4) * 2);
+    margin-inline: var(--s4);
+    font-size: var(--text-lead);
+  }
+
+  .slip__scope {
+    margin-inline: var(--s4);
+  }
+
+  .slip__opt {
+    padding-block: 0.65rem;
+  }
+
+  /* ---------- The sheet ---------- */
+
+  .file {
+    --tab-width: 0rem;
+    display: flex;
+    flex-direction: column;
+    width: min(100%, 46rem);
+  }
+
+  /* Era tabs: along the top edge of the sheet. */
+  .file__tabs {
+    position: static;
+    order: -1;
+    flex-direction: row;
+    gap: 2px;
+    margin-bottom: -1px;
+    padding: 0 var(--s2);
+  }
+
+  .era-tab,
+  .era-tab:hover,
+  .era-tab.is-current {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    margin-left: 0;
+    padding: 0.5rem 0.1rem 0.42rem;
+    text-align: center;
+    border: 1px solid var(--sheet-edge);
+    border-bottom: 0;
+    border-radius: var(--radius-tab) var(--radius-tab) 0 0;
+  }
+
+  .era-tab.is-touched {
+    border-color: var(--steel);
+  }
+
+  .era-tab.is-current {
+    border-color: var(--ink);
+  }
+
+  .era-tab__full {
+    display: none;
+  }
+
+  .era-tab__short {
+    display: inline;
+  }
+
+  /*
+    Header form: the title across the top, then the cells two to a line. A cell whose control
+    cannot shrink (a three-way choice, say) takes a line to itself. The hairlines between cells
+    are the gaps of the wrap, so they hold however the cells fall.
+  */
+  .file__head,
+  .file__fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1px;
+    background: var(--rule);
+  }
+
+  .file__head > .cell,
+  .file__fields > .cell {
+    flex: 1 1 9rem;
+    min-width: min-content;
+    max-width: 100%;
+    border: 0;
+    background: var(--sheet);
+  }
+
+  .cell {
+    padding: var(--s3) var(--pad);
+  }
+
+  .file__head > .cell--title {
+    order: -1;
+    flex: 0 0 100%;
+    padding-top: var(--s4);
+    padding-bottom: var(--s4);
+  }
+
+  .cell--title .cell__sub {
+    font-size: var(--text-body);
+  }
+
+  .file__fields,
+  .file__fields > .ff,
+  .file__fields > .sf,
+  .file__fields > .netform {
+    flex: 0 0 100%;
+    min-width: 0;
+    background-color: var(--sheet);
+  }
+
+  .file__fields {
+    background-color: var(--rule);
+  }
+
+  .cell .seg {
+    align-self: flex-start;
+  }
+
+  .seg button {
+    white-space: nowrap;
+  }
+
+  /* Body: one column. A margin note becomes a line above its text. */
+  .file__body,
+  .file:has(.home-worlds) .file__body {
+    padding: var(--s5) 0 var(--s7);
+  }
+
+  .row,
+  .file__foot {
+    grid-template-columns: minmax(0, 1fr);
+    padding-inline: var(--pad);
+  }
+
+  .row + .row,
+  .file:has(.home-worlds) .row + .row,
+  .plate-row + .row,
+  .row + .plate-row {
+    margin-top: var(--s6);
+  }
+
+  .row--tight + .row--tight {
+    margin-top: var(--s5);
+  }
+
+  .note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.15rem var(--s3);
+    padding: 0 0 var(--s2);
+    text-align: left;
+  }
+
+  .note::before,
+  .note::after {
+    content: none;
+  }
+
+  .note__label,
+  .note__date {
+    display: inline;
+    margin-top: 0;
+  }
+
+  .note__list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.15rem var(--s3);
+    margin-top: 0;
+  }
+
+  .note__check {
+    margin-top: 0;
+    margin-left: auto;
+  }
+
+  .file__rule {
+    margin: var(--s6) var(--pad);
+  }
+
+  .file__foot {
+    row-gap: var(--s2);
+    padding-block: var(--s4) var(--s5);
+  }
+
+  .file__turn {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s3);
+  }
+
+  .turn--next {
+    grid-column: auto;
+  }
+
+  .file__blank {
+    grid-template-columns: minmax(0, 1fr);
+    padding: var(--s5) var(--pad) var(--s7);
+  }
+
+  /* The loading sheet's own styles arrive with the web build's first chunk, after this file. */
+  .file__notice,
+  .file__sheet .boot {
+    padding: var(--s5) var(--pad) var(--s7);
+  }
+
+  .prose p {
+    hanging-punctuation: none;
+  }
+
+  /* ---------- Session start ---------- */
+
+  .home-resume,
+  .saga-start {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--s4);
+  }
+
+  .saga-start {
+    padding: var(--s4);
+  }
+
+  .home-world {
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: var(--s3);
+    padding: 0.6rem 0.1rem;
+  }
+
+  .home-world__setting {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .home-kinds li {
+    flex: 1 1 44%;
+  }
+
+  .home-kinds li:nth-child(even) {
+    border-right: 0;
+  }
+
+  .home-kinds li:nth-child(n + 3) {
+    border-top: 1px solid var(--rule-soft);
+  }
+
+  .home-kind {
+    padding: var(--s3) var(--s2);
+  }
+
+  .home-list li {
+    padding: 0.55rem 0;
+  }
+
+  /* ---------- Saga index ---------- */
+
+  .logline {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+    column-gap: var(--s3);
+  }
+
+  .logline__state {
+    grid-column: 2;
+    margin-top: var(--s2);
+  }
+
+  .logline--side {
+    margin-left: 1.75rem;
+    padding-left: var(--s3);
+  }
+
+  .logline--side .logline__synopsis {
+    font-size: var(--text-note);
+  }
+
+  /* ---------- File index ---------- */
+
+  .ff__row,
+  .sf,
+  .file__fields > .netform {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .file__fields > .netform {
+    grid-column: 1 / -1;
+  }
+
+  .ff__row .cell,
+  .sf .cell,
+  .netform .cell,
+  .netform .cell:nth-child(3) {
+    grid-column: auto;
+    border-right: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .ff__row .cell:first-child,
+  .sf .cell:first-child,
+  .netform .cell:first-child {
+    border-top: 0;
+  }
+
+  /* Kinds and letters each run on one line that slides sideways, so the drawer starts sooner. */
+  .ff__kinds,
+  .ff__alpha {
+    flex-wrap: nowrap;
+    margin-inline: calc(var(--pad) * -1);
+    padding-inline: var(--pad);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--pad), #000 calc(100% - 2.5rem), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 var(--pad), #000 calc(100% - 2.5rem), transparent 100%);
+  }
+
+  .ff__kinds::-webkit-scrollbar,
+  .ff__alpha::-webkit-scrollbar {
+    display: none;
+  }
+
+  .ff__kinds {
+    gap: 0 1.25rem;
+  }
+
+  .ff__kindbtn {
+    flex: none;
+    padding-block: 0.45rem 0.4rem;
+    font-size: var(--text-body);
+    white-space: nowrap;
+  }
+
+  .ff__letter {
+    flex: none;
+    min-width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  /* A drawer line: the name has the first line to itself, its period sits at the end of the second. */
+  .fl {
+    grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+    column-gap: var(--s3);
+  }
+
+  .fl__name {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .fl:has(.fl__mark) .fl__name {
+    grid-column: 1;
+  }
+
+  .fl__mark {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .fl__tag {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .fl__period {
+    grid-column: 2;
+    grid-row: 2;
+    max-width: 10.5rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .ff > .cell,
+  .ff__row .cell {
+    padding-block: 0.6rem 0.7rem;
+  }
+
+  /* ---------- Entry file ---------- */
+
+  .plate-row {
+    padding: 0 var(--pad);
+  }
+
+  .plate,
+  .plate--one-side,
+  .plate--bare {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding-left: 0;
+  }
+
+  .plate__subject {
+    order: -1;
+    align-self: center;
+    width: min(var(--subject-w), 100% - 1rem);
+    margin: 7px 0 var(--s5);
+  }
+
+  .plate__caption,
+  .plate--one-side .plate__caption,
+  .plate--bare .plate__caption {
+    text-align: center;
+  }
+
+  /* The pinned facts read as ruled lines under the subject. */
+  .plate__pins {
+    gap: 0;
+    padding-block: 0;
+  }
+
+  .pin,
+  .pin--left {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    column-gap: var(--s4);
+    align-items: baseline;
+    padding: 0.55rem 0;
+    text-align: left;
+    border-top: 1px solid var(--rule-soft);
+  }
+
+  .plate__pins:first-of-type .pin:first-child {
+    border-top-color: var(--rule);
+  }
+
+  .pin::before,
+  .pin::after {
+    content: none;
+  }
+
+  .ledger__line,
+  .moment {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.15rem;
+  }
+
+  .exhibit {
+    max-width: 100%;
+  }
+
+  .sealed {
+    padding: var(--s3) var(--s4) var(--s4);
+  }
+
+  /* ---------- A release as its own world ---------- */
+
+  .premise--with-image {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--s5);
+  }
+
+  .premise__cover {
+    order: -1;
+    width: 9.5rem;
+  }
+
+  .lead {
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+  }
+
+  .lead__role {
+    grid-column: 2;
+    justify-self: start;
+    white-space: normal;
+  }
+
+  .manifest {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .manifest li:nth-child(3n + 1) {
+    border-left: 0;
+  }
+
+  .manifest li:nth-child(n + 4) {
+    border-top: 1px solid var(--rule-soft);
+  }
+
+  .manifest li:nth-child(3n + 1) .manifest__item {
+    padding-left: 0.2rem;
+  }
+
+  .world-scope__hint {
+    max-width: none;
+  }
+
+  .scores {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--s4) var(--s5);
+  }
+
+  .score,
+  .score:first-child {
+    padding: 0;
+    border-left: 0;
+  }
+
+  /* ---------- Chronology ---------- */
+
+  .tline__where {
+    /* Measured from the stage's scroll padding, which already clears the capsule. */
+    top: calc(var(--s3) * -1);
+    flex-wrap: wrap;
+    gap: 0.1rem var(--s3);
+    margin: calc(var(--s5) * -1) 0 var(--s4);
+    padding: var(--s2) var(--pad);
+    background: var(--sheet);
+  }
+
+  .tline__line,
+  .tline__era,
+  .tline__turn {
+    grid-template-columns: minmax(0, 1fr);
+    padding-inline: var(--pad);
+  }
+
+  /* The spine runs down the left of the column; each date sits on it above its moment. */
+  .tline__date {
+    position: relative;
+    padding: var(--s3) 0 0 var(--s4);
+    text-align: left;
+    font-size: var(--text-small);
+    color: var(--ink-2);
+    border-left: 1px solid var(--rule);
+  }
+
+  .tline__date::before {
+    content: "";
+    position: absolute;
+    top: calc(var(--s3) + 0.6rem);
+    left: -4px;
+    width: 7px;
+    height: 1px;
+    background: var(--ink-2);
+  }
+
+  .tline__entry {
+    padding: 0.1rem 0 var(--s4) var(--s4);
+  }
+
+  .tline__entry::before {
+    content: none;
+  }
+
+  .tline__era {
+    row-gap: 0.2rem;
+    padding-block: var(--s4) var(--s3);
+  }
+
+  .tline__era > .form-label,
+  .tline__turn-label {
+    text-align: left;
+  }
+
+  .tline__turn {
+    display: flex;
+    align-items: center;
+    gap: var(--s3);
+    padding-block: var(--s4) var(--s2);
+  }
+
+  .tline__turn::after {
+    flex: 1 1 auto;
+  }
+
+  .tline-jump {
+    flex-wrap: wrap;
+  }
+
+  /* ---------- Search ---------- */
+
+  .hit__top {
+    flex-wrap: wrap;
+    gap: 0.1rem var(--s3);
+  }
+
+  /* ---------- Network ---------- */
+
+  .chart {
+    height: min(31rem, 62dvh);
+    margin: 0 var(--s2) var(--s6);
+  }
+
+  /* The selected file's tab moves to the foot of the chart, clear of the view controls. */
+  .filetab {
+    top: auto;
+    left: var(--s2);
+    right: var(--s2);
+    bottom: var(--s2);
+    width: auto;
+    max-width: none;
+  }
+
+  .filetab__body {
+    padding: var(--s3);
+  }
+
+  .filetab__actions {
+    margin-top: var(--s3);
+  }
+
+  .chart__key {
+    left: auto;
+    right: var(--s2);
+    top: var(--s2);
+    bottom: auto;
+    flex-direction: column;
+    gap: 0.1rem;
+    max-width: 45%;
+    font-size: var(--text-label);
+  }
+
+  .chart__tools {
+    top: var(--s2);
+    left: var(--s2);
+  }
+
+  .finder__list {
+    width: auto;
+    min-width: 100%;
+    max-width: calc(100vw - var(--pad) * 2 - 1rem);
+  }
+
+  .finder--large .finder__input {
+    max-width: none;
+  }
+
+  .tracer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tracer > span {
+    justify-self: center;
+  }
+
+  .netstarts {
+    columns: 1;
+  }
+
+  .netstarts__link {
+    padding: 0.7rem 0;
+  }
+
+  .netlist__line {
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: var(--s3);
+  }
+
+  .netlist__phrase {
+    grid-column: 1 / -1;
+  }
+
+  .netlist__line--step {
+    grid-template-columns: 1.75rem minmax(0, 1fr) auto;
+  }
+
+  .netlist__line--step .netlist__phrase {
+    grid-column: 2 / -1;
+  }
+
+  .ticks {
+    gap: 0.2rem 1rem;
+  }
+
+  .tick--between {
+    width: auto;
+  }
+
+  /* ---------- Sources and settings ---------- */
+
+  .setting {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s3);
+  }
+
+  .setting__what {
+    max-width: none;
+  }
+
+  .setting__control,
+  .setting__list {
+    align-items: flex-start;
+    min-width: 0;
+    text-align: left;
+  }
+
+  .grades li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s2);
+  }
+
+  /* ---------- Ask the archive: the slip fills the window ---------- */
+
+  .shell:has(> .ask) .stage {
+    padding-right: var(--edge-r);
+  }
+
+  .shell:has(> .ask) .file {
+    --tab-width: 0rem;
+    --margin-col: 0rem;
+    width: min(100%, 46rem);
+  }
+
+  .shell:has(> .ask) .row,
+  .shell:has(> .ask) .file__foot {
+    padding-right: var(--pad);
+  }
+
+  .ask {
+    z-index: 50;
+    top: var(--vv-top, 0px);
+    right: 0;
+    bottom: auto;
+    left: 0;
+    width: auto;
+    height: var(--vv-height, 100dvh);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    animation-name: ask-up;
+  }
+
+  @keyframes ask-up {
+    from {
+      opacity: 0;
+      transform: translateY(1.25rem);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  .ask::before {
+    content: none;
+  }
+
+  .ask__head {
+    padding: calc(var(--edge-t) + var(--s3)) max(var(--s3), var(--edge-r)) var(--s3) max(var(--s4), var(--edge-l));
+    border-bottom-color: var(--ink);
+  }
+
+  .ask__log,
+  .ask__setup {
+    padding-inline: max(var(--s4), var(--edge-l)) max(var(--s4), var(--edge-r));
+  }
+
+  .ask__scope {
+    margin-inline: var(--s4);
+  }
+
+  .ask__compose {
+    padding: var(--s3) max(var(--s4), var(--edge-r)) calc(var(--s3) + var(--edge-b)) max(var(--s4), var(--edge-l));
+  }
+
+  .ask__row .hint {
+    display: none;
+  }
+
+  .ask__row {
+    justify-content: flex-end;
+  }
+
+  .ask__examples button {
+    padding-block: 0.8rem;
+  }
+}
+
+/* ---------- The narrowest phones ---------- */
+
+@media (max-width: 400px) {
+  .capsule__search-rest {
+    display: none;
+  }
+
+  .capsule__sections .capsule__item {
+    gap: 0.3rem;
+    font-size: var(--text-small);
+  }
+}
+
+@media (max-width: 350px) {
+  .capsule__sections .capsule__item svg {
+    display: none;
+  }
+}
+
+@media (max-width: 820px) and (prefers-reduced-motion: reduce) {
+  .capsule__sections,
+  .storybar {
+    transition: none;
+  }
+}

@@ -36,7 +36,8 @@ export function StoryBar() {
       <nav className="storybar" aria-label="Your place in the story">
         {prev ? (
           <Link to={`/saga/${prev.chapter.id}`} className="storybar__turn">
-            <span className="form-label">Previous: {stepName(prev).toLowerCase()}</span>
+            <span className="form-label storybar__long">Previous: {stepName(prev).toLowerCase()}</span>
+            <span className="form-label storybar__short" aria-hidden="true">Previous</span>
             <span className="storybar__title">{prev.chapter.title}</span>
           </Link>
         ) : (
@@ -62,12 +63,14 @@ export function StoryBar() {
         </div>
         {next ? (
           <Link to={`/saga/${next.chapter.id}`} className="storybar__turn storybar__turn--next">
-            <span className="form-label">Next: {stepName(next).toLowerCase()}</span>
+            <span className="form-label storybar__long">Next: {stepName(next).toLowerCase()}</span>
+            <span className="form-label storybar__short" aria-hidden="true">Next</span>
             <span className="storybar__title">{next.chapter.title}</span>
           </Link>
         ) : (
           <Link to="/saga" className="storybar__turn storybar__turn--next">
-            <span className="form-label">The story ends here</span>
+            <span className="form-label storybar__long">The story ends here</span>
+            <span className="form-label storybar__short" aria-hidden="true">Chapters</span>
             <span className="storybar__title">Back to the list of chapters</span>
           </Link>
         )}

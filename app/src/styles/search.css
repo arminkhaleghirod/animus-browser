@@ -205,6 +205,25 @@ mark {
   padding: var(--s3) var(--s5) 0;
 }
 
+/* Shown in place of the Escape hint on a phone or any screen without a keyboard to hand. */
+.slip__close {
+  display: none;
+  margin: -0.35rem -0.5rem -0.35rem 0;
+  padding: 0.35rem 0.5rem;
+  font-family: var(--font-form);
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink-2);
+  text-decoration: underline;
+  text-decoration-color: var(--steel);
+  text-underline-offset: 0.2em;
+}
+
+.slip__close:hover {
+  color: var(--ink);
+}
+
 .slip__input {
   width: calc(100% - var(--s5) * 2);
   margin: 0.2rem var(--s5) 0;

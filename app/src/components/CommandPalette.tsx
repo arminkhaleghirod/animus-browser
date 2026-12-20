@@ -190,6 +190,10 @@ function Slip() {
         <span className="slip__keys hint">
           <kbd className="kbd">Esc</kbd> to close
         </span>
+        {/* Where there is no Escape key to press. */}
+        <button type="button" className="slip__close" onClick={close}>
+          Close
+        </button>
       </div>
 
       <input

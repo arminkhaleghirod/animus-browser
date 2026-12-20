@@ -36,7 +36,7 @@ The lore was written and fact-checked by AI models (Claude) from cached pages of
 
 ### In a browser
 
-Open the link above. The first visit downloads the archive once (about 26 MB) and keeps it in your browser. Nothing is sent anywhere: your reading progress, bookmarks and settings stay in the browser too.
+Open the link above, on a computer, tablet or phone. The first visit downloads the archive once (about 26 MB) and keeps it in your browser. Nothing is sent anywhere: your reading progress, bookmarks and settings stay in the browser too.
 
 The assistant on the web uses your own [OpenRouter](https://openrouter.ai/keys) key, which is stored only in your browser. Free models work, less reliably than the desktop assistant.
 

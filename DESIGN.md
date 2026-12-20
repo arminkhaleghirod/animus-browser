@@ -163,7 +163,7 @@ Every subject in the saga is a file Abstergo keeps, read from inside an Animus s
 
 The system is calm. One file is in focus at a time, and the only round object on screen is the navigation capsule that floats at the top centre. Certainty is shown with graded stamps, never with color. Classified material sits under black bars until the reader lifts them. This is the signature interaction, called declassifying. A file resolves once when it opens, with a single cyan scan line passing down the sheet, and then holds still.
 
-The system rejects the fan-wiki arrangement of sidebar, card grid and infobox table, and a generic dark dashboard with a sci-fi skin. The window is a desktop window, 1100 by 700 at the smallest and 1440 by 900 typically. There is no mobile layout.
+The system rejects the fan-wiki arrangement of sidebar, card grid and infobox table, and a generic dark dashboard with a sci-fi skin. The window is a desktop window first, 1440 by 900 typically. On the web the same file folds to one column for phones and narrow tablets; the Layout section says how.
 
 **Key characteristics:**
 - A single sheet on a lab ground, with a fine dot grid fading out behind it.
@@ -228,6 +228,8 @@ The app is one scrolling stage with the nav capsule fixed above it. The file she
 Spacing follows a nine-step scale from 4px to 96px. Parts of a file are separated by 48px and rows inside a part by 24px. Running text keeps its measure while ledgers, chronologies and the home index run to 46rem. The sheet's body padding is 48px above and 64px below.
 
 Density is low. At 1440 by 900 the first screen shows the nav capsule, the header form, and the start of the memory text. Lists are ruled lines with a short label beside each, not tiles. A long ledger opens with its first lines and a "show all" line. In a window shorter than the full chart needs, the network chart's filter form opens folded. At 1280px and narrower, tabs, plates and ledger label columns tighten, and capsule items drop their words, keeping icons.
+
+At 820px and narrower the file folds to one column (`app/src/styles/mobile.css`). The capsule splits in two: its tools (mark, search, ask, clearance, theme, settings) stay at the head of the window, and the four sections dock to the foot as a second capsule that steps aside while the reader scrolls down and returns on the first scroll up. The sheet runs to within 0.5rem of each edge. Era tabs sit along the sheet's top edge with short names. The header form puts the title on the first line and wraps the remaining cells two to a line, giving a cell that cannot shrink a line to itself. Margin notes move above the text they belong to and lose their leader lines; the subject plate stacks its image over its facts, which read as ruled lines. The story bar sits above the section capsule with one-word turns. Ask the archive fills the window. Controls are at least 2.25rem tall under a coarse pointer, and no field's text is under 16px. Between 821px and 1040px the wide layout holds with a slimmer capsule and a narrower margin column.
 
 ## Elevation & Depth
 

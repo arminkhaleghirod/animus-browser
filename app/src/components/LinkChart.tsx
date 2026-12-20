@@ -106,6 +106,9 @@ export function LinkChart(props: LinkChartProps) {
   const [hoverId, setHoverId] = useState<string | null>(null);
   const [keyId, setKeyId] = useState<string | null>(null);
   const drag = useRef<{ px: number; py: number; x: number; y: number; moved: boolean } | null>(null);
+  // Fingers on the chart, by pointer id, and the spread of the last two-finger pinch.
+  const fingers = useRef(new Map<number, { x: number; y: number }>());
+  const pinch = useRef<number | null>(null);
 
   // The frame's size, kept current.
   useEffect(() => {
@@ -158,13 +161,38 @@ export function LinkChart(props: LinkChartProps) {
     return () => el.removeEventListener("wheel", onWheel);
   }, [zoomAt, size.w]);
 
+  const spread = () => {
+    const [a, b] = [...fingers.current.values()];
+    return { d: Math.hypot(a.x - b.x, a.y - b.y), cx: (a.x + b.x) / 2, cy: (a.y + b.y) / 2 };
+  };
+
   const onPointerDown = (e: PointerEvent<SVGSVGElement>) => {
     if (e.button !== 0) return;
+    if (e.pointerType === "touch") {
+      fingers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      // A second finger turns the drag into a pinch, which zooms and is never a tap.
+      if (fingers.current.size === 2) {
+        pinch.current = spread().d;
+        drag.current = null;
+        return;
+      }
+    }
     if ((e.target as Element).closest("[data-hit]")) return;
     drag.current = { px: e.clientX, py: e.clientY, x: view.x, y: view.y, moved: false };
     e.currentTarget.setPointerCapture(e.pointerId);
   };
   const onPointerMove = (e: PointerEvent<SVGSVGElement>) => {
+    if (fingers.current.has(e.pointerId)) fingers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pinch.current !== null && fingers.current.size === 2) {
+      const now = spread();
+      const r = e.currentTarget.getBoundingClientRect();
+      if (pinch.current > 0 && now.d > 0) {
+        setGlide(false);
+        zoomAt(now.d / pinch.current, now.cx - r.left, now.cy - r.top);
+      }
+      pinch.current = now.d;
+      return;
+    }
     const d = drag.current;
     if (!d) return;
     const dx = e.clientX - d.px;
@@ -174,7 +202,12 @@ export function LinkChart(props: LinkChartProps) {
     d.moved = true;
     setView((v) => ({ ...v, x: d.x + dx, y: d.y + dy }));
   };
-  const onPointerUp = () => {
+  const liftFinger = (e: PointerEvent<SVGSVGElement>) => {
+    fingers.current.delete(e.pointerId);
+    if (fingers.current.size < 2) pinch.current = null;
+  };
+  const onPointerUp = (e: PointerEvent<SVGSVGElement>) => {
+    liftFinger(e);
     const d = drag.current;
     drag.current = null;
     if (d && !d.moved) {
@@ -381,7 +414,10 @@ export function LinkChart(props: LinkChartProps) {
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
           onPointerUp={onPointerUp}
-          onPointerCancel={() => (drag.current = null)}
+          onPointerCancel={(e) => {
+            liftFinger(e);
+            drag.current = null;
+          }}
         >
           <g
             className={glide ? "chart__world is-gliding" : "chart__world"}
