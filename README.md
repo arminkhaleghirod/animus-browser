@@ -30,7 +30,7 @@ Most lore sites are a pile of separate pages. This is one archive you can read f
 
 ## How it was made
 
-The lore was written and fact-checked by AI models (Claude) from cached pages of the Assassin's Creed Wiki and Wikipedia. One model wrote each entry in original wording from its sources; a second checked every date, name and claim against the same sources and corrected what was wrong. A validator and a prose linter gate every file. The checkers corrected more than 1,700 errors on the way, and some will remain: each entry lists its sources, and corrections are welcome.
+The lore was written and fact-checked by AI models (Claude) from cached pages of the Assassin's Creed Wiki and Wikipedia. One model wrote each entry in original wording from its sources; a second checked every date, name and claim against the same sources and corrected what was wrong. A validator and a prose linter gate every file. The checkers corrected more than 1,600 errors on the way, and some will remain: each entry lists its sources, and corrections are welcome.
 
 ## Run it
 
