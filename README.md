@@ -1,30 +1,30 @@
 # Animus Browser
 
-The whole story of Assassin's Creed, told in order, with a file on every person, place, group and relic and the links between them. It runs as a desktop app or in a browser, with no server behind it.
+An Assassin's Creed lore browser: a file on every person, place, group and relic in the series, the links between them, and the whole story in order for when you want to read it straight through. It runs as a desktop app or in a browser, with no server behind it.
 
 **Read it online: https://arminkhaleghirod.github.io/animus-browser/**
 
-![A chapter of the saga with a classified passage under black bars](docs/readme/chapter.png)
+![The front page: search, the archive by kind of file, and the ways through it](docs/readme/home.png)
 
 An unofficial fan project. Not affiliated with or endorsed by Ubisoft. See [NOTICE.md](NOTICE.md).
 
 ## What it is
 
-Most lore sites are a pile of separate pages. This is one archive you can read from start to finish and move through in any direction.
+Most lore sites are a pile of separate pages. This is one archive where every file knows what it is linked to, so you can look anything up and keep going from there.
 
-- **The saga.** 31 chapters walk through the main story: every main game's historical story and its present-day story, plus an opening chapter on the Isu. 72 side stories (expansions, spin-off games, novels, comics and films) sit between them where they happen. About 260,000 words. A story bar at the foot of each chapter leads to the next one, so you never have to go back to an index.
 - **Files.** 982 written entries: 366 characters, 208 places, 122 releases, 91 groups, 72 events, 62 concepts and 31 relics. Another 14,000 entries carry facts and appearances but no written profile yet, and say so.
 - **Connections.** 10,000 typed links (father, mentor, killer, member, wielder) and 9,000 dated moments feed a network chart, a path finder between any two entries, and one timeline from 80,000 BCE to the present day.
+- **Games as worlds.** Open a game and everything narrows to it: its story, cast, places, how it plays, how it was received and where it stretched the lore.
 - **Threads.** Fifteen stories that run across many releases, such as Desmond's bloodlines or the life of one Apple of Eden, told from every game, novel and comic that touches them.
 - **Fan theories.** Fifteen of the best known, each stamped as a fan theory, with the evidence for and against and where it stands.
-- **Games as worlds.** Open a game and everything narrows to it: its story, cast, places, how it plays, how it was received and where it stretched the lore.
+- **The saga.** For reading it all in order: 31 chapters walk through the main story, every main game's historical story and its present-day story, plus an opening chapter on the Isu. 72 side stories (expansions, spin-off games, novels, comics and films) sit between them where they happen. About 260,000 words.
 - **Spoilers under your control.** On first open it asks whether you are OK with spoilers. If not, every major spoiler sits under a black bar until you lift it, one bar or one game at a time.
 - **Every claim graded.** On record, inferred, disputed, outside continuity, or fan theory.
 - **An assistant** that answers from the archive, links what it finds and can open an entry for you.
 
 | | |
 |---|---|
-| ![The saga index](docs/readme/saga.png) | ![The links round one character](docs/readme/network.png) |
+| ![The links round one character](docs/readme/network.png) | ![A chapter of the saga with a classified passage under black bars](docs/readme/chapter.png) |
 | ![A thread across releases](docs/readme/thread.png) | ![A fan theory, stamped as one](docs/readme/theory.png) |
 | ![The timeline](docs/readme/timeline.png) | ![The night theme](docs/readme/chapter-night.png) |
 

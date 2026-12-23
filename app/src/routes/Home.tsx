@@ -1,3 +1,4 @@
+import { Search } from "lucide-react";
 import { useMemo } from "react";
 import { Link } from "react-router";
 import { Cell, FileBlank, FileNotice, FileSheet, Row } from "../components/FileSheet";
@@ -7,6 +8,7 @@ import { TYPE_ORDER, TYPE_PLURAL } from "../lib/labels";
 import { formatSpan } from "../lib/prose";
 import { useLore } from "../lib/queries";
 import { useSaga } from "../lib/saga";
+import { useUi } from "../state/ui";
 import { useScope, useUser } from "../state/user";
 
 function two(n: number): string {
@@ -164,12 +166,17 @@ function Recent() {
   );
 }
 
-/** The session start: the calmest sheet in the app. Where the reader stopped, and the way into each game. */
+/**
+ * The session start: the front of the archive. Look a file up, browse by kind, then the ways through
+ * it (the saga, the network, the timeline) and the way into each game.
+ */
 export function Home() {
   const scope = useScope();
   const spoilerMode = useUser((s) => s.spoilerMode);
   const readSections = useUser((s) => s.readSections);
   const setSetting = useUser((s) => s.setSetting);
+  const setPalette = useUi((s) => s.setPalette);
+  const stats = useLore("stats", {});
 
   const saga = useSaga(scope);
   const scopeCard = useLore("entity.preview", { ids: scope ? [scope] : [] }, { enabled: scope !== null });
@@ -195,36 +202,46 @@ export function Home() {
   }
   if (!saga.ready) return <FileBlank label="Session" />;
 
-  const totalSections = lines.reduce((sum, l) => sum + l.chapter.sectionCount, 0);
   const readTotal = lines.reduce((sum, l) => sum + l.read, 0);
   const next = lines.find((l) => l.read < l.chapter.sectionCount);
   const nextSection = next ? Math.min(next.read + 1, next.chapter.sectionCount) : 0;
   const scopeName = scopeCard.data?.[0]?.name;
   const started = readTotal > 0;
 
-  // The header's first cell already counts what has been read; this line says what is on record.
   const starts = lines.map((l) => l.chapter.yearStart).filter((y): y is number => typeof y === "number");
   const ends = lines.map((l) => l.chapter.yearEnd ?? l.chapter.yearStart).filter((y): y is number => typeof y === "number");
   const span = starts.length > 0 && ends.length > 0 ? formatSpan(Math.min(...starts), Math.max(...ends)) : "";
   const shownSides = lines.filter((l) => l.side).length;
   const mains = lines.length - shownSides;
   const logs = `${mains} ${mains === 1 ? "chapter" : "chapters"}${shownSides > 0 ? ` and ${shownSides} side ${shownSides === 1 ? "story" : "stories"}` : ""}`;
-  const status =
-    totalSections === 0
-      ? "No chapters are on record yet."
-      : scope
-        ? `The story of ${scopeName ?? "this release"} in ${logs}${span ? `, ${span}` : ""}.`
-        : `The whole story of Assassin's Creed in ${logs}${span ? `, ${span}` : ""}.`;
+  const status = scope
+    ? `Everything on file inside ${scopeName ?? "this release"}.`
+    : "An Assassin's Creed lore browser: a file on every person, place, group and relic in the series, and the links between them.";
+
+  // The saga is one way through the archive. A reader who has started it is taken back to their place.
+  const sagaTo = started && next ? `/saga/${next.chapter.id}?at=${two(nextSection)}` : "/saga";
+  const sagaGo = !started
+    ? "Begin"
+    : next
+      ? next.side
+        ? "Continue the side story"
+        : `Continue at chapter ${two(next.number ?? 0)}`
+      : "Read again";
+  const moments = stats.data?.moments ?? 0;
 
   return (
     <FileSheet
       fileKey="home"
-      indexLabel="Memories read"
+      indexLabel="On file"
       index={
-        <>
-          {two(readTotal)}
-          <span className="cell__of">of {totalSections} read</span>
-        </>
+        stats.data ? (
+          <>
+            {stats.data.entities.toLocaleString("en-US")}
+            <span className="cell__of">files, {stats.data.full.toLocaleString("en-US")} of them written in full</span>
+          </>
+        ) : (
+          <span aria-hidden="true">--</span>
+        )
       }
       titleLabel="Session"
       title="Animus Browser"
@@ -243,62 +260,65 @@ export function Home() {
           <Cell label="Scope">
             <span className="cell__pair">
               <span>Inside {scopeName ?? "one release"}</span>
-            <button type="button" className="btn btn--cell" onClick={() => void setSetting("scope", null)}>
-              Show the whole saga
-            </button>
+              <button type="button" className="btn btn--cell" onClick={() => void setSetting("scope", null)}>
+                Show the whole archive
+              </button>
             </span>
           </Cell>
         ) : undefined
       }
     >
-      <Row note={<span className="form-label note__label">The story</span>}>
-        {next ? (
-          <div className="home-resume">
-            <div>
-              <p className="home-resume__lead">
-                {started
-                  ? next.side
-                    ? "You are in a side story."
-                    : `You are in chapter ${two(next.number ?? 0)} of ${saga.mainCount}.`
-                  : `The saga walks through the whole story, start to finish, in ${saga.mainCount} chapters. Each one leads into the next.`}
-              </p>
-              <h2>{next.chapter.title}</h2>
-              <p className="hint">
-                {[next.chapter.media?.name, next.chapter.periodLabel, started ? `memory ${two(nextSection)} next` : null]
-                  .filter(Boolean)
-                  .join(" · ")}
-              </p>
-            </div>
-            <Link
-              className="btn btn--solid"
-              to={`/saga/${next.chapter.id}${next.read > 0 ? `?at=${two(nextSection)}` : ""}`}
-            >
-              {started ? "Continue the story" : "Begin at chapter 01"}
+      <Row note={<span className="form-label note__label">Find a file</span>}>
+        <h2 className="visually-hidden">Look up a file</h2>
+        <button type="button" className="home-find" onClick={() => setPalette(true)}>
+          <Search aria-hidden="true" />
+          <span>A name, a place, a relic</span>
+          <span className="kbd">Ctrl K</span>
+        </button>
+      </Row>
+
+      <Row note={<span className="form-label note__label">The archive</span>}>
+        <h2 className="visually-hidden">Browse the archive by kind of file</h2>
+        <Archive />
+      </Row>
+
+      <Row note={<span className="form-label note__label">Ways through</span>}>
+        <h2 className="visually-hidden">Ways through the archive</h2>
+        <ul className="home-worlds">
+          <li>
+            <Link to="/network" className="home-world home-way">
+              <span className="home-world__name">The network</span>
+              <span className="home-world__setting">Who is tied to whom, and the shortest path between any two files.</span>
+              <span className="home-way__go">Open</span>
             </Link>
-          </div>
-        ) : lines.length > 0 ? (
-          <div className="home-resume">
-            <div>
-              <h2>Every memory is read</h2>
-              <p className="hint">Open the saga to read any chapter again.</p>
-            </div>
-            <Link className="btn" to="/saga">
-              Open the saga
+          </li>
+          <li>
+            <Link to="/timeline" className="home-world home-way">
+              <span className="home-world__name">The timeline</span>
+              <span className="home-world__setting">
+                {moments > 0 ? `${moments.toLocaleString("en-US")} dated moments` : "Every dated moment"}
+                {span ? `, ${span}` : ""}.
+              </span>
+              <span className="home-way__go">Open</span>
             </Link>
-          </div>
-        ) : (
-          <p className="hint">The tour has no chapters yet. The file index is still open to you.</p>
-        )}
+          </li>
+          {lines.length > 0 ? (
+            <li>
+              <Link to={sagaTo} className="home-world home-way">
+                <span className="home-world__name">The saga</span>
+                <span className="home-world__setting">
+                  {scope ? "This release's story" : "The whole story"} read in order, in {logs}.
+                </span>
+                <span className="home-way__go">{sagaGo}</span>
+              </Link>
+            </li>
+          ) : null}
+        </ul>
       </Row>
 
       <Row note={<span className="form-label note__label">Worlds</span>}>
         <h2 className="visually-hidden">Open one game as its own world</h2>
         <Worlds />
-      </Row>
-
-      <Row note={<span className="form-label note__label">The archive</span>}>
-        <h2 className="visually-hidden">What the archive holds</h2>
-        <Archive />
       </Row>
 
       <SetAside />

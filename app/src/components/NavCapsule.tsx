@@ -50,10 +50,6 @@ export function NavCapsule() {
 
       {/* The four sections. On a phone this group docks to the foot of the window as its own capsule. */}
       <div className="capsule__sections">
-      <NavLink to="/saga" className="capsule__item">
-        <BookOpenText />
-        <span className="capsule__word">Saga</span>
-      </NavLink>
       <NavLink to="/files" className="capsule__item">
         <FolderOpen />
         <span className="capsule__word">Files</span>
@@ -65,6 +61,10 @@ export function NavCapsule() {
       <NavLink to="/timeline" className="capsule__item">
         <CalendarRange />
         <span className="capsule__word">Timeline</span>
+      </NavLink>
+      <NavLink to="/saga" className="capsule__item">
+        <BookOpenText />
+        <span className="capsule__word">Saga</span>
       </NavLink>
       </div>
 

@@ -125,7 +125,8 @@
 
   .slip__foot,
   .slip__keys,
-  .slip__widen .kbd {
+  .slip__widen .kbd,
+  .home-find .kbd {
     display: none;
   }
 
@@ -670,7 +671,17 @@
     padding: var(--s4);
   }
 
-  .home-world {
+  .home-find {
+    max-width: none;
+    font-size: var(--text-body);
+  }
+
+  .home-find .kbd {
+    display: none;
+  }
+
+  .home-world,
+  .home-way {
     grid-template-columns: minmax(0, 1fr) auto;
     column-gap: var(--s3);
     padding: 0.6rem 0.1rem;

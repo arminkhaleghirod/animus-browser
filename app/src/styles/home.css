@@ -173,3 +173,65 @@
   line-height: 1.5;
   color: var(--ink-2);
 }
+
+/* ---------- Find a file: a ruled field that opens the retrieval slip ---------- */
+
+.home-find {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  max-width: 34rem;
+  min-height: 2.75rem;
+  padding: 0 0.6rem 0 0.8rem;
+  font-family: var(--font-text);
+  font-size: var(--text-lead);
+  font-style: italic;
+  text-align: left;
+  color: var(--ink-3);
+  background: var(--sheet-sunk);
+  border-bottom: 1px solid var(--ink-3);
+  border-radius: var(--radius-paper) var(--radius-paper) 0 0;
+  transition:
+    border-color var(--t-state) var(--ease-out),
+    background-color var(--t-state) var(--ease-out),
+    color var(--t-state) var(--ease-out);
+}
+
+.home-find:hover {
+  color: var(--ink-2);
+  background: var(--cyan-wash);
+  border-bottom-color: var(--cyan-ink);
+}
+
+.home-find svg {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  color: var(--ink-2);
+}
+
+.home-find .kbd {
+  margin-left: auto;
+  font-style: normal;
+}
+
+/* ---------- Ways through the archive: the same ruled lines as the worlds ---------- */
+
+.home-way {
+  grid-template-columns: minmax(0, 8.5rem) minmax(0, 1fr) auto;
+}
+
+.home-way__go {
+  font-family: var(--font-form);
+  font-size: var(--text-label);
+  font-weight: 600;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ink-2);
+}
+
+.home-way:hover .home-way__go {
+  color: var(--cyan-ink);
+}
