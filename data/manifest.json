@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "version": "1-2026-12-20T12:35:34Z",
+  "size": 81289216,
+  "sha256": "074b3fce24359b5f749c90ef82a0bccaeef8ad2cc0ceafa07e487da29b513716",
+  "compressedSize": 25691775,
+  "parts": [
+    {
+      "name": "lore-361ddb69b9-01.gz",
+      "size": 4286694,
+      "sha256": "9ec8d92c751e8651953aac18fcc6d85f468fb776cad24b20a68108340e8573a7",
+      "offset": 0,
+      "rawSize": 16777216
+    },
+    {
+      "name": "lore-361ddb69b9-02.gz",
+      "size": 4922060,
+      "sha256": "369aa8fc467fd8505647afe2d73d37705ea8f3600dd8502d86b8cad807b53c99",
+      "offset": 16777216,
+      "rawSize": 16777216
+    },
+    {
+      "name": "lore-361ddb69b9-03.gz",
+      "size": 4445490,
+      "sha256": "16dac7b05570afc05416f4385dadff8c2aa22a6e6da587e82002718f430488f8",
+      "offset": 33554432,
+      "rawSize": 16777216
+    },
+    {
+      "name": "lore-361ddb69b9-04.gz",
+      "size": 6280820,
+      "sha256": "5307928efa13e17a6ef1bf5f05df9be4d41b42f3ca5445e8d6e0166f2fa67a52",
+      "offset": 50331648,
+      "rawSize": 16777216
+    },
+    {
+      "name": "lore-361ddb69b9-05.gz",
+      "size": 5756711,
+      "sha256": "b90bf75e9b264b6d14a19875241d33088f20487b86e2733cfc13661ac7347d41",
+      "offset": 67108864,
+      "rawSize": 14180352
+    }
+  ]
+}
